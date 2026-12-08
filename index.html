@@ -582,6 +582,8 @@
       display: flex;
       flex-direction: column;
       gap: 12px;
+      min-width: 0;
+      overflow: hidden;
     }
     .api-card.yt { border-top: 3px solid #ef4444; }
     .api-card.ig { border-top: 3px solid #ec4899; }
@@ -625,7 +627,15 @@
       text-decoration: none;
       color: var(--ink);
       font-size: 12px;
+      min-width: 0;
       transition: border-color 0.14s ease;
+    }
+    .api-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
     }
     .top-vid-link:hover { border-color: var(--border-strong); }
     @media (max-width: 1020px) {
