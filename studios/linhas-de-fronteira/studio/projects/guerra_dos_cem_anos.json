@@ -1,0 +1,1876 @@
+{
+  "id": "guerra_dos_cem_anos",
+  "title": "Guerra dos Cem Anos (1337-1453)",
+  "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+  "duration": 108.91,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitles": {
+    "enabled": true
+  },
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#E3DAC4",
+    "land": "#F6F1E5",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "Em 1337, a morte do rei francês sem herdeiro direto acendeu uma disputa pelo trono. O rei Eduardo Terceiro, da Inglaterra, reivindicou a coroa da França enquanto Londres e Paris brigavam pela Aquitânia e pelo rico comércio de Flandres. Por décadas, arqueiros ingleses arrasaram a cavalaria francesa e quase entregaram o reino à Inglaterra. Até que, em 1429, uma jovem camponesa chamada Joana d'Arc surgiu liderando os exércitos da França e mudou o rumo da guerra. Na primeira fase do conflito, tropas inglesas desembarcaram na Normandia e na Aquitânia, tomando o porto de Calais e vencendo grandes batalhas em Crécy, em 1346, e em Poitiers, dez anos depois. Em 1415, o rei inglês Henrique Quinto retomou a invasão e esmagou a nobreza francesa em Azincourt, impondo um tratado que ameaçava unir para sempre as duas coroas sob o domínio de Londres. A virada começou em 1429, quando Joana d'Arc rompeu o cerco de Orléans e abriu caminho para a coroação de Carlos Sétimo em Reims. Mesmo após ser capturada e executada em 1431, a ofensiva francesa não parou. Apesar do nome, a guerra durou cento e dezesseis anos, entre batalhas e tréguas. Ao lado da Peste Negra, deixou milhões de mortos e consagrou os canhões de artilharia como armas decisivas nos cercos europeus. Em 1453, a vitória francesa na Batalha de Castillon expulsou os ingleses de quase todo o continente, deixando apenas Calais. Assim terminou a Guerra dos Cem Anos, consolidando o Estado francês e forjando a identidade nacional de França e Inglaterra.",
+    "voice": "pt-BR-AntonioNeural",
+    "rate": "+0%",
+    "pitch": "-2Hz",
+    "leadIn": 0.65,
+    "autoDuration": true,
+    "segments": [
+      {
+        "id": "cap1_estopim",
+        "start": 0.65,
+        "rate": "+0%",
+        "text": "Em 1337, a morte do rei francês sem herdeiro direto acendeu uma disputa pelo trono. O rei Eduardo Terceiro, da Inglaterra, reivindicou a coroa da França enquanto Londres e Paris brigavam pela Aquitânia e pelo rico comércio de Flandres."
+      },
+      {
+        "id": "cap2_joana",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Por décadas, arqueiros ingleses arrasaram a cavalaria francesa e quase entregaram o reino à Inglaterra. Até que, em 1429, uma jovem camponesa chamada Joana d'Arc surgiu liderando os exércitos da França e mudou o rumo da guerra."
+      },
+      {
+        "id": "cap3_crecy_poitiers",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Na primeira fase do conflito, tropas inglesas desembarcaram na Normandia e na Aquitânia, tomando o porto de Calais e vencendo grandes batalhas em Crécy, em 1346, e em Poitiers, dez anos depois."
+      },
+      {
+        "id": "cap4_azincourt",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Em 1415, o rei inglês Henrique Quinto retomou a invasão e esmagou a nobreza francesa em Azincourt, impondo um tratado que ameaçava unir para sempre as duas coroas sob o domínio de Londres."
+      },
+      {
+        "id": "cap5_orleans",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "A virada começou em 1429, quando Joana d'Arc rompeu o cerco de Orléans e abriu caminho para a coroação de Carlos Sétimo em Reims. Mesmo após ser capturada e executada em 1431, a ofensiva francesa não parou."
+      },
+      {
+        "id": "cap6_impacto",
+        "gapBefore": 0.55,
+        "rate": "-2%",
+        "text": "Apesar do nome, a guerra durou cento e dezesseis anos, entre batalhas e tréguas. Ao lado da Peste Negra, deixou milhões de mortos e consagrou os canhões de artilharia como armas decisivas nos cercos europeus."
+      },
+      {
+        "id": "cap7_conclusao",
+        "gapBefore": 0.55,
+        "rate": "-2%",
+        "text": "Em 1453, a vitória francesa na Batalha de Castillon expulsou os ingleses de quase todo o continente, deixando apenas Calais. Assim terminou a Guerra dos Cem Anos, consolidando o Estado francês e forjando a identidade nacional de França e Inglaterra."
+      }
+    ],
+    "audioFile": "assets/audio/guerra_dos_cem_anos_narration.mp3",
+    "mixAudioFile": "assets/audio/guerra_dos_cem_anos_mix.mp3",
+    "voiceEnd": 105.559,
+    "wordTimings": [
+      {
+        "word": "Em",
+        "start": 0.75,
+        "end": 1.333
+      },
+      {
+        "word": "1337",
+        "start": 1.333,
+        "end": 2.5
+      },
+      {
+        "word": "a",
+        "start": 2.725,
+        "end": 2.8
+      },
+      {
+        "word": "morte",
+        "start": 2.813,
+        "end": 3.2
+      },
+      {
+        "word": "do",
+        "start": 3.212,
+        "end": 3.313
+      },
+      {
+        "word": "rei",
+        "start": 3.325,
+        "end": 3.562
+      },
+      {
+        "word": "francês",
+        "start": 3.575,
+        "end": 4.012
+      },
+      {
+        "word": "sem",
+        "start": 4.025,
+        "end": 4.2
+      },
+      {
+        "word": "herdeiro",
+        "start": 4.212,
+        "end": 4.588
+      },
+      {
+        "word": "direto",
+        "start": 4.6,
+        "end": 5.0
+      },
+      {
+        "word": "acendeu",
+        "start": 5.012,
+        "end": 5.475
+      },
+      {
+        "word": "uma",
+        "start": 5.488,
+        "end": 5.613
+      },
+      {
+        "word": "disputa",
+        "start": 5.625,
+        "end": 6.162
+      },
+      {
+        "word": "pelo",
+        "start": 6.175,
+        "end": 6.4
+      },
+      {
+        "word": "trono",
+        "start": 6.413,
+        "end": 6.8
+      },
+      {
+        "word": "O",
+        "start": 7.663,
+        "end": 7.775
+      },
+      {
+        "word": "rei",
+        "start": 7.788,
+        "end": 8.012
+      },
+      {
+        "word": "Eduardo",
+        "start": 8.025,
+        "end": 8.538
+      },
+      {
+        "word": "Terceiro",
+        "start": 8.55,
+        "end": 9.038
+      },
+      {
+        "word": "da",
+        "start": 9.238,
+        "end": 9.325
+      },
+      {
+        "word": "Inglaterra",
+        "start": 9.338,
+        "end": 9.962
+      },
+      {
+        "word": "reivindicou",
+        "start": 10.263,
+        "end": 10.888
+      },
+      {
+        "word": "a",
+        "start": 10.9,
+        "end": 10.962
+      },
+      {
+        "word": "coroa",
+        "start": 10.975,
+        "end": 11.338
+      },
+      {
+        "word": "da",
+        "start": 11.35,
+        "end": 11.462
+      },
+      {
+        "word": "França",
+        "start": 11.475,
+        "end": 11.875
+      },
+      {
+        "word": "enquanto",
+        "start": 11.888,
+        "end": 12.212
+      },
+      {
+        "word": "Londres",
+        "start": 12.225,
+        "end": 12.612
+      },
+      {
+        "word": "e",
+        "start": 12.625,
+        "end": 12.738
+      },
+      {
+        "word": "Paris",
+        "start": 12.75,
+        "end": 13.025
+      },
+      {
+        "word": "brigavam",
+        "start": 13.037,
+        "end": 13.512
+      },
+      {
+        "word": "pela",
+        "start": 13.525,
+        "end": 13.675
+      },
+      {
+        "word": "Aquitânia",
+        "start": 13.687,
+        "end": 14.262
+      },
+      {
+        "word": "e",
+        "start": 14.275,
+        "end": 14.325
+      },
+      {
+        "word": "pelo",
+        "start": 14.338,
+        "end": 14.575
+      },
+      {
+        "word": "rico",
+        "start": 14.588,
+        "end": 14.888
+      },
+      {
+        "word": "comércio",
+        "start": 14.9,
+        "end": 15.412
+      },
+      {
+        "word": "de",
+        "start": 15.425,
+        "end": 15.55
+      },
+      {
+        "word": "Flandres",
+        "start": 15.562,
+        "end": 16.125
+      },
+      {
+        "word": "Por",
+        "start": 16.921,
+        "end": 17.096
+      },
+      {
+        "word": "décadas",
+        "start": 17.108,
+        "end": 17.721
+      },
+      {
+        "word": "arqueiros",
+        "start": 17.859,
+        "end": 18.259
+      },
+      {
+        "word": "ingleses",
+        "start": 18.271,
+        "end": 18.796
+      },
+      {
+        "word": "arrasaram",
+        "start": 18.809,
+        "end": 19.396
+      },
+      {
+        "word": "a",
+        "start": 19.408,
+        "end": 19.446
+      },
+      {
+        "word": "cavalaria",
+        "start": 19.459,
+        "end": 20.009
+      },
+      {
+        "word": "francesa",
+        "start": 20.021,
+        "end": 20.559
+      },
+      {
+        "word": "e",
+        "start": 20.571,
+        "end": 20.621
+      },
+      {
+        "word": "quase",
+        "start": 20.633,
+        "end": 20.959
+      },
+      {
+        "word": "entregaram",
+        "start": 20.971,
+        "end": 21.496
+      },
+      {
+        "word": "o",
+        "start": 21.509,
+        "end": 21.534
+      },
+      {
+        "word": "reino",
+        "start": 21.546,
+        "end": 21.833
+      },
+      {
+        "word": "à",
+        "start": 21.846,
+        "end": 21.883
+      },
+      {
+        "word": "Inglaterra",
+        "start": 21.896,
+        "end": 22.584
+      },
+      {
+        "word": "Até",
+        "start": 23.446,
+        "end": 23.796
+      },
+      {
+        "word": "que",
+        "start": 23.808,
+        "end": 24.084
+      },
+      {
+        "word": "em",
+        "start": 24.321,
+        "end": 24.9
+      },
+      {
+        "word": "1429",
+        "start": 24.9,
+        "end": 26.059
+      },
+      {
+        "word": "uma",
+        "start": 26.409,
+        "end": 26.621
+      },
+      {
+        "word": "jovem",
+        "start": 26.633,
+        "end": 27.034
+      },
+      {
+        "word": "camponesa",
+        "start": 27.046,
+        "end": 27.608
+      },
+      {
+        "word": "chamada",
+        "start": 27.621,
+        "end": 28.021
+      },
+      {
+        "word": "Joana",
+        "start": 28.034,
+        "end": 28.446
+      },
+      {
+        "word": "d'Arc",
+        "start": 28.458,
+        "end": 28.808
+      },
+      {
+        "word": "surgiu",
+        "start": 28.821,
+        "end": 29.233
+      },
+      {
+        "word": "liderando",
+        "start": 29.246,
+        "end": 29.684
+      },
+      {
+        "word": "os",
+        "start": 29.696,
+        "end": 29.721
+      },
+      {
+        "word": "exércitos",
+        "start": 29.733,
+        "end": 30.333
+      },
+      {
+        "word": "da",
+        "start": 30.346,
+        "end": 30.471
+      },
+      {
+        "word": "França",
+        "start": 30.483,
+        "end": 30.909
+      },
+      {
+        "word": "e",
+        "start": 30.921,
+        "end": 30.946
+      },
+      {
+        "word": "mudou",
+        "start": 30.958,
+        "end": 31.321
+      },
+      {
+        "word": "o",
+        "start": 31.333,
+        "end": 31.358
+      },
+      {
+        "word": "rumo",
+        "start": 31.371,
+        "end": 31.633
+      },
+      {
+        "word": "da",
+        "start": 31.646,
+        "end": 31.759
+      },
+      {
+        "word": "guerra",
+        "start": 31.771,
+        "end": 32.171
+      },
+      {
+        "word": "Na",
+        "start": 32.967,
+        "end": 33.154
+      },
+      {
+        "word": "primeira",
+        "start": 33.167,
+        "end": 33.517
+      },
+      {
+        "word": "fase",
+        "start": 33.529,
+        "end": 33.855
+      },
+      {
+        "word": "do",
+        "start": 33.867,
+        "end": 33.954
+      },
+      {
+        "word": "conflito",
+        "start": 33.967,
+        "end": 34.53
+      },
+      {
+        "word": "tropas",
+        "start": 34.742,
+        "end": 35.042
+      },
+      {
+        "word": "inglesas",
+        "start": 35.055,
+        "end": 35.592
+      },
+      {
+        "word": "desembarcaram",
+        "start": 35.604,
+        "end": 36.317
+      },
+      {
+        "word": "na",
+        "start": 36.329,
+        "end": 36.405
+      },
+      {
+        "word": "Normandia",
+        "start": 36.417,
+        "end": 37.029
+      },
+      {
+        "word": "e",
+        "start": 37.042,
+        "end": 37.079
+      },
+      {
+        "word": "na",
+        "start": 37.092,
+        "end": 37.167
+      },
+      {
+        "word": "Aquitânia",
+        "start": 37.179,
+        "end": 37.717
+      },
+      {
+        "word": "tomando",
+        "start": 37.992,
+        "end": 38.367
+      },
+      {
+        "word": "o",
+        "start": 38.38,
+        "end": 38.417
+      },
+      {
+        "word": "porto",
+        "start": 38.429,
+        "end": 38.767
+      },
+      {
+        "word": "de",
+        "start": 38.779,
+        "end": 38.879
+      },
+      {
+        "word": "Calais",
+        "start": 38.892,
+        "end": 39.179
+      },
+      {
+        "word": "e",
+        "start": 39.192,
+        "end": 39.255
+      },
+      {
+        "word": "vencendo",
+        "start": 39.267,
+        "end": 39.717
+      },
+      {
+        "word": "grandes",
+        "start": 39.729,
+        "end": 40.104
+      },
+      {
+        "word": "batalhas",
+        "start": 40.117,
+        "end": 40.567
+      },
+      {
+        "word": "em",
+        "start": 40.58,
+        "end": 40.767
+      },
+      {
+        "word": "Crécy",
+        "start": 40.779,
+        "end": 41.192
+      },
+      {
+        "word": "em",
+        "start": 41.467,
+        "end": 42.029
+      },
+      {
+        "word": "1346",
+        "start": 42.029,
+        "end": 43.154
+      },
+      {
+        "word": "e",
+        "start": 43.442,
+        "end": 43.479
+      },
+      {
+        "word": "em",
+        "start": 43.492,
+        "end": 43.592
+      },
+      {
+        "word": "Poitiers",
+        "start": 43.605,
+        "end": 44.217
+      },
+      {
+        "word": "dez",
+        "start": 44.417,
+        "end": 44.667
+      },
+      {
+        "word": "anos",
+        "start": 44.679,
+        "end": 45.029
+      },
+      {
+        "word": "depois",
+        "start": 45.042,
+        "end": 45.617
+      },
+      {
+        "word": "Em",
+        "start": 46.366,
+        "end": 46.899
+      },
+      {
+        "word": "1415",
+        "start": 46.899,
+        "end": 47.966
+      },
+      {
+        "word": "o",
+        "start": 48.179,
+        "end": 48.254
+      },
+      {
+        "word": "rei",
+        "start": 48.266,
+        "end": 48.454
+      },
+      {
+        "word": "inglês",
+        "start": 48.466,
+        "end": 48.779
+      },
+      {
+        "word": "Henrique",
+        "start": 48.791,
+        "end": 49.278
+      },
+      {
+        "word": "Quinto",
+        "start": 49.291,
+        "end": 49.628
+      },
+      {
+        "word": "retomou",
+        "start": 49.641,
+        "end": 50.066
+      },
+      {
+        "word": "a",
+        "start": 50.078,
+        "end": 50.103
+      },
+      {
+        "word": "invasão",
+        "start": 50.116,
+        "end": 50.628
+      },
+      {
+        "word": "e",
+        "start": 50.641,
+        "end": 50.678
+      },
+      {
+        "word": "esmagou",
+        "start": 50.691,
+        "end": 51.091
+      },
+      {
+        "word": "a",
+        "start": 51.104,
+        "end": 51.129
+      },
+      {
+        "word": "nobreza",
+        "start": 51.141,
+        "end": 51.628
+      },
+      {
+        "word": "francesa",
+        "start": 51.641,
+        "end": 52.166
+      },
+      {
+        "word": "em",
+        "start": 52.178,
+        "end": 52.278
+      },
+      {
+        "word": "Azincourt",
+        "start": 52.291,
+        "end": 52.966
+      },
+      {
+        "word": "impondo",
+        "start": 53.216,
+        "end": 53.691
+      },
+      {
+        "word": "um",
+        "start": 53.704,
+        "end": 53.779
+      },
+      {
+        "word": "tratado",
+        "start": 53.791,
+        "end": 54.254
+      },
+      {
+        "word": "que",
+        "start": 54.266,
+        "end": 54.328
+      },
+      {
+        "word": "ameaçava",
+        "start": 54.341,
+        "end": 54.866
+      },
+      {
+        "word": "unir",
+        "start": 54.879,
+        "end": 55.141
+      },
+      {
+        "word": "para",
+        "start": 55.153,
+        "end": 55.378
+      },
+      {
+        "word": "sempre",
+        "start": 55.391,
+        "end": 55.778
+      },
+      {
+        "word": "as",
+        "start": 55.791,
+        "end": 55.904
+      },
+      {
+        "word": "duas",
+        "start": 55.916,
+        "end": 56.241
+      },
+      {
+        "word": "coroas",
+        "start": 56.254,
+        "end": 56.679
+      },
+      {
+        "word": "sob",
+        "start": 56.691,
+        "end": 56.879
+      },
+      {
+        "word": "o",
+        "start": 56.891,
+        "end": 56.928
+      },
+      {
+        "word": "domínio",
+        "start": 56.941,
+        "end": 57.316
+      },
+      {
+        "word": "de",
+        "start": 57.328,
+        "end": 57.416
+      },
+      {
+        "word": "Londres",
+        "start": 57.428,
+        "end": 57.966
+      },
+      {
+        "word": "A",
+        "start": 58.713,
+        "end": 58.826
+      },
+      {
+        "word": "virada",
+        "start": 58.838,
+        "end": 59.226
+      },
+      {
+        "word": "começou",
+        "start": 59.238,
+        "end": 59.726
+      },
+      {
+        "word": "em",
+        "start": 59.738,
+        "end": 60.313
+      },
+      {
+        "word": "1429",
+        "start": 60.313,
+        "end": 61.463
+      },
+      {
+        "word": "quando",
+        "start": 61.763,
+        "end": 62.0
+      },
+      {
+        "word": "Joana",
+        "start": 62.013,
+        "end": 62.425
+      },
+      {
+        "word": "d'Arc",
+        "start": 62.438,
+        "end": 62.776
+      },
+      {
+        "word": "rompeu",
+        "start": 62.788,
+        "end": 63.175
+      },
+      {
+        "word": "o",
+        "start": 63.188,
+        "end": 63.238
+      },
+      {
+        "word": "cerco",
+        "start": 63.251,
+        "end": 63.6
+      },
+      {
+        "word": "de",
+        "start": 63.613,
+        "end": 63.701
+      },
+      {
+        "word": "Orléans",
+        "start": 63.713,
+        "end": 64.088
+      },
+      {
+        "word": "e",
+        "start": 64.1,
+        "end": 64.213
+      },
+      {
+        "word": "abriu",
+        "start": 64.225,
+        "end": 64.551
+      },
+      {
+        "word": "caminho",
+        "start": 64.563,
+        "end": 64.988
+      },
+      {
+        "word": "para",
+        "start": 65.001,
+        "end": 65.138
+      },
+      {
+        "word": "a",
+        "start": 65.15,
+        "end": 65.175
+      },
+      {
+        "word": "coroação",
+        "start": 65.188,
+        "end": 65.701
+      },
+      {
+        "word": "de",
+        "start": 65.713,
+        "end": 65.85
+      },
+      {
+        "word": "Carlos",
+        "start": 65.863,
+        "end": 66.288
+      },
+      {
+        "word": "Sétimo",
+        "start": 66.301,
+        "end": 66.688
+      },
+      {
+        "word": "em",
+        "start": 66.701,
+        "end": 66.775
+      },
+      {
+        "word": "Reims",
+        "start": 66.788,
+        "end": 67.213
+      },
+      {
+        "word": "Mesmo",
+        "start": 68.076,
+        "end": 68.425
+      },
+      {
+        "word": "após",
+        "start": 68.438,
+        "end": 68.763
+      },
+      {
+        "word": "ser",
+        "start": 68.775,
+        "end": 68.913
+      },
+      {
+        "word": "capturada",
+        "start": 68.925,
+        "end": 69.551
+      },
+      {
+        "word": "e",
+        "start": 69.563,
+        "end": 69.588
+      },
+      {
+        "word": "executada",
+        "start": 69.601,
+        "end": 70.213
+      },
+      {
+        "word": "em",
+        "start": 70.226,
+        "end": 70.734
+      },
+      {
+        "word": "1431",
+        "start": 70.734,
+        "end": 71.751
+      },
+      {
+        "word": "a",
+        "start": 72.063,
+        "end": 72.138
+      },
+      {
+        "word": "ofensiva",
+        "start": 72.15,
+        "end": 72.763
+      },
+      {
+        "word": "francesa",
+        "start": 72.775,
+        "end": 73.338
+      },
+      {
+        "word": "não",
+        "start": 73.351,
+        "end": 73.563
+      },
+      {
+        "word": "parou",
+        "start": 73.576,
+        "end": 73.951
+      },
+      {
+        "word": "Apesar",
+        "start": 74.755,
+        "end": 75.252
+      },
+      {
+        "word": "do",
+        "start": 75.265,
+        "end": 75.354
+      },
+      {
+        "word": "nome",
+        "start": 75.367,
+        "end": 75.737
+      },
+      {
+        "word": "a",
+        "start": 75.967,
+        "end": 76.069
+      },
+      {
+        "word": "guerra",
+        "start": 76.082,
+        "end": 76.362
+      },
+      {
+        "word": "durou",
+        "start": 76.375,
+        "end": 76.643
+      },
+      {
+        "word": "cento",
+        "start": 76.656,
+        "end": 77.051
+      },
+      {
+        "word": "e",
+        "start": 77.064,
+        "end": 77.102
+      },
+      {
+        "word": "dezesseis",
+        "start": 77.115,
+        "end": 77.561
+      },
+      {
+        "word": "anos",
+        "start": 77.574,
+        "end": 78.008
+      },
+      {
+        "word": "entre",
+        "start": 78.326,
+        "end": 78.556
+      },
+      {
+        "word": "batalhas",
+        "start": 78.569,
+        "end": 79.041
+      },
+      {
+        "word": "e",
+        "start": 79.053,
+        "end": 79.194
+      },
+      {
+        "word": "tréguas",
+        "start": 79.207,
+        "end": 79.768
+      },
+      {
+        "word": "Ao",
+        "start": 80.649,
+        "end": 80.853
+      },
+      {
+        "word": "lado",
+        "start": 80.866,
+        "end": 81.197
+      },
+      {
+        "word": "da",
+        "start": 81.21,
+        "end": 81.325
+      },
+      {
+        "word": "Peste",
+        "start": 81.338,
+        "end": 81.682
+      },
+      {
+        "word": "Negra",
+        "start": 81.695,
+        "end": 82.026
+      },
+      {
+        "word": "deixou",
+        "start": 82.32,
+        "end": 82.715
+      },
+      {
+        "word": "milhões",
+        "start": 82.728,
+        "end": 83.162
+      },
+      {
+        "word": "de",
+        "start": 83.174,
+        "end": 83.251
+      },
+      {
+        "word": "mortos",
+        "start": 83.264,
+        "end": 83.672
+      },
+      {
+        "word": "e",
+        "start": 83.685,
+        "end": 83.787
+      },
+      {
+        "word": "consagrou",
+        "start": 83.799,
+        "end": 84.284
+      },
+      {
+        "word": "os",
+        "start": 84.297,
+        "end": 84.412
+      },
+      {
+        "word": "canhões",
+        "start": 84.424,
+        "end": 84.858
+      },
+      {
+        "word": "de",
+        "start": 84.871,
+        "end": 84.922
+      },
+      {
+        "word": "artilharia",
+        "start": 84.935,
+        "end": 85.496
+      },
+      {
+        "word": "como",
+        "start": 85.509,
+        "end": 85.764
+      },
+      {
+        "word": "armas",
+        "start": 85.776,
+        "end": 86.07
+      },
+      {
+        "word": "decisivas",
+        "start": 86.083,
+        "end": 86.759
+      },
+      {
+        "word": "nos",
+        "start": 86.771,
+        "end": 86.924
+      },
+      {
+        "word": "cercos",
+        "start": 86.937,
+        "end": 87.269
+      },
+      {
+        "word": "europeus",
+        "start": 87.282,
+        "end": 87.996
+      },
+      {
+        "word": "Em",
+        "start": 88.81,
+        "end": 89.486
+      },
+      {
+        "word": "1453",
+        "start": 89.486,
+        "end": 90.838
+      },
+      {
+        "word": "a",
+        "start": 91.08,
+        "end": 91.182
+      },
+      {
+        "word": "vitória",
+        "start": 91.195,
+        "end": 91.603
+      },
+      {
+        "word": "francesa",
+        "start": 91.616,
+        "end": 92.152
+      },
+      {
+        "word": "na",
+        "start": 92.165,
+        "end": 92.254
+      },
+      {
+        "word": "Batalha",
+        "start": 92.267,
+        "end": 92.688
+      },
+      {
+        "word": "de",
+        "start": 92.7,
+        "end": 92.79
+      },
+      {
+        "word": "Castillon",
+        "start": 92.802,
+        "end": 93.287
+      },
+      {
+        "word": "expulsou",
+        "start": 93.3,
+        "end": 93.772
+      },
+      {
+        "word": "os",
+        "start": 93.784,
+        "end": 93.836
+      },
+      {
+        "word": "ingleses",
+        "start": 93.848,
+        "end": 94.397
+      },
+      {
+        "word": "de",
+        "start": 94.409,
+        "end": 94.524
+      },
+      {
+        "word": "quase",
+        "start": 94.537,
+        "end": 94.945
+      },
+      {
+        "word": "todo",
+        "start": 94.958,
+        "end": 95.264
+      },
+      {
+        "word": "o",
+        "start": 95.277,
+        "end": 95.302
+      },
+      {
+        "word": "continente",
+        "start": 95.315,
+        "end": 95.94
+      },
+      {
+        "word": "deixando",
+        "start": 96.195,
+        "end": 96.629
+      },
+      {
+        "word": "apenas",
+        "start": 96.642,
+        "end": 97.05
+      },
+      {
+        "word": "Calais",
+        "start": 97.063,
+        "end": 97.42
+      },
+      {
+        "word": "Assim",
+        "start": 98.301,
+        "end": 98.773
+      },
+      {
+        "word": "terminou",
+        "start": 98.786,
+        "end": 99.194
+      },
+      {
+        "word": "a",
+        "start": 99.206,
+        "end": 99.283
+      },
+      {
+        "word": "Guerra",
+        "start": 99.296,
+        "end": 99.576
+      },
+      {
+        "word": "dos",
+        "start": 99.589,
+        "end": 99.831
+      },
+      {
+        "word": "Cem",
+        "start": 99.844,
+        "end": 100.087
+      },
+      {
+        "word": "Anos",
+        "start": 100.099,
+        "end": 100.456
+      },
+      {
+        "word": "consolidando",
+        "start": 100.775,
+        "end": 101.502
+      },
+      {
+        "word": "o",
+        "start": 101.515,
+        "end": 101.541
+      },
+      {
+        "word": "Estado",
+        "start": 101.553,
+        "end": 101.923
+      },
+      {
+        "word": "francês",
+        "start": 101.936,
+        "end": 102.37
+      },
+      {
+        "word": "e",
+        "start": 102.382,
+        "end": 102.51
+      },
+      {
+        "word": "forjando",
+        "start": 102.523,
+        "end": 102.969
+      },
+      {
+        "word": "a",
+        "start": 102.982,
+        "end": 103.033
+      },
+      {
+        "word": "identidade",
+        "start": 103.046,
+        "end": 103.607
+      },
+      {
+        "word": "nacional",
+        "start": 103.62,
+        "end": 104.053
+      },
+      {
+        "word": "de",
+        "start": 104.066,
+        "end": 104.181
+      },
+      {
+        "word": "França",
+        "start": 104.194,
+        "end": 104.666
+      },
+      {
+        "word": "e",
+        "start": 104.678,
+        "end": 104.704
+      },
+      {
+        "word": "Inglaterra",
+        "start": 104.717,
+        "end": 105.393
+      }
+    ],
+    "segmentBounds": [
+      {
+        "id": "cap1_estopim",
+        "start": 0.65,
+        "speechStart": 0.75,
+        "speechEnd": 16.125,
+        "end": 16.271
+      },
+      {
+        "id": "cap2_joana",
+        "start": 16.821,
+        "speechStart": 16.921,
+        "speechEnd": 32.171,
+        "end": 32.317
+      },
+      {
+        "id": "cap3_crecy_poitiers",
+        "start": 32.867,
+        "speechStart": 32.967,
+        "speechEnd": 45.617,
+        "end": 45.766
+      },
+      {
+        "id": "cap4_azincourt",
+        "start": 46.266,
+        "speechStart": 46.366,
+        "speechEnd": 57.966,
+        "end": 58.113
+      },
+      {
+        "id": "cap5_orleans",
+        "start": 58.613,
+        "speechStart": 58.713,
+        "speechEnd": 73.951,
+        "end": 74.104
+      },
+      {
+        "id": "cap6_impacto",
+        "start": 74.654,
+        "speechStart": 74.755,
+        "speechEnd": 87.996,
+        "end": 88.159
+      },
+      {
+        "id": "cap7_conclusao",
+        "start": 88.709,
+        "speechStart": 88.81,
+        "speechEnd": 105.393,
+        "end": 105.559
+      }
+    ]
+  },
+  "assets": {
+    "portraitCutout": "assets/joana_darc_cutout.png",
+    "portraitScale": 0.78,
+    "documentStamp": "ORLÉANS · 1429",
+    "documentTitle": "A VIRADA DA DONZELA",
+    "documentExcerpt": "“Ao romper o cerco de Orléans e conduzir Carlos VII a Reims, Joana d'Arc reacendeu a resistência francesa contra o domínio inglês.”",
+    "documentMeta": "ARQUIVO MEDIEVAL · REINO DA FRANÇA · SÉC. XV"
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 16.45,
+      "atlasHeader": "ATLAS HISTÓRICO · EUROPA OCIDENTAL",
+      "regionLabel": "REINO DA FRANÇA",
+      "coordinates": "48.8°N · 2.3°E · CANAL DA MANCHA",
+      "bigYear": "1337",
+      "yearAppearAt": 1.33,
+      "caption": "1337 · DISPUTA DINÁSTICA PELO TRONO FRANCÊS",
+      "callouts": [
+        {
+          "start": 6.8,
+          "end": 16.1,
+          "style": "note",
+          "kicker": "1337 · ESTOPIM",
+          "headline": "DUAS COROAS",
+          "sub": "EDUARDO III REIVINDICA A FRANÇA E DISPUTA A AQUITÂNIA",
+          "x": 540,
+          "y": 385,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "start": 16.45,
+      "end": 32.55,
+      "initialTag": "CRISE DO REINO · 1346–1429",
+      "initialName": "DOMÍNIO INGLÊS",
+      "finalName": "VIRADA DE JOANA D'ARC",
+      "transformAt": 27.8,
+      "highlightAt": 28.45,
+      "roleTag": "RETOMADA FRANCESA · ORLÉANS & REIMS"
+    },
+    "act3": {
+      "start": 32.55,
+      "end": 108.91,
+      "mapHeader": "CONFLITO ANGLO-FRANCÊS · 1337–1453",
+      "mapTitle": "GUERRA DOS CEM ANOS",
+      "legendAttacker": "INGLATERRA (INVASOR)",
+      "legendTerritory": "FRANÇA & FLANDRES EM DISPUTA",
+      "legendRoutes": "AVANÇO INGLÊS",
+      "legendDashed": "LINHA TRACEJADA: CONTRAOFENSIVA FRANCESA (1429–1453)",
+      "endCardAt": 98.3,
+      "holdSeconds": 2.8,
+      "finalTitle": "Guerra dos Cem Anos",
+      "finalSubtitle": "1337–1453 · O NASCIMENTO DAS NAÇÕES MODERNAS",
+      "endDocStamp": "CASTILLON · 1453",
+      "endDocTitle": "FIM DA PRESENÇA INGLESA",
+      "endDocExcerpt": "Após 116 anos de conflito, a França unificou seu território e a artilharia mudou a guerra europeia.",
+      "endDocMeta": "ARQUIVO HISTÓRICO · BAIXA IDADE MÉDIA",
+      "yearStart": 1337,
+      "yearEnd": 1453,
+      "callouts": [
+        {
+          "start": 32.97,
+          "end": 45.62,
+          "style": "note",
+          "kicker": "1346–1356 · ARCO LONGO",
+          "headline": "CRÉCY E POITIERS",
+          "sub": "INGLESES TOMAM CALAIS E DEVASTAM A CAVALARIA",
+          "x": 455,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "start": 46.37,
+          "end": 57.97,
+          "style": "note",
+          "kicker": "1415 · HENRIQUE V",
+          "headline": "BATALHA DE AZINCOURT",
+          "sub": "TRATADO DE TROYES AMEAÇA UNIR AS COROAS",
+          "x": 455,
+          "y": 385,
+          "rot": 0.012
+        },
+        {
+          "start": 58.71,
+          "end": 73.95,
+          "style": "note",
+          "kicker": "1429–1431 · ORLÉANS",
+          "headline": "REAÇÃO FRANCESA",
+          "sub": "COROAÇÃO DE CARLOS VII E RECUPERAÇÃO DO NORTE",
+          "x": 455,
+          "y": 385,
+          "rot": -0.01
+        },
+        {
+          "start": 74.75,
+          "end": 88.0,
+          "style": "stat",
+          "kicker": "1337–1453 · CANHÕES & PESTE NEGRA",
+          "headline": "116 ANOS DE GUERRA",
+          "sub": "MILHÕES DE MORTOS E O FIM DA ERA DOS CASTELOS FEUDAIS",
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        }
+      ]
+    }
+  },
+  "map": {
+    "dataFile": "maps_world.js",
+    "focusCountry": "France",
+    "projection": {
+      "minLon": -8,
+      "maxLon": 12,
+      "minLat": 41.5,
+      "maxLat": 57.5
+    },
+    "camera": {
+      "startLon": 2.35,
+      "startLat": 48.0,
+      "startZoom": 2.1,
+      "focusZoom": 1.45,
+      "act3StartLon": 1.2,
+      "act3StartLat": 49.0,
+      "act3StartZoom": 1.45,
+      "endLon": 1.5,
+      "endLat": 48.6,
+      "endZoom": 1.2
+    },
+    "cameraWaypoints": [
+      {
+        "t": 32.55,
+        "lon": 1.2,
+        "lat": 49.2,
+        "zoom": 1.45
+      },
+      {
+        "t": 46.3,
+        "lon": 1.8,
+        "lat": 50.0,
+        "zoom": 1.55
+      },
+      {
+        "t": 58.7,
+        "lon": 2.2,
+        "lat": 48.4,
+        "zoom": 1.5
+      },
+      {
+        "t": 74.7,
+        "lon": 1.5,
+        "lat": 48.6,
+        "zoom": 1.22
+      },
+      {
+        "t": 98.3,
+        "lon": 1.5,
+        "lat": 48.6,
+        "zoom": 1.18
+      }
+    ],
+    "focusPoint": {
+      "lon": 2.35,
+      "lat": 48.85
+    },
+    "mountainBelts": [
+      {
+        "lon": 0.5,
+        "lat": 42.7,
+        "rx": 95,
+        "ry": 22,
+        "rot": -0.08,
+        "label": "PIRINEUS"
+      },
+      {
+        "lon": 6.8,
+        "lat": 45.8,
+        "rx": 85,
+        "ry": 26,
+        "rot": 0.2,
+        "label": "ALPES"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "CANAL DA MANCHA",
+        "lon": -1.5,
+        "lat": 50.1,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "INGLATERRA",
+        "lon": -1.6,
+        "lat": 52.6,
+        "size": 18,
+        "italic": false
+      },
+      {
+        "text": "FRANÇA",
+        "lon": 2.6,
+        "lat": 46.7,
+        "size": 20,
+        "italic": false
+      },
+      {
+        "text": "FLANDRES",
+        "lon": 3.8,
+        "lat": 51.0,
+        "size": 14,
+        "italic": false
+      },
+      {
+        "text": "AQUITÂNIA",
+        "lon": -0.3,
+        "lat": 44.8,
+        "size": 15,
+        "italic": false
+      }
+    ],
+    "homelandPolygon": [
+      [
+        -1.5,
+        50.0
+      ],
+      [
+        4.5,
+        50.8
+      ],
+      [
+        5.5,
+        44.0
+      ],
+      [
+        -1.8,
+        43.8
+      ]
+    ],
+    "territories": [
+      {
+        "id": "inglaterra_atacante",
+        "label": "Reino da Inglaterra (Base Invasora)",
+        "year": "1337",
+        "role": "attacker",
+        "revealDir": "fade",
+        "start": 32.55,
+        "end": 33.7,
+        "countries": [
+          "United Kingdom"
+        ]
+      },
+      {
+        "id": "norte_franca_aquitania",
+        "label": "Norte da França, Flandres & Aquitânia",
+        "year": "1346–1420",
+        "role": "attacked",
+        "revealDir": "south",
+        "start": 33.8,
+        "end": 45.5,
+        "countries": [
+          "France",
+          "Belgium"
+        ]
+      },
+      {
+        "id": "retomada_francesa",
+        "label": "Reino da França Consolidado",
+        "year": "1429–1453",
+        "role": "allied",
+        "revealDir": "north",
+        "start": 59.0,
+        "end": 72.5,
+        "countries": [
+          "France"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "rota_crecy_calais",
+        "label": "Invasão à Normandia, Crécy & Calais",
+        "style": "solid",
+        "start": 33.4,
+        "end": 42.5,
+        "points": [
+          [
+            -0.8,
+            50.8
+          ],
+          [
+            -1.3,
+            49.4
+          ],
+          [
+            1.86,
+            50.2
+          ],
+          [
+            1.86,
+            50.95
+          ]
+        ]
+      },
+      {
+        "id": "rota_aquitania_poitiers",
+        "label": "Campanha da Aquitânia a Poitiers",
+        "style": "solid",
+        "start": 38.5,
+        "end": 45.0,
+        "points": [
+          [
+            -0.58,
+            44.84
+          ],
+          [
+            0.15,
+            45.65
+          ],
+          [
+            0.34,
+            46.58
+          ]
+        ]
+      },
+      {
+        "id": "rota_azincourt_paris",
+        "label": "Ofensiva de Henrique V (Azincourt, 1415)",
+        "style": "solid",
+        "start": 46.5,
+        "end": 56.5,
+        "points": [
+          [
+            -0.1,
+            51.5
+          ],
+          [
+            0.1,
+            49.5
+          ],
+          [
+            2.14,
+            50.46
+          ],
+          [
+            2.35,
+            48.85
+          ]
+        ]
+      },
+      {
+        "id": "rota_joana_contraofensiva",
+        "label": "Contraofensiva Francesa (Orléans → Castillon)",
+        "style": "dashed",
+        "start": 59.0,
+        "end": 72.5,
+        "points": [
+          [
+            1.91,
+            47.9
+          ],
+          [
+            4.03,
+            49.26
+          ],
+          [
+            2.35,
+            48.85
+          ],
+          [
+            -0.24,
+            44.85
+          ]
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "PARIS",
+        "lon": 2.35,
+        "lat": 48.85,
+        "appearAt": 1.8,
+        "major": true
+      },
+      {
+        "name": "LONDRES",
+        "lon": -0.1,
+        "lat": 51.5,
+        "appearAt": 6.0,
+        "major": true
+      },
+      {
+        "name": "CALAIS",
+        "lon": 1.86,
+        "lat": 50.95,
+        "appearAt": 35.0,
+        "major": false
+      },
+      {
+        "name": "AZINCOURT",
+        "lon": 2.14,
+        "lat": 50.46,
+        "appearAt": 46.0,
+        "major": false
+      },
+      {
+        "name": "ORLÉANS",
+        "lon": 1.91,
+        "lat": 47.9,
+        "appearAt": 57.5,
+        "major": true
+      },
+      {
+        "name": "CASTILLON",
+        "lon": -0.24,
+        "lat": 44.85,
+        "appearAt": 82.0,
+        "major": false
+      }
+    ]
+  },
+  "sfxCues": [
+    {
+      "time": 0.55,
+      "type": "paper_slide",
+      "gain": 0.45
+    },
+    {
+      "time": 1.33,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 6.8,
+      "type": "pen_scratch",
+      "gain": 0.45
+    },
+    {
+      "time": 16.45,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 28.45,
+      "type": "highlighter_swipe",
+      "gain": 0.62
+    },
+    {
+      "time": 32.55,
+      "type": "camera_whoosh",
+      "gain": 0.52
+    },
+    {
+      "time": 33.4,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 46.5,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 58.71,
+      "type": "highlighter_swipe",
+      "gain": 0.5
+    },
+    {
+      "time": 74.75,
+      "type": "stamp_tick",
+      "gain": 0.58
+    },
+    {
+      "time": 98.3,
+      "type": "paper_slide",
+      "gain": 0.55
+    }
+  ]
+}

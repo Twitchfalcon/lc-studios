@@ -1,0 +1,169 @@
+{
+  "studio": {
+    "name": "Papel Curioso Studio",
+    "channel_id": "curiosidades-papel",
+    "format": "papel",
+    "engine": "canvas2d",
+    "aspect": "9:16",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "language": "pt-BR",
+    "tagline": "Curiosidades do corpo, natureza e dia a dia contadas em teatro de papel recortado."
+  },
+  "bible": {
+    "audience": "Público curioso no Brasil (Reels, Shorts, TikTok) que adora descobrir como o corpo, a natureza e objetos do dia a dia funcionam por dentro.",
+    "tone": "Conversa inteligente com um amigo: didático, leve, visualmente inventivo, sem jargão pesado e sem clichês de IA.",
+    "rules": [
+      "Tactilidade pura de papel: bordas rasgadas brancas, sombras macias de recorte, textura de fibra. Zero gradientes digitais, zero brilho neon, zero 3D.",
+      "Frame 0.0 s já começa no meio da ação com placa grande (3-5 palavras) entendida sem som.",
+      "1 foco claro por vez sobre um palco vivo que acumula elementos e mantém vida ociosa contínua.",
+      "Legendas em tiras de papel rasgado no topo (Figtree 800, navy #1f1d38) com 1 palavra-chave destacada por frase.",
+      "Conteúdo principal sempre acima de y=1420 e dentro de x=60..1020 (fora da UI do Instagram/TikTok).",
+      "Métricas obrigatórias (papel mode=bar): motion >= 5.0, big/s >= 0.5, flat <= 15%, lines/s >= 35, helpers/s >= 1.2.",
+      "Sempre terminar no payoff sem despedida, sem moral e sem pedir comentário (salvo pedido explícito).",
+      "Saúde e finanças: sempre explicar mecanismos, nunca prescrever ou dar conselho."
+    ],
+    "palette": [
+      { "name": "Papel Creme", "hex": "#f4ead8", "role": "Fundo principal e superfícies quentes" },
+      { "name": "Tinta Navy", "hex": "#1f1d38", "role": "Tipografia, contornos e contrastes" },
+      { "name": "Coral Destaque", "hex": "#ff5268", "role": "Foco principal, via óssea e carimbos" },
+      { "name": "Ouro Placa", "hex": "#ffd54a", "role": "Placas-título, energia e pontos-chave" },
+      { "name": "Azul Ar", "hex": "#2fa8d8", "role": "Ondas aéreas, céu e fluxos leves" },
+      { "name": "Menta Positivo", "hex": "#38c19e", "role": "Confirmações, WhatsApp e selos OK" },
+      { "name": "Noite Estúdio", "hex": "#252c4a", "role": "Fundos de mistério, cortes anatômicos e mixer" },
+      { "name": "Osso Claro", "hex": "#f7efe0", "role": "Peças anatômicas e detalhes táteis" }
+    ],
+    "cast": [
+      {
+        "id": "curioso",
+        "name": "Curioso",
+        "colors": ["#3c62b5", "#6b3e28", "#f0be96"],
+        "role": "Protagonista recorrente de camiseta azul que vive cada situação cotidiana e reage às revelações.",
+        "expressions": ["open", "shock", "cringe", "smile", "handsToEars", "wave"]
+      },
+      {
+        "id": "ouvintes",
+        "name": "Elenco de Ouvintes",
+        "colors": ["#2d9c92", "#e3a52c", "#e85b6a"],
+        "role": "Grupo colorido de 2 a 4 personagens de papel representando o resto das pessoas e o ponto de vista externo.",
+        "expressions": ["smile", "shock", "badges: OI! / É VOCÊ! / ???"]
+      },
+      {
+        "id": "estranho",
+        "name": "Máscara Misteriosa",
+        "colors": ["#252c4a", "#ff5268", "#ffd54a"],
+        "role": "Personagem simbólico de chapéu e bigode de papel usado para representar 'alguém estranho' ou um mito.",
+        "expressions": ["misterioso", "QUEM É?!"]
+      }
+    ],
+    "reusable_props": [
+      { "id": "phoneBody", "name": "Smartphone + Bolha WhatsApp", "category": "UI & Cotidiano", "file": "scenes/voz_kit.js", "desc": "Celular de papel com playhead animado, barras de áudio dançando e cronômetro." },
+      { "id": "headHingedFlap", "name": "Cabeça Pop-Up com Aba Dobrável", "category": "Anatomia", "file": "scenes/voz_kit.js", "desc": "Perfil lateral cuja aba de papel se abre como livro pop-up revelando o interior." },
+      { "id": "paperSkullInside", "name": "Crânio & Mandíbula Articulados", "category": "Anatomia", "file": "scenes/voz_kit.js", "desc": "Crânio e mandíbula de papel com vibração sincronizada e anéis de ressonância." },
+      { "id": "vocalCordsStrum", "name": "Pregas Vocais Vibrantes", "category": "Anatomia", "file": "scenes/voz_kit.js", "desc": "Fitas de papel na garganta que vibram como cordas ao falar." },
+      { "id": "eardrumDrum", "name": "Tambor do Tímpano", "category": "Acústica", "file": "scenes/voz_kit.js", "desc": "Membrana esticada que treme e solta ondas de impacto ao ser atingida." },
+      { "id": "cochleaSpiral", "name": "Cóclea em Espiral + Lupa", "category": "Anatomia", "file": "scenes/voz_kit.js", "desc": "Caracol de papel giratório destacado com lupa animada." },
+      { "id": "paperSubwoofer", "name": "Subwoofer & Equalizador", "category": "Estúdio", "file": "scenes/voz_kit.js", "desc": "Caixa de som pulsante + barras de equalizador + fader físico de grave com contador dB." },
+      { "id": "studioMicPaper", "name": "Microfone + Monitor + VU Analógico", "category": "Estúdio", "file": "scenes/voz_kit.js", "desc": "Microfone de papel com cone de captação, monitor de onda ao vivo e ponteiro VU." }
+    ]
+  },
+  "benchmarks": [
+    {
+      "channel": "TED-Ed",
+      "style": "Animação conceitual tátil / vetorial artesanal",
+      "strength": "Transforma fenômenos invisíveis (acústica, biologia, psicologia) em metáforas físicas memoráveis que uma criança de 12 anos explica de volta.",
+      "takeaway": "Cada vídeo precisa de 1 metáfora central proprietária (no Ep. 01: a cabeça como teatro pop-up com aba dobrável + dois caminhos físicos)."
+    },
+    {
+      "channel": "Kurzgesagt",
+      "style": "Design plano vibrante, personagens fofos e didática limpa",
+      "strength": "Paleta de cores altamente contrastada e consistente; personagens simples e simpáticos suavizam ciência complexa e geram identificação imediata.",
+      "takeaway": "Manter paleta fixa de 8 cores + elenco recorrente (Curioso + Ouvintes) para o espectador reconhecer o canal em 0,3 s no feed."
+    },
+    {
+      "channel": "Zack D. Films",
+      "style": "Cortes anatômicos rápidos e física visual em 30–50 s",
+      "strength": "Câmera sempre viva (push/pan suave), cortes transversais diretos ao ponto mostrando 'por dentro', zero introdução ('Olá pessoal') e SFX em cada evento.",
+      "takeaway": "Abrir direto na anomalia em t=0.0 s, usar cortes anatômicos ('por dentro do crânio') e manter 0% de trechos mortos."
+    },
+    {
+      "channel": "Ciência Todo Dia (Pedro Loos)",
+      "style": "Curiosidades científicas em PT-BR com linguagem de conversa",
+      "strength": "Fala como amigo inteligente contando algo fascinante; reabre a curiosidade com viradas naturais ('Só que...', 'E aí...') sem tom de telejornal.",
+      "takeaway": "Roteiro natural de 130–160 palavras (~45–52 s), frases de tamanhos variados, zero clichês de IA."
+    },
+    {
+      "channel": "Criadores #paperanimation (Shorts/Reels)",
+      "style": "Colagem de papel rasgado com profundidade 2.5D",
+      "strength": "Contraste tátil contra feeds digitais genéricos funciona como 'pattern interrupt' instantâneo, inclusive no mudo (sound-off).",
+      "takeaway": "Sempre garantir leitura no mudo nos 3 primeiros segundos com placa de 3–5 palavras + movimento físico de papel."
+    }
+  ],
+  "retention_blueprint": [
+    { "window": "0–3 s", "name": "Gancho + Open Loop", "detail": "Tema cristalino + resposta escondida + imagem forte sem som (ex.: personagem chocado com áudio + placa 'SUA VOZ GRAVADA?')." },
+    { "window": "3–8 s", "name": "Linha de Antecipação", "detail": "Dizer onde está o segredo sem entregar tudo ('A resposta está escondida nos ossos da sua cabeça') com revelação visual física." },
+    { "window": "8–38 s", "name": "Sanduíche de Micro-Viradas", "detail": "A cada 7–10 s, reabrir a pergunta ('Só que...', 'E o osso...') mudando paleta/cenário e ativando um novo prop físico." },
+    { "window": "38–52 s", "name": "Payoff Seco (ou Loop)", "detail": "Fechar o mistério com clímax visual memorável e parar logo no ponto final (tail < 0,5 s)." }
+  ],
+  "episodes": [
+    {
+      "id": "ep01-voz-gravada",
+      "number": 1,
+      "slug": "voz-gravada",
+      "title": "Por que a sua voz muda quando você ouve gravada?",
+      "date": "2026-12-07",
+      "status": "published_ready",
+      "format": "papel",
+      "duration_s": 52.57,
+      "words": 152,
+      "resolution": "1080x1920 @ 30fps",
+      "size_mb": 75.6,
+      "video_url": "/assets/videos/voz-gravada.mp4",
+      "project_path": "C:\\Users\\luizc\\.gemini\\antigravity\\scratch\\war-history-vox-studio\\videos\\voz-gravada",
+      "metrics": {
+        "craft_lines_s": 35.3,
+        "craft_helpers_s": 1.7,
+        "motion": 5.92,
+        "big_per_s": 0.55,
+        "flat_pct": 10,
+        "sfx_count": 36
+      },
+      "cover_timestamps": ["0:02", "0:26"],
+      "frames": [
+        { "t": "0:02", "label": "01 · Gancho WhatsApp", "src": "/assets/frames/ep01_01_hook.jpg" },
+        { "t": "0:06", "label": "02 · Aba do Crânio", "src": "/assets/frames/ep01_02_cranio.jpg" },
+        { "t": "0:12", "label": "03 · Via 1 (Pelo Ar)", "src": "/assets/frames/ep01_03_ar.jpg" },
+        { "t": "0:26", "label": "04 · Via 2 (Osso → Cóclea)", "src": "/assets/frames/ep01_04_osso.jpg" },
+        { "t": "0:35", "label": "05 · Reforço de Grave (+12 dB)", "src": "/assets/frames/ep01_05_grave.jpg" },
+        { "t": "0:43", "label": "06 · Microfone + VU", "src": "/assets/frames/ep01_06_mic.jpg" },
+        { "t": "0:51", "label": "07 · Revelação Final", "src": "/assets/frames/ep01_07_final.jpg" }
+      ],
+      "script": "Por que a sua voz parece de outra pessoa quando você ouve um áudio no WhatsApp? A resposta está escondida nos ossos da sua cabeça.\n\nQuando você fala, o som sai da boca, viaja pelo ar e bate no tímpano. Quem está perto escuta só esse caminho. Só que, para você, existe um segundo caminho rodando ao mesmo tempo.\n\nAs vibrações das pregas vocais sobem direto pela mandíbula e pelo crânio até a cóclea, no ouvido interno, pulando o tímpano. E o osso conduz muito melhor os sons graves do que o ar. Por isso, dentro da sua cabeça, a voz ganha um reforço de grave que mais ninguém escuta.\n\nNa gravação, o microfone capta só o som do ar. O grave extra dos ossos some de uma vez, e a voz volta mais fina.\n\nO celular gravou direitinho. Aquela voz esquisita é a que todo mundo ouve de você todo dia.",
+      "caption": "Você nunca ouviu a sua própria voz do jeito que o resto do mundo escuta.\n\nQuando falamos, o som chega ao ouvido interno por dois caminhos ao mesmo tempo: pelo ar (passando pelo tímpano) e pelos ossos da mandíbula e do crânio (que conduzem melhor as frequências graves direto até a cóclea). O microfone grava apenas o som que viaja pelo ar. Fontes: ENT and Allergy Associates / Frontiers in Psychology / Ascent Audiology.\n\n#curiosidades #corpohumano #cienciaexplicada #acustica #vozes",
+      "hooks": [
+        { "text": "Por que a sua voz parece de outra pessoa quando você ouve um áudio no WhatsApp?", "chosen": true, "used": true },
+        { "text": "O microfone do seu celular não estraga a sua voz. O problema está nos ossos da sua cabeça.", "chosen": true, "used": false },
+        { "text": "Ninguém no mundo já ouviu a voz que você escuta quando fala.", "chosen": true, "used": false },
+        { "text": "Você já travou de vergonha ao ouvir o próprio áudio? Existe um motivo físico para isso.", "chosen": false, "used": false },
+        { "text": "A sua voz gravada parece mais fina por causa de um filtro escondido no seu crânio.", "chosen": false, "used": false },
+        { "text": "Quando você fala, dois sons chegam ao seu ouvido ao mesmo tempo, mas o microfone só grava um.", "chosen": false, "used": false }
+      ],
+      "sources": [
+        "Condução aérea vs condução óssea até a cóclea — ENT and Allergy Associates / Frontiers in Psychology",
+        "Eficiência dos ossos do crânio para frequências graves — Ascent Audiology / AudioHertz",
+        "Captação aérea do microfone e percepção externa — Irish Examiner"
+      ]
+    }
+  ],
+  "backlog": [
+    { "id": "idea-02", "pillar": "Corpo Humano", "title": "Por que o dedo enruga na água (e não é porque absorveu água)?", "first_image": "Mão de papel enrugada saindo da água + placa 'NÃO É INCHAÇO'", "metaphor": "Papel dobra em ranhuras como pneu de chuva comandado pelo sistema nervoso.", "status": "pronto_para_produzir" },
+    { "id": "idea-03", "pillar": "Corpo Humano", "title": "Por que a gente boceja quando vê alguém bocejando?", "first_image": "Fileira de 4 rostinhos de papel bocejando em efeito dominó", "metaphor": "Efeito dominó de cartolina + neurônios-espelho ligando em rede.", "status": "ideia" },
+    { "id": "idea-04", "pillar": "Corpo Humano", "title": "O que acontece quando o pé 'formiga'?", "first_image": "Perna dobrada comprimindo um fio amarelo de papel com faíscas", "metaphor": "Mangueira de papel dobrada travando sinais elétricos que disparam ao destravar.", "status": "ideia" },
+    { "id": "idea-05", "pillar": "Natureza", "title": "Por que o polvo tem 3 corações (e um deles para quando ele nada)?", "first_image": "Polvo de papel com 3 corações em abas, um com plaquinha 'PAUSA'", "metaphor": "Três bombas de papel coloridas trabalhando em turnos.", "status": "ideia" },
+    { "id": "idea-06", "pillar": "Natureza", "title": "Por que o flamingo nasce cinza?", "first_image": "Filhote cinza ao lado do adulto rosa + selo 'DIETA'", "metaphor": "Pigmento carotenóide tingindo as penas de papel camada por camada.", "status": "previa_pronta" },
+    { "id": "idea-07", "pillar": "Natureza", "title": "Como a girafa bebe água sem desmaiar?", "first_image": "Girafa de pescoço sanfonado descendo até a poça com válvulas", "metaphor": "Válvulas de papel travando a coluna de pressão no pescoço.", "status": "ideia" },
+    { "id": "idea-08", "pillar": "Dia a Dia", "title": "Por que o buraco da tampa da caneta existe?", "first_image": "Tampa gigante de papel com seta no furinho + 'NÃO É PRA TINTA'", "metaphor": "Passagem de ar de segurança desenhada em corte transversal.", "status": "ideia" },
+    { "id": "idea-09", "pillar": "Dia a Dia", "title": "Por que o pão endurece ainda mais rápido na geladeira?", "first_image": "Fatia de pão congelando com cristais de amido aparecendo", "metaphor": "Moléculas de amido se alinhando em cristais de papel duro no frio.", "status": "ideia" },
+    { "id": "idea-10", "pillar": "Dia a Dia", "title": "Por que o céu é azul se a luz do Sol é branca?", "first_image": "Tira branca de papel se rasgando em 7 cores, só o azul quicando", "metaphor": "Fita branca rasgando em tiras do arco-íris na atmosfera de bolinhas.", "status": "ideia" }
+  ]
+}

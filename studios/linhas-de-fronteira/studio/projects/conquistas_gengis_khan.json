@@ -1,0 +1,2195 @@
+{
+  "id": "conquistas_gengis_khan",
+  "title": "Conquistas de Gêngis Khan — O Maior Império Contíguo da História",
+  "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+  "duration": 118.58,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitles": {
+    "enabled": true
+  },
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#E3DAC4",
+    "land": "#F6F1E5",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "No início do século treze, as estepes da Mongólia eram divididas por tribos nômades em guerra constante. Em 1206, um líder chamado Temujin unificou todos esses clãs sob uma única bandeira e recebeu um título que mudaria a história: Gêngis Khan. O nome significava Governante Universal. Mais do que um guerreiro implacável, ele revolucionou a guerra: substituiu privilégios de sangue por mérito, organizou o exército em unidades decimais e transformou arqueiros a cavalo na força mais rápida e mortal do planeta. Com as estepes unificadas, Gêngis Khan voltou os olhos para o sul. A partir de 1209, suas tropas atravessaram o Deserto de Gobi, dobraram o reino de Xia Ocidental e romperam as defesas da poderosa Dinastia Jin, tomando Pequim em 1215 após dominar a engenharia de cerco chinesa. Quando o xá do rico Império Corásmio executou embaixadores mongóis, a resposta foi fulminante. Em 1219, Gêngis Khan lançou uma ofensiva relâmpago pela Ásia Central, conquistando cidades lendárias da Rota da Seda como Bucara e Samarcanda em menos de dois anos. A campanha avançou ainda mais longe: o Irã caiu sob domínio mongol, enquanto os generais Subutai e Jebe realizaram uma das maiores cavalgadas militares da história, cruzando o Cáucaso e derrotando exércitos russos no Rio Kalka, já às portas da Europa. Quando Gêngis Khan morreu em 1227, havia conquistado terras do Mar da China ao Mar Cáspio. Sob seus herdeiros, o império alcançaria cerca de vinte e quatro milhões de quilômetros quadrados — o maior império contíguo da história — conectando Oriente e Ocidente pela Pax Mongolica. Com guerras devastadoras de um lado e comércio, correio imperial e liberdade religiosa de outro, as conquistas de Gêngis Khan apagaram antigas fronteiras e redesenharam para sempre o mapa da Eurásia.",
+    "voice": "pt-BR-AntonioNeural",
+    "rate": "+0%",
+    "pitch": "-2Hz",
+    "leadIn": 0.65,
+    "autoDuration": true,
+    "segments": [
+      {
+        "id": "cap1_estepes",
+        "start": 0.65,
+        "rate": "+0%",
+        "text": "No início do século treze, as estepes da Mongólia eram divididas por tribos nômades em guerra constante. Em 1206, um líder chamado Temujin unificou todos esses clãs sob uma única bandeira e recebeu um título que mudaria a história: Gêngis Khan."
+      },
+      {
+        "id": "cap2_lider",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "O nome significava Governante Universal. Mais do que um guerreiro implacável, ele revolucionou a guerra: substituiu privilégios de sangue por mérito, organizou o exército em unidades decimais e transformou arqueiros a cavalo na força mais rápida e mortal do planeta."
+      },
+      {
+        "id": "cap3_china",
+        "gapBefore": 0.6,
+        "rate": "+0%",
+        "text": "Com as estepes unificadas, Gêngis Khan voltou os olhos para o sul. A partir de 1209, suas tropas atravessaram o Deserto de Gobi, dobraram o reino de Xia Ocidental e romperam as defesas da poderosa Dinastia Jin, tomando Pequim em 1215 após dominar a engenharia de cerco chinesa."
+      },
+      {
+        "id": "cap4_corasmia",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Quando o xá do rico Império Corásmio executou embaixadores mongóis, a resposta foi fulminante. Em 1219, Gêngis Khan lançou uma ofensiva relâmpago pela Ásia Central, conquistando cidades lendárias da Rota da Seda como Bucara e Samarcanda em menos de dois anos."
+      },
+      {
+        "id": "cap5_persia_kalka",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "A campanha avançou ainda mais longe: o Irã caiu sob domínio mongol, enquanto os generais Subutai e Jebe realizaram uma das maiores cavalgadas militares da história, cruzando o Cáucaso e derrotando exércitos russos no Rio Kalka, já às portas da Europa."
+      },
+      {
+        "id": "cap6_impacto",
+        "gapBefore": 0.55,
+        "rate": "-2%",
+        "text": "Quando Gêngis Khan morreu em 1227, havia conquistado terras do Mar da China ao Mar Cáspio. Sob seus herdeiros, o império alcançaria cerca de vinte e quatro milhões de quilômetros quadrados — o maior império contíguo da história — conectando Oriente e Ocidente pela Pax Mongolica."
+      },
+      {
+        "id": "cap7_conclusao",
+        "gapBefore": 0.55,
+        "rate": "-2%",
+        "text": "Com guerras devastadoras de um lado e comércio, correio imperial e liberdade religiosa de outro, as conquistas de Gêngis Khan apagaram antigas fronteiras e redesenharam para sempre o mapa da Eurásia."
+      }
+    ],
+    "audioFile": "assets/audio/gengis_full_narration.mp3",
+    "mixAudioFile": "assets/audio/gengis_full_mix.mp3",
+    "wordTimings": [
+      {
+        "word": "No",
+        "start": 0.75,
+        "end": 0.888
+      },
+      {
+        "word": "início",
+        "start": 0.9,
+        "end": 1.275
+      },
+      {
+        "word": "do",
+        "start": 1.287,
+        "end": 1.375
+      },
+      {
+        "word": "século",
+        "start": 1.388,
+        "end": 1.8
+      },
+      {
+        "word": "treze",
+        "start": 1.813,
+        "end": 2.2
+      },
+      {
+        "word": "as",
+        "start": 2.425,
+        "end": 2.487
+      },
+      {
+        "word": "estepes",
+        "start": 2.5,
+        "end": 3.012
+      },
+      {
+        "word": "da",
+        "start": 3.025,
+        "end": 3.112
+      },
+      {
+        "word": "Mongólia",
+        "start": 3.125,
+        "end": 3.6
+      },
+      {
+        "word": "eram",
+        "start": 3.612,
+        "end": 3.762
+      },
+      {
+        "word": "divididas",
+        "start": 3.775,
+        "end": 4.325
+      },
+      {
+        "word": "por",
+        "start": 4.338,
+        "end": 4.512
+      },
+      {
+        "word": "tribos",
+        "start": 4.525,
+        "end": 4.9
+      },
+      {
+        "word": "nômades",
+        "start": 4.913,
+        "end": 5.3
+      },
+      {
+        "word": "em",
+        "start": 5.312,
+        "end": 5.462
+      },
+      {
+        "word": "guerra",
+        "start": 5.475,
+        "end": 5.788
+      },
+      {
+        "word": "constante",
+        "start": 5.8,
+        "end": 6.425
+      },
+      {
+        "word": "Em",
+        "start": 7.288,
+        "end": 7.746
+      },
+      {
+        "word": "1206",
+        "start": 7.746,
+        "end": 8.662
+      },
+      {
+        "word": "um",
+        "start": 9.025,
+        "end": 9.175
+      },
+      {
+        "word": "líder",
+        "start": 9.187,
+        "end": 9.475
+      },
+      {
+        "word": "chamado",
+        "start": 9.488,
+        "end": 9.95
+      },
+      {
+        "word": "Temujin",
+        "start": 9.962,
+        "end": 10.462
+      },
+      {
+        "word": "unificou",
+        "start": 10.475,
+        "end": 10.962
+      },
+      {
+        "word": "todos",
+        "start": 10.975,
+        "end": 11.287
+      },
+      {
+        "word": "esses",
+        "start": 11.3,
+        "end": 11.638
+      },
+      {
+        "word": "clãs",
+        "start": 11.65,
+        "end": 11.95
+      },
+      {
+        "word": "sob",
+        "start": 11.962,
+        "end": 12.175
+      },
+      {
+        "word": "uma",
+        "start": 12.187,
+        "end": 12.325
+      },
+      {
+        "word": "única",
+        "start": 12.338,
+        "end": 12.687
+      },
+      {
+        "word": "bandeira",
+        "start": 12.7,
+        "end": 13.15
+      },
+      {
+        "word": "e",
+        "start": 13.162,
+        "end": 13.187
+      },
+      {
+        "word": "recebeu",
+        "start": 13.2,
+        "end": 13.588
+      },
+      {
+        "word": "um",
+        "start": 13.6,
+        "end": 13.675
+      },
+      {
+        "word": "título",
+        "start": 13.687,
+        "end": 14.075
+      },
+      {
+        "word": "que",
+        "start": 14.088,
+        "end": 14.175
+      },
+      {
+        "word": "mudaria",
+        "start": 14.187,
+        "end": 14.562
+      },
+      {
+        "word": "a",
+        "start": 14.575,
+        "end": 14.6
+      },
+      {
+        "word": "história",
+        "start": 14.613,
+        "end": 15.075
+      },
+      {
+        "word": "Gêngis",
+        "start": 15.388,
+        "end": 15.813
+      },
+      {
+        "word": "Khan",
+        "start": 15.825,
+        "end": 16.05
+      },
+      {
+        "word": "O",
+        "start": 16.887,
+        "end": 17.0
+      },
+      {
+        "word": "nome",
+        "start": 17.012,
+        "end": 17.349
+      },
+      {
+        "word": "significava",
+        "start": 17.362,
+        "end": 18.075
+      },
+      {
+        "word": "Governante",
+        "start": 18.087,
+        "end": 18.725
+      },
+      {
+        "word": "Universal",
+        "start": 18.737,
+        "end": 19.362
+      },
+      {
+        "word": "Mais",
+        "start": 20.225,
+        "end": 20.524
+      },
+      {
+        "word": "do",
+        "start": 20.537,
+        "end": 20.649
+      },
+      {
+        "word": "que",
+        "start": 20.662,
+        "end": 20.774
+      },
+      {
+        "word": "um",
+        "start": 20.787,
+        "end": 20.887
+      },
+      {
+        "word": "guerreiro",
+        "start": 20.899,
+        "end": 21.237
+      },
+      {
+        "word": "implacável",
+        "start": 21.25,
+        "end": 21.9
+      },
+      {
+        "word": "ele",
+        "start": 22.125,
+        "end": 22.262
+      },
+      {
+        "word": "revolucionou",
+        "start": 22.274,
+        "end": 22.925
+      },
+      {
+        "word": "a",
+        "start": 22.937,
+        "end": 23.012
+      },
+      {
+        "word": "guerra",
+        "start": 23.024,
+        "end": 23.362
+      },
+      {
+        "word": "substituiu",
+        "start": 23.675,
+        "end": 24.312
+      },
+      {
+        "word": "privilégios",
+        "start": 24.324,
+        "end": 24.937
+      },
+      {
+        "word": "de",
+        "start": 24.949,
+        "end": 25.062
+      },
+      {
+        "word": "sangue",
+        "start": 25.074,
+        "end": 25.437
+      },
+      {
+        "word": "por",
+        "start": 25.449,
+        "end": 25.612
+      },
+      {
+        "word": "mérito",
+        "start": 25.625,
+        "end": 26.074
+      },
+      {
+        "word": "organizou",
+        "start": 26.375,
+        "end": 26.962
+      },
+      {
+        "word": "o",
+        "start": 26.975,
+        "end": 27.049
+      },
+      {
+        "word": "exército",
+        "start": 27.062,
+        "end": 27.574
+      },
+      {
+        "word": "em",
+        "start": 27.587,
+        "end": 27.687
+      },
+      {
+        "word": "unidades",
+        "start": 27.699,
+        "end": 28.237
+      },
+      {
+        "word": "decimais",
+        "start": 28.25,
+        "end": 28.787
+      },
+      {
+        "word": "e",
+        "start": 28.799,
+        "end": 28.899
+      },
+      {
+        "word": "transformou",
+        "start": 28.912,
+        "end": 29.424
+      },
+      {
+        "word": "arqueiros",
+        "start": 29.437,
+        "end": 29.787
+      },
+      {
+        "word": "a",
+        "start": 29.799,
+        "end": 29.924
+      },
+      {
+        "word": "cavalo",
+        "start": 29.937,
+        "end": 30.362
+      },
+      {
+        "word": "na",
+        "start": 30.375,
+        "end": 30.512
+      },
+      {
+        "word": "força",
+        "start": 30.525,
+        "end": 30.875
+      },
+      {
+        "word": "mais",
+        "start": 30.887,
+        "end": 31.099
+      },
+      {
+        "word": "rápida",
+        "start": 31.112,
+        "end": 31.512
+      },
+      {
+        "word": "e",
+        "start": 31.525,
+        "end": 31.562
+      },
+      {
+        "word": "mortal",
+        "start": 31.574,
+        "end": 32.0
+      },
+      {
+        "word": "do",
+        "start": 32.012,
+        "end": 32.112
+      },
+      {
+        "word": "planeta",
+        "start": 32.125,
+        "end": 32.65
+      },
+      {
+        "word": "Com",
+        "start": 33.492,
+        "end": 33.717
+      },
+      {
+        "word": "as",
+        "start": 33.73,
+        "end": 33.78
+      },
+      {
+        "word": "estepes",
+        "start": 33.792,
+        "end": 34.292
+      },
+      {
+        "word": "unificadas",
+        "start": 34.304,
+        "end": 35.129
+      },
+      {
+        "word": "Gêngis",
+        "start": 35.33,
+        "end": 35.792
+      },
+      {
+        "word": "Khan",
+        "start": 35.805,
+        "end": 35.979
+      },
+      {
+        "word": "voltou",
+        "start": 35.992,
+        "end": 36.354
+      },
+      {
+        "word": "os",
+        "start": 36.367,
+        "end": 36.417
+      },
+      {
+        "word": "olhos",
+        "start": 36.43,
+        "end": 36.842
+      },
+      {
+        "word": "para",
+        "start": 36.854,
+        "end": 37.004
+      },
+      {
+        "word": "o",
+        "start": 37.017,
+        "end": 37.055
+      },
+      {
+        "word": "sul.",
+        "start": 37.067,
+        "end": 37.354
+      },
+      {
+        "word": "A",
+        "start": 38.217,
+        "end": 38.342
+      },
+      {
+        "word": "partir",
+        "start": 38.355,
+        "end": 38.742
+      },
+      {
+        "word": "de",
+        "start": 38.754,
+        "end": 38.867
+      },
+      {
+        "word": "1209",
+        "start": 38.879,
+        "end": 39.929
+      },
+      {
+        "word": "suas",
+        "start": 40.179,
+        "end": 40.454
+      },
+      {
+        "word": "tropas",
+        "start": 40.467,
+        "end": 40.817
+      },
+      {
+        "word": "atravessaram",
+        "start": 40.83,
+        "end": 41.492
+      },
+      {
+        "word": "o",
+        "start": 41.505,
+        "end": 41.555
+      },
+      {
+        "word": "Deserto",
+        "start": 41.567,
+        "end": 42.03
+      },
+      {
+        "word": "de",
+        "start": 42.042,
+        "end": 42.142
+      },
+      {
+        "word": "Gobi",
+        "start": 42.154,
+        "end": 42.504
+      },
+      {
+        "word": "dobraram",
+        "start": 42.792,
+        "end": 43.304
+      },
+      {
+        "word": "o",
+        "start": 43.317,
+        "end": 43.342
+      },
+      {
+        "word": "reino",
+        "start": 43.355,
+        "end": 43.655
+      },
+      {
+        "word": "de",
+        "start": 43.667,
+        "end": 43.755
+      },
+      {
+        "word": "Xia",
+        "start": 43.767,
+        "end": 44.042
+      },
+      {
+        "word": "Ocidental",
+        "start": 44.054,
+        "end": 44.704
+      },
+      {
+        "word": "e",
+        "start": 44.717,
+        "end": 44.742
+      },
+      {
+        "word": "romperam",
+        "start": 44.755,
+        "end": 45.23
+      },
+      {
+        "word": "as",
+        "start": 45.242,
+        "end": 45.33
+      },
+      {
+        "word": "defesas",
+        "start": 45.342,
+        "end": 45.83
+      },
+      {
+        "word": "da",
+        "start": 45.842,
+        "end": 45.954
+      },
+      {
+        "word": "poderosa",
+        "start": 45.967,
+        "end": 46.467
+      },
+      {
+        "word": "Dinastia",
+        "start": 46.48,
+        "end": 46.967
+      },
+      {
+        "word": "Jin",
+        "start": 46.98,
+        "end": 47.255
+      },
+      {
+        "word": "tomando",
+        "start": 47.467,
+        "end": 47.929
+      },
+      {
+        "word": "Pequim",
+        "start": 47.942,
+        "end": 48.28
+      },
+      {
+        "word": "em",
+        "start": 48.292,
+        "end": 48.7
+      },
+      {
+        "word": "1215",
+        "start": 48.7,
+        "end": 49.517
+      },
+      {
+        "word": "após",
+        "start": 49.529,
+        "end": 49.842
+      },
+      {
+        "word": "dominar",
+        "start": 49.854,
+        "end": 50.279
+      },
+      {
+        "word": "a",
+        "start": 50.292,
+        "end": 50.33
+      },
+      {
+        "word": "engenharia",
+        "start": 50.342,
+        "end": 50.904
+      },
+      {
+        "word": "de",
+        "start": 50.917,
+        "end": 51.029
+      },
+      {
+        "word": "cerco",
+        "start": 51.042,
+        "end": 51.392
+      },
+      {
+        "word": "chinesa",
+        "start": 51.404,
+        "end": 51.904
+      },
+      {
+        "word": "Quando",
+        "start": 52.646,
+        "end": 52.933
+      },
+      {
+        "word": "o",
+        "start": 52.946,
+        "end": 52.959
+      },
+      {
+        "word": "xá",
+        "start": 52.971,
+        "end": 53.183
+      },
+      {
+        "word": "do",
+        "start": 53.196,
+        "end": 53.321
+      },
+      {
+        "word": "rico",
+        "start": 53.333,
+        "end": 53.571
+      },
+      {
+        "word": "Império",
+        "start": 53.584,
+        "end": 53.971
+      },
+      {
+        "word": "Corásmio",
+        "start": 53.984,
+        "end": 54.484
+      },
+      {
+        "word": "executou",
+        "start": 54.496,
+        "end": 54.971
+      },
+      {
+        "word": "embaixadores",
+        "start": 54.984,
+        "end": 55.658
+      },
+      {
+        "word": "mongóis",
+        "start": 55.671,
+        "end": 56.234
+      },
+      {
+        "word": "a",
+        "start": 56.471,
+        "end": 56.533
+      },
+      {
+        "word": "resposta",
+        "start": 56.546,
+        "end": 57.158
+      },
+      {
+        "word": "foi",
+        "start": 57.171,
+        "end": 57.321
+      },
+      {
+        "word": "fulminante",
+        "start": 57.333,
+        "end": 58.033
+      },
+      {
+        "word": "Em",
+        "start": 58.896,
+        "end": 59.413
+      },
+      {
+        "word": "1219",
+        "start": 59.413,
+        "end": 60.446
+      },
+      {
+        "word": "Gêngis",
+        "start": 60.771,
+        "end": 61.158
+      },
+      {
+        "word": "Khan",
+        "start": 61.171,
+        "end": 61.308
+      },
+      {
+        "word": "lançou",
+        "start": 61.321,
+        "end": 61.708
+      },
+      {
+        "word": "uma",
+        "start": 61.721,
+        "end": 61.821
+      },
+      {
+        "word": "ofensiva",
+        "start": 61.833,
+        "end": 62.384
+      },
+      {
+        "word": "relâmpago",
+        "start": 62.396,
+        "end": 62.933
+      },
+      {
+        "word": "pela",
+        "start": 62.946,
+        "end": 63.146
+      },
+      {
+        "word": "Ásia",
+        "start": 63.159,
+        "end": 63.434
+      },
+      {
+        "word": "Central",
+        "start": 63.446,
+        "end": 63.946
+      },
+      {
+        "word": "conquistando",
+        "start": 64.284,
+        "end": 64.871
+      },
+      {
+        "word": "cidades",
+        "start": 64.884,
+        "end": 65.371
+      },
+      {
+        "word": "lendárias",
+        "start": 65.384,
+        "end": 65.858
+      },
+      {
+        "word": "da",
+        "start": 65.871,
+        "end": 65.984
+      },
+      {
+        "word": "Rota",
+        "start": 65.996,
+        "end": 66.296
+      },
+      {
+        "word": "da",
+        "start": 66.308,
+        "end": 66.408
+      },
+      {
+        "word": "Seda",
+        "start": 66.421,
+        "end": 66.759
+      },
+      {
+        "word": "como",
+        "start": 66.771,
+        "end": 66.971
+      },
+      {
+        "word": "Bucara",
+        "start": 66.984,
+        "end": 67.384
+      },
+      {
+        "word": "e",
+        "start": 67.396,
+        "end": 67.421
+      },
+      {
+        "word": "Samarcanda",
+        "start": 67.433,
+        "end": 68.033
+      },
+      {
+        "word": "em",
+        "start": 68.046,
+        "end": 68.146
+      },
+      {
+        "word": "menos",
+        "start": 68.159,
+        "end": 68.484
+      },
+      {
+        "word": "de",
+        "start": 68.496,
+        "end": 68.608
+      },
+      {
+        "word": "dois",
+        "start": 68.621,
+        "end": 68.858
+      },
+      {
+        "word": "anos",
+        "start": 68.871,
+        "end": 69.383
+      },
+      {
+        "word": "A",
+        "start": 70.117,
+        "end": 70.23
+      },
+      {
+        "word": "campanha",
+        "start": 70.242,
+        "end": 70.779
+      },
+      {
+        "word": "avançou",
+        "start": 70.792,
+        "end": 71.229
+      },
+      {
+        "word": "ainda",
+        "start": 71.242,
+        "end": 71.505
+      },
+      {
+        "word": "mais",
+        "start": 71.517,
+        "end": 71.742
+      },
+      {
+        "word": "longe",
+        "start": 71.755,
+        "end": 72.18
+      },
+      {
+        "word": "o",
+        "start": 72.467,
+        "end": 72.567
+      },
+      {
+        "word": "Irã",
+        "start": 72.579,
+        "end": 72.805
+      },
+      {
+        "word": "caiu",
+        "start": 72.817,
+        "end": 73.117
+      },
+      {
+        "word": "sob",
+        "start": 73.129,
+        "end": 73.367
+      },
+      {
+        "word": "domínio",
+        "start": 73.379,
+        "end": 73.729
+      },
+      {
+        "word": "mongol",
+        "start": 73.742,
+        "end": 74.205
+      },
+      {
+        "word": "enquanto",
+        "start": 74.455,
+        "end": 74.879
+      },
+      {
+        "word": "os",
+        "start": 74.892,
+        "end": 74.955
+      },
+      {
+        "word": "generais",
+        "start": 74.967,
+        "end": 75.392
+      },
+      {
+        "word": "Subutai",
+        "start": 75.405,
+        "end": 75.942
+      },
+      {
+        "word": "e",
+        "start": 75.955,
+        "end": 75.98
+      },
+      {
+        "word": "Jebe",
+        "start": 75.992,
+        "end": 76.317
+      },
+      {
+        "word": "realizaram",
+        "start": 76.329,
+        "end": 76.905
+      },
+      {
+        "word": "uma",
+        "start": 76.917,
+        "end": 77.055
+      },
+      {
+        "word": "das",
+        "start": 77.067,
+        "end": 77.217
+      },
+      {
+        "word": "maiores",
+        "start": 77.23,
+        "end": 77.68
+      },
+      {
+        "word": "cavalgadas",
+        "start": 77.692,
+        "end": 78.342
+      },
+      {
+        "word": "militares",
+        "start": 78.355,
+        "end": 78.917
+      },
+      {
+        "word": "da",
+        "start": 78.929,
+        "end": 79.029
+      },
+      {
+        "word": "história",
+        "start": 79.042,
+        "end": 79.467
+      },
+      {
+        "word": "cruzando",
+        "start": 79.829,
+        "end": 80.255
+      },
+      {
+        "word": "o",
+        "start": 80.267,
+        "end": 80.317
+      },
+      {
+        "word": "Cáucaso",
+        "start": 80.329,
+        "end": 80.867
+      },
+      {
+        "word": "e",
+        "start": 80.88,
+        "end": 80.905
+      },
+      {
+        "word": "derrotando",
+        "start": 80.917,
+        "end": 81.405
+      },
+      {
+        "word": "exércitos",
+        "start": 81.417,
+        "end": 81.967
+      },
+      {
+        "word": "russos",
+        "start": 81.98,
+        "end": 82.329
+      },
+      {
+        "word": "no",
+        "start": 82.342,
+        "end": 82.442
+      },
+      {
+        "word": "Rio",
+        "start": 82.455,
+        "end": 82.667
+      },
+      {
+        "word": "Kalka",
+        "start": 82.679,
+        "end": 83.079
+      },
+      {
+        "word": "já",
+        "start": 83.38,
+        "end": 83.505
+      },
+      {
+        "word": "às",
+        "start": 83.517,
+        "end": 83.654
+      },
+      {
+        "word": "portas",
+        "start": 83.667,
+        "end": 84.067
+      },
+      {
+        "word": "da",
+        "start": 84.079,
+        "end": 84.142
+      },
+      {
+        "word": "Europa",
+        "start": 84.154,
+        "end": 84.617
+      },
+      {
+        "word": "Quando",
+        "start": 85.413,
+        "end": 85.694
+      },
+      {
+        "word": "Gêngis",
+        "start": 85.706,
+        "end": 86.14
+      },
+      {
+        "word": "Khan",
+        "start": 86.153,
+        "end": 86.293
+      },
+      {
+        "word": "morreu",
+        "start": 86.306,
+        "end": 86.625
+      },
+      {
+        "word": "em",
+        "start": 86.637,
+        "end": 87.16
+      },
+      {
+        "word": "1227",
+        "start": 87.16,
+        "end": 88.206
+      },
+      {
+        "word": "havia",
+        "start": 88.5,
+        "end": 88.806
+      },
+      {
+        "word": "conquistado",
+        "start": 88.819,
+        "end": 89.507
+      },
+      {
+        "word": "terras",
+        "start": 89.52,
+        "end": 89.839
+      },
+      {
+        "word": "do",
+        "start": 89.852,
+        "end": 89.967
+      },
+      {
+        "word": "Mar",
+        "start": 89.979,
+        "end": 90.196
+      },
+      {
+        "word": "da",
+        "start": 90.209,
+        "end": 90.324
+      },
+      {
+        "word": "China",
+        "start": 90.336,
+        "end": 90.694
+      },
+      {
+        "word": "ao",
+        "start": 90.706,
+        "end": 90.808
+      },
+      {
+        "word": "Mar",
+        "start": 90.821,
+        "end": 91.038
+      },
+      {
+        "word": "Cáspio",
+        "start": 91.051,
+        "end": 91.561
+      },
+      {
+        "word": "Sob",
+        "start": 92.442,
+        "end": 92.799
+      },
+      {
+        "word": "seus",
+        "start": 92.812,
+        "end": 92.965
+      },
+      {
+        "word": "herdeiros",
+        "start": 92.978,
+        "end": 93.552
+      },
+      {
+        "word": "o",
+        "start": 93.896,
+        "end": 93.96
+      },
+      {
+        "word": "império",
+        "start": 93.973,
+        "end": 94.381
+      },
+      {
+        "word": "alcançaria",
+        "start": 94.394,
+        "end": 95.006
+      },
+      {
+        "word": "cerca",
+        "start": 95.019,
+        "end": 95.414
+      },
+      {
+        "word": "de",
+        "start": 95.427,
+        "end": 95.529
+      },
+      {
+        "word": "vinte",
+        "start": 95.542,
+        "end": 95.771
+      },
+      {
+        "word": "e",
+        "start": 95.784,
+        "end": 95.797
+      },
+      {
+        "word": "quatro",
+        "start": 95.809,
+        "end": 96.128
+      },
+      {
+        "word": "milhões",
+        "start": 96.141,
+        "end": 96.575
+      },
+      {
+        "word": "de",
+        "start": 96.587,
+        "end": 96.677
+      },
+      {
+        "word": "quilômetros",
+        "start": 96.69,
+        "end": 97.225
+      },
+      {
+        "word": "quadrados",
+        "start": 97.238,
+        "end": 97.901
+      },
+      {
+        "word": "o",
+        "start": 98.22,
+        "end": 98.271
+      },
+      {
+        "word": "maior",
+        "start": 98.284,
+        "end": 98.59
+      },
+      {
+        "word": "império",
+        "start": 98.603,
+        "end": 99.024
+      },
+      {
+        "word": "contíguo",
+        "start": 99.037,
+        "end": 99.508
+      },
+      {
+        "word": "da",
+        "start": 99.521,
+        "end": 99.598
+      },
+      {
+        "word": "história",
+        "start": 99.61,
+        "end": 100.044
+      },
+      {
+        "word": "conectando",
+        "start": 100.337,
+        "end": 100.962
+      },
+      {
+        "word": "Oriente",
+        "start": 100.975,
+        "end": 101.396
+      },
+      {
+        "word": "e",
+        "start": 101.409,
+        "end": 101.434
+      },
+      {
+        "word": "Ocidente",
+        "start": 101.447,
+        "end": 101.945
+      },
+      {
+        "word": "pela",
+        "start": 101.957,
+        "end": 102.2
+      },
+      {
+        "word": "Pax",
+        "start": 102.213,
+        "end": 102.544
+      },
+      {
+        "word": "Mongolica",
+        "start": 102.557,
+        "end": 103.182
+      },
+      {
+        "word": "Com",
+        "start": 104.009,
+        "end": 104.251
+      },
+      {
+        "word": "guerras",
+        "start": 104.264,
+        "end": 104.621
+      },
+      {
+        "word": "devastadoras",
+        "start": 104.634,
+        "end": 105.412
+      },
+      {
+        "word": "de",
+        "start": 105.425,
+        "end": 105.501
+      },
+      {
+        "word": "um",
+        "start": 105.514,
+        "end": 105.642
+      },
+      {
+        "word": "lado",
+        "start": 105.654,
+        "end": 105.909
+      },
+      {
+        "word": "e",
+        "start": 105.922,
+        "end": 105.948
+      },
+      {
+        "word": "comércio",
+        "start": 105.961,
+        "end": 106.522
+      },
+      {
+        "word": "correio",
+        "start": 106.802,
+        "end": 107.223
+      },
+      {
+        "word": "imperial",
+        "start": 107.236,
+        "end": 107.721
+      },
+      {
+        "word": "e",
+        "start": 107.733,
+        "end": 107.759
+      },
+      {
+        "word": "liberdade",
+        "start": 107.772,
+        "end": 108.359
+      },
+      {
+        "word": "religiosa",
+        "start": 108.371,
+        "end": 109.009
+      },
+      {
+        "word": "de",
+        "start": 109.022,
+        "end": 109.162
+      },
+      {
+        "word": "outro",
+        "start": 109.175,
+        "end": 109.494
+      },
+      {
+        "word": "as",
+        "start": 109.8,
+        "end": 109.953
+      },
+      {
+        "word": "conquistas",
+        "start": 109.966,
+        "end": 110.565
+      },
+      {
+        "word": "de",
+        "start": 110.578,
+        "end": 110.667
+      },
+      {
+        "word": "Gêngis",
+        "start": 110.68,
+        "end": 111.126
+      },
+      {
+        "word": "Khan",
+        "start": 111.139,
+        "end": 111.254
+      },
+      {
+        "word": "apagaram",
+        "start": 111.267,
+        "end": 111.7
+      },
+      {
+        "word": "antigas",
+        "start": 111.713,
+        "end": 112.096
+      },
+      {
+        "word": "fronteiras",
+        "start": 112.108,
+        "end": 112.619
+      },
+      {
+        "word": "e",
+        "start": 112.631,
+        "end": 112.721
+      },
+      {
+        "word": "redesenharam",
+        "start": 112.733,
+        "end": 113.397
+      },
+      {
+        "word": "para",
+        "start": 113.41,
+        "end": 113.588
+      },
+      {
+        "word": "sempre",
+        "start": 113.601,
+        "end": 114.035
+      },
+      {
+        "word": "o",
+        "start": 114.047,
+        "end": 114.086
+      },
+      {
+        "word": "mapa",
+        "start": 114.098,
+        "end": 114.417
+      },
+      {
+        "word": "da",
+        "start": 114.43,
+        "end": 114.506
+      },
+      {
+        "word": "Eurásia",
+        "start": 114.519,
+        "end": 115.055
+      }
+    ],
+    "voiceEnd": 115.234,
+    "segmentBounds": [
+      {
+        "id": "cap1_estepes",
+        "start": 0.65,
+        "speechStart": 0.75,
+        "speechEnd": 16.05,
+        "end": 16.237
+      },
+      {
+        "id": "cap2_lider",
+        "start": 16.787,
+        "speechStart": 16.887,
+        "speechEnd": 32.65,
+        "end": 32.792
+      },
+      {
+        "id": "cap3_china",
+        "start": 33.392,
+        "speechStart": 33.492,
+        "speechEnd": 51.904,
+        "end": 52.046
+      },
+      {
+        "id": "cap4_corasmia",
+        "start": 52.546,
+        "speechStart": 52.646,
+        "speechEnd": 69.383,
+        "end": 69.517
+      },
+      {
+        "id": "cap5_persia_kalka",
+        "start": 70.017,
+        "speechStart": 70.117,
+        "speechEnd": 84.617,
+        "end": 84.762
+      },
+      {
+        "id": "cap6_impacto",
+        "start": 85.312,
+        "speechStart": 85.413,
+        "speechEnd": 103.182,
+        "end": 103.358
+      },
+      {
+        "id": "cap7_conclusao",
+        "start": 103.908,
+        "speechStart": 104.009,
+        "speechEnd": 115.055,
+        "end": 115.234
+      }
+    ]
+  },
+  "assets": {
+    "portraitCutout": "assets/genghis_portrait_cutout.png",
+    "portraitScale": 0.78,
+    "documentStamp": "KURULTAI · 1206",
+    "documentTitle": "YASSA · CÓDIGO MONGOL",
+    "documentExcerpt": "“Unificou as tribos das estepes sob um só comando, instituiu a meritocracia militar e forjou o exército mais móvel da Idade Média.”",
+    "documentMeta": "ARQUIVO HISTÓRICO · ESTEPES DA MONGÓLIA · SÉC. XIII"
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 16.45,
+      "atlasHeader": "ATLAS HISTÓRICO · ÁSIA",
+      "regionLabel": "MONGÓLIA",
+      "coordinates": "47.2°N · 102.8°E · ESTEPES",
+      "bigYear": "1206",
+      "yearAppearAt": 7.4,
+      "caption": "1206 · UNIFICAÇÃO DAS TRIBOS MONGÓIS",
+      "callouts": [
+        {
+          "start": 9.6,
+          "end": 16.05,
+          "style": "note",
+          "kicker": "1206 · KURULTAI NAS ESTEPES",
+          "headline": "UNIFICAÇÃO MONGOL",
+          "sub": "TEMUJIN UNE AS TRIBOS E TORNA-SE GÊNGIS KHAN",
+          "x": 540,
+          "y": 385,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "start": 16.45,
+      "end": 33.1,
+      "initialTag": "ESTEPES DA MONGÓLIA · 1206",
+      "initialName": "TEMUJIN",
+      "finalName": "GÊNGIS KHAN",
+      "transformAt": 17.75,
+      "highlightAt": 18.15,
+      "roleTag": "GOVERNANTE UNIVERSAL · EXÉRCITO DECIMAL"
+    },
+    "act3": {
+      "start": 33.1,
+      "end": 118.58,
+      "mapHeader": "EXPANSÃO EURASIÁTICA · 1206–1227",
+      "mapTitle": "IMPÉRIO MONGOL",
+      "legendAttacker": "MONGÓLIA (NÚCLEO)",
+      "legendTerritory": "CONQUISTAS (1206–27)",
+      "legendRoutes": "CAMPANHAS",
+      "legendDashed": "LINHA TRACEJADA: INCURSÃO DE SUBUTAI & EXPANSÃO DOS HERDEIROS",
+      "endCardAt": 103.9,
+      "holdSeconds": 2.8,
+      "finalTitle": "O legado de Gêngis Khan",
+      "finalSubtitle": "1206–1227 · O MAIOR IMPÉRIO CONTÍGUO DA HISTÓRIA",
+      "endDocStamp": "PAX MONGOLICA",
+      "endDocTitle": "UM NOVO MAPA DA EURÁSIA",
+      "endDocExcerpt": "As conquistas mongóis conectaram Oriente e Ocidente pela Rota da Seda.",
+      "endDocMeta": "ARQUIVO HISTÓRICO · SÉCULO XIII · EURÁSIA",
+      "yearStart": 1206,
+      "yearEnd": 1227,
+      "callouts": [
+        {
+          "start": 43.2,
+          "end": 51.8,
+          "style": "note",
+          "kicker": "1209–1215 · CHINA DO NORTE",
+          "headline": "QUEDA DE PEQUIM",
+          "sub": "MONGÓIS DOMINAM A ENGENHARIA DE CERCO CHINESA",
+          "x": 455,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "start": 59.4,
+          "end": 69.2,
+          "style": "note",
+          "kicker": "1219–1221 · ROTA DA SEDA",
+          "headline": "IMPÉRIO CORÁSMIO",
+          "sub": "BUCARA E SAMARCANDA CAEM EM MENOS DE DOIS ANOS",
+          "x": 455,
+          "y": 385,
+          "rot": 0.012
+        },
+        {
+          "start": 75.3,
+          "end": 84.5,
+          "style": "note",
+          "kicker": "1221–1223 · SUBUTAI & JEBE",
+          "headline": "BATALHA DO RIO KALKA",
+          "sub": "CAVALGADA CRUZA O CÁUCASO ATÉ AS PORTAS DA EUROPA",
+          "x": 455,
+          "y": 385,
+          "rot": -0.01
+        },
+        {
+          "start": 94.5,
+          "end": 103.3,
+          "style": "stat",
+          "kicker": "AUGE MONGOL · PAX MONGOLICA",
+          "headline": "~24 MILHÕES DE KM²",
+          "sub": "O MAIOR IMPÉRIO CONTÍGUO DA HISTÓRIA HUMANA",
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        }
+      ]
+    }
+  },
+  "map": {
+    "dataFile": "maps_world.js",
+    "focusCountry": "Mongolia",
+    "projection": {
+      "minLon": 26,
+      "maxLon": 136,
+      "minLat": 20,
+      "maxLat": 64
+    },
+    "camera": {
+      "startLon": 102.0,
+      "startLat": 47.0,
+      "startZoom": 4.2,
+      "focusZoom": 2.35,
+      "act3StartLon": 106.0,
+      "act3StartLat": 43.0,
+      "act3StartZoom": 1.45,
+      "endLon": 76.0,
+      "endLat": 45.0,
+      "endZoom": 0.82
+    },
+    "cameraWaypoints": [
+      {
+        "t": 33.1,
+        "lon": 106.0,
+        "lat": 43.0,
+        "zoom": 1.45
+      },
+      {
+        "t": 41.5,
+        "lon": 109.5,
+        "lat": 39.5,
+        "zoom": 1.4
+      },
+      {
+        "t": 52.5,
+        "lon": 78.0,
+        "lat": 43.0,
+        "zoom": 1.25
+      },
+      {
+        "t": 61.0,
+        "lon": 66.0,
+        "lat": 41.0,
+        "zoom": 1.38
+      },
+      {
+        "t": 72.0,
+        "lon": 48.0,
+        "lat": 41.5,
+        "zoom": 1.25
+      },
+      {
+        "t": 86.0,
+        "lon": 76.0,
+        "lat": 45.0,
+        "zoom": 0.85
+      },
+      {
+        "t": 103.9,
+        "lon": 76.0,
+        "lat": 45.0,
+        "zoom": 0.82
+      }
+    ],
+    "focusPoint": {
+      "lon": 102.8,
+      "lat": 47.2
+    },
+    "mountainBelts": [
+      {
+        "lon": 88.0,
+        "lat": 47.0,
+        "rx": 140,
+        "ry": 42,
+        "rot": 0.35,
+        "label": "MONTES ALTAI"
+      },
+      {
+        "lon": 86.0,
+        "lat": 30.5,
+        "rx": 240,
+        "ry": 56,
+        "rot": 0.16,
+        "label": "HIMALAIA"
+      },
+      {
+        "lon": 104.5,
+        "lat": 42.5,
+        "rx": 160,
+        "ry": 40,
+        "rot": -0.05,
+        "label": "DESERTO DE GOBI"
+      },
+      {
+        "lon": 44.5,
+        "lat": 42.6,
+        "rx": 115,
+        "ry": 28,
+        "rot": 0.35,
+        "label": "CÁUCASO"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "MAR CÁSPIO",
+        "lon": 51.0,
+        "lat": 41.8,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "MAR NEGRO",
+        "lon": 34.0,
+        "lat": 43.2,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "MAR DA CHINA",
+        "lon": 124.5,
+        "lat": 31.0,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "MONGÓLIA",
+        "lon": 103.5,
+        "lat": 47.5,
+        "size": 18,
+        "italic": false
+      },
+      {
+        "text": "CHINA",
+        "lon": 106.0,
+        "lat": 34.5,
+        "size": 21,
+        "italic": false
+      },
+      {
+        "text": "ÁSIA CENTRAL",
+        "lon": 66.0,
+        "lat": 44.0,
+        "size": 17,
+        "italic": false
+      },
+      {
+        "text": "PÉRSIA",
+        "lon": 54.0,
+        "lat": 33.0,
+        "size": 18,
+        "italic": false
+      },
+      {
+        "text": "RÚSSIA",
+        "lon": 46.0,
+        "lat": 55.0,
+        "size": 19,
+        "italic": false
+      }
+    ],
+    "homelandPolygon": [
+      [
+        88.5,
+        49.5
+      ],
+      [
+        104.0,
+        51.5
+      ],
+      [
+        119.0,
+        48.0
+      ],
+      [
+        114.0,
+        42.5
+      ],
+      [
+        98.0,
+        42.5
+      ],
+      [
+        88.0,
+        46.5
+      ]
+    ],
+    "territories": [
+      {
+        "id": "mongolia_nucleo",
+        "label": "Mongólia (Núcleo do Império)",
+        "year": "1206",
+        "role": "attacker",
+        "revealDir": "fade",
+        "start": 33.15,
+        "end": 34.4,
+        "countries": [
+          "Mongolia"
+        ]
+      },
+      {
+        "id": "china_jin_xia",
+        "label": "China (Xia Ocidental & Dinastia Jin)",
+        "year": "1209–15",
+        "role": "attacked",
+        "revealDir": "south",
+        "start": 40.5,
+        "end": 49.5,
+        "countries": [
+          "China"
+        ]
+      },
+      {
+        "id": "imperio_corasmio",
+        "label": "Ásia Central (Império Corásmio)",
+        "year": "1219–21",
+        "role": "attacked",
+        "revealDir": "west",
+        "start": 59.2,
+        "end": 68.5,
+        "countries": [
+          "Kazakhstan",
+          "Uzbekistan",
+          "Turkmenistan",
+          "Kyrgyzstan",
+          "Tajikistan",
+          "Afghanistan"
+        ]
+      },
+      {
+        "id": "persia_caucaso",
+        "label": "Pérsia & Cáucaso",
+        "year": "1221–23",
+        "role": "attacked",
+        "revealDir": "west",
+        "start": 72.3,
+        "end": 79.8,
+        "countries": [
+          "Iran",
+          "Azerbaijan",
+          "Georgia",
+          "Armenia"
+        ]
+      },
+      {
+        "id": "herdeiros_auge",
+        "label": "Expansão dos Herdeiros (Pax Mongolica)",
+        "year": "1227–79",
+        "role": "allied",
+        "revealDir": "fade",
+        "start": 92.6,
+        "end": 99.5,
+        "countries": [
+          "Russia",
+          "Ukraine",
+          "Iraq",
+          "North Korea",
+          "South Korea"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "campanha_china",
+        "label": "Ofensiva contra Xia Ocidental & Pequim (1209–15)",
+        "style": "solid",
+        "start": 39.8,
+        "end": 49.2,
+        "points": [
+          [
+            102.8,
+            47.2
+          ],
+          [
+            106.2,
+            40.5
+          ],
+          [
+            111.5,
+            39.8
+          ],
+          [
+            116.4,
+            39.9
+          ]
+        ]
+      },
+      {
+        "id": "campanha_corasmia",
+        "label": "Ofensiva Relâmpago na Ásia Central (1219–21)",
+        "style": "solid",
+        "start": 59.0,
+        "end": 68.2,
+        "points": [
+          [
+            98.0,
+            47.0
+          ],
+          [
+            82.0,
+            45.5
+          ],
+          [
+            71.5,
+            42.8
+          ],
+          [
+            66.9,
+            39.6
+          ],
+          [
+            64.4,
+            39.8
+          ]
+        ]
+      },
+      {
+        "id": "campanha_persia",
+        "label": "Avanço sobre a Pérsia (1221)",
+        "style": "solid",
+        "start": 72.0,
+        "end": 75.5,
+        "points": [
+          [
+            64.4,
+            39.8
+          ],
+          [
+            59.6,
+            36.3
+          ],
+          [
+            51.4,
+            35.7
+          ]
+        ]
+      },
+      {
+        "id": "incursao_subutai",
+        "label": "Expedição de Subutai & Jebe até o Rio Kalka (1221–23)",
+        "style": "dashed",
+        "start": 75.5,
+        "end": 83.8,
+        "points": [
+          [
+            51.4,
+            35.7
+          ],
+          [
+            46.3,
+            39.8
+          ],
+          [
+            44.8,
+            42.5
+          ],
+          [
+            41.5,
+            45.5
+          ],
+          [
+            37.6,
+            47.2
+          ]
+        ]
+      },
+      {
+        "id": "expansao_oeste_herdeiros",
+        "label": "Expansão dos Herdeiros (Rússia & Bagdá)",
+        "style": "dashed",
+        "start": 92.8,
+        "end": 99.2,
+        "points": [
+          [
+            66.9,
+            39.6
+          ],
+          [
+            52.0,
+            49.0
+          ],
+          [
+            37.6,
+            55.7
+          ]
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "KARAKORUM",
+        "lon": 102.8,
+        "lat": 47.2,
+        "appearAt": 2.5,
+        "major": true
+      },
+      {
+        "name": "PEQUIM",
+        "lon": 116.4,
+        "lat": 39.9,
+        "appearAt": 47.4,
+        "major": true
+      },
+      {
+        "name": "SAMARCANDA",
+        "lon": 66.9,
+        "lat": 39.6,
+        "appearAt": 66.8,
+        "major": true
+      },
+      {
+        "name": "RIO KALKA",
+        "lon": 37.6,
+        "lat": 47.2,
+        "appearAt": 82.0,
+        "major": true
+      },
+      {
+        "name": "MOSCOU",
+        "lon": 37.6,
+        "lat": 55.7,
+        "appearAt": 94.0,
+        "major": false
+      }
+    ]
+  },
+  "sfxCues": [
+    {
+      "time": 0.55,
+      "type": "paper_slide",
+      "gain": 0.45
+    },
+    {
+      "time": 7.5,
+      "type": "stamp_tick",
+      "gain": 0.52
+    },
+    {
+      "time": 9.7,
+      "type": "pen_scratch",
+      "gain": 0.46
+    },
+    {
+      "time": 16.45,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 18.15,
+      "type": "highlighter_swipe",
+      "gain": 0.62
+    },
+    {
+      "time": 33.1,
+      "type": "camera_whoosh",
+      "gain": 0.52
+    },
+    {
+      "time": 39.9,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 43.3,
+      "type": "stamp_tick",
+      "gain": 0.45
+    },
+    {
+      "time": 47.8,
+      "type": "pen_scratch",
+      "gain": 0.46
+    },
+    {
+      "time": 52.6,
+      "type": "camera_whoosh",
+      "gain": 0.44
+    },
+    {
+      "time": 59.3,
+      "type": "stamp_tick",
+      "gain": 0.48
+    },
+    {
+      "time": 61.8,
+      "type": "pen_scratch",
+      "gain": 0.5
+    },
+    {
+      "time": 72.2,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 75.5,
+      "type": "highlighter_swipe",
+      "gain": 0.48
+    },
+    {
+      "time": 82.4,
+      "type": "stamp_tick",
+      "gain": 0.48
+    },
+    {
+      "time": 86.2,
+      "type": "camera_whoosh",
+      "gain": 0.46
+    },
+    {
+      "time": 94.6,
+      "type": "stamp_tick",
+      "gain": 0.58
+    },
+    {
+      "time": 103.9,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 104.4,
+      "type": "highlighter_swipe",
+      "gain": 0.48
+    }
+  ]
+}

@@ -1,0 +1,1820 @@
+{
+  "id": "imperio_romano",
+  "title": "Como surgiu o Império Romano",
+  "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+  "duration": 102.82,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitles": {
+    "enabled": true
+  },
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#E3DAC4",
+    "land": "#F6F1E5",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "Segundo a tradição, em 753 antes de Cristo, Roma nasceu como uma pequena aldeia às margens do Rio Tibre, na Península Itálica. Por séculos, ninguém imaginava que aquela cidade governaria todo o Mediterrâneo. Após derrotar Cartago e conquistar a Grécia, a República Romana entrou em guerras civis sangrentas. Em 27 antes de Cristo, Otaviano venceu seus rivais, recebeu o título de Augusto e transformou a república no Império Romano. Com legiões disciplinadas e uma rede monumental de estradas, Roma anexou a Península Ibérica, a Gália, a Grécia e o Egito, transformando o Mar Mediterrâneo em um lago romano: o Mare Nostrum. Durante a Pax Romana, o império viveu dois séculos de expansão comercial, leis escritas e grandes obras urbanas. Em 117 depois de Cristo, sob o imperador Trajano, Roma atingiu sua extensão máxima: da Britânia até a Mesopotâmia. Mas um território tão vasto tornou-se difícil de governar e defender. Em 395, o império dividiu-se definitivamente em Ocidente e Oriente, enfrentando crises econômicas e pressões nas fronteiras. No auge, o Império Romano reuniu cerca de sessenta milhões de habitantes em cinco milhões de quilômetros quadrados, espalhando o latim, o direito romano e a engenharia por toda a Europa. Em 476 depois de Cristo, o Império Romano do Ocidente caiu, enquanto o Oriente sobreviveu por mais mil anos como Império Bizantino. Assim, uma pequena aldeia no Tibre se transformou no alicerce da civilização ocidental.",
+    "voice": "pt-BR-AntonioNeural",
+    "rate": "+0%",
+    "pitch": "-2Hz",
+    "leadIn": 0.65,
+    "autoDuration": true,
+    "segments": [
+      {
+        "id": "cap1_roma",
+        "start": 0.65,
+        "rate": "+0%",
+        "text": "Segundo a tradição, em 753 antes de Cristo, Roma nasceu como uma pequena aldeia às margens do Rio Tibre, na Península Itálica. Por séculos, ninguém imaginava que aquela cidade governaria todo o Mediterrâneo."
+      },
+      {
+        "id": "cap2_augusto",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Após derrotar Cartago e conquistar a Grécia, a República Romana entrou em guerras civis sangrentas. Em 27 antes de Cristo, Otaviano venceu seus rivais, recebeu o título de Augusto e transformou a república no Império Romano."
+      },
+      {
+        "id": "cap3_mare_nostrum",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Com legiões disciplinadas e uma rede monumental de estradas, Roma anexou a Península Ibérica, a Gália, a Grécia e o Egito, transformando o Mar Mediterrâneo em um lago romano: o Mare Nostrum."
+      },
+      {
+        "id": "cap4_trajano",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Durante a Pax Romana, o império viveu dois séculos de expansão comercial, leis escritas e grandes obras urbanas. Em 117 depois de Cristo, sob o imperador Trajano, Roma atingiu sua extensão máxima: da Britânia até a Mesopotâmia."
+      },
+      {
+        "id": "cap5_divisao",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Mas um território tão vasto tornou-se difícil de governar e defender. Em 395, o império dividiu-se definitivamente em Ocidente e Oriente, enfrentando crises econômicas e pressões nas fronteiras."
+      },
+      {
+        "id": "cap6_impacto",
+        "gapBefore": 0.55,
+        "rate": "-2%",
+        "text": "No auge, o Império Romano reuniu cerca de sessenta milhões de habitantes em cinco milhões de quilômetros quadrados, espalhando o latim, o direito romano e a engenharia por toda a Europa."
+      },
+      {
+        "id": "cap7_conclusao",
+        "gapBefore": 0.55,
+        "rate": "-2%",
+        "text": "Em 476 depois de Cristo, o Império Romano do Ocidente caiu, enquanto o Oriente sobreviveu por mais mil anos como Império Bizantino. Assim, uma pequena aldeia no Tibre se transformou no alicerce da civilização ocidental."
+      }
+    ],
+    "audioFile": "assets/audio/imperio_romano_narration.mp3",
+    "mixAudioFile": "assets/audio/imperio_romano_mix.mp3",
+    "voiceEnd": 99.465,
+    "wordTimings": [
+      {
+        "word": "Segundo",
+        "start": 0.75,
+        "end": 1.262
+      },
+      {
+        "word": "a",
+        "start": 1.275,
+        "end": 1.312
+      },
+      {
+        "word": "tradição",
+        "start": 1.325,
+        "end": 1.875
+      },
+      {
+        "word": "em",
+        "start": 2.138,
+        "end": 2.225
+      },
+      {
+        "word": "753",
+        "start": 2.237,
+        "end": 2.912
+      },
+      {
+        "word": "antes",
+        "start": 2.912,
+        "end": 4.038
+      },
+      {
+        "word": "de",
+        "start": 4.05,
+        "end": 4.162
+      },
+      {
+        "word": "Cristo",
+        "start": 4.175,
+        "end": 4.612
+      },
+      {
+        "word": "Roma",
+        "start": 4.887,
+        "end": 5.187
+      },
+      {
+        "word": "nasceu",
+        "start": 5.2,
+        "end": 5.6
+      },
+      {
+        "word": "como",
+        "start": 5.613,
+        "end": 5.838
+      },
+      {
+        "word": "uma",
+        "start": 5.85,
+        "end": 6.025
+      },
+      {
+        "word": "pequena",
+        "start": 6.038,
+        "end": 6.4
+      },
+      {
+        "word": "aldeia",
+        "start": 6.413,
+        "end": 6.762
+      },
+      {
+        "word": "às",
+        "start": 6.775,
+        "end": 6.9
+      },
+      {
+        "word": "margens",
+        "start": 6.913,
+        "end": 7.35
+      },
+      {
+        "word": "do",
+        "start": 7.363,
+        "end": 7.462
+      },
+      {
+        "word": "Rio",
+        "start": 7.475,
+        "end": 7.7
+      },
+      {
+        "word": "Tibre",
+        "start": 7.712,
+        "end": 8.113
+      },
+      {
+        "word": "na",
+        "start": 8.4,
+        "end": 8.525
+      },
+      {
+        "word": "Península",
+        "start": 8.538,
+        "end": 9.062
+      },
+      {
+        "word": "Itálica",
+        "start": 9.075,
+        "end": 9.6
+      },
+      {
+        "word": "Por",
+        "start": 10.462,
+        "end": 10.638
+      },
+      {
+        "word": "séculos",
+        "start": 10.65,
+        "end": 11.263
+      },
+      {
+        "word": "ninguém",
+        "start": 11.437,
+        "end": 11.912
+      },
+      {
+        "word": "imaginava",
+        "start": 11.925,
+        "end": 12.538
+      },
+      {
+        "word": "que",
+        "start": 12.55,
+        "end": 12.638
+      },
+      {
+        "word": "aquela",
+        "start": 12.65,
+        "end": 12.912
+      },
+      {
+        "word": "cidade",
+        "start": 12.925,
+        "end": 13.35
+      },
+      {
+        "word": "governaria",
+        "start": 13.363,
+        "end": 13.975
+      },
+      {
+        "word": "todo",
+        "start": 13.988,
+        "end": 14.3
+      },
+      {
+        "word": "o",
+        "start": 14.312,
+        "end": 14.325
+      },
+      {
+        "word": "Mediterrâneo",
+        "start": 14.338,
+        "end": 15.05
+      },
+      {
+        "word": "Após",
+        "start": 15.855,
+        "end": 16.255
+      },
+      {
+        "word": "derrotar",
+        "start": 16.267,
+        "end": 16.742
+      },
+      {
+        "word": "Cartago",
+        "start": 16.755,
+        "end": 17.33
+      },
+      {
+        "word": "e",
+        "start": 17.342,
+        "end": 17.38
+      },
+      {
+        "word": "conquistar",
+        "start": 17.392,
+        "end": 17.867
+      },
+      {
+        "word": "a",
+        "start": 17.88,
+        "end": 17.93
+      },
+      {
+        "word": "Grécia",
+        "start": 17.943,
+        "end": 18.38
+      },
+      {
+        "word": "a",
+        "start": 18.643,
+        "end": 18.705
+      },
+      {
+        "word": "República",
+        "start": 18.717,
+        "end": 19.28
+      },
+      {
+        "word": "Romana",
+        "start": 19.293,
+        "end": 19.705
+      },
+      {
+        "word": "entrou",
+        "start": 19.717,
+        "end": 19.968
+      },
+      {
+        "word": "em",
+        "start": 19.98,
+        "end": 20.055
+      },
+      {
+        "word": "guerras",
+        "start": 20.067,
+        "end": 20.455
+      },
+      {
+        "word": "civis",
+        "start": 20.468,
+        "end": 20.817
+      },
+      {
+        "word": "sangrentas",
+        "start": 20.83,
+        "end": 21.567
+      },
+      {
+        "word": "Em",
+        "start": 22.43,
+        "end": 22.605
+      },
+      {
+        "word": "27",
+        "start": 22.617,
+        "end": 22.871
+      },
+      {
+        "word": "antes",
+        "start": 22.871,
+        "end": 23.505
+      },
+      {
+        "word": "de",
+        "start": 23.518,
+        "end": 23.617
+      },
+      {
+        "word": "Cristo",
+        "start": 23.63,
+        "end": 24.08
+      },
+      {
+        "word": "Otaviano",
+        "start": 24.292,
+        "end": 24.905
+      },
+      {
+        "word": "venceu",
+        "start": 24.917,
+        "end": 25.33
+      },
+      {
+        "word": "seus",
+        "start": 25.343,
+        "end": 25.53
+      },
+      {
+        "word": "rivais",
+        "start": 25.542,
+        "end": 26.055
+      },
+      {
+        "word": "recebeu",
+        "start": 26.305,
+        "end": 26.793
+      },
+      {
+        "word": "o",
+        "start": 26.805,
+        "end": 26.855
+      },
+      {
+        "word": "título",
+        "start": 26.868,
+        "end": 27.243
+      },
+      {
+        "word": "de",
+        "start": 27.255,
+        "end": 27.317
+      },
+      {
+        "word": "Augusto",
+        "start": 27.33,
+        "end": 27.755
+      },
+      {
+        "word": "e",
+        "start": 27.767,
+        "end": 27.792
+      },
+      {
+        "word": "transformou",
+        "start": 27.805,
+        "end": 28.33
+      },
+      {
+        "word": "a",
+        "start": 28.343,
+        "end": 28.393
+      },
+      {
+        "word": "república",
+        "start": 28.405,
+        "end": 28.968
+      },
+      {
+        "word": "no",
+        "start": 28.98,
+        "end": 29.055
+      },
+      {
+        "word": "Império",
+        "start": 29.067,
+        "end": 29.455
+      },
+      {
+        "word": "Romano",
+        "start": 29.468,
+        "end": 29.955
+      },
+      {
+        "word": "Com",
+        "start": 30.757,
+        "end": 30.944
+      },
+      {
+        "word": "legiões",
+        "start": 30.957,
+        "end": 31.395
+      },
+      {
+        "word": "disciplinadas",
+        "start": 31.407,
+        "end": 32.107
+      },
+      {
+        "word": "e",
+        "start": 32.119,
+        "end": 32.244
+      },
+      {
+        "word": "uma",
+        "start": 32.257,
+        "end": 32.432
+      },
+      {
+        "word": "rede",
+        "start": 32.445,
+        "end": 32.719
+      },
+      {
+        "word": "monumental",
+        "start": 32.732,
+        "end": 33.332
+      },
+      {
+        "word": "de",
+        "start": 33.345,
+        "end": 33.42
+      },
+      {
+        "word": "estradas",
+        "start": 33.432,
+        "end": 33.994
+      },
+      {
+        "word": "Roma",
+        "start": 34.257,
+        "end": 34.545
+      },
+      {
+        "word": "anexou",
+        "start": 34.557,
+        "end": 34.932
+      },
+      {
+        "word": "a",
+        "start": 34.944,
+        "end": 35.007
+      },
+      {
+        "word": "Península",
+        "start": 35.019,
+        "end": 35.519
+      },
+      {
+        "word": "Ibérica",
+        "start": 35.532,
+        "end": 36.019
+      },
+      {
+        "word": "a",
+        "start": 36.194,
+        "end": 36.282
+      },
+      {
+        "word": "Gália",
+        "start": 36.295,
+        "end": 36.62
+      },
+      {
+        "word": "a",
+        "start": 36.857,
+        "end": 36.945
+      },
+      {
+        "word": "Grécia",
+        "start": 36.957,
+        "end": 37.407
+      },
+      {
+        "word": "e",
+        "start": 37.42,
+        "end": 37.469
+      },
+      {
+        "word": "o",
+        "start": 37.482,
+        "end": 37.557
+      },
+      {
+        "word": "Egito",
+        "start": 37.569,
+        "end": 37.982
+      },
+      {
+        "word": "transformando",
+        "start": 38.219,
+        "end": 38.895
+      },
+      {
+        "word": "o",
+        "start": 38.907,
+        "end": 38.932
+      },
+      {
+        "word": "Mar",
+        "start": 38.944,
+        "end": 39.132
+      },
+      {
+        "word": "Mediterrâneo",
+        "start": 39.145,
+        "end": 39.82
+      },
+      {
+        "word": "em",
+        "start": 39.832,
+        "end": 39.895
+      },
+      {
+        "word": "um",
+        "start": 39.907,
+        "end": 40.02
+      },
+      {
+        "word": "lago",
+        "start": 40.032,
+        "end": 40.307
+      },
+      {
+        "word": "romano",
+        "start": 40.319,
+        "end": 40.782
+      },
+      {
+        "word": "o",
+        "start": 41.095,
+        "end": 41.169
+      },
+      {
+        "word": "Mare",
+        "start": 41.182,
+        "end": 41.444
+      },
+      {
+        "word": "Nostrum",
+        "start": 41.457,
+        "end": 41.907
+      },
+      {
+        "word": "Durante",
+        "start": 42.662,
+        "end": 43.112
+      },
+      {
+        "word": "a",
+        "start": 43.124,
+        "end": 43.187
+      },
+      {
+        "word": "Pax",
+        "start": 43.199,
+        "end": 43.462
+      },
+      {
+        "word": "Romana",
+        "start": 43.474,
+        "end": 43.937
+      },
+      {
+        "word": "o",
+        "start": 44.212,
+        "end": 44.274
+      },
+      {
+        "word": "império",
+        "start": 44.287,
+        "end": 44.712
+      },
+      {
+        "word": "viveu",
+        "start": 44.725,
+        "end": 45.0
+      },
+      {
+        "word": "dois",
+        "start": 45.012,
+        "end": 45.3
+      },
+      {
+        "word": "séculos",
+        "start": 45.312,
+        "end": 45.75
+      },
+      {
+        "word": "de",
+        "start": 45.762,
+        "end": 45.837
+      },
+      {
+        "word": "expansão",
+        "start": 45.85,
+        "end": 46.337
+      },
+      {
+        "word": "comercial",
+        "start": 46.35,
+        "end": 46.974
+      },
+      {
+        "word": "leis",
+        "start": 47.262,
+        "end": 47.487
+      },
+      {
+        "word": "escritas",
+        "start": 47.5,
+        "end": 48.025
+      },
+      {
+        "word": "e",
+        "start": 48.037,
+        "end": 48.149
+      },
+      {
+        "word": "grandes",
+        "start": 48.162,
+        "end": 48.512
+      },
+      {
+        "word": "obras",
+        "start": 48.525,
+        "end": 48.887
+      },
+      {
+        "word": "urbanas",
+        "start": 48.9,
+        "end": 49.6
+      },
+      {
+        "word": "Em",
+        "start": 50.462,
+        "end": 50.624
+      },
+      {
+        "word": "117",
+        "start": 50.637,
+        "end": 51.074
+      },
+      {
+        "word": "depois",
+        "start": 51.074,
+        "end": 51.949
+      },
+      {
+        "word": "de",
+        "start": 51.962,
+        "end": 52.075
+      },
+      {
+        "word": "Cristo",
+        "start": 52.087,
+        "end": 52.512
+      },
+      {
+        "word": "sob",
+        "start": 52.824,
+        "end": 53.037
+      },
+      {
+        "word": "o",
+        "start": 53.05,
+        "end": 53.075
+      },
+      {
+        "word": "imperador",
+        "start": 53.087,
+        "end": 53.599
+      },
+      {
+        "word": "Trajano",
+        "start": 53.612,
+        "end": 54.124
+      },
+      {
+        "word": "Roma",
+        "start": 54.425,
+        "end": 54.712
+      },
+      {
+        "word": "atingiu",
+        "start": 54.724,
+        "end": 55.15
+      },
+      {
+        "word": "sua",
+        "start": 55.162,
+        "end": 55.299
+      },
+      {
+        "word": "extensão",
+        "start": 55.312,
+        "end": 55.824
+      },
+      {
+        "word": "máxima",
+        "start": 55.837,
+        "end": 56.312
+      },
+      {
+        "word": "da",
+        "start": 56.587,
+        "end": 56.687
+      },
+      {
+        "word": "Britânia",
+        "start": 56.699,
+        "end": 57.187
+      },
+      {
+        "word": "até",
+        "start": 57.199,
+        "end": 57.437
+      },
+      {
+        "word": "a",
+        "start": 57.449,
+        "end": 57.487
+      },
+      {
+        "word": "Mesopotâmia",
+        "start": 57.5,
+        "end": 58.324
+      },
+      {
+        "word": "Mas",
+        "start": 59.082,
+        "end": 59.282
+      },
+      {
+        "word": "um",
+        "start": 59.294,
+        "end": 59.457
+      },
+      {
+        "word": "território",
+        "start": 59.469,
+        "end": 59.97
+      },
+      {
+        "word": "tão",
+        "start": 59.982,
+        "end": 60.194
+      },
+      {
+        "word": "vasto",
+        "start": 60.207,
+        "end": 60.632
+      },
+      {
+        "word": "tornou-se",
+        "start": 60.645,
+        "end": 61.107
+      },
+      {
+        "word": "difícil",
+        "start": 61.12,
+        "end": 61.595
+      },
+      {
+        "word": "de",
+        "start": 61.607,
+        "end": 61.67
+      },
+      {
+        "word": "governar",
+        "start": 61.682,
+        "end": 62.195
+      },
+      {
+        "word": "e",
+        "start": 62.207,
+        "end": 62.245
+      },
+      {
+        "word": "defender",
+        "start": 62.257,
+        "end": 62.782
+      },
+      {
+        "word": "Em",
+        "start": 63.644,
+        "end": 63.819
+      },
+      {
+        "word": "395",
+        "start": 63.832,
+        "end": 65.269
+      },
+      {
+        "word": "o",
+        "start": 65.557,
+        "end": 65.62
+      },
+      {
+        "word": "império",
+        "start": 65.632,
+        "end": 66.032
+      },
+      {
+        "word": "dividiu-se",
+        "start": 66.044,
+        "end": 66.594
+      },
+      {
+        "word": "definitivamente",
+        "start": 66.607,
+        "end": 67.482
+      },
+      {
+        "word": "em",
+        "start": 67.494,
+        "end": 67.569
+      },
+      {
+        "word": "Ocidente",
+        "start": 67.582,
+        "end": 68.057
+      },
+      {
+        "word": "e",
+        "start": 68.07,
+        "end": 68.082
+      },
+      {
+        "word": "Oriente",
+        "start": 68.095,
+        "end": 68.582
+      },
+      {
+        "word": "enfrentando",
+        "start": 68.832,
+        "end": 69.469
+      },
+      {
+        "word": "crises",
+        "start": 69.482,
+        "end": 69.794
+      },
+      {
+        "word": "econômicas",
+        "start": 69.807,
+        "end": 70.432
+      },
+      {
+        "word": "e",
+        "start": 70.445,
+        "end": 70.57
+      },
+      {
+        "word": "pressões",
+        "start": 70.582,
+        "end": 71.082
+      },
+      {
+        "word": "nas",
+        "start": 71.095,
+        "end": 71.245
+      },
+      {
+        "word": "fronteiras",
+        "start": 71.257,
+        "end": 71.932
+      },
+      {
+        "word": "No",
+        "start": 72.737,
+        "end": 72.942
+      },
+      {
+        "word": "auge",
+        "start": 72.954,
+        "end": 73.311
+      },
+      {
+        "word": "o",
+        "start": 73.567,
+        "end": 73.617
+      },
+      {
+        "word": "Império",
+        "start": 73.63,
+        "end": 74.052
+      },
+      {
+        "word": "Romano",
+        "start": 74.064,
+        "end": 74.459
+      },
+      {
+        "word": "reuniu",
+        "start": 74.472,
+        "end": 74.867
+      },
+      {
+        "word": "cerca",
+        "start": 74.88,
+        "end": 75.275
+      },
+      {
+        "word": "de",
+        "start": 75.288,
+        "end": 75.377
+      },
+      {
+        "word": "sessenta",
+        "start": 75.391,
+        "end": 75.811
+      },
+      {
+        "word": "milhões",
+        "start": 75.825,
+        "end": 76.233
+      },
+      {
+        "word": "de",
+        "start": 76.245,
+        "end": 76.296
+      },
+      {
+        "word": "habitantes",
+        "start": 76.308,
+        "end": 76.844
+      },
+      {
+        "word": "em",
+        "start": 76.858,
+        "end": 77.049
+      },
+      {
+        "word": "cinco",
+        "start": 77.061,
+        "end": 77.445
+      },
+      {
+        "word": "milhões",
+        "start": 77.457,
+        "end": 77.877
+      },
+      {
+        "word": "de",
+        "start": 77.891,
+        "end": 77.98
+      },
+      {
+        "word": "quilômetros",
+        "start": 77.992,
+        "end": 78.541
+      },
+      {
+        "word": "quadrados",
+        "start": 78.553,
+        "end": 79.204
+      },
+      {
+        "word": "espalhando",
+        "start": 79.549,
+        "end": 80.034
+      },
+      {
+        "word": "o",
+        "start": 80.046,
+        "end": 80.058
+      },
+      {
+        "word": "latim",
+        "start": 80.072,
+        "end": 80.492
+      },
+      {
+        "word": "o",
+        "start": 80.799,
+        "end": 80.862
+      },
+      {
+        "word": "direito",
+        "start": 80.876,
+        "end": 81.245
+      },
+      {
+        "word": "romano",
+        "start": 81.257,
+        "end": 81.82
+      },
+      {
+        "word": "e",
+        "start": 81.832,
+        "end": 81.909
+      },
+      {
+        "word": "a",
+        "start": 81.921,
+        "end": 81.959
+      },
+      {
+        "word": "engenharia",
+        "start": 81.972,
+        "end": 82.584
+      },
+      {
+        "word": "por",
+        "start": 82.597,
+        "end": 82.775
+      },
+      {
+        "word": "toda",
+        "start": 82.788,
+        "end": 83.056
+      },
+      {
+        "word": "a",
+        "start": 83.07,
+        "end": 83.094
+      },
+      {
+        "word": "Europa",
+        "start": 83.108,
+        "end": 83.579
+      },
+      {
+        "word": "Em",
+        "start": 84.394,
+        "end": 84.534
+      },
+      {
+        "word": "476",
+        "start": 84.547,
+        "end": 85.151
+      },
+      {
+        "word": "depois",
+        "start": 85.151,
+        "end": 86.358
+      },
+      {
+        "word": "de",
+        "start": 86.371,
+        "end": 86.46
+      },
+      {
+        "word": "Cristo",
+        "start": 86.473,
+        "end": 86.932
+      },
+      {
+        "word": "o",
+        "start": 87.213,
+        "end": 87.302
+      },
+      {
+        "word": "Império",
+        "start": 87.315,
+        "end": 87.749
+      },
+      {
+        "word": "Romano",
+        "start": 87.761,
+        "end": 88.221
+      },
+      {
+        "word": "do",
+        "start": 88.233,
+        "end": 88.31
+      },
+      {
+        "word": "Ocidente",
+        "start": 88.323,
+        "end": 88.807
+      },
+      {
+        "word": "caiu",
+        "start": 88.82,
+        "end": 89.203
+      },
+      {
+        "word": "enquanto",
+        "start": 89.483,
+        "end": 89.917
+      },
+      {
+        "word": "o",
+        "start": 89.93,
+        "end": 89.942
+      },
+      {
+        "word": "Oriente",
+        "start": 89.955,
+        "end": 90.402
+      },
+      {
+        "word": "sobreviveu",
+        "start": 90.414,
+        "end": 91.001
+      },
+      {
+        "word": "por",
+        "start": 91.014,
+        "end": 91.18
+      },
+      {
+        "word": "mais",
+        "start": 91.192,
+        "end": 91.422
+      },
+      {
+        "word": "mil",
+        "start": 91.435,
+        "end": 91.69
+      },
+      {
+        "word": "anos",
+        "start": 91.703,
+        "end": 92.009
+      },
+      {
+        "word": "como",
+        "start": 92.022,
+        "end": 92.238
+      },
+      {
+        "word": "Império",
+        "start": 92.251,
+        "end": 92.647
+      },
+      {
+        "word": "Bizantino",
+        "start": 92.659,
+        "end": 93.335
+      },
+      {
+        "word": "Assim",
+        "start": 94.216,
+        "end": 94.714
+      },
+      {
+        "word": "uma",
+        "start": 94.995,
+        "end": 95.186
+      },
+      {
+        "word": "pequena",
+        "start": 95.199,
+        "end": 95.569
+      },
+      {
+        "word": "aldeia",
+        "start": 95.581,
+        "end": 95.951
+      },
+      {
+        "word": "no",
+        "start": 95.964,
+        "end": 96.079
+      },
+      {
+        "word": "Tibre",
+        "start": 96.091,
+        "end": 96.423
+      },
+      {
+        "word": "se",
+        "start": 96.436,
+        "end": 96.551
+      },
+      {
+        "word": "transformou",
+        "start": 96.563,
+        "end": 97.137
+      },
+      {
+        "word": "no",
+        "start": 97.15,
+        "end": 97.227
+      },
+      {
+        "word": "alicerce",
+        "start": 97.239,
+        "end": 97.826
+      },
+      {
+        "word": "da",
+        "start": 97.839,
+        "end": 97.941
+      },
+      {
+        "word": "civilização",
+        "start": 97.954,
+        "end": 98.63
+      },
+      {
+        "word": "ocidental",
+        "start": 98.643,
+        "end": 99.306
+      }
+    ],
+    "segmentBounds": [
+      {
+        "id": "cap1_roma",
+        "start": 0.65,
+        "speechStart": 0.75,
+        "speechEnd": 15.05,
+        "end": 15.205
+      },
+      {
+        "id": "cap2_augusto",
+        "start": 15.755,
+        "speechStart": 15.855,
+        "speechEnd": 29.955,
+        "end": 30.107
+      },
+      {
+        "id": "cap3_mare_nostrum",
+        "start": 30.657,
+        "speechStart": 30.757,
+        "speechEnd": 41.907,
+        "end": 42.062
+      },
+      {
+        "id": "cap4_trajano",
+        "start": 42.562,
+        "speechStart": 42.662,
+        "speechEnd": 58.324,
+        "end": 58.482
+      },
+      {
+        "id": "cap5_divisao",
+        "start": 58.982,
+        "speechStart": 59.082,
+        "speechEnd": 71.932,
+        "end": 72.087
+      },
+      {
+        "id": "cap6_impacto",
+        "start": 72.636,
+        "speechStart": 72.737,
+        "speechEnd": 83.579,
+        "end": 83.743
+      },
+      {
+        "id": "cap7_conclusao",
+        "start": 84.293,
+        "speechStart": 84.394,
+        "speechEnd": 99.306,
+        "end": 99.465
+      }
+    ]
+  },
+  "assets": {
+    "portraitCutout": "assets/augusto_cutout.png",
+    "portraitScale": 0.78,
+    "documentStamp": "SENATUS · 27 a.C.",
+    "documentTitle": "DO PRINCIPADO AO IMPÉRIO",
+    "documentExcerpt": "“Otaviano concentrou o comando militar e administrativo como Augusto, inaugurando dois séculos de estabilidade na Pax Romana.”",
+    "documentMeta": "ARQUIVO HISTÓRICO · ROMA & MEDITERRÂNEO · SÉC. I a.C."
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 15.45,
+      "atlasHeader": "ATLAS HISTÓRICO · MEDITERRÂNEO",
+      "regionLabel": "ITÁLIA · ROMA",
+      "coordinates": "41.9°N · 12.5°E · RIO TIBRE",
+      "bigYear": "753 a.C.",
+      "yearAppearAt": 2.2,
+      "caption": "753 a.C. · FUNDAÇÃO ÀS MARGENS DO TIBRE",
+      "callouts": [
+        {
+          "start": 6.8,
+          "end": 15.0,
+          "style": "note",
+          "kicker": "753–264 a.C. · LÁCIO",
+          "headline": "ORIGEM DE ROMA",
+          "sub": "DA ALDEIA NO TIBRE À UNIFICAÇÃO DA ITÁLIA",
+          "x": 540,
+          "y": 385,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "start": 15.45,
+      "end": 30.4,
+      "initialTag": "REPÚBLICA EM CRISE · 27 a.C.",
+      "initialName": "OTAVIANO",
+      "finalName": "IMPERADOR AUGUSTO",
+      "transformAt": 26.8,
+      "highlightAt": 27.3,
+      "roleTag": "NASCIMENTO DO IMPÉRIO ROMANO · PAX ROMANA"
+    },
+    "act3": {
+      "start": 30.4,
+      "end": 102.82,
+      "mapHeader": "EXPANSÃO MEDITERRÂNEA · 27 a.C.–476 d.C.",
+      "mapTitle": "IMPÉRIO ROMANO",
+      "legendAttacker": "ITÁLIA (NÚCLEO ROMANO)",
+      "legendTerritory": "PROVÍNCIAS IMPERIAIS (AUGE EM 117 d.C.)",
+      "legendRoutes": "ROTAS DAS LEGIÕES",
+      "legendDashed": "LINHA TRACEJADA: CAMPANHAS NA BRITÂNIA & ORIENTE",
+      "endCardAt": 94.0,
+      "holdSeconds": 2.8,
+      "finalTitle": "O legado do Império Romano",
+      "finalSubtitle": "753 a.C.–476 d.C. · O ALICERCE DO OCIDENTE",
+      "endDocStamp": "SPQR · MARE NOSTRUM",
+      "endDocTitle": "DO TIBRE A TRÊS CONTINENTES",
+      "endDocExcerpt": "O latim, o direito romano e a engenharia moldaram a Europa por milênios.",
+      "endDocMeta": "ARQUIVO HISTÓRICO · ANTIGUIDADE CLÁSSICA",
+      "yearStart": -27,
+      "yearEnd": 476,
+      "callouts": [
+        {
+          "start": 30.8,
+          "end": 41.9,
+          "style": "note",
+          "kicker": "SÉC. I a.C. · MARE NOSTRUM",
+          "headline": "LAGO ROMANO",
+          "sub": "HISPÂNIA, GÁLIA, GRÉCIA E EGITO SOB ROMA",
+          "x": 455,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "start": 42.7,
+          "end": 58.3,
+          "style": "note",
+          "kicker": "117 d.C. · IMPERADOR TRAJANO",
+          "headline": "EXTENSÃO MÁXIMA",
+          "sub": "DA BRITÂNIA ATÉ A MESOPOTÂMIA NA PAX ROMANA",
+          "x": 455,
+          "y": 385,
+          "rot": 0.012
+        },
+        {
+          "start": 59.1,
+          "end": 71.9,
+          "style": "note",
+          "kicker": "395 d.C. · FRAGMENTAÇÃO",
+          "headline": "OCIDENTE E ORIENTE",
+          "sub": "CRISES E INVASÕES FORÇAM A DIVISÃO IMPERIAL",
+          "x": 455,
+          "y": 385,
+          "rot": -0.01
+        },
+        {
+          "start": 72.7,
+          "end": 83.6,
+          "style": "stat",
+          "kicker": "AUGE DA PAX ROMANA · ~60 MILHÕES DE HAB.",
+          "headline": "5 MILHÕES DE KM²",
+          "sub": "LATIM, DIREITO ROMANO E ESTRADAS POR TODA A EUROPA",
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        }
+      ]
+    }
+  },
+  "map": {
+    "dataFile": "maps_world.js",
+    "focusCountry": "Italy",
+    "projection": {
+      "minLon": -10,
+      "maxLon": 45,
+      "minLat": 26,
+      "maxLat": 55
+    },
+    "camera": {
+      "startLon": 13.8,
+      "startLat": 41.9,
+      "startZoom": 3.2,
+      "focusZoom": 2.0,
+      "act3StartLon": 12.5,
+      "act3StartLat": 40.0,
+      "act3StartZoom": 1.35,
+      "endLon": 16.0,
+      "endLat": 40.0,
+      "endZoom": 0.92
+    },
+    "cameraWaypoints": [
+      {
+        "t": 30.4,
+        "lon": 12.5,
+        "lat": 40.0,
+        "zoom": 1.35
+      },
+      {
+        "t": 35.0,
+        "lon": 8.0,
+        "lat": 41.0,
+        "zoom": 1.15
+      },
+      {
+        "t": 43.0,
+        "lon": 16.0,
+        "lat": 41.5,
+        "zoom": 0.96
+      },
+      {
+        "t": 59.1,
+        "lon": 22.0,
+        "lat": 40.0,
+        "zoom": 1.05
+      },
+      {
+        "t": 72.7,
+        "lon": 16.0,
+        "lat": 40.0,
+        "zoom": 0.92
+      },
+      {
+        "t": 94.0,
+        "lon": 16.0,
+        "lat": 40.0,
+        "zoom": 0.9
+      }
+    ],
+    "focusPoint": {
+      "lon": 12.5,
+      "lat": 41.9
+    },
+    "mountainBelts": [
+      {
+        "lon": 10.5,
+        "lat": 46.5,
+        "rx": 140,
+        "ry": 34,
+        "rot": 0.12,
+        "label": "ALPES"
+      },
+      {
+        "lon": 0.5,
+        "lat": 42.7,
+        "rx": 90,
+        "ry": 24,
+        "rot": -0.1,
+        "label": "PIRINEUS"
+      },
+      {
+        "lon": 33.5,
+        "lat": 37.3,
+        "rx": 110,
+        "ry": 26,
+        "rot": -0.05,
+        "label": "MONTES TAURO"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "MARE NOSTRUM",
+        "lon": 17.5,
+        "lat": 35.2,
+        "size": 16,
+        "italic": true
+      },
+      {
+        "text": "ITÁLIA",
+        "lon": 13.5,
+        "lat": 42.5,
+        "size": 17,
+        "italic": false
+      },
+      {
+        "text": "GÁLIA",
+        "lon": 2.5,
+        "lat": 46.8,
+        "size": 18,
+        "italic": false
+      },
+      {
+        "text": "HISPÂNIA",
+        "lon": -4.0,
+        "lat": 40.2,
+        "size": 18,
+        "italic": false
+      },
+      {
+        "text": "BRITÂNIA",
+        "lon": -1.5,
+        "lat": 52.8,
+        "size": 16,
+        "italic": false
+      },
+      {
+        "text": "GRÉCIA",
+        "lon": 22.2,
+        "lat": 39.2,
+        "size": 16,
+        "italic": false
+      },
+      {
+        "text": "EGITO",
+        "lon": 30.2,
+        "lat": 27.8,
+        "size": 18,
+        "italic": false
+      }
+    ],
+    "homelandPolygon": [
+      [
+        8.0,
+        45.5
+      ],
+      [
+        16.5,
+        41.5
+      ],
+      [
+        15.5,
+        38.0
+      ],
+      [
+        11.0,
+        40.5
+      ]
+    ],
+    "territories": [
+      {
+        "id": "italia_nucleo",
+        "label": "Península Itálica (Núcleo Romano)",
+        "year": "264 a.C.",
+        "role": "attacker",
+        "revealDir": "fade",
+        "start": 30.4,
+        "end": 31.4,
+        "countries": [
+          "Italy"
+        ]
+      },
+      {
+        "id": "mediterraneo_ocidental_egito",
+        "label": "Hispânia, Gália, Grécia & Egito",
+        "year": "27 a.C.",
+        "role": "attacked",
+        "revealDir": "west",
+        "start": 32.0,
+        "end": 41.5,
+        "countries": [
+          "Spain",
+          "Portugal",
+          "France",
+          "Greece",
+          "Tunisia",
+          "Egypt"
+        ]
+      },
+      {
+        "id": "auge_trajano",
+        "label": "Extensão Máxima (Britânia à Mesopotâmia)",
+        "year": "117 d.C.",
+        "role": "attacked",
+        "revealDir": "east",
+        "start": 43.0,
+        "end": 58.0,
+        "countries": [
+          "United Kingdom",
+          "Belgium",
+          "Switzerland",
+          "Austria",
+          "Croatia",
+          "Serbia",
+          "Bulgaria",
+          "Romania",
+          "Turkey",
+          "Syria",
+          "Iraq",
+          "Jordan",
+          "Israel",
+          "Lebanon",
+          "Libya",
+          "Algeria",
+          "Morocco"
+        ]
+      },
+      {
+        "id": "imperio_oriente",
+        "label": "Império Romano do Oriente (Bizâncio)",
+        "year": "395 d.C.",
+        "role": "allied",
+        "revealDir": "east",
+        "start": 59.2,
+        "end": 71.5,
+        "countries": [
+          "Greece",
+          "Turkey",
+          "Bulgaria",
+          "Syria",
+          "Egypt"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "rota_ocidente",
+        "label": "Expansão à Gália & Hispânia",
+        "style": "solid",
+        "start": 31.5,
+        "end": 39.5,
+        "points": [
+          [
+            12.5,
+            41.9
+          ],
+          [
+            5.4,
+            43.3
+          ],
+          [
+            2.3,
+            47.0
+          ],
+          [
+            -3.7,
+            40.4
+          ]
+        ]
+      },
+      {
+        "id": "rota_mediterraneo_leste",
+        "label": "Conquista da Grécia & Egito",
+        "style": "solid",
+        "start": 34.0,
+        "end": 41.5,
+        "points": [
+          [
+            12.5,
+            41.9
+          ],
+          [
+            23.7,
+            38.0
+          ],
+          [
+            29.9,
+            31.2
+          ]
+        ]
+      },
+      {
+        "id": "rota_britania",
+        "label": "Campanhas na Britânia",
+        "style": "dashed",
+        "start": 44.0,
+        "end": 54.0,
+        "points": [
+          [
+            2.3,
+            47.0
+          ],
+          [
+            1.3,
+            51.1
+          ],
+          [
+            -1.5,
+            53.8
+          ]
+        ]
+      },
+      {
+        "id": "rota_mesopotamia",
+        "label": "Campanha de Trajano ao Oriente (117 d.C.)",
+        "style": "dashed",
+        "start": 48.0,
+        "end": 57.5,
+        "points": [
+          [
+            28.9,
+            41.0
+          ],
+          [
+            36.1,
+            36.2
+          ],
+          [
+            44.4,
+            33.1
+          ]
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "ROMA",
+        "lon": 12.5,
+        "lat": 41.9,
+        "appearAt": 2.0,
+        "major": true
+      },
+      {
+        "name": "CARTAGO",
+        "lon": 10.3,
+        "lat": 36.8,
+        "appearAt": 16.0,
+        "major": false
+      },
+      {
+        "name": "ALEXANDRIA",
+        "lon": 29.9,
+        "lat": 31.2,
+        "appearAt": 38.0,
+        "major": true
+      },
+      {
+        "name": "LONDINIUM",
+        "lon": -0.1,
+        "lat": 51.5,
+        "appearAt": 50.0,
+        "major": false
+      },
+      {
+        "name": "CONSTANTINOPLA",
+        "lon": 28.9,
+        "lat": 41.0,
+        "appearAt": 62.0,
+        "major": true
+      }
+    ]
+  },
+  "sfxCues": [
+    {
+      "time": 0.55,
+      "type": "paper_slide",
+      "gain": 0.45
+    },
+    {
+      "time": 2.24,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 6.8,
+      "type": "pen_scratch",
+      "gain": 0.45
+    },
+    {
+      "time": 15.45,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 27.3,
+      "type": "highlighter_swipe",
+      "gain": 0.62
+    },
+    {
+      "time": 30.4,
+      "type": "camera_whoosh",
+      "gain": 0.52
+    },
+    {
+      "time": 31.5,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 44.0,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 59.1,
+      "type": "highlighter_swipe",
+      "gain": 0.48
+    },
+    {
+      "time": 72.7,
+      "type": "stamp_tick",
+      "gain": 0.58
+    },
+    {
+      "time": 94.0,
+      "type": "paper_slide",
+      "gain": 0.55
+    }
+  ]
+}

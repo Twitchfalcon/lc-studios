@@ -1,0 +1,1102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>LC STUDIOS — Central de Estúdios &amp; Info dos Canais</title>
+  <meta name="theme-color" content="#0B0B0F" />
+  <link rel="icon" type="image/png" href="./assets/favicon-192.png" />
+  <link rel="apple-touch-icon" href="./assets/favicon-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #09090c;
+      --surface: #111116;
+      --surface-2: #17171f;
+      --surface-3: #1e1e28;
+      --border: #262634;
+      --border-strong: #38384a;
+      --ink: #f6f6f9;
+      --muted: #9898aa;
+      --subtle: #6b6b7d;
+      --white: #ffffff;
+      --gold: #f6cf3b;
+      --coral: #ff5268;
+      --mint: #34d399;
+      --sky: #38bdf8;
+      --header-h: 64px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      height: 100%;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    /* TOP NAVIGATION BAR — LC STUDIOS IDENTITY */
+    .lc-topbar {
+      height: var(--header-h);
+      flex: 0 0 var(--header-h);
+      background: rgba(11, 11, 15, 0.94);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+      padding: 0 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      z-index: 100;
+    }
+
+    .lc-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      cursor: pointer;
+      flex-shrink: 0;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .lc-logo-box {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: #ffffff;
+      display: grid;
+      place-items: center;
+      padding: 5px;
+      box-shadow: 0 0 0 1px rgba(255,255,255,0.14), 0 6px 18px rgba(0,0,0,0.45);
+      flex-shrink: 0;
+    }
+    .lc-logo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .lc-brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+    .lc-brand-name {
+      font-weight: 800;
+      font-size: 15px;
+      letter-spacing: 0.14em;
+      color: var(--white);
+    }
+    .lc-brand-sub {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    /* MAIN STUDIO TABS */
+    .lc-tabs {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 4px;
+      border-radius: 12px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .lc-tabs::-webkit-scrollbar { display: none; }
+
+    .lc-tab {
+      appearance: none;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 8px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      white-space: nowrap;
+      transition: all 0.16s ease;
+    }
+    .lc-tab:hover {
+      color: var(--white);
+      background: rgba(255, 255, 255, 0.05);
+    }
+    .lc-tab.active {
+      background: var(--white);
+      color: #09090c;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+    }
+    .lc-tab .tab-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+    .lc-tab .tab-pill {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      padding: 2px 6px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.08);
+      color: inherit;
+      opacity: 0.85;
+    }
+    .lc-tab.active .tab-pill {
+      background: rgba(9, 9, 12, 0.12);
+      color: #09090c;
+    }
+
+    .lc-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .lc-btn {
+      appearance: none;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-2);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 8px 12px;
+      border-radius: 9px;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.15s ease;
+      white-space: nowrap;
+    }
+    .lc-btn:hover {
+      background: var(--surface-3);
+      border-color: rgba(255,255,255,0.28);
+    }
+    .lc-btn.primary {
+      background: var(--white);
+      color: #09090c;
+      border-color: var(--white);
+    }
+    .lc-btn.primary:hover {
+      background: #e5e5ec;
+    }
+    .lc-btn.gold {
+      background: var(--gold);
+      color: #0c0c0e;
+      border-color: var(--gold);
+    }
+    .lc-btn.coral {
+      background: var(--coral);
+      color: #ffffff;
+      border-color: var(--coral);
+    }
+
+    /* VIEWPORT CONTAINER */
+    .lc-stage {
+      flex: 1 1 auto;
+      position: relative;
+      min-height: 0;
+      overflow: hidden;
+    }
+
+    .lc-view {
+      position: absolute;
+      inset: 0;
+      display: none;
+    }
+    .lc-view.active {
+      display: block;
+    }
+
+    /* ISOLATED STUDIO IFRAME VIEWS */
+    .studio-frame {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+      background: #0d0d11;
+    }
+
+    /* DASHBOARD / LC STUDIOS INFO VIEW */
+    .info-scroll {
+      height: 100%;
+      overflow-y: auto;
+      padding: 28px 28px 64px;
+      background:
+        radial-gradient(900px 420px at 12% -6%, rgba(246, 207, 59, 0.06), transparent 60%),
+        radial-gradient(820px 380px at 88% 0%, rgba(255, 82, 104, 0.06), transparent 58%),
+        var(--bg);
+    }
+
+    .info-wrap {
+      max-width: 1320px;
+      margin: 0 auto;
+    }
+
+    /* HERO */
+    .hero {
+      background: linear-gradient(135deg, #13131a 0%, #0e0e13 100%);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 30px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin-bottom: 22px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      right: -60px;
+      top: -60px;
+      width: 240px;
+      height: 240px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255,255,255,0.06), transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero-left {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      max-width: 720px;
+    }
+    .hero-emblem {
+      width: 72px;
+      height: 72px;
+      border-radius: 18px;
+      background: #ffffff;
+      padding: 12px;
+      flex-shrink: 0;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+    }
+    .hero-emblem img { width: 100%; height: 100%; object-fit: contain; display: block; }
+
+    .hero-kicker {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    .hero h1 {
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+    }
+    .hero p {
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+    .hero-meta {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 8px;
+      z-index: 1;
+    }
+    .status-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(52, 211, 153, 0.12);
+      border: 1px solid rgba(52, 211, 153, 0.3);
+      color: var(--mint);
+    }
+    .status-chip .pulse {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--mint);
+      box-shadow: 0 0 10px var(--mint);
+    }
+
+    /* GLOBAL KPI GRID */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-bottom: 26px;
+    }
+    .kpi-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 20px;
+    }
+    .kpi-label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    .kpi-val {
+      font-size: 30px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: var(--white);
+      line-height: 1.1;
+    }
+    .kpi-sub {
+      font-size: 12px;
+      color: var(--subtle);
+      margin-top: 6px;
+    }
+
+    /* SECTION HEADERS */
+    .sec-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin: 26px 0 14px;
+      flex-wrap: wrap;
+    }
+    .sec-title {
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .sec-hint {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    /* STUDIOS CARDS (SEPARATED) */
+    .studios-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 18px;
+    }
+
+    .studio-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      transition: transform 0.16s ease, border-color 0.16s ease;
+    }
+    .studio-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--border-strong);
+    }
+    .studio-card.ldf { border-top: 3px solid var(--gold); }
+    .studio-card.c2  { border-top: 3px solid var(--coral); }
+    .studio-card.future {
+      border: 1.5px dashed var(--border-strong);
+      background: rgba(17, 17, 22, 0.45);
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      min-height: 280px;
+    }
+
+    .studio-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .studio-id {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+    }
+    .studio-avatar {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      object-fit: cover;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-2);
+      flex-shrink: 0;
+      display: grid;
+      place-items: center;
+      font-weight: 900;
+      font-size: 18px;
+    }
+    .studio-name {
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .studio-niche {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .badge {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      padding: 4px 9px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .badge.active { background: rgba(52,211,153,0.14); color: var(--mint); border: 1px solid rgba(52,211,153,0.3); }
+    .badge.draft  { background: rgba(255,82,104,0.14); color: #ff8091; border: 1px solid rgba(255,82,104,0.3); }
+    .badge.gold   { background: rgba(246,207,59,0.14); color: var(--gold); border: 1px solid rgba(246,207,59,0.3); }
+
+    .mini-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+    .mini-stat {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+    }
+    .mini-stat strong {
+      display: block;
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--white);
+    }
+    .mini-stat span {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .recent-list {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .recent-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 8px 11px;
+      border-radius: 10px;
+      background: var(--surface-2);
+      border: 1px solid rgba(255,255,255,0.04);
+      font-size: 12.5px;
+    }
+    .recent-item .r-title {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      font-weight: 600;
+    }
+    .recent-item .r-meta {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      color: var(--muted);
+      flex-shrink: 0;
+    }
+
+    .studio-foot {
+      margin-top: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+    }
+
+    .platforms {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .plat-tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      padding: 4px 8px;
+      border-radius: 6px;
+      background: var(--surface-3);
+      color: var(--muted);
+      border: 1px solid var(--border);
+    }
+
+    /* LC STUDIOS INFO PANEL (COMPARATIVE TABLE + ANALYTICS) */
+    .info-panel-grid {
+      display: grid;
+      grid-template-columns: 1.55fr 1fr;
+      gap: 18px;
+      align-items: start;
+    }
+
+    .box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px 22px;
+    }
+    .box h3 {
+      font-size: 15px;
+      font-weight: 800;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .table-wrap { overflow-x: auto; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+    th, td {
+      text-align: left;
+      padding: 11px 10px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: middle;
+    }
+    th {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5px;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      text-transform: uppercase;
+    }
+    tr:last-child td { border-bottom: none; }
+
+    .kv-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .kv-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 12px;
+      border-radius: 11px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      font-size: 12.5px;
+    }
+    .kv-row span { color: var(--muted); }
+    .kv-row strong { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--white); text-align: right; }
+
+    .notes-area {
+      width: 100%;
+      min-height: 110px;
+      margin-top: 12px;
+      background: var(--surface-2);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+      font-family: inherit;
+      font-size: 13px;
+      line-height: 1.5;
+      resize: vertical;
+    }
+    .notes-area:focus {
+      outline: none;
+      border-color: var(--gold);
+    }
+
+    .quick-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    @media (max-width: 1020px) {
+      .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+      .info-panel-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 760px) {
+      :root { --header-h: 108px; }
+      .lc-topbar {
+        flex-wrap: wrap;
+        padding: 10px 12px;
+        gap: 8px;
+        align-content: center;
+      }
+      .lc-tabs {
+        order: 3;
+        width: 100%;
+      }
+      .lc-brand-sub { display: none; }
+      .info-scroll { padding: 16px 14px 48px; }
+      .hero { padding: 18px; }
+      .hero h1 { font-size: 21px; }
+      .hero-meta { align-items: flex-start; }
+      .studios-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <!-- TOP NAVIGATION BAR -->
+  <header class="lc-topbar">
+    <div class="lc-brand" onclick="switchView('info')" title="Voltar para LC Studios Info">
+      <div class="lc-logo-box">
+        <img src="./assets/lc-logo-light.png" alt="LC STUDIOS" />
+      </div>
+      <div class="lc-brand-text">
+        <span class="lc-brand-name">LC STUDIOS</span>
+        <span class="lc-brand-sub">CENTRAL DE ESTÚDIOS</span>
+      </div>
+    </div>
+
+    <nav class="lc-tabs" aria-label="Estúdios LC STUDIOS">
+      <button class="lc-tab active" data-view="info">
+        <span class="tab-dot" style="background:#ffffff;"></span>
+        LC Studios Info
+        <span class="tab-pill" id="pillChannels">2 canais</span>
+      </button>
+      <button class="lc-tab" data-view="linhas-de-fronteira">
+        <span class="tab-dot" style="background:#f6cf3b;"></span>
+        Linhas de Fronteira
+        <span class="tab-pill" id="pillLdfCount">—</span>
+      </button>
+      <button class="lc-tab" data-view="canal-2">
+        <span class="tab-dot" style="background:#ff5268;"></span>
+        Canal 2
+        <span class="tab-pill" id="pillC2Count">—</span>
+      </button>
+    </nav>
+
+    <div class="lc-actions">
+      <a id="btnOpenDirect" class="lc-btn" href="#" target="_blank" rel="noopener" style="display:none;">↗ Tela cheia</a>
+      <button class="lc-btn" onclick="loadInfo(true)">↻ Atualizar</button>
+    </div>
+  </header>
+
+  <!-- MAIN STAGE -->
+  <main class="lc-stage">
+    <!-- VIEW 1: LC STUDIOS INFO (DASHBOARD EXECUTIVO DOS CANAIS) -->
+    <section class="lc-view active" id="view-info">
+      <div class="info-scroll">
+        <div class="info-wrap">
+          <!-- HERO -->
+          <div class="hero">
+            <div class="hero-left">
+              <div class="hero-emblem">
+                <img src="./assets/lc-logo-light.png" alt="LC STUDIOS Logo" />
+              </div>
+              <div>
+                <div class="hero-kicker">LC STUDIOS INFO · CENTRAL MULTI-CANAIS</div>
+                <h1>Painel Geral dos Canais</h1>
+                <p>
+                  Todos os seus estúdios de criação organizados sob a marca <strong>LC STUDIOS</strong>.
+                  Cada canal permanece 100% independente na sua própria aba — aqui você acompanha o panorama geral, produção, filas e informações estratégicas.
+                </p>
+              </div>
+            </div>
+            <div class="hero-meta">
+              <div class="status-chip"><span class="pulse"></span> PORTAL ONLINE · ATIVO</div>
+              <div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--muted);" id="lastUpdated">Atualizando catálogo...</div>
+            </div>
+          </div>
+
+          <!-- GLOBAL KPIS -->
+          <div class="kpi-grid">
+            <div class="kpi-card">
+              <div class="kpi-label">Estúdios Conectados</div>
+              <div class="kpi-val" id="kpiChannels">2</div>
+              <div class="kpi-sub">Isolados em abas independentes</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">Vídeos Produzidos</div>
+              <div class="kpi-val" id="kpiTotalVideos">—</div>
+              <div class="kpi-sub" id="kpiVideosBreakdown">Carregando canais...</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">Pautas &amp; Ideias na Fila</div>
+              <div class="kpi-val" id="kpiTotalQueue">—</div>
+              <div class="kpi-sub" id="kpiQueueBreakdown">Calendário + Backlog</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">Acervo Total Exportado</div>
+              <div class="kpi-val" id="kpiTotalDuration">—</div>
+              <div class="kpi-sub">Vídeos verticais 9:16 Full HD</div>
+            </div>
+          </div>
+
+          <!-- STUDIOS SECTION -->
+          <div class="sec-head">
+            <div class="sec-title">🎬 Estúdios de Criação</div>
+            <div class="sec-hint">CADA ESTÚDIO RODA ISOLADO EM SUA PRÓPRIA ABA</div>
+          </div>
+
+          <div class="studios-grid">
+            <!-- CARD 1: LINHAS DE FRONTEIRA -->
+            <article class="studio-card ldf">
+              <div class="studio-top">
+                <div class="studio-id">
+                  <img id="ldfAvatar" class="studio-avatar" src="./studios/linhas-de-fronteira/output/channel_branding/youtube_avatar_800x800.png" alt="Linhas de Fronteira" />
+                  <div>
+                    <div class="studio-name">Linhas de Fronteira</div>
+                    <div class="studio-niche">Guerras, Impérios &amp; Geopolítica em Mapas · Estilo Vox</div>
+                  </div>
+                </div>
+                <span class="badge active">Ativo</span>
+              </div>
+
+              <div class="mini-stats">
+                <div class="mini-stat">
+                  <strong id="ldfVideos">—</strong>
+                  <span>Vídeos prontos</span>
+                </div>
+                <div class="mini-stat">
+                  <strong id="ldfCalendar">—</strong>
+                  <span>Calendário 90d</span>
+                </div>
+                <div class="mini-stat">
+                  <strong id="ldfMaps">—</strong>
+                  <span>Mapas reais</span>
+                </div>
+              </div>
+
+              <div>
+                <div style="font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);margin-bottom:7px;letter-spacing:0.06em;">ÚLTIMOS EPISÓDIOS</div>
+                <div class="recent-list" id="ldfRecent"></div>
+              </div>
+
+              <div class="studio-foot">
+                <div class="platforms">
+                  <span class="plat-tag">YouTube</span>
+                  <span class="plat-tag">Instagram</span>
+                  <span class="plat-tag">TikTok</span>
+                </div>
+                <button class="lc-btn gold" onclick="switchView('linhas-de-fronteira')">Abrir Estúdio →</button>
+              </div>
+            </article>
+
+            <!-- CARD 2: CANAL 2 (SEM NOME DEFINIDO) -->
+            <article class="studio-card c2">
+              <div class="studio-top">
+                <div class="studio-id">
+                  <div class="studio-avatar" style="background:linear-gradient(135deg,#ff5268,#ffd54a);color:#1f1d38;">C2</div>
+                  <div>
+                    <div class="studio-name">Canal 2 <span style="font-size:12px;font-weight:600;color:var(--muted);">(nome pendente)</span></div>
+                    <div class="studio-niche">Curiosidades &amp; Ciência · Colagem de Papel + Voz Mestre</div>
+                  </div>
+                </div>
+                <span class="badge draft">Sem Nome</span>
+              </div>
+
+              <div class="mini-stats">
+                <div class="mini-stat">
+                  <strong id="c2Videos">—</strong>
+                  <span>Vídeos prontos</span>
+                </div>
+                <div class="mini-stat">
+                  <strong id="c2Backlog">—</strong>
+                  <span>Ideias na fila</span>
+                </div>
+                <div class="mini-stat">
+                  <strong id="c2Voice">—</strong>
+                  <span>Voz Mestre</span>
+                </div>
+              </div>
+
+              <div>
+                <div style="font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);margin-bottom:7px;letter-spacing:0.06em;">PRODUÇÃO &amp; QUALIDADE</div>
+                <div class="recent-list" id="c2Recent"></div>
+              </div>
+
+              <div class="studio-foot">
+                <div class="platforms">
+                  <span class="plat-tag">Shorts</span>
+                  <span class="plat-tag">Reels</span>
+                  <span class="plat-tag">TikTok</span>
+                </div>
+                <button class="lc-btn coral" onclick="switchView('canal-2')">Abrir Estúdio →</button>
+              </div>
+            </article>
+
+            <!-- CARD 3: SLOT FUTURO -->
+            <article class="studio-card future">
+              <div style="width:48px;height:48px;border-radius:14px;border:1.5px dashed var(--border-strong);display:grid;place-items:center;font-size:22px;color:var(--muted);">+</div>
+              <div>
+                <div style="font-size:16px;font-weight:800;margin-bottom:6px;">Pronto para Canal 3</div>
+                <p style="font-size:13px;color:var(--muted);max-width:280px;line-height:1.5;">
+                  A estrutura modular da <strong>LC STUDIOS</strong> permite plugar novos estúdios independentes em novas abas sem misturar arquivos ou identidades.
+                </p>
+              </div>
+              <span class="badge gold">Arquitetura Escalável</span>
+            </article>
+          </div>
+
+          <!-- LC STUDIOS INFO: COMPARATIVE & ANALYTICS -->
+          <div class="sec-head">
+            <div class="sec-title">📊 LC Studios Info — Detalhes dos Canais</div>
+            <div class="sec-hint">VISÃO COMPARATIVA · INFRAESTRUTURA · ANOTAÇÕES</div>
+          </div>
+
+          <div class="info-panel-grid">
+            <div class="box">
+              <h3>
+                <span>Raio-X Comparativo dos Canais</span>
+                <span class="badge active">Sincronizado</span>
+              </h3>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Canal</th>
+                      <th>Estilo / Motor</th>
+                      <th>Formato</th>
+                      <th>Sistema de Voz</th>
+                      <th>Prontos</th>
+                      <th>Fila</th>
+                      <th>Acesso</th>
+                    </tr>
+                  </thead>
+                  <tbody id="channelsTableBody"></tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="box">
+              <h3>
+                <span>Infraestrutura &amp; Notas LC</span>
+                <span class="badge gold">LC Info</span>
+              </h3>
+              <div class="kv-list" id="infraList"></div>
+
+              <div class="quick-links">
+                <a class="lc-btn" href="https://studio.youtube.com/" target="_blank" rel="noopener">▶ YouTube Studio</a>
+                <a class="lc-btn" href="https://www.instagram.com/linhasdefronteira/" target="_blank" rel="noopener">📷 Instagram</a>
+                <a class="lc-btn" href="https://www.tiktok.com/tiktokstudio/upload" target="_blank" rel="noopener">♪ TikTok Studio</a>
+              </div>
+
+              <div style="margin-top:16px;">
+                <div style="display:flex;justify-content:space-between;align-items:center;">
+                  <span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);letter-spacing:0.06em;">ANOTAÇÕES RÁPIDAS DA LC STUDIOS (SALVO NO NAVEGADOR)</span>
+                  <span id="noteSavedTag" style="font-size:11px;color:var(--mint);opacity:0;transition:opacity 0.2s;">✓ Salvo</span>
+                </div>
+                <textarea id="lcNotes" class="notes-area" placeholder="Anote ideias de nomes para o Canal 2, metas da semana, lembretes de postagem..."></textarea>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 2: LINHAS DE FRONTEIRA (ISOLATED STUDIO #1) -->
+    <section class="lc-view" id="view-linhas-de-fronteira">
+      <iframe
+        id="frame-linhas-de-fronteira"
+        class="studio-frame"
+        data-src="./studios/linhas-de-fronteira/index.html"
+        src="about:blank"
+        title="Linhas de Fronteira Studio"
+        allow="clipboard-write; fullscreen"
+      ></iframe>
+    </section>
+
+    <!-- VIEW 3: CANAL 2 (ISOLATED STUDIO #2) -->
+    <section class="lc-view" id="view-canal-2">
+      <iframe
+        id="frame-canal-2"
+        class="studio-frame"
+        data-src="./studios/canal-2/index.html"
+        src="about:blank"
+        title="Canal 2 Studio"
+        allow="clipboard-write; fullscreen"
+      ></iframe>
+    </section>
+  </main>
+
+  <script>
+    const DIRECT_URLS = {
+      'linhas-de-fronteira': './studios/linhas-de-fronteira/index.html',
+      'canal-2': './studios/canal-2/index.html',
+    };
+
+    function switchView(viewId) {
+      document.querySelectorAll('.lc-tab').forEach((btn) => {
+        btn.classList.toggle('active', btn.dataset.view === viewId);
+      });
+      document.querySelectorAll('.lc-view').forEach((el) => {
+        el.classList.toggle('active', el.id === 'view-' + viewId);
+      });
+
+      const directBtn = document.getElementById('btnOpenDirect');
+      if (DIRECT_URLS[viewId]) {
+        directBtn.href = DIRECT_URLS[viewId];
+        directBtn.style.display = 'inline-flex';
+        const iframe = document.getElementById('frame-' + viewId);
+        if (iframe && iframe.getAttribute('src') === 'about:blank') {
+          iframe.src = iframe.dataset.src;
+        }
+      } else {
+        directBtn.style.display = 'none';
+      }
+
+      if (location.hash !== '#' + viewId) {
+        history.replaceState(null, '', '#' + viewId);
+      }
+    }
+
+    document.querySelectorAll('.lc-tab').forEach((btn) => {
+      btn.addEventListener('click', () => switchView(btn.dataset.view));
+    });
+
+    function fmtDuration(sec) {
+      const s = Math.round(Number(sec) || 0);
+      const m = Math.floor(s / 60);
+      const r = s % 60;
+      return m > 0 ? `${m}m ${String(r).padStart(2, '0')}s` : `${r}s`;
+    }
+
+    function esc(s) {
+      return String(s ?? '').replace(/[&<>"']/g, (m) => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
+    }
+
+    async function loadInfo(forceReload = false) {
+      try {
+        const res = await fetch('./lc_info.json' + (forceReload ? '?t=' + Date.now() : ''));
+        const data = await res.json();
+        renderInfo(data);
+      } catch (err) {
+        document.getElementById('lastUpdated').textContent = 'Erro ao carregar lc_info.json';
+      }
+    }
+
+    function renderInfo(data) {
+      const ldf = data.channels.find((c) => c.id === 'linhas-de-fronteira') || {};
+      const c2 = data.channels.find((c) => c.id === 'canal-2') || {};
+
+      document.getElementById('lastUpdated').textContent = `Atualizado em ${data.updatedAtLabel || 'agora'}`;
+      document.getElementById('pillChannels').textContent = `${data.channels.length} canais`;
+      document.getElementById('pillLdfCount').textContent = `${ldf.videosReady ?? 0} vídeos`;
+      document.getElementById('pillC2Count').textContent = `${c2.videosReady ?? 0} vídeo${(c2.videosReady ?? 0) === 1 ? '' : 's'}`;
+
+      const totalVideos = (ldf.videosReady || 0) + (c2.videosReady || 0);
+      const totalQueue = (ldf.queueTotal || 0) + (c2.queueTotal || 0);
+      const totalSec = (ldf.totalDurationSec || 0) + (c2.totalDurationSec || 0);
+
+      document.getElementById('kpiChannels').textContent = String(data.channels.length);
+      document.getElementById('kpiTotalVideos').textContent = String(totalVideos);
+      document.getElementById('kpiVideosBreakdown').textContent = `${ldf.videosReady || 0} Linhas de Fronteira · ${c2.videosReady || 0} Canal 2`;
+      document.getElementById('kpiTotalQueue').textContent = String(totalQueue);
+      document.getElementById('kpiQueueBreakdown').textContent = `${ldf.queueDone || 0}/${ldf.queueTotal || 0} calendário + ${c2.queueTotal || 0} ideias`;
+      document.getElementById('kpiTotalDuration').textContent = fmtDuration(totalSec);
+
+      // Card 1 — Linhas de Fronteira
+      document.getElementById('ldfVideos').textContent = String(ldf.videosReady || 0);
+      document.getElementById('ldfCalendar').textContent = `${ldf.queueDone || 0}/${ldf.queueTotal || 90}`;
+      document.getElementById('ldfMaps').textContent = String(ldf.mapsCount || 0);
+      document.getElementById('ldfRecent').innerHTML = (ldf.recentEpisodes || []).slice(0, 3).map((ep) => `
+        <div class="recent-item">
+          <span class="r-title">${esc(ep.title)}</span>
+          <span class="r-meta">${fmtDuration(ep.duration)} · ${esc(ep.sizeLabel || 'MP4')}</span>
+        </div>
+      `).join('') || '<div class="recent-item"><span class="r-title">Nenhum episódio listado</span></div>';
+
+      // Card 2 — Canal 2
+      document.getElementById('c2Videos').textContent = String(c2.videosReady || 0);
+      document.getElementById('c2Backlog').textContent = String(c2.queueTotal || 0);
+      document.getElementById('c2Voice').textContent = c2.voiceShort || '173 WPM';
+      document.getElementById('c2Recent').innerHTML = (c2.recentEpisodes || []).slice(0, 3).map((ep) => `
+        <div class="recent-item">
+          <span class="r-title">${esc(ep.title)}</span>
+          <span class="r-meta">${fmtDuration(ep.duration)} · ${esc(ep.qualityBadge || ep.sizeLabel || 'Full HD')}</span>
+        </div>
+      `).join('') || '<div class="recent-item"><span class="r-title">Nenhum episódio listado</span></div>';
+
+      // Comparative Table
+      document.getElementById('channelsTableBody').innerHTML = data.channels.map((ch) => `
+        <tr>
+          <td>
+            <strong style="color:var(--white);">${esc(ch.name)}</strong>
+            ${ch.statusNote ? `<div style="font-size:11px;color:var(--muted);">${esc(ch.statusNote)}</div>` : ''}
+          </td>
+          <td>${esc(ch.style)}</td>
+          <td><span class="plat-tag">${esc(ch.format)}</span></td>
+          <td>${esc(ch.voiceSystem)}</td>
+          <td><strong>${ch.videosReady}</strong></td>
+          <td>${ch.queueLabel}</td>
+          <td>
+            <button class="lc-btn" onclick="switchView('${esc(ch.id)}')">Abrir →</button>
+          </td>
+        </tr>
+      `).join('');
+
+      // Infrastructure / Analytics
+      const infra = data.infra || {};
+      document.getElementById('infraList').innerHTML = [
+        ['Marca / Central', 'LC STUDIOS'],
+        ['Canais Ativos', `${data.channels.length} estúdios isolados`],
+        ['Mapa Global', 'maps_world.js (230 países · 0 recortes)'],
+        ['Analytics Worker', infra.analyticsWorker ? 'Cloudflare Worker conectado' : 'Pronto para conectar'],
+        ['Banco Analytics', infra.supabaseRef ? `Supabase (${infra.supabaseRef})` : 'Local'],
+      ].map(([k, v]) => `<div class="kv-row"><span>${esc(k)}</span><strong>${esc(v)}</strong></div>`).join('');
+    }
+
+    // Local persistent notes for LC STUDIOS Info
+    const notesEl = document.getElementById('lcNotes');
+    const noteTag = document.getElementById('noteSavedTag');
+    notesEl.value = localStorage.getItem('lc_studios_info_notes') || '';
+    let noteTimer = null;
+    notesEl.addEventListener('input', () => {
+      localStorage.setItem('lc_studios_info_notes', notesEl.value);
+      noteTag.style.opacity = '1';
+      clearTimeout(noteTimer);
+      noteTimer = setTimeout(() => { noteTag.style.opacity = '0'; }, 1400);
+    });
+
+    // Respect URL hash (#linhas-de-fronteira, #canal-2, #info)
+    const initHash = (location.hash || '').replace(/^#/, '');
+    if (['info', 'linhas-de-fronteira', 'canal-2'].includes(initHash)) {
+      switchView(initHash);
+    }
+
+    loadInfo(false);
+  </script>
+</body>
+</html>

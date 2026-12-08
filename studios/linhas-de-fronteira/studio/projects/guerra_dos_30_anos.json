@@ -1,0 +1,750 @@
+{
+  "id": "guerra_dos_30_anos",
+  "title": "Guerra dos 30 Anos — A Guerra que Redesenhou a Europa",
+  "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox (Tempo Livre + Legendas)",
+  "duration": 74.0,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitles": {
+    "enabled": true
+  },
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#E3DAC4",
+    "land": "#F6F1E5",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "Em 1618, a Europa vivia dividida entre católicos e protestantes. Em Praga, nobres protestantes jogaram enviados do imperador católico pela janela de um castelo. Esse ato, a Defenestração de Praga, acendeu a Guerra dos Trinta Anos. No início, parecia apenas uma disputa religiosa dentro do Sacro Império. Mas logo as grandes potências viram a chance de derrubar o poder da dinastia dos Habsburgo. A fé virou pretexto para uma guerra total por poder. Primeiro, as forças imperiais esmagaram a Boêmia e avançaram até o rio Reno. Em 1630, o rei sueco Gustavo Adolfo invadiu o norte da Alemanha com táticas modernas, virando o conflito. Pouco depois, até a França católica entrou na guerra contra os Habsburgo, temendo ficar cercada por rivais. Por três décadas, saques, fome e epidemias devastaram a Europa Central, matando cerca de oito milhões de pessoas — quase um terço da população alemã. Exaustas, as potências assinaram a Paz de Vestfália em 1648. O tratado redesenhou a Europa e fundou o sistema moderno de Estados soberanos.",
+    "voice": "pt-BR-AntonioNeural",
+    "rate": "+0%",
+    "pitch": "-2Hz",
+    "leadIn": 0.65,
+    "autoDuration": true,
+    "segments": [
+      {
+        "id": "cap1_estopim",
+        "start": 0.65,
+        "rate": "+0%",
+        "text": "Em 1618, a Europa vivia dividida entre católicos e protestantes. Em Praga, nobres protestantes jogaram enviados do imperador católico pela janela de um castelo. Esse ato, a Defenestração de Praga, acendeu a Guerra dos Trinta Anos."
+      },
+      {
+        "id": "cap2_virada",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "No início, parecia apenas uma disputa religiosa dentro do Sacro Império. Mas logo as grandes potências viram a chance de derrubar o poder da dinastia dos Habsburgo. A fé virou pretexto para uma guerra total por poder."
+      },
+      {
+        "id": "cap3_imperiais",
+        "gapBefore": 0.65,
+        "rate": "+0%",
+        "text": "Primeiro, as forças imperiais esmagaram a Boêmia e avançaram até o rio Reno."
+      },
+      {
+        "id": "cap4_suecia",
+        "gapBefore": 0.42,
+        "rate": "+0%",
+        "text": "Em 1630, o rei sueco Gustavo Adolfo invadiu o norte da Alemanha com táticas modernas, virando o conflito."
+      },
+      {
+        "id": "cap5_franca",
+        "gapBefore": 0.42,
+        "rate": "+0%",
+        "text": "Pouco depois, até a França católica entrou na guerra contra os Habsburgo, temendo ficar cercada por rivais."
+      },
+      {
+        "id": "cap6_devastacao",
+        "gapBefore": 0.5,
+        "rate": "-2%",
+        "text": "Por três décadas, saques, fome e epidemias devastaram a Europa Central, matando cerca de oito milhões de pessoas — quase um terço da população alemã."
+      },
+      {
+        "id": "cap7_vestfalia",
+        "gapBefore": 0.6,
+        "rate": "-2%",
+        "text": "Exaustas, as potências assinaram a Paz de Vestfália em 1648. O tratado redesenhou a Europa e fundou o sistema moderno de Estados soberanos."
+      }
+    ],
+    "audioFile": "assets/audio/guerra_30_anos_full_narration.mp3",
+    "mixAudioFile": "assets/audio/guerra_30_anos_full_mix.mp3",
+    "wordTimings": []
+  },
+  "assets": {
+    "portraitCutout": "assets/gustavus_portrait_cutout.png",
+    "portraitScale": 0.78,
+    "documentStamp": "PRAGA · 1618",
+    "documentTitle": "CRÔNICA DO SACRO IMPÉRIO",
+    "documentExcerpt": "“Da revolta na Boêmia nasceu um conflito que arrastou Suécia, França, Espanha e Áustria a três décadas de guerra.”",
+    "documentMeta": "ARQUIVO HISTÓRICO · SÉC. XVII · EUROPA CENTRAL"
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 16.5,
+      "atlasHeader": "ATLAS HISTÓRICO · EUROPA CENTRAL",
+      "regionLabel": "BOÊMIA",
+      "coordinates": "50.1°N · 14.4°E · PRAGA",
+      "bigYear": "1618",
+      "yearAppearAt": 0.75,
+      "caption": "DEFENESTRAÇÃO DE PRAGA · O ESTOPIM",
+      "callouts": [
+        {
+          "start": 10.2,
+          "end": 15.8,
+          "style": "note",
+          "kicker": "23 DE MAIO DE 1618 · CASTELO DE PRAGA",
+          "headline": "DEFENESTRAÇÃO DE PRAGA",
+          "sub": "NOBRES PROTESTANTES REJEITAM O IMPERADOR HABSBURGO",
+          "x": 540,
+          "y": 385,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "start": 16.5,
+      "end": 32.0,
+      "initialTag": "FASE INICIAL · CATÓLICOS VS PROTESTANTES",
+      "initialName": "GUERRA RELIGIOSA",
+      "finalName": "GUERRA DE PODER",
+      "transformAt": 27.2,
+      "highlightAt": 27.8,
+      "roleTag": "CHOQUE DE POTÊNCIAS CONTRA OS HABSBURGO"
+    },
+    "act3": {
+      "start": 32.0,
+      "end": 74.0,
+      "mapHeader": "TEATRO DE OPERAÇÕES · EUROPA",
+      "mapTitle": "GUERRA DOS 30 ANOS",
+      "legendTerritory": "ZONAS DEVASTADAS",
+      "legendRoutes": "CAMPANHAS",
+      "legendDashed": "LINHA TRACEJADA: CAMINHO ESPANHOL (ITÁLIA → FLANDRES)",
+      "endCardAt": 67.5,
+      "holdSeconds": 2.6,
+      "finalTitle": "A Paz de Vestfália",
+      "finalSubtitle": "O NASCIMENTO DOS ESTADOS SOBERANOS · 1648",
+      "endDocStamp": "1648 · VESTFÁLIA",
+      "endDocTitle": "NOVA ORDEM EUROPEIA",
+      "endDocExcerpt": "Os tratados de Münster e Osnabrück encerraram 30 anos de guerra e fundaram o sistema moderno de Estados soberanos.",
+      "endDocMeta": "TRATADO DE PAZ · 24 OUT 1648",
+      "yearStart": 1618,
+      "yearEnd": 1648,
+      "callouts": [
+        {
+          "start": 38.8,
+          "end": 44.6,
+          "style": "note",
+          "kicker": "FASE SUECA · 1630–1632",
+          "headline": "GUSTAVO II ADOLFO",
+          "sub": "ARTILHARIA LEVE E ARMAS COMBINADAS VIRAM O JOGO",
+          "x": 420,
+          "y": 385,
+          "rot": -0.015
+        },
+        {
+          "start": 46.0,
+          "end": 52.0,
+          "style": "note",
+          "kicker": "VIRADA GEOPOLÍTICA · 1635",
+          "headline": "FRANÇA CONTRA HABSBURGO",
+          "sub": "CATÓLICOS LUTAM AO LADO DOS PROTESTANTES POR PODER",
+          "x": 430,
+          "y": 385,
+          "rot": 0.012
+        },
+        {
+          "start": 54.0,
+          "end": 62.5,
+          "style": "stat",
+          "kicker": "CUSTO HUMANO NA EUROPA CENTRAL",
+          "headline": "~8 MILHÕES DE MORTOS",
+          "sub": "QUASE 1/3 DA POPULAÇÃO DAS TERRAS ALEMÃS DIZIMADA",
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        }
+      ]
+    }
+  },
+  "map": {
+    "dataFile": "maps_world.js",
+    "projection": {
+      "minLon": -8,
+      "maxLon": 30,
+      "minLat": 38,
+      "maxLat": 62
+    },
+    "camera": {
+      "startLon": 19.5,
+      "startLat": 51.8,
+      "startZoom": 4.4,
+      "focusZoom": 2.25,
+      "act3StartLon": 13.5,
+      "act3StartLat": 50.0,
+      "act3StartZoom": 1.85,
+      "endLon": 11.2,
+      "endLat": 50.4,
+      "endZoom": 0.86
+    },
+    "cameraWaypoints": [
+      {
+        "t": 32.0,
+        "lon": 13.5,
+        "lat": 49.8,
+        "zoom": 1.65
+      },
+      {
+        "t": 38.5,
+        "lon": 13.0,
+        "lat": 52.6,
+        "zoom": 1.15
+      },
+      {
+        "t": 45.8,
+        "lon": 8.4,
+        "lat": 49.2,
+        "zoom": 1.18
+      },
+      {
+        "t": 54.0,
+        "lon": 11.2,
+        "lat": 50.4,
+        "zoom": 0.86
+      },
+      {
+        "t": 74.0,
+        "lon": 11.0,
+        "lat": 50.4,
+        "zoom": 0.84
+      }
+    ],
+    "focusPoint": {
+      "lon": 15.2,
+      "lat": 49.9
+    },
+    "mountainBelts": [
+      {
+        "lon": 10.5,
+        "lat": 46.6,
+        "rx": 180,
+        "ry": 40,
+        "rot": -0.08,
+        "label": "ALPES"
+      },
+      {
+        "lon": 22.5,
+        "lat": 48.2,
+        "rx": 140,
+        "ry": 34,
+        "rot": 0.32,
+        "label": "CÁRPATOS"
+      },
+      {
+        "lon": 2.8,
+        "lat": 42.6,
+        "rx": 105,
+        "ry": 26,
+        "rot": 0.08,
+        "label": "PIRINEUS"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "MAR DO NORTE",
+        "lon": 3.5,
+        "lat": 56.2,
+        "size": 16,
+        "italic": true
+      },
+      {
+        "text": "MAR BÁLTICO",
+        "lon": 19.2,
+        "lat": 56.8,
+        "size": 16,
+        "italic": true
+      },
+      {
+        "text": "MAR ADRIÁTICO",
+        "lon": 15.4,
+        "lat": 43.3,
+        "size": 14,
+        "italic": true
+      },
+      {
+        "text": "SUÉCIA",
+        "lon": 15.5,
+        "lat": 59.5,
+        "size": 19,
+        "italic": false
+      },
+      {
+        "text": "FRANÇA",
+        "lon": 2.2,
+        "lat": 47.0,
+        "size": 19,
+        "italic": false
+      },
+      {
+        "text": "POLÔNIA",
+        "lon": 20.5,
+        "lat": 52.3,
+        "size": 18,
+        "italic": false
+      },
+      {
+        "text": "ÁUSTRIA",
+        "lon": 15.0,
+        "lat": 47.4,
+        "size": 15,
+        "italic": false
+      },
+      {
+        "text": "ITÁLIA",
+        "lon": 11.8,
+        "lat": 43.2,
+        "size": 18,
+        "italic": false
+      },
+      {
+        "text": "DINAMARCA",
+        "lon": 9.4,
+        "lat": 56.2,
+        "size": 14,
+        "italic": false
+      },
+      {
+        "text": "PAÍSES BAIXOS",
+        "lon": 5.3,
+        "lat": 52.4,
+        "size": 13,
+        "italic": false
+      }
+    ],
+    "homelandPolygon": [
+      [
+        12.1,
+        50.3
+      ],
+      [
+        14.4,
+        51.0
+      ],
+      [
+        16.8,
+        50.4
+      ],
+      [
+        18.8,
+        49.5
+      ],
+      [
+        17.0,
+        48.7
+      ],
+      [
+        14.3,
+        48.6
+      ],
+      [
+        12.3,
+        49.5
+      ]
+    ],
+    "territories": [
+      {
+        "id": "boemia_1618",
+        "label": "Boêmia",
+        "year": "1618–20",
+        "start": 32.2,
+        "end": 34.0,
+        "useRealFocus": true,
+        "polygon": [
+          [
+            12.1,
+            50.3
+          ],
+          [
+            14.4,
+            51.0
+          ],
+          [
+            16.8,
+            50.4
+          ],
+          [
+            18.8,
+            49.5
+          ],
+          [
+            17.0,
+            48.7
+          ],
+          [
+            14.3,
+            48.6
+          ],
+          [
+            12.3,
+            49.5
+          ]
+        ]
+      },
+      {
+        "id": "palatinado_renania",
+        "label": "Palatinado & Reno",
+        "year": "1620–23",
+        "start": 34.6,
+        "end": 37.0,
+        "polygon": [
+          [
+            6.4,
+            50.7
+          ],
+          [
+            8.8,
+            50.9
+          ],
+          [
+            10.4,
+            50.0
+          ],
+          [
+            9.8,
+            48.8
+          ],
+          [
+            7.6,
+            48.6
+          ],
+          [
+            6.2,
+            49.6
+          ]
+        ]
+      },
+      {
+        "id": "norte_sacro_imperio",
+        "label": "Norte do Império",
+        "year": "1625–31",
+        "start": 39.0,
+        "end": 42.2,
+        "polygon": [
+          [
+            8.6,
+            53.6
+          ],
+          [
+            12.2,
+            54.3
+          ],
+          [
+            15.8,
+            53.8
+          ],
+          [
+            15.4,
+            51.2
+          ],
+          [
+            11.8,
+            50.8
+          ],
+          [
+            8.8,
+            51.4
+          ]
+        ]
+      },
+      {
+        "id": "baviera_sul",
+        "label": "Baviera & Suábia",
+        "year": "1632–35",
+        "start": 42.5,
+        "end": 45.2,
+        "polygon": [
+          [
+            9.2,
+            50.2
+          ],
+          [
+            12.4,
+            50.0
+          ],
+          [
+            13.5,
+            48.6
+          ],
+          [
+            12.6,
+            47.6
+          ],
+          [
+            9.6,
+            47.7
+          ],
+          [
+            8.4,
+            48.8
+          ]
+        ]
+      },
+      {
+        "id": "alsacia_lorena",
+        "label": "Alsácia & Lorena",
+        "year": "1635–48",
+        "start": 46.8,
+        "end": 49.8,
+        "polygon": [
+          [
+            5.0,
+            49.8
+          ],
+          [
+            7.5,
+            49.7
+          ],
+          [
+            8.1,
+            47.8
+          ],
+          [
+            6.2,
+            47.5
+          ],
+          [
+            4.8,
+            48.6
+          ]
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "rota_imperial",
+        "label": "Ofensiva Imperial (Viena → Praga → Reno)",
+        "style": "solid",
+        "start": 32.5,
+        "end": 37.2,
+        "points": [
+          [
+            16.3,
+            48.2
+          ],
+          [
+            14.4,
+            50.1
+          ],
+          [
+            11.6,
+            49.8
+          ],
+          [
+            8.5,
+            49.7
+          ]
+        ]
+      },
+      {
+        "id": "rota_sueca",
+        "label": "Invasão Sueca (Gustavo Adolfo · 1630–32)",
+        "style": "solid",
+        "start": 38.6,
+        "end": 44.2,
+        "points": [
+          [
+            16.2,
+            58.6
+          ],
+          [
+            14.0,
+            54.2
+          ],
+          [
+            12.4,
+            51.4
+          ],
+          [
+            11.4,
+            49.4
+          ],
+          [
+            11.5,
+            48.2
+          ]
+        ]
+      },
+      {
+        "id": "rota_francesa",
+        "label": "Intervenção Francesa (1635–48)",
+        "style": "solid",
+        "start": 46.0,
+        "end": 50.8,
+        "points": [
+          [
+            2.4,
+            48.8
+          ],
+          [
+            5.8,
+            48.9
+          ],
+          [
+            8.2,
+            48.7
+          ],
+          [
+            10.4,
+            48.4
+          ]
+        ]
+      },
+      {
+        "id": "caminho_espanhol",
+        "label": "Caminho Espanhol (Milão → Flandres)",
+        "style": "dashed",
+        "start": 48.2,
+        "end": 52.5,
+        "points": [
+          [
+            9.2,
+            45.5
+          ],
+          [
+            7.2,
+            46.8
+          ],
+          [
+            6.5,
+            48.8
+          ],
+          [
+            5.6,
+            50.4
+          ],
+          [
+            4.4,
+            51.1
+          ]
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "PRAGA",
+        "lon": 14.4,
+        "lat": 50.1,
+        "appearAt": 2.2,
+        "major": true
+      },
+      {
+        "name": "VIENA",
+        "lon": 16.37,
+        "lat": 48.2,
+        "appearAt": 32.4,
+        "major": false
+      },
+      {
+        "name": "MUNIQUE",
+        "lon": 11.58,
+        "lat": 48.14,
+        "appearAt": 43.0,
+        "major": false
+      },
+      {
+        "name": "PARIS",
+        "lon": 2.35,
+        "lat": 48.85,
+        "appearAt": 45.8,
+        "major": false
+      },
+      {
+        "name": "MÜNSTER",
+        "lon": 7.62,
+        "lat": 51.96,
+        "appearAt": 62.0,
+        "major": true
+      }
+    ],
+    "focusCountry": "Czechia"
+  },
+  "sfxCues": [
+    {
+      "time": 0.15,
+      "type": "camera_whoosh",
+      "gain": 0.56
+    },
+    {
+      "time": 1.05,
+      "type": "pen_scratch",
+      "gain": 0.5
+    },
+    {
+      "time": 1.55,
+      "type": "stamp_tick",
+      "gain": 0.56
+    },
+    {
+      "time": 10.2,
+      "type": "paper_slide",
+      "gain": 0.58
+    },
+    {
+      "time": 16.5,
+      "type": "paper_slide",
+      "gain": 0.72
+    },
+    {
+      "time": 27.18,
+      "type": "paper_slide",
+      "gain": 0.56
+    },
+    {
+      "time": 27.8,
+      "type": "highlighter_swipe",
+      "gain": 0.78
+    },
+    {
+      "time": 31.1,
+      "type": "camera_whoosh",
+      "gain": 0.64
+    },
+    {
+      "time": 32.5,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 38.6,
+      "type": "pen_scratch",
+      "gain": 0.5
+    },
+    {
+      "time": 46.0,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 54.0,
+      "type": "stamp_tick",
+      "gain": 0.64
+    },
+    {
+      "time": 67.45,
+      "type": "paper_slide",
+      "gain": 0.72
+    },
+    {
+      "time": 68.0,
+      "type": "highlighter_swipe",
+      "gain": 0.58
+    }
+  ]
+}

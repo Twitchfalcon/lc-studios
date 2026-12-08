@@ -1,0 +1,670 @@
+{
+  "id": "gengis_khan_1206",
+  "title": "Gêngis Khan — O Início de um Império",
+  "subtitle": "Micro-Documentário Editorial · Estilo Vox",
+  "duration": 15.0,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#E3DAC4",
+    "land": "#F6F1E5",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "Em 1206, Temüjin unificou os mongóis e se tornou Gêngis Khan. Suas conquistas mudariam o mapa da Ásia.",
+    "voice": "pt-BR-AntonioNeural",
+    "rate": "-4%",
+    "pitch": "-2Hz",
+    "leadIn": 1.65,
+    "segments": [
+      {
+        "start": 1.65,
+        "rate": "-6%",
+        "text": "Em 1206,"
+      },
+      {
+        "start": 4.25,
+        "rate": "-5%",
+        "text": "Temüjin unificou os mongóis e se tornou Gêngis Khan."
+      },
+      {
+        "start": 9.18,
+        "rate": "-4%",
+        "text": "Suas conquistas mudariam o mapa da Ásia."
+      }
+    ],
+    "audioFile": "assets/audio/gengis_khan_narration.mp3",
+    "mixAudioFile": "assets/audio/gengis_khan_mix.mp3",
+    "wordTimings": [
+      {
+        "word": "Em 1206",
+        "start": 1.65,
+        "end": 3.276
+      },
+      {
+        "word": "Temüjin",
+        "start": 4.25,
+        "end": 4.767
+      },
+      {
+        "word": "unificou",
+        "start": 4.78,
+        "end": 5.267
+      },
+      {
+        "word": "os",
+        "start": 5.28,
+        "end": 5.385
+      },
+      {
+        "word": "mongóis",
+        "start": 5.398,
+        "end": 5.898
+      },
+      {
+        "word": "e",
+        "start": 5.911,
+        "end": 6.03
+      },
+      {
+        "word": "se",
+        "start": 6.043,
+        "end": 6.174
+      },
+      {
+        "word": "tornou",
+        "start": 6.188,
+        "end": 6.582
+      },
+      {
+        "word": "Gêngis",
+        "start": 6.596,
+        "end": 7.056
+      },
+      {
+        "word": "Khan",
+        "start": 7.069,
+        "end": 7.306
+      },
+      {
+        "word": "Suas",
+        "start": 9.18,
+        "end": 9.459
+      },
+      {
+        "word": "conquistas",
+        "start": 9.472,
+        "end": 10.084
+      },
+      {
+        "word": "mudariam",
+        "start": 10.097,
+        "end": 10.578
+      },
+      {
+        "word": "o",
+        "start": 10.591,
+        "end": 10.631
+      },
+      {
+        "word": "mapa",
+        "start": 10.644,
+        "end": 11.008
+      },
+      {
+        "word": "da",
+        "start": 11.021,
+        "end": 11.138
+      },
+      {
+        "word": "Ásia",
+        "start": 11.151,
+        "end": 11.555
+      }
+    ],
+    "voiceEnd": 11.671
+  },
+  "assets": {
+    "portraitCutout": "assets/genghis_portrait_cutout.png",
+    "documentStamp": "KURULTAI · 1206",
+    "documentTitle": "HISTÓRIA SECRETA DOS MONGÓIS",
+    "documentExcerpt": "“Assim, no ano do Tigre, reuniram-se nas nascentes do rio Onon e ergueram o estandarte branco de nove caudas...”",
+    "documentMeta": "ARQUIVO HISTÓRICO · SÉC. XIII · PLANALTO MONGOL"
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 4.0,
+      "regionLabel": "MONGÓLIA",
+      "coordinates": "47.9°N · 106.9°E",
+      "bigYear": "1206",
+      "caption": "UNIFICAÇÃO DAS TRIBOS MONGÓIS"
+    },
+    "act2": {
+      "start": 4.0,
+      "end": 9.0,
+      "initialName": "TEMÜJIN",
+      "finalName": "GÊNGIS KHAN",
+      "transformAt": 6.2,
+      "highlightAt": 6.62,
+      "roleTag": "SOBERANO UNIVERSAL · 1206"
+    },
+    "act3": {
+      "start": 9.0,
+      "end": 15.0,
+      "endCardAt": 12.45,
+      "holdSeconds": 2.0,
+      "finalTitle": "O início de um império",
+      "finalSubtitle": "IMPÉRIO MONGOL · 1206–1227",
+      "yearStart": 1206,
+      "yearEnd": 1227
+    }
+  },
+  "map": {
+    "bounds": {
+      "minLon": 36,
+      "maxLon": 134,
+      "minLat": 18,
+      "maxLat": 62
+    },
+    "focusPoint": {
+      "lon": 103.8,
+      "lat": 46.8
+    },
+    "homelandPolygon": [
+      [
+        88.0,
+        49.0
+      ],
+      [
+        92.0,
+        50.8
+      ],
+      [
+        98.5,
+        51.9
+      ],
+      [
+        105.0,
+        50.4
+      ],
+      [
+        112.5,
+        50.0
+      ],
+      [
+        119.5,
+        48.0
+      ],
+      [
+        118.5,
+        44.5
+      ],
+      [
+        112.0,
+        42.6
+      ],
+      [
+        105.0,
+        41.6
+      ],
+      [
+        98.0,
+        42.5
+      ],
+      [
+        91.5,
+        44.8
+      ],
+      [
+        88.0,
+        47.2
+      ]
+    ],
+    "territories": [
+      {
+        "id": "mongolia_1206",
+        "label": "Núcleo Mongol",
+        "year": "1206",
+        "start": 9.02,
+        "end": 9.55,
+        "useRealMongolia": true,
+        "polygon": [
+          [
+            88.0,
+            49.0
+          ],
+          [
+            92.0,
+            50.8
+          ],
+          [
+            98.5,
+            51.9
+          ],
+          [
+            105.0,
+            50.4
+          ],
+          [
+            112.5,
+            50.0
+          ],
+          [
+            119.5,
+            48.0
+          ],
+          [
+            118.5,
+            44.5
+          ],
+          [
+            112.0,
+            42.6
+          ],
+          [
+            105.0,
+            41.6
+          ],
+          [
+            98.0,
+            42.5
+          ],
+          [
+            91.5,
+            44.8
+          ],
+          [
+            88.0,
+            47.2
+          ]
+        ]
+      },
+      {
+        "id": "xia_ocidental",
+        "label": "Xia Ocidental",
+        "year": "1209–10",
+        "start": 9.45,
+        "end": 10.05,
+        "polygon": [
+          [
+            94.5,
+            41.8
+          ],
+          [
+            101.0,
+            42.2
+          ],
+          [
+            107.2,
+            41.2
+          ],
+          [
+            108.4,
+            38.2
+          ],
+          [
+            105.5,
+            36.4
+          ],
+          [
+            100.8,
+            37.2
+          ],
+          [
+            95.0,
+            39.2
+          ]
+        ]
+      },
+      {
+        "id": "dinastia_jin",
+        "label": "Norte da China (Jin)",
+        "year": "1211–15",
+        "start": 9.95,
+        "end": 10.65,
+        "polygon": [
+          [
+            107.2,
+            42.4
+          ],
+          [
+            114.0,
+            44.0
+          ],
+          [
+            120.5,
+            46.2
+          ],
+          [
+            125.8,
+            44.8
+          ],
+          [
+            124.2,
+            40.2
+          ],
+          [
+            119.6,
+            39.2
+          ],
+          [
+            117.5,
+            35.8
+          ],
+          [
+            112.0,
+            34.8
+          ],
+          [
+            107.6,
+            36.2
+          ],
+          [
+            107.0,
+            39.8
+          ]
+        ]
+      },
+      {
+        "id": "qara_khitai",
+        "label": "Ásia Central",
+        "year": "1218",
+        "start": 10.5,
+        "end": 11.15,
+        "polygon": [
+          [
+            70.2,
+            46.8
+          ],
+          [
+            78.5,
+            48.5
+          ],
+          [
+            87.5,
+            48.2
+          ],
+          [
+            94.8,
+            43.2
+          ],
+          [
+            92.0,
+            38.6
+          ],
+          [
+            83.0,
+            37.0
+          ],
+          [
+            74.5,
+            38.5
+          ],
+          [
+            69.5,
+            42.4
+          ]
+        ]
+      },
+      {
+        "id": "khwarazm",
+        "label": "Império Corásmio",
+        "year": "1219–21",
+        "start": 11.0,
+        "end": 11.85,
+        "polygon": [
+          [
+            54.2,
+            43.0
+          ],
+          [
+            61.5,
+            45.2
+          ],
+          [
+            69.8,
+            44.5
+          ],
+          [
+            72.0,
+            38.6
+          ],
+          [
+            68.5,
+            34.0
+          ],
+          [
+            61.5,
+            33.4
+          ],
+          [
+            54.8,
+            35.4
+          ],
+          [
+            52.6,
+            38.5
+          ]
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "rota_xia",
+        "label": "Campanha Xia",
+        "style": "solid",
+        "start": 9.25,
+        "end": 9.9,
+        "points": [
+          [
+            103.5,
+            46.6
+          ],
+          [
+            103.0,
+            42.6
+          ],
+          [
+            104.8,
+            38.4
+          ]
+        ]
+      },
+      {
+        "id": "rota_jin",
+        "label": "Campanha Jin",
+        "style": "solid",
+        "start": 9.65,
+        "end": 10.55,
+        "points": [
+          [
+            108.2,
+            46.4
+          ],
+          [
+            113.5,
+            42.6
+          ],
+          [
+            116.4,
+            39.9
+          ],
+          [
+            116.8,
+            36.4
+          ]
+        ]
+      },
+      {
+        "id": "rota_oeste",
+        "label": "Campanha da Ásia Central",
+        "style": "solid",
+        "start": 10.25,
+        "end": 11.6,
+        "points": [
+          [
+            95.0,
+            47.0
+          ],
+          [
+            84.5,
+            45.6
+          ],
+          [
+            74.5,
+            43.0
+          ],
+          [
+            66.9,
+            39.6
+          ],
+          [
+            61.2,
+            37.2
+          ]
+        ]
+      },
+      {
+        "id": "rota_caucaso",
+        "label": "Expedição Cáucaso / Kalka (1221–23)",
+        "style": "dashed",
+        "start": 11.2,
+        "end": 12.15,
+        "points": [
+          [
+            59.5,
+            36.8
+          ],
+          [
+            52.0,
+            36.4
+          ],
+          [
+            47.8,
+            39.8
+          ],
+          [
+            44.2,
+            43.4
+          ],
+          [
+            39.0,
+            46.8
+          ]
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "KARAKORUM",
+        "lon": 102.8,
+        "lat": 47.2,
+        "appearAt": 1.85,
+        "major": true
+      },
+      {
+        "name": "ZHONGDU",
+        "lon": 116.4,
+        "lat": 39.9,
+        "appearAt": 10.25,
+        "major": false
+      },
+      {
+        "name": "SAMARCANDA",
+        "lon": 66.9,
+        "lat": 39.6,
+        "appearAt": 11.25,
+        "major": false
+      }
+    ],
+    "focusCountry": "Mongolia",
+    "dataFile": "maps_world.js"
+  },
+  "sfxCues": [
+    {
+      "time": 0.12,
+      "type": "camera_whoosh",
+      "gain": 0.58
+    },
+    {
+      "time": 1.25,
+      "type": "pen_scratch",
+      "gain": 0.5
+    },
+    {
+      "time": 1.65,
+      "type": "stamp_tick",
+      "gain": 0.45
+    },
+    {
+      "time": 2.15,
+      "type": "stamp_tick",
+      "gain": 0.62
+    },
+    {
+      "time": 4.02,
+      "type": "paper_slide",
+      "gain": 0.72
+    },
+    {
+      "time": 4.45,
+      "type": "stamp_tick",
+      "gain": 0.44
+    },
+    {
+      "time": 6.18,
+      "type": "paper_slide",
+      "gain": 0.56
+    },
+    {
+      "time": 6.62,
+      "type": "highlighter_swipe",
+      "gain": 0.78
+    },
+    {
+      "time": 8.15,
+      "type": "camera_whoosh",
+      "gain": 0.64
+    },
+    {
+      "time": 9.3,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 9.95,
+      "type": "stamp_tick",
+      "gain": 0.42
+    },
+    {
+      "time": 10.45,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 11.15,
+      "type": "pen_scratch",
+      "gain": 0.44
+    },
+    {
+      "time": 12.42,
+      "type": "paper_slide",
+      "gain": 0.72
+    },
+    {
+      "time": 12.92,
+      "type": "highlighter_swipe",
+      "gain": 0.58
+    }
+  ]
+}

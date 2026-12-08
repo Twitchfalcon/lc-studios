@@ -1,0 +1,1912 @@
+{
+  "id": "conquistas_alexandre_o_grande",
+  "title": "Conquistas de Alexandre, o Grande (334–323 a.C.)",
+  "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+  "duration": 102.61,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitles": {
+    "enabled": true
+  },
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#E3DAC4",
+    "land": "#F6F1E5",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "Em 334 antes de Cristo, um jovem rei de apenas vinte e dois anos cruzou o Estreito de Dardanelos à frente do exército macedônio. Seu nome era Alexandre — e seu alvo era o gigantesco Império Persa. Filho de Filipe Segundo e discípulo de Aristóteles, Alexandre herdou a temida falange macedônia. Mais do que um rei grego, ele se tornaria Alexandre, o Grande — um estrategista que jamais perdeu uma batalha. A vitória no Rio Grânico abriu a Anatólia. Em Isso, Alexandre derrotou o rei persa Dario Terceiro, tomou o Levante após o cerco de Tiro e entrou no Egito em 332 antes de Cristo, onde foi aclamado libertador e fundou Alexandria. Em 331 antes de Cristo, na planície de Gaugamela, Alexandre esmagou o exército persa em desvantagem numérica. Babilônia e a capital Persépolis caíram, encerrando dois séculos de domínio aquemênida. Incansável, Alexandre marchou pela Ásia Central e atravessou as montanhas até a Índia, vencendo o rei Poro no Rio Hidaspes em 326 antes de Cristo — até seus soldados exaustos recusarem avançar mais. Em apenas onze anos, Alexandre marchou mais de dezoito mil quilômetros e ergueu um império de cinco milhões de quilômetros quadrados, ligando a Grécia ao Rio Indo. Ao morrer subitamente na Babilônia, em 323 antes de Cristo, aos trinta e dois anos, Alexandre não deixou herdeiro capaz de manter o reino unido. Seus generais dividiram o império, mas a fusão entre culturas grega e oriental inaugurou a Era Helenística — mudando para sempre a história do mundo antigo.",
+    "voice": "pt-BR-AntonioNeural",
+    "rate": "+0%",
+    "pitch": "-2Hz",
+    "leadIn": 0.65,
+    "autoDuration": true,
+    "segments": [
+      {
+        "id": "cap1_macedonia",
+        "start": 0.65,
+        "rate": "+0%",
+        "text": "Em 334 antes de Cristo, um jovem rei de apenas vinte e dois anos cruzou o Estreito de Dardanelos à frente do exército macedônio. Seu nome era Alexandre — e seu alvo era o gigantesco Império Persa."
+      },
+      {
+        "id": "cap2_lider",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Filho de Filipe Segundo e discípulo de Aristóteles, Alexandre herdou a temida falange macedônia. Mais do que um rei grego, ele se tornaria Alexandre, o Grande — um estrategista que jamais perdeu uma batalha."
+      },
+      {
+        "id": "cap3_anatolia_egito",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "A vitória no Rio Grânico abriu a Anatólia. Em Isso, Alexandre derrotou o rei persa Dario Terceiro, tomou o Levante após o cerco de Tiro e entrou no Egito em 332 antes de Cristo, onde foi aclamado libertador e fundou Alexandria."
+      },
+      {
+        "id": "cap4_persia",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Em 331 antes de Cristo, na planície de Gaugamela, Alexandre esmagou o exército persa em desvantagem numérica. Babilônia e a capital Persépolis caíram, encerrando dois séculos de domínio aquemênida."
+      },
+      {
+        "id": "cap5_india",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Incansável, Alexandre marchou pela Ásia Central e atravessou as montanhas até a Índia, vencendo o rei Poro no Rio Hidaspes em 326 antes de Cristo — até seus soldados exaustos recusarem avançar mais."
+      },
+      {
+        "id": "cap6_impacto",
+        "gapBefore": 0.55,
+        "rate": "-2%",
+        "text": "Em apenas onze anos, Alexandre marchou mais de dezoito mil quilômetros e ergueu um império de cinco milhões de quilômetros quadrados, ligando a Grécia ao Rio Indo."
+      },
+      {
+        "id": "cap7_conclusao",
+        "gapBefore": 0.55,
+        "rate": "-2%",
+        "text": "Ao morrer subitamente na Babilônia, em 323 antes de Cristo, aos trinta e dois anos, Alexandre não deixou herdeiro capaz de manter o reino unido. Seus generais dividiram o império, mas a fusão entre culturas grega e oriental inaugurou a Era Helenística — mudando para sempre a história do mundo antigo."
+      }
+    ],
+    "audioFile": "assets/audio/alexandre_narration.mp3",
+    "mixAudioFile": "assets/audio/alexandre_mix.mp3",
+    "voiceEnd": 99.257,
+    "wordTimings": [
+      {
+        "word": "Em",
+        "start": 0.75,
+        "end": 0.925
+      },
+      {
+        "word": "334",
+        "start": 0.937,
+        "end": 1.547
+      },
+      {
+        "word": "antes",
+        "start": 1.547,
+        "end": 2.563
+      },
+      {
+        "word": "de",
+        "start": 2.575,
+        "end": 2.688
+      },
+      {
+        "word": "Cristo",
+        "start": 2.7,
+        "end": 3.125
+      },
+      {
+        "word": "um",
+        "start": 3.425,
+        "end": 3.55
+      },
+      {
+        "word": "jovem",
+        "start": 3.563,
+        "end": 3.975
+      },
+      {
+        "word": "rei",
+        "start": 3.987,
+        "end": 4.2
+      },
+      {
+        "word": "de",
+        "start": 4.212,
+        "end": 4.3
+      },
+      {
+        "word": "apenas",
+        "start": 4.313,
+        "end": 4.75
+      },
+      {
+        "word": "vinte",
+        "start": 4.762,
+        "end": 5.0
+      },
+      {
+        "word": "e",
+        "start": 5.012,
+        "end": 5.025
+      },
+      {
+        "word": "dois",
+        "start": 5.038,
+        "end": 5.188
+      },
+      {
+        "word": "anos",
+        "start": 5.2,
+        "end": 5.562
+      },
+      {
+        "word": "cruzou",
+        "start": 5.575,
+        "end": 5.95
+      },
+      {
+        "word": "o",
+        "start": 5.962,
+        "end": 6.025
+      },
+      {
+        "word": "Estreito",
+        "start": 6.038,
+        "end": 6.475
+      },
+      {
+        "word": "de",
+        "start": 6.488,
+        "end": 6.575
+      },
+      {
+        "word": "Dardanelos",
+        "start": 6.588,
+        "end": 7.137
+      },
+      {
+        "word": "à",
+        "start": 7.15,
+        "end": 7.275
+      },
+      {
+        "word": "frente",
+        "start": 7.288,
+        "end": 7.663
+      },
+      {
+        "word": "do",
+        "start": 7.675,
+        "end": 7.788
+      },
+      {
+        "word": "exército",
+        "start": 7.8,
+        "end": 8.338
+      },
+      {
+        "word": "macedônio",
+        "start": 8.35,
+        "end": 8.975
+      },
+      {
+        "word": "Seu",
+        "start": 9.838,
+        "end": 10.138
+      },
+      {
+        "word": "nome",
+        "start": 10.15,
+        "end": 10.462
+      },
+      {
+        "word": "era",
+        "start": 10.475,
+        "end": 10.575
+      },
+      {
+        "word": "Alexandre",
+        "start": 10.588,
+        "end": 11.187
+      },
+      {
+        "word": "e",
+        "start": 11.4,
+        "end": 11.45
+      },
+      {
+        "word": "seu",
+        "start": 11.462,
+        "end": 11.738
+      },
+      {
+        "word": "alvo",
+        "start": 11.75,
+        "end": 12.05
+      },
+      {
+        "word": "era",
+        "start": 12.062,
+        "end": 12.187
+      },
+      {
+        "word": "o",
+        "start": 12.2,
+        "end": 12.225
+      },
+      {
+        "word": "gigantesco",
+        "start": 12.238,
+        "end": 12.9
+      },
+      {
+        "word": "Império",
+        "start": 12.912,
+        "end": 13.3
+      },
+      {
+        "word": "Persa",
+        "start": 13.312,
+        "end": 13.725
+      },
+      {
+        "word": "Filho",
+        "start": 14.53,
+        "end": 14.868
+      },
+      {
+        "word": "de",
+        "start": 14.88,
+        "end": 14.98
+      },
+      {
+        "word": "Filipe",
+        "start": 14.992,
+        "end": 15.393
+      },
+      {
+        "word": "Segundo",
+        "start": 15.405,
+        "end": 15.855
+      },
+      {
+        "word": "e",
+        "start": 15.868,
+        "end": 15.892
+      },
+      {
+        "word": "discípulo",
+        "start": 15.905,
+        "end": 16.48
+      },
+      {
+        "word": "de",
+        "start": 16.492,
+        "end": 16.58
+      },
+      {
+        "word": "Aristóteles",
+        "start": 16.593,
+        "end": 17.343
+      },
+      {
+        "word": "Alexandre",
+        "start": 17.593,
+        "end": 18.118
+      },
+      {
+        "word": "herdou",
+        "start": 18.13,
+        "end": 18.43
+      },
+      {
+        "word": "a",
+        "start": 18.443,
+        "end": 18.505
+      },
+      {
+        "word": "temida",
+        "start": 18.518,
+        "end": 18.918
+      },
+      {
+        "word": "falange",
+        "start": 18.93,
+        "end": 19.393
+      },
+      {
+        "word": "macedônia",
+        "start": 19.405,
+        "end": 20.042
+      },
+      {
+        "word": "Mais",
+        "start": 20.905,
+        "end": 21.205
+      },
+      {
+        "word": "do",
+        "start": 21.217,
+        "end": 21.33
+      },
+      {
+        "word": "que",
+        "start": 21.342,
+        "end": 21.467
+      },
+      {
+        "word": "um",
+        "start": 21.48,
+        "end": 21.58
+      },
+      {
+        "word": "rei",
+        "start": 21.592,
+        "end": 21.78
+      },
+      {
+        "word": "grego",
+        "start": 21.792,
+        "end": 22.217
+      },
+      {
+        "word": "ele",
+        "start": 22.442,
+        "end": 22.58
+      },
+      {
+        "word": "se",
+        "start": 22.592,
+        "end": 22.717
+      },
+      {
+        "word": "tornaria",
+        "start": 22.73,
+        "end": 23.155
+      },
+      {
+        "word": "Alexandre",
+        "start": 23.168,
+        "end": 23.742
+      },
+      {
+        "word": "o",
+        "start": 23.855,
+        "end": 23.943
+      },
+      {
+        "word": "Grande",
+        "start": 23.955,
+        "end": 24.43
+      },
+      {
+        "word": "um",
+        "start": 24.717,
+        "end": 24.855
+      },
+      {
+        "word": "estrategista",
+        "start": 24.868,
+        "end": 25.592
+      },
+      {
+        "word": "que",
+        "start": 25.605,
+        "end": 25.693
+      },
+      {
+        "word": "jamais",
+        "start": 25.705,
+        "end": 26.143
+      },
+      {
+        "word": "perdeu",
+        "start": 26.155,
+        "end": 26.492
+      },
+      {
+        "word": "uma",
+        "start": 26.505,
+        "end": 26.642
+      },
+      {
+        "word": "batalha",
+        "start": 26.655,
+        "end": 27.18
+      },
+      {
+        "word": "A",
+        "start": 28.002,
+        "end": 28.115
+      },
+      {
+        "word": "vitória",
+        "start": 28.127,
+        "end": 28.564
+      },
+      {
+        "word": "no",
+        "start": 28.577,
+        "end": 28.677
+      },
+      {
+        "word": "Rio",
+        "start": 28.689,
+        "end": 28.877
+      },
+      {
+        "word": "Grânico",
+        "start": 28.89,
+        "end": 29.364
+      },
+      {
+        "word": "abriu",
+        "start": 29.377,
+        "end": 29.714
+      },
+      {
+        "word": "a",
+        "start": 29.727,
+        "end": 29.752
+      },
+      {
+        "word": "Anatólia",
+        "start": 29.765,
+        "end": 30.302
+      },
+      {
+        "word": "Em",
+        "start": 31.165,
+        "end": 31.402
+      },
+      {
+        "word": "Isso",
+        "start": 31.415,
+        "end": 31.702
+      },
+      {
+        "word": "Alexandre",
+        "start": 31.99,
+        "end": 32.502
+      },
+      {
+        "word": "derrotou",
+        "start": 32.514,
+        "end": 32.977
+      },
+      {
+        "word": "o",
+        "start": 32.99,
+        "end": 33.015
+      },
+      {
+        "word": "rei",
+        "start": 33.027,
+        "end": 33.264
+      },
+      {
+        "word": "persa",
+        "start": 33.277,
+        "end": 33.602
+      },
+      {
+        "word": "Dario",
+        "start": 33.615,
+        "end": 33.84
+      },
+      {
+        "word": "Terceiro",
+        "start": 33.852,
+        "end": 34.29
+      },
+      {
+        "word": "tomou",
+        "start": 34.527,
+        "end": 34.852
+      },
+      {
+        "word": "o",
+        "start": 34.865,
+        "end": 34.902
+      },
+      {
+        "word": "Levante",
+        "start": 34.915,
+        "end": 35.34
+      },
+      {
+        "word": "após",
+        "start": 35.352,
+        "end": 35.59
+      },
+      {
+        "word": "o",
+        "start": 35.602,
+        "end": 35.714
+      },
+      {
+        "word": "cerco",
+        "start": 35.727,
+        "end": 36.09
+      },
+      {
+        "word": "de",
+        "start": 36.102,
+        "end": 36.214
+      },
+      {
+        "word": "Tiro",
+        "start": 36.227,
+        "end": 36.514
+      },
+      {
+        "word": "e",
+        "start": 36.527,
+        "end": 36.552
+      },
+      {
+        "word": "entrou",
+        "start": 36.564,
+        "end": 36.865
+      },
+      {
+        "word": "no",
+        "start": 36.877,
+        "end": 36.964
+      },
+      {
+        "word": "Egito",
+        "start": 36.977,
+        "end": 37.34
+      },
+      {
+        "word": "em",
+        "start": 37.352,
+        "end": 37.414
+      },
+      {
+        "word": "332",
+        "start": 37.427,
+        "end": 37.976
+      },
+      {
+        "word": "antes",
+        "start": 37.976,
+        "end": 38.89
+      },
+      {
+        "word": "de",
+        "start": 38.902,
+        "end": 39.015
+      },
+      {
+        "word": "Cristo",
+        "start": 39.027,
+        "end": 39.464
+      },
+      {
+        "word": "onde",
+        "start": 39.777,
+        "end": 40.039
+      },
+      {
+        "word": "foi",
+        "start": 40.052,
+        "end": 40.202
+      },
+      {
+        "word": "aclamado",
+        "start": 40.214,
+        "end": 40.689
+      },
+      {
+        "word": "libertador",
+        "start": 40.702,
+        "end": 41.327
+      },
+      {
+        "word": "e",
+        "start": 41.34,
+        "end": 41.39
+      },
+      {
+        "word": "fundou",
+        "start": 41.402,
+        "end": 41.827
+      },
+      {
+        "word": "Alexandria",
+        "start": 41.84,
+        "end": 42.515
+      },
+      {
+        "word": "Em",
+        "start": 43.279,
+        "end": 43.429
+      },
+      {
+        "word": "331",
+        "start": 43.442,
+        "end": 43.967
+      },
+      {
+        "word": "antes",
+        "start": 43.967,
+        "end": 44.841
+      },
+      {
+        "word": "de",
+        "start": 44.854,
+        "end": 44.967
+      },
+      {
+        "word": "Cristo",
+        "start": 44.979,
+        "end": 45.404
+      },
+      {
+        "word": "na",
+        "start": 45.666,
+        "end": 45.779
+      },
+      {
+        "word": "planície",
+        "start": 45.791,
+        "end": 46.279
+      },
+      {
+        "word": "de",
+        "start": 46.291,
+        "end": 46.379
+      },
+      {
+        "word": "Gaugamela",
+        "start": 46.391,
+        "end": 46.979
+      },
+      {
+        "word": "Alexandre",
+        "start": 47.241,
+        "end": 47.704
+      },
+      {
+        "word": "esmagou",
+        "start": 47.716,
+        "end": 48.117
+      },
+      {
+        "word": "o",
+        "start": 48.129,
+        "end": 48.217
+      },
+      {
+        "word": "exército",
+        "start": 48.229,
+        "end": 48.754
+      },
+      {
+        "word": "persa",
+        "start": 48.767,
+        "end": 49.092
+      },
+      {
+        "word": "em",
+        "start": 49.104,
+        "end": 49.166
+      },
+      {
+        "word": "desvantagem",
+        "start": 49.179,
+        "end": 49.879
+      },
+      {
+        "word": "numérica",
+        "start": 49.892,
+        "end": 50.454
+      },
+      {
+        "word": "Babilônia",
+        "start": 51.316,
+        "end": 51.929
+      },
+      {
+        "word": "e",
+        "start": 51.941,
+        "end": 52.004
+      },
+      {
+        "word": "a",
+        "start": 52.017,
+        "end": 52.091
+      },
+      {
+        "word": "capital",
+        "start": 52.104,
+        "end": 52.542
+      },
+      {
+        "word": "Persépolis",
+        "start": 52.554,
+        "end": 53.167
+      },
+      {
+        "word": "caíram",
+        "start": 53.179,
+        "end": 53.629
+      },
+      {
+        "word": "encerrando",
+        "start": 53.954,
+        "end": 54.542
+      },
+      {
+        "word": "dois",
+        "start": 54.554,
+        "end": 54.854
+      },
+      {
+        "word": "séculos",
+        "start": 54.867,
+        "end": 55.279
+      },
+      {
+        "word": "de",
+        "start": 55.292,
+        "end": 55.379
+      },
+      {
+        "word": "domínio",
+        "start": 55.392,
+        "end": 55.754
+      },
+      {
+        "word": "aquemênida",
+        "start": 55.767,
+        "end": 56.367
+      },
+      {
+        "word": "Incansável",
+        "start": 57.123,
+        "end": 57.961
+      },
+      {
+        "word": "Alexandre",
+        "start": 58.198,
+        "end": 58.698
+      },
+      {
+        "word": "marchou",
+        "start": 58.711,
+        "end": 59.098
+      },
+      {
+        "word": "pela",
+        "start": 59.11,
+        "end": 59.311
+      },
+      {
+        "word": "Ásia",
+        "start": 59.323,
+        "end": 59.598
+      },
+      {
+        "word": "Central",
+        "start": 59.61,
+        "end": 60.048
+      },
+      {
+        "word": "e",
+        "start": 60.061,
+        "end": 60.098
+      },
+      {
+        "word": "atravessou",
+        "start": 60.11,
+        "end": 60.648
+      },
+      {
+        "word": "as",
+        "start": 60.661,
+        "end": 60.748
+      },
+      {
+        "word": "montanhas",
+        "start": 60.76,
+        "end": 61.235
+      },
+      {
+        "word": "até",
+        "start": 61.248,
+        "end": 61.56
+      },
+      {
+        "word": "a",
+        "start": 61.573,
+        "end": 61.648
+      },
+      {
+        "word": "Índia",
+        "start": 61.661,
+        "end": 62.01
+      },
+      {
+        "word": "vencendo",
+        "start": 62.335,
+        "end": 62.786
+      },
+      {
+        "word": "o",
+        "start": 62.798,
+        "end": 62.811
+      },
+      {
+        "word": "rei",
+        "start": 62.823,
+        "end": 63.036
+      },
+      {
+        "word": "Poro",
+        "start": 63.048,
+        "end": 63.311
+      },
+      {
+        "word": "no",
+        "start": 63.323,
+        "end": 63.423
+      },
+      {
+        "word": "Rio",
+        "start": 63.435,
+        "end": 63.623
+      },
+      {
+        "word": "Hidaspes",
+        "start": 63.635,
+        "end": 64.085
+      },
+      {
+        "word": "em",
+        "start": 64.098,
+        "end": 64.26
+      },
+      {
+        "word": "326",
+        "start": 64.273,
+        "end": 64.789
+      },
+      {
+        "word": "antes",
+        "start": 64.789,
+        "end": 65.648
+      },
+      {
+        "word": "de",
+        "start": 65.66,
+        "end": 65.773
+      },
+      {
+        "word": "Cristo",
+        "start": 65.785,
+        "end": 66.223
+      },
+      {
+        "word": "até",
+        "start": 66.486,
+        "end": 66.723
+      },
+      {
+        "word": "seus",
+        "start": 66.736,
+        "end": 66.923
+      },
+      {
+        "word": "soldados",
+        "start": 66.935,
+        "end": 67.373
+      },
+      {
+        "word": "exaustos",
+        "start": 67.386,
+        "end": 67.998
+      },
+      {
+        "word": "recusarem",
+        "start": 68.011,
+        "end": 68.573
+      },
+      {
+        "word": "avançar",
+        "start": 68.585,
+        "end": 69.098
+      },
+      {
+        "word": "mais",
+        "start": 69.111,
+        "end": 69.548
+      },
+      {
+        "word": "Em",
+        "start": 70.344,
+        "end": 70.51
+      },
+      {
+        "word": "apenas",
+        "start": 70.523,
+        "end": 70.892
+      },
+      {
+        "word": "onze",
+        "start": 70.905,
+        "end": 71.339
+      },
+      {
+        "word": "anos",
+        "start": 71.352,
+        "end": 71.709
+      },
+      {
+        "word": "Alexandre",
+        "start": 71.989,
+        "end": 72.5
+      },
+      {
+        "word": "marchou",
+        "start": 72.512,
+        "end": 72.895
+      },
+      {
+        "word": "mais",
+        "start": 72.908,
+        "end": 73.188
+      },
+      {
+        "word": "de",
+        "start": 73.201,
+        "end": 73.303
+      },
+      {
+        "word": "dezoito",
+        "start": 73.316,
+        "end": 73.788
+      },
+      {
+        "word": "mil",
+        "start": 73.801,
+        "end": 74.005
+      },
+      {
+        "word": "quilômetros",
+        "start": 74.018,
+        "end": 74.553
+      },
+      {
+        "word": "e",
+        "start": 74.566,
+        "end": 74.668
+      },
+      {
+        "word": "ergueu",
+        "start": 74.681,
+        "end": 74.974
+      },
+      {
+        "word": "um",
+        "start": 74.987,
+        "end": 75.063
+      },
+      {
+        "word": "império",
+        "start": 75.076,
+        "end": 75.484
+      },
+      {
+        "word": "de",
+        "start": 75.497,
+        "end": 75.625
+      },
+      {
+        "word": "cinco",
+        "start": 75.637,
+        "end": 76.033
+      },
+      {
+        "word": "milhões",
+        "start": 76.046,
+        "end": 76.466
+      },
+      {
+        "word": "de",
+        "start": 76.479,
+        "end": 76.568
+      },
+      {
+        "word": "quilômetros",
+        "start": 76.581,
+        "end": 77.117
+      },
+      {
+        "word": "quadrados",
+        "start": 77.13,
+        "end": 77.819
+      },
+      {
+        "word": "ligando",
+        "start": 78.048,
+        "end": 78.482
+      },
+      {
+        "word": "a",
+        "start": 78.495,
+        "end": 78.558
+      },
+      {
+        "word": "Grécia",
+        "start": 78.571,
+        "end": 78.941
+      },
+      {
+        "word": "ao",
+        "start": 78.954,
+        "end": 79.005
+      },
+      {
+        "word": "Rio",
+        "start": 79.017,
+        "end": 79.26
+      },
+      {
+        "word": "Indo",
+        "start": 79.273,
+        "end": 79.591
+      },
+      {
+        "word": "Ao",
+        "start": 80.405,
+        "end": 80.571
+      },
+      {
+        "word": "morrer",
+        "start": 80.584,
+        "end": 80.941
+      },
+      {
+        "word": "subitamente",
+        "start": 80.953,
+        "end": 81.642
+      },
+      {
+        "word": "na",
+        "start": 81.655,
+        "end": 81.732
+      },
+      {
+        "word": "Babilônia",
+        "start": 81.744,
+        "end": 82.344
+      },
+      {
+        "word": "em",
+        "start": 82.637,
+        "end": 82.752
+      },
+      {
+        "word": "323",
+        "start": 82.765,
+        "end": 83.32
+      },
+      {
+        "word": "antes",
+        "start": 83.32,
+        "end": 84.244
+      },
+      {
+        "word": "de",
+        "start": 84.257,
+        "end": 84.372
+      },
+      {
+        "word": "Cristo",
+        "start": 84.385,
+        "end": 84.857
+      },
+      {
+        "word": "aos",
+        "start": 85.099,
+        "end": 85.328
+      },
+      {
+        "word": "trinta",
+        "start": 85.341,
+        "end": 85.596
+      },
+      {
+        "word": "e",
+        "start": 85.609,
+        "end": 85.635
+      },
+      {
+        "word": "dois",
+        "start": 85.647,
+        "end": 85.8
+      },
+      {
+        "word": "anos",
+        "start": 85.813,
+        "end": 86.247
+      },
+      {
+        "word": "Alexandre",
+        "start": 86.502,
+        "end": 87.05
+      },
+      {
+        "word": "não",
+        "start": 87.063,
+        "end": 87.203
+      },
+      {
+        "word": "deixou",
+        "start": 87.216,
+        "end": 87.599
+      },
+      {
+        "word": "herdeiro",
+        "start": 87.612,
+        "end": 87.969
+      },
+      {
+        "word": "capaz",
+        "start": 87.982,
+        "end": 88.377
+      },
+      {
+        "word": "de",
+        "start": 88.39,
+        "end": 88.466
+      },
+      {
+        "word": "manter",
+        "start": 88.479,
+        "end": 88.849
+      },
+      {
+        "word": "o",
+        "start": 88.862,
+        "end": 88.9
+      },
+      {
+        "word": "reino",
+        "start": 88.913,
+        "end": 89.168
+      },
+      {
+        "word": "unido",
+        "start": 89.181,
+        "end": 89.563
+      },
+      {
+        "word": "Seus",
+        "start": 90.444,
+        "end": 90.776
+      },
+      {
+        "word": "generais",
+        "start": 90.789,
+        "end": 91.235
+      },
+      {
+        "word": "dividiram",
+        "start": 91.248,
+        "end": 91.72
+      },
+      {
+        "word": "o",
+        "start": 91.733,
+        "end": 91.758
+      },
+      {
+        "word": "império",
+        "start": 91.771,
+        "end": 92.256
+      },
+      {
+        "word": "mas",
+        "start": 92.549,
+        "end": 92.664
+      },
+      {
+        "word": "a",
+        "start": 92.676,
+        "end": 92.829
+      },
+      {
+        "word": "fusão",
+        "start": 92.842,
+        "end": 93.276
+      },
+      {
+        "word": "entre",
+        "start": 93.289,
+        "end": 93.48
+      },
+      {
+        "word": "culturas",
+        "start": 93.493,
+        "end": 93.977
+      },
+      {
+        "word": "grega",
+        "start": 93.99,
+        "end": 94.322
+      },
+      {
+        "word": "e",
+        "start": 94.335,
+        "end": 94.386
+      },
+      {
+        "word": "oriental",
+        "start": 94.398,
+        "end": 94.96
+      },
+      {
+        "word": "inaugurou",
+        "start": 94.972,
+        "end": 95.457
+      },
+      {
+        "word": "a",
+        "start": 95.47,
+        "end": 95.521
+      },
+      {
+        "word": "Era",
+        "start": 95.534,
+        "end": 95.674
+      },
+      {
+        "word": "Helenística",
+        "start": 95.687,
+        "end": 96.273
+      },
+      {
+        "word": "mudando",
+        "start": 96.618,
+        "end": 97.077
+      },
+      {
+        "word": "para",
+        "start": 97.09,
+        "end": 97.294
+      },
+      {
+        "word": "sempre",
+        "start": 97.307,
+        "end": 97.702
+      },
+      {
+        "word": "a",
+        "start": 97.715,
+        "end": 97.727
+      },
+      {
+        "word": "história",
+        "start": 97.74,
+        "end": 98.161
+      },
+      {
+        "word": "do",
+        "start": 98.174,
+        "end": 98.276
+      },
+      {
+        "word": "mundo",
+        "start": 98.289,
+        "end": 98.62
+      },
+      {
+        "word": "antigo",
+        "start": 98.633,
+        "end": 99.105
+      }
+    ],
+    "segmentBounds": [
+      {
+        "id": "cap1_macedonia",
+        "start": 0.65,
+        "speechStart": 0.75,
+        "speechEnd": 13.725,
+        "end": 13.88
+      },
+      {
+        "id": "cap2_lider",
+        "start": 14.43,
+        "speechStart": 14.53,
+        "speechEnd": 27.18,
+        "end": 27.352
+      },
+      {
+        "id": "cap3_anatolia_egito",
+        "start": 27.902,
+        "speechStart": 28.002,
+        "speechEnd": 42.515,
+        "end": 42.679
+      },
+      {
+        "id": "cap4_persia",
+        "start": 43.179,
+        "speechStart": 43.279,
+        "speechEnd": 56.367,
+        "end": 56.523
+      },
+      {
+        "id": "cap5_india",
+        "start": 57.023,
+        "speechStart": 57.123,
+        "speechEnd": 69.548,
+        "end": 69.693
+      },
+      {
+        "id": "cap6_impacto",
+        "start": 70.243,
+        "speechStart": 70.344,
+        "speechEnd": 79.591,
+        "end": 79.754
+      },
+      {
+        "id": "cap7_conclusao",
+        "start": 80.304,
+        "speechStart": 80.405,
+        "speechEnd": 99.105,
+        "end": 99.257
+      }
+    ]
+  },
+  "assets": {
+    "portraitCutout": "assets/alexandre_cutout.png",
+    "portraitScale": 0.78,
+    "documentStamp": "HELESPONTO · 334 a.C.",
+    "documentTitle": "FALANGE MACEDÔNIA",
+    "documentExcerpt": "“Com cerca de quarenta mil soldados, lançou-se contra o Império Aquemênida sem sofrer uma única derrota em campo aberto.”",
+    "documentMeta": "ARQUIVO HISTÓRICO · MACEDÔNIA & PÉRSIA · SÉC. IV a.C."
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 14.15,
+      "atlasHeader": "ATLAS HISTÓRICO · ORIENTE",
+      "regionLabel": "MACEDÔNIA · GRÉCIA",
+      "coordinates": "40.8°N · 22.5°E · BALCÃS",
+      "bigYear": "334",
+      "yearAppearAt": 0.9,
+      "caption": "334 a.C. · TRAVESSIA DO HELESPONTO",
+      "callouts": [
+        {
+          "start": 6.0,
+          "end": 13.8,
+          "style": "note",
+          "kicker": "334 a.C. · INÍCIO DA CAMPANHA",
+          "headline": "EXÉRCITO MACEDÔNIO",
+          "sub": "40 MIL SOLDADOS CRUZAM DA GRÉCIA PARA A ÁSIA MENOR",
+          "x": 540,
+          "y": 385,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "start": 14.15,
+      "end": 27.7,
+      "initialTag": "REI DA MACEDÔNIA · 336 a.C.",
+      "initialName": "ALEXANDRE III",
+      "finalName": "ALEXANDRE, O GRANDE",
+      "transformAt": 22.8,
+      "highlightAt": 23.2,
+      "roleTag": "INVICTO EM BATALHA · FALANGE & CAVALARIA"
+    },
+    "act3": {
+      "start": 27.7,
+      "end": 102.61,
+      "mapHeader": "CAMPANHAS MILITARES · 334–323 a.C.",
+      "mapTitle": "IMPÉRIO MACEDÔNICO",
+      "legendAttacker": "MACEDÔNIA & GRÉCIA",
+      "legendTerritory": "IMPÉRIO CONQUISTADO (334–323 a.C.)",
+      "legendRoutes": "MARCHA PRINCIPAL",
+      "legendDashed": "LINHA TRACEJADA: CAMPANHA AO INDO & RETORNO À BABILÔNIA",
+      "endCardAt": 90.4,
+      "holdSeconds": 2.8,
+      "finalTitle": "O legado de Alexandre",
+      "finalSubtitle": "334–323 a.C. · O NASCIMENTO DA ERA HELENÍSTICA",
+      "endDocStamp": "ERA HELENÍSTICA",
+      "endDocTitle": "DA GRÉCIA AO RIO INDO",
+      "endDocExcerpt": "A fusão das culturas grega, persa e egípcia transformou o mundo antigo.",
+      "endDocMeta": "ARQUIVO HISTÓRICO · SÉCULO IV a.C. · EURÁSIA",
+      "yearStart": -334,
+      "yearEnd": -323,
+      "callouts": [
+        {
+          "start": 31.1,
+          "end": 42.5,
+          "style": "note",
+          "kicker": "334–332 a.C. · MEDITERRÂNEO ORIENTAL",
+          "headline": "ISSO, TIRO & EGITO",
+          "sub": "DERROTA DARIO III E FUNDA ALEXANDRIA NO EGITO",
+          "x": 455,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "start": 43.3,
+          "end": 56.4,
+          "style": "note",
+          "kicker": "331 a.C. · MESOPOTÂMIA",
+          "headline": "BATALHA DE GAUGAMELA",
+          "sub": "BABILÔNIA E PERSÉPOLIS CAEM · FIM DO IMPÉRIO PERSA",
+          "x": 455,
+          "y": 385,
+          "rot": 0.012
+        },
+        {
+          "start": 57.1,
+          "end": 69.5,
+          "style": "note",
+          "kicker": "326 a.C. · RIO HIDASPES",
+          "headline": "PORTAS DA ÍNDIA",
+          "sub": "VITÓRIA SOBRE O REI PORO ANTES DO RETORNO",
+          "x": 455,
+          "y": 385,
+          "rot": -0.01
+        },
+        {
+          "start": 70.3,
+          "end": 79.8,
+          "style": "stat",
+          "kicker": "11 ANOS DE CAMPANHAS · 18 MIL KM",
+          "headline": "5 MILHÕES DE KM²",
+          "sub": "IMPÉRIO CONTÍNUO DA GRÉCIA ATÉ O RIO INDO",
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        }
+      ]
+    }
+  },
+  "map": {
+    "dataFile": "maps_world.js",
+    "focusCountry": "Greece",
+    "projection": {
+      "minLon": 17,
+      "maxLon": 78,
+      "minLat": 21,
+      "maxLat": 45
+    },
+    "camera": {
+      "startLon": 22.5,
+      "startLat": 40.5,
+      "startZoom": 3.4,
+      "focusZoom": 2.2,
+      "act3StartLon": 29.0,
+      "act3StartLat": 36.5,
+      "act3StartZoom": 1.65,
+      "endLon": 46.0,
+      "endLat": 33.5,
+      "endZoom": 0.96
+    },
+    "cameraWaypoints": [
+      {
+        "t": 27.7,
+        "lon": 29.0,
+        "lat": 36.5,
+        "zoom": 1.65
+      },
+      {
+        "t": 37.0,
+        "lon": 33.0,
+        "lat": 34.0,
+        "zoom": 1.5
+      },
+      {
+        "t": 43.3,
+        "lon": 47.0,
+        "lat": 33.0,
+        "zoom": 1.45
+      },
+      {
+        "t": 57.1,
+        "lon": 58.0,
+        "lat": 33.0,
+        "zoom": 1.02
+      },
+      {
+        "t": 70.3,
+        "lon": 46.0,
+        "lat": 33.5,
+        "zoom": 0.96
+      },
+      {
+        "t": 90.4,
+        "lon": 46.0,
+        "lat": 33.5,
+        "zoom": 0.92
+      }
+    ],
+    "focusPoint": {
+      "lon": 22.5,
+      "lat": 40.8
+    },
+    "mountainBelts": [
+      {
+        "lon": 33.5,
+        "lat": 37.3,
+        "rx": 120,
+        "ry": 26,
+        "rot": -0.08,
+        "label": "MONTES TAURO"
+      },
+      {
+        "lon": 49.5,
+        "lat": 33.0,
+        "rx": 130,
+        "ry": 34,
+        "rot": 0.65,
+        "label": "MONTES ZAGROS"
+      },
+      {
+        "lon": 68.5,
+        "lat": 35.8,
+        "rx": 140,
+        "ry": 36,
+        "rot": -0.25,
+        "label": "HINDU KUSH"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "MAR MEDITERRÂNEO",
+        "lon": 26.5,
+        "lat": 33.8,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "MAR NEGRO",
+        "lon": 34.0,
+        "lat": 43.0,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "GOLFO PÉRSICO",
+        "lon": 51.5,
+        "lat": 26.5,
+        "size": 14,
+        "italic": true
+      },
+      {
+        "text": "GRÉCIA",
+        "lon": 22.2,
+        "lat": 39.2,
+        "size": 17,
+        "italic": false
+      },
+      {
+        "text": "ANATÓLIA",
+        "lon": 34.0,
+        "lat": 39.2,
+        "size": 17,
+        "italic": false
+      },
+      {
+        "text": "EGITO",
+        "lon": 30.2,
+        "lat": 27.5,
+        "size": 18,
+        "italic": false
+      },
+      {
+        "text": "PÉRSIA",
+        "lon": 53.5,
+        "lat": 33.0,
+        "size": 20,
+        "italic": false
+      },
+      {
+        "text": "ÍNDIA",
+        "lon": 73.5,
+        "lat": 29.0,
+        "size": 19,
+        "italic": false
+      }
+    ],
+    "homelandPolygon": [
+      [
+        20.5,
+        41.5
+      ],
+      [
+        24.5,
+        41.5
+      ],
+      [
+        24.0,
+        38.0
+      ],
+      [
+        21.0,
+        38.0
+      ]
+    ],
+    "territories": [
+      {
+        "id": "macedonia_grecia",
+        "label": "Macedônia & Liga Grega",
+        "year": "336 a.C.",
+        "role": "attacker",
+        "revealDir": "fade",
+        "start": 27.7,
+        "end": 28.8,
+        "countries": [
+          "Greece",
+          "North Macedonia"
+        ]
+      },
+      {
+        "id": "anatolia_egito",
+        "label": "Anatólia, Levante & Egito",
+        "year": "334–332 a.C.",
+        "role": "attacked",
+        "revealDir": "south",
+        "start": 29.0,
+        "end": 42.0,
+        "countries": [
+          "Turkey",
+          "Syria",
+          "Lebanon",
+          "Israel",
+          "Palestine",
+          "Jordan",
+          "Egypt"
+        ]
+      },
+      {
+        "id": "mesopotamia_persia",
+        "label": "Mesopotâmia & Império Persa",
+        "year": "331–330 a.C.",
+        "role": "attacked",
+        "revealDir": "east",
+        "start": 43.2,
+        "end": 55.8,
+        "countries": [
+          "Iraq",
+          "Iran"
+        ]
+      },
+      {
+        "id": "asia_central_indo",
+        "label": "Ásia Central & Vale do Indo",
+        "year": "329–325 a.C.",
+        "role": "attacked",
+        "revealDir": "east",
+        "start": 57.1,
+        "end": 69.0,
+        "countries": [
+          "Afghanistan",
+          "Turkmenistan",
+          "Uzbekistan",
+          "Tajikistan",
+          "Pakistan"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "campanha_anatolia_egito",
+        "label": "Travessia do Helesponto ao Egito (334–332 a.C.)",
+        "style": "solid",
+        "start": 28.5,
+        "end": 42.2,
+        "points": [
+          [
+            22.5,
+            40.8
+          ],
+          [
+            26.8,
+            40.1
+          ],
+          [
+            32.8,
+            39.9
+          ],
+          [
+            36.1,
+            36.8
+          ],
+          [
+            35.2,
+            33.3
+          ],
+          [
+            29.9,
+            31.2
+          ]
+        ]
+      },
+      {
+        "id": "campanha_gaugamela_persepolis",
+        "label": "Marcha sobre Gaugamela & Persépolis (331–330 a.C.)",
+        "style": "solid",
+        "start": 43.2,
+        "end": 56.0,
+        "points": [
+          [
+            29.9,
+            31.2
+          ],
+          [
+            35.2,
+            33.3
+          ],
+          [
+            43.4,
+            36.4
+          ],
+          [
+            44.4,
+            32.5
+          ],
+          [
+            52.9,
+            29.9
+          ]
+        ]
+      },
+      {
+        "id": "campanha_asia_indo",
+        "label": "Expedição à Ásia Central, Rio Hidaspes & Retorno (329–323 a.C.)",
+        "style": "dashed",
+        "start": 57.1,
+        "end": 69.2,
+        "points": [
+          [
+            52.9,
+            29.9
+          ],
+          [
+            62.2,
+            34.3
+          ],
+          [
+            66.9,
+            39.6
+          ],
+          [
+            69.2,
+            34.5
+          ],
+          [
+            73.7,
+            32.9
+          ],
+          [
+            67.0,
+            24.9
+          ],
+          [
+            44.4,
+            32.5
+          ]
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "PELLA",
+        "lon": 22.5,
+        "lat": 40.8,
+        "appearAt": 2.0,
+        "major": true
+      },
+      {
+        "name": "ALEXANDRIA",
+        "lon": 29.9,
+        "lat": 31.2,
+        "appearAt": 39.0,
+        "major": true
+      },
+      {
+        "name": "GAUGAMELA",
+        "lon": 43.4,
+        "lat": 36.4,
+        "appearAt": 44.5,
+        "major": true
+      },
+      {
+        "name": "BABILÔNIA",
+        "lon": 44.4,
+        "lat": 32.5,
+        "appearAt": 49.0,
+        "major": true
+      },
+      {
+        "name": "PERSÉPOLIS",
+        "lon": 52.9,
+        "lat": 29.9,
+        "appearAt": 51.5,
+        "major": false
+      },
+      {
+        "name": "RIO HIDASPES",
+        "lon": 73.7,
+        "lat": 32.9,
+        "appearAt": 62.5,
+        "major": true
+      }
+    ]
+  },
+  "sfxCues": [
+    {
+      "time": 0.55,
+      "type": "paper_slide",
+      "gain": 0.45
+    },
+    {
+      "time": 0.94,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 6.0,
+      "type": "pen_scratch",
+      "gain": 0.45
+    },
+    {
+      "time": 14.15,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 23.2,
+      "type": "highlighter_swipe",
+      "gain": 0.62
+    },
+    {
+      "time": 27.7,
+      "type": "camera_whoosh",
+      "gain": 0.52
+    },
+    {
+      "time": 28.5,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 43.2,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 57.1,
+      "type": "highlighter_swipe",
+      "gain": 0.48
+    },
+    {
+      "time": 70.3,
+      "type": "stamp_tick",
+      "gain": 0.58
+    },
+    {
+      "time": 90.4,
+      "type": "paper_slide",
+      "gain": 0.55
+    }
+  ]
+}

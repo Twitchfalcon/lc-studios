@@ -1,0 +1,42 @@
+{
+  "profile_name": "Voz Mestre Papel (PT-BR)",
+  "channel": "curiosidades-papel",
+  "language": "pt",
+  "source_episode": "voz-gravada",
+  "files": {
+    "master_full": "master_voice_ref.mp3",
+    "clone_ref_short": "clone_ref_8s.wav",
+    "clone_ref_short_text": "clone_ref_8s.txt",
+    "clone_ref_long": "clone_ref_14s.wav",
+    "clone_ref_long_text": "clone_ref_14s.txt"
+  },
+  "acoustic_dna": {
+    "sample_rate_hz": 44100,
+    "channels": 1,
+    "raw_duration_s": 58.04,
+    "raw_words": 152,
+    "raw_wpm": 157,
+    "mastered_wpm": 173,
+    "raw_lufs": -19.85,
+    "raw_true_peak_db": -0.97,
+    "raw_lra_lu": 3.0,
+    "target_lufs": -14.0,
+    "target_true_peak_db": -1.5,
+    "target_lra_lu": 11.0
+  },
+  "mastering_chain": {
+    "highpass_hz": 80,
+    "presence_eq": "equalizer=f=3200:t=q:w=1.2:g=1.5",
+    "silence_threshold_db": -35,
+    "silence_min_s": 0.45,
+    "target_pause_gap_s": 0.28,
+    "playback_speed": 1.05,
+    "output_bitrate": "192k"
+  },
+  "voicestudio": {
+    "url": "http://127.0.0.1:3900",
+    "profile_id": null,
+    "preferred_model": "tts-1",
+    "notes": "Execute 'narrate.py register-voicestudio' com o VoiceStudio aberto para clonar e registrar o perfil automaticamente a partir de clone_ref_8s.wav."
+  }
+}

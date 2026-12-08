@@ -1,0 +1,1818 @@
+{
+  "id": "divisao_da_alemanha",
+  "title": "Como foi a divisão da Alemanha",
+  "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+  "duration": 104.57,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitles": {
+    "enabled": true
+  },
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#E3DAC4",
+    "land": "#F6F1E5",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "Em maio de 1945, após a derrota na Segunda Guerra Mundial, a Alemanha estava em ruínas. Para impedir que o país voltasse a se armar, Estados Unidos, Reino Unido, França e União Soviética dividiram o território alemão — e a capital Berlim — em quatro zonas de ocupação. Mas os antigos aliados logo viraram rivais na disputa entre capitalismo e comunismo. O que seria uma administração provisória transformou-se em duas Alemanhas rivais na linha de frente da Guerra Fria. Em 1948, Moscou bloqueou os acessos terrestres a Berlim Ocidental, e os Aliados responderam com uma gigantesca ponte aérea. No ano seguinte, em 1949, nasceram oficialmente a Alemanha Ocidental capitalista e a Alemanha Oriental socialista. Com milhões de cidadãos fugindo para o oeste em busca de salários melhores e liberdade política, o governo oriental ergueu em agosto de 1961 o Muro de Berlim, cortando ruas, trens e famílias ao meio. Por décadas, aquela fronteira separou o bloco ocidental da OTAN do Pacto de Varsóvia soviético, tornando a Alemanha o corredor mais vigiado e militarizado de todo o planeta. A divisão durou quarenta e cinco anos e ergueu mais de cento e cinquenta quilômetros de barreiras ao redor de Berlim Ocidental, deixando centenas de mortos nas tentativas de atravessar para o outro lado. Em 9 de novembro de 1989, pressionado por protestos em massa e pelo colapso soviético, o Muro de Berlim caiu. Em outubro de 1990, a Alemanha foi reunificada, encerrando o maior símbolo físico da Guerra Fria.",
+    "voice": "pt-BR-AntonioNeural",
+    "rate": "+0%",
+    "pitch": "-2Hz",
+    "leadIn": 0.65,
+    "autoDuration": true,
+    "segments": [
+      {
+        "id": "cap1_1945",
+        "start": 0.65,
+        "rate": "+0%",
+        "text": "Em maio de 1945, após a derrota na Segunda Guerra Mundial, a Alemanha estava em ruínas. Para impedir que o país voltasse a se armar, Estados Unidos, Reino Unido, França e União Soviética dividiram o território alemão — e a capital Berlim — em quatro zonas de ocupação."
+      },
+      {
+        "id": "cap2_guerra_fria",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Mas os antigos aliados logo viraram rivais na disputa entre capitalismo e comunismo. O que seria uma administração provisória transformou-se em duas Alemanhas rivais na linha de frente da Guerra Fria."
+      },
+      {
+        "id": "cap3_1949",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Em 1948, Moscou bloqueou os acessos terrestres a Berlim Ocidental, e os Aliados responderam com uma gigantesca ponte aérea. No ano seguinte, em 1949, nasceram oficialmente a Alemanha Ocidental capitalista e a Alemanha Oriental socialista."
+      },
+      {
+        "id": "cap4_muro_1961",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Com milhões de cidadãos fugindo para o oeste em busca de salários melhores e liberdade política, o governo oriental ergueu em agosto de 1961 o Muro de Berlim, cortando ruas, trens e famílias ao meio."
+      },
+      {
+        "id": "cap5_cortina",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Por décadas, aquela fronteira separou o bloco ocidental da OTAN do Pacto de Varsóvia soviético, tornando a Alemanha o corredor mais vigiado e militarizado de todo o planeta."
+      },
+      {
+        "id": "cap6_impacto",
+        "gapBefore": 0.55,
+        "rate": "-2%",
+        "text": "A divisão durou quarenta e cinco anos e ergueu mais de cento e cinquenta quilômetros de barreiras ao redor de Berlim Ocidental, deixando centenas de mortos nas tentativas de atravessar para o outro lado."
+      },
+      {
+        "id": "cap7_conclusao",
+        "gapBefore": 0.55,
+        "rate": "-2%",
+        "text": "Em 9 de novembro de 1989, pressionado por protestos em massa e pelo colapso soviético, o Muro de Berlim caiu. Em outubro de 1990, a Alemanha foi reunificada, encerrando o maior símbolo físico da Guerra Fria."
+      }
+    ],
+    "audioFile": "assets/audio/divisao_da_alemanha_narration.mp3",
+    "mixAudioFile": "assets/audio/divisao_da_alemanha_mix.mp3",
+    "voiceEnd": 101.224,
+    "wordTimings": [
+      {
+        "word": "Em",
+        "start": 0.75,
+        "end": 0.925
+      },
+      {
+        "word": "maio",
+        "start": 0.937,
+        "end": 1.212
+      },
+      {
+        "word": "de",
+        "start": 1.225,
+        "end": 1.325
+      },
+      {
+        "word": "1945",
+        "start": 1.338,
+        "end": 3.0
+      },
+      {
+        "word": "após",
+        "start": 3.225,
+        "end": 3.513
+      },
+      {
+        "word": "a",
+        "start": 3.525,
+        "end": 3.637
+      },
+      {
+        "word": "derrota",
+        "start": 3.65,
+        "end": 4.1
+      },
+      {
+        "word": "na",
+        "start": 4.112,
+        "end": 4.212
+      },
+      {
+        "word": "Segunda",
+        "start": 4.225,
+        "end": 4.663
+      },
+      {
+        "word": "Guerra",
+        "start": 4.675,
+        "end": 4.938
+      },
+      {
+        "word": "Mundial",
+        "start": 4.95,
+        "end": 5.487
+      },
+      {
+        "word": "a",
+        "start": 5.762,
+        "end": 5.85
+      },
+      {
+        "word": "Alemanha",
+        "start": 5.863,
+        "end": 6.3
+      },
+      {
+        "word": "estava",
+        "start": 6.312,
+        "end": 6.65
+      },
+      {
+        "word": "em",
+        "start": 6.663,
+        "end": 6.725
+      },
+      {
+        "word": "ruínas",
+        "start": 6.738,
+        "end": 7.313
+      },
+      {
+        "word": "Para",
+        "start": 8.175,
+        "end": 8.35
+      },
+      {
+        "word": "impedir",
+        "start": 8.363,
+        "end": 8.812
+      },
+      {
+        "word": "que",
+        "start": 8.825,
+        "end": 8.9
+      },
+      {
+        "word": "o",
+        "start": 8.912,
+        "end": 8.962
+      },
+      {
+        "word": "país",
+        "start": 8.975,
+        "end": 9.287
+      },
+      {
+        "word": "voltasse",
+        "start": 9.3,
+        "end": 9.788
+      },
+      {
+        "word": "a",
+        "start": 9.8,
+        "end": 9.838
+      },
+      {
+        "word": "se",
+        "start": 9.85,
+        "end": 9.987
+      },
+      {
+        "word": "armar",
+        "start": 10.0,
+        "end": 10.338
+      },
+      {
+        "word": "Estados",
+        "start": 10.625,
+        "end": 10.975
+      },
+      {
+        "word": "Unidos",
+        "start": 10.988,
+        "end": 11.525
+      },
+      {
+        "word": "Reino",
+        "start": 11.75,
+        "end": 12.025
+      },
+      {
+        "word": "Unido",
+        "start": 12.037,
+        "end": 12.375
+      },
+      {
+        "word": "França",
+        "start": 12.638,
+        "end": 13.038
+      },
+      {
+        "word": "e",
+        "start": 13.05,
+        "end": 13.088
+      },
+      {
+        "word": "União",
+        "start": 13.1,
+        "end": 13.425
+      },
+      {
+        "word": "Soviética",
+        "start": 13.437,
+        "end": 14.113
+      },
+      {
+        "word": "dividiram",
+        "start": 14.125,
+        "end": 14.625
+      },
+      {
+        "word": "o",
+        "start": 14.638,
+        "end": 14.688
+      },
+      {
+        "word": "território",
+        "start": 14.7,
+        "end": 15.188
+      },
+      {
+        "word": "alemão",
+        "start": 15.2,
+        "end": 15.588
+      },
+      {
+        "word": "e",
+        "start": 15.962,
+        "end": 16.05
+      },
+      {
+        "word": "a",
+        "start": 16.062,
+        "end": 16.137
+      },
+      {
+        "word": "capital",
+        "start": 16.15,
+        "end": 16.588
+      },
+      {
+        "word": "Berlim",
+        "start": 16.6,
+        "end": 17.0
+      },
+      {
+        "word": "em",
+        "start": 17.3,
+        "end": 17.412
+      },
+      {
+        "word": "quatro",
+        "start": 17.425,
+        "end": 17.787
+      },
+      {
+        "word": "zonas",
+        "start": 17.8,
+        "end": 18.15
+      },
+      {
+        "word": "de",
+        "start": 18.162,
+        "end": 18.25
+      },
+      {
+        "word": "ocupação",
+        "start": 18.263,
+        "end": 18.888
+      },
+      {
+        "word": "Mas",
+        "start": 19.689,
+        "end": 19.914
+      },
+      {
+        "word": "os",
+        "start": 19.927,
+        "end": 20.039
+      },
+      {
+        "word": "antigos",
+        "start": 20.052,
+        "end": 20.452
+      },
+      {
+        "word": "aliados",
+        "start": 20.464,
+        "end": 21.101
+      },
+      {
+        "word": "logo",
+        "start": 21.114,
+        "end": 21.439
+      },
+      {
+        "word": "viraram",
+        "start": 21.452,
+        "end": 21.764
+      },
+      {
+        "word": "rivais",
+        "start": 21.777,
+        "end": 22.189
+      },
+      {
+        "word": "na",
+        "start": 22.201,
+        "end": 22.289
+      },
+      {
+        "word": "disputa",
+        "start": 22.301,
+        "end": 22.814
+      },
+      {
+        "word": "entre",
+        "start": 22.826,
+        "end": 23.014
+      },
+      {
+        "word": "capitalismo",
+        "start": 23.027,
+        "end": 23.826
+      },
+      {
+        "word": "e",
+        "start": 23.839,
+        "end": 23.901
+      },
+      {
+        "word": "comunismo",
+        "start": 23.914,
+        "end": 24.576
+      },
+      {
+        "word": "O",
+        "start": 25.439,
+        "end": 25.551
+      },
+      {
+        "word": "que",
+        "start": 25.564,
+        "end": 25.714
+      },
+      {
+        "word": "seria",
+        "start": 25.727,
+        "end": 26.014
+      },
+      {
+        "word": "uma",
+        "start": 26.027,
+        "end": 26.126
+      },
+      {
+        "word": "administração",
+        "start": 26.139,
+        "end": 26.864
+      },
+      {
+        "word": "provisória",
+        "start": 26.876,
+        "end": 27.464
+      },
+      {
+        "word": "transformou-se",
+        "start": 27.477,
+        "end": 28.226
+      },
+      {
+        "word": "em",
+        "start": 28.239,
+        "end": 28.327
+      },
+      {
+        "word": "duas",
+        "start": 28.339,
+        "end": 28.601
+      },
+      {
+        "word": "Alemanhas",
+        "start": 28.614,
+        "end": 29.189
+      },
+      {
+        "word": "rivais",
+        "start": 29.202,
+        "end": 29.589
+      },
+      {
+        "word": "na",
+        "start": 29.601,
+        "end": 29.701
+      },
+      {
+        "word": "linha",
+        "start": 29.714,
+        "end": 29.952
+      },
+      {
+        "word": "de",
+        "start": 29.964,
+        "end": 30.064
+      },
+      {
+        "word": "frente",
+        "start": 30.077,
+        "end": 30.452
+      },
+      {
+        "word": "da",
+        "start": 30.464,
+        "end": 30.577
+      },
+      {
+        "word": "Guerra",
+        "start": 30.589,
+        "end": 30.876
+      },
+      {
+        "word": "Fria",
+        "start": 30.889,
+        "end": 31.277
+      },
+      {
+        "word": "Em",
+        "start": 32.097,
+        "end": 32.647
+      },
+      {
+        "word": "1948",
+        "start": 32.647,
+        "end": 33.747
+      },
+      {
+        "word": "Moscou",
+        "start": 34.084,
+        "end": 34.509
+      },
+      {
+        "word": "bloqueou",
+        "start": 34.522,
+        "end": 34.947
+      },
+      {
+        "word": "os",
+        "start": 34.959,
+        "end": 34.997
+      },
+      {
+        "word": "acessos",
+        "start": 35.01,
+        "end": 35.585
+      },
+      {
+        "word": "terrestres",
+        "start": 35.597,
+        "end": 36.085
+      },
+      {
+        "word": "a",
+        "start": 36.097,
+        "end": 36.197
+      },
+      {
+        "word": "Berlim",
+        "start": 36.21,
+        "end": 36.572
+      },
+      {
+        "word": "Ocidental",
+        "start": 36.585,
+        "end": 37.272
+      },
+      {
+        "word": "e",
+        "start": 37.635,
+        "end": 37.71
+      },
+      {
+        "word": "os",
+        "start": 37.722,
+        "end": 37.772
+      },
+      {
+        "word": "Aliados",
+        "start": 37.784,
+        "end": 38.397
+      },
+      {
+        "word": "responderam",
+        "start": 38.409,
+        "end": 38.984
+      },
+      {
+        "word": "com",
+        "start": 38.997,
+        "end": 39.122
+      },
+      {
+        "word": "uma",
+        "start": 39.135,
+        "end": 39.26
+      },
+      {
+        "word": "gigantesca",
+        "start": 39.272,
+        "end": 39.96
+      },
+      {
+        "word": "ponte",
+        "start": 39.972,
+        "end": 40.335
+      },
+      {
+        "word": "aérea",
+        "start": 40.347,
+        "end": 40.672
+      },
+      {
+        "word": "No",
+        "start": 41.534,
+        "end": 41.759
+      },
+      {
+        "word": "ano",
+        "start": 41.772,
+        "end": 41.997
+      },
+      {
+        "word": "seguinte",
+        "start": 42.009,
+        "end": 42.559
+      },
+      {
+        "word": "em",
+        "start": 42.784,
+        "end": 43.334
+      },
+      {
+        "word": "1949",
+        "start": 43.334,
+        "end": 44.435
+      },
+      {
+        "word": "nasceram",
+        "start": 44.685,
+        "end": 45.122
+      },
+      {
+        "word": "oficialmente",
+        "start": 45.134,
+        "end": 45.747
+      },
+      {
+        "word": "a",
+        "start": 45.759,
+        "end": 45.784
+      },
+      {
+        "word": "Alemanha",
+        "start": 45.797,
+        "end": 46.235
+      },
+      {
+        "word": "Ocidental",
+        "start": 46.247,
+        "end": 46.797
+      },
+      {
+        "word": "capitalista",
+        "start": 46.809,
+        "end": 47.522
+      },
+      {
+        "word": "e",
+        "start": 47.534,
+        "end": 47.585
+      },
+      {
+        "word": "a",
+        "start": 47.597,
+        "end": 47.634
+      },
+      {
+        "word": "Alemanha",
+        "start": 47.647,
+        "end": 48.11
+      },
+      {
+        "word": "Oriental",
+        "start": 48.122,
+        "end": 48.597
+      },
+      {
+        "word": "socialista",
+        "start": 48.61,
+        "end": 49.384
+      },
+      {
+        "word": "Com",
+        "start": 50.147,
+        "end": 50.334
+      },
+      {
+        "word": "milhões",
+        "start": 50.347,
+        "end": 50.797
+      },
+      {
+        "word": "de",
+        "start": 50.809,
+        "end": 50.897
+      },
+      {
+        "word": "cidadãos",
+        "start": 50.91,
+        "end": 51.422
+      },
+      {
+        "word": "fugindo",
+        "start": 51.434,
+        "end": 51.884
+      },
+      {
+        "word": "para",
+        "start": 51.897,
+        "end": 52.072
+      },
+      {
+        "word": "o",
+        "start": 52.085,
+        "end": 52.097
+      },
+      {
+        "word": "oeste",
+        "start": 52.109,
+        "end": 52.509
+      },
+      {
+        "word": "em",
+        "start": 52.522,
+        "end": 52.597
+      },
+      {
+        "word": "busca",
+        "start": 52.609,
+        "end": 53.009
+      },
+      {
+        "word": "de",
+        "start": 53.022,
+        "end": 53.122
+      },
+      {
+        "word": "salários",
+        "start": 53.134,
+        "end": 53.559
+      },
+      {
+        "word": "melhores",
+        "start": 53.572,
+        "end": 53.972
+      },
+      {
+        "word": "e",
+        "start": 53.985,
+        "end": 54.084
+      },
+      {
+        "word": "liberdade",
+        "start": 54.097,
+        "end": 54.647
+      },
+      {
+        "word": "política",
+        "start": 54.659,
+        "end": 55.147
+      },
+      {
+        "word": "o",
+        "start": 55.472,
+        "end": 55.534
+      },
+      {
+        "word": "governo",
+        "start": 55.547,
+        "end": 56.01
+      },
+      {
+        "word": "oriental",
+        "start": 56.022,
+        "end": 56.522
+      },
+      {
+        "word": "ergueu",
+        "start": 56.534,
+        "end": 56.859
+      },
+      {
+        "word": "em",
+        "start": 56.872,
+        "end": 56.947
+      },
+      {
+        "word": "agosto",
+        "start": 56.959,
+        "end": 57.422
+      },
+      {
+        "word": "de",
+        "start": 57.435,
+        "end": 57.547
+      },
+      {
+        "word": "1961",
+        "start": 57.56,
+        "end": 58.527
+      },
+      {
+        "word": "o",
+        "start": 58.527,
+        "end": 59.01
+      },
+      {
+        "word": "Muro",
+        "start": 59.022,
+        "end": 59.309
+      },
+      {
+        "word": "de",
+        "start": 59.322,
+        "end": 59.385
+      },
+      {
+        "word": "Berlim",
+        "start": 59.397,
+        "end": 59.797
+      },
+      {
+        "word": "cortando",
+        "start": 60.122,
+        "end": 60.622
+      },
+      {
+        "word": "ruas",
+        "start": 60.635,
+        "end": 61.035
+      },
+      {
+        "word": "trens",
+        "start": 61.247,
+        "end": 61.472
+      },
+      {
+        "word": "e",
+        "start": 61.485,
+        "end": 61.609
+      },
+      {
+        "word": "famílias",
+        "start": 61.622,
+        "end": 62.072
+      },
+      {
+        "word": "ao",
+        "start": 62.084,
+        "end": 62.26
+      },
+      {
+        "word": "meio",
+        "start": 62.272,
+        "end": 62.572
+      },
+      {
+        "word": "Por",
+        "start": 63.326,
+        "end": 63.513
+      },
+      {
+        "word": "décadas",
+        "start": 63.526,
+        "end": 64.076
+      },
+      {
+        "word": "aquela",
+        "start": 64.301,
+        "end": 64.601
+      },
+      {
+        "word": "fronteira",
+        "start": 64.613,
+        "end": 65.101
+      },
+      {
+        "word": "separou",
+        "start": 65.113,
+        "end": 65.526
+      },
+      {
+        "word": "o",
+        "start": 65.538,
+        "end": 65.576
+      },
+      {
+        "word": "bloco",
+        "start": 65.588,
+        "end": 65.938
+      },
+      {
+        "word": "ocidental",
+        "start": 65.951,
+        "end": 66.538
+      },
+      {
+        "word": "da",
+        "start": 66.551,
+        "end": 66.639
+      },
+      {
+        "word": "OTAN",
+        "start": 66.651,
+        "end": 66.914
+      },
+      {
+        "word": "do",
+        "start": 66.926,
+        "end": 67.051
+      },
+      {
+        "word": "Pacto",
+        "start": 67.063,
+        "end": 67.426
+      },
+      {
+        "word": "de",
+        "start": 67.439,
+        "end": 67.526
+      },
+      {
+        "word": "Varsóvia",
+        "start": 67.538,
+        "end": 68.051
+      },
+      {
+        "word": "soviético",
+        "start": 68.064,
+        "end": 68.739
+      },
+      {
+        "word": "tornando",
+        "start": 68.963,
+        "end": 69.414
+      },
+      {
+        "word": "a",
+        "start": 69.426,
+        "end": 69.451
+      },
+      {
+        "word": "Alemanha",
+        "start": 69.463,
+        "end": 69.938
+      },
+      {
+        "word": "o",
+        "start": 69.951,
+        "end": 70.001
+      },
+      {
+        "word": "corredor",
+        "start": 70.013,
+        "end": 70.513
+      },
+      {
+        "word": "mais",
+        "start": 70.526,
+        "end": 70.763
+      },
+      {
+        "word": "vigiado",
+        "start": 70.776,
+        "end": 71.301
+      },
+      {
+        "word": "e",
+        "start": 71.314,
+        "end": 71.351
+      },
+      {
+        "word": "militarizado",
+        "start": 71.363,
+        "end": 72.113
+      },
+      {
+        "word": "de",
+        "start": 72.126,
+        "end": 72.288
+      },
+      {
+        "word": "todo",
+        "start": 72.301,
+        "end": 72.563
+      },
+      {
+        "word": "o",
+        "start": 72.576,
+        "end": 72.601
+      },
+      {
+        "word": "planeta",
+        "start": 72.613,
+        "end": 73.101
+      },
+      {
+        "word": "A",
+        "start": 73.891,
+        "end": 74.006
+      },
+      {
+        "word": "divisão",
+        "start": 74.019,
+        "end": 74.503
+      },
+      {
+        "word": "durou",
+        "start": 74.516,
+        "end": 74.784
+      },
+      {
+        "word": "quarenta",
+        "start": 74.797,
+        "end": 75.167
+      },
+      {
+        "word": "e",
+        "start": 75.179,
+        "end": 75.205
+      },
+      {
+        "word": "cinco",
+        "start": 75.218,
+        "end": 75.549
+      },
+      {
+        "word": "anos",
+        "start": 75.562,
+        "end": 75.83
+      },
+      {
+        "word": "e",
+        "start": 75.843,
+        "end": 75.945
+      },
+      {
+        "word": "ergueu",
+        "start": 75.957,
+        "end": 76.263
+      },
+      {
+        "word": "mais",
+        "start": 76.276,
+        "end": 76.595
+      },
+      {
+        "word": "de",
+        "start": 76.608,
+        "end": 76.723
+      },
+      {
+        "word": "cento",
+        "start": 76.735,
+        "end": 77.08
+      },
+      {
+        "word": "e",
+        "start": 77.093,
+        "end": 77.118
+      },
+      {
+        "word": "cinquenta",
+        "start": 77.131,
+        "end": 77.564
+      },
+      {
+        "word": "quilômetros",
+        "start": 77.577,
+        "end": 78.151
+      },
+      {
+        "word": "de",
+        "start": 78.164,
+        "end": 78.228
+      },
+      {
+        "word": "barreiras",
+        "start": 78.24,
+        "end": 78.623
+      },
+      {
+        "word": "ao",
+        "start": 78.636,
+        "end": 78.763
+      },
+      {
+        "word": "redor",
+        "start": 78.776,
+        "end": 79.146
+      },
+      {
+        "word": "de",
+        "start": 79.159,
+        "end": 79.235
+      },
+      {
+        "word": "Berlim",
+        "start": 79.248,
+        "end": 79.631
+      },
+      {
+        "word": "Ocidental",
+        "start": 79.644,
+        "end": 80.281
+      },
+      {
+        "word": "deixando",
+        "start": 80.587,
+        "end": 81.021
+      },
+      {
+        "word": "centenas",
+        "start": 81.034,
+        "end": 81.531
+      },
+      {
+        "word": "de",
+        "start": 81.544,
+        "end": 81.621
+      },
+      {
+        "word": "mortos",
+        "start": 81.633,
+        "end": 82.08
+      },
+      {
+        "word": "nas",
+        "start": 82.093,
+        "end": 82.271
+      },
+      {
+        "word": "tentativas",
+        "start": 82.284,
+        "end": 82.909
+      },
+      {
+        "word": "de",
+        "start": 82.922,
+        "end": 82.973
+      },
+      {
+        "word": "atravessar",
+        "start": 82.985,
+        "end": 83.598
+      },
+      {
+        "word": "para",
+        "start": 83.61,
+        "end": 83.802
+      },
+      {
+        "word": "o",
+        "start": 83.814,
+        "end": 83.865
+      },
+      {
+        "word": "outro",
+        "start": 83.878,
+        "end": 84.184
+      },
+      {
+        "word": "lado",
+        "start": 84.197,
+        "end": 84.567
+      },
+      {
+        "word": "Em",
+        "start": 85.392,
+        "end": 85.666
+      },
+      {
+        "word": "9",
+        "start": 85.666,
+        "end": 85.94
+      },
+      {
+        "word": "de",
+        "start": 85.94,
+        "end": 86.215
+      },
+      {
+        "word": "novembro",
+        "start": 86.215,
+        "end": 87.311
+      },
+      {
+        "word": "de",
+        "start": 87.311,
+        "end": 87.586
+      },
+      {
+        "word": "1989",
+        "start": 87.586,
+        "end": 88.134
+      },
+      {
+        "word": "pressionado",
+        "start": 88.389,
+        "end": 88.989
+      },
+      {
+        "word": "por",
+        "start": 89.002,
+        "end": 89.142
+      },
+      {
+        "word": "protestos",
+        "start": 89.155,
+        "end": 89.665
+      },
+      {
+        "word": "em",
+        "start": 89.678,
+        "end": 89.856
+      },
+      {
+        "word": "massa",
+        "start": 89.869,
+        "end": 90.213
+      },
+      {
+        "word": "e",
+        "start": 90.226,
+        "end": 90.252
+      },
+      {
+        "word": "pelo",
+        "start": 90.264,
+        "end": 90.469
+      },
+      {
+        "word": "colapso",
+        "start": 90.481,
+        "end": 90.953
+      },
+      {
+        "word": "soviético",
+        "start": 90.966,
+        "end": 91.68
+      },
+      {
+        "word": "o",
+        "start": 91.935,
+        "end": 92.012
+      },
+      {
+        "word": "Muro",
+        "start": 92.025,
+        "end": 92.356
+      },
+      {
+        "word": "de",
+        "start": 92.369,
+        "end": 92.446
+      },
+      {
+        "word": "Berlim",
+        "start": 92.458,
+        "end": 92.841
+      },
+      {
+        "word": "caiu",
+        "start": 92.854,
+        "end": 93.236
+      },
+      {
+        "word": "Em",
+        "start": 94.118,
+        "end": 94.283
+      },
+      {
+        "word": "outubro",
+        "start": 94.296,
+        "end": 94.768
+      },
+      {
+        "word": "de",
+        "start": 94.781,
+        "end": 94.896
+      },
+      {
+        "word": "1990",
+        "start": 94.908,
+        "end": 96.273
+      },
+      {
+        "word": "a",
+        "start": 96.541,
+        "end": 96.656
+      },
+      {
+        "word": "Alemanha",
+        "start": 96.669,
+        "end": 97.204
+      },
+      {
+        "word": "foi",
+        "start": 97.217,
+        "end": 97.37
+      },
+      {
+        "word": "reunificada",
+        "start": 97.383,
+        "end": 98.11
+      },
+      {
+        "word": "encerrando",
+        "start": 98.339,
+        "end": 98.901
+      },
+      {
+        "word": "o",
+        "start": 98.913,
+        "end": 98.926
+      },
+      {
+        "word": "maior",
+        "start": 98.939,
+        "end": 99.245
+      },
+      {
+        "word": "símbolo",
+        "start": 99.258,
+        "end": 99.717
+      },
+      {
+        "word": "físico",
+        "start": 99.73,
+        "end": 100.176
+      },
+      {
+        "word": "da",
+        "start": 100.189,
+        "end": 100.291
+      },
+      {
+        "word": "Guerra",
+        "start": 100.304,
+        "end": 100.623
+      },
+      {
+        "word": "Fria",
+        "start": 100.635,
+        "end": 101.044
+      }
+    ],
+    "segmentBounds": [
+      {
+        "id": "cap1_1945",
+        "start": 0.65,
+        "speechStart": 0.75,
+        "speechEnd": 18.888,
+        "end": 19.039
+      },
+      {
+        "id": "cap2_guerra_fria",
+        "start": 19.589,
+        "speechStart": 19.689,
+        "speechEnd": 31.277,
+        "end": 31.447
+      },
+      {
+        "id": "cap3_1949",
+        "start": 31.997,
+        "speechStart": 32.097,
+        "speechEnd": 49.384,
+        "end": 49.547
+      },
+      {
+        "id": "cap4_muro_1961",
+        "start": 50.047,
+        "speechStart": 50.147,
+        "speechEnd": 62.572,
+        "end": 62.726
+      },
+      {
+        "id": "cap5_cortina",
+        "start": 63.226,
+        "speechStart": 63.326,
+        "speechEnd": 73.101,
+        "end": 73.24
+      },
+      {
+        "id": "cap6_impacto",
+        "start": 73.79,
+        "speechStart": 73.891,
+        "speechEnd": 84.567,
+        "end": 84.741
+      },
+      {
+        "id": "cap7_conclusao",
+        "start": 85.291,
+        "speechStart": 85.392,
+        "speechEnd": 101.044,
+        "end": 101.224
+      }
+    ]
+  },
+  "assets": {
+    "portraitCutout": "assets/adenauer_cutout.png",
+    "portraitScale": 0.78,
+    "documentStamp": "BONN · 1949",
+    "documentTitle": "DOIS ESTADOS NO MESMO PAÍS",
+    "documentExcerpt": "“A tensão entre Aliados ocidentais e Moscou consolidou em 1949 a República Federal a oeste e a República Democrática a leste.”",
+    "documentMeta": "ARQUIVO GEOPOLÍTICO · ALEMANHA & BERLIM · 1945–1990"
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 19.25,
+      "atlasHeader": "ATLAS GEOPOLÍTICO · EUROPA CENTRAL",
+      "regionLabel": "ALEMANHA OCUPADA",
+      "coordinates": "52.5°N · 13.4°E · BERLIM & RENO",
+      "bigYear": "1945",
+      "yearAppearAt": 1.34,
+      "caption": "1945 · QUATRO ZONAS DE OCUPAÇÃO ALIADA",
+      "callouts": [
+        {
+          "start": 7.2,
+          "end": 18.9,
+          "style": "note",
+          "kicker": "1945 · PÓS-GUERRA",
+          "headline": "4 ZONAS EM BERLIM",
+          "sub": "EUA, REINO UNIDO, FRANÇA E URSS ADMINISTRAM O PAÍS",
+          "x": 540,
+          "y": 385,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "start": 19.25,
+      "end": 31.65,
+      "initialTag": "PÓS-SEGUNDA GUERRA · 1945–1949",
+      "initialName": "OCUPAÇÃO PROVISÓRIA",
+      "finalName": "DUAS ALEMANHAS",
+      "transformAt": 27.9,
+      "highlightAt": 28.34,
+      "roleTag": "FRONTEIRA DA GUERRA FRIA · OESTE VS LESTE"
+    },
+    "act3": {
+      "start": 31.65,
+      "end": 104.57,
+      "mapHeader": "GUERRA FRIA NA EUROPA · 1945–1990",
+      "mapTitle": "A DIVISÃO DA ALEMANHA",
+      "legendAttacker": "BLOCO OCIDENTAL / RFA",
+      "legendTerritory": "ALEMANHA ORIENTAL (RDA)",
+      "legendRoutes": "PONTE AÉREA",
+      "legendDashed": "LINHA TRACEJADA: FUGA & QUEDA DA CORTINA (1989)",
+      "endCardAt": 94.5,
+      "holdSeconds": 2.8,
+      "finalTitle": "A divisão da Alemanha",
+      "finalSubtitle": "1945–1990 · DO MURO À REUNIFICAÇÃO",
+      "endDocStamp": "BERLIM · 1989–1990",
+      "endDocTitle": "O FIM DA CORTINA DE FERRO",
+      "endDocExcerpt": "A queda do Muro em 1989 abriu caminho para a reunificação alemã em 3 de outubro de 1990.",
+      "endDocMeta": "ARQUIVO HISTÓRICO · EUROPA CONTEMPORÂNEA",
+      "yearStart": 1945,
+      "yearEnd": 1990,
+      "callouts": [
+        {
+          "start": 32.1,
+          "end": 49.38,
+          "style": "note",
+          "kicker": "1948–1949 · BERLIM OCIDENTAL",
+          "headline": "PONTE AÉREA & RFA/RDA",
+          "sub": "BLOQUEIO SOVIÉTICO GERA DOIS ESTADOS EM 1949",
+          "x": 455,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "start": 50.15,
+          "end": 62.57,
+          "style": "note",
+          "kicker": "AGOSTO DE 1961 · RUPTURA",
+          "headline": "O MURO DE BERLIM",
+          "sub": "BARREIRA PARA CONTER A FUGA DE MILHÕES AO OESTE",
+          "x": 455,
+          "y": 385,
+          "rot": 0.012
+        },
+        {
+          "start": 63.33,
+          "end": 73.1,
+          "style": "note",
+          "kicker": "GUERRA FRIA · OTAN VS VARSÓVIA",
+          "headline": "CORTINA DE FERRO",
+          "sub": "FRONTEIRA MAIS MILITARIZADA DA EUROPA DIVIDIDA",
+          "x": 455,
+          "y": 385,
+          "rot": -0.01
+        },
+        {
+          "start": 73.89,
+          "end": 84.57,
+          "style": "stat",
+          "kicker": "1945–1990 · 155 KM DE BARREIRAS EM BERLIM",
+          "headline": "45 ANOS DIVIDIDA",
+          "sub": "CENTENAS DE MORTOS AO TENTAR CRUZAR A FRONTEIRA",
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        }
+      ]
+    }
+  },
+  "map": {
+    "dataFile": "maps_world.js",
+    "focusCountry": "Germany",
+    "projection": {
+      "minLon": -2,
+      "maxLon": 24,
+      "minLat": 45,
+      "maxLat": 57.5
+    },
+    "camera": {
+      "startLon": 10.5,
+      "startLat": 51.2,
+      "startZoom": 2.3,
+      "focusZoom": 1.6,
+      "act3StartLon": 10.8,
+      "act3StartLat": 51.2,
+      "act3StartZoom": 1.65,
+      "endLon": 11.2,
+      "endLat": 51.0,
+      "endZoom": 1.32
+    },
+    "cameraWaypoints": [
+      {
+        "t": 31.65,
+        "lon": 10.8,
+        "lat": 51.4,
+        "zoom": 1.65
+      },
+      {
+        "t": 50.1,
+        "lon": 12.6,
+        "lat": 52.3,
+        "zoom": 1.85
+      },
+      {
+        "t": 63.3,
+        "lon": 11.2,
+        "lat": 51.0,
+        "zoom": 1.35
+      },
+      {
+        "t": 73.9,
+        "lon": 11.2,
+        "lat": 51.0,
+        "zoom": 1.32
+      },
+      {
+        "t": 94.5,
+        "lon": 10.8,
+        "lat": 51.2,
+        "zoom": 1.35
+      }
+    ],
+    "focusPoint": {
+      "lon": 13.4,
+      "lat": 52.52
+    },
+    "mountainBelts": [
+      {
+        "lon": 10.5,
+        "lat": 46.8,
+        "rx": 120,
+        "ry": 26,
+        "rot": 0.08,
+        "label": "ALPES"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "ALEMANHA OCIDENTAL (RFA)",
+        "lon": 8.0,
+        "lat": 50.6,
+        "size": 15,
+        "italic": false
+      },
+      {
+        "text": "ALEMANHA ORIENTAL (RDA)",
+        "lon": 12.8,
+        "lat": 51.8,
+        "size": 15,
+        "italic": false
+      },
+      {
+        "text": "MAR DO NORTE",
+        "lon": 4.2,
+        "lat": 55.2,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "MAR BÁLTICO",
+        "lon": 16.5,
+        "lat": 55.2,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "POLÔNIA",
+        "lon": 19.0,
+        "lat": 52.0,
+        "size": 17,
+        "italic": false
+      }
+    ],
+    "homelandPolygon": [
+      [
+        6.0,
+        54.0
+      ],
+      [
+        14.5,
+        54.0
+      ],
+      [
+        14.5,
+        47.5
+      ],
+      [
+        6.0,
+        47.5
+      ]
+    ],
+    "territories": [
+      {
+        "id": "alemanha_ocidental_rfa",
+        "label": "Alemanha Ocidental (RFA)",
+        "year": "1949",
+        "role": "allied",
+        "revealDir": "east",
+        "start": 32.0,
+        "end": 40.5,
+        "countries": [
+          "Germany"
+        ],
+        "clipBounds": {
+          "minLon": 5.5,
+          "maxLon": 10.8,
+          "minLat": 47.0,
+          "maxLat": 55.5
+        }
+      },
+      {
+        "id": "alemanha_oriental_rda",
+        "label": "Alemanha Oriental (RDA)",
+        "year": "1949–1961",
+        "role": "attacked",
+        "revealDir": "west",
+        "start": 36.5,
+        "end": 46.5,
+        "countries": [
+          "Germany"
+        ],
+        "clipBounds": {
+          "minLon": 10.8,
+          "maxLon": 15.6,
+          "minLat": 49.8,
+          "maxLat": 55.5
+        }
+      },
+      {
+        "id": "bloco_leste_varsovia",
+        "label": "Bloco Soviético vizinho",
+        "year": "1955",
+        "role": "attacked",
+        "revealDir": "west",
+        "start": 63.3,
+        "end": 70.5,
+        "countries": [
+          "Poland",
+          "Czechia"
+        ]
+      },
+      {
+        "id": "aliados_otan_oeste",
+        "label": "Aliados da OTAN a Oeste",
+        "year": "1955",
+        "role": "attacker",
+        "revealDir": "east",
+        "start": 64.0,
+        "end": 71.0,
+        "countries": [
+          "France",
+          "Belgium",
+          "Netherlands"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "ponte_aerea_berlim",
+        "label": "Ponte Aérea para Berlim Ocidental (1948–1949)",
+        "style": "solid",
+        "start": 33.0,
+        "end": 42.5,
+        "points": [
+          [
+            8.68,
+            50.11
+          ],
+          [
+            10.0,
+            51.6
+          ],
+          [
+            13.38,
+            52.52
+          ]
+        ]
+      },
+      {
+        "id": "corredor_norte_berlim",
+        "label": "Corredor Aéreo de Hamburgo a Berlim",
+        "style": "solid",
+        "start": 35.0,
+        "end": 43.5,
+        "points": [
+          [
+            9.99,
+            53.55
+          ],
+          [
+            11.6,
+            53.0
+          ],
+          [
+            13.38,
+            52.52
+          ]
+        ]
+      },
+      {
+        "id": "linha_cortina_ferro",
+        "label": "Fronteira Interna Alemã (Cortina de Ferro)",
+        "style": "dashed",
+        "start": 50.2,
+        "end": 61.0,
+        "points": [
+          [
+            10.75,
+            53.95
+          ],
+          [
+            10.95,
+            52.2
+          ],
+          [
+            10.35,
+            51.1
+          ],
+          [
+            11.9,
+            50.3
+          ]
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "BERLIM",
+        "lon": 13.38,
+        "lat": 52.52,
+        "appearAt": 1.6,
+        "major": true
+      },
+      {
+        "name": "BONN",
+        "lon": 7.1,
+        "lat": 50.73,
+        "appearAt": 39.0,
+        "major": true
+      },
+      {
+        "name": "FRANKFURT",
+        "lon": 8.68,
+        "lat": 50.11,
+        "appearAt": 34.5,
+        "major": false
+      },
+      {
+        "name": "HAMBURGO",
+        "lon": 9.99,
+        "lat": 53.55,
+        "appearAt": 36.5,
+        "major": false
+      },
+      {
+        "name": "MUNIQUE",
+        "lon": 11.58,
+        "lat": 48.14,
+        "appearAt": 62.0,
+        "major": false
+      }
+    ]
+  },
+  "sfxCues": [
+    {
+      "time": 0.55,
+      "type": "paper_slide",
+      "gain": 0.45
+    },
+    {
+      "time": 1.34,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 7.2,
+      "type": "pen_scratch",
+      "gain": 0.45
+    },
+    {
+      "time": 19.25,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 28.34,
+      "type": "highlighter_swipe",
+      "gain": 0.62
+    },
+    {
+      "time": 31.65,
+      "type": "camera_whoosh",
+      "gain": 0.52
+    },
+    {
+      "time": 33.0,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 50.2,
+      "type": "stamp_tick",
+      "gain": 0.54
+    },
+    {
+      "time": 63.33,
+      "type": "highlighter_swipe",
+      "gain": 0.48
+    },
+    {
+      "time": 73.89,
+      "type": "stamp_tick",
+      "gain": 0.58
+    },
+    {
+      "time": 94.5,
+      "type": "paper_slide",
+      "gain": 0.55
+    }
+  ]
+}

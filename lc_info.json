@@ -1,0 +1,82 @@
+{
+  "brand": "LC STUDIOS",
+  "updatedAt": "2026-12-08T00:09:16",
+  "updatedAtLabel": "08/12/2026 às 00:09",
+  "infra": {
+    "supabaseRef": "ufcarqmpnxdugpmmyoiy",
+    "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
+  },
+  "channels": [
+    {
+      "id": "linhas-de-fronteira",
+      "name": "Linhas de Fronteira",
+      "status": "ativo",
+      "statusNote": "Canal principal · Guerras & Geopolítica",
+      "style": "Editorial Vox · Mapas Reais 2.5D",
+      "format": "9:16 Full HD · 30fps",
+      "voiceSystem": "PT-BR Neural (Antonio) + Trilha & SFX",
+      "videosReady": 12,
+      "totalDurationSec": 1133.0,
+      "queueDone": 0,
+      "queueTotal": 90,
+      "queueLabel": "0/90 calendário",
+      "mapsCount": 7,
+      "recentEpisodes": [
+        {
+          "id": "imperio_mongol",
+          "title": "Como surgiu o Império Mongol",
+          "duration": 98.66,
+          "sizeLabel": "58.77 MB"
+        },
+        {
+          "id": "divisao_da_alemanha",
+          "title": "Como foi a divisão da Alemanha",
+          "duration": 104.57,
+          "sizeLabel": "47.80 MB"
+        },
+        {
+          "id": "guerra_dos_cem_anos",
+          "title": "Guerra dos Cem Anos (1337-1453)",
+          "duration": 108.91,
+          "sizeLabel": "58.72 MB"
+        },
+        {
+          "id": "segunda_guerra_mundial",
+          "title": "Segunda Guerra Mundial — O Conflito que Moldou o Mundo Atual",
+          "duration": 92.51,
+          "sizeLabel": "46.43 MB"
+        },
+        {
+          "id": "primeira_guerra_mundial",
+          "title": "Primeira Guerra Mundial — O Fim de Quatro Impérios",
+          "duration": 81.62,
+          "sizeLabel": "46.85 MB"
+        }
+      ]
+    },
+    {
+      "id": "canal-2",
+      "name": "Canal 2",
+      "status": "em_definicao",
+      "statusNote": "Nome pendente · Estilo Papel Curioso",
+      "style": "Colagem de Papel Animada (Paper Cut)",
+      "format": "9:16 Full HD · 30fps",
+      "voiceSystem": "Voz Mestre (173 WPM · -14.0 LUFS)",
+      "voiceShort": "173 WPM",
+      "videosReady": 1,
+      "totalDurationSec": 52.6,
+      "queueDone": 1,
+      "queueTotal": 9,
+      "queueLabel": "9 ideias no backlog",
+      "recentEpisodes": [
+        {
+          "id": "ep01-voz-gravada",
+          "title": "Por que a sua voz muda quando você ouve gravada?",
+          "duration": 52.57,
+          "sizeLabel": "75.6 MB",
+          "qualityBadge": "Craft 35.3 PASS"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Papel Curioso Studio — Produção & Voz Mestre</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --paper: #f4ead8;
+      --paper-card: #fffaf0;
+      --ink: #1f1d38;
+      --muted: #5a5875;
+      --coral: #ff5268;
+      --gold: #ffd54a;
+      --sky: #2fa8d8;
+      --mint: #38c19e;
+      --navy: #252c4a;
+      --border: 2.5px solid #1f1d38;
+      --shadow: 5px 6px 0 #1f1d38;
+      --shadow-sm: 3px 3px 0 #1f1d38;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Figtree', system-ui, -apple-system, sans-serif;
+      background-color: var(--paper);
+      background-image: radial-gradient(rgba(31, 29, 56, 0.08) 1px, transparent 1px);
+      background-size: 20px 20px;
+      color: var(--ink);
+      min-height: 100vh;
+    }
+
+    /* Header */
+    header {
+      position: sticky; top: 0; z-index: 50;
+      background: var(--paper-card);
+      border-bottom: 3px solid var(--ink);
+      padding: 14px 28px;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand-badge {
+      background: var(--coral); color: var(--paper-card);
+      font-weight: 900; font-size: 18px; padding: 8px 14px;
+      border: var(--border); border-radius: 12px; box-shadow: var(--shadow-sm);
+      transform: rotate(-2deg);
+    }
+    .brand h1 { font-size: 22px; font-weight: 900; letter-spacing: -0.02em; }
+    .brand small { display: block; font-size: 12px; color: var(--muted); font-weight: 600; }
+
+    .status-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 6px 12px; border-radius: 999px; font-size: 12px; font-weight: 800;
+      border: 2px solid var(--ink); background: var(--paper);
+    }
+    .pill.ok { background: #d6f7ec; }
+    .pill.warn { background: #fff0c2; }
+    .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--muted); border: 1.5px solid var(--ink); }
+    .dot.live { background: var(--mint); }
+    .dot.off { background: var(--coral); }
+
+    /* Nav Tabs */
+    nav {
+      max-width: 1320px; margin: 22px auto 0; padding: 0 24px;
+      display: flex; gap: 10px; flex-wrap: wrap;
+    }
+    .tab-btn {
+      font-family: inherit; font-weight: 800; font-size: 14px;
+      padding: 11px 18px; border-radius: 14px; cursor: pointer;
+      background: var(--paper-card); color: var(--ink);
+      border: var(--border); box-shadow: var(--shadow-sm);
+      transition: transform 0.12s ease, background 0.12s ease;
+    }
+    .tab-btn:hover { transform: translate(-1px, -1px); background: #fff4d2; }
+    .tab-btn.active { background: var(--gold); transform: translate(-1px, -2px); box-shadow: var(--shadow); }
+
+    main { max-width: 1320px; margin: 22px auto 60px; padding: 0 24px; }
+    .panel { display: none; }
+    .panel.active { display: block; animation: fadeIn 0.2s ease; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+
+    .card {
+      background: var(--paper-card); border: var(--border); border-radius: 20px;
+      box-shadow: var(--shadow); padding: 22px; margin-bottom: 22px;
+    }
+    .card h2 { font-size: 20px; font-weight: 900; margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
+    .card h3 { font-size: 15px; font-weight: 800; margin: 16px 0 8px; color: var(--navy); }
+    .grid-2 { display: grid; grid-template-columns: 360px 1fr; gap: 24px; align-items: start; }
+    .grid-equal { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
+    @media (max-width: 920px) { .grid-2 { grid-template-columns: 1fr; } }
+
+    /* Phone Video Player */
+    .phone-shell {
+      background: var(--ink); border-radius: 34px; padding: 14px;
+      border: 3px solid var(--ink); box-shadow: 8px 10px 0 rgba(31,29,56,0.22);
+      max-width: 340px; margin: 0 auto;
+    }
+    .phone-notch {
+      width: 90px; height: 8px; border-radius: 8px; background: #3b385a; margin: 0 auto 10px;
+    }
+    .phone-shell video {
+      width: 100%; border-radius: 20px; display: block; background: #111;
+      aspect-ratio: 9 / 16; object-fit: cover;
+    }
+
+    /* KPI Chips */
+    .metrics-bar { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0 18px; }
+    .metric {
+      background: var(--paper); border: 2px solid var(--ink); border-radius: 12px;
+      padding: 8px 13px; font-size: 13px; font-weight: 700;
+    }
+    .metric strong { display: block; font-size: 18px; font-weight: 900; color: var(--ink); }
+    .metric.pass { background: #d6f7ec; }
+
+    /* Frame Strip */
+    .frames-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(122px, 1fr)); gap: 10px; margin-top: 10px;
+    }
+    .frame-tile {
+      border: 2px solid var(--ink); border-radius: 12px; overflow: hidden;
+      background: var(--paper); cursor: pointer; transition: transform 0.12s ease;
+    }
+    .frame-tile:hover { transform: translateY(-3px); box-shadow: var(--shadow-sm); }
+    .frame-tile img { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; display: block; }
+    .frame-tile span { display: block; padding: 6px 8px; font-size: 11px; font-weight: 800; line-height: 1.25; }
+
+    /* Buttons & Code */
+    .btn {
+      font-family: inherit; font-weight: 800; font-size: 13px;
+      padding: 9px 15px; border-radius: 12px; border: 2px solid var(--ink);
+      background: var(--gold); color: var(--ink); cursor: pointer;
+      box-shadow: var(--shadow-sm); display: inline-flex; align-items: center; gap: 6px;
+    }
+    .btn:hover { transform: translate(-1px, -1px); }
+    .btn.coral { background: var(--coral); color: var(--paper-card); }
+    .btn.mint { background: var(--mint); color: var(--paper-card); }
+    .btn.sky { background: var(--sky); color: var(--paper-card); }
+    .btn.ghost { background: var(--paper); }
+
+    pre, code {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .code-box {
+      background: var(--navy); color: #f6f1e6; padding: 14px 16px;
+      border-radius: 14px; border: 2px solid var(--ink); font-size: 12.5px;
+      line-height: 1.55; overflow-x: auto; white-space: pre-wrap; word-break: break-word;
+    }
+    .text-block {
+      background: var(--paper); border: 2px solid var(--ink); border-radius: 14px;
+      padding: 14px 16px; font-size: 14px; line-height: 1.6; white-space: pre-wrap;
+    }
+
+    /* Palette Swatches */
+    .swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 14px; }
+    .swatch {
+      border: var(--border); border-radius: 16px; overflow: hidden;
+      background: var(--paper-card); box-shadow: var(--shadow-sm); cursor: pointer;
+    }
+    .swatch-color { height: 74px; border-bottom: 2px solid var(--ink); }
+    .swatch-info { padding: 10px 12px; }
+    .swatch-info strong { display: block; font-size: 14px; font-weight: 900; }
+    .swatch-info code { font-size: 12px; color: var(--coral); font-weight: 700; }
+    .swatch-info p { font-size: 12px; color: var(--muted); margin-top: 4px; }
+
+    /* Tags & Lists */
+    .tag {
+      display: inline-block; padding: 3px 9px; border-radius: 8px;
+      font-size: 11px; font-weight: 800; border: 1.5px solid var(--ink);
+      background: var(--gold); margin-right: 6px;
+    }
+    .tag.coral { background: var(--coral); color: #fff; }
+    .tag.mint { background: var(--mint); color: #fff; }
+    .tag.sky { background: #bfe8f7; color: var(--ink); }
+
+    ul.clean { list-style: none; display: grid; gap: 9px; }
+    ul.clean li {
+      background: var(--paper); border: 2px solid var(--ink); border-radius: 12px;
+      padding: 10px 14px; font-size: 14px; line-height: 1.45;
+    }
+
+    /* Voice Audio Row */
+    .audio-row {
+      display: grid; grid-template-columns: 1fr 320px; gap: 16px; align-items: center;
+      background: var(--paper); border: 2px solid var(--ink); border-radius: 14px;
+      padding: 14px; margin-bottom: 12px;
+    }
+    .audio-row audio { width: 320px; min-width: 260px; height: 40px; display: block; }
+    @media (max-width: 720px) { .audio-row { grid-template-columns: 1fr; } }
+
+    /* Form */
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px; }
+    @media (max-width: 720px) { .form-grid { grid-template-columns: 1fr; } }
+    input, select, textarea {
+      width: 100%; font-family: inherit; font-size: 14px; font-weight: 600;
+      padding: 10px 12px; border-radius: 12px; border: 2px solid var(--ink);
+      background: var(--paper-card); color: var(--ink);
+    }
+
+    .toast {
+      position: fixed; bottom: 22px; right: 22px; z-index: 99;
+      background: var(--ink); color: var(--gold); padding: 12px 18px;
+      border-radius: 14px; border: 2px solid var(--gold); font-weight: 800; font-size: 14px;
+      box-shadow: var(--shadow); opacity: 0; transform: translateY(10px);
+      pointer-events: none; transition: all 0.2s ease;
+    }
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    .retention-timeline { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+    .ret-step {
+      border: var(--border); border-radius: 16px; padding: 16px; background: var(--paper);
+      box-shadow: var(--shadow-sm);
+    }
+    .ret-step .win {
+      display: inline-block; background: var(--coral); color: #fff;
+      font-weight: 900; font-size: 12px; padding: 4px 10px; border-radius: 8px;
+      border: 2px solid var(--ink); margin-bottom: 8px;
+    }
+    .filter-row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="brand-badge">PAPEL 9:16</div>
+      <div>
+        <h1 id="studio-name">Papel Curioso Studio</h1>
+        <small id="studio-tagline">Carregando dados do estúdio...</small>
+      </div>
+    </div>
+    <div class="status-row">
+      <div class="pill ok"><span class="dot live"></span>Bíblia: <span id="hdr-channel">curiosidades-papel</span></div>
+      <div class="pill" id="vs-pill"><span class="dot off" id="vs-dot"></span><span id="vs-text">VoiceStudio: verificando...</span></div>
+      <div class="pill ok"><span class="dot live"></span>Voz Mestre pronta</div>
+    </div>
+  </header>
+
+  <nav>
+    <button class="tab-btn active" data-tab="episodes">🎬 Episódios &amp; Player</button>
+    <button class="tab-btn" data-tab="voice">🎙️ Sistema de Voz Mestre</button>
+    <button class="tab-btn" data-tab="bible">🎨 Bíblia Visual &amp; Props</button>
+    <button class="tab-btn" data-tab="research">📚 Pesquisa &amp; Canais</button>
+    <button class="tab-btn" data-tab="pipeline">🚀 Próximos Vídeos</button>
+  </nav>
+
+  <main>
+    <!-- TAB 1: EPISODES -->
+    <section class="panel active" id="tab-episodes">
+      <div class="grid-2">
+        <div class="card" style="text-align:center;">
+          <h2 style="justify-content:center;">📱 Prévia 9:16 Final</h2>
+          <div class="phone-shell">
+            <div class="phone-notch"></div>
+            <video id="ep-video" controls playsinline preload="metadata"></video>
+          </div>
+          <div style="margin-top:14px; display:flex; gap:8px; justify-content:center; flex-wrap:wrap;">
+            <a id="ep-download" class="btn mint" download>⬇ Baixar MP4</a>
+            <button class="btn ghost" onclick="jumpVideo(2)">Capa 0:02</button>
+            <button class="btn ghost" onclick="jumpVideo(26.2)">Capa 0:26</button>
+          </div>
+        </div>
+
+        <div>
+          <div class="card">
+            <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap;">
+              <div>
+                <span class="tag coral">EPISÓDIO #01</span>
+                <span class="tag mint">EXPORTADO FULL HD</span>
+                <h2 id="ep-title" style="margin-top:8px;">—</h2>
+              </div>
+              <button class="btn" onclick="copyCaption()">📋 Copiar Legenda</button>
+            </div>
+            <div class="metrics-bar" id="ep-metrics"></div>
+
+            <h3>🖼️ Quadros-Chave (clique para pular no vídeo)</h3>
+            <div class="frames-grid" id="ep-frames"></div>
+          </div>
+
+          <div class="card">
+            <h2>📝 Roteiro, Legenda &amp; Ganchos de Teste</h2>
+            <h3>Legenda pronta para postar</h3>
+            <div class="text-block" id="ep-caption"></div>
+
+            <h3>Roteiro completo gravado (152 palavras)</h3>
+            <div class="text-block" id="ep-script"></div>
+
+            <h3>Ganchos para Trial Reels (testar 1 variável por vez)</h3>
+            <ul class="clean" id="ep-hooks"></ul>
+
+            <h3>Fontes científicas registradas</h3>
+            <ul class="clean" id="ep-sources"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: VOICE SYSTEM -->
+    <section class="panel" id="tab-voice">
+      <div class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap;">
+          <h2>🎙️ Sistema de Voz Mestre — Replicável em Todos os Vídeos</h2>
+          <button class="btn coral" id="btn-register-vs" onclick="registerVoiceStudio()">🔗 Registrar Clone no VoiceStudio</button>
+        </div>
+        <p style="font-size:14px; color:var(--muted); margin-bottom:16px;">
+          Extraído diretamente do áudio enviado no Ep. 01. Todas as narrações futuras passam pela mesma referência de clonagem + cadeia fixa de masterização acústica (High-Pass 80Hz, EQ de presença, ajuste de pausas 0.28s, ritmo 1.05x e -14 LUFS) + alinhamento palavra por palavra.
+        </p>
+
+        <div class="metrics-bar" id="voice-dna"></div>
+
+        <h3>🔊 Amostras de Referência (toque para conferir)</h3>
+        <div class="audio-row">
+          <div>
+            <strong>Áudio Mestre Completo (58,0 s)</strong>
+            <div style="font-size:12px; color:var(--muted);">Referência integral de entonação, dicção e ritmo do Ep. 01 (`master_voice_ref.mp3`)</div>
+          </div>
+          <audio controls src="./voice-system/master_voice_ref.mp3"></audio>
+        </div>
+        <div class="audio-row">
+          <div>
+            <strong>Amostra de Clonagem Curta — 8,6 s (24 kHz mono WAV)</strong>
+            <div style="font-size:12px; color:var(--muted);">Ideal para clonagem zero-shot no VoiceStudio (`clone_ref_8s.wav`)</div>
+          </div>
+          <audio controls src="./voice-system/clone_ref_8s.wav"></audio>
+        </div>
+        <div class="audio-row">
+          <div>
+            <strong>Amostra de Clonagem Longa — 14,3 s (24 kHz mono WAV)</strong>
+            <div style="font-size:12px; color:var(--muted);">Ideal para clonagem estendida / XTTS / ElevenLabs Instant Clone (`clone_ref_14s.wav`)</div>
+          </div>
+          <audio controls src="./voice-system/clone_ref_14s.wav"></audio>
+        </div>
+
+        <h3>⚙️ Comandos de Replicação Rápida (`voice-system/narrate.py`)</h3>
+        <div class="code-box" id="voice-commands"></div>
+        <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap;">
+          <button class="btn" onclick="copyText(document.getElementById('voice-commands').textContent, 'Comandos de voz copiados!')">📋 Copiar Comandos</button>
+          <span id="vs-register-log" style="font-size:13px; font-weight:700; color:var(--navy); align-self:center;"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: VISUAL BIBLE & PROPS -->
+    <section class="panel" id="tab-bible">
+      <div class="card">
+        <h2>🎨 Paleta Oficial do Canal (clique na cor para copiar o HEX)</h2>
+        <div class="swatches" id="palette-grid"></div>
+      </div>
+
+      <div class="grid-equal">
+        <div class="card">
+          <h2>🎭 Elenco Recorrente</h2>
+          <ul class="clean" id="cast-list"></ul>
+        </div>
+        <div class="card">
+          <h2>📐 Regras Invioláveis do Estilo Papel</h2>
+          <ul class="clean" id="rules-list"></ul>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>🧩 Biblioteca Modular de Props (`scenes/voz_kit.js`)</h2>
+        <p style="font-size:14px; color:var(--muted); margin-bottom:14px;">
+          Componentes táteis em papel recortado já criados e validados para reaproveitar ou adaptar nos próximos episódios.
+        </p>
+        <div class="grid-equal" id="props-grid"></div>
+      </div>
+    </section>
+
+    <!-- TAB 4: RESEARCH & BENCHMARKS -->
+    <section class="panel" id="tab-research">
+      <div class="card">
+        <h2>📈 Arquitetura de Retenção Validada (30–52 s)</h2>
+        <div class="retention-timeline" id="retention-grid"></div>
+      </div>
+
+      <div class="card">
+        <h2>🔎 Benchmark de Canais Similares (Base Editorial)</h2>
+        <div class="grid-equal" id="benchmarks-grid"></div>
+      </div>
+    </section>
+
+    <!-- TAB 5: PRODUCTION PIPELINE -->
+    <section class="panel" id="tab-pipeline">
+      <div class="card">
+        <h2>➕ Adicionar Nova Ideia de Episódio</h2>
+        <div class="form-grid">
+          <input id="new-title" placeholder="Ex.: Por que o gelo flutua na água?" />
+          <select id="new-pillar">
+            <option value="Corpo Humano">Corpo Humano</option>
+            <option value="Natureza">Natureza</option>
+            <option value="Dia a Dia">Dia a Dia</option>
+            <option value="Tecnologia & Mente">Tecnologia &amp; Mente</option>
+          </select>
+        </div>
+        <div class="form-grid">
+          <input id="new-first" placeholder="Primeira imagem em t=0s (entendida sem som)" />
+          <input id="new-metaphor" placeholder="Metáfora física em papel recortado" />
+        </div>
+        <button class="btn coral" onclick="addIdea()">💾 Salvar no Backlog</button>
+      </div>
+
+      <div class="card">
+        <h2>🚀 Fila de Próximos Vídeos (1 clique para copiar o prompt pronto)</h2>
+        <div class="filter-row" id="pillar-filters"></div>
+        <div class="grid-equal" id="backlog-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast">Copiado!</div>
+
+  <script>
+    let STATE = null;
+    let ACTIVE_PILLAR = 'Todos';
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      setTimeout(() => el.classList.remove('show'), 2200);
+    }
+
+    function copyText(txt, msg = 'Copiado!') {
+      navigator.clipboard.writeText(txt).then(() => showToast(msg)).catch(() => showToast('Não foi possível copiar'));
+    }
+
+    function jumpVideo(sec) {
+      const v = document.getElementById('ep-video');
+      v.currentTime = sec;
+      v.play().catch(() => {});
+    }
+
+    function parseTime(ts) {
+      const [m, s] = String(ts).split(':').map(Number);
+      return (m || 0) * 60 + (s || 0);
+    }
+
+    document.querySelectorAll('.tab-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach((b) => b.classList.remove('active'));
+        document.querySelectorAll('.panel').forEach((p) => p.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+      });
+    });
+
+    function copyCaption() {
+      const ep = STATE.studio.episodes[0];
+      copyText(ep.caption, 'Legenda pronta copiada!');
+    }
+
+    async function registerVoiceStudio() {
+      const log = document.getElementById('vs-register-log');
+      log.textContent = 'Registrando perfil no VoiceStudio...';
+      try {
+        const r = await fetch('/api/voice/register', { method: 'POST' });
+        const j = await r.json();
+        log.textContent = j.output || (j.ok ? 'Perfil registrado!' : 'VoiceStudio offline');
+        showToast(j.ok ? 'Voz clonada registrada no VoiceStudio!' : 'Abra o VoiceStudio primeiro');
+        await loadData();
+      } catch (e) {
+        log.textContent = 'Erro ao conectar: ' + e.message;
+      }
+    }
+
+    function resolveRel(u) {
+      if (!u) return '';
+      if (/^https?:\/\//i.test(u)) return u;
+      return u.startsWith('/') ? '.' + u : u;
+    }
+
+    async function addIdea() {
+      const title = document.getElementById('new-title').value.trim();
+      if (!title) { showToast('Digite o título da ideia!'); return; }
+      const payload = {
+        title,
+        pillar: document.getElementById('new-pillar').value,
+        first_image: document.getElementById('new-first').value.trim(),
+        metaphor: document.getElementById('new-metaphor').value.trim(),
+      };
+      try {
+        const r = await fetch('/api/backlog', {
+          method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload),
+        });
+        if (r.ok) {
+          document.getElementById('new-title').value = '';
+          document.getElementById('new-first').value = '';
+          document.getElementById('new-metaphor').value = '';
+          showToast('Ideia salva no Studio!');
+          await loadData();
+          return;
+        }
+      } catch {}
+      // Static mode fallback: persist locally in browser
+      const localItem = {
+        id: 'idea-' + String(Date.now()).slice(-4),
+        pillar: payload.pillar || 'Curiosidades',
+        title: payload.title,
+        first_image: payload.first_image || 'Metáfora visual de papel a definir',
+        metaphor: payload.metaphor || 'A inventar no storyboard',
+        status: 'ideia',
+      };
+      const saved = JSON.parse(localStorage.getItem('lc_canal2_local_ideas') || '[]');
+      saved.unshift(localItem);
+      localStorage.setItem('lc_canal2_local_ideas', JSON.stringify(saved));
+      STATE.studio.backlog.unshift(localItem);
+      document.getElementById('new-title').value = '';
+      document.getElementById('new-first').value = '';
+      document.getElementById('new-metaphor').value = '';
+      renderBacklog();
+      showToast('Ideia salva neste navegador (modo online)!');
+    }
+
+    function renderBacklog() {
+      const items = STATE.studio.backlog;
+      const pillars = ['Todos', ...new Set(items.map((x) => x.pillar))];
+      document.getElementById('pillar-filters').innerHTML = pillars.map((p) =>
+        `<button class="btn ${p === ACTIVE_PILLAR ? 'coral' : 'ghost'}" onclick="setPillar('${p}')">${p}</button>`
+      ).join('');
+
+      const shown = ACTIVE_PILLAR === 'Todos' ? items : items.filter((x) => x.pillar === ACTIVE_PILLAR);
+      document.getElementById('backlog-grid').innerHTML = shown.map((item) => {
+        const prompt = `Crie o próximo vídeo do canal curiosidades-papel (formato papel) usando o Sistema de Voz Mestre: "${item.title}". Primeira imagem sugerida: ${item.first_image}. Metáfora de papel: ${item.metaphor}.`;
+        return `
+          <div class="card" style="margin-bottom:0;">
+            <span class="tag sky">${item.pillar}</span>
+            <span class="tag">${item.status.replace(/_/g, ' ')}</span>
+            <h3 style="margin-top:10px; font-size:17px;">${item.title}</h3>
+            <p style="font-size:13px; color:var(--muted); margin:8px 0;"><strong>1ª imagem:</strong> ${item.first_image}</p>
+            <p style="font-size:13px; color:var(--muted); margin-bottom:14px;"><strong>Metáfora:</strong> ${item.metaphor}</p>
+            <button class="btn" onclick='copyText(${JSON.stringify(prompt)}, "Prompt pronto copiado! Cole no chat.")'>✨ Copiar Prompt de Produção</button>
+          </div>`;
+      }).join('');
+    }
+
+    function setPillar(p) { ACTIVE_PILLAR = p; renderBacklog(); }
+
+    function renderAll() {
+      const { studio, voice, voicestudio_health } = STATE;
+      document.getElementById('studio-name').textContent = studio.studio.name;
+      document.getElementById('studio-tagline').textContent = studio.studio.tagline;
+      document.getElementById('hdr-channel').textContent = studio.studio.channel_id;
+
+      // VoiceStudio live pill
+      const vsPill = document.getElementById('vs-pill');
+      const vsDot = document.getElementById('vs-dot');
+      const vsText = document.getElementById('vs-text');
+      if (voicestudio_health) {
+        vsPill.className = 'pill ok';
+        vsDot.className = 'dot live';
+        vsText.textContent = `VoiceStudio ONLINE (${voicestudio_health.engine || 'ativo'})`;
+      } else {
+        vsPill.className = 'pill warn';
+        vsDot.className = 'dot off';
+        vsText.textContent = 'VoiceStudio offline (abra para clonar)';
+      }
+
+      // Episode 01
+      const ep = studio.episodes[0];
+      const v = document.getElementById('ep-video');
+      const vUrl = resolveRel(ep.video_url);
+      if (!v.getAttribute('src')) v.src = vUrl;
+      document.getElementById('ep-download').href = vUrl;
+      document.getElementById('ep-title').textContent = ep.title;
+      document.getElementById('ep-caption').textContent = ep.caption;
+      document.getElementById('ep-script').textContent = ep.script;
+
+      document.getElementById('ep-metrics').innerHTML = `
+        <div class="metric"><strong>${ep.duration_s}s</strong>Duração (${ep.words} palavras)</div>
+        <div class="metric pass"><strong>${ep.metrics.craft_lines_s} l/s</strong>Craft PASS (≥35)</div>
+        <div class="metric pass"><strong>${ep.metrics.motion}</strong>Motion PASS (≥5.0)</div>
+        <div class="metric pass"><strong>${ep.metrics.flat_pct}%</strong>Flat PASS (≤15%)</div>
+        <div class="metric"><strong>${ep.metrics.sfx_count} SFX</strong>Mix -14 LUFS</div>
+        <div class="metric"><strong>${ep.size_mb} MB</strong>${ep.resolution}</div>
+      `;
+
+      document.getElementById('ep-frames').innerHTML = ep.frames.map((f) => `
+        <div class="frame-tile" onclick="jumpVideo(${parseTime(f.t)})">
+          <img src="${resolveRel(f.src)}" alt="${f.label}" loading="lazy" />
+          <span>${f.label} (${f.t})</span>
+        </div>
+      `).join('');
+
+      document.getElementById('ep-hooks').innerHTML = ep.hooks.map((h) => `
+        <li>
+          ${h.used ? '<span class="tag mint">USADO NO EP. 01</span>' : (h.chosen ? '<span class="tag coral">TRIAL REEL</span>' : '<span class="tag">ALTERNATIVA</span>')}
+          ${h.text}
+        </li>
+      `).join('');
+
+      document.getElementById('ep-sources').innerHTML = ep.sources.map((s) => `<li>✅ ${s}</li>`).join('');
+
+      // Voice System
+      const dna = voice.acoustic_dna;
+      const mc = voice.mastering_chain;
+      document.getElementById('voice-dna').innerHTML = `
+        <div class="metric"><strong>${dna.raw_wpm} → ${dna.mastered_wpm}</strong>Palavras/min (x${mc.playback_speed})</div>
+        <div class="metric pass"><strong>${dna.raw_lufs} → ${dna.target_lufs} LUFS</strong>Loudness Broadcast</div>
+        <div class="metric"><strong>${dna.raw_lra_lu} LU</strong>Consistência Vocal</div>
+        <div class="metric"><strong>${mc.highpass_hz} Hz + EQ</strong>Cadeia Fixa</div>
+        <div class="metric"><strong>${voice.voicestudio.profile_id || 'Pendente'}</strong>ID Perfil VoiceStudio</div>
+      `;
+
+      const narratePath = 'paper-cut-studio\\voice-system\\narrate.py';
+      document.getElementById('voice-commands').textContent =
+`# 1. Registrar o clone da Voz Mestre no VoiceStudio (1 vez, com VoiceStudio aberto):
+python ${narratePath} register-voicestudio
+
+# 2. Aplicar e masterizar qualquer áudio dessa voz em um novo vídeo (+ alinhamento palavra por palavra):
+python ${narratePath} apply "caminho\\do\\audio.mp3" "videos\\novo-episodio"
+
+# 3. Ou puxar automaticamente o último áudio gerado no histórico do VoiceStudio:
+python ${narratePath} pull-latest "videos\\novo-episodio"`;
+
+      // Bible & Palette
+      document.getElementById('palette-grid').innerHTML = studio.bible.palette.map((c) => `
+        <div class="swatch" onclick="copyText('${c.hex}', 'Cor ${c.hex} copiada!')">
+          <div class="swatch-color" style="background:${c.hex};"></div>
+          <div class="swatch-info">
+            <strong>${c.name}</strong>
+            <code>${c.hex}</code>
+            <p>${c.role}</p>
+          </div>
+        </div>
+      `).join('');
+
+      document.getElementById('cast-list').innerHTML = studio.bible.cast.map((c) => `
+        <li>
+          <strong>${c.name}</strong>
+          <div style="margin:6px 0; display:flex; gap:6px;">
+            ${c.colors.map((hex) => `<span style="display:inline-block;width:20px;height:20px;border-radius:6px;border:2px solid #1f1d38;background:${hex};" title="${hex}"></span>`).join('')}
+          </div>
+          <div style="font-size:13px; color:var(--muted);">${c.role}</div>
+        </li>
+      `).join('');
+
+      document.getElementById('rules-list').innerHTML = studio.bible.rules.map((r, i) => `
+        <li><span class="tag">${i + 1}</span>${r}</li>
+      `).join('');
+
+      document.getElementById('props-grid').innerHTML = studio.bible.reusable_props.map((p) => `
+        <div class="card" style="margin-bottom:0; background:var(--paper);">
+          <span class="tag sky">${p.category}</span>
+          <h3 style="margin-top:8px;">${p.name}</h3>
+          <p style="font-size:13px; color:var(--muted); margin:6px 0 8px;">${p.desc}</p>
+          <code style="font-size:12px; color:var(--coral);">VK.${p.id}() · ${p.file}</code>
+        </div>
+      `).join('');
+
+      // Research & Benchmarks
+      document.getElementById('retention-grid').innerHTML = studio.retention_blueprint.map((r) => `
+        <div class="ret-step">
+          <div class="win">${r.window}</div>
+          <h3 style="margin:0 0 6px;">${r.name}</h3>
+          <p style="font-size:13px; color:var(--muted); line-height:1.45;">${r.detail}</p>
+        </div>
+      `).join('');
+
+      document.getElementById('benchmarks-grid').innerHTML = studio.benchmarks.map((b) => `
+        <div class="card" style="margin-bottom:0; background:var(--paper);">
+          <span class="tag coral">${b.channel}</span>
+          <h3 style="margin-top:8px;">${b.style}</h3>
+          <p style="font-size:13px; color:var(--ink); margin:6px 0;"><strong>Ponto forte:</strong> ${b.strength}</p>
+          <p style="font-size:13px; color:var(--muted);"><strong>Aplicação no canal:</strong> ${b.takeaway}</p>
+        </div>
+      `).join('');
+
+      renderBacklog();
+    }
+
+    async function loadData() {
+      let loaded = null;
+      const isEmbeddedOrRemote = location.pathname.includes('/studios/') || (location.hostname !== '127.0.0.1' && location.hostname !== 'localhost');
+      if (!isEmbeddedOrRemote) {
+        try {
+          const r = await fetch('/api/data');
+          if (r.ok) loaded = await r.json();
+        } catch {}
+      }
+      if (!loaded) {
+        const [rs, rv] = await Promise.all([
+          fetch('./data/studio_data.json'),
+          fetch('./voice-system/voice_profile.json'),
+        ]);
+        const studio = await rs.json();
+        const voice = await rv.json();
+        const extra = JSON.parse(localStorage.getItem('lc_canal2_local_ideas') || '[]');
+        if (extra.length) studio.backlog = [...extra, ...(studio.backlog || [])];
+        loaded = { studio, voice, voicestudio_health: null };
+      }
+      STATE = loaded;
+      renderAll();
+    }
+
+    loadData();
+  </script>
+</body>
+</html>

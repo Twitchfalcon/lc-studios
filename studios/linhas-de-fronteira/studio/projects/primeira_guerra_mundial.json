@@ -1,0 +1,1703 @@
+{
+  "id": "primeira_guerra_mundial",
+  "title": "Primeira Guerra Mundial — O Fim de Quatro Impérios",
+  "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+  "duration": 81.62,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitles": {
+    "enabled": true
+  },
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#E3DAC4",
+    "land": "#F6F1E5",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "Em junho de 1914, a Europa era um barril de pólvora dividido em alianças rivais. Em Sarajevo, o assassinato do arquiduque Francisco Ferdinando, herdeiro do Império Austro-Húngaro, acendeu o estopim da Primeira Guerra Mundial. Em poucas semanas, tratados de defesa puxaram quase todo o continente para o conflito. De um lado, Alemanha e Áustria-Hungria; do outro, França, Reino Unido e Rússia. Uma crise local virou uma guerra mundial. A Alemanha invadiu a Bélgica para atacar a França, mas o avanço travou no rio Marne, criando centenas de quilômetros de trincheiras lamacentas no oeste. No leste, exércitos gigantescos se enfrentaram contra a Rússia, enquanto o bloqueio naval apertava o Mar do Norte. Em 1917, a Revolução Russa tirou a Rússia da guerra, mas a entrada dos Estados Unidos ao lado dos Aliados desequilibrou a balança de vez. Com metralhadoras, tanques, aviões e gás químico, foi a primeira guerra industrial da história — deixando cerca de vinte milhões de mortos entre soldados e civis. Em novembro de 1918, o armistício encerrou os combates. Quatro grandes impérios caíram e o Tratado de Versalhes redesenhou o mundo.",
+    "voice": "pt-BR-AntonioNeural",
+    "rate": "+0%",
+    "pitch": "-2Hz",
+    "leadIn": 0.65,
+    "autoDuration": true,
+    "segments": [
+      {
+        "id": "cap1_sarajevo",
+        "start": 0.65,
+        "rate": "+0%",
+        "text": "Em junho de 1914, a Europa era um barril de pólvora dividido em alianças rivais. Em Sarajevo, o assassinato do arquiduque Francisco Ferdinando, herdeiro do Império Austro-Húngaro, acendeu o estopim da Primeira Guerra Mundial."
+      },
+      {
+        "id": "cap2_aliancas",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Em poucas semanas, tratados de defesa puxaram quase todo o continente para o conflito. De um lado, Alemanha e Áustria-Hungria; do outro, França, Reino Unido e Rússia. Uma crise local virou uma guerra mundial."
+      },
+      {
+        "id": "cap3_oeste",
+        "gapBefore": 0.6,
+        "rate": "+0%",
+        "text": "A Alemanha invadiu a Bélgica para atacar a França, mas o avanço travou no rio Marne, criando centenas de quilômetros de trincheiras lamacentas no oeste."
+      },
+      {
+        "id": "cap4_leste",
+        "gapBefore": 0.45,
+        "rate": "+0%",
+        "text": "No leste, exércitos gigantescos se enfrentaram contra a Rússia, enquanto o bloqueio naval apertava o Mar do Norte."
+      },
+      {
+        "id": "cap5_1917",
+        "gapBefore": 0.45,
+        "rate": "+0%",
+        "text": "Em 1917, a Revolução Russa tirou a Rússia da guerra, mas a entrada dos Estados Unidos ao lado dos Aliados desequilibrou a balança de vez."
+      },
+      {
+        "id": "cap6_industrial",
+        "gapBefore": 0.5,
+        "rate": "-2%",
+        "text": "Com metralhadoras, tanques, aviões e gás químico, foi a primeira guerra industrial da história — deixando cerca de vinte milhões de mortos entre soldados e civis."
+      },
+      {
+        "id": "cap7_armisticio",
+        "gapBefore": 0.55,
+        "rate": "-2%",
+        "text": "Em novembro de 1918, o armistício encerrou os combates. Quatro grandes impérios caíram e o Tratado de Versalhes redesenhou o mundo."
+      }
+    ],
+    "audioFile": "assets/audio/ww1_narration.mp3",
+    "mixAudioFile": "assets/audio/ww1_mix.mp3",
+    "wordTimings": [
+      {
+        "word": "Em",
+        "start": 0.75,
+        "end": 0.913
+      },
+      {
+        "word": "junho",
+        "start": 0.925,
+        "end": 1.313
+      },
+      {
+        "word": "de",
+        "start": 1.325,
+        "end": 1.45
+      },
+      {
+        "word": "1914",
+        "start": 1.462,
+        "end": 2.925
+      },
+      {
+        "word": "a",
+        "start": 3.125,
+        "end": 3.188
+      },
+      {
+        "word": "Europa",
+        "start": 3.2,
+        "end": 3.65
+      },
+      {
+        "word": "era",
+        "start": 3.663,
+        "end": 3.775
+      },
+      {
+        "word": "um",
+        "start": 3.788,
+        "end": 3.838
+      },
+      {
+        "word": "barril",
+        "start": 3.85,
+        "end": 4.163
+      },
+      {
+        "word": "de",
+        "start": 4.175,
+        "end": 4.287
+      },
+      {
+        "word": "pólvora",
+        "start": 4.3,
+        "end": 4.75
+      },
+      {
+        "word": "dividido",
+        "start": 4.762,
+        "end": 5.25
+      },
+      {
+        "word": "em",
+        "start": 5.262,
+        "end": 5.338
+      },
+      {
+        "word": "alianças",
+        "start": 5.35,
+        "end": 5.875
+      },
+      {
+        "word": "rivais",
+        "start": 5.887,
+        "end": 6.475
+      },
+      {
+        "word": "Em",
+        "start": 7.338,
+        "end": 7.5
+      },
+      {
+        "word": "Sarajevo",
+        "start": 7.512,
+        "end": 8.187
+      },
+      {
+        "word": "o",
+        "start": 8.45,
+        "end": 8.525
+      },
+      {
+        "word": "assassinato",
+        "start": 8.538,
+        "end": 9.2
+      },
+      {
+        "word": "do",
+        "start": 9.212,
+        "end": 9.3
+      },
+      {
+        "word": "arquiduque",
+        "start": 9.312,
+        "end": 9.875
+      },
+      {
+        "word": "Francisco",
+        "start": 9.888,
+        "end": 10.488
+      },
+      {
+        "word": "Ferdinando",
+        "start": 10.5,
+        "end": 11.137
+      },
+      {
+        "word": "herdeiro",
+        "start": 11.437,
+        "end": 11.875
+      },
+      {
+        "word": "do",
+        "start": 11.888,
+        "end": 11.988
+      },
+      {
+        "word": "Império",
+        "start": 12.0,
+        "end": 12.387
+      },
+      {
+        "word": "Austro-Húngaro",
+        "start": 12.4,
+        "end": 13.062
+      },
+      {
+        "word": "acendeu",
+        "start": 13.388,
+        "end": 13.888
+      },
+      {
+        "word": "o",
+        "start": 13.9,
+        "end": 13.962
+      },
+      {
+        "word": "estopim",
+        "start": 13.975,
+        "end": 14.35
+      },
+      {
+        "word": "da",
+        "start": 14.363,
+        "end": 14.488
+      },
+      {
+        "word": "Primeira",
+        "start": 14.5,
+        "end": 14.875
+      },
+      {
+        "word": "Guerra",
+        "start": 14.888,
+        "end": 15.175
+      },
+      {
+        "word": "Mundial",
+        "start": 15.187,
+        "end": 15.762
+      },
+      {
+        "word": "Em",
+        "start": 16.543,
+        "end": 16.743
+      },
+      {
+        "word": "poucas",
+        "start": 16.755,
+        "end": 17.181
+      },
+      {
+        "word": "semanas",
+        "start": 17.193,
+        "end": 17.718
+      },
+      {
+        "word": "tratados",
+        "start": 17.931,
+        "end": 18.518
+      },
+      {
+        "word": "de",
+        "start": 18.53,
+        "end": 18.618
+      },
+      {
+        "word": "defesa",
+        "start": 18.631,
+        "end": 19.093
+      },
+      {
+        "word": "puxaram",
+        "start": 19.106,
+        "end": 19.493
+      },
+      {
+        "word": "quase",
+        "start": 19.505,
+        "end": 19.93
+      },
+      {
+        "word": "todo",
+        "start": 19.943,
+        "end": 20.231
+      },
+      {
+        "word": "o",
+        "start": 20.243,
+        "end": 20.268
+      },
+      {
+        "word": "continente",
+        "start": 20.28,
+        "end": 20.868
+      },
+      {
+        "word": "para",
+        "start": 20.881,
+        "end": 21.031
+      },
+      {
+        "word": "o",
+        "start": 21.043,
+        "end": 21.068
+      },
+      {
+        "word": "conflito",
+        "start": 21.081,
+        "end": 21.618
+      },
+      {
+        "word": "De",
+        "start": 22.48,
+        "end": 22.643
+      },
+      {
+        "word": "um",
+        "start": 22.656,
+        "end": 22.793
+      },
+      {
+        "word": "lado",
+        "start": 22.805,
+        "end": 23.193
+      },
+      {
+        "word": "Alemanha",
+        "start": 23.418,
+        "end": 23.955
+      },
+      {
+        "word": "e",
+        "start": 23.968,
+        "end": 24.031
+      },
+      {
+        "word": "Áustria-Hungria",
+        "start": 24.043,
+        "end": 24.881
+      },
+      {
+        "word": "do",
+        "start": 25.168,
+        "end": 25.368
+      },
+      {
+        "word": "outro",
+        "start": 25.381,
+        "end": 25.718
+      },
+      {
+        "word": "França",
+        "start": 25.931,
+        "end": 26.418
+      },
+      {
+        "word": "Reino",
+        "start": 26.73,
+        "end": 27.005
+      },
+      {
+        "word": "Unido",
+        "start": 27.018,
+        "end": 27.368
+      },
+      {
+        "word": "e",
+        "start": 27.381,
+        "end": 27.431
+      },
+      {
+        "word": "Rússia",
+        "start": 27.443,
+        "end": 27.855
+      },
+      {
+        "word": "Uma",
+        "start": 28.718,
+        "end": 28.968
+      },
+      {
+        "word": "crise",
+        "start": 28.98,
+        "end": 29.268
+      },
+      {
+        "word": "local",
+        "start": 29.281,
+        "end": 29.718
+      },
+      {
+        "word": "virou",
+        "start": 29.73,
+        "end": 29.955
+      },
+      {
+        "word": "uma",
+        "start": 29.968,
+        "end": 30.131
+      },
+      {
+        "word": "guerra",
+        "start": 30.143,
+        "end": 30.418
+      },
+      {
+        "word": "mundial",
+        "start": 30.431,
+        "end": 30.981
+      },
+      {
+        "word": "A",
+        "start": 31.814,
+        "end": 31.952
+      },
+      {
+        "word": "Alemanha",
+        "start": 31.964,
+        "end": 32.427
+      },
+      {
+        "word": "invadiu",
+        "start": 32.439,
+        "end": 32.926
+      },
+      {
+        "word": "a",
+        "start": 32.939,
+        "end": 33.002
+      },
+      {
+        "word": "Bélgica",
+        "start": 33.014,
+        "end": 33.502
+      },
+      {
+        "word": "para",
+        "start": 33.514,
+        "end": 33.664
+      },
+      {
+        "word": "atacar",
+        "start": 33.676,
+        "end": 34.026
+      },
+      {
+        "word": "a",
+        "start": 34.039,
+        "end": 34.102
+      },
+      {
+        "word": "França",
+        "start": 34.114,
+        "end": 34.539
+      },
+      {
+        "word": "mas",
+        "start": 34.852,
+        "end": 34.964
+      },
+      {
+        "word": "o",
+        "start": 34.977,
+        "end": 35.102
+      },
+      {
+        "word": "avanço",
+        "start": 35.114,
+        "end": 35.564
+      },
+      {
+        "word": "travou",
+        "start": 35.576,
+        "end": 35.926
+      },
+      {
+        "word": "no",
+        "start": 35.939,
+        "end": 36.026
+      },
+      {
+        "word": "rio",
+        "start": 36.039,
+        "end": 36.252
+      },
+      {
+        "word": "Marne",
+        "start": 36.264,
+        "end": 36.676
+      },
+      {
+        "word": "criando",
+        "start": 36.914,
+        "end": 37.377
+      },
+      {
+        "word": "centenas",
+        "start": 37.389,
+        "end": 37.926
+      },
+      {
+        "word": "de",
+        "start": 37.939,
+        "end": 38.039
+      },
+      {
+        "word": "quilômetros",
+        "start": 38.052,
+        "end": 38.627
+      },
+      {
+        "word": "de",
+        "start": 38.639,
+        "end": 38.739
+      },
+      {
+        "word": "trincheiras",
+        "start": 38.751,
+        "end": 39.264
+      },
+      {
+        "word": "lamacentas",
+        "start": 39.276,
+        "end": 39.989
+      },
+      {
+        "word": "no",
+        "start": 40.001,
+        "end": 40.089
+      },
+      {
+        "word": "oeste",
+        "start": 40.101,
+        "end": 40.626
+      },
+      {
+        "word": "No",
+        "start": 41.316,
+        "end": 41.503
+      },
+      {
+        "word": "leste",
+        "start": 41.516,
+        "end": 41.966
+      },
+      {
+        "word": "exércitos",
+        "start": 42.204,
+        "end": 42.791
+      },
+      {
+        "word": "gigantescos",
+        "start": 42.803,
+        "end": 43.516
+      },
+      {
+        "word": "se",
+        "start": 43.528,
+        "end": 43.604
+      },
+      {
+        "word": "enfrentaram",
+        "start": 43.616,
+        "end": 44.191
+      },
+      {
+        "word": "contra",
+        "start": 44.203,
+        "end": 44.478
+      },
+      {
+        "word": "a",
+        "start": 44.491,
+        "end": 44.516
+      },
+      {
+        "word": "Rússia",
+        "start": 44.528,
+        "end": 44.879
+      },
+      {
+        "word": "enquanto",
+        "start": 45.178,
+        "end": 45.554
+      },
+      {
+        "word": "o",
+        "start": 45.566,
+        "end": 45.591
+      },
+      {
+        "word": "bloqueio",
+        "start": 45.604,
+        "end": 46.016
+      },
+      {
+        "word": "naval",
+        "start": 46.028,
+        "end": 46.391
+      },
+      {
+        "word": "apertava",
+        "start": 46.404,
+        "end": 46.916
+      },
+      {
+        "word": "o",
+        "start": 46.929,
+        "end": 46.954
+      },
+      {
+        "word": "Mar",
+        "start": 46.966,
+        "end": 47.179
+      },
+      {
+        "word": "do",
+        "start": 47.191,
+        "end": 47.303
+      },
+      {
+        "word": "Norte",
+        "start": 47.316,
+        "end": 47.778
+      },
+      {
+        "word": "Em",
+        "start": 48.469,
+        "end": 49.057
+      },
+      {
+        "word": "1917",
+        "start": 49.057,
+        "end": 50.232
+      },
+      {
+        "word": "a",
+        "start": 50.481,
+        "end": 50.557
+      },
+      {
+        "word": "Revolução",
+        "start": 50.569,
+        "end": 51.244
+      },
+      {
+        "word": "Russa",
+        "start": 51.257,
+        "end": 51.557
+      },
+      {
+        "word": "tirou",
+        "start": 51.569,
+        "end": 51.844
+      },
+      {
+        "word": "a",
+        "start": 51.856,
+        "end": 51.931
+      },
+      {
+        "word": "Rússia",
+        "start": 51.944,
+        "end": 52.282
+      },
+      {
+        "word": "da",
+        "start": 52.294,
+        "end": 52.419
+      },
+      {
+        "word": "guerra",
+        "start": 52.431,
+        "end": 52.794
+      },
+      {
+        "word": "mas",
+        "start": 53.094,
+        "end": 53.219
+      },
+      {
+        "word": "a",
+        "start": 53.231,
+        "end": 53.331
+      },
+      {
+        "word": "entrada",
+        "start": 53.344,
+        "end": 53.756
+      },
+      {
+        "word": "dos",
+        "start": 53.769,
+        "end": 53.857
+      },
+      {
+        "word": "Estados",
+        "start": 53.869,
+        "end": 54.356
+      },
+      {
+        "word": "Unidos",
+        "start": 54.369,
+        "end": 54.794
+      },
+      {
+        "word": "ao",
+        "start": 54.807,
+        "end": 54.969
+      },
+      {
+        "word": "lado",
+        "start": 54.981,
+        "end": 55.307
+      },
+      {
+        "word": "dos",
+        "start": 55.319,
+        "end": 55.407
+      },
+      {
+        "word": "Aliados",
+        "start": 55.419,
+        "end": 55.994
+      },
+      {
+        "word": "desequilibrou",
+        "start": 56.007,
+        "end": 56.644
+      },
+      {
+        "word": "a",
+        "start": 56.656,
+        "end": 56.707
+      },
+      {
+        "word": "balança",
+        "start": 56.719,
+        "end": 57.231
+      },
+      {
+        "word": "de",
+        "start": 57.244,
+        "end": 57.357
+      },
+      {
+        "word": "vez",
+        "start": 57.369,
+        "end": 57.794
+      },
+      {
+        "word": "Com",
+        "start": 58.554,
+        "end": 58.733
+      },
+      {
+        "word": "metralhadoras",
+        "start": 58.745,
+        "end": 59.562
+      },
+      {
+        "word": "tanques",
+        "start": 59.791,
+        "end": 60.263
+      },
+      {
+        "word": "aviões",
+        "start": 60.544,
+        "end": 60.965
+      },
+      {
+        "word": "e",
+        "start": 60.978,
+        "end": 61.092
+      },
+      {
+        "word": "gás",
+        "start": 61.105,
+        "end": 61.36
+      },
+      {
+        "word": "químico",
+        "start": 61.373,
+        "end": 61.819
+      },
+      {
+        "word": "foi",
+        "start": 62.125,
+        "end": 62.253
+      },
+      {
+        "word": "a",
+        "start": 62.266,
+        "end": 62.33
+      },
+      {
+        "word": "primeira",
+        "start": 62.342,
+        "end": 62.674
+      },
+      {
+        "word": "guerra",
+        "start": 62.687,
+        "end": 62.916
+      },
+      {
+        "word": "industrial",
+        "start": 62.929,
+        "end": 63.477
+      },
+      {
+        "word": "da",
+        "start": 63.49,
+        "end": 63.58
+      },
+      {
+        "word": "história",
+        "start": 63.592,
+        "end": 64.026
+      },
+      {
+        "word": "deixando",
+        "start": 64.294,
+        "end": 64.791
+      },
+      {
+        "word": "cerca",
+        "start": 64.804,
+        "end": 65.187
+      },
+      {
+        "word": "de",
+        "start": 65.199,
+        "end": 65.301
+      },
+      {
+        "word": "vinte",
+        "start": 65.314,
+        "end": 65.62
+      },
+      {
+        "word": "milhões",
+        "start": 65.633,
+        "end": 66.003
+      },
+      {
+        "word": "de",
+        "start": 66.016,
+        "end": 66.092
+      },
+      {
+        "word": "mortos",
+        "start": 66.105,
+        "end": 66.551
+      },
+      {
+        "word": "entre",
+        "start": 66.564,
+        "end": 66.845
+      },
+      {
+        "word": "soldados",
+        "start": 66.858,
+        "end": 67.342
+      },
+      {
+        "word": "e",
+        "start": 67.355,
+        "end": 67.483
+      },
+      {
+        "word": "civis",
+        "start": 67.495,
+        "end": 68.044
+      },
+      {
+        "word": "Em",
+        "start": 68.85,
+        "end": 68.99
+      },
+      {
+        "word": "novembro",
+        "start": 69.003,
+        "end": 69.526
+      },
+      {
+        "word": "de",
+        "start": 69.539,
+        "end": 69.654
+      },
+      {
+        "word": "1918",
+        "start": 69.666,
+        "end": 71.018
+      },
+      {
+        "word": "o",
+        "start": 71.337,
+        "end": 71.439
+      },
+      {
+        "word": "armistício",
+        "start": 71.452,
+        "end": 72.039
+      },
+      {
+        "word": "encerrou",
+        "start": 72.052,
+        "end": 72.46
+      },
+      {
+        "word": "os",
+        "start": 72.472,
+        "end": 72.613
+      },
+      {
+        "word": "combates",
+        "start": 72.626,
+        "end": 73.353
+      },
+      {
+        "word": "Quatro",
+        "start": 74.234,
+        "end": 74.616
+      },
+      {
+        "word": "grandes",
+        "start": 74.629,
+        "end": 74.973
+      },
+      {
+        "word": "impérios",
+        "start": 74.986,
+        "end": 75.547
+      },
+      {
+        "word": "caíram",
+        "start": 75.56,
+        "end": 75.968
+      },
+      {
+        "word": "e",
+        "start": 75.981,
+        "end": 76.019
+      },
+      {
+        "word": "o",
+        "start": 76.032,
+        "end": 76.083
+      },
+      {
+        "word": "Tratado",
+        "start": 76.096,
+        "end": 76.581
+      },
+      {
+        "word": "de",
+        "start": 76.593,
+        "end": 76.683
+      },
+      {
+        "word": "Versalhes",
+        "start": 76.695,
+        "end": 77.269
+      },
+      {
+        "word": "redesenhou",
+        "start": 77.282,
+        "end": 77.856
+      },
+      {
+        "word": "o",
+        "start": 77.869,
+        "end": 77.894
+      },
+      {
+        "word": "mundo",
+        "start": 77.907,
+        "end": 78.303
+      }
+    ],
+    "voiceEnd": 78.468,
+    "segmentBounds": [
+      {
+        "id": "cap1_sarajevo",
+        "start": 0.65,
+        "speechStart": 0.75,
+        "speechEnd": 15.762,
+        "end": 15.893
+      },
+      {
+        "id": "cap2_aliancas",
+        "start": 16.443,
+        "speechStart": 16.543,
+        "speechEnd": 30.981,
+        "end": 31.114
+      },
+      {
+        "id": "cap3_oeste",
+        "start": 31.714,
+        "speechStart": 31.814,
+        "speechEnd": 40.626,
+        "end": 40.766
+      },
+      {
+        "id": "cap4_leste",
+        "start": 41.216,
+        "speechStart": 41.316,
+        "speechEnd": 47.778,
+        "end": 47.919
+      },
+      {
+        "id": "cap5_1917",
+        "start": 48.369,
+        "speechStart": 48.469,
+        "speechEnd": 57.794,
+        "end": 57.953
+      },
+      {
+        "id": "cap6_industrial",
+        "start": 58.453,
+        "speechStart": 58.554,
+        "speechEnd": 68.044,
+        "end": 68.199
+      },
+      {
+        "id": "cap7_armisticio",
+        "start": 68.749,
+        "speechStart": 68.85,
+        "speechEnd": 78.303,
+        "end": 78.468
+      }
+    ]
+  },
+  "assets": {
+    "portraitCutout": "assets/franz_ferdinand_cutout.png",
+    "portraitScale": 0.78,
+    "documentStamp": "SARAJEVO · 1914",
+    "documentTitle": "CRISE DE JULHO · 1914",
+    "documentExcerpt": "“Após o atentado em Sarajevo, ultimatos e mobilizações em cadeia arrastaram toda a Europa para a Grande Guerra.”",
+    "documentMeta": "ARQUIVO DIPLOMÁTICO · 28 JUN 1914 · BÁLCÃS"
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 16.05,
+      "atlasHeader": "ATLAS HISTÓRICO · BÁLCÃS",
+      "regionLabel": "SARAJEVO",
+      "coordinates": "43.9°N · 18.4°E · BÓSNIA",
+      "bigYear": "1914",
+      "yearAppearAt": 1.35,
+      "caption": "ATENTADO DE SARAJEVO · 28 DE JUNHO",
+      "callouts": [
+        {
+          "start": 7.45,
+          "end": 15.65,
+          "style": "note",
+          "kicker": "28 DE JUNHO DE 1914 · BÓSNIA",
+          "headline": "ATENTADO DE SARAJEVO",
+          "sub": "ASSASSINATO DO ARQUIDUQUE FRANCISCO FERDINANDO",
+          "x": 540,
+          "y": 385,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "start": 16.05,
+      "end": 31.45,
+      "initialTag": "28 JUN – 4 AGO 1914 · EFEITO DOMINÓ",
+      "initialName": "CRISE NOS BÁLCÃS",
+      "finalName": "GUERRA MUNDIAL",
+      "transformAt": 29.62,
+      "highlightAt": 30.08,
+      "roleTag": "TRÍPLICE ENTENTE VS POTÊNCIAS CENTRAIS"
+    },
+    "act3": {
+      "start": 31.45,
+      "end": 81.63,
+      "mapHeader": "TEATRO EUROPEU · 1914–1918",
+      "mapTitle": "PRIMEIRA GUERRA",
+      "legendTerritory": "TERRITÓRIO ATACADO",
+      "legendRoutes": "OFENSIVAS",
+      "legendDashed": "LINHA TRACEJADA: BLOQUEIO NAVAL & REFORÇO DOS EUA (1917)",
+      "endCardAt": 74.2,
+      "holdSeconds": 2.6,
+      "finalTitle": "O fim de quatro impérios",
+      "finalSubtitle": "ARMISTÍCIO · 11 DE NOVEMBRO DE 1918",
+      "endDocStamp": "11 NOV 1918",
+      "endDocTitle": "TRATADO DE VERSALHES",
+      "endDocExcerpt": "Caíram os impérios Alemão, Austro-Húngaro, Otomano e Russo — inaugurando o século XX e suas tensões globais.",
+      "endDocMeta": "ARQUIVO HISTÓRICO · PÓS-GUERRA · 1918–1919",
+      "yearStart": 1914,
+      "yearEnd": 1918,
+      "callouts": [
+        {
+          "start": 36.1,
+          "end": 40.65,
+          "style": "note",
+          "kicker": "FRENTE OCIDENTAL · 1914–1918",
+          "headline": "GUERRA DE TRINCHEIRAS",
+          "sub": "AVANÇO ALEMÃO TRAVADO NO RIO MARNE",
+          "x": 430,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "start": 41.45,
+          "end": 47.75,
+          "style": "note",
+          "kicker": "FRENTE ORIENTAL & MAR DO NORTE",
+          "headline": "GUERRA EM DUAS FRENTES",
+          "sub": "CHOQUE CONTRA A RÚSSIA E BLOQUEIO NAVAL BRITÂNICO",
+          "x": 440,
+          "y": 385,
+          "rot": 0.012
+        },
+        {
+          "start": 48.6,
+          "end": 57.75,
+          "style": "note",
+          "kicker": "1917 · VIRADA DECISIVA",
+          "headline": "EUA ENTRAM NA GUERRA",
+          "sub": "SAÍDA DA RÚSSIA E REFORÇO ALIADO PELO ATLÂNTICO",
+          "x": 435,
+          "y": 385,
+          "rot": -0.01
+        },
+        {
+          "start": 62.1,
+          "end": 68.35,
+          "style": "stat",
+          "kicker": "PRIMEIRA GUERRA INDUSTRIAL · 1914–1918",
+          "headline": "~20 MILHÕES DE MORTOS",
+          "sub": "METRALHADORAS, TANQUES, AVIÕES E GÁS QUÍMICO",
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        }
+      ],
+      "legendAttacker": "POTÊNCIAS CENTRAIS"
+    }
+  },
+  "map": {
+    "dataFile": "maps_world.js",
+    "projection": {
+      "minLon": -10,
+      "maxLon": 38,
+      "minLat": 37,
+      "maxLat": 61
+    },
+    "camera": {
+      "startLon": 23.5,
+      "startLat": 45.2,
+      "startZoom": 4.2,
+      "focusZoom": 2.35,
+      "act3StartLon": 5.5,
+      "act3StartLat": 49.6,
+      "act3StartZoom": 1.65,
+      "endLon": 11.5,
+      "endLat": 49.5,
+      "endZoom": 0.78
+    },
+    "cameraWaypoints": [
+      {
+        "t": 31.45,
+        "lon": 6.0,
+        "lat": 50.0,
+        "zoom": 1.55
+      },
+      {
+        "t": 40.8,
+        "lon": 6.5,
+        "lat": 49.8,
+        "zoom": 1.4
+      },
+      {
+        "t": 42.5,
+        "lon": 19.5,
+        "lat": 51.8,
+        "zoom": 1.12
+      },
+      {
+        "t": 47.8,
+        "lon": 10.5,
+        "lat": 52.8,
+        "zoom": 1.02
+      },
+      {
+        "t": 51.5,
+        "lon": 6.5,
+        "lat": 49.6,
+        "zoom": 0.92
+      },
+      {
+        "t": 58.5,
+        "lon": 12.0,
+        "lat": 49.5,
+        "zoom": 0.78
+      },
+      {
+        "t": 81.63,
+        "lon": 11.8,
+        "lat": 49.5,
+        "zoom": 0.76
+      }
+    ],
+    "focusPoint": {
+      "lon": 18.0,
+      "lat": 44.1
+    },
+    "mountainBelts": [
+      {
+        "lon": 10.8,
+        "lat": 46.5,
+        "rx": 165,
+        "ry": 36,
+        "rot": -0.06,
+        "label": "ALPES"
+      },
+      {
+        "lon": 23.2,
+        "lat": 47.6,
+        "rx": 135,
+        "ry": 34,
+        "rot": 0.36,
+        "label": "CÁRPATOS"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "MAR DO NORTE",
+        "lon": 3.5,
+        "lat": 56.2,
+        "size": 16,
+        "italic": true
+      },
+      {
+        "text": "MAR BÁLTICO",
+        "lon": 19.2,
+        "lat": 56.8,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "MAR ADRIÁTICO",
+        "lon": 15.6,
+        "lat": 43.2,
+        "size": 14,
+        "italic": true
+      },
+      {
+        "text": "MAR NEGRO",
+        "lon": 33.5,
+        "lat": 43.3,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "REINO UNIDO",
+        "lon": -2.5,
+        "lat": 54.0,
+        "size": 17,
+        "italic": false
+      },
+      {
+        "text": "FRANÇA",
+        "lon": 2.2,
+        "lat": 46.8,
+        "size": 19,
+        "italic": false
+      },
+      {
+        "text": "ALEMANHA",
+        "lon": 10.6,
+        "lat": 51.3,
+        "size": 18,
+        "italic": false
+      },
+      {
+        "text": "ÁUSTRIA-HUNGRIA",
+        "lon": 17.5,
+        "lat": 47.6,
+        "size": 15,
+        "italic": false
+      },
+      {
+        "text": "IMPÉRIO RUSSO",
+        "lon": 31.0,
+        "lat": 53.5,
+        "size": 19,
+        "italic": false
+      },
+      {
+        "text": "ITÁLIA",
+        "lon": 12.2,
+        "lat": 42.8,
+        "size": 17,
+        "italic": false
+      }
+    ],
+    "homelandPolygon": [
+      [
+        15.8,
+        45.2
+      ],
+      [
+        18.5,
+        45.1
+      ],
+      [
+        19.5,
+        44.0
+      ],
+      [
+        18.5,
+        42.7
+      ],
+      [
+        16.4,
+        43.7
+      ]
+    ],
+    "territories": [
+      {
+        "id": "potencias_centrais",
+        "label": "Alemanha & Áustria-Hungria",
+        "year": "1914",
+        "role": "attacker",
+        "revealDir": "fade",
+        "start": 31.45,
+        "end": 32.35,
+        "countries": [
+          "Germany",
+          "Austria",
+          "Hungary",
+          "Czechia",
+          "Slovakia"
+        ]
+      },
+      {
+        "id": "belgica_luxemburgo",
+        "label": "Bélgica & Luxemburgo",
+        "year": "1914",
+        "role": "attacked",
+        "revealDir": "west",
+        "start": 32.65,
+        "end": 33.85,
+        "countries": [
+          "Belgium",
+          "Luxembourg"
+        ]
+      },
+      {
+        "id": "franca_atacada",
+        "label": "França",
+        "year": "1914–18",
+        "role": "attacked",
+        "revealDir": "west",
+        "start": 33.75,
+        "end": 36.7,
+        "countries": [
+          "France"
+        ]
+      },
+      {
+        "id": "balcas_atacados",
+        "label": "Sérvia & Bósnia",
+        "year": "1914–15",
+        "role": "attacked",
+        "revealDir": "south",
+        "start": 33.5,
+        "end": 36.2,
+        "countries": [
+          "Serbia",
+          "Bosnia and Herz.",
+          "Montenegro"
+        ]
+      },
+      {
+        "id": "frente_oriental",
+        "label": "Frente Oriental (Leste Europeu / Rússia)",
+        "year": "1914–17",
+        "role": "attacked",
+        "revealDir": "east",
+        "start": 41.75,
+        "end": 45.8,
+        "countries": [
+          "Poland",
+          "Lithuania",
+          "Latvia",
+          "Belarus",
+          "Ukraine",
+          "Russia"
+        ]
+      },
+      {
+        "id": "reino_unido_bloqueio",
+        "label": "Reino Unido (Bloqueio Naval)",
+        "year": "1914–18",
+        "role": "allied",
+        "revealDir": "fade",
+        "start": 44.6,
+        "end": 46.2,
+        "countries": [
+          "United Kingdom"
+        ]
+      },
+      {
+        "id": "italia_atacada",
+        "label": "Frente Italiana",
+        "year": "1915–18",
+        "role": "attacked",
+        "revealDir": "south",
+        "start": 45.0,
+        "end": 47.4,
+        "countries": [
+          "Italy"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "plano_schlieffen",
+        "label": "Alemanha ataca Bélgica e França (Plano Schlieffen)",
+        "style": "solid",
+        "start": 31.95,
+        "end": 35.95,
+        "points": [
+          [
+            13.4,
+            52.5
+          ],
+          [
+            8.6,
+            51.2
+          ],
+          [
+            4.4,
+            50.8
+          ],
+          [
+            2.4,
+            48.9
+          ]
+        ]
+      },
+      {
+        "id": "ofensiva_balcas",
+        "label": "Áustria-Hungria ataca Bálcãs",
+        "style": "solid",
+        "start": 33.1,
+        "end": 35.4,
+        "points": [
+          [
+            16.4,
+            48.2
+          ],
+          [
+            18.5,
+            46.2
+          ],
+          [
+            20.4,
+            44.8
+          ],
+          [
+            18.4,
+            43.9
+          ]
+        ]
+      },
+      {
+        "id": "ofensiva_oriental",
+        "label": "Alemanha & Áustria-Hungria atacam a Rússia",
+        "style": "solid",
+        "start": 41.4,
+        "end": 45.8,
+        "points": [
+          [
+            13.8,
+            52.2
+          ],
+          [
+            19.8,
+            52.2
+          ],
+          [
+            25.5,
+            53.2
+          ],
+          [
+            31.0,
+            54.0
+          ]
+        ]
+      },
+      {
+        "id": "ofensiva_galicia",
+        "label": "Ofensiva Austro-Húngara no Leste",
+        "style": "solid",
+        "start": 41.9,
+        "end": 45.6,
+        "points": [
+          [
+            16.4,
+            48.2
+          ],
+          [
+            21.5,
+            49.4
+          ],
+          [
+            26.5,
+            50.2
+          ],
+          [
+            30.5,
+            50.4
+          ]
+        ]
+      },
+      {
+        "id": "bloqueio_mar_norte",
+        "label": "Bloqueio Naval Britânico (Mar do Norte)",
+        "style": "dashed",
+        "start": 45.3,
+        "end": 47.9,
+        "points": [
+          [
+            -1.5,
+            57.5
+          ],
+          [
+            2.8,
+            56.4
+          ],
+          [
+            6.2,
+            54.8
+          ],
+          [
+            4.0,
+            52.6
+          ]
+        ]
+      },
+      {
+        "id": "reforco_eua_1917",
+        "label": "Reforço dos EUA pelo Atlântico (1917)",
+        "style": "dashed",
+        "start": 53.2,
+        "end": 57.4,
+        "points": [
+          [
+            -9.0,
+            47.2
+          ],
+          [
+            -4.5,
+            47.8
+          ],
+          [
+            -0.8,
+            48.1
+          ],
+          [
+            2.4,
+            48.9
+          ]
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "SARAJEVO",
+        "lon": 18.41,
+        "lat": 43.86,
+        "appearAt": 2.0,
+        "major": true
+      },
+      {
+        "name": "PARIS",
+        "lon": 2.35,
+        "lat": 48.85,
+        "appearAt": 32.5,
+        "major": false
+      },
+      {
+        "name": "BERLIM",
+        "lon": 13.4,
+        "lat": 52.52,
+        "appearAt": 32.0,
+        "major": false
+      },
+      {
+        "name": "VIENA",
+        "lon": 16.37,
+        "lat": 48.2,
+        "appearAt": 41.5,
+        "major": false
+      },
+      {
+        "name": "VERSALHES",
+        "lon": 2.13,
+        "lat": 48.8,
+        "appearAt": 69.2,
+        "major": true
+      }
+    ],
+    "focusCountry": "Bosnia and Herz."
+  },
+  "sfxCues": [
+    {
+      "time": 0.12,
+      "type": "camera_whoosh",
+      "gain": 0.56
+    },
+    {
+      "time": 1.05,
+      "type": "pen_scratch",
+      "gain": 0.5
+    },
+    {
+      "time": 1.45,
+      "type": "stamp_tick",
+      "gain": 0.58
+    },
+    {
+      "time": 7.45,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 16.08,
+      "type": "paper_slide",
+      "gain": 0.72
+    },
+    {
+      "time": 29.6,
+      "type": "paper_slide",
+      "gain": 0.56
+    },
+    {
+      "time": 30.08,
+      "type": "highlighter_swipe",
+      "gain": 0.78
+    },
+    {
+      "time": 30.65,
+      "type": "camera_whoosh",
+      "gain": 0.64
+    },
+    {
+      "time": 32.0,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 36.15,
+      "type": "stamp_tick",
+      "gain": 0.46
+    },
+    {
+      "time": 41.5,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 48.6,
+      "type": "paper_slide",
+      "gain": 0.54
+    },
+    {
+      "time": 53.25,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 62.1,
+      "type": "stamp_tick",
+      "gain": 0.66
+    },
+    {
+      "time": 74.2,
+      "type": "paper_slide",
+      "gain": 0.74
+    },
+    {
+      "time": 74.75,
+      "type": "highlighter_swipe",
+      "gain": 0.6
+    }
+  ]
+}

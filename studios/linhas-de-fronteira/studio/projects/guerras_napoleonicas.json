@@ -1,0 +1,2311 @@
+{
+  "id": "guerras_napoleonicas",
+  "title": "Guerras Napoleônicas — Como Napoleão Redesenhou a Europa (1803–1815)",
+  "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+  "duration": 135.2,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitles": {
+    "enabled": true
+  },
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#E3DAC4",
+    "land": "#F6F1E5",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "Em 1803, a Europa mergulhou em uma sequência de conflitos que mudaria o destino do continente: as Guerras Napoleônicas. Depois da Revolução Francesa, um jovem general brilhante assumiu o poder em Paris e logo se coroou imperador: Napoleão Bonaparte. Enquanto espalhava leis modernas como o Código Civil pela Europa, Napoleão reorganizou o exército francês em corpos rápidos e independentes, a Grande Armée. Monarquias como Reino Unido, Áustria, Prússia e Rússia formaram coalizões sucessivas para tentar detê-lo. Nos mares, a Marinha britânica venceu em Trafalgar, garantindo que Londres jamais fosse invadida. Mas em terra, Napoleão parecia invencível: esmagou austríacos e russos em Austerlitz em 1805, derrotou a Prússia em Jena e colocou quase toda a Europa Central sob controle ou aliança francesa. Para sufocar a economia britânica, Napoleão decretou o Bloqueio Continental, proibindo a Europa de comerciar com o Reino Unido. Quando Portugal resistiu, tropas francesas invadiram Lisboa em 1807 — forçando a fuga da Corte Portuguesa para o Brasil — enquanto a guerrilha na Espanha abria uma ferida que drenava o exército francês. O ponto de ruptura veio em 1812, quando a Rússia rompeu o bloqueio. Napoleão marchou rumo a Moscou com mais de seiscentos mil soldados. Os russos recuaram queimando suprimentos e, quando o inverno chegou, o frio, a fome e os contra-ataques dizimaram a Grande Armée na retirada. Com o exército francês arrasado, a coalizão europeia avançou sobre a França após a Batalha de Leipzig e exilou Napoleão em 1814. Ele ainda escapou para os famosos Cem Dias, mas foi derrotado definitivamente em junho de 1815, em Waterloo, encerrando doze anos de guerra que deixaram cerca de cinco milhões de mortos. No Congresso de Viena, as potências redesenharam as fronteiras europeias para restaurar o equilíbrio de poder. Mesmo derrotado, Napoleão espalhou o nacionalismo, acelerou a independência na América Latina e marcou o nascimento da Europa moderna.",
+    "voice": "pt-BR-AntonioNeural",
+    "rate": "+0%",
+    "pitch": "-2Hz",
+    "leadIn": 0.65,
+    "autoDuration": true,
+    "segments": [
+      {
+        "id": "cap1_franca",
+        "start": 0.65,
+        "rate": "+0%",
+        "text": "Em 1803, a Europa mergulhou em uma sequência de conflitos que mudaria o destino do continente: as Guerras Napoleônicas. Depois da Revolução Francesa, um jovem general brilhante assumiu o poder em Paris e logo se coroou imperador: Napoleão Bonaparte."
+      },
+      {
+        "id": "cap2_napoleao",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Enquanto espalhava leis modernas como o Código Civil pela Europa, Napoleão reorganizou o exército francês em corpos rápidos e independentes, a Grande Armée. Monarquias como Reino Unido, Áustria, Prússia e Rússia formaram coalizões sucessivas para tentar detê-lo."
+      },
+      {
+        "id": "cap3_austerlitz",
+        "gapBefore": 0.6,
+        "rate": "+0%",
+        "text": "Nos mares, a Marinha britânica venceu em Trafalgar, garantindo que Londres jamais fosse invadida. Mas em terra, Napoleão parecia invencível: esmagou austríacos e russos em Austerlitz em 1805, derrotou a Prússia em Jena e colocou quase toda a Europa Central sob controle ou aliança francesa."
+      },
+      {
+        "id": "cap4_peninsula",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Para sufocar a economia britânica, Napoleão decretou o Bloqueio Continental, proibindo a Europa de comerciar com o Reino Unido. Quando Portugal resistiu, tropas francesas invadiram Lisboa em 1807 — forçando a fuga da Corte Portuguesa para o Brasil — enquanto a guerrilha na Espanha abria uma ferida que drenava o exército francês."
+      },
+      {
+        "id": "cap5_russia",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "O ponto de ruptura veio em 1812, quando a Rússia rompeu o bloqueio. Napoleão marchou rumo a Moscou com mais de seiscentos mil soldados. Os russos recuaram queimando suprimentos e, quando o inverno chegou, o frio, a fome e os contra-ataques dizimaram a Grande Armée na retirada."
+      },
+      {
+        "id": "cap6_queda",
+        "gapBefore": 0.55,
+        "rate": "-2%",
+        "text": "Com o exército francês arrasado, a coalizão europeia avançou sobre a França após a Batalha de Leipzig e exilou Napoleão em 1814. Ele ainda escapou para os famosos Cem Dias, mas foi derrotado definitivamente em junho de 1815, em Waterloo, encerrando doze anos de guerra que deixaram cerca de cinco milhões de mortos."
+      },
+      {
+        "id": "cap7_conclusao",
+        "gapBefore": 0.55,
+        "rate": "-2%",
+        "text": "No Congresso de Viena, as potências redesenharam as fronteiras europeias para restaurar o equilíbrio de poder. Mesmo derrotado, Napoleão espalhou o nacionalismo, acelerou a independência na América Latina e marcou o nascimento da Europa moderna."
+      }
+    ],
+    "audioFile": "assets/audio/napoleon_narration.mp3",
+    "mixAudioFile": "assets/audio/napoleon_mix.mp3",
+    "wordTimings": [
+      {
+        "word": "Em",
+        "start": 0.75,
+        "end": 1.233
+      },
+      {
+        "word": "1803",
+        "start": 1.233,
+        "end": 2.2
+      },
+      {
+        "word": "a",
+        "start": 2.45,
+        "end": 2.5
+      },
+      {
+        "word": "Europa",
+        "start": 2.513,
+        "end": 2.95
+      },
+      {
+        "word": "mergulhou",
+        "start": 2.962,
+        "end": 3.438
+      },
+      {
+        "word": "em",
+        "start": 3.45,
+        "end": 3.537
+      },
+      {
+        "word": "uma",
+        "start": 3.55,
+        "end": 3.688
+      },
+      {
+        "word": "sequência",
+        "start": 3.7,
+        "end": 4.225
+      },
+      {
+        "word": "de",
+        "start": 4.237,
+        "end": 4.325
+      },
+      {
+        "word": "conflitos",
+        "start": 4.338,
+        "end": 4.925
+      },
+      {
+        "word": "que",
+        "start": 4.937,
+        "end": 5.025
+      },
+      {
+        "word": "mudaria",
+        "start": 5.038,
+        "end": 5.475
+      },
+      {
+        "word": "o",
+        "start": 5.488,
+        "end": 5.538
+      },
+      {
+        "word": "destino",
+        "start": 5.55,
+        "end": 6.0
+      },
+      {
+        "word": "do",
+        "start": 6.012,
+        "end": 6.112
+      },
+      {
+        "word": "continente",
+        "start": 6.125,
+        "end": 6.8
+      },
+      {
+        "word": "as",
+        "start": 7.125,
+        "end": 7.287
+      },
+      {
+        "word": "Guerras",
+        "start": 7.3,
+        "end": 7.638
+      },
+      {
+        "word": "Napoleônicas",
+        "start": 7.65,
+        "end": 8.512
+      },
+      {
+        "word": "Depois",
+        "start": 9.375,
+        "end": 9.863
+      },
+      {
+        "word": "da",
+        "start": 9.875,
+        "end": 9.962
+      },
+      {
+        "word": "Revolução",
+        "start": 9.975,
+        "end": 10.5
+      },
+      {
+        "word": "Francesa",
+        "start": 10.513,
+        "end": 11.113
+      },
+      {
+        "word": "um",
+        "start": 11.462,
+        "end": 11.625
+      },
+      {
+        "word": "jovem",
+        "start": 11.638,
+        "end": 12.013
+      },
+      {
+        "word": "general",
+        "start": 12.025,
+        "end": 12.425
+      },
+      {
+        "word": "brilhante",
+        "start": 12.437,
+        "end": 12.863
+      },
+      {
+        "word": "assumiu",
+        "start": 12.875,
+        "end": 13.2
+      },
+      {
+        "word": "o",
+        "start": 13.212,
+        "end": 13.25
+      },
+      {
+        "word": "poder",
+        "start": 13.263,
+        "end": 13.538
+      },
+      {
+        "word": "em",
+        "start": 13.55,
+        "end": 13.638
+      },
+      {
+        "word": "Paris",
+        "start": 13.65,
+        "end": 13.975
+      },
+      {
+        "word": "e",
+        "start": 13.988,
+        "end": 14.113
+      },
+      {
+        "word": "logo",
+        "start": 14.125,
+        "end": 14.5
+      },
+      {
+        "word": "se",
+        "start": 14.513,
+        "end": 14.638
+      },
+      {
+        "word": "coroou",
+        "start": 14.65,
+        "end": 15.025
+      },
+      {
+        "word": "imperador",
+        "start": 15.037,
+        "end": 15.6
+      },
+      {
+        "word": "Napoleão",
+        "start": 15.825,
+        "end": 16.388
+      },
+      {
+        "word": "Bonaparte",
+        "start": 16.4,
+        "end": 17.088
+      },
+      {
+        "word": "Enquanto",
+        "start": 17.869,
+        "end": 18.344
+      },
+      {
+        "word": "espalhava",
+        "start": 18.357,
+        "end": 18.844
+      },
+      {
+        "word": "leis",
+        "start": 18.856,
+        "end": 19.081
+      },
+      {
+        "word": "modernas",
+        "start": 19.094,
+        "end": 19.631
+      },
+      {
+        "word": "como",
+        "start": 19.644,
+        "end": 19.844
+      },
+      {
+        "word": "o",
+        "start": 19.856,
+        "end": 19.894
+      },
+      {
+        "word": "Código",
+        "start": 19.907,
+        "end": 20.307
+      },
+      {
+        "word": "Civil",
+        "start": 20.319,
+        "end": 20.656
+      },
+      {
+        "word": "pela",
+        "start": 20.669,
+        "end": 20.831
+      },
+      {
+        "word": "Europa",
+        "start": 20.844,
+        "end": 21.294
+      },
+      {
+        "word": "Napoleão",
+        "start": 21.619,
+        "end": 22.144
+      },
+      {
+        "word": "reorganizou",
+        "start": 22.157,
+        "end": 22.782
+      },
+      {
+        "word": "o",
+        "start": 22.794,
+        "end": 22.882
+      },
+      {
+        "word": "exército",
+        "start": 22.894,
+        "end": 23.394
+      },
+      {
+        "word": "francês",
+        "start": 23.407,
+        "end": 23.819
+      },
+      {
+        "word": "em",
+        "start": 23.831,
+        "end": 23.982
+      },
+      {
+        "word": "corpos",
+        "start": 23.994,
+        "end": 24.394
+      },
+      {
+        "word": "rápidos",
+        "start": 24.407,
+        "end": 24.819
+      },
+      {
+        "word": "e",
+        "start": 24.831,
+        "end": 24.919
+      },
+      {
+        "word": "independentes",
+        "start": 24.931,
+        "end": 25.769
+      },
+      {
+        "word": "a",
+        "start": 26.019,
+        "end": 26.119
+      },
+      {
+        "word": "Grande",
+        "start": 26.132,
+        "end": 26.494
+      },
+      {
+        "word": "Armée",
+        "start": 26.507,
+        "end": 26.869
+      },
+      {
+        "word": "Monarquias",
+        "start": 27.732,
+        "end": 28.469
+      },
+      {
+        "word": "como",
+        "start": 28.482,
+        "end": 28.732
+      },
+      {
+        "word": "Reino",
+        "start": 28.744,
+        "end": 29.019
+      },
+      {
+        "word": "Unido",
+        "start": 29.031,
+        "end": 29.419
+      },
+      {
+        "word": "Áustria",
+        "start": 29.581,
+        "end": 30.044
+      },
+      {
+        "word": "Prússia",
+        "start": 30.294,
+        "end": 30.694
+      },
+      {
+        "word": "e",
+        "start": 30.707,
+        "end": 30.781
+      },
+      {
+        "word": "Rússia",
+        "start": 30.794,
+        "end": 31.157
+      },
+      {
+        "word": "formaram",
+        "start": 31.169,
+        "end": 31.581
+      },
+      {
+        "word": "coalizões",
+        "start": 31.594,
+        "end": 32.119
+      },
+      {
+        "word": "sucessivas",
+        "start": 32.132,
+        "end": 32.807
+      },
+      {
+        "word": "para",
+        "start": 32.819,
+        "end": 33.007
+      },
+      {
+        "word": "tentar",
+        "start": 33.019,
+        "end": 33.419
+      },
+      {
+        "word": "detê-lo",
+        "start": 33.431,
+        "end": 33.882
+      },
+      {
+        "word": "Nos",
+        "start": 34.763,
+        "end": 35.013
+      },
+      {
+        "word": "mares",
+        "start": 35.025,
+        "end": 35.488
+      },
+      {
+        "word": "a",
+        "start": 35.688,
+        "end": 35.738
+      },
+      {
+        "word": "Marinha",
+        "start": 35.75,
+        "end": 36.113
+      },
+      {
+        "word": "britânica",
+        "start": 36.125,
+        "end": 36.688
+      },
+      {
+        "word": "venceu",
+        "start": 36.701,
+        "end": 37.113
+      },
+      {
+        "word": "em",
+        "start": 37.125,
+        "end": 37.188
+      },
+      {
+        "word": "Trafalgar",
+        "start": 37.201,
+        "end": 37.775
+      },
+      {
+        "word": "garantindo",
+        "start": 38.0,
+        "end": 38.575
+      },
+      {
+        "word": "que",
+        "start": 38.588,
+        "end": 38.688
+      },
+      {
+        "word": "Londres",
+        "start": 38.7,
+        "end": 39.075
+      },
+      {
+        "word": "jamais",
+        "start": 39.088,
+        "end": 39.475
+      },
+      {
+        "word": "fosse",
+        "start": 39.488,
+        "end": 39.788
+      },
+      {
+        "word": "invadida",
+        "start": 39.801,
+        "end": 40.388
+      },
+      {
+        "word": "Mas",
+        "start": 41.251,
+        "end": 41.438
+      },
+      {
+        "word": "em",
+        "start": 41.45,
+        "end": 41.638
+      },
+      {
+        "word": "terra",
+        "start": 41.65,
+        "end": 42.013
+      },
+      {
+        "word": "Napoleão",
+        "start": 42.263,
+        "end": 42.8
+      },
+      {
+        "word": "parecia",
+        "start": 42.813,
+        "end": 43.213
+      },
+      {
+        "word": "invencível",
+        "start": 43.225,
+        "end": 43.975
+      },
+      {
+        "word": "esmagou",
+        "start": 44.288,
+        "end": 44.7
+      },
+      {
+        "word": "austríacos",
+        "start": 44.713,
+        "end": 45.338
+      },
+      {
+        "word": "e",
+        "start": 45.351,
+        "end": 45.463
+      },
+      {
+        "word": "russos",
+        "start": 45.475,
+        "end": 45.838
+      },
+      {
+        "word": "em",
+        "start": 45.851,
+        "end": 46.001
+      },
+      {
+        "word": "Austerlitz",
+        "start": 46.013,
+        "end": 46.588
+      },
+      {
+        "word": "em",
+        "start": 46.601,
+        "end": 47.084
+      },
+      {
+        "word": "1805",
+        "start": 47.084,
+        "end": 48.05
+      },
+      {
+        "word": "derrotou",
+        "start": 48.325,
+        "end": 48.838
+      },
+      {
+        "word": "a",
+        "start": 48.851,
+        "end": 48.925
+      },
+      {
+        "word": "Prússia",
+        "start": 48.938,
+        "end": 49.263
+      },
+      {
+        "word": "em",
+        "start": 49.276,
+        "end": 49.351
+      },
+      {
+        "word": "Jena",
+        "start": 49.363,
+        "end": 49.713
+      },
+      {
+        "word": "e",
+        "start": 49.725,
+        "end": 49.788
+      },
+      {
+        "word": "colocou",
+        "start": 49.8,
+        "end": 50.238
+      },
+      {
+        "word": "quase",
+        "start": 50.251,
+        "end": 50.651
+      },
+      {
+        "word": "toda",
+        "start": 50.663,
+        "end": 50.951
+      },
+      {
+        "word": "a",
+        "start": 50.963,
+        "end": 50.988
+      },
+      {
+        "word": "Europa",
+        "start": 51.0,
+        "end": 51.388
+      },
+      {
+        "word": "Central",
+        "start": 51.401,
+        "end": 51.813
+      },
+      {
+        "word": "sob",
+        "start": 51.826,
+        "end": 52.063
+      },
+      {
+        "word": "controle",
+        "start": 52.076,
+        "end": 52.563
+      },
+      {
+        "word": "ou",
+        "start": 52.576,
+        "end": 52.676
+      },
+      {
+        "word": "aliança",
+        "start": 52.688,
+        "end": 53.15
+      },
+      {
+        "word": "francesa",
+        "start": 53.163,
+        "end": 53.788
+      },
+      {
+        "word": "Para",
+        "start": 54.533,
+        "end": 54.745
+      },
+      {
+        "word": "sufocar",
+        "start": 54.758,
+        "end": 55.27
+      },
+      {
+        "word": "a",
+        "start": 55.283,
+        "end": 55.333
+      },
+      {
+        "word": "economia",
+        "start": 55.345,
+        "end": 55.796
+      },
+      {
+        "word": "britânica",
+        "start": 55.808,
+        "end": 56.358
+      },
+      {
+        "word": "Napoleão",
+        "start": 56.658,
+        "end": 57.208
+      },
+      {
+        "word": "decretou",
+        "start": 57.221,
+        "end": 57.671
+      },
+      {
+        "word": "o",
+        "start": 57.683,
+        "end": 57.708
+      },
+      {
+        "word": "Bloqueio",
+        "start": 57.721,
+        "end": 58.158
+      },
+      {
+        "word": "Continental",
+        "start": 58.17,
+        "end": 58.871
+      },
+      {
+        "word": "proibindo",
+        "start": 59.146,
+        "end": 59.633
+      },
+      {
+        "word": "a",
+        "start": 59.646,
+        "end": 59.658
+      },
+      {
+        "word": "Europa",
+        "start": 59.67,
+        "end": 60.083
+      },
+      {
+        "word": "de",
+        "start": 60.095,
+        "end": 60.17
+      },
+      {
+        "word": "comerciar",
+        "start": 60.183,
+        "end": 60.808
+      },
+      {
+        "word": "com",
+        "start": 60.821,
+        "end": 61.021
+      },
+      {
+        "word": "o",
+        "start": 61.033,
+        "end": 61.058
+      },
+      {
+        "word": "Reino",
+        "start": 61.071,
+        "end": 61.346
+      },
+      {
+        "word": "Unido",
+        "start": 61.358,
+        "end": 61.72
+      },
+      {
+        "word": "Quando",
+        "start": 62.583,
+        "end": 62.896
+      },
+      {
+        "word": "Portugal",
+        "start": 62.908,
+        "end": 63.396
+      },
+      {
+        "word": "resistiu",
+        "start": 63.408,
+        "end": 63.995
+      },
+      {
+        "word": "tropas",
+        "start": 64.133,
+        "end": 64.483
+      },
+      {
+        "word": "francesas",
+        "start": 64.495,
+        "end": 65.033
+      },
+      {
+        "word": "invadiram",
+        "start": 65.046,
+        "end": 65.546
+      },
+      {
+        "word": "Lisboa",
+        "start": 65.558,
+        "end": 66.008
+      },
+      {
+        "word": "em",
+        "start": 66.021,
+        "end": 66.492
+      },
+      {
+        "word": "1807",
+        "start": 66.492,
+        "end": 67.433
+      },
+      {
+        "word": "forçando",
+        "start": 67.771,
+        "end": 68.245
+      },
+      {
+        "word": "a",
+        "start": 68.258,
+        "end": 68.32
+      },
+      {
+        "word": "fuga",
+        "start": 68.333,
+        "end": 68.658
+      },
+      {
+        "word": "da",
+        "start": 68.671,
+        "end": 68.783
+      },
+      {
+        "word": "Corte",
+        "start": 68.796,
+        "end": 69.171
+      },
+      {
+        "word": "Portuguesa",
+        "start": 69.183,
+        "end": 69.758
+      },
+      {
+        "word": "para",
+        "start": 69.771,
+        "end": 69.921
+      },
+      {
+        "word": "o",
+        "start": 69.933,
+        "end": 69.945
+      },
+      {
+        "word": "Brasil",
+        "start": 69.958,
+        "end": 70.445
+      },
+      {
+        "word": "enquanto",
+        "start": 70.708,
+        "end": 71.121
+      },
+      {
+        "word": "a",
+        "start": 71.133,
+        "end": 71.171
+      },
+      {
+        "word": "guerrilha",
+        "start": 71.183,
+        "end": 71.558
+      },
+      {
+        "word": "na",
+        "start": 71.57,
+        "end": 71.645
+      },
+      {
+        "word": "Espanha",
+        "start": 71.658,
+        "end": 72.071
+      },
+      {
+        "word": "abria",
+        "start": 72.083,
+        "end": 72.333
+      },
+      {
+        "word": "uma",
+        "start": 72.346,
+        "end": 72.495
+      },
+      {
+        "word": "ferida",
+        "start": 72.508,
+        "end": 72.895
+      },
+      {
+        "word": "que",
+        "start": 72.908,
+        "end": 73.008
+      },
+      {
+        "word": "drenava",
+        "start": 73.02,
+        "end": 73.47
+      },
+      {
+        "word": "o",
+        "start": 73.483,
+        "end": 73.546
+      },
+      {
+        "word": "exército",
+        "start": 73.558,
+        "end": 74.058
+      },
+      {
+        "word": "francês",
+        "start": 74.07,
+        "end": 74.695
+      },
+      {
+        "word": "O",
+        "start": 75.442,
+        "end": 75.58
+      },
+      {
+        "word": "ponto",
+        "start": 75.592,
+        "end": 75.979
+      },
+      {
+        "word": "de",
+        "start": 75.992,
+        "end": 76.08
+      },
+      {
+        "word": "ruptura",
+        "start": 76.092,
+        "end": 76.58
+      },
+      {
+        "word": "veio",
+        "start": 76.592,
+        "end": 76.88
+      },
+      {
+        "word": "em",
+        "start": 76.892,
+        "end": 77.359
+      },
+      {
+        "word": "1812",
+        "start": 77.359,
+        "end": 78.292
+      },
+      {
+        "word": "quando",
+        "start": 78.567,
+        "end": 78.804
+      },
+      {
+        "word": "a",
+        "start": 78.817,
+        "end": 78.867
+      },
+      {
+        "word": "Rússia",
+        "start": 78.88,
+        "end": 79.23
+      },
+      {
+        "word": "rompeu",
+        "start": 79.242,
+        "end": 79.605
+      },
+      {
+        "word": "o",
+        "start": 79.617,
+        "end": 79.654
+      },
+      {
+        "word": "bloqueio",
+        "start": 79.667,
+        "end": 80.167
+      },
+      {
+        "word": "Napoleão",
+        "start": 81.03,
+        "end": 81.667
+      },
+      {
+        "word": "marchou",
+        "start": 81.68,
+        "end": 82.092
+      },
+      {
+        "word": "rumo",
+        "start": 82.105,
+        "end": 82.342
+      },
+      {
+        "word": "a",
+        "start": 82.355,
+        "end": 82.38
+      },
+      {
+        "word": "Moscou",
+        "start": 82.392,
+        "end": 82.817
+      },
+      {
+        "word": "com",
+        "start": 82.829,
+        "end": 83.017
+      },
+      {
+        "word": "mais",
+        "start": 83.03,
+        "end": 83.292
+      },
+      {
+        "word": "de",
+        "start": 83.305,
+        "end": 83.404
+      },
+      {
+        "word": "seiscentos",
+        "start": 83.417,
+        "end": 84.067
+      },
+      {
+        "word": "mil",
+        "start": 84.08,
+        "end": 84.28
+      },
+      {
+        "word": "soldados",
+        "start": 84.292,
+        "end": 84.992
+      },
+      {
+        "word": "Os",
+        "start": 85.854,
+        "end": 86.042
+      },
+      {
+        "word": "russos",
+        "start": 86.055,
+        "end": 86.43
+      },
+      {
+        "word": "recuaram",
+        "start": 86.442,
+        "end": 86.892
+      },
+      {
+        "word": "queimando",
+        "start": 86.904,
+        "end": 87.43
+      },
+      {
+        "word": "suprimentos",
+        "start": 87.442,
+        "end": 88.117
+      },
+      {
+        "word": "e",
+        "start": 88.129,
+        "end": 88.229
+      },
+      {
+        "word": "quando",
+        "start": 88.455,
+        "end": 88.667
+      },
+      {
+        "word": "o",
+        "start": 88.68,
+        "end": 88.692
+      },
+      {
+        "word": "inverno",
+        "start": 88.705,
+        "end": 89.142
+      },
+      {
+        "word": "chegou",
+        "start": 89.154,
+        "end": 89.58
+      },
+      {
+        "word": "o",
+        "start": 89.904,
+        "end": 89.979
+      },
+      {
+        "word": "frio",
+        "start": 89.992,
+        "end": 90.404
+      },
+      {
+        "word": "a",
+        "start": 90.667,
+        "end": 90.767
+      },
+      {
+        "word": "fome",
+        "start": 90.78,
+        "end": 91.154
+      },
+      {
+        "word": "e",
+        "start": 91.167,
+        "end": 91.192
+      },
+      {
+        "word": "os",
+        "start": 91.205,
+        "end": 91.317
+      },
+      {
+        "word": "contra-ataques",
+        "start": 91.33,
+        "end": 92.055
+      },
+      {
+        "word": "dizimaram",
+        "start": 92.067,
+        "end": 92.555
+      },
+      {
+        "word": "a",
+        "start": 92.567,
+        "end": 92.617
+      },
+      {
+        "word": "Grande",
+        "start": 92.63,
+        "end": 92.93
+      },
+      {
+        "word": "Armée",
+        "start": 92.942,
+        "end": 93.28
+      },
+      {
+        "word": "na",
+        "start": 93.292,
+        "end": 93.392
+      },
+      {
+        "word": "retirada",
+        "start": 93.404,
+        "end": 94.005
+      },
+      {
+        "word": "Com",
+        "start": 94.822,
+        "end": 94.988
+      },
+      {
+        "word": "o",
+        "start": 95.001,
+        "end": 95.064
+      },
+      {
+        "word": "exército",
+        "start": 95.077,
+        "end": 95.587
+      },
+      {
+        "word": "francês",
+        "start": 95.6,
+        "end": 95.944
+      },
+      {
+        "word": "arrasado",
+        "start": 95.957,
+        "end": 96.608
+      },
+      {
+        "word": "a",
+        "start": 96.825,
+        "end": 96.901
+      },
+      {
+        "word": "coalizão",
+        "start": 96.914,
+        "end": 97.45
+      },
+      {
+        "word": "europeia",
+        "start": 97.462,
+        "end": 97.909
+      },
+      {
+        "word": "avançou",
+        "start": 97.921,
+        "end": 98.406
+      },
+      {
+        "word": "sobre",
+        "start": 98.419,
+        "end": 98.649
+      },
+      {
+        "word": "a",
+        "start": 98.661,
+        "end": 98.712
+      },
+      {
+        "word": "França",
+        "start": 98.725,
+        "end": 99.146
+      },
+      {
+        "word": "após",
+        "start": 99.159,
+        "end": 99.376
+      },
+      {
+        "word": "a",
+        "start": 99.388,
+        "end": 99.503
+      },
+      {
+        "word": "Batalha",
+        "start": 99.516,
+        "end": 99.937
+      },
+      {
+        "word": "de",
+        "start": 99.95,
+        "end": 100.064
+      },
+      {
+        "word": "Leipzig",
+        "start": 100.077,
+        "end": 100.651
+      },
+      {
+        "word": "e",
+        "start": 100.664,
+        "end": 100.689
+      },
+      {
+        "word": "exilou",
+        "start": 100.702,
+        "end": 101.046
+      },
+      {
+        "word": "Napoleão",
+        "start": 101.059,
+        "end": 101.608
+      },
+      {
+        "word": "em",
+        "start": 101.62,
+        "end": 102.164
+      },
+      {
+        "word": "1814",
+        "start": 102.164,
+        "end": 103.253
+      },
+      {
+        "word": "Ele",
+        "start": 104.134,
+        "end": 104.3
+      },
+      {
+        "word": "ainda",
+        "start": 104.313,
+        "end": 104.53
+      },
+      {
+        "word": "escapou",
+        "start": 104.542,
+        "end": 104.976
+      },
+      {
+        "word": "para",
+        "start": 104.989,
+        "end": 105.155
+      },
+      {
+        "word": "os",
+        "start": 105.167,
+        "end": 105.218
+      },
+      {
+        "word": "famosos",
+        "start": 105.231,
+        "end": 105.792
+      },
+      {
+        "word": "Cem",
+        "start": 105.805,
+        "end": 106.009
+      },
+      {
+        "word": "Dias",
+        "start": 106.022,
+        "end": 106.494
+      },
+      {
+        "word": "mas",
+        "start": 106.762,
+        "end": 106.979
+      },
+      {
+        "word": "foi",
+        "start": 106.991,
+        "end": 107.157
+      },
+      {
+        "word": "derrotado",
+        "start": 107.17,
+        "end": 107.77
+      },
+      {
+        "word": "definitivamente",
+        "start": 107.782,
+        "end": 108.637
+      },
+      {
+        "word": "em",
+        "start": 108.65,
+        "end": 108.726
+      },
+      {
+        "word": "junho",
+        "start": 108.739,
+        "end": 109.096
+      },
+      {
+        "word": "de",
+        "start": 109.109,
+        "end": 109.224
+      },
+      {
+        "word": "1815",
+        "start": 109.236,
+        "end": 110.639
+      },
+      {
+        "word": "em",
+        "start": 110.856,
+        "end": 110.996
+      },
+      {
+        "word": "Waterloo",
+        "start": 111.009,
+        "end": 111.622
+      },
+      {
+        "word": "encerrando",
+        "start": 111.902,
+        "end": 112.476
+      },
+      {
+        "word": "doze",
+        "start": 112.489,
+        "end": 112.872
+      },
+      {
+        "word": "anos",
+        "start": 112.884,
+        "end": 113.178
+      },
+      {
+        "word": "de",
+        "start": 113.19,
+        "end": 113.305
+      },
+      {
+        "word": "guerra",
+        "start": 113.318,
+        "end": 113.65
+      },
+      {
+        "word": "que",
+        "start": 113.662,
+        "end": 113.752
+      },
+      {
+        "word": "deixaram",
+        "start": 113.764,
+        "end": 114.198
+      },
+      {
+        "word": "cerca",
+        "start": 114.211,
+        "end": 114.619
+      },
+      {
+        "word": "de",
+        "start": 114.632,
+        "end": 114.746
+      },
+      {
+        "word": "cinco",
+        "start": 114.759,
+        "end": 115.167
+      },
+      {
+        "word": "milhões",
+        "start": 115.18,
+        "end": 115.588
+      },
+      {
+        "word": "de",
+        "start": 115.601,
+        "end": 115.678
+      },
+      {
+        "word": "mortos",
+        "start": 115.69,
+        "end": 116.252
+      },
+      {
+        "word": "No",
+        "start": 117.067,
+        "end": 117.246
+      },
+      {
+        "word": "Congresso",
+        "start": 117.258,
+        "end": 117.781
+      },
+      {
+        "word": "de",
+        "start": 117.794,
+        "end": 117.883
+      },
+      {
+        "word": "Viena",
+        "start": 117.896,
+        "end": 118.33
+      },
+      {
+        "word": "as",
+        "start": 118.623,
+        "end": 118.763
+      },
+      {
+        "word": "potências",
+        "start": 118.776,
+        "end": 119.35
+      },
+      {
+        "word": "redesenharam",
+        "start": 119.363,
+        "end": 120.064
+      },
+      {
+        "word": "as",
+        "start": 120.077,
+        "end": 120.192
+      },
+      {
+        "word": "fronteiras",
+        "start": 120.205,
+        "end": 120.638
+      },
+      {
+        "word": "europeias",
+        "start": 120.651,
+        "end": 121.302
+      },
+      {
+        "word": "para",
+        "start": 121.314,
+        "end": 121.493
+      },
+      {
+        "word": "restaurar",
+        "start": 121.506,
+        "end": 122.029
+      },
+      {
+        "word": "o",
+        "start": 122.041,
+        "end": 122.105
+      },
+      {
+        "word": "equilíbrio",
+        "start": 122.118,
+        "end": 122.615
+      },
+      {
+        "word": "de",
+        "start": 122.628,
+        "end": 122.73
+      },
+      {
+        "word": "poder",
+        "start": 122.743,
+        "end": 123.138
+      },
+      {
+        "word": "Mesmo",
+        "start": 124.02,
+        "end": 124.44
+      },
+      {
+        "word": "derrotado",
+        "start": 124.453,
+        "end": 125.053
+      },
+      {
+        "word": "Napoleão",
+        "start": 125.333,
+        "end": 125.856
+      },
+      {
+        "word": "espalhou",
+        "start": 125.869,
+        "end": 126.226
+      },
+      {
+        "word": "o",
+        "start": 126.239,
+        "end": 126.277
+      },
+      {
+        "word": "nacionalismo",
+        "start": 126.29,
+        "end": 127.081
+      },
+      {
+        "word": "acelerou",
+        "start": 127.349,
+        "end": 127.757
+      },
+      {
+        "word": "a",
+        "start": 127.77,
+        "end": 127.795
+      },
+      {
+        "word": "independência",
+        "start": 127.808,
+        "end": 128.586
+      },
+      {
+        "word": "na",
+        "start": 128.599,
+        "end": 128.688
+      },
+      {
+        "word": "América",
+        "start": 128.701,
+        "end": 129.071
+      },
+      {
+        "word": "Latina",
+        "start": 129.083,
+        "end": 129.542
+      },
+      {
+        "word": "e",
+        "start": 129.555,
+        "end": 129.606
+      },
+      {
+        "word": "marcou",
+        "start": 129.619,
+        "end": 129.963
+      },
+      {
+        "word": "o",
+        "start": 129.976,
+        "end": 130.027
+      },
+      {
+        "word": "nascimento",
+        "start": 130.04,
+        "end": 130.64
+      },
+      {
+        "word": "da",
+        "start": 130.652,
+        "end": 130.729
+      },
+      {
+        "word": "Europa",
+        "start": 130.741,
+        "end": 131.111
+      },
+      {
+        "word": "moderna",
+        "start": 131.124,
+        "end": 131.685
+      }
+    ],
+    "voiceEnd": 131.846,
+    "segmentBounds": [
+      {
+        "id": "cap1_franca",
+        "start": 0.65,
+        "speechStart": 0.75,
+        "speechEnd": 17.088,
+        "end": 17.219
+      },
+      {
+        "id": "cap2_napoleao",
+        "start": 17.769,
+        "speechStart": 17.869,
+        "speechEnd": 33.882,
+        "end": 34.063
+      },
+      {
+        "id": "cap3_austerlitz",
+        "start": 34.663,
+        "speechStart": 34.763,
+        "speechEnd": 53.788,
+        "end": 53.933
+      },
+      {
+        "id": "cap4_peninsula",
+        "start": 54.433,
+        "speechStart": 54.533,
+        "speechEnd": 74.695,
+        "end": 74.842
+      },
+      {
+        "id": "cap5_russia",
+        "start": 75.342,
+        "speechStart": 75.442,
+        "speechEnd": 94.005,
+        "end": 94.171
+      },
+      {
+        "id": "cap6_queda",
+        "start": 94.721,
+        "speechStart": 94.822,
+        "speechEnd": 116.252,
+        "end": 116.416
+      },
+      {
+        "id": "cap7_conclusao",
+        "start": 116.966,
+        "speechStart": 117.067,
+        "speechEnd": 131.685,
+        "end": 131.846
+      }
+    ]
+  },
+  "assets": {
+    "portraitCutout": "assets/napoleon_cutout.png",
+    "portraitScale": 0.78,
+    "documentStamp": "PARIS · 1804",
+    "documentTitle": "CÓDIGO NAPOLEÔNICO · 1804",
+    "documentExcerpt": "“Unificou o direito civil moderno na França e reorganizou o exército na Grande Armée, transformando a arte da guerra na Europa.”",
+    "documentMeta": "ARQUIVO HISTÓRICO · PRIMEIRO IMPÉRIO FRANCÊS · SÉC. XIX"
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 17.5,
+      "atlasHeader": "ATLAS HISTÓRICO · EUROPA",
+      "regionLabel": "FRANÇA",
+      "coordinates": "48.9°N · 2.3°E · PARIS",
+      "bigYear": "1803",
+      "yearAppearAt": 1.1,
+      "caption": "1803–1815 · A ERA DAS GUERRAS NAPOLEÔNICAS",
+      "callouts": [
+        {
+          "start": 9.3,
+          "end": 17.0,
+          "style": "note",
+          "kicker": "PARIS · 1803–1804",
+          "headline": "PRIMEIRO IMPÉRIO FRANCÊS",
+          "sub": "NAPOLEÃO BONAPARTE ASSUME O PODER E DESAFIA A EUROPA",
+          "x": 540,
+          "y": 385,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "start": 17.5,
+      "end": 34.4,
+      "initialTag": "COROAÇÃO EM PARIS · 1804",
+      "initialName": "GENERAL BONAPARTE",
+      "finalName": "IMPERADOR NAPOLEÃO",
+      "transformAt": 21.5,
+      "highlightAt": 22.0,
+      "roleTag": "GRANDE ARMÉE VS COALIZÕES EUROPEIAS"
+    },
+    "act3": {
+      "start": 34.4,
+      "end": 135.2,
+      "mapHeader": "TEATRO EUROPEU · 1803–1815",
+      "mapTitle": "GUERRAS NAPOLEÔNICAS",
+      "legendAttacker": "IMPÉRIO FRANCÊS",
+      "legendTerritory": "DOMÍNIO / INVASÃO",
+      "legendRoutes": "CAMPANHAS",
+      "legendDashed": "LINHA TRACEJADA: RETIRADA DA RÚSSIA & COALIZÃO ATÉ WATERLOO",
+      "endCardAt": 116.95,
+      "holdSeconds": 2.8,
+      "finalTitle": "A Europa pós-Napoleão",
+      "finalSubtitle": "1815 · WATERLOO & CONGRESSO DE VIENA",
+      "endDocStamp": "VIENA · 1815",
+      "endDocTitle": "EQUILÍBRIO EUROPEU",
+      "endDocExcerpt": "O Congresso de Viena redesenhou a Europa e o legado napoleônico moldou o mundo moderno.",
+      "endDocMeta": "ARQUIVO HISTÓRICO · JUNHO DE 1815",
+      "yearStart": 1803,
+      "yearEnd": 1815,
+      "callouts": [
+        {
+          "start": 44.5,
+          "end": 53.5,
+          "style": "note",
+          "kicker": "1805–1806 · EUROPA CENTRAL",
+          "headline": "AUSTERLITZ E JENA",
+          "sub": "NAPOLEÃO DERROTA ÁUSTRIA, RÚSSIA E PRÚSSIA EM TERRA",
+          "x": 455,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "start": 63.0,
+          "end": 74.2,
+          "style": "note",
+          "kicker": "1807–1808 · GUERRA PENINSULAR",
+          "headline": "INVASÃO DE PORTUGAL",
+          "sub": "CORTE PORTUGUESA FOGE AO BRASIL; GUERRILHA NA ESPANHA",
+          "x": 455,
+          "y": 385,
+          "rot": 0.012
+        },
+        {
+          "start": 81.2,
+          "end": 93.6,
+          "style": "note",
+          "kicker": "1812 · CAMPANHA DA RÚSSIA",
+          "headline": "+600 MIL SOLDADOS",
+          "sub": "TERRA ARRASADA E INVERNO DIZIMAM A GRANDE ARMÉE",
+          "x": 455,
+          "y": 385,
+          "rot": -0.01
+        },
+        {
+          "start": 109.0,
+          "end": 116.3,
+          "style": "stat",
+          "kicker": "1803–1815 · QUEDA EM WATERLOO",
+          "headline": "~5 MILHÕES DE MORTOS",
+          "sub": "DOZE ANOS DE CONFLITOS EM TODO O CONTINENTE EUROPEU",
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        }
+      ]
+    }
+  },
+  "map": {
+    "dataFile": "maps_world.js",
+    "focusCountry": "France",
+    "projection": {
+      "minLon": -11,
+      "maxLon": 39,
+      "minLat": 36,
+      "maxLat": 61
+    },
+    "camera": {
+      "startLon": 2.3,
+      "startLat": 47.0,
+      "startZoom": 4.0,
+      "focusZoom": 2.15,
+      "act3StartLon": 3.5,
+      "act3StartLat": 50.5,
+      "act3StartZoom": 1.45,
+      "endLon": 11.5,
+      "endLat": 49.0,
+      "endZoom": 0.84
+    },
+    "cameraWaypoints": [
+      {
+        "t": 34.4,
+        "lon": 1.5,
+        "lat": 51.0,
+        "zoom": 1.48
+      },
+      {
+        "t": 43.0,
+        "lon": 11.5,
+        "lat": 49.2,
+        "zoom": 1.32
+      },
+      {
+        "t": 53.0,
+        "lon": 11.5,
+        "lat": 49.2,
+        "zoom": 1.28
+      },
+      {
+        "t": 57.5,
+        "lon": -3.2,
+        "lat": 41.2,
+        "zoom": 1.45
+      },
+      {
+        "t": 72.0,
+        "lon": -3.2,
+        "lat": 41.2,
+        "zoom": 1.45
+      },
+      {
+        "t": 78.5,
+        "lon": 26.5,
+        "lat": 53.5,
+        "zoom": 1.05
+      },
+      {
+        "t": 92.5,
+        "lon": 26.5,
+        "lat": 53.5,
+        "zoom": 1.05
+      },
+      {
+        "t": 98.5,
+        "lon": 10.5,
+        "lat": 50.5,
+        "zoom": 1.18
+      },
+      {
+        "t": 107.5,
+        "lon": 4.8,
+        "lat": 50.0,
+        "zoom": 1.32
+      },
+      {
+        "t": 116.95,
+        "lon": 11.5,
+        "lat": 49.0,
+        "zoom": 0.84
+      }
+    ],
+    "focusPoint": {
+      "lon": 2.35,
+      "lat": 48.85
+    },
+    "mountainBelts": [
+      {
+        "lon": 10.2,
+        "lat": 46.5,
+        "rx": 160,
+        "ry": 36,
+        "rot": -0.06,
+        "label": "ALPES"
+      },
+      {
+        "lon": 0.5,
+        "lat": 42.7,
+        "rx": 95,
+        "ry": 22,
+        "rot": 0.14,
+        "label": "PIRINEUS"
+      },
+      {
+        "lon": 23.2,
+        "lat": 47.6,
+        "rx": 130,
+        "ry": 32,
+        "rot": 0.36,
+        "label": "CÁRPATOS"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "CANAL DA MANCHA",
+        "lon": -1.5,
+        "lat": 50.0,
+        "size": 12,
+        "italic": true
+      },
+      {
+        "text": "MAR MEDITERRÂNEO",
+        "lon": 7.5,
+        "lat": 39.5,
+        "size": 14,
+        "italic": true
+      },
+      {
+        "text": "MAR BÁLTICO",
+        "lon": 19.2,
+        "lat": 56.8,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "REINO UNIDO",
+        "lon": -2.5,
+        "lat": 54.0,
+        "size": 17,
+        "italic": false
+      },
+      {
+        "text": "FRANÇA",
+        "lon": 2.2,
+        "lat": 46.8,
+        "size": 19,
+        "italic": false
+      },
+      {
+        "text": "ESPANHA",
+        "lon": -3.7,
+        "lat": 40.3,
+        "size": 17,
+        "italic": false
+      },
+      {
+        "text": "PRÚSSIA",
+        "lon": 12.2,
+        "lat": 52.5,
+        "size": 17,
+        "italic": false
+      },
+      {
+        "text": "IMPÉRIO AUSTRÍACO",
+        "lon": 16.5,
+        "lat": 47.5,
+        "size": 15,
+        "italic": false
+      },
+      {
+        "text": "IMPÉRIO RUSSO",
+        "lon": 32.5,
+        "lat": 55.2,
+        "size": 18,
+        "italic": false
+      }
+    ],
+    "homelandPolygon": [
+      [
+        -4.8,
+        48.4
+      ],
+      [
+        2.5,
+        51.0
+      ],
+      [
+        7.8,
+        49.0
+      ],
+      [
+        7.5,
+        43.8
+      ],
+      [
+        3.0,
+        42.4
+      ],
+      [
+        -1.8,
+        43.4
+      ]
+    ],
+    "territories": [
+      {
+        "id": "imperio_frances",
+        "label": "Império Francês (Núcleo)",
+        "year": "1803–04",
+        "role": "attacker",
+        "revealDir": "fade",
+        "start": 34.45,
+        "end": 35.6,
+        "countries": [
+          "France"
+        ]
+      },
+      {
+        "id": "reino_unido_coalizao",
+        "label": "Reino Unido (Bloqueio Naval / Trafalgar)",
+        "year": "1805–15",
+        "role": "allied",
+        "revealDir": "fade",
+        "start": 35.6,
+        "end": 39.2,
+        "countries": [
+          "United Kingdom"
+        ]
+      },
+      {
+        "id": "europa_central_napoleao",
+        "label": "Domínio na Europa Central (Austerlitz & Jena)",
+        "year": "1805–07",
+        "role": "attacked",
+        "revealDir": "east",
+        "start": 44.0,
+        "end": 53.5,
+        "countries": [
+          "Belgium",
+          "Netherlands",
+          "Luxembourg",
+          "Switzerland",
+          "Italy",
+          "Germany",
+          "Austria",
+          "Czechia",
+          "Poland"
+        ]
+      },
+      {
+        "id": "peninsula_iberica",
+        "label": "Guerra Peninsular (Portugal & Espanha)",
+        "year": "1807–08",
+        "role": "attacked",
+        "revealDir": "west",
+        "start": 63.0,
+        "end": 72.5,
+        "countries": [
+          "Spain",
+          "Portugal"
+        ]
+      },
+      {
+        "id": "campanha_russia",
+        "label": "Invasão da Rússia (Grande Armée)",
+        "year": "1812",
+        "role": "attacked",
+        "revealDir": "east",
+        "start": 81.0,
+        "end": 88.0,
+        "countries": [
+          "Lithuania",
+          "Belarus",
+          "Russia"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "marcha_austerlitz_jena",
+        "label": "Marcha para Austerlitz, Jena & Varsóvia (1805–07)",
+        "style": "solid",
+        "start": 43.8,
+        "end": 52.8,
+        "points": [
+          [
+            2.35,
+            48.85
+          ],
+          [
+            8.5,
+            48.8
+          ],
+          [
+            16.8,
+            49.15
+          ],
+          [
+            13.4,
+            52.5
+          ],
+          [
+            21.0,
+            52.2
+          ]
+        ]
+      },
+      {
+        "id": "invasao_iberica",
+        "label": "Invasão de Portugal & Espanha (1807–08)",
+        "style": "solid",
+        "start": 62.8,
+        "end": 71.5,
+        "points": [
+          [
+            2.35,
+            48.85
+          ],
+          [
+            -1.5,
+            43.4
+          ],
+          [
+            -3.7,
+            40.4
+          ],
+          [
+            -9.1,
+            38.7
+          ]
+        ]
+      },
+      {
+        "id": "marcha_moscou",
+        "label": "Marcha da Grande Armée até Moscou (1812)",
+        "style": "solid",
+        "start": 80.8,
+        "end": 87.2,
+        "points": [
+          [
+            21.0,
+            52.2
+          ],
+          [
+            25.3,
+            54.7
+          ],
+          [
+            32.0,
+            54.8
+          ],
+          [
+            37.6,
+            55.75
+          ]
+        ]
+      },
+      {
+        "id": "retirada_coalizao_leipzig",
+        "label": "Retirada da Rússia & Avanço da Coalizão (1812–14)",
+        "style": "dashed",
+        "start": 88.8,
+        "end": 101.8,
+        "points": [
+          [
+            37.6,
+            55.75
+          ],
+          [
+            27.5,
+            53.9
+          ],
+          [
+            12.4,
+            51.3
+          ],
+          [
+            2.35,
+            48.85
+          ]
+        ]
+      },
+      {
+        "id": "waterloo_1815",
+        "label": "Coalizão Britânica & Prussiana em Waterloo (1815)",
+        "style": "dashed",
+        "start": 107.0,
+        "end": 112.5,
+        "points": [
+          [
+            -0.12,
+            51.5
+          ],
+          [
+            4.4,
+            50.68
+          ],
+          [
+            2.35,
+            48.85
+          ]
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "PARIS",
+        "lon": 2.35,
+        "lat": 48.85,
+        "appearAt": 2.0,
+        "major": true
+      },
+      {
+        "name": "AUSTERLITZ",
+        "lon": 16.87,
+        "lat": 49.15,
+        "appearAt": 45.8,
+        "major": true
+      },
+      {
+        "name": "LISBOA",
+        "lon": -9.14,
+        "lat": 38.72,
+        "appearAt": 65.2,
+        "major": true
+      },
+      {
+        "name": "MOSCOU",
+        "lon": 37.62,
+        "lat": 55.75,
+        "appearAt": 82.0,
+        "major": true
+      },
+      {
+        "name": "WATERLOO",
+        "lon": 4.4,
+        "lat": 50.68,
+        "appearAt": 110.5,
+        "major": true
+      }
+    ]
+  },
+  "sfxCues": [
+    {
+      "time": 0.55,
+      "type": "paper_slide",
+      "gain": 0.45
+    },
+    {
+      "time": 1.25,
+      "type": "stamp_tick",
+      "gain": 0.52
+    },
+    {
+      "time": 9.4,
+      "type": "pen_scratch",
+      "gain": 0.46
+    },
+    {
+      "time": 17.5,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 22.0,
+      "type": "highlighter_swipe",
+      "gain": 0.62
+    },
+    {
+      "time": 34.4,
+      "type": "camera_whoosh",
+      "gain": 0.52
+    },
+    {
+      "time": 37.2,
+      "type": "stamp_tick",
+      "gain": 0.44
+    },
+    {
+      "time": 44.2,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 46.1,
+      "type": "stamp_tick",
+      "gain": 0.48
+    },
+    {
+      "time": 55.6,
+      "type": "camera_whoosh",
+      "gain": 0.44
+    },
+    {
+      "time": 63.1,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 68.8,
+      "type": "highlighter_swipe",
+      "gain": 0.46
+    },
+    {
+      "time": 75.6,
+      "type": "camera_whoosh",
+      "gain": 0.46
+    },
+    {
+      "time": 81.2,
+      "type": "pen_scratch",
+      "gain": 0.5
+    },
+    {
+      "time": 89.0,
+      "type": "stamp_tick",
+      "gain": 0.48
+    },
+    {
+      "time": 99.6,
+      "type": "pen_scratch",
+      "gain": 0.46
+    },
+    {
+      "time": 110.2,
+      "type": "stamp_tick",
+      "gain": 0.58
+    },
+    {
+      "time": 116.95,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 117.45,
+      "type": "highlighter_swipe",
+      "gain": 0.48
+    }
+  ]
+}

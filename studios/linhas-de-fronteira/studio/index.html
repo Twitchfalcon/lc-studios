@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#1a1815" />
+  <title>Linhas de Fronteira — Editor de Vídeos Editorial</title>
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&family=Oswald:wght@600;700&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="studio.css" />
+</head>
+<body>
+  <div class="studio-shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-badge">VOX WAR STUDIO</span>
+        <span id="projectTitleHeader">Gêngis Khan — O Início de um Império</span>
+      </div>
+      <div class="topbar-actions">
+        <button class="btn" id="btnReset">Restaurar Padrão</button>
+        <button class="btn btn-accent" id="btnExportJson">Exportar Projeto (.json)</button>
+      </div>
+    </header>
+
+    <aside class="sidebar">
+      <div class="section-card">
+        <h3>Ato 1 · Mapa & Marco (0–4s)</h3>
+        <div class="field">
+          <label>Região Destacada</label>
+          <input type="text" id="edRegion" />
+        </div>
+        <div class="row-2">
+          <div class="field">
+            <label>Ano Monumental</label>
+            <input type="text" id="edBigYear" />
+          </div>
+          <div class="field">
+            <label>Coordenadas</label>
+            <input type="text" id="edCoords" />
+          </div>
+        </div>
+        <div class="field">
+          <label>Legenda Cartográfica</label>
+          <input type="text" id="edAct1Caption" />
+        </div>
+      </div>
+
+      <div class="section-card">
+        <h3>Ato 2 · Retrato & Tipografia (4–9s)</h3>
+        <div class="row-2">
+          <div class="field">
+            <label>Nome Inicial</label>
+            <input type="text" id="edInitName" />
+          </div>
+          <div class="field">
+            <label>Nome Final</label>
+            <input type="text" id="edFinalName" />
+          </div>
+        </div>
+        <div class="field">
+          <label>Etiqueta Editorial</label>
+          <input type="text" id="edRoleTag" />
+        </div>
+        <div class="field">
+          <label>Documento Histórico (Título)</label>
+          <input type="text" id="edDocTitle" />
+        </div>
+      </div>
+
+      <div class="section-card">
+        <h3>Ato 3 · Expansão & Final (9–15s)</h3>
+        <div class="field">
+          <label>Título Final</label>
+          <input type="text" id="edFinalTitle" />
+        </div>
+        <div class="field">
+          <label>Subtítulo Final</label>
+          <input type="text" id="edFinalSubtitle" />
+        </div>
+        <div class="field">
+          <label><input type="checkbox" id="edSubtitles" /> Exibir Legendas Sincronizadas</label>
+        </div>
+        <div class="field">
+          <label>Narração (referência do roteiro)</label>
+          <textarea id="edNarration" readonly></textarea>
+        </div>
+      </div>
+
+      <div class="section-card">
+        <h3>Exportar MP4 1080×1920</h3>
+        <div class="hint">
+          Edite textos acima em tempo real, salve o <strong>.json</strong> em <code>studio/projects/</code> e execute <code>render.bat</code> na pasta do projeto para re-renderizar o MP4 final em 1080×1920 @ 30fps com áudio e SFX.
+        </div>
+      </div>
+    </aside>
+
+    <main class="stage-wrap">
+      <canvas id="stageCanvas" width="1080" height="1920"></canvas>
+    </main>
+
+    <footer class="transport">
+      <button class="btn btn-accent" id="btnPlay">▶ Play</button>
+      <button class="btn" id="btnRestart">⏮ 0.0s</button>
+      <div class="timecode" id="timecodeDisplay">00.00s / 15.00s</div>
+      <div class="scrubber-wrap">
+        <input type="range" id="timelineRange" min="0" max="15" step="0.01" value="0" />
+        <div class="act-markers">
+          <span>0.0s · Mapa &amp; 1206</span>
+          <span>4.0s · Retrato &amp; Nome</span>
+          <span>9.0s · Expansão</span>
+          <span>13.0s · Hold 2s</span>
+          <span>15.0s</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <audio id="mixAudio" preload="auto"></audio>
+
+  <script src="engine.js"></script>
+</body>
+</html>

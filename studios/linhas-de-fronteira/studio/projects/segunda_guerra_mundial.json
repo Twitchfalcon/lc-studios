@@ -1,0 +1,1890 @@
+{
+  "id": "segunda_guerra_mundial",
+  "title": "Segunda Guerra Mundial — O Conflito que Moldou o Mundo Atual",
+  "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+  "duration": 92.51,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitles": {
+    "enabled": true
+  },
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#E3DAC4",
+    "land": "#F6F1E5",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "Em primeiro de setembro de 1939, tanques e aviões alemães invadiram a Polônia, iniciando a Segunda Guerra Mundial. Dois dias depois, Reino Unido e França declararam guerra à Alemanha. Em poucos meses, o que parecia uma invasão europeia escalou para um conflito global entre as Potências do Eixo — Alemanha, Itália e Japão — contra os Aliados. Em 1940, a guerra-relâmpago alemã derrubou Dinamarca, Noruega, Holanda, Bélgica e França em semanas, deixando o Reino Unido resistindo sozinho nos céus de Londres. Em 1941, a Alemanha rompeu o pacto com a União Soviética e invadiu o leste europeu na Operação Barbarossa, enquanto o ataque japonês a Pearl Harbor puxou os Estados Unidos para a guerra. A virada começou em 1943 com a derrota alemã em Stalingrado e se consolidou em junho de 1944, quando os Aliados desembarcaram na Normandia no Dia D, cercando Berlim por dois lados. Foi o conflito mais destrutivo da humanidade, deixando cerca de setenta milhões de mortos e expondo ao mundo o horror do Holocausto. Em maio de 1945 a Alemanha se rendeu, e em agosto, após as bombas atômicas em Hiroshima e Nagasaki, o Japão capitulou. Assim terminou a Segunda Guerra Mundial — encerrando a era dos impérios europeus, fundando a ONU e inaugurando a Guerra Fria que moldou o mundo em que vivemos hoje.",
+    "voice": "pt-BR-AntonioNeural",
+    "rate": "+0%",
+    "pitch": "-2Hz",
+    "leadIn": 0.65,
+    "autoDuration": true,
+    "segments": [
+      {
+        "id": "cap1_polonia",
+        "start": 0.65,
+        "rate": "+0%",
+        "text": "Em primeiro de setembro de 1939, tanques e aviões alemães invadiram a Polônia, iniciando a Segunda Guerra Mundial. Dois dias depois, Reino Unido e França declararam guerra à Alemanha."
+      },
+      {
+        "id": "cap2_global",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Em poucos meses, o que parecia uma invasão europeia escalou para um conflito global entre as Potências do Eixo — Alemanha, Itália e Japão — contra os Aliados."
+      },
+      {
+        "id": "cap3_blitzkrieg",
+        "gapBefore": 0.6,
+        "rate": "+0%",
+        "text": "Em 1940, a guerra-relâmpago alemã derrubou Dinamarca, Noruega, Holanda, Bélgica e França em semanas, deixando o Reino Unido resistindo sozinho nos céus de Londres."
+      },
+      {
+        "id": "cap4_barbarossa",
+        "gapBefore": 0.45,
+        "rate": "+0%",
+        "text": "Em 1941, a Alemanha rompeu o pacto com a União Soviética e invadiu o leste europeu na Operação Barbarossa, enquanto o ataque japonês a Pearl Harbor puxou os Estados Unidos para a guerra."
+      },
+      {
+        "id": "cap5_virada",
+        "gapBefore": 0.48,
+        "rate": "+0%",
+        "text": "A virada começou em 1943 com a derrota alemã em Stalingrado e se consolidou em junho de 1944, quando os Aliados desembarcaram na Normandia no Dia D, cercando Berlim por dois lados."
+      },
+      {
+        "id": "cap6_impacto",
+        "gapBefore": 0.5,
+        "rate": "-2%",
+        "text": "Foi o conflito mais destrutivo da humanidade, deixando cerca de setenta milhões de mortos e expondo ao mundo o horror do Holocausto."
+      },
+      {
+        "id": "cap7_conclusao",
+        "gapBefore": 0.55,
+        "rate": "-2%",
+        "text": "Em maio de 1945 a Alemanha se rendeu, e em agosto, após as bombas atômicas em Hiroshima e Nagasaki, o Japão capitulou. Assim terminou a Segunda Guerra Mundial — encerrando a era dos impérios europeus, fundando a ONU e inaugurando a Guerra Fria que moldou o mundo em que vivemos hoje."
+      }
+    ],
+    "audioFile": "assets/audio/ww2_narration.mp3",
+    "mixAudioFile": "assets/audio/ww2_mix.mp3",
+    "wordTimings": [
+      {
+        "word": "Em",
+        "start": 0.75,
+        "end": 0.913
+      },
+      {
+        "word": "primeiro",
+        "start": 0.925,
+        "end": 1.287
+      },
+      {
+        "word": "de",
+        "start": 1.3,
+        "end": 1.363
+      },
+      {
+        "word": "setembro",
+        "start": 1.375,
+        "end": 1.875
+      },
+      {
+        "word": "de",
+        "start": 1.888,
+        "end": 2.0
+      },
+      {
+        "word": "1939",
+        "start": 2.013,
+        "end": 3.475
+      },
+      {
+        "word": "tanques",
+        "start": 3.712,
+        "end": 4.05
+      },
+      {
+        "word": "e",
+        "start": 4.063,
+        "end": 4.188
+      },
+      {
+        "word": "aviões",
+        "start": 4.2,
+        "end": 4.55
+      },
+      {
+        "word": "alemães",
+        "start": 4.563,
+        "end": 5.038
+      },
+      {
+        "word": "invadiram",
+        "start": 5.05,
+        "end": 5.638
+      },
+      {
+        "word": "a",
+        "start": 5.65,
+        "end": 5.7
+      },
+      {
+        "word": "Polônia",
+        "start": 5.712,
+        "end": 6.187
+      },
+      {
+        "word": "iniciando",
+        "start": 6.488,
+        "end": 7.075
+      },
+      {
+        "word": "a",
+        "start": 7.088,
+        "end": 7.137
+      },
+      {
+        "word": "Segunda",
+        "start": 7.15,
+        "end": 7.637
+      },
+      {
+        "word": "Guerra",
+        "start": 7.65,
+        "end": 7.937
+      },
+      {
+        "word": "Mundial",
+        "start": 7.95,
+        "end": 8.525
+      },
+      {
+        "word": "Dois",
+        "start": 9.388,
+        "end": 9.725
+      },
+      {
+        "word": "dias",
+        "start": 9.738,
+        "end": 9.988
+      },
+      {
+        "word": "depois",
+        "start": 10.0,
+        "end": 10.562
+      },
+      {
+        "word": "Reino",
+        "start": 10.838,
+        "end": 11.125
+      },
+      {
+        "word": "Unido",
+        "start": 11.138,
+        "end": 11.488
+      },
+      {
+        "word": "e",
+        "start": 11.5,
+        "end": 11.55
+      },
+      {
+        "word": "França",
+        "start": 11.562,
+        "end": 11.988
+      },
+      {
+        "word": "declararam",
+        "start": 12.0,
+        "end": 12.575
+      },
+      {
+        "word": "guerra",
+        "start": 12.588,
+        "end": 12.912
+      },
+      {
+        "word": "à",
+        "start": 12.925,
+        "end": 12.962
+      },
+      {
+        "word": "Alemanha",
+        "start": 12.975,
+        "end": 13.537
+      },
+      {
+        "word": "Em",
+        "start": 14.333,
+        "end": 14.52
+      },
+      {
+        "word": "poucos",
+        "start": 14.533,
+        "end": 14.983
+      },
+      {
+        "word": "meses",
+        "start": 14.995,
+        "end": 15.458
+      },
+      {
+        "word": "o",
+        "start": 15.783,
+        "end": 15.846
+      },
+      {
+        "word": "que",
+        "start": 15.858,
+        "end": 15.983
+      },
+      {
+        "word": "parecia",
+        "start": 15.995,
+        "end": 16.47
+      },
+      {
+        "word": "uma",
+        "start": 16.483,
+        "end": 16.583
+      },
+      {
+        "word": "invasão",
+        "start": 16.595,
+        "end": 17.058
+      },
+      {
+        "word": "europeia",
+        "start": 17.07,
+        "end": 17.483
+      },
+      {
+        "word": "escalou",
+        "start": 17.496,
+        "end": 17.908
+      },
+      {
+        "word": "para",
+        "start": 17.921,
+        "end": 18.083
+      },
+      {
+        "word": "um",
+        "start": 18.095,
+        "end": 18.145
+      },
+      {
+        "word": "conflito",
+        "start": 18.158,
+        "end": 18.645
+      },
+      {
+        "word": "global",
+        "start": 18.658,
+        "end": 19.133
+      },
+      {
+        "word": "entre",
+        "start": 19.145,
+        "end": 19.32
+      },
+      {
+        "word": "as",
+        "start": 19.333,
+        "end": 19.433
+      },
+      {
+        "word": "Potências",
+        "start": 19.446,
+        "end": 19.983
+      },
+      {
+        "word": "do",
+        "start": 19.996,
+        "end": 20.133
+      },
+      {
+        "word": "Eixo",
+        "start": 20.145,
+        "end": 20.508
+      },
+      {
+        "word": "Alemanha",
+        "start": 20.72,
+        "end": 21.283
+      },
+      {
+        "word": "Itália",
+        "start": 21.52,
+        "end": 22.008
+      },
+      {
+        "word": "e",
+        "start": 22.02,
+        "end": 22.058
+      },
+      {
+        "word": "Japão",
+        "start": 22.071,
+        "end": 22.596
+      },
+      {
+        "word": "contra",
+        "start": 22.833,
+        "end": 23.158
+      },
+      {
+        "word": "os",
+        "start": 23.171,
+        "end": 23.196
+      },
+      {
+        "word": "Aliados",
+        "start": 23.208,
+        "end": 23.908
+      },
+      {
+        "word": "Em",
+        "start": 24.768,
+        "end": 25.264
+      },
+      {
+        "word": "1940",
+        "start": 25.264,
+        "end": 26.256
+      },
+      {
+        "word": "a",
+        "start": 26.505,
+        "end": 26.593
+      },
+      {
+        "word": "guerra-relâmpago",
+        "start": 26.606,
+        "end": 27.431
+      },
+      {
+        "word": "alemã",
+        "start": 27.443,
+        "end": 27.78
+      },
+      {
+        "word": "derrubou",
+        "start": 27.793,
+        "end": 28.243
+      },
+      {
+        "word": "Dinamarca",
+        "start": 28.255,
+        "end": 28.868
+      },
+      {
+        "word": "Noruega",
+        "start": 29.106,
+        "end": 29.718
+      },
+      {
+        "word": "Holanda",
+        "start": 29.993,
+        "end": 30.443
+      },
+      {
+        "word": "Bélgica",
+        "start": 30.768,
+        "end": 31.255
+      },
+      {
+        "word": "e",
+        "start": 31.268,
+        "end": 31.305
+      },
+      {
+        "word": "França",
+        "start": 31.318,
+        "end": 31.718
+      },
+      {
+        "word": "em",
+        "start": 31.73,
+        "end": 31.793
+      },
+      {
+        "word": "semanas",
+        "start": 31.806,
+        "end": 32.381
+      },
+      {
+        "word": "deixando",
+        "start": 32.631,
+        "end": 33.068
+      },
+      {
+        "word": "o",
+        "start": 33.08,
+        "end": 33.106
+      },
+      {
+        "word": "Reino",
+        "start": 33.118,
+        "end": 33.368
+      },
+      {
+        "word": "Unido",
+        "start": 33.381,
+        "end": 33.668
+      },
+      {
+        "word": "resistindo",
+        "start": 33.68,
+        "end": 34.218
+      },
+      {
+        "word": "sozinho",
+        "start": 34.23,
+        "end": 34.756
+      },
+      {
+        "word": "nos",
+        "start": 34.768,
+        "end": 34.93
+      },
+      {
+        "word": "céus",
+        "start": 34.943,
+        "end": 35.181
+      },
+      {
+        "word": "de",
+        "start": 35.193,
+        "end": 35.256
+      },
+      {
+        "word": "Londres",
+        "start": 35.268,
+        "end": 35.805
+      },
+      {
+        "word": "Em",
+        "start": 36.497,
+        "end": 37.014
+      },
+      {
+        "word": "1941",
+        "start": 37.014,
+        "end": 38.047
+      },
+      {
+        "word": "a",
+        "start": 38.359,
+        "end": 38.397
+      },
+      {
+        "word": "Alemanha",
+        "start": 38.41,
+        "end": 38.86
+      },
+      {
+        "word": "rompeu",
+        "start": 38.872,
+        "end": 39.222
+      },
+      {
+        "word": "o",
+        "start": 39.234,
+        "end": 39.284
+      },
+      {
+        "word": "pacto",
+        "start": 39.297,
+        "end": 39.685
+      },
+      {
+        "word": "com",
+        "start": 39.697,
+        "end": 39.809
+      },
+      {
+        "word": "a",
+        "start": 39.822,
+        "end": 39.859
+      },
+      {
+        "word": "União",
+        "start": 39.872,
+        "end": 40.209
+      },
+      {
+        "word": "Soviética",
+        "start": 40.222,
+        "end": 40.897
+      },
+      {
+        "word": "e",
+        "start": 40.91,
+        "end": 40.935
+      },
+      {
+        "word": "invadiu",
+        "start": 40.947,
+        "end": 41.447
+      },
+      {
+        "word": "o",
+        "start": 41.459,
+        "end": 41.485
+      },
+      {
+        "word": "leste",
+        "start": 41.497,
+        "end": 41.797
+      },
+      {
+        "word": "europeu",
+        "start": 41.809,
+        "end": 42.197
+      },
+      {
+        "word": "na",
+        "start": 42.209,
+        "end": 42.309
+      },
+      {
+        "word": "Operação",
+        "start": 42.322,
+        "end": 42.809
+      },
+      {
+        "word": "Barbarossa",
+        "start": 42.822,
+        "end": 43.509
+      },
+      {
+        "word": "enquanto",
+        "start": 43.785,
+        "end": 44.172
+      },
+      {
+        "word": "o",
+        "start": 44.184,
+        "end": 44.222
+      },
+      {
+        "word": "ataque",
+        "start": 44.235,
+        "end": 44.61
+      },
+      {
+        "word": "japonês",
+        "start": 44.622,
+        "end": 45.097
+      },
+      {
+        "word": "a",
+        "start": 45.11,
+        "end": 45.235
+      },
+      {
+        "word": "Pearl",
+        "start": 45.247,
+        "end": 45.459
+      },
+      {
+        "word": "Harbor",
+        "start": 45.472,
+        "end": 45.847
+      },
+      {
+        "word": "puxou",
+        "start": 45.86,
+        "end": 46.235
+      },
+      {
+        "word": "os",
+        "start": 46.247,
+        "end": 46.297
+      },
+      {
+        "word": "Estados",
+        "start": 46.309,
+        "end": 46.772
+      },
+      {
+        "word": "Unidos",
+        "start": 46.784,
+        "end": 47.247
+      },
+      {
+        "word": "para",
+        "start": 47.26,
+        "end": 47.41
+      },
+      {
+        "word": "a",
+        "start": 47.422,
+        "end": 47.447
+      },
+      {
+        "word": "guerra",
+        "start": 47.459,
+        "end": 47.86
+      },
+      {
+        "word": "A",
+        "start": 48.598,
+        "end": 48.711
+      },
+      {
+        "word": "virada",
+        "start": 48.723,
+        "end": 49.111
+      },
+      {
+        "word": "começou",
+        "start": 49.123,
+        "end": 49.585
+      },
+      {
+        "word": "em",
+        "start": 49.598,
+        "end": 50.123
+      },
+      {
+        "word": "1943",
+        "start": 50.123,
+        "end": 51.173
+      },
+      {
+        "word": "com",
+        "start": 51.186,
+        "end": 51.31
+      },
+      {
+        "word": "a",
+        "start": 51.323,
+        "end": 51.361
+      },
+      {
+        "word": "derrota",
+        "start": 51.373,
+        "end": 51.773
+      },
+      {
+        "word": "alemã",
+        "start": 51.786,
+        "end": 52.148
+      },
+      {
+        "word": "em",
+        "start": 52.161,
+        "end": 52.248
+      },
+      {
+        "word": "Stalingrado",
+        "start": 52.261,
+        "end": 52.923
+      },
+      {
+        "word": "e",
+        "start": 52.936,
+        "end": 52.973
+      },
+      {
+        "word": "se",
+        "start": 52.985,
+        "end": 53.098
+      },
+      {
+        "word": "consolidou",
+        "start": 53.11,
+        "end": 53.686
+      },
+      {
+        "word": "em",
+        "start": 53.698,
+        "end": 53.798
+      },
+      {
+        "word": "junho",
+        "start": 53.81,
+        "end": 54.173
+      },
+      {
+        "word": "de",
+        "start": 54.186,
+        "end": 54.298
+      },
+      {
+        "word": "1944",
+        "start": 54.31,
+        "end": 55.973
+      },
+      {
+        "word": "quando",
+        "start": 56.298,
+        "end": 56.51
+      },
+      {
+        "word": "os",
+        "start": 56.523,
+        "end": 56.548
+      },
+      {
+        "word": "Aliados",
+        "start": 56.56,
+        "end": 57.148
+      },
+      {
+        "word": "desembarcaram",
+        "start": 57.16,
+        "end": 57.848
+      },
+      {
+        "word": "na",
+        "start": 57.861,
+        "end": 57.936
+      },
+      {
+        "word": "Normandia",
+        "start": 57.948,
+        "end": 58.523
+      },
+      {
+        "word": "no",
+        "start": 58.535,
+        "end": 58.648
+      },
+      {
+        "word": "Dia",
+        "start": 58.66,
+        "end": 58.898
+      },
+      {
+        "word": "D",
+        "start": 58.91,
+        "end": 59.123
+      },
+      {
+        "word": "cercando",
+        "start": 59.461,
+        "end": 59.948
+      },
+      {
+        "word": "Berlim",
+        "start": 59.961,
+        "end": 60.31
+      },
+      {
+        "word": "por",
+        "start": 60.323,
+        "end": 60.51
+      },
+      {
+        "word": "dois",
+        "start": 60.523,
+        "end": 60.798
+      },
+      {
+        "word": "lados",
+        "start": 60.81,
+        "end": 61.336
+      },
+      {
+        "word": "Foi",
+        "start": 62.09,
+        "end": 62.332
+      },
+      {
+        "word": "o",
+        "start": 62.345,
+        "end": 62.409
+      },
+      {
+        "word": "conflito",
+        "start": 62.422,
+        "end": 62.957
+      },
+      {
+        "word": "mais",
+        "start": 62.97,
+        "end": 63.2
+      },
+      {
+        "word": "destrutivo",
+        "start": 63.212,
+        "end": 63.85
+      },
+      {
+        "word": "da",
+        "start": 63.863,
+        "end": 63.991
+      },
+      {
+        "word": "humanidade",
+        "start": 64.003,
+        "end": 64.641
+      },
+      {
+        "word": "deixando",
+        "start": 64.922,
+        "end": 65.432
+      },
+      {
+        "word": "cerca",
+        "start": 65.445,
+        "end": 65.853
+      },
+      {
+        "word": "de",
+        "start": 65.866,
+        "end": 65.968
+      },
+      {
+        "word": "setenta",
+        "start": 65.98,
+        "end": 66.491
+      },
+      {
+        "word": "milhões",
+        "start": 66.503,
+        "end": 66.86
+      },
+      {
+        "word": "de",
+        "start": 66.873,
+        "end": 66.95
+      },
+      {
+        "word": "mortos",
+        "start": 66.962,
+        "end": 67.371
+      },
+      {
+        "word": "e",
+        "start": 67.383,
+        "end": 67.473
+      },
+      {
+        "word": "expondo",
+        "start": 67.485,
+        "end": 67.855
+      },
+      {
+        "word": "ao",
+        "start": 67.868,
+        "end": 67.957
+      },
+      {
+        "word": "mundo",
+        "start": 67.97,
+        "end": 68.289
+      },
+      {
+        "word": "o",
+        "start": 68.302,
+        "end": 68.327
+      },
+      {
+        "word": "horror",
+        "start": 68.34,
+        "end": 68.735
+      },
+      {
+        "word": "do",
+        "start": 68.748,
+        "end": 68.85
+      },
+      {
+        "word": "Holocausto",
+        "start": 68.863,
+        "end": 69.526
+      },
+      {
+        "word": "Em",
+        "start": 70.349,
+        "end": 70.54
+      },
+      {
+        "word": "maio",
+        "start": 70.553,
+        "end": 70.834
+      },
+      {
+        "word": "de",
+        "start": 70.846,
+        "end": 70.948
+      },
+      {
+        "word": "1945",
+        "start": 70.961,
+        "end": 71.973
+      },
+      {
+        "word": "a",
+        "start": 71.973,
+        "end": 72.479
+      },
+      {
+        "word": "Alemanha",
+        "start": 72.492,
+        "end": 72.989
+      },
+      {
+        "word": "se",
+        "start": 73.002,
+        "end": 73.142
+      },
+      {
+        "word": "rendeu",
+        "start": 73.155,
+        "end": 73.64
+      },
+      {
+        "word": "e",
+        "start": 73.895,
+        "end": 73.959
+      },
+      {
+        "word": "em",
+        "start": 73.971,
+        "end": 74.099
+      },
+      {
+        "word": "agosto",
+        "start": 74.112,
+        "end": 74.673
+      },
+      {
+        "word": "após",
+        "start": 74.89,
+        "end": 75.183
+      },
+      {
+        "word": "as",
+        "start": 75.196,
+        "end": 75.4
+      },
+      {
+        "word": "bombas",
+        "start": 75.413,
+        "end": 75.744
+      },
+      {
+        "word": "atômicas",
+        "start": 75.757,
+        "end": 76.344
+      },
+      {
+        "word": "em",
+        "start": 76.357,
+        "end": 76.535
+      },
+      {
+        "word": "Hiroshima",
+        "start": 76.548,
+        "end": 76.994
+      },
+      {
+        "word": "e",
+        "start": 77.007,
+        "end": 77.033
+      },
+      {
+        "word": "Nagasaki",
+        "start": 77.045,
+        "end": 77.67
+      },
+      {
+        "word": "o",
+        "start": 77.989,
+        "end": 78.04
+      },
+      {
+        "word": "Japão",
+        "start": 78.053,
+        "end": 78.474
+      },
+      {
+        "word": "capitulou",
+        "start": 78.487,
+        "end": 79.112
+      },
+      {
+        "word": "Assim",
+        "start": 79.993,
+        "end": 80.452
+      },
+      {
+        "word": "terminou",
+        "start": 80.465,
+        "end": 80.886
+      },
+      {
+        "word": "a",
+        "start": 80.898,
+        "end": 80.949
+      },
+      {
+        "word": "Segunda",
+        "start": 80.962,
+        "end": 81.421
+      },
+      {
+        "word": "Guerra",
+        "start": 81.434,
+        "end": 81.702
+      },
+      {
+        "word": "Mundial",
+        "start": 81.715,
+        "end": 82.238
+      },
+      {
+        "word": "encerrando",
+        "start": 82.467,
+        "end": 83.067
+      },
+      {
+        "word": "a",
+        "start": 83.08,
+        "end": 83.131
+      },
+      {
+        "word": "era",
+        "start": 83.143,
+        "end": 83.335
+      },
+      {
+        "word": "dos",
+        "start": 83.348,
+        "end": 83.437
+      },
+      {
+        "word": "impérios",
+        "start": 83.45,
+        "end": 83.883
+      },
+      {
+        "word": "europeus",
+        "start": 83.896,
+        "end": 84.559
+      },
+      {
+        "word": "fundando",
+        "start": 84.827,
+        "end": 85.376
+      },
+      {
+        "word": "a",
+        "start": 85.388,
+        "end": 85.452
+      },
+      {
+        "word": "ONU",
+        "start": 85.465,
+        "end": 85.796
+      },
+      {
+        "word": "e",
+        "start": 85.809,
+        "end": 85.835
+      },
+      {
+        "word": "inaugurando",
+        "start": 85.848,
+        "end": 86.383
+      },
+      {
+        "word": "a",
+        "start": 86.396,
+        "end": 86.46
+      },
+      {
+        "word": "Guerra",
+        "start": 86.472,
+        "end": 86.779
+      },
+      {
+        "word": "Fria",
+        "start": 86.791,
+        "end": 87.098
+      },
+      {
+        "word": "que",
+        "start": 87.11,
+        "end": 87.212
+      },
+      {
+        "word": "moldou",
+        "start": 87.225,
+        "end": 87.557
+      },
+      {
+        "word": "o",
+        "start": 87.569,
+        "end": 87.595
+      },
+      {
+        "word": "mundo",
+        "start": 87.608,
+        "end": 87.965
+      },
+      {
+        "word": "em",
+        "start": 87.978,
+        "end": 88.041
+      },
+      {
+        "word": "que",
+        "start": 88.054,
+        "end": 88.156
+      },
+      {
+        "word": "vivemos",
+        "start": 88.169,
+        "end": 88.577
+      },
+      {
+        "word": "hoje",
+        "start": 88.59,
+        "end": 89.023
+      }
+    ],
+    "voiceEnd": 89.164,
+    "segmentBounds": [
+      {
+        "id": "cap1_polonia",
+        "start": 0.65,
+        "speechStart": 0.75,
+        "speechEnd": 13.537,
+        "end": 13.683
+      },
+      {
+        "id": "cap2_global",
+        "start": 14.233,
+        "speechStart": 14.333,
+        "speechEnd": 23.908,
+        "end": 24.068
+      },
+      {
+        "id": "cap3_blitzkrieg",
+        "start": 24.668,
+        "speechStart": 24.768,
+        "speechEnd": 35.805,
+        "end": 35.947
+      },
+      {
+        "id": "cap4_barbarossa",
+        "start": 36.397,
+        "speechStart": 36.497,
+        "speechEnd": 47.86,
+        "end": 48.018
+      },
+      {
+        "id": "cap5_virada",
+        "start": 48.498,
+        "speechStart": 48.598,
+        "speechEnd": 61.336,
+        "end": 61.489
+      },
+      {
+        "id": "cap6_impacto",
+        "start": 61.989,
+        "speechStart": 62.09,
+        "speechEnd": 69.526,
+        "end": 69.698
+      },
+      {
+        "id": "cap7_conclusao",
+        "start": 70.248,
+        "speechStart": 70.349,
+        "speechEnd": 89.023,
+        "end": 89.164
+      }
+    ]
+  },
+  "assets": {
+    "portraitCutout": "assets/churchill_cutout.png",
+    "portraitScale": 0.78,
+    "documentStamp": "1º SET 1939",
+    "documentTitle": "DISCURSO DE RESISTÊNCIA · 1940",
+    "documentExcerpt": "“Lutaremos nas praias, lutaremos nos campos e nas ruas, lutaremos nas colinas; jamais nos renderemos.”",
+    "documentMeta": "ARQUIVO HISTÓRICO · LONDRES · JUNHO DE 1940"
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 13.9,
+      "atlasHeader": "ATLAS HISTÓRICO · EUROPA",
+      "regionLabel": "POLÔNIA",
+      "coordinates": "52.2°N · 21.0°E · VARSÓVIA",
+      "bigYear": "1939",
+      "yearAppearAt": 1.85,
+      "caption": "1º DE SETEMBRO DE 1939 · INVASÃO DA POLÔNIA",
+      "callouts": [
+        {
+          "start": 5.05,
+          "end": 13.45,
+          "style": "note",
+          "kicker": "1º DE SETEMBRO DE 1939 · EUROPA",
+          "headline": "INVASÃO DA POLÔNIA",
+          "sub": "REINO UNIDO E FRANÇA DECLARAM GUERRA À ALEMANHA",
+          "x": 540,
+          "y": 385,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "start": 13.9,
+      "end": 24.4,
+      "initialTag": "SETEMBRO DE 1939 · CONFLITO EUROPEU",
+      "initialName": "INVASÃO NA EUROPA",
+      "finalName": "GUERRA GLOBAL",
+      "transformAt": 17.85,
+      "highlightAt": 18.25,
+      "roleTag": "EIXO (ALEMANHA, ITÁLIA, JAPÃO) VS ALIADOS"
+    },
+    "act3": {
+      "start": 24.4,
+      "end": 92.51,
+      "mapHeader": "TEATRO EUROPEU · 1939–1945",
+      "mapTitle": "SEGUNDA GUERRA",
+      "legendAttacker": "EIXO (ATACANTE)",
+      "legendTerritory": "TERRITÓRIO INVADIDO",
+      "legendRoutes": "OFENSIVAS",
+      "legendDashed": "LINHA TRACEJADA: CONTRA-ATAQUE ALIADO (DIA D & URSS · 1943–45)",
+      "endCardAt": 79.95,
+      "holdSeconds": 2.8,
+      "finalTitle": "O mundo pós-1945",
+      "finalSubtitle": "FIM DA SEGUNDA GUERRA · ONU & GUERRA FRIA",
+      "endDocStamp": "1945 · FIM DA GUERRA",
+      "endDocTitle": "NOVA ORDEM GLOBAL",
+      "endDocExcerpt": "A derrota do Eixo em 1945 fundou a ONU e inaugurou a Guerra Fria.",
+      "endDocMeta": "ARQUIVO HISTÓRICO · MAIO–AGOSTO DE 1945",
+      "yearStart": 1939,
+      "yearEnd": 1945,
+      "callouts": [
+        {
+          "start": 25.6,
+          "end": 31.8,
+          "style": "note",
+          "kicker": "MAIO–JUNHO DE 1940 · FRENTE OCIDENTAL",
+          "headline": "BLITZKRIEG ALEMÃ",
+          "sub": "CINCO PAÍSES EUROPEUS DERRUBADOS EM SEMANAS",
+          "x": 450,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "start": 44.2,
+          "end": 48.2,
+          "style": "note",
+          "kicker": "7 DE DEZEMBRO DE 1941 · PACÍFICO",
+          "headline": "ATAQUE A PEARL HARBOR",
+          "sub": "JAPÃO ATACA BASE NAVAL E PUXA OS EUA PARA A GUERRA",
+          "x": 455,
+          "y": 385,
+          "rot": 0.012
+        },
+        {
+          "start": 51.2,
+          "end": 56.2,
+          "style": "note",
+          "kicker": "1943 · VIRADA NO LESTE",
+          "headline": "DERROTA EM STALINGRADO",
+          "sub": "AVANÇO DO EIXO É DETIDO E COMEÇA O CONTRA-ATAQUE",
+          "x": 455,
+          "y": 385,
+          "rot": -0.01
+        },
+        {
+          "start": 64.5,
+          "end": 69.85,
+          "style": "stat",
+          "kicker": "CUSTO HUMANO · 1939–1945",
+          "headline": "~70 MILHÕES DE MORTOS",
+          "sub": "CONFLITO MAIS LETAL DA HISTÓRIA E O HOLOCAUSTO",
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        },
+        {
+          "start": 70.5,
+          "end": 79.35,
+          "style": "note",
+          "kicker": "MAIO E AGOSTO DE 1945",
+          "headline": "RENDIÇÃO DO EIXO",
+          "sub": "ALEMANHA CAI EM MAIO; JAPÃO CAPITULA EM AGOSTO",
+          "x": 455,
+          "y": 385,
+          "rot": 0.01
+        }
+      ]
+    }
+  },
+  "map": {
+    "dataFile": "maps_world.js",
+    "focusCountry": "Poland",
+    "projection": {
+      "minLon": -10,
+      "maxLon": 38,
+      "minLat": 37,
+      "maxLat": 62
+    },
+    "camera": {
+      "startLon": 13.5,
+      "startLat": 52.5,
+      "startZoom": 4.0,
+      "focusZoom": 2.15,
+      "act3StartLon": 11.5,
+      "act3StartLat": 52.0,
+      "act3StartZoom": 1.45,
+      "endLon": 12.5,
+      "endLat": 50.5,
+      "endZoom": 0.85
+    },
+    "cameraWaypoints": [
+      {
+        "t": 24.4,
+        "lon": 11.5,
+        "lat": 52.0,
+        "zoom": 1.45
+      },
+      {
+        "t": 27.8,
+        "lon": 6.5,
+        "lat": 53.2,
+        "zoom": 1.38
+      },
+      {
+        "t": 32.8,
+        "lon": 1.2,
+        "lat": 51.4,
+        "zoom": 1.55
+      },
+      {
+        "t": 38.5,
+        "lon": 24.0,
+        "lat": 52.2,
+        "zoom": 1.15
+      },
+      {
+        "t": 51.0,
+        "lon": 18.5,
+        "lat": 51.0,
+        "zoom": 1.05
+      },
+      {
+        "t": 56.5,
+        "lon": 8.5,
+        "lat": 50.8,
+        "zoom": 1.15
+      },
+      {
+        "t": 65.5,
+        "lon": 12.5,
+        "lat": 50.5,
+        "zoom": 0.85
+      }
+    ],
+    "focusPoint": {
+      "lon": 19.4,
+      "lat": 52.1
+    },
+    "mountainBelts": [
+      {
+        "lon": 10.8,
+        "lat": 46.5,
+        "rx": 165,
+        "ry": 36,
+        "rot": -0.06,
+        "label": "ALPES"
+      },
+      {
+        "lon": 23.2,
+        "lat": 47.6,
+        "rx": 135,
+        "ry": 34,
+        "rot": 0.36,
+        "label": "CÁRPATOS"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "MAR DO NORTE",
+        "lon": 3.5,
+        "lat": 56.2,
+        "size": 16,
+        "italic": true
+      },
+      {
+        "text": "MAR BÁLTICO",
+        "lon": 19.2,
+        "lat": 56.8,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "CANAL DA MANCHA",
+        "lon": -1.0,
+        "lat": 50.0,
+        "size": 12,
+        "italic": true
+      },
+      {
+        "text": "MAR NEGRO",
+        "lon": 33.5,
+        "lat": 43.3,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "REINO UNIDO",
+        "lon": -2.5,
+        "lat": 54.0,
+        "size": 17,
+        "italic": false
+      },
+      {
+        "text": "FRANÇA",
+        "lon": 2.2,
+        "lat": 46.8,
+        "size": 19,
+        "italic": false
+      },
+      {
+        "text": "ALEMANHA",
+        "lon": 10.6,
+        "lat": 51.3,
+        "size": 18,
+        "italic": false
+      },
+      {
+        "text": "ITÁLIA",
+        "lon": 12.2,
+        "lat": 42.8,
+        "size": 17,
+        "italic": false
+      },
+      {
+        "text": "UNIÃO SOVIÉTICA",
+        "lon": 31.5,
+        "lat": 54.0,
+        "size": 18,
+        "italic": false
+      }
+    ],
+    "homelandPolygon": [
+      [
+        14.2,
+        53.9
+      ],
+      [
+        19.0,
+        54.5
+      ],
+      [
+        23.8,
+        53.0
+      ],
+      [
+        23.6,
+        50.0
+      ],
+      [
+        18.8,
+        49.4
+      ],
+      [
+        14.6,
+        51.0
+      ]
+    ],
+    "territories": [
+      {
+        "id": "eixo_atacante",
+        "label": "Potências do Eixo (Alemanha & Itália)",
+        "year": "1939–40",
+        "role": "attacker",
+        "revealDir": "fade",
+        "start": 24.45,
+        "end": 25.45,
+        "countries": [
+          "Germany",
+          "Austria",
+          "Czechia",
+          "Italy"
+        ]
+      },
+      {
+        "id": "polonia_invadida",
+        "label": "Polônia",
+        "year": "1939",
+        "role": "attacked",
+        "revealDir": "east",
+        "start": 24.8,
+        "end": 26.2,
+        "countries": [
+          "Poland"
+        ]
+      },
+      {
+        "id": "norte_1940",
+        "label": "Dinamarca & Noruega",
+        "year": "1940",
+        "role": "attacked",
+        "revealDir": "north",
+        "start": 27.8,
+        "end": 29.75,
+        "countries": [
+          "Denmark",
+          "Norway"
+        ]
+      },
+      {
+        "id": "benelux_1940",
+        "label": "Holanda, Bélgica & Luxemburgo",
+        "year": "1940",
+        "role": "attacked",
+        "revealDir": "west",
+        "start": 29.75,
+        "end": 31.15,
+        "countries": [
+          "Netherlands",
+          "Belgium",
+          "Luxembourg"
+        ]
+      },
+      {
+        "id": "franca_1940",
+        "label": "França",
+        "year": "1940",
+        "role": "attacked",
+        "revealDir": "west",
+        "start": 30.9,
+        "end": 32.55,
+        "countries": [
+          "France"
+        ]
+      },
+      {
+        "id": "reino_unido_resistencia",
+        "label": "Reino Unido (Resistência Aliada)",
+        "year": "1940–45",
+        "role": "allied",
+        "revealDir": "fade",
+        "start": 32.9,
+        "end": 35.4,
+        "countries": [
+          "United Kingdom"
+        ]
+      },
+      {
+        "id": "barbarossa_leste",
+        "label": "Operação Barbarossa (URSS Ocidental)",
+        "year": "1941–42",
+        "role": "attacked",
+        "revealDir": "east",
+        "start": 40.7,
+        "end": 44.1,
+        "countries": [
+          "Lithuania",
+          "Latvia",
+          "Estonia",
+          "Belarus",
+          "Ukraine",
+          "Russia"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "blitzkrieg_norte",
+        "label": "Invasão da Dinamarca & Noruega (1940)",
+        "style": "solid",
+        "start": 27.7,
+        "end": 29.75,
+        "points": [
+          [
+            10.5,
+            53.5
+          ],
+          [
+            9.6,
+            56.2
+          ],
+          [
+            10.7,
+            59.9
+          ]
+        ]
+      },
+      {
+        "id": "blitzkrieg_franca",
+        "label": "Blitzkrieg contra Holanda, Bélgica e França (1940)",
+        "style": "solid",
+        "start": 29.6,
+        "end": 32.5,
+        "points": [
+          [
+            13.4,
+            52.5
+          ],
+          [
+            7.8,
+            51.2
+          ],
+          [
+            4.5,
+            50.4
+          ],
+          [
+            2.4,
+            48.9
+          ]
+        ]
+      },
+      {
+        "id": "operacao_barbarossa",
+        "label": "Operação Barbarossa rumo a Moscou/URSS (1941)",
+        "style": "solid",
+        "start": 40.5,
+        "end": 43.6,
+        "points": [
+          [
+            13.8,
+            52.5
+          ],
+          [
+            21.0,
+            52.3
+          ],
+          [
+            27.5,
+            53.8
+          ],
+          [
+            35.5,
+            55.6
+          ]
+        ]
+      },
+      {
+        "id": "barbarossa_sul",
+        "label": "Avanço do Eixo rumo à Ucrânia / Stalingrado (1941–42)",
+        "style": "solid",
+        "start": 41.1,
+        "end": 44.2,
+        "points": [
+          [
+            19.5,
+            50.0
+          ],
+          [
+            26.0,
+            50.2
+          ],
+          [
+            31.5,
+            49.5
+          ],
+          [
+            37.0,
+            48.6
+          ]
+        ]
+      },
+      {
+        "id": "contra_ataque_urss",
+        "label": "Contra-ofensiva Soviética rumo a Berlim (1943–45)",
+        "style": "dashed",
+        "start": 50.2,
+        "end": 55.6,
+        "points": [
+          [
+            36.5,
+            51.0
+          ],
+          [
+            29.0,
+            52.0
+          ],
+          [
+            21.0,
+            52.3
+          ],
+          [
+            14.0,
+            52.5
+          ]
+        ]
+      },
+      {
+        "id": "dia_d_normandia",
+        "label": "Dia D — Desembarque na Normandia rumo a Berlim (1944–45)",
+        "style": "dashed",
+        "start": 56.6,
+        "end": 61.3,
+        "points": [
+          [
+            -1.4,
+            50.8
+          ],
+          [
+            -0.4,
+            49.3
+          ],
+          [
+            2.4,
+            48.9
+          ],
+          [
+            7.5,
+            50.2
+          ],
+          [
+            12.8,
+            52.3
+          ]
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "VARSÓVIA",
+        "lon": 21.01,
+        "lat": 52.23,
+        "appearAt": 2.0,
+        "major": true
+      },
+      {
+        "name": "BERLIM",
+        "lon": 13.4,
+        "lat": 52.52,
+        "appearAt": 24.8,
+        "major": true
+      },
+      {
+        "name": "PARIS",
+        "lon": 2.35,
+        "lat": 48.85,
+        "appearAt": 31.0,
+        "major": false
+      },
+      {
+        "name": "LONDRES",
+        "lon": -0.12,
+        "lat": 51.5,
+        "appearAt": 33.2,
+        "major": true
+      },
+      {
+        "name": "NORMANDIA",
+        "lon": -0.4,
+        "lat": 49.3,
+        "appearAt": 57.5,
+        "major": true
+      }
+    ]
+  },
+  "sfxCues": [
+    {
+      "time": 0.55,
+      "type": "paper_slide",
+      "gain": 0.45
+    },
+    {
+      "time": 1.95,
+      "type": "stamp_tick",
+      "gain": 0.52
+    },
+    {
+      "time": 5.1,
+      "type": "pen_scratch",
+      "gain": 0.46
+    },
+    {
+      "time": 13.95,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 18.25,
+      "type": "highlighter_swipe",
+      "gain": 0.62
+    },
+    {
+      "time": 24.4,
+      "type": "camera_whoosh",
+      "gain": 0.52
+    },
+    {
+      "time": 25.6,
+      "type": "stamp_tick",
+      "gain": 0.42
+    },
+    {
+      "time": 27.85,
+      "type": "pen_scratch",
+      "gain": 0.45
+    },
+    {
+      "time": 29.9,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 33.2,
+      "type": "camera_whoosh",
+      "gain": 0.4
+    },
+    {
+      "time": 40.9,
+      "type": "pen_scratch",
+      "gain": 0.5
+    },
+    {
+      "time": 44.4,
+      "type": "stamp_tick",
+      "gain": 0.48
+    },
+    {
+      "time": 51.3,
+      "type": "highlighter_swipe",
+      "gain": 0.5
+    },
+    {
+      "time": 57.2,
+      "type": "pen_scratch",
+      "gain": 0.52
+    },
+    {
+      "time": 64.8,
+      "type": "stamp_tick",
+      "gain": 0.58
+    },
+    {
+      "time": 70.8,
+      "type": "paper_slide",
+      "gain": 0.44
+    },
+    {
+      "time": 79.95,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 80.4,
+      "type": "highlighter_swipe",
+      "gain": 0.48
+    }
+  ]
+}
