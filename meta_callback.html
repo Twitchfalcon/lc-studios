@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Callback OAuth Meta — Linhas de Fronteira Studio</title>
+  <link rel="icon" href="favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background: #F3EDE0; color: #161614; max-width: 720px; margin: 60px auto; padding: 0 20px; line-height: 1.55; }
+    .badge { display: inline-block; background: #F6CF3B; padding: 3px 10px; font-family: monospace; font-weight: 700; font-size: 12px; }
+    code { display: block; background: #EAE0CA; padding: 14px; border: 1px solid #161614; word-break: break-all; margin: 14px 0; font-size: 13px; }
+    .err { color: #A61C1C; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <span class="badge">LINHAS DE FRONTEIRA STUDIO · META OAUTH</span>
+  <h1>Autorização Meta / Instagram</h1>
+  <p id="status">Aguardando retorno do Facebook Login for Business...</p>
+  <div id="fallback" style="display:none;">
+    <p id="hint">Se o redirecionamento local não concluir automaticamente, copie o código abaixo e execute <code>instagram_upload.py --exchange-code "&lt;CODIGO&gt;"</code>:</p>
+    <code id="codeBox"></code>
+  </div>
+  <script>
+    (function () {
+      const qs = window.location.search || "";
+      const params = new URLSearchParams(qs);
+      const code = params.get("code");
+      const err = params.get("error_message") || params.get("error_description") || params.get("error");
+      const statusEl = document.getElementById("status");
+      const fbEl = document.getElementById("fallback");
+      const codeBox = document.getElementById("codeBox");
+
+      if (code) {
+        statusEl.textContent = "Código recebido! Redirecionando para o aplicativo local em http://127.0.0.1:8792/callback ...";
+        codeBox.textContent = code;
+        fbEl.style.display = "block";
+        window.location.href = "http://127.0.0.1:8792/callback" + qs;
+      } else if (err) {
+        statusEl.innerHTML = '<span class="err">Erro na autorização Meta:</span> ' + err;
+        codeBox.textContent = qs;
+        fbEl.style.display = "block";
+      }
+    })();
+  </script>
+</body>
+</html>

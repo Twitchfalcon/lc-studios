@@ -1,10 +1,17 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-08T00:28:14",
-  "updatedAtLabel": "08/12/2026 às 00:28",
+  "updatedAt": "2026-12-08T07:21:47",
+  "updatedAtLabel": "08/12/2026 às 07:21",
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
+  },
+  "socialTotals": {
+    "views": 1736,
+    "followers": 7,
+    "likes": 97,
+    "comments": 0,
+    "onlineApis": 1
   },
   "channels": [
     {
@@ -21,6 +28,102 @@
       "queueTotal": 90,
       "queueLabel": "0/90 calendário",
       "mapsCount": 7,
+      "social": {
+        "collectedAt": "08/12/2026 às 07:21",
+        "totals": {
+          "followers": 7,
+          "views": 1736,
+          "likes": 97,
+          "comments": 0,
+          "posts": 10,
+          "onlineCount": 1
+        },
+        "platforms": {
+          "youtube": {
+            "platform": "youtube",
+            "status": "online",
+            "statusLabel": "API Online",
+            "accountName": "Linhas de Fronteira",
+            "handle": "@linhasdefronteira",
+            "followers": 7,
+            "views": 1736,
+            "likes": 97,
+            "comments": 0,
+            "posts": 10,
+            "topContent": [
+              {
+                "id": "HFCbrO4IiXs",
+                "title": "Segunda Guerra Mundial (1939-1945)",
+                "publishedAt": "2026-12-04",
+                "views": 413,
+                "likes": 16,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=HFCbrO4IiXs"
+              },
+              {
+                "id": "rT9Ya3xyYBY",
+                "title": "Primeira Guerra Mundial (1914-1918) #curiosidades #guerra #primeiraguerramundial",
+                "publishedAt": "2026-12-04",
+                "views": 331,
+                "likes": 12,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=rT9Ya3xyYBY"
+              },
+              {
+                "id": "pTXiKO31Vi4",
+                "title": "Como surgiu o Império Romano",
+                "publishedAt": "2026-12-06",
+                "views": 289,
+                "likes": 19,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
+              },
+              {
+                "id": "4llJKg7-SAE",
+                "title": "Como foi a divisão da Alemanha",
+                "publishedAt": "2026-12-07",
+                "views": 212,
+                "likes": 8,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=4llJKg7-SAE"
+              },
+              {
+                "id": "tmdemSsqwSo",
+                "title": "Guerras Napoleônicas (1803–1815) #geopolitica #curiosidades #curiosidadeshistoricas #historiaemmapas",
+                "publishedAt": "2026-12-05",
+                "views": 164,
+                "likes": 5,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=tmdemSsqwSo"
+              },
+              {
+                "id": "gWDdWKETyeo",
+                "title": "Curiosidade da Cleópatra Pirâmides e a Lua #curiosidades",
+                "publishedAt": "2026-12-01",
+                "views": 159,
+                "likes": 6,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=gWDdWKETyeo"
+              }
+            ],
+            "syncedAt": "08/12/2026 07:21"
+          },
+          "instagram": {
+            "platform": "instagram",
+            "status": "blocked",
+            "statusLabel": "Token Meta Bloqueado",
+            "accountName": "Linhas de Fronteira",
+            "handle": "@linhasdefronteira",
+            "note": "API access blocked. (code 200, subcode 5258005)"
+          },
+          "tiktok": {
+            "platform": "tiktok",
+            "status": "pending_oauth",
+            "statusLabel": "Aguardando Login OAuth",
+            "note": "App TikTok configurado; execute tiktok_upload.py --auth para salvar tiktok_token.json."
+          }
+        }
+      },
       "recentEpisodes": [
         {
           "id": "imperio_mongol",
@@ -68,6 +171,37 @@
       "queueDone": 1,
       "queueTotal": 9,
       "queueLabel": "9 ideias no backlog",
+      "social": {
+        "collectedAt": "08/12/2026 às 07:21",
+        "totals": {
+          "followers": 0,
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "posts": 0,
+          "onlineCount": 0
+        },
+        "platforms": {
+          "youtube": {
+            "platform": "youtube",
+            "status": "not_configured",
+            "statusLabel": "Não conectado",
+            "note": "Sem youtube_token.json nesta pasta de canal."
+          },
+          "instagram": {
+            "platform": "instagram",
+            "status": "not_configured",
+            "statusLabel": "Não conectado",
+            "note": "Sem instagram_token.json nesta pasta de canal."
+          },
+          "tiktok": {
+            "platform": "tiktok",
+            "status": "not_configured",
+            "statusLabel": "Não conectado",
+            "note": "Sem credenciais TikTok nesta pasta de canal."
+          }
+        }
+      },
       "recentEpisodes": [
         {
           "id": "ep01-voz-gravada",

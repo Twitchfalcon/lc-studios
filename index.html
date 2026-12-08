@@ -561,6 +561,78 @@
       border: 1px solid var(--border);
     }
 
+    /* LIVE API METRICS SECTION */
+    .social-kpi-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+    .api-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+    .api-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .api-card.yt { border-top: 3px solid #ef4444; }
+    .api-card.ig { border-top: 3px solid #ec4899; }
+    .api-card.tt { border-top: 3px solid #2dd4bf; }
+    .api-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .api-stats {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+    .api-stat {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 9px 11px;
+    }
+    .api-stat strong {
+      display: block;
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--white);
+    }
+    .api-stat span {
+      font-size: 11px;
+      color: var(--muted);
+    }
+    .top-vid-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 8px 10px;
+      border-radius: 9px;
+      background: var(--surface-2);
+      border: 1px solid rgba(255,255,255,0.04);
+      text-decoration: none;
+      color: var(--ink);
+      font-size: 12px;
+      transition: border-color 0.14s ease;
+    }
+    .top-vid-link:hover { border-color: var(--border-strong); }
+    @media (max-width: 1020px) {
+      .social-kpi-row { grid-template-columns: repeat(2, 1fr); }
+      .api-grid { grid-template-columns: 1fr; }
+    }
+
     /* LC STUDIOS INFO PANEL (COMPARATIVE TABLE + ANALYTICS) */
     .info-panel-grid {
       display: grid;
@@ -762,6 +834,43 @@
               <div class="kpi-sub">Vídeos verticais 9:16 Full HD</div>
             </div>
           </div>
+
+          <!-- LIVE SOCIAL API METRICS -->
+          <div class="sec-head">
+            <div class="sec-title">📈 Métricas Reais das APIs (Views, Seguidores &amp; Curtidas)</div>
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+              <select id="metricsChannelSelect" class="lc-btn" style="padding:6px 10px;" onchange="renderChannelMetrics(this.value)">
+                <option value="linhas-de-fronteira">Canal: Linhas de Fronteira</option>
+                <option value="canal-2">Canal: Canal 2</option>
+              </select>
+              <span class="sec-hint" id="metricsSyncTime">COLETA AUTOMÁTICA VIA API</span>
+            </div>
+          </div>
+
+          <div class="social-kpi-row">
+            <div class="kpi-card">
+              <div class="kpi-label">Visualizações Totais</div>
+              <div class="kpi-val" id="socViews">—</div>
+              <div class="kpi-sub" id="socViewsSub">APIs conectadas</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">Inscritos / Seguidores</div>
+              <div class="kpi-val" id="socFollowers">—</div>
+              <div class="kpi-sub">Soma das redes ativas</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">Curtidas Totais</div>
+              <div class="kpi-val" id="socLikes">—</div>
+              <div class="kpi-sub">Nos vídeos publicados</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">Comentários</div>
+              <div class="kpi-val" id="socComments">—</div>
+              <div class="kpi-sub" id="socApisOnline">— APIs online</div>
+            </div>
+          </div>
+
+          <div class="api-grid" id="apiCardsGrid"></div>
 
           <!-- STUDIOS SECTION -->
           <div class="sec-head">
@@ -1006,7 +1115,79 @@
       }
     }
 
+    let LAST_DATA = null;
+
+    function fmtNum(n) {
+      return Number(n || 0).toLocaleString('pt-BR');
+    }
+
+    function renderChannelMetrics(channelId) {
+      if (!LAST_DATA) return;
+      const ch = (LAST_DATA.channels || []).find((c) => c.id === channelId) || LAST_DATA.channels[0];
+      const soc = (ch && ch.social) || { totals: {}, platforms: {} };
+      const tot = soc.totals || {};
+
+      document.getElementById('metricsSyncTime').textContent = soc.collectedAt
+        ? `SINCRONIZADO EM ${soc.collectedAt.toUpperCase()}`
+        : 'COLETA AUTOMÁTICA VIA API';
+
+      document.getElementById('socViews').textContent = fmtNum(tot.views || 0);
+      document.getElementById('socFollowers').textContent = fmtNum(tot.followers || 0);
+      document.getElementById('socLikes').textContent = fmtNum(tot.likes || 0);
+      document.getElementById('socComments').textContent = fmtNum(tot.comments || 0);
+      document.getElementById('socViewsSub').textContent = `${tot.posts || 0} vídeos publicados nas redes online`;
+      document.getElementById('socApisOnline').textContent = `${tot.onlineCount || 0} de 3 APIs ativas`;
+
+      const defs = [
+        { key: 'youtube', cls: 'yt', icon: '▶', title: 'YouTube' },
+        { key: 'instagram', cls: 'ig', icon: '📷', title: 'Instagram' },
+        { key: 'tiktok', cls: 'tt', icon: '♪', title: 'TikTok' },
+      ];
+
+      document.getElementById('apiCardsGrid').innerHTML = defs.map((d) => {
+        const p = (soc.platforms && soc.platforms[d.key]) || { status: 'not_configured', statusLabel: 'Não conectado' };
+        const isOnline = p.status === 'online';
+        const badgeCls = isOnline ? 'active' : (p.status === 'blocked' || p.status === 'error' ? 'draft' : 'gold');
+        const statsHtml = isOnline
+          ? `
+            <div class="api-stats">
+              <div class="api-stat"><strong>${fmtNum(p.views)}</strong><span>Views</span></div>
+              <div class="api-stat"><strong>${fmtNum(p.followers)}</strong><span>${d.key === 'youtube' ? 'Inscritos' : 'Seguidores'}</span></div>
+              <div class="api-stat"><strong>${fmtNum(p.likes)}</strong><span>Curtidas</span></div>
+              <div class="api-stat"><strong>${fmtNum(p.comments)}</strong><span>Comentários (${fmtNum(p.posts)} posts)</span></div>
+            </div>
+            ${(p.topContent && p.topContent.length) ? `
+              <div>
+                <div style="font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--muted);margin-bottom:6px;letter-spacing:0.06em;">TOP CONTEÚDOS PUBLICADOS</div>
+                <div style="display:flex;flex-direction:column;gap:6px;">
+                  ${p.topContent.slice(0, 4).map((v) => `
+                    <a class="top-vid-link" href="${esc(v.url || '#')}" target="_blank" rel="noopener">
+                      <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600;">${esc(v.title)}</span>
+                      <span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--gold);flex-shrink:0;">${fmtNum(v.views)} views · ❤ ${fmtNum(v.likes)}</span>
+                    </a>
+                  `).join('')}
+                </div>
+              </div>` : ''}`
+          : `<div style="font-size:12.5px;color:var(--muted);line-height:1.5;background:var(--surface-2);border:1px solid var(--border);border-radius:10px;padding:12px;">
+              ${esc(p.note || 'Conecte a API desta plataforma para exibir views, seguidores e curtidas automaticamente.')}
+            </div>`;
+
+        return `
+          <div class="api-card ${d.cls}">
+            <div class="api-head">
+              <div>
+                <div style="font-size:16px;font-weight:800;">${d.icon} ${d.title}</div>
+                <div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--muted);">${esc(p.handle || p.accountName || ch.name)}</div>
+              </div>
+              <span class="badge ${badgeCls}">${esc(p.statusLabel || p.status)}</span>
+            </div>
+            ${statsHtml}
+          </div>`;
+      }).join('');
+    }
+
     function renderInfo(data) {
+      LAST_DATA = data;
       const ldf = data.channels.find((c) => c.id === 'linhas-de-fronteira') || {};
       const c2 = data.channels.find((c) => c.id === 'canal-2') || {};
 
@@ -1025,6 +1206,9 @@
       document.getElementById('kpiTotalQueue').textContent = String(totalQueue);
       document.getElementById('kpiQueueBreakdown').textContent = `${ldf.queueDone || 0}/${ldf.queueTotal || 0} calendário + ${c2.queueTotal || 0} ideias`;
       document.getElementById('kpiTotalDuration').textContent = fmtDuration(totalSec);
+
+      const sel = document.getElementById('metricsChannelSelect');
+      renderChannelMetrics(sel ? sel.value : 'linhas-de-fronteira');
 
       // Card 1 — Linhas de Fronteira
       document.getElementById('ldfVideos').textContent = String(ldf.videosReady || 0);
