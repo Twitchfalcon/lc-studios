@@ -1,15 +1,15 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-08T09:22:42",
-  "updatedAtLabel": "08/12/2026 às 09:22",
+  "updatedAt": "2026-12-08T11:45:31",
+  "updatedAtLabel": "08/12/2026 às 11:45",
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
     "views": 1736,
-    "followers": 42,
-    "likes": 409,
+    "followers": 45,
+    "likes": 442,
     "comments": 0,
     "onlineApis": 2
   },
@@ -29,11 +29,11 @@
       "queueLabel": "0/90 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "08/12/2026 às 09:22",
+        "collectedAt": "08/12/2026 às 11:45",
         "totals": {
-          "followers": 42,
+          "followers": 45,
           "views": 1736,
-          "likes": 409,
+          "likes": 442,
           "comments": 0,
           "posts": 20,
           "onlineCount": 2
@@ -45,9 +45,9 @@
             "statusLabel": "API Online",
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
-            "followers": 7,
+            "followers": 10,
             "views": 1736,
-            "likes": 102,
+            "likes": 126,
             "comments": 0,
             "posts": 13,
             "topContent": [
@@ -55,7 +55,7 @@
                 "id": "HFCbrO4IiXs",
                 "title": "Segunda Guerra Mundial (1939-1945)",
                 "publishedAt": "2026-12-04",
-                "views": 413,
+                "views": 415,
                 "likes": 16,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=HFCbrO4IiXs"
@@ -73,7 +73,7 @@
                 "id": "pTXiKO31Vi4",
                 "title": "Como surgiu o Império Romano",
                 "publishedAt": "2026-12-06",
-                "views": 289,
+                "views": 291,
                 "likes": 19,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
@@ -82,10 +82,19 @@
                 "id": "4llJKg7-SAE",
                 "title": "Como foi a divisão da Alemanha",
                 "publishedAt": "2026-12-07",
-                "views": 212,
+                "views": 215,
                 "likes": 8,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=4llJKg7-SAE"
+              },
+              {
+                "id": "zI3nEj-60eE",
+                "title": "Por que existem duas Coreias?",
+                "publishedAt": "2026-12-08",
+                "views": 195,
+                "likes": 12,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=zI3nEj-60eE"
               },
               {
                 "id": "tmdemSsqwSo",
@@ -95,18 +104,9 @@
                 "likes": 5,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=tmdemSsqwSo"
-              },
-              {
-                "id": "w7bW-XxywR4",
-                "title": "Conquistas de Alexandre, o Grande (334-323 a.C.)",
-                "publishedAt": "2026-12-06",
-                "views": 162,
-                "likes": 9,
-                "comments": 0,
-                "url": "https://www.youtube.com/watch?v=w7bW-XxywR4"
               }
             ],
-            "syncedAt": "08/12/2026 09:22"
+            "syncedAt": "08/12/2026 11:45"
           },
           "instagram": {
             "platform": "instagram",
@@ -116,7 +116,7 @@
             "handle": "@linhasdefronteira",
             "followers": 35,
             "views": 0,
-            "likes": 307,
+            "likes": 316,
             "comments": 0,
             "posts": 7,
             "topContent": [
@@ -166,16 +166,17 @@
                 "url": "https://www.instagram.com/reel/DgpZEBeTiHE/"
               },
               {
-                "id": "17935180875165652",
-                "title": "Em junho de 1914, o atentado de Sarajevo desencadeou uma reação em cadeia que arrastou a E",
-                "publishedAt": "2026-12-04",
+                "id": "18142975192647082",
+                "title": "Em 1954, o Vietnã foi dividido no Paralelo 17 entre um Norte comunista liderado por Ho Chi",
+                "publishedAt": "2026-12-08",
                 "views": 0,
-                "likes": 8,
+                "likes": 9,
                 "comments": 0,
-                "url": "https://www.instagram.com/reel/DggYvp7JCyn/"
+                "url": "https://www.instagram.com/reel/Dgr_MyLBSu7/"
               }
             ],
-            "syncedAt": "08/12/2026 09:22"
+            "note": "Views indisponíveis: token Meta sem permissão instagram_manage_insights.",
+            "syncedAt": "08/12/2026 11:45"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -233,7 +234,7 @@
       "queueTotal": 9,
       "queueLabel": "9 ideias no backlog",
       "social": {
-        "collectedAt": "08/12/2026 às 09:22",
+        "collectedAt": "08/12/2026 às 11:45",
         "totals": {
           "followers": 0,
           "views": 0,
