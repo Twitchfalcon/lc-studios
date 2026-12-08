@@ -1,7 +1,7 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-08T07:38:38",
-  "updatedAtLabel": "08/12/2026 às 07:38",
+  "updatedAt": "2026-12-08T08:54:03",
+  "updatedAtLabel": "08/12/2026 às 08:54",
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
@@ -9,7 +9,7 @@
   "socialTotals": {
     "views": 1736,
     "followers": 42,
-    "likes": 403,
+    "likes": 404,
     "comments": 0,
     "onlineApis": 2
   },
@@ -22,18 +22,18 @@
       "style": "Editorial Vox · Mapas Reais 2.5D",
       "format": "9:16 Full HD · 30fps",
       "voiceSystem": "PT-BR Neural (Antonio) + Trilha & SFX",
-      "videosReady": 12,
-      "totalDurationSec": 1133.0,
+      "videosReady": 15,
+      "totalDurationSec": 1408.8,
       "queueDone": 0,
       "queueTotal": 90,
       "queueLabel": "0/90 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "08/12/2026 às 07:38",
+        "collectedAt": "08/12/2026 às 08:54",
         "totals": {
           "followers": 42,
           "views": 1736,
-          "likes": 403,
+          "likes": 404,
           "comments": 0,
           "posts": 16,
           "onlineCount": 2
@@ -73,7 +73,7 @@
                 "id": "pTXiKO31Vi4",
                 "title": "Como surgiu o Império Romano",
                 "publishedAt": "2026-12-06",
-                "views": 289,
+                "views": 291,
                 "likes": 19,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
@@ -82,7 +82,7 @@
                 "id": "4llJKg7-SAE",
                 "title": "Como foi a divisão da Alemanha",
                 "publishedAt": "2026-12-07",
-                "views": 209,
+                "views": 212,
                 "likes": 8,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=4llJKg7-SAE"
@@ -106,7 +106,7 @@
                 "url": "https://www.youtube.com/watch?v=w7bW-XxywR4"
               }
             ],
-            "syncedAt": "08/12/2026 07:38"
+            "syncedAt": "08/12/2026 08:53"
           },
           "instagram": {
             "platform": "instagram",
@@ -116,7 +116,7 @@
             "handle": "@linhasdefronteira",
             "followers": 35,
             "views": 0,
-            "likes": 306,
+            "likes": 307,
             "comments": 0,
             "posts": 6,
             "topContent": [
@@ -161,7 +161,7 @@
                 "title": "Em 1337, a disputa pela coroa francesa e por territórios estratégicos como a Aquitânia e F",
                 "publishedAt": "2026-12-07",
                 "views": 0,
-                "likes": 34,
+                "likes": 35,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DgpZEBeTiHE/"
               },
@@ -175,7 +175,7 @@
                 "url": "https://www.instagram.com/reel/DggYvp7JCyn/"
               }
             ],
-            "syncedAt": "08/12/2026 07:38"
+            "syncedAt": "08/12/2026 08:54"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -187,6 +187,24 @@
       },
       "recentEpisodes": [
         {
+          "id": "imperio_otomano",
+          "title": "Como surgiu o Império Otomano",
+          "duration": 83.89,
+          "sizeLabel": "41.56 MB"
+        },
+        {
+          "id": "por_que_existem_duas_coreias",
+          "title": "Por que existem duas Coreias?",
+          "duration": 97.57,
+          "sizeLabel": "36.66 MB"
+        },
+        {
+          "id": "guerra_do_vietna",
+          "title": "Guerra do Vietnã (1955-1975)",
+          "duration": 94.37,
+          "sizeLabel": "40.64 MB"
+        },
+        {
           "id": "imperio_mongol",
           "title": "Como surgiu o Império Mongol",
           "duration": 98.66,
@@ -197,24 +215,6 @@
           "title": "Como foi a divisão da Alemanha",
           "duration": 104.57,
           "sizeLabel": "47.80 MB"
-        },
-        {
-          "id": "guerra_dos_cem_anos",
-          "title": "Guerra dos Cem Anos (1337-1453)",
-          "duration": 108.91,
-          "sizeLabel": "58.72 MB"
-        },
-        {
-          "id": "segunda_guerra_mundial",
-          "title": "Segunda Guerra Mundial — O Conflito que Moldou o Mundo Atual",
-          "duration": 92.51,
-          "sizeLabel": "46.43 MB"
-        },
-        {
-          "id": "primeira_guerra_mundial",
-          "title": "Primeira Guerra Mundial — O Fim de Quatro Impérios",
-          "duration": 81.62,
-          "sizeLabel": "46.85 MB"
         }
       ]
     },
@@ -233,7 +233,7 @@
       "queueTotal": 9,
       "queueLabel": "9 ideias no backlog",
       "social": {
-        "collectedAt": "08/12/2026 às 07:38",
+        "collectedAt": "08/12/2026 às 08:54",
         "totals": {
           "followers": 0,
           "views": 0,

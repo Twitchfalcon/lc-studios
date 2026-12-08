@@ -1,0 +1,1650 @@
+{
+  "id": "imperio_otomano",
+  "title": "Como surgiu o Império Otomano",
+  "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+  "duration": 83.89,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitles": {
+    "enabled": true
+  },
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#E3DAC4",
+    "land": "#F6F1E5",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "Em 1299, o chefe turco Osmã Primeiro fundou um pequeno principado guerreiro no noroeste da Anatólia, às margens de um Império Bizantino em declínio. O que parecia apenas um beilicato de fronteira cresceu com disciplina militar e deu origem ao poderoso Império Otomano, ponte estratégica entre a Europa e a Ásia. Após avançar pelos Bálcãs, a grande virada veio em 1453, quando o sultão Maomé Segundo cercou e conquistou Constantinopla com canhões gigantes, encerrando o Império Bizantino e transformando a cidade em Istambul. No século dezesseis, sob Solimão, o Magnífico, os exércitos otomanos subiram o Danúbio até os portões de Viena e incorporaram a Síria, o Egito e a Mesopotâmia, dominando o Mediterrâneo Oriental. Com o corpo de elite dos janízaros e uma marinha temida, o império controlou por séculos os mares Negro e Vermelho e as principais rotas comerciais entre Ocidente e Oriente. Em seu apogeu, estendeu-se por mais de cinco milhões de quilômetros quadrados em três continentes, governando dezenas de milhões de pessoas por mais de seiscentos anos. Após lento declínio e a derrota na Primeira Guerra Mundial, o sultanato foi abolido em 1922, dando lugar à República da Turquia e redesenhando as fronteiras do Oriente Médio e dos Bálcãs.",
+    "voice": "pt-BR-AntonioNeural",
+    "rate": "+0%",
+    "pitch": "-2Hz",
+    "leadIn": 0.65,
+    "autoDuration": true,
+    "segments": [
+      {
+        "id": "cap1_1299",
+        "start": 0.65,
+        "rate": "+0%",
+        "text": "Em 1299, o chefe turco Osmã Primeiro fundou um pequeno principado guerreiro no noroeste da Anatólia, às margens de um Império Bizantino em declínio."
+      },
+      {
+        "id": "cap2_virada",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "O que parecia apenas um beilicato de fronteira cresceu com disciplina militar e deu origem ao poderoso Império Otomano, ponte estratégica entre a Europa e a Ásia."
+      },
+      {
+        "id": "cap3_1453",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Após avançar pelos Bálcãs, a grande virada veio em 1453, quando o sultão Maomé Segundo cercou e conquistou Constantinopla com canhões gigantes, encerrando o Império Bizantino e transformando a cidade em Istambul."
+      },
+      {
+        "id": "cap4_auge",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "No século dezesseis, sob Solimão, o Magnífico, os exércitos otomanos subiram o Danúbio até os portões de Viena e incorporaram a Síria, o Egito e a Mesopotâmia, dominando o Mediterrâneo Oriental."
+      },
+      {
+        "id": "cap5_rotas",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Com o corpo de elite dos janízaros e uma marinha temida, o império controlou por séculos os mares Negro e Vermelho e as principais rotas comerciais entre Ocidente e Oriente."
+      },
+      {
+        "id": "cap6_impacto",
+        "gapBefore": 0.55,
+        "rate": "-2%",
+        "text": "Em seu apogeu, estendeu-se por mais de cinco milhões de quilômetros quadrados em três continentes, governando dezenas de milhões de pessoas por mais de seiscentos anos."
+      },
+      {
+        "id": "cap7_conclusao",
+        "gapBefore": 0.55,
+        "rate": "-2%",
+        "text": "Após lento declínio e a derrota na Primeira Guerra Mundial, o sultanato foi abolido em 1922, dando lugar à República da Turquia e redesenhando as fronteiras do Oriente Médio e dos Bálcãs."
+      }
+    ],
+    "audioFile": "assets/audio/imperio_otomano_narration.mp3",
+    "mixAudioFile": "assets/audio/imperio_otomano_mix.mp3",
+    "voiceEnd": 80.538,
+    "wordTimings": [
+      {
+        "word": "Em",
+        "start": 0.75,
+        "end": 1.283
+      },
+      {
+        "word": "1299",
+        "start": 1.283,
+        "end": 2.35
+      },
+      {
+        "word": "o",
+        "start": 2.688,
+        "end": 2.75
+      },
+      {
+        "word": "chefe",
+        "start": 2.762,
+        "end": 3.187
+      },
+      {
+        "word": "turco",
+        "start": 3.2,
+        "end": 3.487
+      },
+      {
+        "word": "Osmã",
+        "start": 3.5,
+        "end": 3.8
+      },
+      {
+        "word": "Primeiro",
+        "start": 3.813,
+        "end": 4.175
+      },
+      {
+        "word": "fundou",
+        "start": 4.188,
+        "end": 4.538
+      },
+      {
+        "word": "um",
+        "start": 4.55,
+        "end": 4.637
+      },
+      {
+        "word": "pequeno",
+        "start": 4.65,
+        "end": 5.062
+      },
+      {
+        "word": "principado",
+        "start": 5.075,
+        "end": 5.663
+      },
+      {
+        "word": "guerreiro",
+        "start": 5.675,
+        "end": 6.075
+      },
+      {
+        "word": "no",
+        "start": 6.088,
+        "end": 6.175
+      },
+      {
+        "word": "noroeste",
+        "start": 6.187,
+        "end": 6.75
+      },
+      {
+        "word": "da",
+        "start": 6.762,
+        "end": 6.825
+      },
+      {
+        "word": "Anatólia",
+        "start": 6.838,
+        "end": 7.363
+      },
+      {
+        "word": "às",
+        "start": 7.675,
+        "end": 7.863
+      },
+      {
+        "word": "margens",
+        "start": 7.875,
+        "end": 8.325
+      },
+      {
+        "word": "de",
+        "start": 8.338,
+        "end": 8.4
+      },
+      {
+        "word": "um",
+        "start": 8.413,
+        "end": 8.488
+      },
+      {
+        "word": "Império",
+        "start": 8.5,
+        "end": 8.85
+      },
+      {
+        "word": "Bizantino",
+        "start": 8.863,
+        "end": 9.475
+      },
+      {
+        "word": "em",
+        "start": 9.488,
+        "end": 9.538
+      },
+      {
+        "word": "declínio",
+        "start": 9.55,
+        "end": 10.062
+      },
+      {
+        "word": "O",
+        "start": 10.874,
+        "end": 10.974
+      },
+      {
+        "word": "que",
+        "start": 10.986,
+        "end": 11.112
+      },
+      {
+        "word": "parecia",
+        "start": 11.124,
+        "end": 11.611
+      },
+      {
+        "word": "apenas",
+        "start": 11.624,
+        "end": 11.974
+      },
+      {
+        "word": "um",
+        "start": 11.986,
+        "end": 12.149
+      },
+      {
+        "word": "beilicato",
+        "start": 12.161,
+        "end": 12.774
+      },
+      {
+        "word": "de",
+        "start": 12.787,
+        "end": 12.899
+      },
+      {
+        "word": "fronteira",
+        "start": 12.912,
+        "end": 13.362
+      },
+      {
+        "word": "cresceu",
+        "start": 13.374,
+        "end": 13.774
+      },
+      {
+        "word": "com",
+        "start": 13.787,
+        "end": 13.937
+      },
+      {
+        "word": "disciplina",
+        "start": 13.949,
+        "end": 14.486
+      },
+      {
+        "word": "militar",
+        "start": 14.499,
+        "end": 14.999
+      },
+      {
+        "word": "e",
+        "start": 15.011,
+        "end": 15.049
+      },
+      {
+        "word": "deu",
+        "start": 15.061,
+        "end": 15.236
+      },
+      {
+        "word": "origem",
+        "start": 15.249,
+        "end": 15.661
+      },
+      {
+        "word": "ao",
+        "start": 15.674,
+        "end": 15.787
+      },
+      {
+        "word": "poderoso",
+        "start": 15.799,
+        "end": 16.262
+      },
+      {
+        "word": "Império",
+        "start": 16.274,
+        "end": 16.586
+      },
+      {
+        "word": "Otomano",
+        "start": 16.599,
+        "end": 17.099
+      },
+      {
+        "word": "ponte",
+        "start": 17.362,
+        "end": 17.649
+      },
+      {
+        "word": "estratégica",
+        "start": 17.662,
+        "end": 18.324
+      },
+      {
+        "word": "entre",
+        "start": 18.336,
+        "end": 18.511
+      },
+      {
+        "word": "a",
+        "start": 18.524,
+        "end": 18.549
+      },
+      {
+        "word": "Europa",
+        "start": 18.561,
+        "end": 19.036
+      },
+      {
+        "word": "e",
+        "start": 19.049,
+        "end": 19.137
+      },
+      {
+        "word": "a",
+        "start": 19.149,
+        "end": 19.237
+      },
+      {
+        "word": "Ásia",
+        "start": 19.249,
+        "end": 19.624
+      },
+      {
+        "word": "Após",
+        "start": 20.446,
+        "end": 20.746
+      },
+      {
+        "word": "avançar",
+        "start": 20.758,
+        "end": 21.309
+      },
+      {
+        "word": "pelos",
+        "start": 21.321,
+        "end": 21.621
+      },
+      {
+        "word": "Bálcãs",
+        "start": 21.634,
+        "end": 22.171
+      },
+      {
+        "word": "a",
+        "start": 22.408,
+        "end": 22.484
+      },
+      {
+        "word": "grande",
+        "start": 22.496,
+        "end": 22.846
+      },
+      {
+        "word": "virada",
+        "start": 22.859,
+        "end": 23.259
+      },
+      {
+        "word": "veio",
+        "start": 23.271,
+        "end": 23.546
+      },
+      {
+        "word": "em",
+        "start": 23.558,
+        "end": 24.204
+      },
+      {
+        "word": "1453",
+        "start": 24.204,
+        "end": 25.496
+      },
+      {
+        "word": "quando",
+        "start": 25.721,
+        "end": 25.934
+      },
+      {
+        "word": "o",
+        "start": 25.946,
+        "end": 25.971
+      },
+      {
+        "word": "sultão",
+        "start": 25.984,
+        "end": 26.346
+      },
+      {
+        "word": "Maomé",
+        "start": 26.359,
+        "end": 26.609
+      },
+      {
+        "word": "Segundo",
+        "start": 26.621,
+        "end": 27.034
+      },
+      {
+        "word": "cercou",
+        "start": 27.046,
+        "end": 27.484
+      },
+      {
+        "word": "e",
+        "start": 27.496,
+        "end": 27.559
+      },
+      {
+        "word": "conquistou",
+        "start": 27.571,
+        "end": 28.083
+      },
+      {
+        "word": "Constantinopla",
+        "start": 28.096,
+        "end": 28.934
+      },
+      {
+        "word": "com",
+        "start": 28.946,
+        "end": 29.108
+      },
+      {
+        "word": "canhões",
+        "start": 29.121,
+        "end": 29.521
+      },
+      {
+        "word": "gigantes",
+        "start": 29.534,
+        "end": 30.121
+      },
+      {
+        "word": "encerrando",
+        "start": 30.421,
+        "end": 30.908
+      },
+      {
+        "word": "o",
+        "start": 30.921,
+        "end": 30.933
+      },
+      {
+        "word": "Império",
+        "start": 30.946,
+        "end": 31.321
+      },
+      {
+        "word": "Bizantino",
+        "start": 31.334,
+        "end": 31.959
+      },
+      {
+        "word": "e",
+        "start": 31.971,
+        "end": 32.008
+      },
+      {
+        "word": "transformando",
+        "start": 32.021,
+        "end": 32.621
+      },
+      {
+        "word": "a",
+        "start": 32.633,
+        "end": 32.671
+      },
+      {
+        "word": "cidade",
+        "start": 32.684,
+        "end": 33.158
+      },
+      {
+        "word": "em",
+        "start": 33.171,
+        "end": 33.271
+      },
+      {
+        "word": "Istambul",
+        "start": 33.284,
+        "end": 33.821
+      },
+      {
+        "word": "No",
+        "start": 34.572,
+        "end": 34.747
+      },
+      {
+        "word": "século",
+        "start": 34.759,
+        "end": 35.184
+      },
+      {
+        "word": "dezesseis",
+        "start": 35.197,
+        "end": 35.822
+      },
+      {
+        "word": "sob",
+        "start": 36.072,
+        "end": 36.31
+      },
+      {
+        "word": "Solimão",
+        "start": 36.322,
+        "end": 36.822
+      },
+      {
+        "word": "o",
+        "start": 37.135,
+        "end": 37.184
+      },
+      {
+        "word": "Magnífico",
+        "start": 37.197,
+        "end": 37.897
+      },
+      {
+        "word": "os",
+        "start": 38.184,
+        "end": 38.247
+      },
+      {
+        "word": "exércitos",
+        "start": 38.26,
+        "end": 38.86
+      },
+      {
+        "word": "otomanos",
+        "start": 38.872,
+        "end": 39.485
+      },
+      {
+        "word": "subiram",
+        "start": 39.497,
+        "end": 39.872
+      },
+      {
+        "word": "o",
+        "start": 39.884,
+        "end": 39.934
+      },
+      {
+        "word": "Danúbio",
+        "start": 39.947,
+        "end": 40.372
+      },
+      {
+        "word": "até",
+        "start": 40.384,
+        "end": 40.597
+      },
+      {
+        "word": "os",
+        "start": 40.61,
+        "end": 40.747
+      },
+      {
+        "word": "portões",
+        "start": 40.759,
+        "end": 41.247
+      },
+      {
+        "word": "de",
+        "start": 41.259,
+        "end": 41.334
+      },
+      {
+        "word": "Viena",
+        "start": 41.347,
+        "end": 41.797
+      },
+      {
+        "word": "e",
+        "start": 41.81,
+        "end": 41.835
+      },
+      {
+        "word": "incorporaram",
+        "start": 41.847,
+        "end": 42.534
+      },
+      {
+        "word": "a",
+        "start": 42.547,
+        "end": 42.597
+      },
+      {
+        "word": "Síria",
+        "start": 42.609,
+        "end": 42.972
+      },
+      {
+        "word": "o",
+        "start": 43.322,
+        "end": 43.435
+      },
+      {
+        "word": "Egito",
+        "start": 43.447,
+        "end": 43.897
+      },
+      {
+        "word": "e",
+        "start": 43.91,
+        "end": 43.947
+      },
+      {
+        "word": "a",
+        "start": 43.96,
+        "end": 44.022
+      },
+      {
+        "word": "Mesopotâmia",
+        "start": 44.034,
+        "end": 44.797
+      },
+      {
+        "word": "dominando",
+        "start": 45.085,
+        "end": 45.61
+      },
+      {
+        "word": "o",
+        "start": 45.622,
+        "end": 45.634
+      },
+      {
+        "word": "Mediterrâneo",
+        "start": 45.647,
+        "end": 46.272
+      },
+      {
+        "word": "Oriental",
+        "start": 46.284,
+        "end": 46.822
+      },
+      {
+        "word": "Com",
+        "start": 47.566,
+        "end": 47.753
+      },
+      {
+        "word": "o",
+        "start": 47.766,
+        "end": 47.816
+      },
+      {
+        "word": "corpo",
+        "start": 47.828,
+        "end": 48.191
+      },
+      {
+        "word": "de",
+        "start": 48.204,
+        "end": 48.291
+      },
+      {
+        "word": "elite",
+        "start": 48.304,
+        "end": 48.629
+      },
+      {
+        "word": "dos",
+        "start": 48.641,
+        "end": 48.778
+      },
+      {
+        "word": "janízaros",
+        "start": 48.791,
+        "end": 49.291
+      },
+      {
+        "word": "e",
+        "start": 49.303,
+        "end": 49.428
+      },
+      {
+        "word": "uma",
+        "start": 49.441,
+        "end": 49.579
+      },
+      {
+        "word": "marinha",
+        "start": 49.591,
+        "end": 49.966
+      },
+      {
+        "word": "temida",
+        "start": 49.979,
+        "end": 50.441
+      },
+      {
+        "word": "o",
+        "start": 50.716,
+        "end": 50.791
+      },
+      {
+        "word": "império",
+        "start": 50.803,
+        "end": 51.228
+      },
+      {
+        "word": "controlou",
+        "start": 51.241,
+        "end": 51.703
+      },
+      {
+        "word": "por",
+        "start": 51.716,
+        "end": 51.878
+      },
+      {
+        "word": "séculos",
+        "start": 51.891,
+        "end": 52.316
+      },
+      {
+        "word": "os",
+        "start": 52.328,
+        "end": 52.516
+      },
+      {
+        "word": "mares",
+        "start": 52.528,
+        "end": 52.854
+      },
+      {
+        "word": "Negro",
+        "start": 52.866,
+        "end": 53.241
+      },
+      {
+        "word": "e",
+        "start": 53.253,
+        "end": 53.303
+      },
+      {
+        "word": "Vermelho",
+        "start": 53.316,
+        "end": 53.866
+      },
+      {
+        "word": "e",
+        "start": 53.878,
+        "end": 53.928
+      },
+      {
+        "word": "as",
+        "start": 53.941,
+        "end": 54.091
+      },
+      {
+        "word": "principais",
+        "start": 54.104,
+        "end": 54.666
+      },
+      {
+        "word": "rotas",
+        "start": 54.679,
+        "end": 55.016
+      },
+      {
+        "word": "comerciais",
+        "start": 55.028,
+        "end": 55.591
+      },
+      {
+        "word": "entre",
+        "start": 55.603,
+        "end": 55.853
+      },
+      {
+        "word": "Ocidente",
+        "start": 55.866,
+        "end": 56.341
+      },
+      {
+        "word": "e",
+        "start": 56.353,
+        "end": 56.378
+      },
+      {
+        "word": "Oriente",
+        "start": 56.391,
+        "end": 56.904
+      },
+      {
+        "word": "Em",
+        "start": 57.701,
+        "end": 57.854
+      },
+      {
+        "word": "seu",
+        "start": 57.867,
+        "end": 58.058
+      },
+      {
+        "word": "apogeu",
+        "start": 58.071,
+        "end": 58.607
+      },
+      {
+        "word": "estendeu-se",
+        "start": 58.887,
+        "end": 59.55
+      },
+      {
+        "word": "por",
+        "start": 59.563,
+        "end": 59.729
+      },
+      {
+        "word": "mais",
+        "start": 59.742,
+        "end": 60.022
+      },
+      {
+        "word": "de",
+        "start": 60.035,
+        "end": 60.15
+      },
+      {
+        "word": "cinco",
+        "start": 60.163,
+        "end": 60.584
+      },
+      {
+        "word": "milhões",
+        "start": 60.596,
+        "end": 61.005
+      },
+      {
+        "word": "de",
+        "start": 61.017,
+        "end": 61.107
+      },
+      {
+        "word": "quilômetros",
+        "start": 61.119,
+        "end": 61.706
+      },
+      {
+        "word": "quadrados",
+        "start": 61.719,
+        "end": 62.242
+      },
+      {
+        "word": "em",
+        "start": 62.255,
+        "end": 62.446
+      },
+      {
+        "word": "três",
+        "start": 62.459,
+        "end": 62.714
+      },
+      {
+        "word": "continentes",
+        "start": 62.727,
+        "end": 63.441
+      },
+      {
+        "word": "governando",
+        "start": 63.76,
+        "end": 64.334
+      },
+      {
+        "word": "dezenas",
+        "start": 64.346,
+        "end": 64.831
+      },
+      {
+        "word": "de",
+        "start": 64.844,
+        "end": 64.933
+      },
+      {
+        "word": "milhões",
+        "start": 64.946,
+        "end": 65.367
+      },
+      {
+        "word": "de",
+        "start": 65.38,
+        "end": 65.456
+      },
+      {
+        "word": "pessoas",
+        "start": 65.469,
+        "end": 65.979
+      },
+      {
+        "word": "por",
+        "start": 65.992,
+        "end": 66.158
+      },
+      {
+        "word": "mais",
+        "start": 66.17,
+        "end": 66.464
+      },
+      {
+        "word": "de",
+        "start": 66.477,
+        "end": 66.579
+      },
+      {
+        "word": "seiscentos",
+        "start": 66.591,
+        "end": 67.178
+      },
+      {
+        "word": "anos",
+        "start": 67.191,
+        "end": 67.701
+      },
+      {
+        "word": "Após",
+        "start": 68.517,
+        "end": 68.963
+      },
+      {
+        "word": "lento",
+        "start": 68.976,
+        "end": 69.308
+      },
+      {
+        "word": "declínio",
+        "start": 69.321,
+        "end": 69.767
+      },
+      {
+        "word": "e",
+        "start": 69.78,
+        "end": 69.831
+      },
+      {
+        "word": "a",
+        "start": 69.844,
+        "end": 69.907
+      },
+      {
+        "word": "derrota",
+        "start": 69.92,
+        "end": 70.392
+      },
+      {
+        "word": "na",
+        "start": 70.405,
+        "end": 70.52
+      },
+      {
+        "word": "Primeira",
+        "start": 70.532,
+        "end": 70.877
+      },
+      {
+        "word": "Guerra",
+        "start": 70.889,
+        "end": 71.17
+      },
+      {
+        "word": "Mundial",
+        "start": 71.183,
+        "end": 71.744
+      },
+      {
+        "word": "o",
+        "start": 72.114,
+        "end": 72.178
+      },
+      {
+        "word": "sultanato",
+        "start": 72.191,
+        "end": 72.841
+      },
+      {
+        "word": "foi",
+        "start": 72.854,
+        "end": 72.994
+      },
+      {
+        "word": "abolido",
+        "start": 73.007,
+        "end": 73.466
+      },
+      {
+        "word": "em",
+        "start": 73.479,
+        "end": 73.985
+      },
+      {
+        "word": "1922",
+        "start": 73.985,
+        "end": 74.997
+      },
+      {
+        "word": "dando",
+        "start": 75.328,
+        "end": 75.622
+      },
+      {
+        "word": "lugar",
+        "start": 75.634,
+        "end": 75.966
+      },
+      {
+        "word": "à",
+        "start": 75.979,
+        "end": 76.017
+      },
+      {
+        "word": "República",
+        "start": 76.03,
+        "end": 76.617
+      },
+      {
+        "word": "da",
+        "start": 76.629,
+        "end": 76.731
+      },
+      {
+        "word": "Turquia",
+        "start": 76.744,
+        "end": 77.19
+      },
+      {
+        "word": "e",
+        "start": 77.203,
+        "end": 77.241
+      },
+      {
+        "word": "redesenhando",
+        "start": 77.254,
+        "end": 77.892
+      },
+      {
+        "word": "as",
+        "start": 77.905,
+        "end": 78.02
+      },
+      {
+        "word": "fronteiras",
+        "start": 78.032,
+        "end": 78.568
+      },
+      {
+        "word": "do",
+        "start": 78.581,
+        "end": 78.67
+      },
+      {
+        "word": "Oriente",
+        "start": 78.683,
+        "end": 79.142
+      },
+      {
+        "word": "Médio",
+        "start": 79.155,
+        "end": 79.537
+      },
+      {
+        "word": "e",
+        "start": 79.55,
+        "end": 79.601
+      },
+      {
+        "word": "dos",
+        "start": 79.614,
+        "end": 79.793
+      },
+      {
+        "word": "Bálcãs",
+        "start": 79.805,
+        "end": 80.379
+      }
+    ],
+    "segmentBounds": [
+      {
+        "id": "cap1_1299",
+        "start": 0.65,
+        "speechStart": 0.75,
+        "speechEnd": 10.062,
+        "end": 10.224
+      },
+      {
+        "id": "cap2_virada",
+        "start": 10.774,
+        "speechStart": 10.874,
+        "speechEnd": 19.624,
+        "end": 19.796
+      },
+      {
+        "id": "cap3_1453",
+        "start": 20.346,
+        "speechStart": 20.446,
+        "speechEnd": 33.821,
+        "end": 33.972
+      },
+      {
+        "id": "cap4_auge",
+        "start": 34.472,
+        "speechStart": 34.572,
+        "speechEnd": 46.822,
+        "end": 46.966
+      },
+      {
+        "id": "cap5_rotas",
+        "start": 47.466,
+        "speechStart": 47.566,
+        "speechEnd": 56.904,
+        "end": 57.05
+      },
+      {
+        "id": "cap6_impacto",
+        "start": 57.6,
+        "speechStart": 57.701,
+        "speechEnd": 67.701,
+        "end": 67.866
+      },
+      {
+        "id": "cap7_conclusao",
+        "start": 68.416,
+        "speechStart": 68.517,
+        "speechEnd": 80.379,
+        "end": 80.538
+      }
+    ]
+  },
+  "assets": {
+    "portraitCutout": "assets/mehmed_ii_cutout.png",
+    "portraitScale": 0.7,
+    "documentStamp": "ISTAMBUL · 1453",
+    "documentTitle": "A SUBLIME PORTA",
+    "documentExcerpt": "“Da Anatólia aos Bálcãs e ao Egito, a conquista de Constantinopla em 1453 transformou os otomanos em potência bicontinental.”",
+    "documentMeta": "ARQUIVO IMPERIAL · ANATÓLIA & BÁLCÃS · SÉC. XV"
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 10.4,
+      "atlasHeader": "ATLAS IMPERIAL · ANATÓLIA",
+      "regionLabel": "PRINCIPADO OTOMANO",
+      "coordinates": "40.2°N · 29.1°E · BURSA",
+      "bigYear": "1299",
+      "yearAppearAt": 1.28,
+      "caption": "1299 · FUNDAÇÃO DO BEILICATO NA ANATÓLIA",
+      "callouts": [
+        {
+          "start": 4.19,
+          "end": 10.06,
+          "style": "note",
+          "kicker": "1299 · OSMÃ I",
+          "headline": "DA FRONTEIRA AO IMPÉRIO",
+          "sub": "EXPANSÃO JUNTO AO IMPÉRIO BIZANTINO EM DECLÍNIO",
+          "x": 540,
+          "y": 445,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "start": 10.4,
+      "end": 20.1,
+      "initialTag": "ANATÓLIA FRAGMENTADA · SÉC. XIII",
+      "initialName": "BEILICATO DE FRONTEIRA",
+      "finalName": "IMPÉRIO OTOMANO",
+      "transformAt": 15.06,
+      "highlightAt": 16.27,
+      "roleTag": "MAOMÉ II · CONSTANTINOPLA · TRÊS CONTINENTES"
+    },
+    "act3": {
+      "start": 20.1,
+      "end": 83.89,
+      "mapHeader": "EXPANSÃO OTOMANA · 1299–1922",
+      "mapTitle": "IMPÉRIO OTOMANO",
+      "legendAttacker": "ANATÓLIA (NÚCLEO)",
+      "legendTerritory": "DOMÍNIOS OTOMANOS",
+      "legendRoutes": "CAMPANHAS PRINCIPAIS",
+      "legendDashed": "LINHA TRACEJADA: CERCO A VIENA & MESOPOTÂMIA",
+      "endCardAt": 75.33,
+      "holdSeconds": 2.8,
+      "finalTitle": "Como surgiu o Império Otomano",
+      "finalSubtitle": "1299–1922 · SEIS SÉCULOS EM TRÊS CONTINENTES",
+      "endDocStamp": "TURQUIA · 1922",
+      "endDocTitle": "FIM DO SULTANATO",
+      "endDocExcerpt": "Após 623 anos, o império deu lugar à República da Turquia e às fronteiras modernas do Oriente Médio.",
+      "endDocMeta": "ARQUIVO HISTÓRICO · ANATÓLIA & ORIENTE",
+      "yearStart": 1299,
+      "yearEnd": 1922,
+      "callouts": [
+        {
+          "start": 20.45,
+          "end": 33.82,
+          "style": "note",
+          "kicker": "1453 · MAOMÉ II, O CONQUISTADOR",
+          "headline": "QUEDA DE CONSTANTINOPLA",
+          "sub": "CANHÕES ROMPEM AS MURALHAS BIZANTINAS",
+          "x": 455,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "start": 34.57,
+          "end": 46.82,
+          "style": "note",
+          "kicker": "SÉC. XVI · SOLIMÃO, O MAGNÍFICO",
+          "headline": "DE VIENA AO EGITO",
+          "sub": "EXPANSÃO PELO DANÚBIO, LEVANTE E MESOPOTÂMIA",
+          "x": 455,
+          "y": 385,
+          "rot": 0.012
+        },
+        {
+          "start": 47.57,
+          "end": 56.9,
+          "style": "note",
+          "kicker": "PODER NAVAL & JANÍZAROS",
+          "headline": "ROTAS DO MEDITERRÂNEO",
+          "sub": "CONTROLE DOS MARES NEGRO E VERMELHO",
+          "x": 455,
+          "y": 385,
+          "rot": -0.01
+        },
+        {
+          "start": 57.7,
+          "end": 67.7,
+          "style": "stat",
+          "kicker": "APOGEU EM TRÊS CONTINENTES · 623 ANOS",
+          "headline": "+5 MILHÕES DE KM²",
+          "sub": "DA EUROPA CENTRAL AO GOLFO PÉRSICO E NORTE DA ÁFRICA",
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        }
+      ]
+    }
+  },
+  "map": {
+    "dataFile": "maps_world.js",
+    "focusCountry": "Turkey",
+    "projection": {
+      "minLon": 10,
+      "maxLon": 52,
+      "minLat": 17,
+      "maxLat": 50
+    },
+    "camera": {
+      "startLon": 29.5,
+      "startLat": 40.0,
+      "startZoom": 2.25,
+      "focusZoom": 1.48,
+      "act3StartLon": 28.0,
+      "act3StartLat": 41.2,
+      "act3StartZoom": 1.4,
+      "endLon": 31.5,
+      "endLat": 36.5,
+      "endZoom": 1.05
+    },
+    "cameraWaypoints": [
+      {
+        "t": 20.1,
+        "lon": 26.5,
+        "lat": 41.5,
+        "zoom": 1.42
+      },
+      {
+        "t": 34.57,
+        "lon": 31.0,
+        "lat": 37.5,
+        "zoom": 1.15
+      },
+      {
+        "t": 47.57,
+        "lon": 33.0,
+        "lat": 35.0,
+        "zoom": 1.08
+      },
+      {
+        "t": 57.7,
+        "lon": 31.5,
+        "lat": 36.5,
+        "zoom": 1.05
+      },
+      {
+        "t": 75.33,
+        "lon": 31.5,
+        "lat": 36.5,
+        "zoom": 1.02
+      }
+    ],
+    "focusPoint": {
+      "lon": 29.06,
+      "lat": 40.18
+    },
+    "mountainBelts": [
+      {
+        "lon": 34.0,
+        "lat": 37.3,
+        "rx": 85,
+        "ry": 20,
+        "rot": -0.08,
+        "label": "MONTES TAURO"
+      },
+      {
+        "lon": 24.5,
+        "lat": 45.2,
+        "rx": 85,
+        "ry": 22,
+        "rot": -0.2,
+        "label": "CÁRPATOS"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "ANATÓLIA",
+        "lon": 33.5,
+        "lat": 39.2,
+        "size": 17,
+        "italic": false
+      },
+      {
+        "text": "BÁLCÃS",
+        "lon": 22.8,
+        "lat": 42.6,
+        "size": 16,
+        "italic": false
+      },
+      {
+        "text": "EGITO",
+        "lon": 29.8,
+        "lat": 26.5,
+        "size": 16,
+        "italic": false
+      },
+      {
+        "text": "MESOPOTÂMIA",
+        "lon": 43.2,
+        "lat": 33.8,
+        "size": 15,
+        "italic": false
+      },
+      {
+        "text": "MAR NEGRO",
+        "lon": 34.5,
+        "lat": 43.3,
+        "size": 14,
+        "italic": true
+      },
+      {
+        "text": "MAR MEDITERRÂNEO",
+        "lon": 22.5,
+        "lat": 34.5,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "MAR VERMELHO",
+        "lon": 38.2,
+        "lat": 22.0,
+        "size": 14,
+        "italic": true
+      }
+    ],
+    "homelandPolygon": [
+      [
+        26.0,
+        41.8
+      ],
+      [
+        36.0,
+        41.5
+      ],
+      [
+        36.0,
+        37.0
+      ],
+      [
+        26.5,
+        37.0
+      ]
+    ],
+    "territories": [
+      {
+        "id": "anatolia_nucleo",
+        "label": "Anatólia (Núcleo Otomano)",
+        "year": "1299–1453",
+        "role": "attacker",
+        "revealDir": "fade",
+        "start": 20.1,
+        "end": 22.0,
+        "countries": [
+          "Turkey"
+        ]
+      },
+      {
+        "id": "balcans_grecia",
+        "label": "Bálcãs & Constantinopla (1453)",
+        "year": "1360–1481",
+        "role": "attacked",
+        "revealDir": "west",
+        "start": 22.2,
+        "end": 33.5,
+        "countries": [
+          "Greece",
+          "Bulgaria",
+          "Serbia"
+        ]
+      },
+      {
+        "id": "levante_egito_iraque",
+        "label": "Síria, Egito & Mesopotâmia (Séc. XVI)",
+        "year": "1516–1534",
+        "role": "attacked",
+        "revealDir": "south",
+        "start": 41.8,
+        "end": 46.5,
+        "countries": [
+          "Syria",
+          "Iraq",
+          "Lebanon",
+          "Israel",
+          "Jordan",
+          "Egypt"
+        ]
+      },
+      {
+        "id": "hungria_hejaz",
+        "label": "Hungria, Romênia & Costa do Mar Vermelho",
+        "year": "1526–1566",
+        "role": "allied",
+        "revealDir": "west",
+        "start": 48.0,
+        "end": 56.5,
+        "countries": [
+          "Hungary",
+          "Romania"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "rota_constantinopla_balcans",
+        "label": "Conquista de Constantinopla & Bálcãs (1453)",
+        "style": "solid",
+        "start": 21.3,
+        "end": 33.0,
+        "points": [
+          [
+            29.06,
+            40.18
+          ],
+          [
+            28.98,
+            41.01
+          ],
+          [
+            24.75,
+            42.14
+          ],
+          [
+            20.45,
+            44.82
+          ]
+        ]
+      },
+      {
+        "id": "rota_viena",
+        "label": "Avanço pelo Danúbio até Viena (1529)",
+        "style": "dashed",
+        "start": 38.2,
+        "end": 42.0,
+        "points": [
+          [
+            20.45,
+            44.82
+          ],
+          [
+            19.04,
+            47.5
+          ],
+          [
+            16.37,
+            48.21
+          ]
+        ]
+      },
+      {
+        "id": "rota_egito_levante",
+        "label": "Campanha do Levante ao Cairo (1516–1517)",
+        "style": "solid",
+        "start": 42.2,
+        "end": 46.0,
+        "points": [
+          [
+            35.3,
+            37.0
+          ],
+          [
+            36.3,
+            33.51
+          ],
+          [
+            35.2,
+            31.77
+          ],
+          [
+            31.24,
+            30.04
+          ]
+        ]
+      },
+      {
+        "id": "rota_bagda_mesopotamia",
+        "label": "Campanha da Mesopotâmia (Bagdá, 1534)",
+        "style": "dashed",
+        "start": 44.0,
+        "end": 48.5,
+        "points": [
+          [
+            38.3,
+            38.3
+          ],
+          [
+            43.1,
+            36.34
+          ],
+          [
+            44.37,
+            33.31
+          ]
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "BURSA",
+        "lon": 29.06,
+        "lat": 40.18,
+        "appearAt": 1.8,
+        "major": true
+      },
+      {
+        "name": "CONSTANTINOPLA",
+        "lon": 28.98,
+        "lat": 41.01,
+        "appearAt": 24.2,
+        "major": true
+      },
+      {
+        "name": "BELGRADO",
+        "lon": 20.45,
+        "lat": 44.82,
+        "appearAt": 29.0,
+        "major": false
+      },
+      {
+        "name": "VIENA",
+        "lon": 16.37,
+        "lat": 48.21,
+        "appearAt": 40.5,
+        "major": false
+      },
+      {
+        "name": "CAIRO",
+        "lon": 31.24,
+        "lat": 30.04,
+        "appearAt": 43.4,
+        "major": true
+      },
+      {
+        "name": "BAGDÁ",
+        "lon": 44.37,
+        "lat": 33.31,
+        "appearAt": 44.0,
+        "major": false
+      }
+    ]
+  },
+  "sfxCues": [
+    {
+      "time": 0.55,
+      "type": "paper_slide",
+      "gain": 0.45
+    },
+    {
+      "time": 1.28,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 4.19,
+      "type": "pen_scratch",
+      "gain": 0.45
+    },
+    {
+      "time": 10.4,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 16.27,
+      "type": "highlighter_swipe",
+      "gain": 0.62
+    },
+    {
+      "time": 20.1,
+      "type": "camera_whoosh",
+      "gain": 0.52
+    },
+    {
+      "time": 24.2,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 34.57,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 47.57,
+      "type": "highlighter_swipe",
+      "gain": 0.5
+    },
+    {
+      "time": 57.7,
+      "type": "stamp_tick",
+      "gain": 0.58
+    },
+    {
+      "time": 75.33,
+      "type": "paper_slide",
+      "gain": 0.55
+    }
+  ]
+}

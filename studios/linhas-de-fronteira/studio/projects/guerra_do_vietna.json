@@ -1,0 +1,1781 @@
+{
+  "id": "guerra_do_vietna",
+  "title": "Guerra do Vietnã (1955-1975)",
+  "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+  "duration": 94.37,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitles": {
+    "enabled": true
+  },
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#E3DAC4",
+    "land": "#F6F1E5",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "Em 1954, após derrotar o domínio colonial francês na Indochina, o Vietnã foi dividido ao meio no Paralelo 17, entre um Norte comunista e um Sul apoiado pelos Estados Unidos. Já em 1955, a disputa pela reunificação do país deu início à Guerra do Vietnã. O que Washington enxergava como uma barreira contra o avanço comunista na Guerra Fria revelou-se uma guerra de guerrilha e resistência nacional liderada por Ho Chi Minh na selva. Em 1964, após o incidente do Golfo de Tonquim, os Estados Unidos escalaram o conflito, enviando centenas de milhares de soldados e bombardeando o Norte em peso. Enquanto armas e combatentes desciam pela Trilha Ho Chi Minh cruzando o Laos e o Camboja, a Ofensiva do Tet em 1968 chocou a opinião pública americana e mostrou que a vitória estava longe. Pressionado por protestos internos e custos gigantescos, Washington assinou os Acordos de Paz de Paris em 1973 e retirou suas tropas do território vietnamita. Foram vinte anos de guerra brutal, com mais de sete milhões de toneladas de bombas lançadas e entre dois e três milhões de vietnamitas mortos, além de cinquenta e oito mil soldados americanos. Em 30 de abril de 1975, forças do Norte entraram em Saigon e tomaram o poder. Assim terminou a Guerra do Vietnã, unificando o país sob regime comunista e marcando a maior derrota militar dos Estados Unidos no século vinte.",
+    "voice": "pt-BR-AntonioNeural",
+    "rate": "+0%",
+    "pitch": "-2Hz",
+    "leadIn": 0.65,
+    "autoDuration": true,
+    "segments": [
+      {
+        "id": "cap1_divisao",
+        "start": 0.65,
+        "rate": "+0%",
+        "text": "Em 1954, após derrotar o domínio colonial francês na Indochina, o Vietnã foi dividido ao meio no Paralelo 17, entre um Norte comunista e um Sul apoiado pelos Estados Unidos. Já em 1955, a disputa pela reunificação do país deu início à Guerra do Vietnã."
+      },
+      {
+        "id": "cap2_virada",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "O que Washington enxergava como uma barreira contra o avanço comunista na Guerra Fria revelou-se uma guerra de guerrilha e resistência nacional liderada por Ho Chi Minh na selva."
+      },
+      {
+        "id": "cap3_escalada",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Em 1964, após o incidente do Golfo de Tonquim, os Estados Unidos escalaram o conflito, enviando centenas de milhares de soldados e bombardeando o Norte em peso."
+      },
+      {
+        "id": "cap4_trilha_tet",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Enquanto armas e combatentes desciam pela Trilha Ho Chi Minh cruzando o Laos e o Camboja, a Ofensiva do Tet em 1968 chocou a opinião pública americana e mostrou que a vitória estava longe."
+      },
+      {
+        "id": "cap5_retirada",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Pressionado por protestos internos e custos gigantescos, Washington assinou os Acordos de Paz de Paris em 1973 e retirou suas tropas do território vietnamita."
+      },
+      {
+        "id": "cap6_impacto",
+        "gapBefore": 0.55,
+        "rate": "-2%",
+        "text": "Foram vinte anos de guerra brutal, com mais de sete milhões de toneladas de bombas lançadas e entre dois e três milhões de vietnamitas mortos, além de cinquenta e oito mil soldados americanos."
+      },
+      {
+        "id": "cap7_conclusao",
+        "gapBefore": 0.55,
+        "rate": "-2%",
+        "text": "Em 30 de abril de 1975, forças do Norte entraram em Saigon e tomaram o poder. Assim terminou a Guerra do Vietnã, unificando o país sob regime comunista e marcando a maior derrota militar dos Estados Unidos no século vinte."
+      }
+    ],
+    "audioFile": "assets/audio/guerra_do_vietna_narration.mp3",
+    "mixAudioFile": "assets/audio/guerra_do_vietna_mix.mp3",
+    "voiceEnd": 91.018,
+    "wordTimings": [
+      {
+        "word": "Em",
+        "start": 0.75,
+        "end": 1.358
+      },
+      {
+        "word": "1954",
+        "start": 1.358,
+        "end": 2.575
+      },
+      {
+        "word": "após",
+        "start": 2.85,
+        "end": 3.2
+      },
+      {
+        "word": "derrotar",
+        "start": 3.212,
+        "end": 3.712
+      },
+      {
+        "word": "o",
+        "start": 3.725,
+        "end": 3.763
+      },
+      {
+        "word": "domínio",
+        "start": 3.775,
+        "end": 4.125
+      },
+      {
+        "word": "colonial",
+        "start": 4.137,
+        "end": 4.637
+      },
+      {
+        "word": "francês",
+        "start": 4.65,
+        "end": 5.113
+      },
+      {
+        "word": "na",
+        "start": 5.125,
+        "end": 5.187
+      },
+      {
+        "word": "Indochina",
+        "start": 5.2,
+        "end": 5.737
+      },
+      {
+        "word": "o",
+        "start": 6.062,
+        "end": 6.162
+      },
+      {
+        "word": "Vietnã",
+        "start": 6.175,
+        "end": 6.575
+      },
+      {
+        "word": "foi",
+        "start": 6.588,
+        "end": 6.738
+      },
+      {
+        "word": "dividido",
+        "start": 6.75,
+        "end": 7.187
+      },
+      {
+        "word": "ao",
+        "start": 7.2,
+        "end": 7.275
+      },
+      {
+        "word": "meio",
+        "start": 7.288,
+        "end": 7.538
+      },
+      {
+        "word": "no",
+        "start": 7.55,
+        "end": 7.65
+      },
+      {
+        "word": "Paralelo",
+        "start": 7.663,
+        "end": 8.113
+      },
+      {
+        "word": "17",
+        "start": 8.125,
+        "end": 8.762
+      },
+      {
+        "word": "entre",
+        "start": 9.037,
+        "end": 9.287
+      },
+      {
+        "word": "um",
+        "start": 9.3,
+        "end": 9.4
+      },
+      {
+        "word": "Norte",
+        "start": 9.412,
+        "end": 9.762
+      },
+      {
+        "word": "comunista",
+        "start": 9.775,
+        "end": 10.275
+      },
+      {
+        "word": "e",
+        "start": 10.287,
+        "end": 10.312
+      },
+      {
+        "word": "um",
+        "start": 10.325,
+        "end": 10.45
+      },
+      {
+        "word": "Sul",
+        "start": 10.462,
+        "end": 10.7
+      },
+      {
+        "word": "apoiado",
+        "start": 10.712,
+        "end": 11.25
+      },
+      {
+        "word": "pelos",
+        "start": 11.263,
+        "end": 11.45
+      },
+      {
+        "word": "Estados",
+        "start": 11.462,
+        "end": 11.925
+      },
+      {
+        "word": "Unidos",
+        "start": 11.937,
+        "end": 12.512
+      },
+      {
+        "word": "Já",
+        "start": 13.375,
+        "end": 13.613
+      },
+      {
+        "word": "em",
+        "start": 13.625,
+        "end": 14.254
+      },
+      {
+        "word": "1955",
+        "start": 14.254,
+        "end": 15.512
+      },
+      {
+        "word": "a",
+        "start": 15.738,
+        "end": 15.812
+      },
+      {
+        "word": "disputa",
+        "start": 15.825,
+        "end": 16.35
+      },
+      {
+        "word": "pela",
+        "start": 16.363,
+        "end": 16.538
+      },
+      {
+        "word": "reunificação",
+        "start": 16.55,
+        "end": 17.3
+      },
+      {
+        "word": "do",
+        "start": 17.313,
+        "end": 17.413
+      },
+      {
+        "word": "país",
+        "start": 17.425,
+        "end": 17.775
+      },
+      {
+        "word": "deu",
+        "start": 17.787,
+        "end": 17.937
+      },
+      {
+        "word": "início",
+        "start": 17.95,
+        "end": 18.35
+      },
+      {
+        "word": "à",
+        "start": 18.362,
+        "end": 18.425
+      },
+      {
+        "word": "Guerra",
+        "start": 18.438,
+        "end": 18.75
+      },
+      {
+        "word": "do",
+        "start": 18.763,
+        "end": 18.85
+      },
+      {
+        "word": "Vietnã",
+        "start": 18.862,
+        "end": 19.312
+      },
+      {
+        "word": "O",
+        "start": 20.143,
+        "end": 20.256
+      },
+      {
+        "word": "que",
+        "start": 20.268,
+        "end": 20.418
+      },
+      {
+        "word": "Washington",
+        "start": 20.431,
+        "end": 20.981
+      },
+      {
+        "word": "enxergava",
+        "start": 20.993,
+        "end": 21.555
+      },
+      {
+        "word": "como",
+        "start": 21.568,
+        "end": 21.78
+      },
+      {
+        "word": "uma",
+        "start": 21.793,
+        "end": 21.906
+      },
+      {
+        "word": "barreira",
+        "start": 21.918,
+        "end": 22.318
+      },
+      {
+        "word": "contra",
+        "start": 22.331,
+        "end": 22.581
+      },
+      {
+        "word": "o",
+        "start": 22.593,
+        "end": 22.618
+      },
+      {
+        "word": "avanço",
+        "start": 22.63,
+        "end": 23.018
+      },
+      {
+        "word": "comunista",
+        "start": 23.03,
+        "end": 23.58
+      },
+      {
+        "word": "na",
+        "start": 23.593,
+        "end": 23.705
+      },
+      {
+        "word": "Guerra",
+        "start": 23.718,
+        "end": 24.005
+      },
+      {
+        "word": "Fria",
+        "start": 24.018,
+        "end": 24.28
+      },
+      {
+        "word": "revelou-se",
+        "start": 24.293,
+        "end": 24.855
+      },
+      {
+        "word": "uma",
+        "start": 24.868,
+        "end": 25.018
+      },
+      {
+        "word": "guerra",
+        "start": 25.03,
+        "end": 25.306
+      },
+      {
+        "word": "de",
+        "start": 25.318,
+        "end": 25.406
+      },
+      {
+        "word": "guerrilha",
+        "start": 25.418,
+        "end": 25.843
+      },
+      {
+        "word": "e",
+        "start": 25.855,
+        "end": 25.893
+      },
+      {
+        "word": "resistência",
+        "start": 25.905,
+        "end": 26.53
+      },
+      {
+        "word": "nacional",
+        "start": 26.543,
+        "end": 26.981
+      },
+      {
+        "word": "liderada",
+        "start": 26.993,
+        "end": 27.518
+      },
+      {
+        "word": "por",
+        "start": 27.53,
+        "end": 27.693
+      },
+      {
+        "word": "Ho",
+        "start": 27.705,
+        "end": 27.868
+      },
+      {
+        "word": "Chi",
+        "start": 27.881,
+        "end": 28.118
+      },
+      {
+        "word": "Minh",
+        "start": 28.131,
+        "end": 28.306
+      },
+      {
+        "word": "na",
+        "start": 28.318,
+        "end": 28.455
+      },
+      {
+        "word": "selva",
+        "start": 28.468,
+        "end": 28.943
+      },
+      {
+        "word": "Em",
+        "start": 29.735,
+        "end": 30.335
+      },
+      {
+        "word": "1964",
+        "start": 30.335,
+        "end": 31.535
+      },
+      {
+        "word": "após",
+        "start": 31.798,
+        "end": 32.11
+      },
+      {
+        "word": "o",
+        "start": 32.122,
+        "end": 32.222
+      },
+      {
+        "word": "incidente",
+        "start": 32.235,
+        "end": 32.747
+      },
+      {
+        "word": "do",
+        "start": 32.76,
+        "end": 32.872
+      },
+      {
+        "word": "Golfo",
+        "start": 32.885,
+        "end": 33.197
+      },
+      {
+        "word": "de",
+        "start": 33.21,
+        "end": 33.31
+      },
+      {
+        "word": "Tonquim",
+        "start": 33.323,
+        "end": 33.76
+      },
+      {
+        "word": "os",
+        "start": 34.06,
+        "end": 34.122
+      },
+      {
+        "word": "Estados",
+        "start": 34.135,
+        "end": 34.598
+      },
+      {
+        "word": "Unidos",
+        "start": 34.61,
+        "end": 35.01
+      },
+      {
+        "word": "escalaram",
+        "start": 35.023,
+        "end": 35.573
+      },
+      {
+        "word": "o",
+        "start": 35.585,
+        "end": 35.61
+      },
+      {
+        "word": "conflito",
+        "start": 35.622,
+        "end": 36.172
+      },
+      {
+        "word": "enviando",
+        "start": 36.447,
+        "end": 37.023
+      },
+      {
+        "word": "centenas",
+        "start": 37.035,
+        "end": 37.585
+      },
+      {
+        "word": "de",
+        "start": 37.598,
+        "end": 37.685
+      },
+      {
+        "word": "milhares",
+        "start": 37.697,
+        "end": 38.098
+      },
+      {
+        "word": "de",
+        "start": 38.11,
+        "end": 38.197
+      },
+      {
+        "word": "soldados",
+        "start": 38.21,
+        "end": 38.722
+      },
+      {
+        "word": "e",
+        "start": 38.735,
+        "end": 38.848
+      },
+      {
+        "word": "bombardeando",
+        "start": 38.86,
+        "end": 39.535
+      },
+      {
+        "word": "o",
+        "start": 39.547,
+        "end": 39.56
+      },
+      {
+        "word": "Norte",
+        "start": 39.573,
+        "end": 39.935
+      },
+      {
+        "word": "em",
+        "start": 39.947,
+        "end": 40.035
+      },
+      {
+        "word": "peso",
+        "start": 40.047,
+        "end": 40.41
+      },
+      {
+        "word": "Enquanto",
+        "start": 41.149,
+        "end": 41.699
+      },
+      {
+        "word": "armas",
+        "start": 41.711,
+        "end": 42.011
+      },
+      {
+        "word": "e",
+        "start": 42.024,
+        "end": 42.136
+      },
+      {
+        "word": "combatentes",
+        "start": 42.149,
+        "end": 42.774
+      },
+      {
+        "word": "desciam",
+        "start": 42.787,
+        "end": 43.187
+      },
+      {
+        "word": "pela",
+        "start": 43.199,
+        "end": 43.411
+      },
+      {
+        "word": "Trilha",
+        "start": 43.424,
+        "end": 43.749
+      },
+      {
+        "word": "Ho",
+        "start": 43.761,
+        "end": 43.899
+      },
+      {
+        "word": "Chi",
+        "start": 43.911,
+        "end": 44.124
+      },
+      {
+        "word": "Minh",
+        "start": 44.136,
+        "end": 44.299
+      },
+      {
+        "word": "cruzando",
+        "start": 44.312,
+        "end": 44.762
+      },
+      {
+        "word": "o",
+        "start": 44.774,
+        "end": 44.799
+      },
+      {
+        "word": "Laos",
+        "start": 44.812,
+        "end": 45.087
+      },
+      {
+        "word": "e",
+        "start": 45.099,
+        "end": 45.199
+      },
+      {
+        "word": "o",
+        "start": 45.211,
+        "end": 45.261
+      },
+      {
+        "word": "Camboja",
+        "start": 45.274,
+        "end": 45.849
+      },
+      {
+        "word": "a",
+        "start": 46.124,
+        "end": 46.224
+      },
+      {
+        "word": "Ofensiva",
+        "start": 46.237,
+        "end": 46.874
+      },
+      {
+        "word": "do",
+        "start": 46.887,
+        "end": 46.999
+      },
+      {
+        "word": "Tet",
+        "start": 47.012,
+        "end": 47.124
+      },
+      {
+        "word": "em",
+        "start": 47.137,
+        "end": 47.674
+      },
+      {
+        "word": "1968",
+        "start": 47.674,
+        "end": 48.749
+      },
+      {
+        "word": "chocou",
+        "start": 48.762,
+        "end": 49.111
+      },
+      {
+        "word": "a",
+        "start": 49.124,
+        "end": 49.149
+      },
+      {
+        "word": "opinião",
+        "start": 49.162,
+        "end": 49.574
+      },
+      {
+        "word": "pública",
+        "start": 49.586,
+        "end": 49.961
+      },
+      {
+        "word": "americana",
+        "start": 49.974,
+        "end": 50.537
+      },
+      {
+        "word": "e",
+        "start": 50.549,
+        "end": 50.586
+      },
+      {
+        "word": "mostrou",
+        "start": 50.599,
+        "end": 51.062
+      },
+      {
+        "word": "que",
+        "start": 51.074,
+        "end": 51.162
+      },
+      {
+        "word": "a",
+        "start": 51.174,
+        "end": 51.211
+      },
+      {
+        "word": "vitória",
+        "start": 51.224,
+        "end": 51.649
+      },
+      {
+        "word": "estava",
+        "start": 51.662,
+        "end": 51.974
+      },
+      {
+        "word": "longe",
+        "start": 51.987,
+        "end": 52.424
+      },
+      {
+        "word": "Pressionado",
+        "start": 53.148,
+        "end": 53.748
+      },
+      {
+        "word": "por",
+        "start": 53.761,
+        "end": 53.898
+      },
+      {
+        "word": "protestos",
+        "start": 53.911,
+        "end": 54.411
+      },
+      {
+        "word": "internos",
+        "start": 54.423,
+        "end": 54.935
+      },
+      {
+        "word": "e",
+        "start": 54.948,
+        "end": 55.086
+      },
+      {
+        "word": "custos",
+        "start": 55.098,
+        "end": 55.523
+      },
+      {
+        "word": "gigantescos",
+        "start": 55.535,
+        "end": 56.335
+      },
+      {
+        "word": "Washington",
+        "start": 56.586,
+        "end": 57.198
+      },
+      {
+        "word": "assinou",
+        "start": 57.21,
+        "end": 57.523
+      },
+      {
+        "word": "os",
+        "start": 57.535,
+        "end": 57.585
+      },
+      {
+        "word": "Acordos",
+        "start": 57.598,
+        "end": 58.135
+      },
+      {
+        "word": "de",
+        "start": 58.148,
+        "end": 58.248
+      },
+      {
+        "word": "Paz",
+        "start": 58.261,
+        "end": 58.498
+      },
+      {
+        "word": "de",
+        "start": 58.511,
+        "end": 58.598
+      },
+      {
+        "word": "Paris",
+        "start": 58.61,
+        "end": 58.91
+      },
+      {
+        "word": "em",
+        "start": 58.923,
+        "end": 59.444
+      },
+      {
+        "word": "1973",
+        "start": 59.444,
+        "end": 60.486
+      },
+      {
+        "word": "e",
+        "start": 60.498,
+        "end": 60.598
+      },
+      {
+        "word": "retirou",
+        "start": 60.61,
+        "end": 61.035
+      },
+      {
+        "word": "suas",
+        "start": 61.048,
+        "end": 61.323
+      },
+      {
+        "word": "tropas",
+        "start": 61.335,
+        "end": 61.71
+      },
+      {
+        "word": "do",
+        "start": 61.723,
+        "end": 61.823
+      },
+      {
+        "word": "território",
+        "start": 61.835,
+        "end": 62.323
+      },
+      {
+        "word": "vietnamita",
+        "start": 62.335,
+        "end": 62.948
+      },
+      {
+        "word": "Foram",
+        "start": 63.764,
+        "end": 64.096
+      },
+      {
+        "word": "vinte",
+        "start": 64.108,
+        "end": 64.453
+      },
+      {
+        "word": "anos",
+        "start": 64.466,
+        "end": 64.746
+      },
+      {
+        "word": "de",
+        "start": 64.759,
+        "end": 64.861
+      },
+      {
+        "word": "guerra",
+        "start": 64.874,
+        "end": 65.167
+      },
+      {
+        "word": "brutal",
+        "start": 65.18,
+        "end": 65.613
+      },
+      {
+        "word": "com",
+        "start": 65.92,
+        "end": 66.085
+      },
+      {
+        "word": "mais",
+        "start": 66.098,
+        "end": 66.353
+      },
+      {
+        "word": "de",
+        "start": 66.366,
+        "end": 66.481
+      },
+      {
+        "word": "sete",
+        "start": 66.494,
+        "end": 66.851
+      },
+      {
+        "word": "milhões",
+        "start": 66.863,
+        "end": 67.259
+      },
+      {
+        "word": "de",
+        "start": 67.272,
+        "end": 67.361
+      },
+      {
+        "word": "toneladas",
+        "start": 67.374,
+        "end": 67.948
+      },
+      {
+        "word": "de",
+        "start": 67.96,
+        "end": 68.05
+      },
+      {
+        "word": "bombas",
+        "start": 68.062,
+        "end": 68.445
+      },
+      {
+        "word": "lançadas",
+        "start": 68.458,
+        "end": 69.019
+      },
+      {
+        "word": "e",
+        "start": 69.032,
+        "end": 69.147
+      },
+      {
+        "word": "entre",
+        "start": 69.159,
+        "end": 69.402
+      },
+      {
+        "word": "dois",
+        "start": 69.415,
+        "end": 69.657
+      },
+      {
+        "word": "e",
+        "start": 69.67,
+        "end": 69.81
+      },
+      {
+        "word": "três",
+        "start": 69.823,
+        "end": 70.103
+      },
+      {
+        "word": "milhões",
+        "start": 70.116,
+        "end": 70.55
+      },
+      {
+        "word": "de",
+        "start": 70.562,
+        "end": 70.652
+      },
+      {
+        "word": "vietnamitas",
+        "start": 70.665,
+        "end": 71.341
+      },
+      {
+        "word": "mortos",
+        "start": 71.353,
+        "end": 71.876
+      },
+      {
+        "word": "além",
+        "start": 72.157,
+        "end": 72.399
+      },
+      {
+        "word": "de",
+        "start": 72.412,
+        "end": 72.527
+      },
+      {
+        "word": "cinquenta",
+        "start": 72.54,
+        "end": 73.024
+      },
+      {
+        "word": "e",
+        "start": 73.037,
+        "end": 73.062
+      },
+      {
+        "word": "oito",
+        "start": 73.075,
+        "end": 73.305
+      },
+      {
+        "word": "mil",
+        "start": 73.318,
+        "end": 73.509
+      },
+      {
+        "word": "soldados",
+        "start": 73.522,
+        "end": 74.019
+      },
+      {
+        "word": "americanos",
+        "start": 74.032,
+        "end": 74.874
+      },
+      {
+        "word": "Em",
+        "start": 75.685,
+        "end": 76.014
+      },
+      {
+        "word": "30",
+        "start": 76.014,
+        "end": 76.342
+      },
+      {
+        "word": "de",
+        "start": 76.342,
+        "end": 76.671
+      },
+      {
+        "word": "abril",
+        "start": 76.671,
+        "end": 77.492
+      },
+      {
+        "word": "de",
+        "start": 77.492,
+        "end": 77.821
+      },
+      {
+        "word": "1975",
+        "start": 77.821,
+        "end": 78.478
+      },
+      {
+        "word": "forças",
+        "start": 78.784,
+        "end": 79.205
+      },
+      {
+        "word": "do",
+        "start": 79.218,
+        "end": 79.32
+      },
+      {
+        "word": "Norte",
+        "start": 79.333,
+        "end": 79.716
+      },
+      {
+        "word": "entraram",
+        "start": 79.728,
+        "end": 80.086
+      },
+      {
+        "word": "em",
+        "start": 80.098,
+        "end": 80.175
+      },
+      {
+        "word": "Saigon",
+        "start": 80.188,
+        "end": 80.698
+      },
+      {
+        "word": "e",
+        "start": 80.711,
+        "end": 80.762
+      },
+      {
+        "word": "tomaram",
+        "start": 80.774,
+        "end": 81.17
+      },
+      {
+        "word": "o",
+        "start": 81.182,
+        "end": 81.221
+      },
+      {
+        "word": "poder",
+        "start": 81.233,
+        "end": 81.603
+      },
+      {
+        "word": "Assim",
+        "start": 82.485,
+        "end": 82.918
+      },
+      {
+        "word": "terminou",
+        "start": 82.931,
+        "end": 83.314
+      },
+      {
+        "word": "a",
+        "start": 83.326,
+        "end": 83.403
+      },
+      {
+        "word": "Guerra",
+        "start": 83.416,
+        "end": 83.696
+      },
+      {
+        "word": "do",
+        "start": 83.709,
+        "end": 83.798
+      },
+      {
+        "word": "Vietnã",
+        "start": 83.811,
+        "end": 84.27
+      },
+      {
+        "word": "unificando",
+        "start": 84.627,
+        "end": 85.252
+      },
+      {
+        "word": "o",
+        "start": 85.265,
+        "end": 85.291
+      },
+      {
+        "word": "país",
+        "start": 85.303,
+        "end": 85.712
+      },
+      {
+        "word": "sob",
+        "start": 85.724,
+        "end": 85.928
+      },
+      {
+        "word": "regime",
+        "start": 85.941,
+        "end": 86.375
+      },
+      {
+        "word": "comunista",
+        "start": 86.388,
+        "end": 86.923
+      },
+      {
+        "word": "e",
+        "start": 86.936,
+        "end": 86.962
+      },
+      {
+        "word": "marcando",
+        "start": 86.974,
+        "end": 87.446
+      },
+      {
+        "word": "a",
+        "start": 87.459,
+        "end": 87.484
+      },
+      {
+        "word": "maior",
+        "start": 87.497,
+        "end": 87.829
+      },
+      {
+        "word": "derrota",
+        "start": 87.842,
+        "end": 88.237
+      },
+      {
+        "word": "militar",
+        "start": 88.25,
+        "end": 88.747
+      },
+      {
+        "word": "dos",
+        "start": 88.76,
+        "end": 88.875
+      },
+      {
+        "word": "Estados",
+        "start": 88.888,
+        "end": 89.385
+      },
+      {
+        "word": "Unidos",
+        "start": 89.398,
+        "end": 89.882
+      },
+      {
+        "word": "no",
+        "start": 89.895,
+        "end": 89.984
+      },
+      {
+        "word": "século",
+        "start": 89.997,
+        "end": 90.456
+      },
+      {
+        "word": "vinte",
+        "start": 90.469,
+        "end": 90.877
+      }
+    ],
+    "segmentBounds": [
+      {
+        "id": "cap1_divisao",
+        "start": 0.65,
+        "speechStart": 0.75,
+        "speechEnd": 19.312,
+        "end": 19.493
+      },
+      {
+        "id": "cap2_virada",
+        "start": 20.043,
+        "speechStart": 20.143,
+        "speechEnd": 28.943,
+        "end": 29.085
+      },
+      {
+        "id": "cap3_escalada",
+        "start": 29.635,
+        "speechStart": 29.735,
+        "speechEnd": 40.41,
+        "end": 40.549
+      },
+      {
+        "id": "cap4_trilha_tet",
+        "start": 41.049,
+        "speechStart": 41.149,
+        "speechEnd": 52.424,
+        "end": 52.548
+      },
+      {
+        "id": "cap5_retirada",
+        "start": 53.048,
+        "speechStart": 53.148,
+        "speechEnd": 62.948,
+        "end": 63.113
+      },
+      {
+        "id": "cap6_impacto",
+        "start": 63.663,
+        "speechStart": 63.764,
+        "speechEnd": 74.874,
+        "end": 75.034
+      },
+      {
+        "id": "cap7_conclusao",
+        "start": 75.584,
+        "speechStart": 75.685,
+        "speechEnd": 90.877,
+        "end": 91.018
+      }
+    ]
+  },
+  "assets": {
+    "portraitCutout": "assets/ho_chi_minh_cutout.png",
+    "portraitScale": 0.7,
+    "documentStamp": "HANÓI · 1955–1975",
+    "documentTitle": "RESISTÊNCIA NA SELVA",
+    "documentExcerpt": "“Diante da maior potência militar do mundo, o Vietnã do Norte e o Vietcongue combinaram guerrilha, túneis e logística pela Indochina.”",
+    "documentMeta": "ARQUIVO HISTÓRICO · SUDESTE ASIÁTICO · SÉC. XX"
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 19.65,
+      "atlasHeader": "ATLAS HISTÓRICO · SUDESTE ASIÁTICO",
+      "regionLabel": "VIETNÃ · PARALELO 17",
+      "coordinates": "17.0°N · 107.1°E · INDOCHINA",
+      "bigYear": "1955",
+      "yearAppearAt": 1.36,
+      "caption": "1955 · PAÍS DIVIDIDO ENTRE NORTE E SUL",
+      "callouts": [
+        {
+          "start": 6.17,
+          "end": 19.31,
+          "style": "note",
+          "kicker": "1954–1955 · GENEBRA",
+          "headline": "PARALELO 17",
+          "sub": "NORTE COMUNISTA CONTRA O SUL APOIADO PELOS EUA",
+          "x": 540,
+          "y": 445,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "start": 19.65,
+      "end": 29.4,
+      "initialTag": "CONTESTAÇÃO GLOBAL · GUERRA FRIA",
+      "initialName": "CONTENÇÃO DA GUERRA FRIA",
+      "finalName": "GUERRA DE GUERRILHA",
+      "transformAt": 24.29,
+      "highlightAt": 25.03,
+      "roleTag": "HO CHI MINH · VIETCONGUE · INDOCHINA"
+    },
+    "act3": {
+      "start": 29.4,
+      "end": 94.37,
+      "mapHeader": "TEATRO DA INDOCHINA · 1955–1975",
+      "mapTitle": "GUERRA DO VIETNÃ",
+      "legendAttacker": "VIETNÃ DO NORTE",
+      "legendTerritory": "VIETNÃ DO SUL & CORREDOR",
+      "legendRoutes": "OFENSIVAS & TRILHA",
+      "legendDashed": "LINHA TRACEJADA: BOMBARDEIOS EUA (1964–1968)",
+      "endCardAt": 82.48,
+      "holdSeconds": 2.8,
+      "finalTitle": "Guerra do Vietnã",
+      "finalSubtitle": "1955–1975 · UNIFICAÇÃO E IMPACTO GLOBAL",
+      "endDocStamp": "SAIGON · 1975",
+      "endDocTitle": "UNIFICAÇÃO DO VIETNÃ",
+      "endDocExcerpt": "Após a retirada americana em 1973 e a queda de Saigon em 1975, o país reunificou-se após vinte anos de guerra.",
+      "endDocMeta": "ARQUIVO HISTÓRICO · GUERRA FRIA NA ÁSIA",
+      "yearStart": 1955,
+      "yearEnd": 1975,
+      "callouts": [
+        {
+          "start": 29.73,
+          "end": 40.41,
+          "style": "note",
+          "kicker": "1964–1965 · ESCALADA AMERICANA",
+          "headline": "GOLFO DE TONQUIM",
+          "sub": "EUA ENVIAM TROPAS E BOMBARDEIAM O NORTE",
+          "x": 455,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "start": 41.15,
+          "end": 52.42,
+          "style": "note",
+          "kicker": "1968 · VIRADA POLÍTICA",
+          "headline": "TRILHA & OFENSIVA DO TET",
+          "sub": "ROTAS PELO LAOS E CAMBOJA ABALAM WASHINGTON",
+          "x": 455,
+          "y": 385,
+          "rot": 0.012
+        },
+        {
+          "start": 53.15,
+          "end": 62.95,
+          "style": "note",
+          "kicker": "1973 · ACORDOS DE PARIS",
+          "headline": "RETIRADA DOS EUA",
+          "sub": "TROPAS AMERICANAS DEIXAM O VIETNÃ DO SUL",
+          "x": 455,
+          "y": 385,
+          "rot": -0.01
+        },
+        {
+          "start": 63.76,
+          "end": 74.87,
+          "style": "stat",
+          "kicker": "1955–1975 · MAIS DE 7 MILHÕES DE TONELADAS DE BOMBAS",
+          "headline": "2 A 3 MILHÕES DE MORTOS",
+          "sub": "ALÉM DE 58 MIL SOLDADOS NORTE-AMERICANOS",
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        }
+      ]
+    }
+  },
+  "map": {
+    "dataFile": "maps_world.js",
+    "focusCountry": "Vietnam",
+    "projection": {
+      "minLon": 96,
+      "maxLon": 116,
+      "minLat": 7,
+      "maxLat": 25
+    },
+    "camera": {
+      "startLon": 106.2,
+      "startLat": 16.5,
+      "startZoom": 2.0,
+      "focusZoom": 1.35,
+      "act3StartLon": 105.8,
+      "act3StartLat": 18.2,
+      "act3StartZoom": 1.42,
+      "endLon": 105.8,
+      "endLat": 15.8,
+      "endZoom": 1.18
+    },
+    "cameraWaypoints": [
+      {
+        "t": 29.4,
+        "lon": 105.8,
+        "lat": 18.2,
+        "zoom": 1.42
+      },
+      {
+        "t": 41.15,
+        "lon": 105.2,
+        "lat": 15.2,
+        "zoom": 1.45
+      },
+      {
+        "t": 53.15,
+        "lon": 106.2,
+        "lat": 13.5,
+        "zoom": 1.45
+      },
+      {
+        "t": 63.76,
+        "lon": 105.5,
+        "lat": 16.0,
+        "zoom": 1.2
+      },
+      {
+        "t": 75.58,
+        "lon": 106.4,
+        "lat": 13.0,
+        "zoom": 1.35
+      },
+      {
+        "t": 82.48,
+        "lon": 105.8,
+        "lat": 15.8,
+        "zoom": 1.18
+      }
+    ],
+    "focusPoint": {
+      "lon": 107.1,
+      "lat": 17.0
+    },
+    "mountainBelts": [
+      {
+        "lon": 104.8,
+        "lat": 18.2,
+        "rx": 70,
+        "ry": 22,
+        "rot": 0.45,
+        "label": "CORDILHEIRA ANAMITA"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "VIETNÃ DO NORTE",
+        "lon": 105.4,
+        "lat": 21.4,
+        "size": 15,
+        "italic": false
+      },
+      {
+        "text": "VIETNÃ DO SUL",
+        "lon": 108.4,
+        "lat": 12.6,
+        "size": 15,
+        "italic": false
+      },
+      {
+        "text": "LAOS",
+        "lon": 102.6,
+        "lat": 18.8,
+        "size": 15,
+        "italic": false
+      },
+      {
+        "text": "CAMBOJA",
+        "lon": 104.8,
+        "lat": 12.6,
+        "size": 15,
+        "italic": false
+      },
+      {
+        "text": "MAR DA CHINA MERIDIONAL",
+        "lon": 112.2,
+        "lat": 15.5,
+        "size": 14,
+        "italic": true
+      },
+      {
+        "text": "GOLFO DE TONQUIM",
+        "lon": 108.1,
+        "lat": 19.8,
+        "size": 13,
+        "italic": true
+      }
+    ],
+    "homelandPolygon": [
+      [
+        102.5,
+        23.0
+      ],
+      [
+        109.5,
+        22.0
+      ],
+      [
+        109.5,
+        9.0
+      ],
+      [
+        104.0,
+        9.0
+      ]
+    ],
+    "territories": [
+      {
+        "id": "vietna_norte",
+        "label": "Vietnã do Norte (Hanói)",
+        "year": "1955",
+        "role": "attacker",
+        "revealDir": "fade",
+        "start": 29.4,
+        "end": 31.2,
+        "countries": [
+          "Vietnam"
+        ],
+        "clipBounds": {
+          "minLon": 101.5,
+          "maxLon": 110.5,
+          "minLat": 17.0,
+          "maxLat": 24.0
+        }
+      },
+      {
+        "id": "vietna_sul",
+        "label": "Vietnã do Sul (Saigon / Apoio EUA)",
+        "year": "1955–1973",
+        "role": "allied",
+        "revealDir": "north",
+        "start": 31.4,
+        "end": 39.5,
+        "countries": [
+          "Vietnam"
+        ],
+        "clipBounds": {
+          "minLon": 102.0,
+          "maxLon": 110.5,
+          "minLat": 8.0,
+          "maxLat": 17.0
+        }
+      },
+      {
+        "id": "laos_camboja_trilha",
+        "label": "Corredor da Trilha Ho Chi Minh (Laos e Camboja)",
+        "year": "1965–1971",
+        "role": "attacked",
+        "revealDir": "south",
+        "start": 43.42,
+        "end": 51.5,
+        "countries": [
+          "Laos",
+          "Cambodia"
+        ]
+      },
+      {
+        "id": "vietna_unificado",
+        "label": "Vietnã Unificado (Queda de Saigon)",
+        "year": "1975",
+        "role": "attacked",
+        "revealDir": "south",
+        "start": 76.0,
+        "end": 82.0,
+        "countries": [
+          "Vietnam"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "rota_tonquim_eua",
+        "label": "Desembarque e Bombardeios dos EUA (1964–1968)",
+        "style": "dashed",
+        "start": 32.88,
+        "end": 40.4,
+        "points": [
+          [
+            112.5,
+            16.0
+          ],
+          [
+            108.9,
+            16.05
+          ],
+          [
+            107.6,
+            19.6
+          ],
+          [
+            105.85,
+            21.03
+          ]
+        ]
+      },
+      {
+        "id": "rota_trilha_ho_chi_minh",
+        "label": "Trilha Ho Chi Minh (Suprimentos ao Sul)",
+        "style": "solid",
+        "start": 43.42,
+        "end": 51.5,
+        "points": [
+          [
+            105.85,
+            21.03
+          ],
+          [
+            104.6,
+            18.4
+          ],
+          [
+            106.1,
+            15.2
+          ],
+          [
+            106.5,
+            13.0
+          ],
+          [
+            106.63,
+            10.82
+          ]
+        ]
+      },
+      {
+        "id": "rota_queda_saigon",
+        "label": "Ofensiva Final sobre Saigon (1975)",
+        "style": "solid",
+        "start": 75.69,
+        "end": 81.8,
+        "points": [
+          [
+            107.6,
+            16.46
+          ],
+          [
+            108.2,
+            16.05
+          ],
+          [
+            108.05,
+            12.67
+          ],
+          [
+            106.63,
+            10.82
+          ]
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "HANÓI",
+        "lon": 105.85,
+        "lat": 21.03,
+        "appearAt": 2.0,
+        "major": true
+      },
+      {
+        "name": "PARALELO 17",
+        "lon": 107.1,
+        "lat": 17.0,
+        "appearAt": 4.5,
+        "major": false
+      },
+      {
+        "name": "HUẾ",
+        "lon": 107.59,
+        "lat": 16.46,
+        "appearAt": 46.0,
+        "major": false
+      },
+      {
+        "name": "DA NANG",
+        "lon": 108.2,
+        "lat": 16.05,
+        "appearAt": 34.0,
+        "major": false
+      },
+      {
+        "name": "SAIGON",
+        "lon": 106.63,
+        "lat": 10.82,
+        "appearAt": 3.5,
+        "major": true
+      }
+    ]
+  },
+  "sfxCues": [
+    {
+      "time": 0.55,
+      "type": "paper_slide",
+      "gain": 0.45
+    },
+    {
+      "time": 1.36,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 6.17,
+      "type": "pen_scratch",
+      "gain": 0.45
+    },
+    {
+      "time": 19.65,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 25.03,
+      "type": "highlighter_swipe",
+      "gain": 0.62
+    },
+    {
+      "time": 29.4,
+      "type": "camera_whoosh",
+      "gain": 0.52
+    },
+    {
+      "time": 32.88,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 43.42,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 53.15,
+      "type": "highlighter_swipe",
+      "gain": 0.5
+    },
+    {
+      "time": 63.76,
+      "type": "stamp_tick",
+      "gain": 0.58
+    },
+    {
+      "time": 76.01,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 82.48,
+      "type": "paper_slide",
+      "gain": 0.55
+    }
+  ]
+}
