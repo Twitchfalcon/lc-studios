@@ -1,17 +1,17 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-08T07:28:24",
-  "updatedAtLabel": "08/12/2026 às 07:28",
+  "updatedAt": "2026-12-08T07:38:38",
+  "updatedAtLabel": "08/12/2026 às 07:38",
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
     "views": 1736,
-    "followers": 7,
-    "likes": 97,
+    "followers": 42,
+    "likes": 403,
     "comments": 0,
-    "onlineApis": 1
+    "onlineApis": 2
   },
   "channels": [
     {
@@ -29,14 +29,14 @@
       "queueLabel": "0/90 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "08/12/2026 às 07:28",
+        "collectedAt": "08/12/2026 às 07:38",
         "totals": {
-          "followers": 7,
+          "followers": 42,
           "views": 1736,
-          "likes": 97,
+          "likes": 403,
           "comments": 0,
-          "posts": 10,
-          "onlineCount": 1
+          "posts": 16,
+          "onlineCount": 2
         },
         "platforms": {
           "youtube": {
@@ -82,7 +82,7 @@
                 "id": "4llJKg7-SAE",
                 "title": "Como foi a divisão da Alemanha",
                 "publishedAt": "2026-12-07",
-                "views": 212,
+                "views": 209,
                 "likes": 8,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=4llJKg7-SAE"
@@ -106,15 +106,76 @@
                 "url": "https://www.youtube.com/watch?v=w7bW-XxywR4"
               }
             ],
-            "syncedAt": "08/12/2026 07:28"
+            "syncedAt": "08/12/2026 07:38"
           },
           "instagram": {
             "platform": "instagram",
-            "status": "blocked",
-            "statusLabel": "Token Meta Bloqueado",
+            "status": "online",
+            "statusLabel": "API Online",
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
-            "note": "API access blocked. (code 200, subcode 5258005)"
+            "followers": 35,
+            "views": 0,
+            "likes": 306,
+            "comments": 0,
+            "posts": 6,
+            "topContent": [
+              {
+                "id": "18197380183395122",
+                "title": "📍 No início do século XIII, as estepes da Mongólia eram fragmentadas por tribos nômades em",
+                "publishedAt": "2026-12-05",
+                "views": 0,
+                "likes": 88,
+                "comments": 0,
+                "url": "https://www.instagram.com/reel/DgjSPnuBRZR/"
+              },
+              {
+                "id": "17897978889436210",
+                "title": "📍 Em 1803, a Europa mergulhou em doze anos de conflitos que mudaram para sempre o mapa do ",
+                "publishedAt": "2026-12-05",
+                "views": 0,
+                "likes": 69,
+                "comments": 0,
+                "url": "https://www.instagram.com/reel/DgkmefOPZSJ/"
+              },
+              {
+                "id": "18384552667214311",
+                "title": "Em 334 a.C., um jovem rei macedônio de apenas 22 anos cruzou o Estreito de Dardanelos à fr",
+                "publishedAt": "2026-12-06",
+                "views": 0,
+                "likes": 67,
+                "comments": 0,
+                "url": "https://www.instagram.com/reel/DgnJEvmADnO/"
+              },
+              {
+                "id": "18254269654312316",
+                "title": "📍 Em 1º de setembro de 1939, tanques e aviões alemães cruzaram a fronteira da Polônia e de",
+                "publishedAt": "2026-12-04",
+                "views": 0,
+                "likes": 40,
+                "comments": 0,
+                "url": "https://www.instagram.com/reel/DghoKplBiI_/"
+              },
+              {
+                "id": "17915150988301602",
+                "title": "Em 1337, a disputa pela coroa francesa e por territórios estratégicos como a Aquitânia e F",
+                "publishedAt": "2026-12-07",
+                "views": 0,
+                "likes": 34,
+                "comments": 0,
+                "url": "https://www.instagram.com/reel/DgpZEBeTiHE/"
+              },
+              {
+                "id": "17935180875165652",
+                "title": "Em junho de 1914, o atentado de Sarajevo desencadeou uma reação em cadeia que arrastou a E",
+                "publishedAt": "2026-12-04",
+                "views": 0,
+                "likes": 8,
+                "comments": 0,
+                "url": "https://www.instagram.com/reel/DggYvp7JCyn/"
+              }
+            ],
+            "syncedAt": "08/12/2026 07:38"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -172,7 +233,7 @@
       "queueTotal": 9,
       "queueLabel": "9 ideias no backlog",
       "social": {
-        "collectedAt": "08/12/2026 às 07:28",
+        "collectedAt": "08/12/2026 às 07:38",
         "totals": {
           "followers": 0,
           "views": 0,

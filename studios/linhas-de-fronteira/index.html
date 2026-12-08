@@ -455,16 +455,18 @@
       .lightbox { padding: 12px; }
     }
     @media (max-width: 600px) {
+      html, body { max-width: 100%; overflow-x: hidden; }
       .brand-sub { display: none; }
       .btn { min-height: 38px; padding: 8px 12px; }
-      .box { padding: 13px; }
+      .box { padding: 13px; min-width: 0; }
       .detail-header { flex-direction: column; gap: 10px; padding-bottom: 12px; margin-bottom: 14px; }
-      .thumbs-row { grid-template-columns: 1fr; }
-      .assets-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+      .thumbs-row { grid-template-columns: minmax(0, 1fr); }
+      .social-platforms-grid, .auto-top-grid { grid-template-columns: minmax(0, 1fr) !important; }
+      .assets-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
       .asset-checker { height: 145px; padding: 10px; }
       .asset-foot { padding: 8px; font-size: 11px; flex-wrap: wrap; }
       .ep-item { width: 235px; }
-      textarea.desc-box { min-height: 180px; font-size: 14px; }
+      textarea.desc-box { min-height: 180px; font-size: 16px; }
     }
   </style>
 </head>
