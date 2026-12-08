@@ -2,30 +2,43 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
-  <title>Callback OAuth — Linhas de Fronteira Studio</title>
-  <link rel="icon" href="favicon.ico" />
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Callback OAuth TikTok — LC STUDIOS</title>
   <style>
-    body { font-family: system-ui, sans-serif; background: #F3EDE0; color: #161614; max-width: 680px; margin: 60px auto; padding: 0 20px; }
-    code { display: block; background: #EAE0CA; padding: 14px; border: 1px solid #161614; word-break: break-all; margin: 16px 0; }
+    body { font-family: system-ui, -apple-system, sans-serif; background: #09090c; color: #f6f6f9; max-width: 680px; margin: 48px auto; padding: 0 20px; }
+    .card { background: #14141b; border: 1px solid #2b2b3a; border-radius: 16px; padding: 24px; }
+    code { display: block; background: #0c0c10; color: #f6cf3b; padding: 14px; border: 1px solid #323244; border-radius: 10px; word-break: break-all; margin: 14px 0; font-size: 13px; }
+    button { background: #ffffff; color: #09090c; border: 0; border-radius: 10px; padding: 10px 18px; font-weight: 800; font-size: 14px; cursor: pointer; }
+    button:hover { background: #e5e5ec; }
+    .muted { color: #9898aa; font-size: 14px; line-height: 1.5; }
   </style>
 </head>
 <body>
-  <h1>Autorização recebida — Linhas de Fronteira Studio</h1>
-  <p id="status">Redirecionando para o aplicativo local em <code>127.0.0.1:8791</code>...</p>
-  <div id="fallback" style="display:none;">
-    <p>Se o redirecionamento automático não concluiu, copie o código abaixo:</p>
-    <code id="codeBox"></code>
+  <div class="card">
+    <h1 style="margin-top:0;letter-spacing:0.06em;">LC STUDIOS · TikTok OAuth</h1>
+    <p id="status" class="muted">Verificando retorno do TikTok...</p>
+    <div id="result" style="display:none;">
+      <p class="muted">Copie o código abaixo e cole no chat para finalizar a conexão automática do TikTok (sem localhost):</p>
+      <code id="codeBox"></code>
+      <button id="copyBtn" onclick="copyCode()">📋 Copiar Código</button>
+    </div>
   </div>
   <script>
-    const qs = window.location.search || "";
-    const params = new URLSearchParams(qs);
+    const params = new URLSearchParams(window.location.search || "");
     const code = params.get("code");
     const err = params.get("error_description") || params.get("error");
-    if (code || err) {
-      document.getElementById("codeBox").textContent = code || ("Erro: " + err);
-      document.getElementById("fallback").style.display = "block";
-      window.location.href = "http://127.0.0.1:8791/callback" + qs;
+    function copyCode() {
+      const txt = document.getElementById("codeBox").textContent;
+      navigator.clipboard.writeText(txt).then(() => {
+        document.getElementById("copyBtn").textContent = "✅ Código copiado!";
+      });
+    }
+    if (code) {
+      document.getElementById("status").textContent = "✅ Autorização recebida com sucesso!";
+      document.getElementById("codeBox").textContent = code;
+      document.getElementById("result").style.display = "block";
+    } else if (err) {
+      document.getElementById("status").textContent = "❌ Erro retornado pelo TikTok: " + err;
     } else {
       document.getElementById("status").textContent = "Aguardando retorno OAuth do TikTok.";
     }

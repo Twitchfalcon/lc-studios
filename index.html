@@ -1220,7 +1220,7 @@
         const statsHtml = isOnline
           ? `
             <div class="api-stats">
-              <div class="api-stat"><strong>${fmtNum(p.views)}</strong><span>Views</span></div>
+              <div class="api-stat"><strong>${p.views === null || p.views === undefined ? '—' : fmtNum(p.views)}</strong><span>${p.views === null || p.views === undefined ? 'Views (ativar insights)' : 'Views'}</span></div>
               <div class="api-stat"><strong>${fmtNum(p.followers)}</strong><span>${d.key === 'youtube' ? 'Inscritos' : 'Seguidores'}</span></div>
               <div class="api-stat"><strong>${fmtNum(p.likes)}</strong><span>Curtidas</span></div>
               <div class="api-stat"><strong>${fmtNum(p.comments)}</strong><span>Comentários (${fmtNum(p.posts)} posts)</span></div>
@@ -1232,7 +1232,7 @@
                   ${p.topContent.slice(0, 4).map((v) => `
                     <a class="top-vid-link" href="${esc(v.url || '#')}" target="_blank" rel="noopener">
                       <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600;">${esc(v.title)}</span>
-                      <span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--gold);flex-shrink:0;">${fmtNum(v.views)} views · ❤ ${fmtNum(v.likes)}</span>
+                      <span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--gold);flex-shrink:0;">${v.views === null || v.views === undefined ? '' : fmtNum(v.views) + ' views · '}❤ ${fmtNum(v.likes)}</span>
                     </a>
                   `).join('')}
                 </div>
