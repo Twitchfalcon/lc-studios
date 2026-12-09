@@ -875,7 +875,7 @@
               </div>
             </div>
             <div class="hero-meta">
-              <div class="status-chip"><span class="pulse"></span> PORTAL ONLINE · ATIVO</div>
+              <div class="status-chip"><span class="pulse"></span> PORTAL ONLINE · AUTO-SYNC 30M</div>
               <div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--muted);" id="lastUpdated">Atualizando catálogo...</div>
             </div>
           </div>
@@ -912,7 +912,8 @@
                 <option value="linhas-de-fronteira">Canal: Linhas de Fronteira</option>
                 <option value="fatos-em-papel">Canal: Fatos em Papel</option>
               </select>
-              <span class="sec-hint" id="metricsSyncTime">COLETA AUTOMÁTICA VIA API</span>
+              <button id="btnRefreshMetrics" class="lc-btn" style="padding:6px 10px;" onclick="loadInfo(true)">↻ Atualizar</button>
+              <span class="sec-hint" id="metricsSyncTime">AUTO-SYNC 30 MIN · 0 TOKENS</span>
             </div>
           </div>
 
@@ -1174,13 +1175,27 @@
       return String(s ?? '').replace(/[&<>"']/g, (m) => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
     }
 
+    const AUTO_REFRESH_MS = 30 * 60 * 1000;
+    let LAST_FETCH_TS = 0;
+
     async function loadInfo(forceReload = false) {
+      const btn = document.getElementById('btnRefreshMetrics');
+      if (btn && forceReload) {
+        btn.disabled = true;
+        btn.textContent = '↻ Atualizando...';
+      }
       try {
-        const res = await fetch('./lc_info.json' + (forceReload ? '?t=' + Date.now() : ''));
+        const res = await fetch('./lc_info.json?t=' + Date.now(), { cache: 'no-store' });
         const data = await res.json();
+        LAST_FETCH_TS = Date.now();
         renderInfo(data);
       } catch (err) {
         document.getElementById('lastUpdated').textContent = 'Erro ao carregar lc_info.json';
+      } finally {
+        if (btn) {
+          btn.disabled = false;
+          btn.textContent = '↻ Atualizar';
+        }
       }
     }
 
@@ -1196,9 +1211,11 @@
       const soc = (ch && ch.social) || { totals: {}, platforms: {} };
       const tot = soc.totals || {};
 
+      const syncInfo = LAST_DATA.autoSync || {};
+      const nextTag = syncInfo.nextSyncLabel ? ` · PRÓX. ${syncInfo.nextSyncLabel}` : '';
       document.getElementById('metricsSyncTime').textContent = soc.collectedAt
-        ? `SINCRONIZADO EM ${soc.collectedAt.toUpperCase()}`
-        : 'COLETA AUTOMÁTICA VIA API';
+        ? `SYNC ${soc.collectedAt.toUpperCase()}${nextTag} (0 TOKENS)`
+        : 'AUTO-SYNC 30 MIN · 0 TOKENS';
 
       document.getElementById('socViews').textContent = fmtNum(tot.views || 0);
       document.getElementById('socFollowers').textContent = fmtNum(tot.followers || 0);
@@ -1260,7 +1277,10 @@
       const ldf = data.channels.find((c) => c.id === 'linhas-de-fronteira') || {};
       const c2 = data.channels.find((c) => c.id === 'fatos-em-papel' || c.id === 'canal-2') || {};
 
-      document.getElementById('lastUpdated').textContent = `Atualizado em ${data.updatedAtLabel || 'agora'}`;
+      const syncMeta = data.autoSync || {};
+      document.getElementById('lastUpdated').textContent = syncMeta.enabled
+        ? `Atualizado em ${data.updatedAtLabel || 'agora'} · Auto-sync ${syncMeta.intervalMinutes || 30}m (0 tokens)`
+        : `Atualizado em ${data.updatedAtLabel || 'agora'}`;
       document.getElementById('pillChannels').textContent = `${data.channels.length} canais`;
       document.getElementById('pillLdfCount').textContent = `${ldf.videosReady ?? 0} vídeos`;
       document.getElementById('pillC2Count').textContent = `${c2.videosReady ?? 0} vídeo${(c2.videosReady ?? 0) === 1 ? '' : 's'}`;
@@ -1321,9 +1341,11 @@
 
       // Infrastructure / Analytics
       const infra = data.infra || {};
+      const autoSync = data.autoSync || {};
       document.getElementById('infraList').innerHTML = [
         ['Marca / Central', 'LC STUDIOS'],
         ['Canais Ativos', `${data.channels.length} estúdios isolados`],
+        ['Auto-Sync Canais', autoSync.enabled ? `A cada ${autoSync.intervalMinutes || 30} min (0 tokens · local)` : 'Manual'],
         ['Mapa Global', 'maps_world.js (230 países · 0 recortes)'],
         ['Analytics Worker', infra.analyticsWorker ? 'Cloudflare Worker conectado' : 'Pronto para conectar'],
         ['Banco Analytics', infra.supabaseRef ? `Supabase (${infra.supabaseRef})` : 'Local'],
@@ -1350,6 +1372,14 @@
     }
 
     loadInfo(false);
+
+    // Recarrega lc_info.json automaticamente a cada 30 minutos (0 tokens de IA)
+    setInterval(() => loadInfo(true), AUTO_REFRESH_MS);
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden && Date.now() - LAST_FETCH_TS >= AUTO_REFRESH_MS) {
+        loadInfo(true);
+      }
+    });
   </script>
 </body>
 </html>
