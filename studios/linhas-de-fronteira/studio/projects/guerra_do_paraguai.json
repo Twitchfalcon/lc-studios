@@ -1,0 +1,1588 @@
+{
+  "id": "guerra_do_paraguai",
+  "title": "Guerra do Paraguai (1864-1870)",
+  "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+  "duration": 85.19,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitles": {
+    "enabled": true
+  },
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#E3DAC4",
+    "land": "#F6F1E5",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "Em 1864, o Paraguai de Solano López enfrentava disputas na Bacia do Prata e a intervenção brasileira no Uruguai. Ao capturar o navio brasileiro Marquês de Olinda e invadir o Mato Grosso, deu início à Guerra do Paraguai. O que parecia uma campanha rápida para garantir saída ao mar transformou-se no maior e mais sangrento conflito armado da América do Sul. Em maio de 1865, após forças paraguaias cruzarem Corrientes, Brasil, Argentina e Uruguai uniram-se no Tratado da Tríplice Aliança e passaram à contraofensiva. Com a vitória naval brasileira em Riachuelo e o bloqueio do rio Paraná, os aliados avançaram pelo sul até romper a temida fortaleza de Humaitá, em 1868. Na chamada Dezembrada, o exército comandado por Duque de Caxias venceu batalhas decisivas e entrou em Assunção no início de 1869, enquanto López recuava para as serras. Foram seis anos de devastação sem precedentes: cerca de trezentos mil mortos ao todo, e o Paraguai perdeu mais da metade de sua população e extensos territórios. Em primeiro de março de 1870, Solano López morreu em Cerro Corá. Assim terminou a Guerra do Paraguai, consolidando as fronteiras do Cone Sul e deixando cicatrizes profundas por gerações.",
+    "voice": "pt-BR-AntonioNeural",
+    "rate": "+0%",
+    "pitch": "-2Hz",
+    "leadIn": 0.65,
+    "autoDuration": true,
+    "segments": [
+      {
+        "id": "cap1_1864",
+        "start": 0.65,
+        "rate": "+0%",
+        "text": "Em 1864, o Paraguai de Solano López enfrentava disputas na Bacia do Prata e a intervenção brasileira no Uruguai. Ao capturar o navio brasileiro Marquês de Olinda e invadir o Mato Grosso, deu início à Guerra do Paraguai."
+      },
+      {
+        "id": "cap2_virada",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "O que parecia uma campanha rápida para garantir saída ao mar transformou-se no maior e mais sangrento conflito armado da América do Sul."
+      },
+      {
+        "id": "cap3_triplice",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Em maio de 1865, após forças paraguaias cruzarem Corrientes, Brasil, Argentina e Uruguai uniram-se no Tratado da Tríplice Aliança e passaram à contraofensiva."
+      },
+      {
+        "id": "cap4_riachuelo_humaita",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Com a vitória naval brasileira em Riachuelo e o bloqueio do rio Paraná, os aliados avançaram pelo sul até romper a temida fortaleza de Humaitá, em 1868."
+      },
+      {
+        "id": "cap5_dezembrada",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Na chamada Dezembrada, o exército comandado por Duque de Caxias venceu batalhas decisivas e entrou em Assunção no início de 1869, enquanto López recuava para as serras."
+      },
+      {
+        "id": "cap6_impacto",
+        "gapBefore": 0.55,
+        "rate": "-2%",
+        "text": "Foram seis anos de devastação sem precedentes: cerca de trezentos mil mortos ao todo, e o Paraguai perdeu mais da metade de sua população e extensos territórios."
+      },
+      {
+        "id": "cap7_conclusao",
+        "gapBefore": 0.55,
+        "rate": "-2%",
+        "text": "Em primeiro de março de 1870, Solano López morreu em Cerro Corá. Assim terminou a Guerra do Paraguai, consolidando as fronteiras do Cone Sul e deixando cicatrizes profundas por gerações."
+      }
+    ],
+    "audioFile": "assets/audio/guerra_do_paraguai_narration.mp3",
+    "mixAudioFile": "assets/audio/guerra_do_paraguai_mix.mp3",
+    "voiceEnd": 81.842,
+    "wordTimings": [
+      {
+        "word": "Em",
+        "start": 0.75,
+        "end": 1.396
+      },
+      {
+        "word": "1864",
+        "start": 1.396,
+        "end": 2.688
+      },
+      {
+        "word": "o",
+        "start": 2.975,
+        "end": 3.063
+      },
+      {
+        "word": "Paraguai",
+        "start": 3.075,
+        "end": 3.562
+      },
+      {
+        "word": "de",
+        "start": 3.575,
+        "end": 3.662
+      },
+      {
+        "word": "Solano",
+        "start": 3.675,
+        "end": 4.088
+      },
+      {
+        "word": "López",
+        "start": 4.1,
+        "end": 4.425
+      },
+      {
+        "word": "enfrentava",
+        "start": 4.438,
+        "end": 5.05
+      },
+      {
+        "word": "disputas",
+        "start": 5.062,
+        "end": 5.612
+      },
+      {
+        "word": "na",
+        "start": 5.625,
+        "end": 5.7
+      },
+      {
+        "word": "Bacia",
+        "start": 5.712,
+        "end": 6.1
+      },
+      {
+        "word": "do",
+        "start": 6.113,
+        "end": 6.225
+      },
+      {
+        "word": "Prata",
+        "start": 6.238,
+        "end": 6.625
+      },
+      {
+        "word": "e",
+        "start": 6.637,
+        "end": 6.687
+      },
+      {
+        "word": "a",
+        "start": 6.7,
+        "end": 6.725
+      },
+      {
+        "word": "intervenção",
+        "start": 6.738,
+        "end": 7.4
+      },
+      {
+        "word": "brasileira",
+        "start": 7.413,
+        "end": 7.938
+      },
+      {
+        "word": "no",
+        "start": 7.95,
+        "end": 8.062
+      },
+      {
+        "word": "Uruguai",
+        "start": 8.075,
+        "end": 8.575
+      },
+      {
+        "word": "Ao",
+        "start": 9.437,
+        "end": 9.625
+      },
+      {
+        "word": "capturar",
+        "start": 9.638,
+        "end": 10.2
+      },
+      {
+        "word": "o",
+        "start": 10.212,
+        "end": 10.238
+      },
+      {
+        "word": "navio",
+        "start": 10.25,
+        "end": 10.55
+      },
+      {
+        "word": "brasileiro",
+        "start": 10.562,
+        "end": 11.1
+      },
+      {
+        "word": "Marquês",
+        "start": 11.113,
+        "end": 11.525
+      },
+      {
+        "word": "de",
+        "start": 11.537,
+        "end": 11.612
+      },
+      {
+        "word": "Olinda",
+        "start": 11.625,
+        "end": 12.0
+      },
+      {
+        "word": "e",
+        "start": 12.013,
+        "end": 12.038
+      },
+      {
+        "word": "invadir",
+        "start": 12.05,
+        "end": 12.5
+      },
+      {
+        "word": "o",
+        "start": 12.513,
+        "end": 12.55
+      },
+      {
+        "word": "Mato",
+        "start": 12.562,
+        "end": 12.825
+      },
+      {
+        "word": "Grosso",
+        "start": 12.838,
+        "end": 13.225
+      },
+      {
+        "word": "deu",
+        "start": 13.513,
+        "end": 13.712
+      },
+      {
+        "word": "início",
+        "start": 13.725,
+        "end": 14.125
+      },
+      {
+        "word": "à",
+        "start": 14.138,
+        "end": 14.2
+      },
+      {
+        "word": "Guerra",
+        "start": 14.212,
+        "end": 14.5
+      },
+      {
+        "word": "do",
+        "start": 14.513,
+        "end": 14.613
+      },
+      {
+        "word": "Paraguai",
+        "start": 14.625,
+        "end": 15.187
+      },
+      {
+        "word": "O",
+        "start": 15.973,
+        "end": 16.086
+      },
+      {
+        "word": "que",
+        "start": 16.098,
+        "end": 16.248
+      },
+      {
+        "word": "parecia",
+        "start": 16.261,
+        "end": 16.748
+      },
+      {
+        "word": "uma",
+        "start": 16.76,
+        "end": 16.898
+      },
+      {
+        "word": "campanha",
+        "start": 16.911,
+        "end": 17.386
+      },
+      {
+        "word": "rápida",
+        "start": 17.398,
+        "end": 17.848
+      },
+      {
+        "word": "para",
+        "start": 17.861,
+        "end": 18.023
+      },
+      {
+        "word": "garantir",
+        "start": 18.036,
+        "end": 18.46
+      },
+      {
+        "word": "saída",
+        "start": 18.473,
+        "end": 18.861
+      },
+      {
+        "word": "ao",
+        "start": 18.873,
+        "end": 18.985
+      },
+      {
+        "word": "mar",
+        "start": 18.998,
+        "end": 19.261
+      },
+      {
+        "word": "transformou-se",
+        "start": 19.273,
+        "end": 19.985
+      },
+      {
+        "word": "no",
+        "start": 19.998,
+        "end": 20.073
+      },
+      {
+        "word": "maior",
+        "start": 20.086,
+        "end": 20.461
+      },
+      {
+        "word": "e",
+        "start": 20.473,
+        "end": 20.548
+      },
+      {
+        "word": "mais",
+        "start": 20.561,
+        "end": 20.798
+      },
+      {
+        "word": "sangrento",
+        "start": 20.811,
+        "end": 21.323
+      },
+      {
+        "word": "conflito",
+        "start": 21.336,
+        "end": 21.786
+      },
+      {
+        "word": "armado",
+        "start": 21.798,
+        "end": 22.21
+      },
+      {
+        "word": "da",
+        "start": 22.223,
+        "end": 22.311
+      },
+      {
+        "word": "América",
+        "start": 22.323,
+        "end": 22.761
+      },
+      {
+        "word": "do",
+        "start": 22.773,
+        "end": 22.886
+      },
+      {
+        "word": "Sul",
+        "start": 22.898,
+        "end": 23.211
+      },
+      {
+        "word": "Em",
+        "start": 24.01,
+        "end": 24.185
+      },
+      {
+        "word": "maio",
+        "start": 24.197,
+        "end": 24.46
+      },
+      {
+        "word": "de",
+        "start": 24.472,
+        "end": 24.585
+      },
+      {
+        "word": "1865",
+        "start": 24.598,
+        "end": 26.298
+      },
+      {
+        "word": "após",
+        "start": 26.51,
+        "end": 26.898
+      },
+      {
+        "word": "forças",
+        "start": 26.91,
+        "end": 27.323
+      },
+      {
+        "word": "paraguaias",
+        "start": 27.335,
+        "end": 27.872
+      },
+      {
+        "word": "cruzarem",
+        "start": 27.885,
+        "end": 28.335
+      },
+      {
+        "word": "Corrientes",
+        "start": 28.348,
+        "end": 29.048
+      },
+      {
+        "word": "Brasil",
+        "start": 29.26,
+        "end": 29.822
+      },
+      {
+        "word": "Argentina",
+        "start": 30.072,
+        "end": 30.685
+      },
+      {
+        "word": "e",
+        "start": 30.697,
+        "end": 30.747
+      },
+      {
+        "word": "Uruguai",
+        "start": 30.76,
+        "end": 31.185
+      },
+      {
+        "word": "uniram-se",
+        "start": 31.197,
+        "end": 31.61
+      },
+      {
+        "word": "no",
+        "start": 31.623,
+        "end": 31.735
+      },
+      {
+        "word": "Tratado",
+        "start": 31.748,
+        "end": 32.185
+      },
+      {
+        "word": "da",
+        "start": 32.197,
+        "end": 32.322
+      },
+      {
+        "word": "Tríplice",
+        "start": 32.335,
+        "end": 32.735
+      },
+      {
+        "word": "Aliança",
+        "start": 32.748,
+        "end": 33.222
+      },
+      {
+        "word": "e",
+        "start": 33.235,
+        "end": 33.272
+      },
+      {
+        "word": "passaram",
+        "start": 33.285,
+        "end": 33.773
+      },
+      {
+        "word": "à",
+        "start": 33.785,
+        "end": 33.835
+      },
+      {
+        "word": "contraofensiva",
+        "start": 33.848,
+        "end": 34.76
+      },
+      {
+        "word": "Com",
+        "start": 35.506,
+        "end": 35.731
+      },
+      {
+        "word": "a",
+        "start": 35.744,
+        "end": 35.794
+      },
+      {
+        "word": "vitória",
+        "start": 35.806,
+        "end": 36.218
+      },
+      {
+        "word": "naval",
+        "start": 36.231,
+        "end": 36.531
+      },
+      {
+        "word": "brasileira",
+        "start": 36.543,
+        "end": 37.018
+      },
+      {
+        "word": "em",
+        "start": 37.031,
+        "end": 37.094
+      },
+      {
+        "word": "Riachuelo",
+        "start": 37.106,
+        "end": 37.756
+      },
+      {
+        "word": "e",
+        "start": 37.768,
+        "end": 37.818
+      },
+      {
+        "word": "o",
+        "start": 37.831,
+        "end": 37.881
+      },
+      {
+        "word": "bloqueio",
+        "start": 37.893,
+        "end": 38.356
+      },
+      {
+        "word": "do",
+        "start": 38.368,
+        "end": 38.481
+      },
+      {
+        "word": "rio",
+        "start": 38.493,
+        "end": 38.731
+      },
+      {
+        "word": "Paraná",
+        "start": 38.743,
+        "end": 39.168
+      },
+      {
+        "word": "os",
+        "start": 39.456,
+        "end": 39.506
+      },
+      {
+        "word": "aliados",
+        "start": 39.518,
+        "end": 40.068
+      },
+      {
+        "word": "avançaram",
+        "start": 40.081,
+        "end": 40.693
+      },
+      {
+        "word": "pelo",
+        "start": 40.706,
+        "end": 40.893
+      },
+      {
+        "word": "sul",
+        "start": 40.906,
+        "end": 41.156
+      },
+      {
+        "word": "até",
+        "start": 41.169,
+        "end": 41.356
+      },
+      {
+        "word": "romper",
+        "start": 41.369,
+        "end": 41.731
+      },
+      {
+        "word": "a",
+        "start": 41.744,
+        "end": 41.806
+      },
+      {
+        "word": "temida",
+        "start": 41.818,
+        "end": 42.193
+      },
+      {
+        "word": "fortaleza",
+        "start": 42.206,
+        "end": 42.844
+      },
+      {
+        "word": "de",
+        "start": 42.856,
+        "end": 42.944
+      },
+      {
+        "word": "Humaitá",
+        "start": 42.956,
+        "end": 43.381
+      },
+      {
+        "word": "em",
+        "start": 43.644,
+        "end": 44.252
+      },
+      {
+        "word": "1868",
+        "start": 44.252,
+        "end": 45.468
+      },
+      {
+        "word": "Na",
+        "start": 46.226,
+        "end": 46.401
+      },
+      {
+        "word": "chamada",
+        "start": 46.413,
+        "end": 46.826
+      },
+      {
+        "word": "Dezembrada",
+        "start": 46.839,
+        "end": 47.426
+      },
+      {
+        "word": "o",
+        "start": 47.688,
+        "end": 47.763
+      },
+      {
+        "word": "exército",
+        "start": 47.776,
+        "end": 48.288
+      },
+      {
+        "word": "comandado",
+        "start": 48.301,
+        "end": 48.926
+      },
+      {
+        "word": "por",
+        "start": 48.938,
+        "end": 49.113
+      },
+      {
+        "word": "Duque",
+        "start": 49.126,
+        "end": 49.438
+      },
+      {
+        "word": "de",
+        "start": 49.451,
+        "end": 49.551
+      },
+      {
+        "word": "Caxias",
+        "start": 49.564,
+        "end": 50.039
+      },
+      {
+        "word": "venceu",
+        "start": 50.051,
+        "end": 50.376
+      },
+      {
+        "word": "batalhas",
+        "start": 50.389,
+        "end": 50.851
+      },
+      {
+        "word": "decisivas",
+        "start": 50.863,
+        "end": 51.451
+      },
+      {
+        "word": "e",
+        "start": 51.464,
+        "end": 51.564
+      },
+      {
+        "word": "entrou",
+        "start": 51.576,
+        "end": 51.876
+      },
+      {
+        "word": "em",
+        "start": 51.889,
+        "end": 51.976
+      },
+      {
+        "word": "Assunção",
+        "start": 51.988,
+        "end": 52.514
+      },
+      {
+        "word": "no",
+        "start": 52.526,
+        "end": 52.601
+      },
+      {
+        "word": "início",
+        "start": 52.613,
+        "end": 53.026
+      },
+      {
+        "word": "de",
+        "start": 53.038,
+        "end": 53.138
+      },
+      {
+        "word": "1869",
+        "start": 53.151,
+        "end": 54.814
+      },
+      {
+        "word": "enquanto",
+        "start": 55.089,
+        "end": 55.526
+      },
+      {
+        "word": "López",
+        "start": 55.538,
+        "end": 55.913
+      },
+      {
+        "word": "recuava",
+        "start": 55.926,
+        "end": 56.526
+      },
+      {
+        "word": "para",
+        "start": 56.538,
+        "end": 56.688
+      },
+      {
+        "word": "as",
+        "start": 56.701,
+        "end": 56.788
+      },
+      {
+        "word": "serras",
+        "start": 56.801,
+        "end": 57.339
+      },
+      {
+        "word": "Foram",
+        "start": 58.128,
+        "end": 58.434
+      },
+      {
+        "word": "seis",
+        "start": 58.447,
+        "end": 58.664
+      },
+      {
+        "word": "anos",
+        "start": 58.676,
+        "end": 59.059
+      },
+      {
+        "word": "de",
+        "start": 59.072,
+        "end": 59.161
+      },
+      {
+        "word": "devastação",
+        "start": 59.174,
+        "end": 59.863
+      },
+      {
+        "word": "sem",
+        "start": 59.875,
+        "end": 60.092
+      },
+      {
+        "word": "precedentes",
+        "start": 60.105,
+        "end": 60.896
+      },
+      {
+        "word": "cerca",
+        "start": 61.151,
+        "end": 61.521
+      },
+      {
+        "word": "de",
+        "start": 61.534,
+        "end": 61.636
+      },
+      {
+        "word": "trezentos",
+        "start": 61.648,
+        "end": 62.184
+      },
+      {
+        "word": "mil",
+        "start": 62.197,
+        "end": 62.363
+      },
+      {
+        "word": "mortos",
+        "start": 62.375,
+        "end": 62.771
+      },
+      {
+        "word": "ao",
+        "start": 62.784,
+        "end": 62.975
+      },
+      {
+        "word": "todo",
+        "start": 62.988,
+        "end": 63.332
+      },
+      {
+        "word": "e",
+        "start": 63.689,
+        "end": 63.804
+      },
+      {
+        "word": "o",
+        "start": 63.817,
+        "end": 63.855
+      },
+      {
+        "word": "Paraguai",
+        "start": 63.868,
+        "end": 64.301
+      },
+      {
+        "word": "perdeu",
+        "start": 64.314,
+        "end": 64.671
+      },
+      {
+        "word": "mais",
+        "start": 64.684,
+        "end": 64.977
+      },
+      {
+        "word": "da",
+        "start": 64.99,
+        "end": 65.08
+      },
+      {
+        "word": "metade",
+        "start": 65.092,
+        "end": 65.577
+      },
+      {
+        "word": "de",
+        "start": 65.59,
+        "end": 65.692
+      },
+      {
+        "word": "sua",
+        "start": 65.705,
+        "end": 65.921
+      },
+      {
+        "word": "população",
+        "start": 65.934,
+        "end": 66.61
+      },
+      {
+        "word": "e",
+        "start": 66.623,
+        "end": 66.661
+      },
+      {
+        "word": "extensos",
+        "start": 66.674,
+        "end": 67.133
+      },
+      {
+        "word": "territórios",
+        "start": 67.146,
+        "end": 67.86
+      },
+      {
+        "word": "Em",
+        "start": 68.663,
+        "end": 68.816
+      },
+      {
+        "word": "primeiro",
+        "start": 68.829,
+        "end": 69.199
+      },
+      {
+        "word": "de",
+        "start": 69.211,
+        "end": 69.314
+      },
+      {
+        "word": "março",
+        "start": 69.326,
+        "end": 69.696
+      },
+      {
+        "word": "de",
+        "start": 69.709,
+        "end": 69.811
+      },
+      {
+        "word": "1870",
+        "start": 69.824,
+        "end": 71.291
+      },
+      {
+        "word": "Solano",
+        "start": 71.584,
+        "end": 71.979
+      },
+      {
+        "word": "López",
+        "start": 71.992,
+        "end": 72.426
+      },
+      {
+        "word": "morreu",
+        "start": 72.439,
+        "end": 72.783
+      },
+      {
+        "word": "em",
+        "start": 72.796,
+        "end": 72.91
+      },
+      {
+        "word": "Cerro",
+        "start": 72.923,
+        "end": 73.28
+      },
+      {
+        "word": "Corá",
+        "start": 73.293,
+        "end": 73.676
+      },
+      {
+        "word": "Assim",
+        "start": 74.557,
+        "end": 74.978
+      },
+      {
+        "word": "terminou",
+        "start": 74.991,
+        "end": 75.424
+      },
+      {
+        "word": "a",
+        "start": 75.437,
+        "end": 75.514
+      },
+      {
+        "word": "Guerra",
+        "start": 75.526,
+        "end": 75.82
+      },
+      {
+        "word": "do",
+        "start": 75.832,
+        "end": 75.934
+      },
+      {
+        "word": "Paraguai",
+        "start": 75.947,
+        "end": 76.496
+      },
+      {
+        "word": "consolidando",
+        "start": 76.776,
+        "end": 77.503
+      },
+      {
+        "word": "as",
+        "start": 77.516,
+        "end": 77.618
+      },
+      {
+        "word": "fronteiras",
+        "start": 77.631,
+        "end": 78.141
+      },
+      {
+        "word": "do",
+        "start": 78.154,
+        "end": 78.281
+      },
+      {
+        "word": "Cone",
+        "start": 78.294,
+        "end": 78.651
+      },
+      {
+        "word": "Sul",
+        "start": 78.664,
+        "end": 78.906
+      },
+      {
+        "word": "e",
+        "start": 78.919,
+        "end": 78.945
+      },
+      {
+        "word": "deixando",
+        "start": 78.957,
+        "end": 79.391
+      },
+      {
+        "word": "cicatrizes",
+        "start": 79.404,
+        "end": 80.131
+      },
+      {
+        "word": "profundas",
+        "start": 80.144,
+        "end": 80.743
+      },
+      {
+        "word": "por",
+        "start": 80.756,
+        "end": 80.922
+      },
+      {
+        "word": "gerações",
+        "start": 80.934,
+        "end": 81.674
+      }
+    ],
+    "segmentBounds": [
+      {
+        "id": "cap1_1864",
+        "start": 0.65,
+        "speechStart": 0.75,
+        "speechEnd": 15.187,
+        "end": 15.323
+      },
+      {
+        "id": "cap2_virada",
+        "start": 15.873,
+        "speechStart": 15.973,
+        "speechEnd": 23.211,
+        "end": 23.36
+      },
+      {
+        "id": "cap3_triplice",
+        "start": 23.91,
+        "speechStart": 24.01,
+        "speechEnd": 34.76,
+        "end": 34.906
+      },
+      {
+        "id": "cap4_riachuelo_humaita",
+        "start": 35.406,
+        "speechStart": 35.506,
+        "speechEnd": 45.468,
+        "end": 45.626
+      },
+      {
+        "id": "cap5_dezembrada",
+        "start": 46.126,
+        "speechStart": 46.226,
+        "speechEnd": 57.339,
+        "end": 57.477
+      },
+      {
+        "id": "cap6_impacto",
+        "start": 58.027,
+        "speechStart": 58.128,
+        "speechEnd": 67.86,
+        "end": 68.012
+      },
+      {
+        "id": "cap7_conclusao",
+        "start": 68.562,
+        "speechStart": 68.663,
+        "speechEnd": 81.674,
+        "end": 81.842
+      }
+    ]
+  },
+  "assets": {
+    "portraitCutout": "assets/solano_lopez_cutout.png",
+    "portraitScale": 0.7,
+    "documentStamp": "ASSUNÇÃO · 1864–1870",
+    "documentTitle": "CRISE NA BACIA DO PRATA",
+    "documentExcerpt": "“A disputa pelo equilíbrio fluvial entre Brasil, Argentina, Uruguai e Paraguai incendiou todo o Cone Sul.”",
+    "documentMeta": "ARQUIVO HISTÓRICO · AMÉRICA DO SUL · SÉC. XIX"
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 15.5,
+      "atlasHeader": "ATLAS HISTÓRICO · AMÉRICA DO SUL",
+      "regionLabel": "PARAGUAI",
+      "coordinates": "25.3°S · 57.6°W · ASSUNÇÃO",
+      "bigYear": "1864",
+      "yearAppearAt": 1.4,
+      "caption": "1864 · TENSÃO NO PRATA & INVASÃO DO MATO GROSSO",
+      "callouts": [
+        {
+          "start": 9.44,
+          "end": 15.19,
+          "style": "note",
+          "kicker": "NOVEMBRO–DEZEMBRO DE 1864",
+          "headline": "ESTILHAÇO NO PRATA",
+          "sub": "CAPTURA DO MARQUÊS DE OLINDA E AVANÇO AO NORTE",
+          "x": 540,
+          "y": 445,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "start": 15.5,
+      "end": 23.65,
+      "initialTag": "CONFLITO REGIONAL · 1864",
+      "initialName": "DISPUTA NO PRATA",
+      "finalName": "GUERRA DA TRÍPLICE ALIANÇA",
+      "transformAt": 19.27,
+      "highlightAt": 20.09,
+      "roleTag": "SOLANO LÓPEZ · BRASIL · ARGENTINA · URUGUAI"
+    },
+    "act3": {
+      "start": 23.65,
+      "end": 85.19,
+      "mapHeader": "BACIA DO PRATA · 1864–1870",
+      "mapTitle": "GUERRA DO PARAGUAI",
+      "legendAttacker": "PARAGUAI",
+      "legendTerritory": "TRÍPLICE ALIANÇA",
+      "legendRoutes": "OFENSIVAS",
+      "legendDashed": "TRACEJADO: BLOQUEIO FLUVIAL & AVANÇO INICIAL (1865)",
+      "endCardAt": 74.56,
+      "holdSeconds": 2.8,
+      "finalTitle": "Guerra do Paraguai",
+      "finalSubtitle": "1864–1870 · O MAIOR CONFLITO DA AMÉRICA DO SUL",
+      "endDocStamp": "CERRO CORÁ · 1870",
+      "endDocTitle": "FRONTEIRAS DO CONE SUL",
+      "endDocExcerpt": "Com a morte de Solano López em 1870, o tratado de limites consolidou as fronteiras entre Brasil, Argentina e Paraguai.",
+      "endDocMeta": "ARQUIVO HISTÓRICO · BACIA DO PRATA",
+      "yearStart": 1864,
+      "yearEnd": 1870,
+      "callouts": [
+        {
+          "start": 24.01,
+          "end": 34.76,
+          "style": "note",
+          "kicker": "1º DE MAIO DE 1865 · BUENOS AIRES",
+          "headline": "TRATADO DA TRÍPLICE ALIANÇA",
+          "sub": "BRASIL, ARGENTINA E URUGUAI CONTRA O PARAGUAI",
+          "x": 455,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "start": 35.51,
+          "end": 45.47,
+          "style": "note",
+          "kicker": "1865–1868 · RIO PARANÁ & PARAGUAI",
+          "headline": "RIACHUELO & HUMAITÁ",
+          "sub": "BLOQUEIO FLUVIAL ROMPE A FORTALEZA DO SUL",
+          "x": 455,
+          "y": 385,
+          "rot": 0.012
+        },
+        {
+          "start": 46.23,
+          "end": 57.34,
+          "style": "note",
+          "kicker": "DEZEMBRO DE 1868 · DUQUE DE CAXIAS",
+          "headline": "A DEZEMBRADA",
+          "sub": "VITÓRIAS NO SUL ABREM CAMINHO PARA ASSUNÇÃO",
+          "x": 455,
+          "y": 385,
+          "rot": -0.01
+        },
+        {
+          "start": 58.13,
+          "end": 67.86,
+          "style": "stat",
+          "kicker": "1864–1870 · CONFLITO DE EXTERMÍNIO",
+          "headline": "~300 MIL MORTOS",
+          "sub": "MAIS DE 50% DA POPULAÇÃO PARAGUAIA DIZIMADA",
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        }
+      ]
+    }
+  },
+  "map": {
+    "dataFile": "maps_world.js",
+    "focusCountry": "Paraguay",
+    "projection": {
+      "minLon": -66,
+      "maxLon": -39,
+      "minLat": -37,
+      "maxLat": -13
+    },
+    "camera": {
+      "startLon": -57.6,
+      "startLat": -25.0,
+      "startZoom": 2.0,
+      "focusZoom": 1.4,
+      "act3StartLon": -56.5,
+      "act3StartLat": -26.5,
+      "act3StartZoom": 1.25,
+      "endLon": -56.8,
+      "endLat": -25.8,
+      "endZoom": 1.15
+    },
+    "cameraWaypoints": [
+      {
+        "t": 23.65,
+        "lon": -56.5,
+        "lat": -26.8,
+        "zoom": 1.25
+      },
+      {
+        "t": 35.51,
+        "lon": -58.2,
+        "lat": -27.2,
+        "zoom": 1.48
+      },
+      {
+        "t": 46.23,
+        "lon": -57.4,
+        "lat": -25.2,
+        "zoom": 1.48
+      },
+      {
+        "t": 58.13,
+        "lon": -55.5,
+        "lat": -26.0,
+        "zoom": 1.15
+      },
+      {
+        "t": 74.56,
+        "lon": -56.8,
+        "lat": -25.0,
+        "zoom": 1.25
+      }
+    ],
+    "focusPoint": {
+      "lon": -57.63,
+      "lat": -25.26
+    },
+    "mountainBelts": [
+      {
+        "lon": -55.6,
+        "lat": -23.0,
+        "rx": 65,
+        "ry": 22,
+        "rot": 1.2,
+        "label": "SERRA DE AMAMBAÍ"
+      },
+      {
+        "lon": -47.0,
+        "lat": -21.5,
+        "rx": 90,
+        "ry": 26,
+        "rot": -0.35,
+        "label": "PLANALTO BRASILEIRO"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "PARAGUAI",
+        "lon": -58.0,
+        "lat": -23.6,
+        "size": 16,
+        "italic": false
+      },
+      {
+        "text": "BRASIL",
+        "lon": -49.5,
+        "lat": -18.5,
+        "size": 18,
+        "italic": false
+      },
+      {
+        "text": "ARGENTINA",
+        "lon": -62.5,
+        "lat": -31.2,
+        "size": 17,
+        "italic": false
+      },
+      {
+        "text": "URUGUAI",
+        "lon": -55.8,
+        "lat": -32.7,
+        "size": 14,
+        "italic": false
+      },
+      {
+        "text": "OCEANO ATLÂNTICO",
+        "lon": -45.5,
+        "lat": -30.5,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "RIO DA PRATA",
+        "lon": -56.5,
+        "lat": -35.8,
+        "size": 13,
+        "italic": true
+      }
+    ],
+    "homelandPolygon": [
+      [
+        -62.5,
+        -19.5
+      ],
+      [
+        -54.3,
+        -22.0
+      ],
+      [
+        -54.5,
+        -27.5
+      ],
+      [
+        -60.5,
+        -26.0
+      ]
+    ],
+    "territories": [
+      {
+        "id": "paraguai_nucleo",
+        "label": "República do Paraguai",
+        "year": "1864",
+        "role": "attacker",
+        "revealDir": "fade",
+        "start": 23.65,
+        "end": 26.0,
+        "countries": [
+          "Paraguay"
+        ]
+      },
+      {
+        "id": "triplice_alianca",
+        "label": "Tríplice Aliança (Brasil, Argentina, Uruguai)",
+        "year": "1865",
+        "role": "allied",
+        "revealDir": "north",
+        "start": 29.26,
+        "end": 34.76,
+        "countries": [
+          "Brazil",
+          "Argentina",
+          "Uruguay"
+        ]
+      },
+      {
+        "id": "paraguai_ocupado",
+        "label": "Avanço Aliado sobre o Paraguai",
+        "year": "1868–1870",
+        "role": "attacked",
+        "revealDir": "north",
+        "start": 39.5,
+        "end": 57.34,
+        "countries": [
+          "Paraguay"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "ofensiva_mato_grosso",
+        "label": "Ofensiva Paraguaia ao Mato Grosso & Corrientes (1864–1865)",
+        "style": "solid",
+        "start": 24.0,
+        "end": 29.0,
+        "points": [
+          [
+            -57.63,
+            -25.26
+          ],
+          [
+            -57.8,
+            -22.2
+          ],
+          [
+            -57.65,
+            -19.0
+          ]
+        ]
+      },
+      {
+        "id": "ofensiva_corrientes",
+        "label": "Avanço Paraguaio por Corrientes (1865)",
+        "style": "dashed",
+        "start": 26.5,
+        "end": 30.5,
+        "points": [
+          [
+            -57.63,
+            -25.26
+          ],
+          [
+            -58.83,
+            -27.47
+          ],
+          [
+            -56.0,
+            -29.0
+          ]
+        ]
+      },
+      {
+        "id": "bloqueio_parana",
+        "label": "Bloqueio Naval Brasileiro & Riachuelo (1865)",
+        "style": "dashed",
+        "start": 35.51,
+        "end": 41.0,
+        "points": [
+          [
+            -58.38,
+            -34.6
+          ],
+          [
+            -59.2,
+            -31.2
+          ],
+          [
+            -58.82,
+            -27.58
+          ]
+        ]
+      },
+      {
+        "id": "contraofensiva_aliada",
+        "label": "Contraofensiva Aliada: Humaitá a Cerro Corá (1868–1870)",
+        "style": "solid",
+        "start": 46.23,
+        "end": 73.5,
+        "points": [
+          [
+            -58.82,
+            -27.58
+          ],
+          [
+            -58.55,
+            -27.06
+          ],
+          [
+            -57.63,
+            -25.26
+          ],
+          [
+            -56.02,
+            -22.65
+          ]
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "ASSUNÇÃO",
+        "lon": -57.63,
+        "lat": -25.26,
+        "appearAt": 1.8,
+        "major": true
+      },
+      {
+        "name": "CORUMBÁ",
+        "lon": -57.65,
+        "lat": -19.0,
+        "appearAt": 8.0,
+        "major": false
+      },
+      {
+        "name": "HUMAITÁ",
+        "lon": -58.55,
+        "lat": -27.06,
+        "appearAt": 42.0,
+        "major": true
+      },
+      {
+        "name": "BUENOS AIRES",
+        "lon": -58.38,
+        "lat": -34.6,
+        "appearAt": 31.0,
+        "major": false
+      },
+      {
+        "name": "MONTEVIDÉU",
+        "lon": -56.16,
+        "lat": -34.9,
+        "appearAt": 32.0,
+        "major": false
+      },
+      {
+        "name": "RIO DE JANEIRO",
+        "lon": -43.17,
+        "lat": -22.91,
+        "appearAt": 30.0,
+        "major": false
+      },
+      {
+        "name": "CERRO CORÁ",
+        "lon": -56.02,
+        "lat": -22.65,
+        "appearAt": 65.0,
+        "major": true
+      }
+    ]
+  },
+  "sfxCues": [
+    {
+      "time": 0.55,
+      "type": "paper_slide",
+      "gain": 0.45
+    },
+    {
+      "time": 1.4,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 9.44,
+      "type": "pen_scratch",
+      "gain": 0.45
+    },
+    {
+      "time": 15.5,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 20.09,
+      "type": "highlighter_swipe",
+      "gain": 0.62
+    },
+    {
+      "time": 23.65,
+      "type": "camera_whoosh",
+      "gain": 0.52
+    },
+    {
+      "time": 35.51,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 46.23,
+      "type": "highlighter_swipe",
+      "gain": 0.5
+    },
+    {
+      "time": 58.13,
+      "type": "stamp_tick",
+      "gain": 0.58
+    },
+    {
+      "time": 74.56,
+      "type": "paper_slide",
+      "gain": 0.55
+    }
+  ]
+}

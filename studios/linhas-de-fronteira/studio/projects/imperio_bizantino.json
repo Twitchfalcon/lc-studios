@@ -1,0 +1,1585 @@
+{
+  "id": "imperio_bizantino",
+  "title": "Como surgiu o Império Bizantino",
+  "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+  "duration": 82.8,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitles": {
+    "enabled": true
+  },
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#E3DAC4",
+    "land": "#F6F1E5",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "Em 330 depois de Cristo, o imperador Constantino transferiu a capital de Roma para Bizâncio, na passagem estratégica entre a Europa e a Ásia, rebatizando a cidade como Constantinopla. Quando o Império Romano do Ocidente ruiu em 476, sua metade oriental sobreviveu, unindo direito romano, língua grega e cristianismo no que hoje chamamos de Império Bizantino. No século sexto, o imperador Justiniano lançou grandes campanhas para reconquistar a Itália, o Norte da África e o sul da Península Ibérica, além de erguer a monumental Basílica de Santa Sofia. Nos séculos seguintes, Constantinopla resistiu a cercos persas, árabes e búlgaros graças às suas muralhas triplas e ao temido fogo grego. Mas o cisma religioso de 1054 com Roma e o saque da cidade pelos cruzados em 1204 fragmentaram seu poder e abriram espaço para rivais na Anatólia. Por mais de mil anos, Bizâncio protegeu a Europa Oriental, preservou obras clássicas e moldou a fé ortodoxa e o alfabeto dos povos eslavos. Em 1453, canhões otomanos liderados por Maomé segundo romperam as muralhas de Constantinopla. Assim terminou o Império Bizantino, encerrando a última herança direta de Roma e marcando o fim da Idade Média.",
+    "voice": "pt-BR-AntonioNeural",
+    "rate": "+0%",
+    "pitch": "-2Hz",
+    "leadIn": 0.65,
+    "autoDuration": true,
+    "segments": [
+      {
+        "id": "cap1_330",
+        "start": 0.65,
+        "rate": "+0%",
+        "text": "Em 330 depois de Cristo, o imperador Constantino transferiu a capital de Roma para Bizâncio, na passagem estratégica entre a Europa e a Ásia, rebatizando a cidade como Constantinopla."
+      },
+      {
+        "id": "cap2_virada",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Quando o Império Romano do Ocidente ruiu em 476, sua metade oriental sobreviveu, unindo direito romano, língua grega e cristianismo no que hoje chamamos de Império Bizantino."
+      },
+      {
+        "id": "cap3_justiniano",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "No século sexto, o imperador Justiniano lançou grandes campanhas para reconquistar a Itália, o Norte da África e o sul da Península Ibérica, além de erguer a monumental Basílica de Santa Sofia."
+      },
+      {
+        "id": "cap4_defesa",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Nos séculos seguintes, Constantinopla resistiu a cercos persas, árabes e búlgaros graças às suas muralhas triplas e ao temido fogo grego."
+      },
+      {
+        "id": "cap5_cisma_1204",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Mas o cisma religioso de 1054 com Roma e o saque da cidade pelos cruzados em 1204 fragmentaram seu poder e abriram espaço para rivais na Anatólia."
+      },
+      {
+        "id": "cap6_impacto",
+        "gapBefore": 0.55,
+        "rate": "-2%",
+        "text": "Por mais de mil anos, Bizâncio protegeu a Europa Oriental, preservou obras clássicas e moldou a fé ortodoxa e o alfabeto dos povos eslavos."
+      },
+      {
+        "id": "cap7_conclusao",
+        "gapBefore": 0.55,
+        "rate": "-2%",
+        "text": "Em 1453, canhões otomanos liderados por Maomé segundo romperam as muralhas de Constantinopla. Assim terminou o Império Bizantino, encerrando a última herança direta de Roma e marcando o fim da Idade Média."
+      }
+    ],
+    "audioFile": "assets/audio/imperio_bizantino_narration.mp3",
+    "mixAudioFile": "assets/audio/imperio_bizantino_mix.mp3",
+    "voiceEnd": 79.455,
+    "wordTimings": [
+      {
+        "word": "Em",
+        "start": 0.75,
+        "end": 0.913
+      },
+      {
+        "word": "330",
+        "start": 0.925,
+        "end": 1.35
+      },
+      {
+        "word": "depois",
+        "start": 1.35,
+        "end": 2.2
+      },
+      {
+        "word": "de",
+        "start": 2.212,
+        "end": 2.313
+      },
+      {
+        "word": "Cristo",
+        "start": 2.325,
+        "end": 2.75
+      },
+      {
+        "word": "o",
+        "start": 3.012,
+        "end": 3.1
+      },
+      {
+        "word": "imperador",
+        "start": 3.112,
+        "end": 3.687
+      },
+      {
+        "word": "Constantino",
+        "start": 3.7,
+        "end": 4.338
+      },
+      {
+        "word": "transferiu",
+        "start": 4.35,
+        "end": 4.813
+      },
+      {
+        "word": "a",
+        "start": 4.825,
+        "end": 4.862
+      },
+      {
+        "word": "capital",
+        "start": 4.875,
+        "end": 5.3
+      },
+      {
+        "word": "de",
+        "start": 5.312,
+        "end": 5.387
+      },
+      {
+        "word": "Roma",
+        "start": 5.4,
+        "end": 5.738
+      },
+      {
+        "word": "para",
+        "start": 5.75,
+        "end": 5.925
+      },
+      {
+        "word": "Bizâncio",
+        "start": 5.937,
+        "end": 6.5
+      },
+      {
+        "word": "na",
+        "start": 6.762,
+        "end": 6.875
+      },
+      {
+        "word": "passagem",
+        "start": 6.887,
+        "end": 7.387
+      },
+      {
+        "word": "estratégica",
+        "start": 7.4,
+        "end": 8.05
+      },
+      {
+        "word": "entre",
+        "start": 8.062,
+        "end": 8.237
+      },
+      {
+        "word": "a",
+        "start": 8.25,
+        "end": 8.275
+      },
+      {
+        "word": "Europa",
+        "start": 8.288,
+        "end": 8.725
+      },
+      {
+        "word": "e",
+        "start": 8.738,
+        "end": 8.812
+      },
+      {
+        "word": "a",
+        "start": 8.825,
+        "end": 8.875
+      },
+      {
+        "word": "Ásia",
+        "start": 8.888,
+        "end": 9.225
+      },
+      {
+        "word": "rebatizando",
+        "start": 9.513,
+        "end": 10.113
+      },
+      {
+        "word": "a",
+        "start": 10.125,
+        "end": 10.162
+      },
+      {
+        "word": "cidade",
+        "start": 10.175,
+        "end": 10.625
+      },
+      {
+        "word": "como",
+        "start": 10.638,
+        "end": 10.863
+      },
+      {
+        "word": "Constantinopla",
+        "start": 10.875,
+        "end": 11.75
+      },
+      {
+        "word": "Quando",
+        "start": 12.553,
+        "end": 12.816
+      },
+      {
+        "word": "o",
+        "start": 12.828,
+        "end": 12.841
+      },
+      {
+        "word": "Império",
+        "start": 12.853,
+        "end": 13.265
+      },
+      {
+        "word": "Romano",
+        "start": 13.278,
+        "end": 13.715
+      },
+      {
+        "word": "do",
+        "start": 13.728,
+        "end": 13.79
+      },
+      {
+        "word": "Ocidente",
+        "start": 13.803,
+        "end": 14.316
+      },
+      {
+        "word": "ruiu",
+        "start": 14.328,
+        "end": 14.665
+      },
+      {
+        "word": "em",
+        "start": 14.678,
+        "end": 14.765
+      },
+      {
+        "word": "476",
+        "start": 14.778,
+        "end": 16.366
+      },
+      {
+        "word": "sua",
+        "start": 16.653,
+        "end": 16.866
+      },
+      {
+        "word": "metade",
+        "start": 16.878,
+        "end": 17.303
+      },
+      {
+        "word": "oriental",
+        "start": 17.315,
+        "end": 17.803
+      },
+      {
+        "word": "sobreviveu",
+        "start": 17.815,
+        "end": 18.478
+      },
+      {
+        "word": "unindo",
+        "start": 18.728,
+        "end": 19.116
+      },
+      {
+        "word": "direito",
+        "start": 19.128,
+        "end": 19.466
+      },
+      {
+        "word": "romano",
+        "start": 19.478,
+        "end": 19.941
+      },
+      {
+        "word": "língua",
+        "start": 20.203,
+        "end": 20.553
+      },
+      {
+        "word": "grega",
+        "start": 20.566,
+        "end": 20.878
+      },
+      {
+        "word": "e",
+        "start": 20.891,
+        "end": 20.941
+      },
+      {
+        "word": "cristianismo",
+        "start": 20.953,
+        "end": 21.628
+      },
+      {
+        "word": "no",
+        "start": 21.641,
+        "end": 21.74
+      },
+      {
+        "word": "que",
+        "start": 21.753,
+        "end": 21.916
+      },
+      {
+        "word": "hoje",
+        "start": 21.928,
+        "end": 22.203
+      },
+      {
+        "word": "chamamos",
+        "start": 22.215,
+        "end": 22.703
+      },
+      {
+        "word": "de",
+        "start": 22.715,
+        "end": 22.803
+      },
+      {
+        "word": "Império",
+        "start": 22.816,
+        "end": 23.203
+      },
+      {
+        "word": "Bizantino",
+        "start": 23.215,
+        "end": 23.891
+      },
+      {
+        "word": "No",
+        "start": 24.705,
+        "end": 24.892
+      },
+      {
+        "word": "século",
+        "start": 24.905,
+        "end": 25.317
+      },
+      {
+        "word": "sexto",
+        "start": 25.33,
+        "end": 25.793
+      },
+      {
+        "word": "o",
+        "start": 25.992,
+        "end": 26.067
+      },
+      {
+        "word": "imperador",
+        "start": 26.08,
+        "end": 26.655
+      },
+      {
+        "word": "Justiniano",
+        "start": 26.667,
+        "end": 27.243
+      },
+      {
+        "word": "lançou",
+        "start": 27.255,
+        "end": 27.643
+      },
+      {
+        "word": "grandes",
+        "start": 27.655,
+        "end": 28.067
+      },
+      {
+        "word": "campanhas",
+        "start": 28.08,
+        "end": 28.642
+      },
+      {
+        "word": "para",
+        "start": 28.655,
+        "end": 28.83
+      },
+      {
+        "word": "reconquistar",
+        "start": 28.842,
+        "end": 29.405
+      },
+      {
+        "word": "a",
+        "start": 29.417,
+        "end": 29.467
+      },
+      {
+        "word": "Itália",
+        "start": 29.48,
+        "end": 29.917
+      },
+      {
+        "word": "o",
+        "start": 30.23,
+        "end": 30.318
+      },
+      {
+        "word": "Norte",
+        "start": 30.33,
+        "end": 30.705
+      },
+      {
+        "word": "da",
+        "start": 30.717,
+        "end": 30.805
+      },
+      {
+        "word": "África",
+        "start": 30.818,
+        "end": 31.268
+      },
+      {
+        "word": "e",
+        "start": 31.28,
+        "end": 31.368
+      },
+      {
+        "word": "o",
+        "start": 31.38,
+        "end": 31.43
+      },
+      {
+        "word": "sul",
+        "start": 31.443,
+        "end": 31.693
+      },
+      {
+        "word": "da",
+        "start": 31.705,
+        "end": 31.817
+      },
+      {
+        "word": "Península",
+        "start": 31.83,
+        "end": 32.28
+      },
+      {
+        "word": "Ibérica",
+        "start": 32.293,
+        "end": 32.755
+      },
+      {
+        "word": "além",
+        "start": 33.005,
+        "end": 33.267
+      },
+      {
+        "word": "de",
+        "start": 33.28,
+        "end": 33.355
+      },
+      {
+        "word": "erguer",
+        "start": 33.367,
+        "end": 33.655
+      },
+      {
+        "word": "a",
+        "start": 33.667,
+        "end": 33.705
+      },
+      {
+        "word": "monumental",
+        "start": 33.718,
+        "end": 34.33
+      },
+      {
+        "word": "Basílica",
+        "start": 34.343,
+        "end": 34.905
+      },
+      {
+        "word": "de",
+        "start": 34.917,
+        "end": 35.043
+      },
+      {
+        "word": "Santa",
+        "start": 35.055,
+        "end": 35.405
+      },
+      {
+        "word": "Sofia",
+        "start": 35.417,
+        "end": 35.905
+      },
+      {
+        "word": "Nos",
+        "start": 36.674,
+        "end": 36.912
+      },
+      {
+        "word": "séculos",
+        "start": 36.924,
+        "end": 37.361
+      },
+      {
+        "word": "seguintes",
+        "start": 37.374,
+        "end": 37.924
+      },
+      {
+        "word": "Constantinopla",
+        "start": 38.211,
+        "end": 39.074
+      },
+      {
+        "word": "resistiu",
+        "start": 39.087,
+        "end": 39.587
+      },
+      {
+        "word": "a",
+        "start": 39.599,
+        "end": 39.649
+      },
+      {
+        "word": "cercos",
+        "start": 39.661,
+        "end": 40.049
+      },
+      {
+        "word": "persas",
+        "start": 40.061,
+        "end": 40.561
+      },
+      {
+        "word": "árabes",
+        "start": 40.811,
+        "end": 41.124
+      },
+      {
+        "word": "e",
+        "start": 41.136,
+        "end": 41.236
+      },
+      {
+        "word": "búlgaros",
+        "start": 41.249,
+        "end": 41.674
+      },
+      {
+        "word": "graças",
+        "start": 41.686,
+        "end": 42.099
+      },
+      {
+        "word": "às",
+        "start": 42.111,
+        "end": 42.286
+      },
+      {
+        "word": "suas",
+        "start": 42.299,
+        "end": 42.486
+      },
+      {
+        "word": "muralhas",
+        "start": 42.499,
+        "end": 42.986
+      },
+      {
+        "word": "triplas",
+        "start": 42.999,
+        "end": 43.361
+      },
+      {
+        "word": "e",
+        "start": 43.374,
+        "end": 43.512
+      },
+      {
+        "word": "ao",
+        "start": 43.524,
+        "end": 43.636
+      },
+      {
+        "word": "temido",
+        "start": 43.649,
+        "end": 44.012
+      },
+      {
+        "word": "fogo",
+        "start": 44.024,
+        "end": 44.299
+      },
+      {
+        "word": "grego",
+        "start": 44.311,
+        "end": 44.699
+      },
+      {
+        "word": "Mas",
+        "start": 45.451,
+        "end": 45.663
+      },
+      {
+        "word": "o",
+        "start": 45.676,
+        "end": 45.814
+      },
+      {
+        "word": "cisma",
+        "start": 45.826,
+        "end": 46.226
+      },
+      {
+        "word": "religioso",
+        "start": 46.238,
+        "end": 46.889
+      },
+      {
+        "word": "de",
+        "start": 46.901,
+        "end": 47.001
+      },
+      {
+        "word": "1054",
+        "start": 47.014,
+        "end": 47.728
+      },
+      {
+        "word": "com",
+        "start": 47.728,
+        "end": 48.264
+      },
+      {
+        "word": "Roma",
+        "start": 48.276,
+        "end": 48.563
+      },
+      {
+        "word": "e",
+        "start": 48.576,
+        "end": 48.614
+      },
+      {
+        "word": "o",
+        "start": 48.626,
+        "end": 48.676
+      },
+      {
+        "word": "saque",
+        "start": 48.688,
+        "end": 49.026
+      },
+      {
+        "word": "da",
+        "start": 49.039,
+        "end": 49.139
+      },
+      {
+        "word": "cidade",
+        "start": 49.151,
+        "end": 49.601
+      },
+      {
+        "word": "pelos",
+        "start": 49.614,
+        "end": 49.864
+      },
+      {
+        "word": "cruzados",
+        "start": 49.876,
+        "end": 50.401
+      },
+      {
+        "word": "em",
+        "start": 50.413,
+        "end": 50.838
+      },
+      {
+        "word": "1204",
+        "start": 50.838,
+        "end": 51.689
+      },
+      {
+        "word": "fragmentaram",
+        "start": 51.701,
+        "end": 52.376
+      },
+      {
+        "word": "seu",
+        "start": 52.388,
+        "end": 52.539
+      },
+      {
+        "word": "poder",
+        "start": 52.551,
+        "end": 52.889
+      },
+      {
+        "word": "e",
+        "start": 52.901,
+        "end": 52.951
+      },
+      {
+        "word": "abriram",
+        "start": 52.963,
+        "end": 53.338
+      },
+      {
+        "word": "espaço",
+        "start": 53.351,
+        "end": 53.839
+      },
+      {
+        "word": "para",
+        "start": 53.851,
+        "end": 54.026
+      },
+      {
+        "word": "rivais",
+        "start": 54.039,
+        "end": 54.464
+      },
+      {
+        "word": "na",
+        "start": 54.476,
+        "end": 54.551
+      },
+      {
+        "word": "Anatólia",
+        "start": 54.564,
+        "end": 55.114
+      },
+      {
+        "word": "Por",
+        "start": 55.927,
+        "end": 56.106
+      },
+      {
+        "word": "mais",
+        "start": 56.118,
+        "end": 56.399
+      },
+      {
+        "word": "de",
+        "start": 56.412,
+        "end": 56.514
+      },
+      {
+        "word": "mil",
+        "start": 56.527,
+        "end": 56.82
+      },
+      {
+        "word": "anos",
+        "start": 56.833,
+        "end": 57.19
+      },
+      {
+        "word": "Bizâncio",
+        "start": 57.356,
+        "end": 57.879
+      },
+      {
+        "word": "protegeu",
+        "start": 57.891,
+        "end": 58.401
+      },
+      {
+        "word": "a",
+        "start": 58.414,
+        "end": 58.44
+      },
+      {
+        "word": "Europa",
+        "start": 58.453,
+        "end": 58.822
+      },
+      {
+        "word": "Oriental",
+        "start": 58.835,
+        "end": 59.345
+      },
+      {
+        "word": "preservou",
+        "start": 59.626,
+        "end": 60.187
+      },
+      {
+        "word": "obras",
+        "start": 60.2,
+        "end": 60.519
+      },
+      {
+        "word": "clássicas",
+        "start": 60.532,
+        "end": 61.029
+      },
+      {
+        "word": "e",
+        "start": 61.042,
+        "end": 61.144
+      },
+      {
+        "word": "moldou",
+        "start": 61.157,
+        "end": 61.552
+      },
+      {
+        "word": "a",
+        "start": 61.565,
+        "end": 61.629
+      },
+      {
+        "word": "fé",
+        "start": 61.641,
+        "end": 61.807
+      },
+      {
+        "word": "ortodoxa",
+        "start": 61.82,
+        "end": 62.496
+      },
+      {
+        "word": "e",
+        "start": 62.509,
+        "end": 62.56
+      },
+      {
+        "word": "o",
+        "start": 62.572,
+        "end": 62.636
+      },
+      {
+        "word": "alfabeto",
+        "start": 62.649,
+        "end": 63.236
+      },
+      {
+        "word": "dos",
+        "start": 63.248,
+        "end": 63.465
+      },
+      {
+        "word": "povos",
+        "start": 63.478,
+        "end": 63.771
+      },
+      {
+        "word": "eslavos",
+        "start": 63.784,
+        "end": 64.473
+      },
+      {
+        "word": "Em",
+        "start": 65.286,
+        "end": 65.975
+      },
+      {
+        "word": "1453",
+        "start": 65.975,
+        "end": 67.352
+      },
+      {
+        "word": "canhões",
+        "start": 67.607,
+        "end": 68.016
+      },
+      {
+        "word": "otomanos",
+        "start": 68.028,
+        "end": 68.615
+      },
+      {
+        "word": "liderados",
+        "start": 68.628,
+        "end": 69.215
+      },
+      {
+        "word": "por",
+        "start": 69.227,
+        "end": 69.393
+      },
+      {
+        "word": "Maomé",
+        "start": 69.406,
+        "end": 69.674
+      },
+      {
+        "word": "segundo",
+        "start": 69.687,
+        "end": 70.107
+      },
+      {
+        "word": "romperam",
+        "start": 70.12,
+        "end": 70.579
+      },
+      {
+        "word": "as",
+        "start": 70.592,
+        "end": 70.694
+      },
+      {
+        "word": "muralhas",
+        "start": 70.707,
+        "end": 71.192
+      },
+      {
+        "word": "de",
+        "start": 71.204,
+        "end": 71.294
+      },
+      {
+        "word": "Constantinopla",
+        "start": 71.306,
+        "end": 72.212
+      },
+      {
+        "word": "Assim",
+        "start": 73.093,
+        "end": 73.527
+      },
+      {
+        "word": "terminou",
+        "start": 73.54,
+        "end": 73.948
+      },
+      {
+        "word": "o",
+        "start": 73.96,
+        "end": 73.986
+      },
+      {
+        "word": "Império",
+        "start": 73.999,
+        "end": 74.407
+      },
+      {
+        "word": "Bizantino",
+        "start": 74.42,
+        "end": 75.045
+      },
+      {
+        "word": "encerrando",
+        "start": 75.338,
+        "end": 75.848
+      },
+      {
+        "word": "a",
+        "start": 75.861,
+        "end": 75.963
+      },
+      {
+        "word": "última",
+        "start": 75.976,
+        "end": 76.295
+      },
+      {
+        "word": "herança",
+        "start": 76.307,
+        "end": 76.665
+      },
+      {
+        "word": "direta",
+        "start": 76.677,
+        "end": 77.073
+      },
+      {
+        "word": "de",
+        "start": 77.085,
+        "end": 77.188
+      },
+      {
+        "word": "Roma",
+        "start": 77.2,
+        "end": 77.57
+      },
+      {
+        "word": "e",
+        "start": 77.583,
+        "end": 77.608
+      },
+      {
+        "word": "marcando",
+        "start": 77.621,
+        "end": 78.106
+      },
+      {
+        "word": "o",
+        "start": 78.119,
+        "end": 78.157
+      },
+      {
+        "word": "fim",
+        "start": 78.17,
+        "end": 78.387
+      },
+      {
+        "word": "da",
+        "start": 78.399,
+        "end": 78.54
+      },
+      {
+        "word": "Idade",
+        "start": 78.552,
+        "end": 78.909
+      },
+      {
+        "word": "Média",
+        "start": 78.922,
+        "end": 79.318
+      }
+    ],
+    "segmentBounds": [
+      {
+        "id": "cap1_330",
+        "start": 0.65,
+        "speechStart": 0.75,
+        "speechEnd": 11.75,
+        "end": 11.903
+      },
+      {
+        "id": "cap2_virada",
+        "start": 12.453,
+        "speechStart": 12.553,
+        "speechEnd": 23.891,
+        "end": 24.055
+      },
+      {
+        "id": "cap3_justiniano",
+        "start": 24.605,
+        "speechStart": 24.705,
+        "speechEnd": 35.905,
+        "end": 36.074
+      },
+      {
+        "id": "cap4_defesa",
+        "start": 36.574,
+        "speechStart": 36.674,
+        "speechEnd": 44.699,
+        "end": 44.851
+      },
+      {
+        "id": "cap5_cisma_1204",
+        "start": 45.351,
+        "speechStart": 45.451,
+        "speechEnd": 55.114,
+        "end": 55.276
+      },
+      {
+        "id": "cap6_impacto",
+        "start": 55.826,
+        "speechStart": 55.927,
+        "speechEnd": 64.473,
+        "end": 64.635
+      },
+      {
+        "id": "cap7_conclusao",
+        "start": 65.185,
+        "speechStart": 65.286,
+        "speechEnd": 79.318,
+        "end": 79.455
+      }
+    ]
+  },
+  "assets": {
+    "portraitCutout": "assets/justiniano_cutout.png",
+    "portraitScale": 0.7,
+    "documentStamp": "CONSTANTINOPLA · 527–565",
+    "documentTitle": "A NOVA ROMA",
+    "documentExcerpt": "“Entre o Bósforo e o Mediterrâneo, o Império Romano do Oriente sobreviveu por mais de mil anos após a queda de Roma.”",
+    "documentMeta": "ARQUIVO IMPERIAL · MEDITERRÂNEO · SÉC. VI"
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 12.15,
+      "atlasHeader": "ATLAS IMPERIAL · BÓSFORO",
+      "regionLabel": "CONSTANTINOPLA",
+      "coordinates": "41.0°N · 29.0°E · ESTREITO DO BÓSFORO",
+      "bigYear": "330",
+      "yearAppearAt": 0.93,
+      "caption": "330 d.C. · NOVA CAPITAL NO ESTREITO DO BÓSFORO",
+      "callouts": [
+        {
+          "start": 4.6,
+          "end": 11.75,
+          "style": "note",
+          "kicker": "330 d.C. · IMPERADOR CONSTANTINO",
+          "headline": "BIZÂNCIO VIRA A NOVA ROMA",
+          "sub": "ROTA ESTRATÉGICA ENTRE EUROPA, ÁSIA E MAR NEGRO",
+          "x": 540,
+          "y": 445,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "start": 12.15,
+      "end": 24.3,
+      "initialTag": "DIVISÃO DE ROMA · 395–476",
+      "initialName": "ROMA ORIENTAL",
+      "finalName": "IMPÉRIO BIZANTINO",
+      "transformAt": 17.82,
+      "highlightAt": 22.82,
+      "roleTag": "JUSTINIANO I · DIREITO ROMANO · CRISTANDADE"
+    },
+    "act3": {
+      "start": 24.3,
+      "end": 82.8,
+      "mapHeader": "EXPANSÃO E DEFESA BIZANTINA · 330–1453",
+      "mapTitle": "IMPÉRIO BIZANTINO",
+      "legendAttacker": "ROMA ORIENTAL",
+      "legendTerritory": "RECONQUISTAS / PERDAS",
+      "legendRoutes": "CAMPANHAS",
+      "legendDashed": "TRACEJADO: MUDANÇA DA CAPITAL ROMA → BIZÂNCIO",
+      "endCardAt": 73.09,
+      "holdSeconds": 2.8,
+      "finalTitle": "Como surgiu o Império Bizantino",
+      "finalSubtitle": "330–1453 · MIL ANOS DE CONTINUIDADE ROMANA NO ORIENTE",
+      "endDocStamp": "1453 · BÓSFORO",
+      "endDocTitle": "QUEDA DE CONSTANTINOPLA",
+      "endDocExcerpt": "Após 1.123 anos, a conquista otomana de 1453 encerrou o Império Bizantino e reconfigurou as rotas entre Europa e Ásia.",
+      "endDocMeta": "ARQUIVO · MEDITERRÂNEO",
+      "yearStart": 330,
+      "yearEnd": 1453,
+      "callouts": [
+        {
+          "start": 24.71,
+          "end": 35.91,
+          "style": "note",
+          "kicker": "527–565 · IMPERADOR JUSTINIANO I",
+          "headline": "RECONQUISTA DO MEDITERRÂNEO",
+          "sub": "ITÁLIA, CARTAGO, SUL DA IBÉRIA E SANTA SOFIA",
+          "x": 455,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "start": 36.67,
+          "end": 44.7,
+          "style": "note",
+          "kicker": "SÉC. VII–X · MURALHAS DE TEODÓSIO",
+          "headline": "FOGO GREGO & DEFESA NAVAL",
+          "sub": "CONSTANTINOPLA RESISTE A CERCOS PERSAS E ÁRABES",
+          "x": 455,
+          "y": 385,
+          "rot": 0.012
+        },
+        {
+          "start": 45.45,
+          "end": 55.11,
+          "style": "note",
+          "kicker": "1054 & 1204 · RUPTURA NO OCIDENTE",
+          "headline": "CISMA & QUARTA CRUZADA",
+          "sub": "SAQUE DE CONSTANTINOPLA FRAGMENTA O IMPÉRIO",
+          "x": 455,
+          "y": 385,
+          "rot": -0.01
+        },
+        {
+          "start": 55.93,
+          "end": 64.47,
+          "style": "stat",
+          "kicker": "330–1453 · DE CONSTANTINO A CONSTANTINO XI",
+          "headline": "1.123 ANOS DE HISTÓRIA",
+          "sub": "LEGADO NA FÉ ORTODOXA, NO DIREITO E NO ALFABETO CIRÍLICO",
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        }
+      ]
+    }
+  },
+  "map": {
+    "dataFile": "maps_world.js",
+    "focusCountry": "Turkey",
+    "projection": {
+      "minLon": -8,
+      "maxLon": 46,
+      "minLat": 26,
+      "maxLat": 48
+    },
+    "camera": {
+      "startLon": 28.98,
+      "startLat": 41.0,
+      "startZoom": 2.25,
+      "focusZoom": 1.48,
+      "act3StartLon": 18.0,
+      "act3StartLat": 38.0,
+      "act3StartZoom": 1.12,
+      "endLon": 27.5,
+      "endLat": 39.5,
+      "endZoom": 1.25
+    },
+    "cameraWaypoints": [
+      {
+        "t": 24.3,
+        "lon": 14.5,
+        "lat": 37.8,
+        "zoom": 1.05
+      },
+      {
+        "t": 36.67,
+        "lon": 29.0,
+        "lat": 39.5,
+        "zoom": 1.38
+      },
+      {
+        "t": 45.45,
+        "lon": 27.5,
+        "lat": 40.2,
+        "zoom": 1.42
+      },
+      {
+        "t": 55.93,
+        "lon": 25.0,
+        "lat": 39.0,
+        "zoom": 1.12
+      },
+      {
+        "t": 73.09,
+        "lon": 28.98,
+        "lat": 40.5,
+        "zoom": 1.35
+      }
+    ],
+    "focusPoint": {
+      "lon": 28.98,
+      "lat": 41.01
+    },
+    "mountainBelts": [
+      {
+        "lon": 33.8,
+        "lat": 37.2,
+        "rx": 85,
+        "ry": 20,
+        "rot": -0.08,
+        "label": "MONTES TAURO"
+      },
+      {
+        "lon": 13.5,
+        "lat": 42.8,
+        "rx": 65,
+        "ry": 18,
+        "rot": 0.78,
+        "label": "APENINOS"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "ANATÓLIA",
+        "lon": 33.2,
+        "lat": 39.2,
+        "size": 16,
+        "italic": false
+      },
+      {
+        "text": "GRÉCIA",
+        "lon": 22.0,
+        "lat": 39.4,
+        "size": 14,
+        "italic": false
+      },
+      {
+        "text": "ITÁLIA",
+        "lon": 13.2,
+        "lat": 42.4,
+        "size": 15,
+        "italic": false
+      },
+      {
+        "text": "EGITO",
+        "lon": 29.5,
+        "lat": 28.0,
+        "size": 16,
+        "italic": false
+      },
+      {
+        "text": "MAR MEDITERRÂNEO",
+        "lon": 18.0,
+        "lat": 34.5,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "MAR NEGRO",
+        "lon": 34.5,
+        "lat": 43.3,
+        "size": 14,
+        "italic": true
+      }
+    ],
+    "homelandPolygon": [
+      [
+        21.0,
+        42.5
+      ],
+      [
+        36.0,
+        41.8
+      ],
+      [
+        36.0,
+        36.5
+      ],
+      [
+        21.0,
+        36.5
+      ]
+    ],
+    "territories": [
+      {
+        "id": "nucleo_bizantino",
+        "label": "Império Romano do Oriente (Núcleo)",
+        "year": "330–476",
+        "role": "attacker",
+        "revealDir": "fade",
+        "start": 24.3,
+        "end": 26.5,
+        "countries": [
+          "Greece",
+          "Turkey",
+          "Bulgaria",
+          "North Macedonia"
+        ]
+      },
+      {
+        "id": "reconquista_mediterraneo",
+        "label": "Reconquistas de Justiniano (Itália, África e Levante)",
+        "year": "533–565",
+        "role": "allied",
+        "revealDir": "west",
+        "start": 26.5,
+        "end": 35.0,
+        "countries": [
+          "Italy",
+          "Tunisia",
+          "Libya",
+          "Egypt",
+          "Syria",
+          "Lebanon",
+          "Israel",
+          "Jordan",
+          "Cyprus"
+        ]
+      },
+      {
+        "id": "provincia_espania",
+        "label": "Província da Espânia",
+        "year": "552–624",
+        "role": "allied",
+        "revealDir": "west",
+        "start": 30.8,
+        "end": 35.0,
+        "countries": [
+          "Spain"
+        ],
+        "clipBounds": {
+          "minLon": -7.5,
+          "maxLon": -0.5,
+          "minLat": 36.0,
+          "maxLat": 38.8
+        }
+      },
+      {
+        "id": "perdas_levant_anatolia",
+        "label": "Avanço Persa, Árabe e Otomano",
+        "year": "636–1453",
+        "role": "attacked",
+        "revealDir": "west",
+        "start": 46.0,
+        "end": 68.0,
+        "countries": [
+          "Syria",
+          "Egypt",
+          "Turkey"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "rota_roma_constantinopla",
+        "label": "Transferência da Capital: Roma → Constantinopla (330)",
+        "style": "dashed",
+        "start": 24.3,
+        "end": 27.5,
+        "points": [
+          [
+            12.5,
+            41.9
+          ],
+          [
+            19.5,
+            40.5
+          ],
+          [
+            28.98,
+            41.01
+          ]
+        ]
+      },
+      {
+        "id": "campanha_justiniano",
+        "label": "Campanhas de Justiniano: Cartago & Itália (533–554)",
+        "style": "solid",
+        "start": 26.8,
+        "end": 35.5,
+        "points": [
+          [
+            28.98,
+            41.01
+          ],
+          [
+            23.73,
+            37.98
+          ],
+          [
+            10.32,
+            36.85
+          ],
+          [
+            12.5,
+            41.9
+          ],
+          [
+            12.2,
+            44.42
+          ]
+        ]
+      },
+      {
+        "id": "cerco_final_1453",
+        "label": "Cerco Otomano a Constantinopla (1453)",
+        "style": "solid",
+        "start": 65.29,
+        "end": 72.5,
+        "points": [
+          [
+            32.85,
+            39.93
+          ],
+          [
+            30.2,
+            40.3
+          ],
+          [
+            28.98,
+            41.01
+          ]
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "CONSTANTINOPLA",
+        "lon": 28.98,
+        "lat": 41.01,
+        "appearAt": 1.8,
+        "major": true
+      },
+      {
+        "name": "ROMA",
+        "lon": 12.5,
+        "lat": 41.9,
+        "appearAt": 3.0,
+        "major": false
+      },
+      {
+        "name": "ATENAS",
+        "lon": 23.73,
+        "lat": 37.98,
+        "appearAt": 14.0,
+        "major": false
+      },
+      {
+        "name": "CARTAGO",
+        "lon": 10.32,
+        "lat": 36.85,
+        "appearAt": 27.0,
+        "major": false
+      },
+      {
+        "name": "ANTIOQUIA",
+        "lon": 36.16,
+        "lat": 36.2,
+        "appearAt": 32.0,
+        "major": false
+      },
+      {
+        "name": "ALEXANDRIA",
+        "lon": 29.92,
+        "lat": 31.2,
+        "appearAt": 34.0,
+        "major": false
+      },
+      {
+        "name": "RAVENA",
+        "lon": 12.2,
+        "lat": 44.42,
+        "appearAt": 30.0,
+        "major": false
+      }
+    ]
+  },
+  "sfxCues": [
+    {
+      "time": 0.55,
+      "type": "paper_slide",
+      "gain": 0.45
+    },
+    {
+      "time": 0.93,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 4.6,
+      "type": "pen_scratch",
+      "gain": 0.45
+    },
+    {
+      "time": 12.15,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 22.82,
+      "type": "highlighter_swipe",
+      "gain": 0.62
+    },
+    {
+      "time": 24.3,
+      "type": "camera_whoosh",
+      "gain": 0.52
+    },
+    {
+      "time": 36.67,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 45.45,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 55.93,
+      "type": "highlighter_swipe",
+      "gain": 0.55
+    },
+    {
+      "time": 73.09,
+      "type": "paper_slide",
+      "gain": 0.55
+    }
+  ]
+}

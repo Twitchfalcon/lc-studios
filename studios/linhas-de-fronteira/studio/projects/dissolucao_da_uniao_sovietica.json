@@ -1,0 +1,1481 @@
+{
+  "id": "dissolucao_da_uniao_sovietica",
+  "title": "Como foi a dissolução da União Soviética",
+  "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+  "duration": 80.82,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitles": {
+    "enabled": true
+  },
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#E3DAC4",
+    "land": "#F6F1E5",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "Em 1985, a União Soviética cobria um sexto das terras do planeta, mas enfrentava estagnação econômica, corrida armamentista e o desgaste da guerra no Afeganistão. As reformas de Mikhail Gorbatchov, Glasnost e Perestroika, buscavam modernizar o sistema soviético, mas liberaram críticas políticas e nacionalismos reprimidos por décadas. Em 1989, o Muro de Berlim caiu e o bloco socialista ruiu no Leste Europeu. Logo depois, em 1990, Lituânia, Letônia e Estônia declararam independência de Moscou. Em agosto de 1991, comunistas conservadores tentaram um golpe de Estado contra Gorbatchov, mas a resistência popular liderada por Boris Iéltsin acelerou a ruptura definitiva. Em dezembro de 1991, os líderes da Rússia, Ucrânia e Belarus assinaram o Acordo de Belavezha, declarando o fim formal da União Soviética. No dia vinte e cinco de dezembro, a bandeira vermelha desceu do Kremlin pela última vez: quinze novas repúblicas surgiram sobre mais de vinte e dois milhões de quilômetros quadrados. Assim se dissolveu a União Soviética, encerrando a Guerra Fria e redesenhando as fronteiras da Eurásia até os dias de hoje.",
+    "voice": "pt-BR-AntonioNeural",
+    "rate": "+0%",
+    "pitch": "-2Hz",
+    "leadIn": 0.65,
+    "autoDuration": true,
+    "segments": [
+      {
+        "id": "cap1_1985",
+        "start": 0.65,
+        "rate": "+0%",
+        "text": "Em 1985, a União Soviética cobria um sexto das terras do planeta, mas enfrentava estagnação econômica, corrida armamentista e o desgaste da guerra no Afeganistão."
+      },
+      {
+        "id": "cap2_virada",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "As reformas de Mikhail Gorbatchov, Glasnost e Perestroika, buscavam modernizar o sistema soviético, mas liberaram críticas políticas e nacionalismos reprimidos por décadas."
+      },
+      {
+        "id": "cap3_leste_baltico",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Em 1989, o Muro de Berlim caiu e o bloco socialista ruiu no Leste Europeu. Logo depois, em 1990, Lituânia, Letônia e Estônia declararam independência de Moscou."
+      },
+      {
+        "id": "cap4_golpe",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Em agosto de 1991, comunistas conservadores tentaram um golpe de Estado contra Gorbatchov, mas a resistência popular liderada por Boris Iéltsin acelerou a ruptura definitiva."
+      },
+      {
+        "id": "cap5_belavezha",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Em dezembro de 1991, os líderes da Rússia, Ucrânia e Belarus assinaram o Acordo de Belavezha, declarando o fim formal da União Soviética."
+      },
+      {
+        "id": "cap6_impacto",
+        "gapBefore": 0.55,
+        "rate": "-2%",
+        "text": "No dia vinte e cinco de dezembro, a bandeira vermelha desceu do Kremlin pela última vez: quinze novas repúblicas surgiram sobre mais de vinte e dois milhões de quilômetros quadrados."
+      },
+      {
+        "id": "cap7_conclusao",
+        "gapBefore": 0.55,
+        "rate": "-2%",
+        "text": "Assim se dissolveu a União Soviética, encerrando a Guerra Fria e redesenhando as fronteiras da Eurásia até os dias de hoje."
+      }
+    ],
+    "audioFile": "assets/audio/dissolucao_da_uniao_sovietica_narration.mp3",
+    "mixAudioFile": "assets/audio/dissolucao_da_uniao_sovietica_mix.mp3",
+    "voiceEnd": 77.475,
+    "wordTimings": [
+      {
+        "word": "Em",
+        "start": 0.75,
+        "end": 1.354
+      },
+      {
+        "word": "1985",
+        "start": 1.354,
+        "end": 2.563
+      },
+      {
+        "word": "a",
+        "start": 2.762,
+        "end": 2.875
+      },
+      {
+        "word": "União",
+        "start": 2.887,
+        "end": 3.237
+      },
+      {
+        "word": "Soviética",
+        "start": 3.25,
+        "end": 3.875
+      },
+      {
+        "word": "cobria",
+        "start": 3.887,
+        "end": 4.25
+      },
+      {
+        "word": "um",
+        "start": 4.262,
+        "end": 4.338
+      },
+      {
+        "word": "sexto",
+        "start": 4.35,
+        "end": 4.762
+      },
+      {
+        "word": "das",
+        "start": 4.775,
+        "end": 4.95
+      },
+      {
+        "word": "terras",
+        "start": 4.962,
+        "end": 5.262
+      },
+      {
+        "word": "do",
+        "start": 5.275,
+        "end": 5.375
+      },
+      {
+        "word": "planeta",
+        "start": 5.387,
+        "end": 5.862
+      },
+      {
+        "word": "mas",
+        "start": 6.2,
+        "end": 6.3
+      },
+      {
+        "word": "enfrentava",
+        "start": 6.312,
+        "end": 6.937
+      },
+      {
+        "word": "estagnação",
+        "start": 6.95,
+        "end": 7.575
+      },
+      {
+        "word": "econômica",
+        "start": 7.588,
+        "end": 8.187
+      },
+      {
+        "word": "corrida",
+        "start": 8.45,
+        "end": 8.863
+      },
+      {
+        "word": "armamentista",
+        "start": 8.875,
+        "end": 9.613
+      },
+      {
+        "word": "e",
+        "start": 9.625,
+        "end": 9.675
+      },
+      {
+        "word": "o",
+        "start": 9.687,
+        "end": 9.75
+      },
+      {
+        "word": "desgaste",
+        "start": 9.763,
+        "end": 10.325
+      },
+      {
+        "word": "da",
+        "start": 10.338,
+        "end": 10.45
+      },
+      {
+        "word": "guerra",
+        "start": 10.462,
+        "end": 10.763
+      },
+      {
+        "word": "no",
+        "start": 10.775,
+        "end": 10.863
+      },
+      {
+        "word": "Afeganistão",
+        "start": 10.875,
+        "end": 11.625
+      },
+      {
+        "word": "As",
+        "start": 12.437,
+        "end": 12.6
+      },
+      {
+        "word": "reformas",
+        "start": 12.612,
+        "end": 13.249
+      },
+      {
+        "word": "de",
+        "start": 13.262,
+        "end": 13.362
+      },
+      {
+        "word": "Mikhail",
+        "start": 13.375,
+        "end": 13.725
+      },
+      {
+        "word": "Gorbatchov",
+        "start": 13.737,
+        "end": 14.437
+      },
+      {
+        "word": "Glasnost",
+        "start": 14.649,
+        "end": 15.174
+      },
+      {
+        "word": "e",
+        "start": 15.187,
+        "end": 15.212
+      },
+      {
+        "word": "Perestroika",
+        "start": 15.225,
+        "end": 15.899
+      },
+      {
+        "word": "buscavam",
+        "start": 16.199,
+        "end": 16.699
+      },
+      {
+        "word": "modernizar",
+        "start": 16.712,
+        "end": 17.249
+      },
+      {
+        "word": "o",
+        "start": 17.262,
+        "end": 17.299
+      },
+      {
+        "word": "sistema",
+        "start": 17.312,
+        "end": 17.712
+      },
+      {
+        "word": "soviético",
+        "start": 17.725,
+        "end": 18.399
+      },
+      {
+        "word": "mas",
+        "start": 18.725,
+        "end": 18.925
+      },
+      {
+        "word": "liberaram",
+        "start": 18.937,
+        "end": 19.424
+      },
+      {
+        "word": "críticas",
+        "start": 19.437,
+        "end": 19.912
+      },
+      {
+        "word": "políticas",
+        "start": 19.925,
+        "end": 20.387
+      },
+      {
+        "word": "e",
+        "start": 20.399,
+        "end": 20.499
+      },
+      {
+        "word": "nacionalismos",
+        "start": 20.512,
+        "end": 21.225
+      },
+      {
+        "word": "reprimidos",
+        "start": 21.237,
+        "end": 21.85
+      },
+      {
+        "word": "por",
+        "start": 21.862,
+        "end": 22.037
+      },
+      {
+        "word": "décadas",
+        "start": 22.05,
+        "end": 22.637
+      },
+      {
+        "word": "Em",
+        "start": 23.433,
+        "end": 24.012
+      },
+      {
+        "word": "1989",
+        "start": 24.012,
+        "end": 25.171
+      },
+      {
+        "word": "o",
+        "start": 25.508,
+        "end": 25.57
+      },
+      {
+        "word": "Muro",
+        "start": 25.583,
+        "end": 25.883
+      },
+      {
+        "word": "de",
+        "start": 25.895,
+        "end": 25.983
+      },
+      {
+        "word": "Berlim",
+        "start": 25.996,
+        "end": 26.395
+      },
+      {
+        "word": "caiu",
+        "start": 26.408,
+        "end": 26.733
+      },
+      {
+        "word": "e",
+        "start": 26.746,
+        "end": 26.795
+      },
+      {
+        "word": "o",
+        "start": 26.808,
+        "end": 26.858
+      },
+      {
+        "word": "bloco",
+        "start": 26.871,
+        "end": 27.221
+      },
+      {
+        "word": "socialista",
+        "start": 27.233,
+        "end": 27.895
+      },
+      {
+        "word": "ruiu",
+        "start": 27.908,
+        "end": 28.258
+      },
+      {
+        "word": "no",
+        "start": 28.271,
+        "end": 28.37
+      },
+      {
+        "word": "Leste",
+        "start": 28.383,
+        "end": 28.758
+      },
+      {
+        "word": "Europeu",
+        "start": 28.771,
+        "end": 29.233
+      },
+      {
+        "word": "Logo",
+        "start": 30.096,
+        "end": 30.458
+      },
+      {
+        "word": "depois",
+        "start": 30.471,
+        "end": 30.945
+      },
+      {
+        "word": "em",
+        "start": 31.171,
+        "end": 31.654
+      },
+      {
+        "word": "1990",
+        "start": 31.654,
+        "end": 32.62
+      },
+      {
+        "word": "Lituânia",
+        "start": 32.883,
+        "end": 33.558
+      },
+      {
+        "word": "Letônia",
+        "start": 33.87,
+        "end": 34.433
+      },
+      {
+        "word": "e",
+        "start": 34.446,
+        "end": 34.496
+      },
+      {
+        "word": "Estônia",
+        "start": 34.508,
+        "end": 34.908
+      },
+      {
+        "word": "declararam",
+        "start": 34.921,
+        "end": 35.458
+      },
+      {
+        "word": "independência",
+        "start": 35.47,
+        "end": 36.208
+      },
+      {
+        "word": "de",
+        "start": 36.22,
+        "end": 36.308
+      },
+      {
+        "word": "Moscou",
+        "start": 36.321,
+        "end": 36.808
+      },
+      {
+        "word": "Em",
+        "start": 37.551,
+        "end": 37.738
+      },
+      {
+        "word": "agosto",
+        "start": 37.751,
+        "end": 38.276
+      },
+      {
+        "word": "de",
+        "start": 38.289,
+        "end": 38.401
+      },
+      {
+        "word": "1991",
+        "start": 38.414,
+        "end": 39.788
+      },
+      {
+        "word": "comunistas",
+        "start": 40.089,
+        "end": 40.726
+      },
+      {
+        "word": "conservadores",
+        "start": 40.739,
+        "end": 41.513
+      },
+      {
+        "word": "tentaram",
+        "start": 41.526,
+        "end": 41.976
+      },
+      {
+        "word": "um",
+        "start": 41.988,
+        "end": 42.063
+      },
+      {
+        "word": "golpe",
+        "start": 42.076,
+        "end": 42.401
+      },
+      {
+        "word": "de",
+        "start": 42.414,
+        "end": 42.489
+      },
+      {
+        "word": "Estado",
+        "start": 42.501,
+        "end": 42.913
+      },
+      {
+        "word": "contra",
+        "start": 42.926,
+        "end": 43.238
+      },
+      {
+        "word": "Gorbatchov",
+        "start": 43.251,
+        "end": 43.926
+      },
+      {
+        "word": "mas",
+        "start": 44.238,
+        "end": 44.338
+      },
+      {
+        "word": "a",
+        "start": 44.351,
+        "end": 44.464
+      },
+      {
+        "word": "resistência",
+        "start": 44.476,
+        "end": 45.076
+      },
+      {
+        "word": "popular",
+        "start": 45.089,
+        "end": 45.551
+      },
+      {
+        "word": "liderada",
+        "start": 45.564,
+        "end": 46.089
+      },
+      {
+        "word": "por",
+        "start": 46.101,
+        "end": 46.251
+      },
+      {
+        "word": "Boris",
+        "start": 46.263,
+        "end": 46.576
+      },
+      {
+        "word": "Iéltsin",
+        "start": 46.588,
+        "end": 47.113
+      },
+      {
+        "word": "acelerou",
+        "start": 47.126,
+        "end": 47.589
+      },
+      {
+        "word": "a",
+        "start": 47.601,
+        "end": 47.639
+      },
+      {
+        "word": "ruptura",
+        "start": 47.651,
+        "end": 48.163
+      },
+      {
+        "word": "definitiva",
+        "start": 48.176,
+        "end": 48.901
+      },
+      {
+        "word": "Em",
+        "start": 49.659,
+        "end": 49.772
+      },
+      {
+        "word": "dezembro",
+        "start": 49.784,
+        "end": 50.334
+      },
+      {
+        "word": "de",
+        "start": 50.346,
+        "end": 50.459
+      },
+      {
+        "word": "1991",
+        "start": 50.471,
+        "end": 51.847
+      },
+      {
+        "word": "os",
+        "start": 52.171,
+        "end": 52.296
+      },
+      {
+        "word": "líderes",
+        "start": 52.309,
+        "end": 52.697
+      },
+      {
+        "word": "da",
+        "start": 52.709,
+        "end": 52.834
+      },
+      {
+        "word": "Rússia",
+        "start": 52.847,
+        "end": 53.247
+      },
+      {
+        "word": "Ucrânia",
+        "start": 53.546,
+        "end": 54.009
+      },
+      {
+        "word": "e",
+        "start": 54.022,
+        "end": 54.047
+      },
+      {
+        "word": "Belarus",
+        "start": 54.059,
+        "end": 54.497
+      },
+      {
+        "word": "assinaram",
+        "start": 54.509,
+        "end": 55.046
+      },
+      {
+        "word": "o",
+        "start": 55.059,
+        "end": 55.096
+      },
+      {
+        "word": "Acordo",
+        "start": 55.109,
+        "end": 55.559
+      },
+      {
+        "word": "de",
+        "start": 55.572,
+        "end": 55.659
+      },
+      {
+        "word": "Belavezha",
+        "start": 55.671,
+        "end": 56.259
+      },
+      {
+        "word": "declarando",
+        "start": 56.559,
+        "end": 57.109
+      },
+      {
+        "word": "o",
+        "start": 57.121,
+        "end": 57.147
+      },
+      {
+        "word": "fim",
+        "start": 57.159,
+        "end": 57.359
+      },
+      {
+        "word": "formal",
+        "start": 57.371,
+        "end": 57.821
+      },
+      {
+        "word": "da",
+        "start": 57.834,
+        "end": 57.947
+      },
+      {
+        "word": "União",
+        "start": 57.959,
+        "end": 58.322
+      },
+      {
+        "word": "Soviética",
+        "start": 58.334,
+        "end": 59.034
+      },
+      {
+        "word": "No",
+        "start": 59.859,
+        "end": 60.012
+      },
+      {
+        "word": "dia",
+        "start": 60.025,
+        "end": 60.254
+      },
+      {
+        "word": "vinte",
+        "start": 60.267,
+        "end": 60.509
+      },
+      {
+        "word": "e",
+        "start": 60.522,
+        "end": 60.548
+      },
+      {
+        "word": "cinco",
+        "start": 60.561,
+        "end": 60.879
+      },
+      {
+        "word": "de",
+        "start": 60.892,
+        "end": 60.981
+      },
+      {
+        "word": "dezembro",
+        "start": 60.994,
+        "end": 61.53
+      },
+      {
+        "word": "a",
+        "start": 61.734,
+        "end": 61.798
+      },
+      {
+        "word": "bandeira",
+        "start": 61.811,
+        "end": 62.219
+      },
+      {
+        "word": "vermelha",
+        "start": 62.231,
+        "end": 62.652
+      },
+      {
+        "word": "desceu",
+        "start": 62.665,
+        "end": 62.997
+      },
+      {
+        "word": "do",
+        "start": 63.01,
+        "end": 63.124
+      },
+      {
+        "word": "Kremlin",
+        "start": 63.137,
+        "end": 63.507
+      },
+      {
+        "word": "pela",
+        "start": 63.52,
+        "end": 63.775
+      },
+      {
+        "word": "última",
+        "start": 63.788,
+        "end": 64.17
+      },
+      {
+        "word": "vez",
+        "start": 64.183,
+        "end": 64.566
+      },
+      {
+        "word": "quinze",
+        "start": 64.795,
+        "end": 65.14
+      },
+      {
+        "word": "novas",
+        "start": 65.152,
+        "end": 65.471
+      },
+      {
+        "word": "repúblicas",
+        "start": 65.484,
+        "end": 66.096
+      },
+      {
+        "word": "surgiram",
+        "start": 66.109,
+        "end": 66.619
+      },
+      {
+        "word": "sobre",
+        "start": 66.632,
+        "end": 66.9
+      },
+      {
+        "word": "mais",
+        "start": 66.913,
+        "end": 67.206
+      },
+      {
+        "word": "de",
+        "start": 67.219,
+        "end": 67.308
+      },
+      {
+        "word": "vinte",
+        "start": 67.321,
+        "end": 67.576
+      },
+      {
+        "word": "e",
+        "start": 67.589,
+        "end": 67.601
+      },
+      {
+        "word": "dois",
+        "start": 67.614,
+        "end": 67.831
+      },
+      {
+        "word": "milhões",
+        "start": 67.844,
+        "end": 68.316
+      },
+      {
+        "word": "de",
+        "start": 68.328,
+        "end": 68.418
+      },
+      {
+        "word": "quilômetros",
+        "start": 68.43,
+        "end": 69.004
+      },
+      {
+        "word": "quadrados",
+        "start": 69.017,
+        "end": 69.744
+      },
+      {
+        "word": "Assim",
+        "start": 70.556,
+        "end": 70.99
+      },
+      {
+        "word": "se",
+        "start": 71.002,
+        "end": 71.13
+      },
+      {
+        "word": "dissolveu",
+        "start": 71.143,
+        "end": 71.666
+      },
+      {
+        "word": "a",
+        "start": 71.678,
+        "end": 71.717
+      },
+      {
+        "word": "União",
+        "start": 71.729,
+        "end": 72.074
+      },
+      {
+        "word": "Soviética",
+        "start": 72.087,
+        "end": 72.75
+      },
+      {
+        "word": "encerrando",
+        "start": 73.018,
+        "end": 73.541
+      },
+      {
+        "word": "a",
+        "start": 73.553,
+        "end": 73.63
+      },
+      {
+        "word": "Guerra",
+        "start": 73.643,
+        "end": 73.962
+      },
+      {
+        "word": "Fria",
+        "start": 73.974,
+        "end": 74.28
+      },
+      {
+        "word": "e",
+        "start": 74.293,
+        "end": 74.319
+      },
+      {
+        "word": "redesenhando",
+        "start": 74.332,
+        "end": 74.969
+      },
+      {
+        "word": "as",
+        "start": 74.982,
+        "end": 75.084
+      },
+      {
+        "word": "fronteiras",
+        "start": 75.097,
+        "end": 75.607
+      },
+      {
+        "word": "da",
+        "start": 75.62,
+        "end": 75.696
+      },
+      {
+        "word": "Eurásia",
+        "start": 75.709,
+        "end": 76.181
+      },
+      {
+        "word": "até",
+        "start": 76.194,
+        "end": 76.411
+      },
+      {
+        "word": "os",
+        "start": 76.423,
+        "end": 76.538
+      },
+      {
+        "word": "dias",
+        "start": 76.551,
+        "end": 76.857
+      },
+      {
+        "word": "de",
+        "start": 76.87,
+        "end": 76.985
+      },
+      {
+        "word": "hoje",
+        "start": 76.997,
+        "end": 77.342
+      }
+    ],
+    "segmentBounds": [
+      {
+        "id": "cap1_1985",
+        "start": 0.65,
+        "speechStart": 0.75,
+        "speechEnd": 11.625,
+        "end": 11.787
+      },
+      {
+        "id": "cap2_virada",
+        "start": 12.337,
+        "speechStart": 12.437,
+        "speechEnd": 22.637,
+        "end": 22.783
+      },
+      {
+        "id": "cap3_leste_baltico",
+        "start": 23.333,
+        "speechStart": 23.433,
+        "speechEnd": 36.808,
+        "end": 36.951
+      },
+      {
+        "id": "cap4_golpe",
+        "start": 37.451,
+        "speechStart": 37.551,
+        "speechEnd": 48.901,
+        "end": 49.059
+      },
+      {
+        "id": "cap5_belavezha",
+        "start": 49.559,
+        "speechStart": 49.659,
+        "speechEnd": 59.034,
+        "end": 59.208
+      },
+      {
+        "id": "cap6_impacto",
+        "start": 59.758,
+        "speechStart": 59.859,
+        "speechEnd": 69.744,
+        "end": 69.905
+      },
+      {
+        "id": "cap7_conclusao",
+        "start": 70.455,
+        "speechStart": 70.556,
+        "speechEnd": 77.342,
+        "end": 77.475
+      }
+    ]
+  },
+  "assets": {
+    "portraitCutout": "assets/gorbachev_cutout.png",
+    "portraitScale": 0.7,
+    "documentStamp": "MOSCOU · 1985–1991",
+    "documentTitle": "GLASNOST & PERESTROIKA",
+    "documentExcerpt": "“A abertura política e a reestruturação econômica destravaram a crise que levou à independência das quinze repúblicas soviéticas.”",
+    "documentMeta": "ARQUIVO HISTÓRICO · EURÁSIA · SÉC. XX"
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 12.05,
+      "atlasHeader": "ATLAS GEOPOLÍTICO · EURÁSIA",
+      "regionLabel": "UNIÃO SOVIÉTICA",
+      "coordinates": "55.8°N · 37.6°E · MOSCOU",
+      "bigYear": "1985",
+      "yearAppearAt": 1.35,
+      "caption": "1985 · SUPERPOTÊNCIA EM ESTAGNAÇÃO ECONÔMICA",
+      "callouts": [
+        {
+          "start": 4.9,
+          "end": 11.63,
+          "style": "note",
+          "kicker": "1985 · CRISE ESTRUTURAL",
+          "headline": "UM SEXTO DA TERRA",
+          "sub": "GASTOS MILITARES E CRISE NA ECONOMIA PLANIFICADA",
+          "x": 540,
+          "y": 445,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "start": 12.05,
+      "end": 23.05,
+      "initialTag": "PROJETO DE ABERTURA · 1985–1988",
+      "initialName": "REFORMA DO SISTEMA",
+      "finalName": "COLAPSO DA URSS",
+      "transformAt": 18.94,
+      "highlightAt": 20.51,
+      "roleTag": "MIKHAIL GORBATCHOV · GLASNOST · PERESTROIKA"
+    },
+    "act3": {
+      "start": 23.05,
+      "end": 80.81,
+      "mapHeader": "FRAGMENTAÇÃO DA EURÁSIA · 1989–1991",
+      "mapTitle": "DISSOLUÇÃO DA URSS",
+      "legendAttacker": "CENTRO (MOSCOU)",
+      "legendTerritory": "REPÚBLICAS & BLOCO",
+      "legendRoutes": "RUPTURAS",
+      "legendDashed": "TRACEJADO: QUEDA DO BLOCO & BÁLTICO (1989–1990)",
+      "endCardAt": 70.54,
+      "holdSeconds": 2.8,
+      "finalTitle": "Como foi a dissolução da União Soviética",
+      "finalSubtitle": "1985–1991 · O FIM DA GUERRA FRIA EM 15 REPÚBLICAS",
+      "endDocStamp": "KREMLIN · 1991",
+      "endDocTitle": "FIM DA UNIÃO SOVIÉTICA",
+      "endDocExcerpt": "Após o Acordo de Belavezha e a renúncia de Gorbatchov, 15 novos Estados soberanos redefiniram o mapa da Eurásia.",
+      "endDocMeta": "ARQUIVO · GUERRA FRIA",
+      "yearStart": 1985,
+      "yearEnd": 1991,
+      "callouts": [
+        {
+          "start": 23.43,
+          "end": 36.81,
+          "style": "note",
+          "kicker": "1989–1990 · EFEITO DOMINÓ",
+          "headline": "BERLIM & BÁLTICO",
+          "sub": "LESTE EUROPEU ROMPE E O BÁLTICO SE SEPARA",
+          "x": 455,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "start": 37.55,
+          "end": 48.9,
+          "style": "note",
+          "kicker": "AGOSTO DE 1991 · MOSCOU",
+          "headline": "GOLPE FRACASSADO",
+          "sub": "IÉLTSIN RESISTE E ENFRAQUECE O PODER CENTRAL",
+          "x": 455,
+          "y": 385,
+          "rot": 0.012
+        },
+        {
+          "start": 49.66,
+          "end": 59.03,
+          "style": "note",
+          "kicker": "8 DE DEZEMBRO DE 1991 · BELAVEZHA",
+          "headline": "PACTO DE DISSOLUÇÃO",
+          "sub": "RÚSSIA, UCRÂNIA E BELARUS DECLARAM O FIM DA URSS",
+          "x": 455,
+          "y": 385,
+          "rot": -0.01
+        },
+        {
+          "start": 59.84,
+          "end": 69.73,
+          "style": "stat",
+          "kicker": "25 DE DEZEMBRO DE 1991 · +22 MILHÕES DE KM²",
+          "headline": "15 NOVAS REPÚBLICAS",
+          "sub": "DA EUROPA ORIENTAL AO CÁUCASO E ÁSIA CENTRAL",
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        }
+      ]
+    }
+  },
+  "map": {
+    "dataFile": "maps_world.js",
+    "focusCountry": "Russia",
+    "projection": {
+      "minLon": 8,
+      "maxLon": 92,
+      "minLat": 34,
+      "maxLat": 68
+    },
+    "camera": {
+      "startLon": 37.6,
+      "startLat": 55.8,
+      "startZoom": 1.9,
+      "focusZoom": 1.32,
+      "act3StartLon": 30.0,
+      "act3StartLat": 54.0,
+      "act3StartZoom": 1.35,
+      "endLon": 48.0,
+      "endLat": 50.0,
+      "endZoom": 1.05
+    },
+    "cameraWaypoints": [
+      {
+        "t": 23.05,
+        "lon": 24.5,
+        "lat": 55.0,
+        "zoom": 1.48
+      },
+      {
+        "t": 37.55,
+        "lon": 36.5,
+        "lat": 55.5,
+        "zoom": 1.48
+      },
+      {
+        "t": 49.66,
+        "lon": 32.0,
+        "lat": 52.5,
+        "zoom": 1.42
+      },
+      {
+        "t": 59.84,
+        "lon": 48.0,
+        "lat": 49.5,
+        "zoom": 1.05
+      },
+      {
+        "t": 70.54,
+        "lon": 44.0,
+        "lat": 51.0,
+        "zoom": 1.08
+      }
+    ],
+    "focusPoint": {
+      "lon": 37.62,
+      "lat": 55.75
+    },
+    "mountainBelts": [
+      {
+        "lon": 59.5,
+        "lat": 58.0,
+        "rx": 35,
+        "ry": 130,
+        "rot": 0.08,
+        "label": "MONTES URAIS"
+      },
+      {
+        "lon": 44.5,
+        "lat": 42.6,
+        "rx": 90,
+        "ry": 22,
+        "rot": -0.3,
+        "label": "CÁUCASO"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "RÚSSIA",
+        "lon": 50.0,
+        "lat": 59.5,
+        "size": 19,
+        "italic": false
+      },
+      {
+        "text": "UCRÂNIA",
+        "lon": 31.5,
+        "lat": 48.6,
+        "size": 15,
+        "italic": false
+      },
+      {
+        "text": "CAZAQUISTÃO",
+        "lon": 67.5,
+        "lat": 48.2,
+        "size": 16,
+        "italic": false
+      },
+      {
+        "text": "BÁLTICO",
+        "lon": 24.5,
+        "lat": 57.5,
+        "size": 13,
+        "italic": false
+      },
+      {
+        "text": "MAR NEGRO",
+        "lon": 34.5,
+        "lat": 43.3,
+        "size": 14,
+        "italic": true
+      },
+      {
+        "text": "MAR CÁSPIO",
+        "lon": 50.8,
+        "lat": 41.8,
+        "size": 14,
+        "italic": true
+      }
+    ],
+    "homelandPolygon": [
+      [
+        28.0,
+        61.0
+      ],
+      [
+        60.0,
+        61.0
+      ],
+      [
+        60.0,
+        48.0
+      ],
+      [
+        28.0,
+        48.0
+      ]
+    ],
+    "territories": [
+      {
+        "id": "moscou_centro",
+        "label": "Núcleo Soviético (Rússia / Moscou)",
+        "year": "1985–1991",
+        "role": "attacker",
+        "revealDir": "fade",
+        "start": 23.05,
+        "end": 25.5,
+        "countries": [
+          "Russia"
+        ]
+      },
+      {
+        "id": "leste_e_baltico",
+        "label": "Leste Europeu & Repúblicas Bálticas",
+        "year": "1989–1990",
+        "role": "allied",
+        "revealDir": "east",
+        "start": 24.5,
+        "end": 35.5,
+        "countries": [
+          "Germany",
+          "Poland",
+          "Estonia",
+          "Latvia",
+          "Lithuania"
+        ]
+      },
+      {
+        "id": "belavezha_eslavas",
+        "label": "Ucrânia, Belarus & Moldávia",
+        "year": "1991",
+        "role": "attacked",
+        "revealDir": "east",
+        "start": 49.66,
+        "end": 58.0,
+        "countries": [
+          "Ukraine",
+          "Belarus",
+          "Moldova"
+        ]
+      },
+      {
+        "id": "caucaso_asia_central",
+        "label": "Cáucaso & Ásia Central Independentes",
+        "year": "1991",
+        "role": "attacked",
+        "revealDir": "south",
+        "start": 59.84,
+        "end": 68.5,
+        "countries": [
+          "Georgia",
+          "Armenia",
+          "Azerbaijan",
+          "Kazakhstan",
+          "Uzbekistan",
+          "Turkmenistan",
+          "Kyrgyzstan",
+          "Tajikistan"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "onda_leste_baltico",
+        "label": "Onda de Independências: Berlim ao Báltico (1989–1990)",
+        "style": "dashed",
+        "start": 24.5,
+        "end": 36.0,
+        "points": [
+          [
+            13.4,
+            52.52
+          ],
+          [
+            21.01,
+            52.23
+          ],
+          [
+            24.11,
+            56.95
+          ],
+          [
+            24.75,
+            59.44
+          ]
+        ]
+      },
+      {
+        "id": "eixo_belavezha",
+        "label": "Ruptura Política: Moscou · Belavezha · Kiev (1991)",
+        "style": "solid",
+        "start": 49.66,
+        "end": 58.5,
+        "points": [
+          [
+            37.62,
+            55.75
+          ],
+          [
+            27.57,
+            53.9
+          ],
+          [
+            23.8,
+            52.7
+          ],
+          [
+            30.52,
+            50.45
+          ]
+        ]
+      },
+      {
+        "id": "desmembramento_sul",
+        "label": "Separação do Cáucaso e Ásia Central (1991)",
+        "style": "solid",
+        "start": 59.84,
+        "end": 68.5,
+        "points": [
+          [
+            37.62,
+            55.75
+          ],
+          [
+            44.79,
+            41.72
+          ],
+          [
+            69.24,
+            41.3
+          ],
+          [
+            76.9,
+            43.25
+          ]
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "MOSCOU",
+        "lon": 37.62,
+        "lat": 55.75,
+        "appearAt": 1.8,
+        "major": true
+      },
+      {
+        "name": "BERLIM",
+        "lon": 13.4,
+        "lat": 52.52,
+        "appearAt": 26.5,
+        "major": false
+      },
+      {
+        "name": "RIGA",
+        "lon": 24.11,
+        "lat": 56.95,
+        "appearAt": 30.0,
+        "major": false
+      },
+      {
+        "name": "KIEV",
+        "lon": 30.52,
+        "lat": 50.45,
+        "appearAt": 50.0,
+        "major": true
+      },
+      {
+        "name": "TBILISI",
+        "lon": 44.79,
+        "lat": 41.72,
+        "appearAt": 60.0,
+        "major": false
+      },
+      {
+        "name": "ALMATY",
+        "lon": 76.9,
+        "lat": 43.25,
+        "appearAt": 61.5,
+        "major": true
+      }
+    ]
+  },
+  "sfxCues": [
+    {
+      "time": 0.55,
+      "type": "paper_slide",
+      "gain": 0.45
+    },
+    {
+      "time": 1.35,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 4.9,
+      "type": "pen_scratch",
+      "gain": 0.45
+    },
+    {
+      "time": 12.05,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 20.51,
+      "type": "highlighter_swipe",
+      "gain": 0.62
+    },
+    {
+      "time": 23.05,
+      "type": "camera_whoosh",
+      "gain": 0.52
+    },
+    {
+      "time": 37.55,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 49.66,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 59.84,
+      "type": "highlighter_swipe",
+      "gain": 0.55
+    },
+    {
+      "time": 70.54,
+      "type": "paper_slide",
+      "gain": 0.55
+    }
+  ]
+}
