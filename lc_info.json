@@ -1,17 +1,25 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-09T09:13:17",
-  "updatedAtLabel": "09/12/2026 às 09:13",
+  "updatedAt": "2026-12-09T12:19:32",
+  "updatedAtLabel": "09/12/2026 às 12:19",
+  "autoSync": {
+    "enabled": true,
+    "intervalMinutes": 30,
+    "mode": "zero-token-local",
+    "taskName": "LCStudios_SyncMetrics_30min",
+    "nextSyncAt": "2026-12-09T12:49:32",
+    "nextSyncLabel": "12:49"
+  },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 3761,
-    "followers": 64,
-    "likes": 586,
+    "views": 3787,
+    "followers": 22,
+    "likes": 252,
     "comments": 4,
-    "onlineApis": 3
+    "onlineApis": 2
   },
   "channels": [
     {
@@ -24,19 +32,19 @@
       "voiceSystem": "PT-BR Neural (Antonio) + Trilha & SFX",
       "videosReady": 18,
       "totalDurationSec": 1657.6,
-      "queueDone": 0,
-      "queueTotal": 90,
-      "queueLabel": "0/90 calendário",
+      "queueDone": 14,
+      "queueTotal": 92,
+      "queueLabel": "14/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "09/12/2026 às 09:13",
+        "collectedAt": "09/12/2026 às 12:19",
         "totals": {
-          "followers": 64,
-          "views": 3761,
-          "likes": 586,
+          "followers": 22,
+          "views": 3787,
+          "likes": 252,
           "comments": 4,
-          "posts": 30,
-          "onlineCount": 3
+          "posts": 23,
+          "onlineCount": 2
         },
         "platforms": {
           "youtube": {
@@ -45,9 +53,9 @@
             "statusLabel": "API Online",
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
-            "followers": 11,
+            "followers": 12,
             "views": 2580,
-            "likes": 131,
+            "likes": 156,
             "comments": 0,
             "posts": 16,
             "topContent": [
@@ -55,7 +63,7 @@
                 "id": "HFCbrO4IiXs",
                 "title": "Segunda Guerra Mundial (1939-1945)",
                 "publishedAt": "2026-12-04",
-                "views": 421,
+                "views": 422,
                 "likes": 16,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=HFCbrO4IiXs"
@@ -64,7 +72,7 @@
                 "id": "rT9Ya3xyYBY",
                 "title": "Primeira Guerra Mundial (1914-1918) #curiosidades #guerra #primeiraguerramundial",
                 "publishedAt": "2026-12-04",
-                "views": 333,
+                "views": 334,
                 "likes": 12,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=rT9Ya3xyYBY"
@@ -73,8 +81,8 @@
                 "id": "pTXiKO31Vi4",
                 "title": "Como surgiu o Império Romano",
                 "publishedAt": "2026-12-06",
-                "views": 316,
-                "likes": 19,
+                "views": 317,
+                "likes": 20,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               },
@@ -82,101 +90,39 @@
                 "id": "zI3nEj-60eE",
                 "title": "Por que existem duas Coreias?",
                 "publishedAt": "2026-12-08",
-                "views": 295,
+                "views": 297,
                 "likes": 13,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=zI3nEj-60eE"
               },
               {
+                "id": "wwCfsng_zIo",
+                "title": "Como foi a dissolução da União Soviética",
+                "publishedAt": "2026-12-09",
+                "views": 277,
+                "likes": 8,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=wwCfsng_zIo"
+              },
+              {
                 "id": "4llJKg7-SAE",
                 "title": "Como foi a divisão da Alemanha",
                 "publishedAt": "2026-12-07",
-                "views": 226,
+                "views": 227,
                 "likes": 8,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=4llJKg7-SAE"
-              },
-              {
-                "id": "ZpGkIGn46kc",
-                "title": "Como surgiu o Império Otomano",
-                "publishedAt": "2026-12-08",
-                "views": 213,
-                "likes": 11,
-                "comments": 0,
-                "url": "https://www.youtube.com/watch?v=ZpGkIGn46kc"
               }
             ],
-            "syncedAt": "09/12/2026 09:13"
+            "syncedAt": "09/12/2026 12:19"
           },
           "instagram": {
             "platform": "instagram",
-            "status": "online",
-            "statusLabel": "API Online",
+            "status": "blocked",
+            "statusLabel": "Token Meta Bloqueado",
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
-            "followers": 43,
-            "views": null,
-            "likes": 365,
-            "comments": 0,
-            "posts": 8,
-            "topContent": [
-              {
-                "id": "18197380183395122",
-                "title": "📍 No início do século XIII, as estepes da Mongólia eram fragmentadas por tribos nômades em",
-                "publishedAt": "2026-12-05",
-                "views": null,
-                "likes": 89,
-                "comments": 0,
-                "url": "https://www.instagram.com/reel/DgjSPnuBRZR/"
-              },
-              {
-                "id": "17897978889436210",
-                "title": "📍 Em 1803, a Europa mergulhou em doze anos de conflitos que mudaram para sempre o mapa do ",
-                "publishedAt": "2026-12-05",
-                "views": null,
-                "likes": 70,
-                "comments": 0,
-                "url": "https://www.instagram.com/reel/DgkmefOPZSJ/"
-              },
-              {
-                "id": "18384552667214311",
-                "title": "Em 334 a.C., um jovem rei macedônio de apenas 22 anos cruzou o Estreito de Dardanelos à fr",
-                "publishedAt": "2026-12-06",
-                "views": null,
-                "likes": 68,
-                "comments": 0,
-                "url": "https://www.instagram.com/reel/DgnJEvmADnO/"
-              },
-              {
-                "id": "18142975192647082",
-                "title": "Em 1954, o Vietnã foi dividido no Paralelo 17 entre um Norte comunista liderado por Ho Chi",
-                "publishedAt": "2026-12-08",
-                "views": null,
-                "likes": 49,
-                "comments": 0,
-                "url": "https://www.instagram.com/reel/Dgr_MyLBSu7/"
-              },
-              {
-                "id": "18254269654312316",
-                "title": "📍 Em 1º de setembro de 1939, tanques e aviões alemães cruzaram a fronteira da Polônia e de",
-                "publishedAt": "2026-12-04",
-                "views": null,
-                "likes": 41,
-                "comments": 0,
-                "url": "https://www.instagram.com/reel/DghoKplBiI_/"
-              },
-              {
-                "id": "17915150988301602",
-                "title": "Em 1337, a disputa pela coroa francesa e por territórios estratégicos como a Aquitânia e F",
-                "publishedAt": "2026-12-07",
-                "views": null,
-                "likes": 36,
-                "comments": 0,
-                "url": "https://www.instagram.com/reel/DgpZEBeTiHE/"
-              }
-            ],
-            "note": "Views indisponíveis: token Meta sem permissão instagram_manage_insights.",
-            "syncedAt": "09/12/2026 09:13"
+            "note": "API access blocked. (code 200, subcode None)"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -185,11 +131,11 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 10,
-            "views": 1181,
-            "likes": 90,
+            "views": 1207,
+            "likes": 96,
             "comments": 4,
             "shares": 1,
-            "posts": 6,
+            "posts": 7,
             "topContent": [
               {
                 "id": "7715414020332768530",
@@ -245,14 +191,14 @@
                 "id": "7716542859003923719",
                 "title": "Em 1337, a disputa pela coroa francesa e por territórios estratégicos como a Aquitânia e F",
                 "publishedAt": "2026-12-07",
-                "views": 138,
-                "likes": 17,
+                "views": 139,
+                "likes": 18,
                 "comments": 0,
                 "shares": 1,
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "09/12/2026 09:13"
+            "syncedAt": "09/12/2026 12:19"
           }
         }
       },
@@ -304,7 +250,7 @@
       "queueTotal": 9,
       "queueLabel": "9 ideias no backlog",
       "social": {
-        "collectedAt": "09/12/2026 às 09:13",
+        "collectedAt": "09/12/2026 às 12:19",
         "totals": {
           "followers": 0,
           "views": 0,
