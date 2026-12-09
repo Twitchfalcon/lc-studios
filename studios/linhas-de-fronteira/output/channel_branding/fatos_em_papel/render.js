@@ -1,0 +1,22 @@
+const { chromium } = require('C:/Users/luizc/.gemini/config/skills/luis-alcorta/node_modules/playwright');
+const path = require('path');
+(async () => {
+  const b = await chromium.launch();
+  const d = __dirname;
+  const url = f => 'file:///' + path.join(d, f).replace(/\\/g, '/');
+  const p = await b.newPage({ viewport: { width: 1800, height: 1700 } });
+  p.on('pageerror', e => console.log('ERR', e.message));
+  await p.goto(url('logo.html'));
+  await p.waitForFunction(() => document.title === 'ready', null, { timeout: 20000 });
+  await p.waitForTimeout(800);
+  await p.locator('#a').screenshot({ path: path.join(d, 'fatos_em_papel_logo_avatar_1024.png'), omitBackground: true });
+  await p.locator('#w').screenshot({ path: path.join(d, 'fatos_em_papel_logo_horizontal.png'), omitBackground: true });
+  const q = await b.newPage({ viewport: { width: 1280, height: 720 } });
+  q.on('pageerror', e => console.log('ERR', e.message));
+  await q.goto(url('thumbnail.html'));
+  await q.waitForFunction(() => document.title === 'ready', null, { timeout: 20000 });
+  await q.waitForTimeout(800);
+  await q.screenshot({ path: path.join(d, 'fatos_em_papel_thumbnail_1280x720.png') });
+  await b.close();
+  console.log('done');
+})();

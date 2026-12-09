@@ -1,0 +1,49 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@900&display=swap" rel="stylesheet">
+<style>html,body{margin:0;background:#1f2547}</style></head>
+<body>
+<div id="t"></div>
+<script src="common.js"></script>
+<script>
+// Parâmetros: line1, line2, tag, mood (wow|calm), fmt (16x9|9x16), theme (night|day)
+const q = new URLSearchParams(location.search);
+const line1 = (q.get('line1') || 'VOCÊ SABIA?').toUpperCase();
+const line2 = (q.get('line2') || '').toUpperCase();
+const tag = (q.get('tag') || 'FATOS EM PAPEL').toUpperCase();
+const mood = q.get('mood') === 'calm' ? '' : 'wow';
+const fmt = q.get('fmt') === '9x16' ? '9x16' : '16x9';
+const day = q.get('theme') === 'day';
+const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+// Ajusta fonte para caber na etiqueta (largura média de glifo Figtree 900 ≈ 0.62em)
+const fit = (text, w, max) => Math.max(26, Math.min(max, (w * 0.9) / (Math.max(text.length, 1) * 0.62)));
+
+document.fonts.load('900 40px Figtree').then(() => {
+  const W = fmt === '16x9' ? 1280 : 1080, H = fmt === '16x9' ? 720 : 1920;
+  const rcx = fmt === '16x9' ? W * 0.34 : W * 0.5, rcy = fmt === '16x9' ? H * 0.5 : H * 0.27;
+  const bg = day ? rays(rcx, rcy, 22, 2800, '#bfe3ee', '#9fd0e2', W, H)
+                 : rays(rcx, rcy, 22, 2800, '#1f2547', '#2a3360', W, H);
+  let body = '';
+  if (fmt === '16x9') {
+    const w1 = 640, w2 = 660, w3 = 480;
+    body += `<g filter="url(#shadow)"><circle cx="250" cy="420" r="235" fill="${C.paper}" filter="url(#torn)"/><circle cx="250" cy="420" r="215" fill="${C.sky}" filter="url(#torn2)"/></g>`;
+    body += mascot(250, 440, 1.7, mood);
+    body += label(860, line2 ? 170 : 230, w1, 150, C.gold, esc(line1), fit(line1, w1, 96), C.ink, -3);
+    if (line2) body += label(870, 370, w2, 120, C.coral, esc(line2), fit(line2, w2, 54), C.paper, 2);
+    body += label(900, line2 ? 560 : 470, w3, 90, C.mint, esc(tag), fit(tag, w3, 46), C.ink, -2);
+    body += `<g transform="translate(1170,${line2 ? 240 : 300}) rotate(10)" filter="url(#shadow)"><circle r="62" fill="${C.paper}" filter="url(#torn2)"/><circle r="50" fill="${C.sky}" filter="url(#torn2)"/><text y="30" text-anchor="middle" font-family="Figtree,sans-serif" font-weight="900" font-size="80" fill="${C.paper}">?!</text></g>`;
+    body += [[90, 90, C.gold], [1180, 650, C.gold], [640, 650, C.mint], [60, 610, C.coral]].map(([x, y, c]) => sparkle(x, y, c)).join('');
+  } else {
+    const w1 = 900, w2 = 880, w3 = 640;
+    body += `<g filter="url(#shadow)"><circle cx="540" cy="520" r="330" fill="${C.paper}" filter="url(#torn)"/><circle cx="540" cy="520" r="305" fill="${C.sky}" filter="url(#torn2)"/></g>`;
+    body += mascot(540, 548, 2.4, mood);
+    body += label(540, 1060 + 60, w1, 190, C.gold, esc(line1), fit(line1, w1, 120), C.ink, -2);
+    if (line2) body += label(540, 1340 + 40, w2, 150, C.coral, esc(line2), fit(line2, w2, 74), C.paper, 1.5);
+    body += label(540, 1640 + 20, w3, 110, C.mint, esc(tag), fit(tag, w3, 60), C.ink, -1.5);
+    body += [[110, 150, C.gold], [960, 220, C.sky], [90, 1000, C.coral], [980, 1000, C.gold]].map(([x, y, c]) => sparkle(x, y, c)).join('');
+  }
+  document.getElementById('t').innerHTML = `<svg xmlns="${NS}" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${defs()}${bg}${grainOver(W, H)}${body}</svg>`;
+  document.title = 'ready';
+});
+</script>
+</body></html>

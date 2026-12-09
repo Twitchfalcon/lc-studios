@@ -1,0 +1,24 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@900&display=swap" rel="stylesheet">
+<style>html,body{margin:0}</style></head>
+<body>
+<div id="t" style="width:1280px;height:720px"></div>
+<script src="common.js"></script>
+<script>
+document.fonts.load('900 40px Figtree').then(() => {
+  const sp = [[90, 90, C.gold], [1180, 80, C.sky], [1130, 650, C.gold], [640, 650, C.mint], [60, 610, C.coral]]
+    .map(([x, y, c]) => sparkle(x, y, c)).join('');
+  document.getElementById('t').innerHTML = `<svg xmlns="${NS}" width="1280" height="720" viewBox="0 0 1280 720">${defs()}
+${rays(430, 380, 22, 1600, '#1f2547', '#2a3360', 1280, 720)}${grainOver(1280, 720)}
+${sp}
+<g filter="url(#shadow)"><circle cx="250" cy="420" r="235" fill="${C.paper}" filter="url(#torn)"/><circle cx="250" cy="420" r="215" fill="${C.sky}" filter="url(#torn2)"/></g>${mascot(250, 440, 1.7, 'wow')}
+${label(860, 170, 640, 150, C.gold, 'VOCÊ SABIA?', 96, C.ink, -3)}
+${label(870, 370, 660, 120, C.coral, 'NINGUÉM TE CONTOU!', 54, C.paper, 2)}
+${label(900, 560, 480, 90, C.mint, 'FATOS EM PAPEL', 46, C.ink, -2)}
+<g transform="translate(1170,240) rotate(10)" filter="url(#shadow)"><circle r="62" fill="${C.paper}" filter="url(#torn2)"/><circle r="50" fill="${C.sky}" filter="url(#torn2)"/><text y="30" text-anchor="middle" font-family="Figtree,sans-serif" font-weight="900" font-size="80" fill="${C.paper}">?!</text></g>
+</svg>`;
+  document.title = 'ready';
+});
+</script>
+</body></html>

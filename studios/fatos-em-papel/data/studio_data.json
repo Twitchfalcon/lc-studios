@@ -1,14 +1,43 @@
 {
   "studio": {
-    "name": "Papel Curioso Studio",
-    "channel_id": "curiosidades-papel",
+    "name": "Fatos em Papel Studio",
+    "channel_id": "fatos-em-papel",
     "format": "papel",
     "engine": "canvas2d",
     "aspect": "9:16",
     "resolution": "1080x1920",
     "fps": 30,
     "language": "pt-BR",
-    "tagline": "Curiosidades do corpo, natureza e dia a dia contadas em teatro de papel recortado."
+    "tagline": "Curiosidades reais do corpo, natureza e dia a dia contados em teatro de papel recortado."
+  },
+  "channel": {
+    "name": "FATOS EM PAPEL",
+    "tagline": "CURIOSIDADES REAIS EM TEATRO DE PAPEL",
+    "description": "Bem-vindo ao Fatos em Papel — onde curiosidades reais do corpo humano, da natureza e do dia a dia ganham vida em teatro de papel recortado.\n\nPor que sua voz muda no áudio do WhatsApp? Por que o dedo enruga na água? Por que o gelo boia? Aqui, transformamos fenômenos invisíveis da ciência e do cotidiano em mini-explicações táteis, rápidas e cheias de metáforas visuais feitas à mão em papel.\n\nO que você encontra aqui:\n• Curiosidades reais explicadas por dentro com rigor científico;\n• Animações artesanais em papel recortado 2.5D;\n• Corpo humano, natureza, mente, física e segredos do dia a dia em menos de 1 minuto.\n\nInscreva-se no Fatos em Papel e descubra o que acontece por trás do que você vê todo dia.",
+    "avatar": {
+      "url": "/assets/channel_branding/youtube_avatar_800x800.png",
+      "name": "youtube_avatar_800x800.png",
+      "sizeLabel": "644 KB",
+      "dimensions": "800×800 px"
+    },
+    "avatar1024": {
+      "url": "/assets/channel_branding/fatos_em_papel_logo_avatar_1024.png",
+      "name": "fatos_em_papel_logo_avatar_1024.png",
+      "sizeLabel": "950 KB",
+      "dimensions": "1024×1024 px"
+    },
+    "banner": {
+      "url": "/assets/channel_branding/youtube_banner_2048x1152.png",
+      "name": "youtube_banner_2048x1152.png",
+      "sizeLabel": "2.0 MB",
+      "dimensions": "2048×1152 px"
+    },
+    "logoHorizontal": {
+      "url": "/assets/channel_branding/fatos_em_papel_logo_horizontal.png",
+      "name": "fatos_em_papel_logo_horizontal.png",
+      "sizeLabel": "119 KB",
+      "dimensions": "1800×640 px"
+    }
   },
   "bible": {
     "audience": "Público curioso no Brasil (Reels, Shorts, TikTok) que adora descobrir como o corpo, a natureza e objetos do dia a dia funcionam por dentro.",
@@ -119,6 +148,33 @@
       "resolution": "1080x1920 @ 30fps",
       "size_mb": 75.6,
       "video_url": "/assets/videos/voz-gravada.mp4",
+      "audioMix": {
+        "url": "/assets/audio/ep01_voz_gravada_mix.mp3",
+        "name": "ep01_voz_gravada_mix.mp3",
+        "sizeLabel": "1.2 MB"
+      },
+      "thumb16x9": {
+        "url": "/assets/thumbs/ep01_voz_gravada_thumb_16x9.png",
+        "name": "ep01_voz_gravada_thumb_16x9.png",
+        "sizeLabel": "622 KB"
+      },
+      "thumb9x16": {
+        "url": "/assets/thumbs/ep01_voz_gravada_thumb_9x16.png",
+        "name": "ep01_voz_gravada_thumb_9x16.png",
+        "sizeLabel": "1.4 MB"
+      },
+      "qaSheet": {
+        "url": "/assets/thumbs/ep01_voz_gravada_qa_sheet.jpg",
+        "name": "ep01_voz_gravada_qa_sheet.jpg",
+        "sizeLabel": "342 KB"
+      },
+      "defaultThumb": {
+        "line1": "SUA VOZ GRAVADA?",
+        "line2": "O SEGREDO ESTÁ NOS OSSOS!",
+        "tag": "FATOS EM PAPEL",
+        "theme": "night",
+        "mood": "wow"
+      },
       "project_path": "C:\\Users\\luizc\\.gemini\\antigravity\\scratch\\war-history-vox-studio\\videos\\voz-gravada",
       "metrics": {
         "craft_lines_s": 35.3,
@@ -165,5 +221,22 @@
     { "id": "idea-08", "pillar": "Dia a Dia", "title": "Por que o buraco da tampa da caneta existe?", "first_image": "Tampa gigante de papel com seta no furinho + 'NÃO É PRA TINTA'", "metaphor": "Passagem de ar de segurança desenhada em corte transversal.", "status": "ideia" },
     { "id": "idea-09", "pillar": "Dia a Dia", "title": "Por que o pão endurece ainda mais rápido na geladeira?", "first_image": "Fatia de pão congelando com cristais de amido aparecendo", "metaphor": "Moléculas de amido se alinhando em cristais de papel duro no frio.", "status": "ideia" },
     { "id": "idea-10", "pillar": "Dia a Dia", "title": "Por que o céu é azul se a luz do Sol é branca?", "first_image": "Tira branca de papel se rasgando em 7 cores, só o azul quicando", "metaphor": "Fita branca rasgando em tiras do arco-íris na atmosfera de bolinhas.", "status": "ideia" }
+  ],
+  "calendar": [
+    { "id": "cal-01", "date": "07/12/2026", "pillar": "Corpo Humano", "topic": "Por que a sua voz muda quando você ouve gravada?", "ytTitle": "Por que sua voz muda no áudio?", "status": "PRODUZIDO" },
+    { "id": "cal-02", "date": "09/12/2026", "pillar": "Corpo Humano", "topic": "Por que o dedo enruga na água (e não é porque absorveu água)?", "ytTitle": "Por que o dedo enruga na água?", "status": "PENDENTE" },
+    { "id": "cal-03", "date": "10/12/2026", "pillar": "Natureza", "topic": "Por que o flamingo nasce cinza?", "ytTitle": "Por que o flamingo nasce cinza?", "status": "PENDENTE" },
+    { "id": "cal-04", "date": "11/12/2026", "pillar": "Corpo Humano", "topic": "Por que a gente boceja quando vê alguém bocejando?", "ytTitle": "Por que o bocejo contagia?", "status": "PENDENTE" },
+    { "id": "cal-05", "date": "12/12/2026", "pillar": "Dia a Dia", "topic": "Por que o buraco da tampa da caneta existe?", "ytTitle": "Para que serve o furo da tampa da caneta?", "status": "PENDENTE" },
+    { "id": "cal-06", "date": "13/12/2026", "pillar": "Natureza", "topic": "Por que o polvo tem 3 corações (e um deles para quando ele nada)?", "ytTitle": "Por que o polvo tem 3 corações?", "status": "PENDENTE" },
+    { "id": "cal-07", "date": "14/12/2026", "pillar": "Corpo Humano", "topic": "O que acontece quando o pé 'formiga'?", "ytTitle": "O que acontece quando o pé formiga?", "status": "PENDENTE" },
+    { "id": "cal-08", "date": "15/12/2026", "pillar": "Natureza", "topic": "Como a girafa bebe água sem desmaiar?", "ytTitle": "Como a girafa bebe água sem desmaiar?", "status": "PENDENTE" },
+    { "id": "cal-09", "date": "16/12/2026", "pillar": "Dia a Dia", "topic": "Por que o pão endurece ainda mais rápido na geladeira?", "ytTitle": "Por que o pão endurece na geladeira?", "status": "PENDENTE" },
+    { "id": "cal-10", "date": "17/12/2026", "pillar": "Dia a Dia", "topic": "Por que o céu é azul se a luz do Sol é branca?", "ytTitle": "Por que o céu é azul?", "status": "PENDENTE" }
+  ],
+  "thumbnails": [
+    { "file": "ep01_voz_gravada_thumb_16x9.png", "url": "/assets/thumbs/ep01_voz_gravada_thumb_16x9.png", "fmt": "16x9", "episodeId": "ep01-voz-gravada", "label": "EP #01 · Thumbnail YouTube 16:9", "sizeLabel": "622 KB" },
+    { "file": "ep01_voz_gravada_thumb_9x16.png", "url": "/assets/thumbs/ep01_voz_gravada_thumb_9x16.png", "fmt": "9x16", "episodeId": "ep01-voz-gravada", "label": "EP #01 · Capa Shorts / Reels 9:16", "sizeLabel": "1.4 MB" },
+    { "file": "ep01_voz_gravada_qa_sheet.jpg", "url": "/assets/thumbs/ep01_voz_gravada_qa_sheet.jpg", "fmt": "qa", "episodeId": "ep01-voz-gravada", "label": "EP #01 · Prancha QA (6 Quadros)", "sizeLabel": "342 KB" }
   ]
 }

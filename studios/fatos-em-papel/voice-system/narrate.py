@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Master Voice System — Curiosidades em Papel (PT-BR)
+"""Master Voice System — Fatos em Papel (PT-BR)
 
 Replicates the exact voice, acoustic mastering chain, and word-level timing
 pipeline from Episode 01 (voz-gravada) across every future video.
@@ -122,7 +122,7 @@ def cmd_register_voicestudio():
             ('name', name),
             ('language', 'Portuguese (Brazil)'),
             ('ref_text', ref_txt),
-            ('description', 'Voz mestre replicável do canal Curiosidades em Papel (gerada a partir do Ep. 01)'),
+            ('description', 'Voz mestre replicável do canal Fatos em Papel (gerada a partir do Ep. 01)'),
         ],
         'audio',
         wav,

@@ -840,9 +840,9 @@
         Linhas de Fronteira
         <span class="tab-pill" id="pillLdfCount">—</span>
       </button>
-      <button class="lc-tab" data-view="canal-2">
+      <button class="lc-tab" data-view="fatos-em-papel">
         <span class="tab-dot" style="background:#ff5268;"></span>
-        Canal 2
+        Fatos em Papel
         <span class="tab-pill" id="pillC2Count">—</span>
       </button>
     </nav>
@@ -910,7 +910,7 @@
             <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
               <select id="metricsChannelSelect" class="lc-btn" style="padding:6px 10px;" onchange="renderChannelMetrics(this.value)">
                 <option value="linhas-de-fronteira">Canal: Linhas de Fronteira</option>
-                <option value="canal-2">Canal: Canal 2</option>
+                <option value="fatos-em-papel">Canal: Fatos em Papel</option>
               </select>
               <span class="sec-hint" id="metricsSyncTime">COLETA AUTOMÁTICA VIA API</span>
             </div>
@@ -991,17 +991,17 @@
               </div>
             </article>
 
-            <!-- CARD 2: CANAL 2 (SEM NOME DEFINIDO) -->
+            <!-- CARD 2: FATOS EM PAPEL -->
             <article class="studio-card c2">
               <div class="studio-top">
                 <div class="studio-id">
-                  <div class="studio-avatar" style="background:linear-gradient(135deg,#ff5268,#ffd54a);color:#1f1d38;">C2</div>
+                  <img id="c2Avatar" class="studio-avatar" src="./studios/fatos-em-papel/assets/channel_branding/youtube_avatar_800x800.png" alt="Fatos em Papel" />
                   <div>
-                    <div class="studio-name">Canal 2 <span style="font-size:12px;font-weight:600;color:var(--muted);">(nome pendente)</span></div>
-                    <div class="studio-niche">Curiosidades &amp; Ciência · Colagem de Papel + Voz Mestre</div>
+                    <div class="studio-name">Fatos em Papel</div>
+                    <div class="studio-niche">Curiosidades &amp; Ciência · Teatro de Papel Recortado + Voz Mestre</div>
                   </div>
                 </div>
-                <span class="badge draft">Sem Nome</span>
+                <span class="badge active">Ativo</span>
               </div>
 
               <div class="mini-stats">
@@ -1026,11 +1026,11 @@
 
               <div class="studio-foot">
                 <div class="platforms">
-                  <span class="plat-tag">Shorts</span>
+                  <span class="plat-tag">YouTube</span>
                   <span class="plat-tag">Reels</span>
                   <span class="plat-tag">TikTok</span>
                 </div>
-                <button class="lc-btn coral" onclick="switchView('canal-2')">Abrir Estúdio →</button>
+                <button class="lc-btn coral" onclick="switchView('fatos-em-papel')">Abrir Estúdio →</button>
               </div>
             </article>
 
@@ -1095,7 +1095,7 @@
                   <span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);letter-spacing:0.06em;">ANOTAÇÕES RÁPIDAS DA LC STUDIOS (SALVO NO NAVEGADOR)</span>
                   <span id="noteSavedTag" style="font-size:11px;color:var(--mint);opacity:0;transition:opacity 0.2s;">✓ Salvo</span>
                 </div>
-                <textarea id="lcNotes" class="notes-area" placeholder="Anote ideias de nomes para o Canal 2, metas da semana, lembretes de postagem..."></textarea>
+                <textarea id="lcNotes" class="notes-area" placeholder="Anote pautas para o Fatos em Papel, metas da semana, lembretes de postagem..."></textarea>
               </div>
             </div>
           </div>
@@ -1115,14 +1115,14 @@
       ></iframe>
     </section>
 
-    <!-- VIEW 3: CANAL 2 (ISOLATED STUDIO #2) -->
-    <section class="lc-view" id="view-canal-2">
+    <!-- VIEW 3: FATOS EM PAPEL (ISOLATED STUDIO #2) -->
+    <section class="lc-view" id="view-fatos-em-papel">
       <iframe
-        id="frame-canal-2"
+        id="frame-fatos-em-papel"
         class="studio-frame"
-        data-src="./studios/canal-2/index.html"
+        data-src="./studios/fatos-em-papel/index.html"
         src="about:blank"
-        title="Canal 2 Studio"
+        title="Fatos em Papel Studio"
         allow="clipboard-write; fullscreen"
       ></iframe>
     </section>
@@ -1131,7 +1131,7 @@
   <script>
     const DIRECT_URLS = {
       'linhas-de-fronteira': './studios/linhas-de-fronteira/index.html',
-      'canal-2': './studios/canal-2/index.html',
+      'fatos-em-papel': './studios/fatos-em-papel/index.html',
     };
 
     function switchView(viewId) {
@@ -1258,7 +1258,7 @@
     function renderInfo(data) {
       LAST_DATA = data;
       const ldf = data.channels.find((c) => c.id === 'linhas-de-fronteira') || {};
-      const c2 = data.channels.find((c) => c.id === 'canal-2') || {};
+      const c2 = data.channels.find((c) => c.id === 'fatos-em-papel' || c.id === 'canal-2') || {};
 
       document.getElementById('lastUpdated').textContent = `Atualizado em ${data.updatedAtLabel || 'agora'}`;
       document.getElementById('pillChannels').textContent = `${data.channels.length} canais`;
@@ -1271,7 +1271,7 @@
 
       document.getElementById('kpiChannels').textContent = String(data.channels.length);
       document.getElementById('kpiTotalVideos').textContent = String(totalVideos);
-      document.getElementById('kpiVideosBreakdown').textContent = `${ldf.videosReady || 0} Linhas de Fronteira · ${c2.videosReady || 0} Canal 2`;
+      document.getElementById('kpiVideosBreakdown').textContent = `${ldf.videosReady || 0} Linhas de Fronteira · ${c2.videosReady || 0} Fatos em Papel`;
       document.getElementById('kpiTotalQueue').textContent = String(totalQueue);
       document.getElementById('kpiQueueBreakdown').textContent = `${ldf.queueDone || 0}/${ldf.queueTotal || 0} calendário + ${c2.queueTotal || 0} ideias`;
       document.getElementById('kpiTotalDuration').textContent = fmtDuration(totalSec);
@@ -1290,7 +1290,7 @@
         </div>
       `).join('') || '<div class="recent-item"><span class="r-title">Nenhum episódio listado</span></div>';
 
-      // Card 2 — Canal 2
+      // Card 2 — Fatos em Papel
       document.getElementById('c2Videos').textContent = String(c2.videosReady || 0);
       document.getElementById('c2Backlog').textContent = String(c2.queueTotal || 0);
       document.getElementById('c2Voice').textContent = c2.voiceShort || '173 WPM';
@@ -1342,9 +1342,10 @@
       noteTimer = setTimeout(() => { noteTag.style.opacity = '0'; }, 1400);
     });
 
-    // Respect URL hash (#linhas-de-fronteira, #canal-2, #info)
-    const initHash = (location.hash || '').replace(/^#/, '');
-    if (['info', 'linhas-de-fronteira', 'canal-2'].includes(initHash)) {
+    // Respect URL hash (#linhas-de-fronteira, #fatos-em-papel, #canal-2 -> alias, #info)
+    const rawHash = (location.hash || '').replace(/^#/, '');
+    const initHash = rawHash === 'canal-2' ? 'fatos-em-papel' : rawHash;
+    if (['info', 'linhas-de-fronteira', 'fatos-em-papel'].includes(initHash)) {
       switchView(initHash);
     }
 

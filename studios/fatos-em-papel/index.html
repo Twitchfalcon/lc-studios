@@ -1,0 +1,2384 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Fatos em Papel — Central Visual do Canal</title>
+  <link rel="icon" type="image/png" href="./favicon-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      /* Identidade oficial do Fatos em Papel (Papel Recortado) */
+      --paper: #f4ead8;
+      --paper-card: #fffaf0;
+      --paper-soft: #f7efe0;
+      --ink: #1f1d38;
+      --navy: #252c4a;
+      --muted: #5a5875;
+      --coral: #ff5268;
+      --gold: #ffd54a;
+      --sky: #2fa8d8;
+      --mint: #38c19e;
+      --border: rgba(31, 29, 56, 0.22);
+      --border-strong: #1f1d38;
+      --shadow: 4px 5px 0 rgba(31, 29, 56, 0.16);
+      --shadow-solid: 3px 4px 0 #1f1d38;
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      min-height: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
+      background-color: var(--paper);
+      background-image: radial-gradient(rgba(31, 29, 56, 0.085) 1px, transparent 1px);
+      background-size: 20px 20px;
+      color: var(--ink);
+      font-family: 'Figtree', system-ui, -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* TOPBAR — ESTRUTURA LINHAS DE FRONTEIRA + IDENTIDADE FATOS EM PAPEL */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background: rgba(255, 250, 240, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 2.5px solid var(--border-strong);
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+    .brand-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2.5px solid var(--border-strong);
+      box-shadow: 2px 3px 0 var(--border-strong);
+      background: var(--sky);
+      flex-shrink: 0;
+    }
+    .brand-title {
+      font-size: 18px;
+      font-weight: 900;
+      letter-spacing: -0.01em;
+      line-height: 1.1;
+    }
+    .brand-sub {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      color: var(--muted);
+      letter-spacing: 0.06em;
+      margin-top: 2px;
+    }
+
+    .tabs {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .tab-btn {
+      appearance: none;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 800;
+      padding: 7px 12px;
+      border-radius: 10px;
+      border: 2px solid var(--border-strong);
+      background: var(--paper-card);
+      color: var(--ink);
+      cursor: pointer;
+      box-shadow: 2px 2px 0 rgba(31, 29, 56, 0.14);
+      transition: all 0.14s ease;
+      white-space: nowrap;
+    }
+    .tab-btn:hover { background: #fff3cc; transform: translate(-1px, -1px); }
+    .tab-btn.active { background: var(--gold); box-shadow: var(--shadow-solid); transform: translate(-1px, -1px); }
+
+    .top-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    /* PILLS & BUTTONS */
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1.5px solid var(--border-strong);
+      background: var(--paper-soft);
+      color: var(--ink);
+      white-space: nowrap;
+    }
+    .pill-ok { background: #d4f7eb; color: #0f4c3a; }
+    .pill-warn, .pill-yellow { background: #fff0bf; color: #5c4200; }
+    .pill-coral, .pill-red { background: #ffe0e5; color: #8c1324; }
+    .pill-sky { background: #daf2fb; color: #0d4a66; }
+    .pill-over { background: #ff5268; color: #fff; }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      border: 1.5px solid var(--border-strong);
+      background: var(--muted);
+    }
+    .dot.live { background: var(--mint); }
+    .dot.off { background: var(--coral); }
+
+    .btn {
+      appearance: none;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 800;
+      padding: 8px 13px;
+      border-radius: 10px;
+      border: 2px solid var(--border-strong);
+      background: var(--paper-card);
+      color: var(--ink);
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      box-shadow: 2px 2px 0 rgba(31, 29, 56, 0.16);
+      transition: transform 0.12s ease, background 0.12s ease;
+      white-space: nowrap;
+    }
+    .btn:hover { transform: translate(-1px, -1px); background: #fff3cc; }
+    .btn:disabled { opacity: 0.6; cursor: wait; transform: none; }
+    .btn-primary { background: var(--gold); }
+    .btn-coral, .btn-red { background: var(--coral); color: #fffaf0; }
+    .btn-coral:hover, .btn-red:hover { background: #e64157; color: #fffaf0; }
+    .btn-mint { background: var(--mint); color: #0d2b22; }
+    .btn-mint:hover { background: #2fb18e; }
+    .btn-sky { background: var(--sky); color: #fff; }
+    .btn-sky:hover { background: #2595c2; color: #fff; }
+    .btn-navy { background: var(--navy); color: #fffaf0; }
+    .btn-navy:hover { background: #1a2038; color: #fffaf0; }
+
+    /* PANES & BOXES */
+    .pane {
+      display: none;
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 20px 22px 64px;
+    }
+    .pane.active { display: block; }
+
+    .box {
+      background: var(--paper-card);
+      border: 2.5px solid var(--border-strong);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+      margin-bottom: 18px;
+    }
+    .box-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    .box-head h3 {
+      font-size: 15px;
+      font-weight: 900;
+      letter-spacing: -0.01em;
+    }
+
+    /* EPISODES LAYOUT (PADRÃO LINHAS DE FRONTEIRA) */
+    .episodes-grid {
+      display: grid;
+      grid-template-columns: 310px minmax(0, 1fr);
+      gap: 18px;
+      align-items: start;
+    }
+    .ep-list { display: flex; flex-direction: column; gap: 10px; }
+    .ep-item {
+      background: var(--paper-card);
+      border: 2px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 10px;
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      cursor: pointer;
+      box-shadow: 2px 3px 0 rgba(31, 29, 56, 0.14);
+      transition: all 0.14s ease;
+    }
+    .ep-item:hover { background: #fff6dc; transform: translate(-1px, -1px); }
+    .ep-item.active { background: var(--gold); box-shadow: var(--shadow-solid); }
+    .ep-thumb-mini {
+      width: 56px;
+      height: 74px;
+      border-radius: 8px;
+      object-fit: cover;
+      border: 2px solid var(--border-strong);
+      background: var(--navy);
+      flex-shrink: 0;
+    }
+    .ep-item-title {
+      font-size: 13.5px;
+      font-weight: 800;
+      line-height: 1.25;
+      margin-bottom: 5px;
+    }
+    .ep-item-meta {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      flex-wrap: wrap;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      color: var(--muted);
+    }
+
+    .detail-panel {
+      background: var(--paper-card);
+      border: 2.5px solid var(--border-strong);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+    .detail-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      border-bottom: 2px dashed var(--border);
+    }
+    .detail-title {
+      font-size: 22px;
+      font-weight: 900;
+      letter-spacing: -0.015em;
+      margin-top: 6px;
+      line-height: 1.2;
+    }
+
+    .video-stage-grid {
+      display: grid;
+      grid-template-columns: 270px minmax(0, 1fr);
+      gap: 20px;
+      align-items: start;
+      margin-bottom: 20px;
+    }
+    .phone-shell {
+      background: var(--ink);
+      border-radius: 26px;
+      padding: 10px;
+      border: 3px solid var(--ink);
+      box-shadow: 5px 6px 0 rgba(31, 29, 56, 0.25);
+      position: relative;
+    }
+    .phone-notch {
+      width: 82px;
+      height: 14px;
+      background: var(--ink);
+      border-radius: 0 0 10px 10px;
+      position: absolute;
+      top: 8px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 3;
+    }
+    .phone-shell video {
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      border-radius: 18px;
+      display: block;
+      background: #111;
+    }
+    .video-actions {
+      display: flex;
+      gap: 7px;
+      flex-wrap: wrap;
+      margin-top: 10px;
+    }
+
+    /* THUMBS ROW (IDÊNTICO AO LINHAS DE FRONTEIRA) */
+    .thumbs-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+    }
+    .thumb-card {
+      background: var(--paper-soft);
+      border: 2px solid var(--border-strong);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 2px 3px 0 rgba(31, 29, 56, 0.14);
+    }
+    .thumb-card img {
+      width: 100%;
+      height: 165px;
+      object-fit: contain;
+      background: var(--navy);
+      cursor: zoom-in;
+      display: block;
+      border-bottom: 2px solid var(--border-strong);
+    }
+    .thumb-foot {
+      padding: 9px 11px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      line-height: 1.3;
+    }
+
+    /* METRICS & FRAMES */
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .metric-card {
+      background: var(--paper-soft);
+      border: 2px solid var(--border-strong);
+      border-radius: 11px;
+      padding: 10px 11px;
+      box-shadow: 2px 2px 0 rgba(31, 29, 56, 0.12);
+    }
+    .metric-card.pass { background: #e3faf2; }
+    .metric-card strong {
+      display: block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--ink);
+    }
+    .metric-card span { font-size: 11px; color: var(--muted); font-weight: 600; }
+
+    .frames-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(112px, 1fr));
+      gap: 10px;
+    }
+    .frame-tile {
+      position: relative;
+      background: var(--paper-soft);
+      border: 2px solid var(--border-strong);
+      border-radius: 10px;
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.12s ease;
+    }
+    .frame-tile:hover { transform: translateY(-2px); }
+    .frame-tile img { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; display: block; }
+    .frame-zoom {
+      position: absolute;
+      top: 5px;
+      right: 5px;
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      border: 1.5px solid var(--border-strong);
+      background: rgba(255, 250, 240, 0.92);
+      cursor: pointer;
+      font-size: 12px;
+      display: grid;
+      place-items: center;
+    }
+    .f-cap {
+      padding: 5px 6px;
+      font-size: 10.5px;
+      font-weight: 700;
+      line-height: 1.25;
+      border-top: 1.5px solid var(--border-strong);
+    }
+
+    .sub-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 18px;
+    }
+    .text-block {
+      background: var(--paper-soft);
+      border: 2px solid var(--border-strong);
+      border-radius: 11px;
+      padding: 13px;
+      font-size: 13px;
+      line-height: 1.55;
+      white-space: pre-wrap;
+      max-height: 280px;
+      overflow-y: auto;
+    }
+
+    ul.clean { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    ul.clean li {
+      background: var(--paper-soft);
+      border: 1.5px solid var(--border-strong);
+      border-radius: 10px;
+      padding: 9px 11px;
+      font-size: 13px;
+      line-height: 1.45;
+    }
+
+    /* THUMBNAIL STUDIO (LIVE CANVAS) */
+    .thumb-studio-grid {
+      display: grid;
+      grid-template-columns: 390px minmax(0, 1fr);
+      gap: 18px;
+      align-items: start;
+    }
+    .thumb-stage {
+      background: var(--navy);
+      border: 2.5px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 16px;
+      display: grid;
+      place-items: center;
+      min-height: 380px;
+      background-image: radial-gradient(rgba(255, 250, 240, 0.12) 1px, transparent 1px);
+      background-size: 18px 18px;
+    }
+    #thumbCanvas {
+      max-width: 100%;
+      max-height: 540px;
+      height: auto;
+      border-radius: 10px;
+      border: 3px solid var(--paper-card);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+      display: block;
+    }
+
+    /* AUTOMATION & CALENDAR (PADRÃO LINHAS DE FRONTEIRA) */
+    .auto-top-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+    .auto-top-grid .box { margin-bottom: 0; }
+    .kpi-big {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 30px;
+      font-weight: 900;
+      line-height: 1;
+      color: var(--ink);
+    }
+    .cal-toolbar {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      padding: 10px 12px;
+      background: var(--paper-soft);
+      border: 2px solid var(--border-strong);
+      border-radius: 10px;
+      margin-bottom: 12px;
+    }
+    .cal-table-wrap {
+      overflow-x: auto;
+      border: 2px solid var(--border-strong);
+      border-radius: 10px;
+    }
+    .cal-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+      background: var(--paper-card);
+    }
+    .cal-table th {
+      text-align: left;
+      padding: 9px 10px;
+      background: var(--navy);
+      color: var(--paper-card);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      letter-spacing: 0.04em;
+    }
+    .cal-table td {
+      padding: 7px 8px;
+      border-top: 1.5px solid var(--border);
+      vertical-align: middle;
+    }
+    .cal-table input, .cal-table select {
+      width: 100%;
+      padding: 5px 8px;
+      font-size: 12.5px;
+    }
+
+    /* BRANDING / IDENTIDADE DO CANAL (IDÊNTICO AO LINHAS DE FRONTEIRA) */
+    .brand-grid {
+      display: grid;
+      grid-template-columns: 380px minmax(0, 1fr);
+      gap: 18px;
+      align-items: start;
+      margin-bottom: 18px;
+    }
+    .avatar-preview-wrap {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      gap: 14px;
+      padding: 12px 4px 16px;
+      flex-wrap: wrap;
+    }
+    .avatar-sq {
+      width: 138px;
+      height: 138px;
+      border-radius: 14px;
+      border: 2.5px solid var(--border-strong);
+      box-shadow: var(--shadow-solid);
+      object-fit: cover;
+      cursor: zoom-in;
+      background: var(--sky);
+    }
+    .avatar-circle {
+      width: 138px;
+      height: 138px;
+      border-radius: 50%;
+      border: 2.5px solid var(--border-strong);
+      box-shadow: var(--shadow-solid);
+      object-fit: cover;
+      cursor: zoom-in;
+      background: var(--sky);
+    }
+    .banner-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 2.5px solid var(--border-strong);
+      background: var(--navy);
+      margin-bottom: 12px;
+    }
+    .banner-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      cursor: zoom-in;
+    }
+    .safe-overlay {
+      position: absolute;
+      inset: 0;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      background: rgba(15, 14, 28, 0.56);
+      pointer-events: none;
+    }
+    .safe-overlay.show { display: flex; }
+    .safe-mobile-box {
+      width: 60.3%;
+      height: 29.3%;
+      border: 2.5px dashed var(--gold);
+      background: rgba(255, 213, 74, 0.08);
+      position: relative;
+    }
+    .safe-mobile-box::after {
+      content: 'SAFE AREA CELULAR (1235×338)';
+      position: absolute;
+      top: -22px;
+      left: 0;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      font-weight: 800;
+      background: var(--gold);
+      color: var(--ink);
+      padding: 2px 7px;
+      border-radius: 5px;
+    }
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1.3fr auto;
+      gap: 8px;
+      align-items: center;
+    }
+    .checker-bg {
+      background-color: #e8e0cf;
+      background-image:
+        linear-gradient(45deg, rgba(31, 29, 56, 0.08) 25%, transparent 25%),
+        linear-gradient(-45deg, rgba(31, 29, 56, 0.08) 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, rgba(31, 29, 56, 0.08) 75%),
+        linear-gradient(-45deg, transparent 75%, rgba(31, 29, 56, 0.08) 75%);
+      background-size: 20px 20px;
+      background-position: 0 0, 0 10px, 10px -10px, -10px 0;
+      border: 2px solid var(--border-strong);
+      border-radius: 10px;
+      padding: 16px;
+      display: grid;
+      place-items: center;
+    }
+
+    /* SOCIAL / FORMS / INPUTS */
+    .social-top-bar {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    .social-platforms-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .platform-card {
+      background: var(--paper-card);
+      border: 2.5px solid var(--border-strong);
+      border-radius: var(--radius);
+      padding: 14px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .platform-card.yt { border-top: 6px solid #ff5268; }
+    .platform-card.tt { border-top: 6px solid #38c19e; }
+    .platform-card.ig { border-top: 6px solid #2fa8d8; }
+
+    .limit-bar-wrap {
+      width: 100%;
+      height: 7px;
+      background: var(--paper-soft);
+      border: 1.5px solid var(--border-strong);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .limit-bar {
+      height: 100%;
+      background: var(--mint);
+      transition: width 0.2s ease;
+    }
+    .limit-bar.warn { background: var(--gold); }
+    .limit-bar.over { background: var(--coral); }
+
+    .desc-box, .input, select, input[type="text"], input[type="time"] {
+      font-family: inherit;
+      font-size: 13px;
+      color: var(--ink);
+      background: var(--paper-soft);
+      border: 2px solid var(--border-strong);
+      border-radius: 10px;
+      padding: 8px 11px;
+      outline: none;
+    }
+    .desc-box {
+      width: 100%;
+      min-height: 120px;
+      resize: vertical;
+      line-height: 1.5;
+    }
+    .desc-box:focus, .input:focus, select:focus, input[type="text"]:focus { background: #fffdf7; border-color: var(--coral); }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 10px;
+      align-items: end;
+    }
+    .field label {
+      display: block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 5px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .field .input, .field select { width: 100%; }
+
+    /* AUDIO, CODE, PALETTE, CARDS */
+    .audio-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding: 12px;
+      background: var(--paper-soft);
+      border: 2px solid var(--border-strong);
+      border-radius: 11px;
+      margin-bottom: 10px;
+    }
+    .audio-row:last-child { margin-bottom: 0; }
+    .audio-row audio { height: 36px; max-width: 100%; }
+
+    .code-box {
+      background: var(--ink);
+      color: #f7efe0;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      line-height: 1.6;
+      padding: 14px;
+      border-radius: 10px;
+      white-space: pre-wrap;
+      overflow-x: auto;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(275px, 1fr));
+      gap: 14px;
+    }
+    .idea-card {
+      background: var(--paper-card);
+      border: 2px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 14px;
+      box-shadow: 3px 4px 0 rgba(31, 29, 56, 0.14);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .idea-card h4 { font-size: 14.5px; font-weight: 900; line-height: 1.3; }
+    .idea-meta { font-size: 12.5px; color: var(--muted); line-height: 1.45; }
+
+    .palette-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      gap: 12px;
+    }
+    .swatch {
+      border: 2px solid var(--border-strong);
+      border-radius: 11px;
+      overflow: hidden;
+      background: var(--paper-card);
+      cursor: pointer;
+      box-shadow: 2px 3px 0 rgba(31, 29, 56, 0.14);
+      transition: transform 0.12s ease;
+    }
+    .swatch:hover { transform: translateY(-2px); }
+    .swatch-top { height: 58px; border-bottom: 2px solid var(--border-strong); }
+    .swatch-body { padding: 8px 10px; font-size: 11.5px; }
+    .swatch-body strong { display: block; font-size: 12.5px; }
+    .swatch-body code { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--coral); font-weight: 700; }
+
+    .ret-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+    }
+    .ret-card {
+      background: var(--paper-soft);
+      border: 2px solid var(--border-strong);
+      border-radius: 11px;
+      padding: 12px;
+    }
+    .ret-win {
+      display: inline-block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--gold);
+      border: 1.5px solid var(--border-strong);
+      margin-bottom: 7px;
+    }
+
+    /* LIGHTBOX & TOAST */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background: rgba(20, 18, 36, 0.88);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      cursor: zoom-out;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-width: 94vw;
+      max-height: 92vh;
+      border-radius: 12px;
+      border: 3px solid var(--paper-card);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.55);
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      z-index: 300;
+      background: var(--ink);
+      color: var(--paper-card);
+      border: 2px solid var(--gold);
+      padding: 10px 16px;
+      border-radius: 11px;
+      font-size: 13px;
+      font-weight: 800;
+      box-shadow: 4px 5px 0 rgba(0, 0, 0, 0.3);
+      opacity: 0;
+      transform: translateY(12px);
+      pointer-events: none;
+      transition: all 0.2s ease;
+    }
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    @media (max-width: 1080px) {
+      .episodes-grid, .video-stage-grid, .thumb-studio-grid, .brand-grid, .auto-top-grid, .social-platforms-grid, .sub-grid-2 {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .form-row { grid-template-columns: minmax(0, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <!-- TOPBAR NO PADRÃO LINHAS DE FRONTEIRA + IDENTIDADE FATOS EM PAPEL -->
+  <header class="topbar">
+    <div class="brand">
+      <img id="navAvatar" class="brand-avatar" src="./assets/channel_branding/youtube_avatar_800x800.png" alt="Fatos em Papel" />
+      <div>
+        <div class="brand-title">FATOS EM PAPEL</div>
+        <div class="brand-sub" id="brandSub">CENTRAL VISUAL DO CANAL · ESTILO PAPEL RECORTADO</div>
+      </div>
+    </div>
+
+    <nav class="tabs" aria-label="Abas do Fatos em Papel Studio">
+      <button class="tab-btn active" data-tab="videos">📺 Vídeos &amp; Entregas</button>
+      <button class="tab-btn" data-tab="thumb">🖼️ Thumbnails</button>
+      <button class="tab-btn" data-tab="automation">🤖 Automação &amp; Calendário</button>
+      <button class="tab-btn" data-tab="social">📣 Publicação Social</button>
+      <button class="tab-btn" data-tab="voice">🎙️ Voz Mestre</button>
+      <button class="tab-btn" data-tab="branding">🎨 Identidade do Canal</button>
+      <button class="tab-btn" data-tab="assets">🗂️ Ativos &amp; Props</button>
+    </nav>
+
+    <div class="top-actions">
+      <span class="pill pill-warn" id="vsPill"><span class="dot off" id="vsDot"></span><span id="vsText">VoiceStudio</span></span>
+      <button class="btn" id="btnRefresh" onclick="loadData(true)">↻ Atualizar Biblioteca</button>
+    </div>
+  </header>
+
+  <!-- ABA 1: VÍDEOS & ENTREGAS -->
+  <section class="pane active" id="pane-videos">
+    <div class="episodes-grid">
+      <div>
+        <div style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;color:var(--muted);margin:0 0 10px 4px;letter-spacing:0.08em;">
+          EPISÓDIOS PRODUZIDOS (<span id="epCount">0</span>)
+        </div>
+        <div class="ep-list" id="epList"></div>
+      </div>
+
+      <div class="detail-panel" id="epDetail">
+        <div style="color:var(--muted);padding:40px;text-align:center;">Carregando biblioteca do Fatos em Papel...</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABA 2: GERADOR DE THUMBNAILS (CLIENT-SIDE INSTANTÂNEO + PERSISTÊNCIA LOCAL) -->
+  <section class="pane" id="pane-thumb">
+    <div class="thumb-studio-grid">
+      <div class="box" style="margin-bottom:0;">
+        <div class="box-head">
+          <h3>🖼️ Gerador de Thumbnails</h3>
+          <span class="pill pill-ok">100% Instantâneo</span>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:11px;">
+          <div class="field">
+            <label for="thEpisode">Vincular ao Episódio</label>
+            <select id="thEpisode"></select>
+          </div>
+          <div class="field">
+            <label for="thFrame">Composição Visual</label>
+            <select id="thFrame">
+              <option value="">🎭 Mascote Fatos em Papel (Clássico)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="thLine1">Título Principal (etiqueta amarela)</label>
+            <input id="thLine1" class="input" value="SUA VOZ GRAVADA?" placeholder="Ex.: POR QUE O GELO BOIA?" />
+          </div>
+          <div class="field">
+            <label for="thLine2">Frase de Apoio (etiqueta coral)</label>
+            <input id="thLine2" class="input" value="O SEGREDO ESTÁ NOS OSSOS!" placeholder="Opcional" />
+          </div>
+          <div class="field">
+            <label for="thTag">Selo do Canal (etiqueta menta)</label>
+            <input id="thTag" class="input" value="FATOS EM PAPEL" />
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+            <div class="field">
+              <label for="thFmt">Formato</label>
+              <select id="thFmt">
+                <option value="16x9">YouTube 16:9 (1280×720)</option>
+                <option value="9x16">Shorts / Reels 9:16 (1080×1920)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="thTheme">Fundo</label>
+              <select id="thTheme">
+                <option value="night">Noite (Marinho)</option>
+                <option value="day">Dia (Azul Claro)</option>
+                <option value="cream">Papel Creme</option>
+                <option value="coral">Coral Impacto</option>
+              </select>
+            </div>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+            <div class="field">
+              <label for="thMood">Expressão Mascote</label>
+              <select id="thMood">
+                <option value="wow">Surpreso</option>
+                <option value="curious">Curioso</option>
+                <option value="calm">Neutro</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="thBadge">Selo Circular</label>
+              <select id="thBadge">
+                <option value="?!">?!</option>
+                <option value="FATO">FATO</option>
+                <option value="NOVO">NOVO</option>
+                <option value="NONE">Sem selo</option>
+              </select>
+            </div>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:4px;">
+            <button class="btn btn-coral" id="thBtn" style="flex:1;justify-content:center;" onclick="saveGeneratedThumb()">🖼️ Gerar &amp; Salvar Thumbnail</button>
+            <a class="btn btn-mint" id="thDownloadLive" download="fatos_em_papel_thumb.png">⬇ Baixar PNG</a>
+          </div>
+          <div id="thStatus" style="font-size:12px;color:var(--muted);line-height:1.4;">Prévia ao vivo pronta — altere qualquer campo acima.</div>
+        </div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:18px;">
+        <div class="box" style="margin-bottom:0;">
+          <div class="box-head">
+            <h3>Prévia em Tempo Real</h3>
+            <span class="pill pill-sky" id="thDimBadge">1280×720 px · YouTube 16:9</span>
+          </div>
+          <div class="thumb-stage">
+            <canvas id="thumbCanvas" width="1280" height="720"></canvas>
+          </div>
+        </div>
+
+        <div class="box" style="margin-bottom:0;">
+          <div class="box-head">
+            <h3>Galeria de Thumbnails do Canal</h3>
+            <span class="pill pill-ok" id="thCount">0 arquivos</span>
+          </div>
+          <div class="thumbs-row" id="thGrid"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABA 3: AUTOMAÇÃO & CALENDÁRIO EDITORIAL (PADRÃO LINHAS DE FRONTEIRA + FILA DE IDEIAS) -->
+  <section class="pane" id="pane-automation">
+    <div class="auto-top-grid">
+      <div class="box">
+        <div class="box-head">
+          <h3>📅 Progresso do Calendário</h3>
+          <span class="pill pill-yellow" id="calPctBadge">0%</span>
+        </div>
+        <div style="display:flex;align-items:baseline;gap:10px;margin-bottom:10px;">
+          <div class="kpi-big" id="calDoneKpi">0 / 10</div>
+          <span style="font-size:12px;color:var(--muted);">pautas produzidas/publicadas</span>
+        </div>
+        <div class="limit-bar-wrap" style="height:9px;margin-bottom:12px;">
+          <div class="limit-bar" id="calProgressBar" style="width:0%"></div>
+        </div>
+        <div style="display:flex;gap:7px;flex-wrap:wrap;">
+          <span class="pill pill-ok" id="calCntFeito">FEITO: 0</span>
+          <span class="pill pill-yellow" id="calCntProduzido">PRODUZIDO: 0</span>
+          <span class="pill" id="calCntPendente">PENDENTE: 0</span>
+        </div>
+      </div>
+
+      <div class="box">
+        <div class="box-head">
+          <h3>⚡ Pipeline Fatos em Papel</h3>
+          <span class="pill pill-sky">9:16 Full HD · 30fps</span>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:8px;font-size:12.5px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <span>🎨 Motor Visual (Papel Recortado)</span>
+            <span class="pill pill-ok">Canvas2D · PASS</span>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <span>🎙️ Voz Mestre Replicável</span>
+            <span class="pill pill-ok">173 WPM · -14 LUFS</span>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <span>🖼️ Thumbnails 16:9 &amp; 9:16</span>
+            <span class="pill pill-ok">Gerador Integrado</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="box">
+        <div class="box-head">
+          <h3>📌 Padrão de Produção</h3>
+          <span class="pill pill-coral">45–55 s</span>
+        </div>
+        <div style="font-size:12.5px;color:var(--muted);line-height:1.55;">
+          • <strong>Frame 0.0s:</strong> placa de 3–5 palavras legível no mudo.<br/>
+          • <strong>Métricas:</strong> Motion ≥ 5.0 · Craft ≥ 35 l/s · Flat ≤ 15%.<br/>
+          • <strong>Atalho:</strong> clique em <strong>📋 Comando</strong> em qualquer linha abaixo e cole no chat para produzir o próximo vídeo!
+        </div>
+      </div>
+    </div>
+
+    <!-- TABELA INTERATIVA DE PAUTAS -->
+    <div class="box">
+      <div class="box-head">
+        <h3>📋 Calendário Editorial Interativo (Editável)</h3>
+        <div style="display:flex;gap:7px;flex-wrap:wrap;">
+          <button class="btn" onclick="sortCalendar()">↕ Ordenar por Data</button>
+          <button class="btn" onclick="downloadPautasTxt()">⬇ Baixar pautas.txt</button>
+          <button class="btn btn-primary" onclick="saveCalendarAll()">💾 Salvar Alterações</button>
+        </div>
+      </div>
+
+      <div class="cal-toolbar">
+        <input type="text" id="calSearch" placeholder="🔍 Buscar tema ou data..." style="flex:1;min-width:200px;" oninput="renderCalendarTable()" />
+        <select id="calFilterPillar" onchange="renderCalendarTable()">
+          <option value="">Todos os Pilares</option>
+          <option value="Corpo Humano">Corpo Humano</option>
+          <option value="Natureza">Natureza</option>
+          <option value="Dia a Dia">Dia a Dia</option>
+          <option value="Mente & Percepção">Mente &amp; Percepção</option>
+          <option value="Física & Tecnologia">Física &amp; Tecnologia</option>
+        </select>
+        <select id="calFilterStatus" onchange="renderCalendarTable()">
+          <option value="">Todos os Status</option>
+          <option value="PENDENTE">PENDENTE</option>
+          <option value="PRODUZIDO">PRODUZIDO</option>
+          <option value="FEITO">FEITO</option>
+        </select>
+        <span class="pill" id="calVisibleCount">0 exibidos</span>
+      </div>
+
+      <div class="cal-toolbar" style="background:#fff6dc;">
+        <span style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:800;color:var(--coral);">+ NOVA PAUTA:</span>
+        <input type="text" id="newCalDate" placeholder="DD/MM/AAAA" style="width:118px;" />
+        <select id="newCalPillar">
+          <option value="Corpo Humano">Corpo Humano</option>
+          <option value="Natureza">Natureza</option>
+          <option value="Dia a Dia">Dia a Dia</option>
+          <option value="Mente & Percepção">Mente &amp; Percepção</option>
+          <option value="Física & Tecnologia">Física &amp; Tecnologia</option>
+        </select>
+        <input type="text" id="newCalTopic" placeholder="Digite o tema da nova curiosidade..." style="flex:1;min-width:220px;" />
+        <button class="btn btn-coral" onclick="addCalendarRow()">+ Adicionar</button>
+      </div>
+
+      <div class="cal-table-wrap">
+        <table class="cal-table">
+          <thead>
+            <tr>
+              <th style="width:128px;">Data</th>
+              <th style="width:170px;">Pilar</th>
+              <th>Tema (editável)</th>
+              <th style="width:230px;">Título Curto YouTube</th>
+              <th style="width:126px;">Status</th>
+              <th style="width:170px;">Ações</th>
+            </tr>
+          </thead>
+          <tbody id="calTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- FILA DE IDEIAS & METÁFORAS VISUAIS -->
+    <div class="box">
+      <div class="box-head">
+        <h3>🚀 Fila de Ideias &amp; Metáforas Visuais de Papel</h3>
+        <span class="pill pill-ok" id="backlogCountPill">0 ideias</span>
+      </div>
+      <div class="form-grid" style="margin-bottom:14px;">
+        <div class="field">
+          <label for="newTitle">Título / Pergunta Gancho</label>
+          <input id="newTitle" class="input" placeholder="Ex.: Por que o gelo boia na água?" />
+        </div>
+        <div class="field">
+          <label for="newPillar">Pilar</label>
+          <select id="newPillar">
+            <option value="Corpo Humano">Corpo Humano</option>
+            <option value="Natureza">Natureza</option>
+            <option value="Dia a Dia">Dia a Dia</option>
+            <option value="Mente & Percepção">Mente &amp; Percepção</option>
+            <option value="Física & Tecnologia">Física &amp; Tecnologia</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="newFirst">1ª Imagem (Frame 0.0s)</label>
+          <input id="newFirst" class="input" placeholder="Ex.: Cubo de papel flutuando..." />
+        </div>
+        <div class="field">
+          <label for="newMetaphor">Metáfora Visual de Papel</label>
+          <input id="newMetaphor" class="input" placeholder="Ex.: Moléculas virando grade aberta..." />
+        </div>
+        <button class="btn btn-coral" style="height:38px;" onclick="addIdea()">＋ Salvar Ideia</button>
+      </div>
+
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px;">
+        <div id="pillarFilters" style="display:flex;gap:7px;flex-wrap:wrap;"></div>
+        <input id="backlogSearch" class="input" style="min-width:220px;" placeholder="Buscar ideia na fila..." oninput="renderBacklog()" />
+      </div>
+
+      <div class="cards-grid" id="backlogGrid"></div>
+    </div>
+  </section>
+
+  <!-- ABA 4: PUBLICAÇÃO SOCIAL (YOUTUBE 5000 · TIKTOK 4000 · INSTAGRAM 2200) -->
+  <section class="pane" id="pane-social">
+    <div class="box">
+      <div class="box-head">
+        <h3>📣 Central de Descrições Multi-Plataforma</h3>
+        <span class="pill pill-ok" id="baseCharCount">0 caracteres</span>
+      </div>
+      <div class="social-top-bar">
+        <select id="socialEpSelect" style="min-width:280px;flex:1 1 280px;"></select>
+        <button class="btn btn-primary" id="btnRemodel">⚡ Remodelar para YT, TikTok &amp; Instagram</button>
+        <button class="btn btn-mint" id="btnSaveSocial" onclick="saveSocialVersions()">💾 Salvar Versões</button>
+        <button class="btn" onclick="copyText(document.getElementById('socialBaseBox').value, 'Descrição base copiada!')">📋 Copiar Base</button>
+      </div>
+      <textarea class="desc-box" id="socialBaseBox" placeholder="Legenda/descrição base do episódio..."></textarea>
+    </div>
+
+    <div class="social-platforms-grid">
+      <div class="platform-card yt">
+        <div class="box-head" style="margin-bottom:2px;">
+          <h3>▶ YouTube (máx. 5.000)</h3>
+          <div style="display:flex;gap:6px;align-items:center;">
+            <span class="pill pill-ok" id="cntYT">0 / 5000</span>
+            <button class="btn btn-primary" onclick="copyText(document.getElementById('outYT').value, 'Descrição YouTube copiada!')">📋 Copiar</button>
+          </div>
+        </div>
+        <div class="limit-bar-wrap"><div class="limit-bar" id="barYT" style="width:0%"></div></div>
+        <textarea class="desc-box" id="outYT" style="min-height:310px;"></textarea>
+      </div>
+
+      <div class="platform-card tt">
+        <div class="box-head" style="margin-bottom:2px;">
+          <h3>♪ TikTok (máx. 4.000)</h3>
+          <div style="display:flex;gap:6px;align-items:center;">
+            <span class="pill pill-ok" id="cntTT">0 / 4000</span>
+            <button class="btn btn-primary" onclick="copyText(document.getElementById('outTT').value, 'Descrição TikTok copiada!')">📋 Copiar</button>
+          </div>
+        </div>
+        <div class="limit-bar-wrap"><div class="limit-bar" id="barTT" style="width:0%"></div></div>
+        <textarea class="desc-box" id="outTT" style="min-height:310px;"></textarea>
+      </div>
+
+      <div class="platform-card ig">
+        <div class="box-head" style="margin-bottom:2px;">
+          <h3>📷 Instagram Reels (máx. 2.200)</h3>
+          <div style="display:flex;gap:6px;align-items:center;">
+            <span class="pill pill-ok" id="cntIG">0 / 2200</span>
+            <button class="btn btn-primary" onclick="copyText(document.getElementById('outIG').value, 'Legenda Instagram copiada!')">📋 Copiar</button>
+          </div>
+        </div>
+        <div class="limit-bar-wrap"><div class="limit-bar" id="barIG" style="width:0%"></div></div>
+        <textarea class="desc-box" id="outIG" style="min-height:310px;"></textarea>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABA 5: SISTEMA DE VOZ MESTRE -->
+  <section class="pane" id="pane-voice">
+    <div class="box">
+      <div class="box-head">
+        <h3>🎙️ Sistema de Voz Mestre — DNA Acústico Replicável</h3>
+        <button class="btn btn-coral" onclick="registerVoiceStudio()">🔗 Registrar Clone no VoiceStudio</button>
+      </div>
+      <p style="font-size:13.5px;color:var(--muted);margin-bottom:14px;line-height:1.55;">
+        Todas as narrações do Fatos em Papel seguem esta referência vocal e cadeia fixa de masterização (High-Pass 80Hz, EQ de presença, pausas 0.28s, ritmo 1.05x e -14 LUFS) com alinhamento palavra por palavra.
+      </p>
+      <div class="metrics-grid" id="voiceDna"></div>
+    </div>
+
+    <div class="box">
+      <div class="box-head">
+        <h3>🔊 Amostras Oficiais de Referência</h3>
+        <span class="pill pill-sky">24 kHz · Clonagem &amp; Master</span>
+      </div>
+      <div class="audio-row">
+        <div>
+          <strong>Áudio Mestre Completo (58,0 s)</strong>
+          <div style="font-size:12px;color:var(--muted);">Referência integral de entonação, dicção e ritmo (<code>master_voice_ref.mp3</code>)</div>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+          <audio controls src="./voice-system/master_voice_ref.mp3"></audio>
+          <a class="btn" href="./voice-system/master_voice_ref.mp3" download>⬇ MP3</a>
+        </div>
+      </div>
+      <div class="audio-row">
+        <div>
+          <strong>Amostra de Clonagem Curta — 8,6 s</strong>
+          <div style="font-size:12px;color:var(--muted);">Ideal para clonagem zero-shot no VoiceStudio (<code>clone_ref_8s.wav</code>)</div>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+          <audio controls src="./voice-system/clone_ref_8s.wav"></audio>
+          <a class="btn" href="./voice-system/clone_ref_8s.wav" download>⬇ WAV</a>
+        </div>
+      </div>
+      <div class="audio-row">
+        <div>
+          <strong>Amostra de Clonagem Longa — 14,3 s</strong>
+          <div style="font-size:12px;color:var(--muted);">Ideal para XTTS / ElevenLabs Instant Clone (<code>clone_ref_14s.wav</code>)</div>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+          <audio controls src="./voice-system/clone_ref_14s.wav"></audio>
+          <a class="btn" href="./voice-system/clone_ref_14s.wav" download>⬇ WAV</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="box">
+      <div class="box-head">
+        <h3>⚙️ Comandos de Replicação Rápida (<code>voice-system/narrate.py</code>)</h3>
+        <button class="btn btn-primary" onclick="copyText(document.getElementById('voiceCommands').textContent, 'Comandos copiados!')">📋 Copiar Comandos</button>
+      </div>
+      <div class="code-box" id="voiceCommands"></div>
+      <div id="vsRegisterLog" style="margin-top:10px;font-size:13px;font-weight:700;color:var(--navy);"></div>
+    </div>
+  </section>
+
+  <!-- ABA 6: IDENTIDADE DO CANAL (PADRÃO COMPLETO LINHAS DE FRONTEIRA + BÍBLIA) -->
+  <section class="pane" id="pane-branding">
+    <div class="brand-grid">
+      <div style="display:flex;flex-direction:column;gap:18px;">
+        <div class="box" style="margin-bottom:0;">
+          <div class="box-head">
+            <h3>Foto de Perfil (800×800)</h3>
+            <a class="btn btn-primary" id="dlAvatar" href="./assets/channel_branding/youtube_avatar_800x800.png" download="fatos_em_papel_avatar_800x800.png">⬇ Baixar PNG</a>
+          </div>
+          <div class="avatar-preview-wrap">
+            <div style="text-align:center;">
+              <img id="brandAvatarSq" class="avatar-sq" src="./assets/channel_branding/youtube_avatar_800x800.png" alt="Avatar quadrado" onclick="openLightbox(this.src)" />
+              <div style="font-size:11px;color:var(--muted);margin-top:6px;font-weight:700;">Original 1:1</div>
+            </div>
+            <div style="text-align:center;">
+              <img id="brandAvatarCirc" class="avatar-circle" src="./assets/channel_branding/youtube_avatar_800x800.png" alt="Avatar circular YouTube" onclick="openLightbox(this.src)" />
+              <div style="font-size:11px;color:var(--coral);margin-top:6px;font-weight:800;">Recorte YouTube</div>
+            </div>
+          </div>
+          <div id="avatarMeta" style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--muted);text-align:center;">800×800 px · limite YouTube: 4 MB</div>
+        </div>
+
+        <div class="box" style="margin-bottom:0;">
+          <div class="box-head">
+            <h3>Logo Horizontal (PNG Transparente)</h3>
+            <a class="btn btn-sky" id="dlLogoHoriz" href="./assets/channel_branding/fatos_em_papel_logo_horizontal.png" download="fatos_em_papel_logo_horizontal.png">⬇ Baixar PNG</a>
+          </div>
+          <div class="checker-bg">
+            <img id="brandLogoHoriz" src="./assets/channel_branding/fatos_em_papel_logo_horizontal.png" alt="Logo Horizontal Fatos em Papel" style="max-width:100%;max-height:110px;cursor:zoom-in;" onclick="openLightbox(this.src)" />
+          </div>
+          <div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--muted);text-align:center;margin-top:8px;">1800×640 px · Fundo transparente para vinhetas e capas</div>
+        </div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:18px;">
+        <div class="box" style="margin-bottom:0;">
+          <div class="box-head">
+            <h3>Banner do YouTube (2048×1152)</h3>
+            <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+              <label style="font-size:12px;color:var(--muted);cursor:pointer;font-weight:700;display:flex;align-items:center;gap:5px;">
+                <input type="checkbox" id="chkSafeArea" /> Mostrar Safe Area Celular
+              </label>
+              <a class="btn btn-primary" id="dlBanner" href="./assets/channel_branding/youtube_banner_2048x1152.png" download="fatos_em_papel_banner_2048x1152.png">⬇ Baixar Banner</a>
+            </div>
+          </div>
+          <div class="banner-stage">
+            <img id="brandBannerImg" src="./assets/channel_branding/youtube_banner_2048x1152.png" alt="Banner Fatos em Papel" onclick="openLightbox(this.src)" />
+            <div class="safe-overlay" id="safeOverlay"><div class="safe-mobile-box"></div></div>
+          </div>
+          <div class="form-row">
+            <input type="text" id="inChannelName" value="FATOS EM PAPEL" placeholder="Nome do canal no banner" />
+            <input type="text" id="inChannelTagline" value="CURIOSIDADES REAIS EM TEATRO DE PAPEL" placeholder="Subtítulo do banner" />
+            <button class="btn btn-coral" id="btnRegenBanner" onclick="regenerateBanner()">✨ Regenerar Banner</button>
+          </div>
+          <canvas id="bannerHiddenCanvas" width="2048" height="1152" style="display:none;"></canvas>
+        </div>
+
+        <div class="box" style="margin-bottom:0;">
+          <div class="box-head">
+            <h3>Descrição Oficial do Canal (Sobre · máx. 1000 caracteres)</h3>
+            <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+              <span class="pill pill-yellow" id="chanDescCount">0 / 1000</span>
+              <button class="btn btn-mint" id="btnSaveChanDesc" onclick="saveChannelDesc()">💾 Salvar</button>
+              <button class="btn btn-primary" onclick="copyText(document.getElementById('chanDescBox').value, 'Descrição do canal copiada!')">📋 Copiar Descrição</button>
+            </div>
+          </div>
+          <textarea class="desc-box" id="chanDescBox" style="min-height:175px;"></textarea>
+        </div>
+      </div>
+    </div>
+
+    <div class="box">
+      <div class="box-head">
+        <h3>🎨 Paleta Oficial do Fatos em Papel (clique para copiar HEX)</h3>
+        <span class="pill pill-coral">Estilo Papel Recortado · 8 Cores</span>
+      </div>
+      <div class="palette-grid" id="paletteGrid"></div>
+    </div>
+
+    <div class="sub-grid-2" style="margin-top:0;margin-bottom:18px;">
+      <div class="box" style="margin-bottom:0;">
+        <div class="box-head"><h3>📐 8 Regras Invioláveis do Formato</h3></div>
+        <ul class="clean" id="rulesList"></ul>
+      </div>
+      <div class="box" style="margin-bottom:0;">
+        <div class="box-head">
+          <h3>⏱️ Arquitetura de Retenção (0–52s)</h3>
+          <span class="pill pill-warn">Blueprint Validado</span>
+        </div>
+        <div class="ret-grid" id="retentionGrid"></div>
+      </div>
+    </div>
+
+    <div class="box">
+      <div class="box-head"><h3>📚 Benchmarks de Canais Referência</h3></div>
+      <div class="cards-grid" id="benchmarksGrid"></div>
+    </div>
+  </section>
+
+  <!-- ABA 7: ATIVOS & PROPS (PARIDADE COM ATIVOS & MAPAS DO LINHAS DE FRONTEIRA) -->
+  <section class="pane" id="pane-assets">
+    <div class="box">
+      <div class="box-head"><h3>🎭 Elenco Recorrente (Papel Recortado)</h3></div>
+      <div class="cards-grid" id="castGrid"></div>
+    </div>
+
+    <div class="box">
+      <div class="box-head">
+        <h3>🧩 Props Modulares Reutilizáveis (<code>scenes/voz_kit.js</code>)</h3>
+        <span class="pill pill-sky" id="propsCount">8 props</span>
+      </div>
+      <div class="cards-grid" id="propsGrid"></div>
+    </div>
+
+    <div class="box">
+      <div class="box-head"><h3>🖼️ Kit de Branding &amp; Quadros Baixáveis</h3></div>
+      <div class="thumbs-row" id="brandAssetsGrid"></div>
+    </div>
+  </section>
+
+  <!-- LIGHTBOX & TOAST -->
+  <div class="lightbox" id="lightbox" onclick="this.classList.remove('open')">
+    <img id="lightboxImg" alt="Quadro ampliado" />
+  </div>
+  <div class="toast" id="toast"></div>
+
+  <script type="module">
+    import { renderThumbnailToCanvas, renderBannerToCanvas } from './paper-canvas-engine.js';
+
+    const IS_LOCAL_API = (location.hostname === '127.0.0.1' || location.hostname === 'localhost') && !location.pathname.includes('/studios/');
+    let STATE = null;
+    let ACTIVE_EP_ID = null;
+    let ACTIVE_PILLAR = 'Todos';
+    let CALENDAR_ITEMS = [];
+    let LOCAL_THUMBS = [];
+    let LIVE_THUMB_DATAURL = '';
+
+    function resolveRel(u) {
+      if (!u) return '';
+      if (/^(https?:|data:|blob:)/i.test(u)) return u;
+      return u.startsWith('/') ? '.' + u : u;
+    }
+
+    function esc(s) {
+      return String(s ?? '').replace(/[&<>"']/g, (m) => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      setTimeout(() => el.classList.remove('show'), 2400);
+    }
+
+    function copyText(txt, msg = 'Copiado!') {
+      navigator.clipboard.writeText(txt).then(() => showToast(msg)).catch(() => showToast('Selecione e copie manualmente.'));
+    }
+
+    function openLightbox(src) {
+      document.getElementById('lightboxImg').src = src;
+      document.getElementById('lightbox').classList.add('open');
+    }
+
+    function parseTime(ts) {
+      const [m, s] = String(ts).split(':').map(Number);
+      return (m || 0) * 60 + (s || 0);
+    }
+
+    function jumpVideo(sec) {
+      const v = document.getElementById('epVideo');
+      if (!v) return;
+      v.currentTime = sec;
+      v.play().catch(() => {});
+    }
+
+    function switchTab(tabName) {
+      document.querySelectorAll('.tab-btn').forEach((b) => b.classList.toggle('active', b.dataset.tab === tabName));
+      document.querySelectorAll('.pane').forEach((p) => p.classList.toggle('active', p.id === 'pane-' + tabName));
+      if (tabName === 'thumb') updateLiveThumbPreview();
+    }
+
+    document.querySelectorAll('.tab-btn').forEach((btn) => {
+      btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+    });
+
+    /* ================= ABA 1: VÍDEOS & ENTREGAS ================= */
+    function renderEpisodeList() {
+      const eps = STATE.studio.episodes || [];
+      document.getElementById('epCount').textContent = String(eps.length);
+      document.getElementById('epList').innerHTML = eps.map((ep) => {
+        const cover = ep.thumb9x16 ? resolveRel(ep.thumb9x16.url) : (ep.frames && ep.frames[0] ? resolveRel(ep.frames[0].src) : '');
+        return `
+          <div class="ep-item ${ep.id === ACTIVE_EP_ID ? 'active' : ''}" onclick="selectEpisode('${esc(ep.id)}')">
+            ${cover ? `<img class="ep-thumb-mini" src="${cover}" alt="${esc(ep.title)}" />` : `<div class="ep-thumb-mini"></div>`}
+            <div style="min-width:0;flex:1;">
+              <span class="pill pill-coral" style="font-size:9.5px;padding:2px 7px;margin-bottom:4px;">EP #${String(ep.number || 1).padStart(2, '0')}</span>
+              <div class="ep-item-title">${esc(ep.title)}</div>
+              <div class="ep-item-meta">
+                <span>${Math.round(ep.duration_s)}s</span>
+                <span class="pill pill-ok" style="padding:1px 6px;font-size:9px;">MP4</span>
+                ${ep.thumb16x9 || ep.thumb9x16 ? `<span class="pill pill-yellow" style="padding:1px 6px;font-size:9px;">THUMB</span>` : ''}
+                ${ep.caption ? `<span class="pill" style="padding:1px 6px;font-size:9px;">DESC</span>` : ''}
+              </div>
+            </div>
+          </div>`;
+      }).join('');
+    }
+
+    function downloadEpisodeJson(epId) {
+      const ep = (STATE.studio.episodes || []).find((e) => e.id === epId);
+      if (!ep) return;
+      const blob = new Blob([JSON.stringify(ep, null, 2)], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = `${ep.slug || ep.id}.json`;
+      a.click();
+      URL.revokeObjectURL(a.href);
+    }
+
+    function openThumbForEpisode(epId) {
+      const sel = document.getElementById('thEpisode');
+      if (sel) {
+        sel.value = epId;
+        applyEpisodeToThumbForm(epId);
+      }
+      switchTab('thumb');
+    }
+
+    function selectEpisode(epId) {
+      const ep = (STATE.studio.episodes || []).find((e) => e.id === epId) || STATE.studio.episodes[0];
+      if (!ep) return;
+      ACTIVE_EP_ID = ep.id;
+      renderEpisodeList();
+
+      const vUrl = resolveRel(ep.video_url);
+      const coverBtns = (ep.cover_timestamps || ['0:02', '0:26']).map((ts) =>
+        `<button class="btn" onclick="jumpVideo(${parseTime(ts)})">Capa ${esc(ts)}</button>`
+      ).join('');
+
+      const thumbs = [];
+      if (ep.thumb16x9) thumbs.push({ label: 'Thumbnail YouTube 16:9', info: ep.thumb16x9 });
+      if (ep.thumb9x16) thumbs.push({ label: 'Capa Shorts / Reels 9:16', info: ep.thumb9x16 });
+      if (ep.qaSheet) thumbs.push({ label: 'Prancha QA (6 Quadros)', info: ep.qaSheet });
+
+      const thumbsHtml = thumbs.length
+        ? `<div class="thumbs-row">${thumbs.map((t) => {
+            const tu = resolveRel(t.info.url);
+            return `
+              <div class="thumb-card">
+                <img src="${tu}" alt="${esc(t.label)}" onclick="openLightbox('${esc(tu)}')" />
+                <div class="thumb-foot">
+                  <span><strong>${esc(t.label)}</strong><br/><span style="color:var(--muted);">${esc(t.info.sizeLabel || 'PNG')}</span></span>
+                  <a class="btn" href="${tu}" download="${esc(t.info.name || 'thumbnail.png')}">⬇</a>
+                </div>
+              </div>`;
+          }).join('')}</div>`
+        : `<div style="color:var(--muted);font-size:13px;">Nenhuma thumbnail gerada ainda para este episódio. Clique em "✨ Gerar / Editar Thumbnail" acima.</div>`;
+
+      const audUrl = ep.audioMix ? resolveRel(ep.audioMix.url) : '';
+
+      document.getElementById('epDetail').innerHTML = `
+        <div class="detail-header">
+          <div>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;">
+              <span class="pill pill-coral">EPISÓDIO #${String(ep.number || 1).padStart(2, '0')}</span>
+              <span class="pill pill-ok">FULL HD · ${esc(ep.resolution)}</span>
+              <span class="pill">${esc(ep.date || '')}</span>
+            </div>
+            <h2 class="detail-title">${esc(ep.title)}</h2>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <a class="btn btn-mint" href="${vUrl}" download="${esc(ep.slug || ep.id)}.mp4">⬇ Baixar MP4 (${ep.size_mb} MB)</a>
+            <button class="btn btn-coral" onclick="openThumbForEpisode('${esc(ep.id)}')">🖼️ Gerar / Editar Thumbnail</button>
+            <button class="btn btn-primary" onclick="sendToSocial('${esc(ep.id)}')">📣 YouTube / TikTok / IG</button>
+            <button class="btn" onclick="downloadEpisodeJson('${esc(ep.id)}')">⬇ Projeto (.json)</button>
+          </div>
+        </div>
+
+        <div class="video-stage-grid">
+          <div>
+            <div class="phone-shell">
+              <div class="phone-notch"></div>
+              <video id="epVideo" controls playsinline preload="metadata" src="${vUrl}"></video>
+            </div>
+            <div class="video-actions">${coverBtns}</div>
+          </div>
+
+          <div style="display:flex;flex-direction:column;gap:14px;">
+            <div class="box" style="margin-bottom:0;background:var(--paper-soft);">
+              <div class="box-head">
+                <h3>🖼️ Thumbnails &amp; Validação Visual</h3>
+                <div style="display:flex;gap:7px;align-items:center;">
+                  <span class="pill pill-yellow">${thumbs.length} arquivo(s)</span>
+                  <button class="btn btn-coral" onclick="openThumbForEpisode('${esc(ep.id)}')">✨ Personalizar</button>
+                </div>
+              </div>
+              ${thumbsHtml}
+            </div>
+
+            ${ep.audioMix ? `
+            <div class="box" style="margin-bottom:0;background:var(--paper-soft);">
+              <div class="box-head">
+                <h3>🎙️ Áudio Masterizado (Voz Mestre · -14 LUFS)</h3>
+                <a class="btn" href="${audUrl}" download="${esc(ep.audioMix.name)}">⬇ Baixar MP3 (${esc(ep.audioMix.sizeLabel)})</a>
+              </div>
+              <audio controls style="width:100%;height:38px;" src="${audUrl}"></audio>
+            </div>` : ''}
+
+            <div class="metrics-grid" style="margin-bottom:0;">
+              <div class="metric-card"><strong>${ep.duration_s}s</strong><span>Duração (${ep.words} pal.)</span></div>
+              <div class="metric-card pass"><strong>${ep.metrics.craft_lines_s} l/s</strong><span>Craft PASS (≥35)</span></div>
+              <div class="metric-card pass"><strong>${ep.metrics.motion}</strong><span>Motion PASS (≥5.0)</span></div>
+              <div class="metric-card pass"><strong>${ep.metrics.flat_pct}%</strong><span>Flat PASS (≤15%)</span></div>
+              <div class="metric-card"><strong>${ep.metrics.sfx_count} SFX</strong><span>Mix -14 LUFS</span></div>
+              <div class="metric-card"><strong>${ep.size_mb} MB</strong><span>9:16 MP4</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="box" style="background:var(--paper-soft);margin-bottom:16px;">
+          <div class="box-head">
+            <h3>🎬 Quadros-Chave do Episódio (clique para pular · 🔍 ampliar)</h3>
+            <span class="pill">${(ep.frames || []).length} quadros</span>
+          </div>
+          <div class="frames-grid">
+            ${(ep.frames || []).map((f) => {
+              const src = resolveRel(f.src);
+              return `
+                <div class="frame-tile" onclick="jumpVideo(${parseTime(f.t)})">
+                  <button class="frame-zoom" title="Ampliar quadro" onclick="event.stopPropagation(); openLightbox('${esc(src)}')">🔍</button>
+                  <img src="${src}" alt="${esc(f.label)}" loading="lazy" />
+                  <div class="f-cap">${esc(f.label)}<br/><span style="color:var(--coral);">${esc(f.t)}</span></div>
+                </div>`;
+            }).join('')}
+          </div>
+        </div>
+
+        <div class="sub-grid-2">
+          <div>
+            <div class="box-head">
+              <h3>📝 Legenda Pronta</h3>
+              <button class="btn" onclick="copyText(STATE.studio.episodes.find(x=>x.id==='${esc(ep.id)}').caption, 'Legenda copiada!')">📋 Copiar</button>
+            </div>
+            <div class="text-block">${esc(ep.caption)}</div>
+
+            <div class="box-head" style="margin-top:16px;"><h3>🧪 Ganchos para Trial Reels</h3></div>
+            <ul class="clean">
+              ${(ep.hooks || []).map((h) => `
+                <li>
+                  ${h.used ? '<span class="pill pill-ok" style="margin-right:6px;">USADO</span>' : (h.chosen ? '<span class="pill pill-coral" style="margin-right:6px;">TRIAL REEL</span>' : '<span class="pill" style="margin-right:6px;">ALT</span>')}
+                  ${esc(h.text)}
+                </li>`).join('')}
+            </ul>
+          </div>
+
+          <div>
+            <div class="box-head">
+              <h3>📄 Roteiro Completo (${ep.words} palavras)</h3>
+              <button class="btn" onclick="copyText(STATE.studio.episodes.find(x=>x.id==='${esc(ep.id)}').script, 'Roteiro copiado!')">📋 Copiar</button>
+            </div>
+            <div class="text-block">${esc(ep.script)}</div>
+
+            <div class="box-head" style="margin-top:16px;"><h3>🔬 Fontes Científicas</h3></div>
+            <ul class="clean">
+              ${(ep.sources || []).map((s) => `<li>✅ ${esc(s)}</li>`).join('')}
+            </ul>
+          </div>
+        </div>
+      `;
+    }
+
+    function sendToSocial(epId) {
+      document.getElementById('socialEpSelect').value = epId;
+      loadEpisodeIntoSocial(epId);
+      switchTab('social');
+    }
+
+    /* ================= ABA 2: GERADOR DE THUMBNAILS (CLIENT-SIDE + LOCAL SAVE) ================= */
+    function populateThumbSelectors() {
+      const eps = STATE.studio.episodes || [];
+      const epSel = document.getElementById('thEpisode');
+      epSel.innerHTML = [
+        ...eps.map((e) => `<option value="${esc(e.id)}">EP #${String(e.number || 1).padStart(2, '0')} — ${esc(e.title)}</option>`),
+        '<option value="">✨ Thumbnail livre (sem episódio vinculado)</option>',
+      ].join('');
+      if (eps.length) applyEpisodeToThumbForm(eps[0].id);
+      else updateLiveThumbPreview();
+    }
+
+    function applyEpisodeToThumbForm(epId) {
+      const ep = (STATE.studio.episodes || []).find((e) => e.id === epId);
+      const frameSel = document.getElementById('thFrame');
+      const opts = ['<option value="">🎭 Mascote Fatos em Papel (Clássico)</option>'];
+      if (ep && ep.frames) {
+        ep.frames.forEach((f) => {
+          opts.push(`<option value="${esc(resolveRel(f.src))}">🎬 Frame ${esc(f.t)} — ${esc(f.label)}</option>`);
+        });
+      }
+      frameSel.innerHTML = opts.join('');
+      if (ep && ep.defaultThumb) {
+        document.getElementById('thLine1').value = ep.defaultThumb.line1 || ep.title.slice(0, 26).toUpperCase();
+        document.getElementById('thLine2').value = ep.defaultThumb.line2 || '';
+        document.getElementById('thTag').value = ep.defaultThumb.tag || 'FATOS EM PAPEL';
+        document.getElementById('thTheme').value = ep.defaultThumb.theme || 'night';
+        document.getElementById('thMood').value = ep.defaultThumb.mood || 'wow';
+      } else if (ep) {
+        document.getElementById('thLine1').value = ep.title.slice(0, 28).toUpperCase();
+      }
+      updateLiveThumbPreview();
+    }
+
+    async function updateLiveThumbPreview() {
+      const canvas = document.getElementById('thumbCanvas');
+      const fmt = document.getElementById('thFmt').value;
+      const line1 = document.getElementById('thLine1').value;
+      const line2 = document.getElementById('thLine2').value;
+      const tag = document.getElementById('thTag').value;
+      const theme = document.getElementById('thTheme').value;
+      const mood = document.getElementById('thMood').value;
+      const badge = document.getElementById('thBadge').value;
+      const frameSrc = document.getElementById('thFrame').value;
+
+      document.getElementById('thDimBadge').textContent = fmt === '9x16'
+        ? '1080×1920 px · Shorts / Reels 9:16'
+        : '1280×720 px · YouTube 16:9';
+
+      LIVE_THUMB_DATAURL = await renderThumbnailToCanvas(canvas, {
+        fmt, line1, line2, tag, theme, mood, badge, frameSrc,
+      });
+
+      const slug = (line1 || 'thumbnail').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_|_$/g, '').slice(0, 36) || 'thumb';
+      const dl = document.getElementById('thDownloadLive');
+      dl.href = LIVE_THUMB_DATAURL;
+      dl.download = `fatos_em_papel_${slug}_${fmt}.png`;
+    }
+
+    async function saveGeneratedThumb() {
+      const btn = document.getElementById('thBtn');
+      const status = document.getElementById('thStatus');
+      const line1 = document.getElementById('thLine1').value.trim();
+      if (!line1) { showToast('Digite o título principal!'); return; }
+
+      btn.disabled = true;
+      status.textContent = 'Gerando PNG em alta resolução...';
+      try {
+        await updateLiveThumbPreview();
+        const fmt = document.getElementById('thFmt').value;
+        const epId = document.getElementById('thEpisode').value || null;
+        const ep = epId ? (STATE.studio.episodes || []).find((e) => e.id === epId) : null;
+        const slug = ep ? (ep.slug || ep.id) : line1;
+        const cleanSlug = slug.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_|_$/g, '').slice(0, 42) || 'thumb';
+        const fileName = ep ? `${cleanSlug}_thumb_${fmt}.png` : `${cleanSlug}_${fmt}_${Date.now().toString().slice(-5)}.png`;
+        const approxKb = Math.max(1, Math.round((LIVE_THUMB_DATAURL.length * 0.75) / 1024)) + ' KB';
+        const label = ep ? `EP #${String(ep.number || 1).padStart(2, '0')} · ${fmt === '16x9' ? 'Thumbnail YouTube 16:9' : 'Capa Shorts / Reels 9:16'}` : `${line1} (${fmt})`;
+
+        let savedOnDisk = false;
+        let finalUrl = LIVE_THUMB_DATAURL;
+        let finalSize = approxKb;
+
+        if (IS_LOCAL_API) {
+          try {
+            const r = await fetch('/api/save-thumbnail-data', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                dataUrl: LIVE_THUMB_DATAURL,
+                fmt,
+                episodeId: epId,
+                slug: cleanSlug,
+                line1,
+                label,
+              }),
+            });
+            const j = await r.json();
+            if (r.ok && j.ok) {
+              savedOnDisk = true;
+              finalUrl = j.url + '?t=' + Date.now();
+              finalSize = j.info?.sizeLabel || approxKb;
+            }
+          } catch {}
+        }
+
+        const info = { url: finalUrl, name: fileName, sizeLabel: finalSize };
+        if (ep) {
+          if (fmt === '16x9') ep.thumb16x9 = info;
+          else ep.thumb9x16 = info;
+          if (ACTIVE_EP_ID === ep.id) selectEpisode(ep.id);
+        }
+
+        LOCAL_THUMBS = LOCAL_THUMBS.filter((t) => t.file !== fileName);
+        LOCAL_THUMBS.unshift({ file: fileName, url: finalUrl, fmt, episodeId: epId, label, sizeLabel: finalSize });
+        renderThumbGallery();
+
+        status.textContent = savedOnDisk
+          ? `✅ Salva no disco (${fileName}) e vinculada${ep ? ' ao episódio' : ''}!`
+          : `✅ Gerada (${fileName} · ${finalSize})${ep ? ' e atualizada no episódio' : ''}! Clique em "⬇ Baixar PNG" para salvar no PC.`;
+        showToast(savedOnDisk ? 'Thumbnail salva no Studio!' : 'Thumbnail gerada! Pronta para baixar.');
+      } finally {
+        btn.disabled = false;
+      }
+    }
+
+    function renderThumbGallery() {
+      const base = (STATE && STATE.studio && STATE.studio.thumbnails) ? STATE.studio.thumbnails : [];
+      const seen = new Set();
+      const all = [...LOCAL_THUMBS, ...base].filter((t) => {
+        if (seen.has(t.file)) return false;
+        seen.add(t.file);
+        return true;
+      });
+      document.getElementById('thCount').textContent = `${all.length} arquivo(s)`;
+      document.getElementById('thGrid').innerHTML = all.length
+        ? all.map((t) => {
+            const u = resolveRel(t.url);
+            return `
+              <div class="thumb-card">
+                <img src="${u}" alt="${esc(t.label || t.file)}" onclick="openLightbox('${esc(u)}')" />
+                <div class="thumb-foot">
+                  <span style="min-width:0;overflow:hidden;text-overflow:ellipsis;">
+                    <strong>${esc(t.label || t.file)}</strong><br/>
+                    <span style="color:var(--muted);font-size:11px;">${esc(t.sizeLabel || '')}</span>
+                  </span>
+                  <a class="btn btn-sky" href="${u}" download="${esc(t.file)}">⬇</a>
+                </div>
+              </div>`;
+          }).join('')
+        : '<div style="color:var(--muted);font-size:13px;">Nenhuma thumbnail gerada ainda.</div>';
+    }
+
+    document.getElementById('thEpisode').addEventListener('change', (e) => applyEpisodeToThumbForm(e.target.value));
+    ['thFrame', 'thLine1', 'thLine2', 'thTag', 'thFmt', 'thTheme', 'thMood', 'thBadge'].forEach((id) => {
+      document.getElementById(id).addEventListener('input', updateLiveThumbPreview);
+      document.getElementById(id).addEventListener('change', updateLiveThumbPreview);
+    });
+
+    /* ================= ABA 3: AUTOMAÇÃO, CALENDÁRIO & FILA ================= */
+    function renderCalendarStats() {
+      const total = CALENDAR_ITEMS.length || 1;
+      const feito = CALENDAR_ITEMS.filter((x) => x.status === 'FEITO').length;
+      const prod = CALENDAR_ITEMS.filter((x) => x.status === 'PRODUZIDO').length;
+      const pend = CALENDAR_ITEMS.filter((x) => x.status === 'PENDENTE').length;
+      const done = feito + prod;
+      const pct = Math.round((done / total) * 100);
+      document.getElementById('calPctBadge').textContent = pct + '%';
+      document.getElementById('calDoneKpi').textContent = `${done} / ${CALENDAR_ITEMS.length}`;
+      document.getElementById('calProgressBar').style.width = pct + '%';
+      document.getElementById('calCntFeito').textContent = `FEITO: ${feito}`;
+      document.getElementById('calCntProduzido').textContent = `PRODUZIDO: ${prod}`;
+      document.getElementById('calCntPendente').textContent = `PENDENTE: ${pend}`;
+    }
+
+    function renderCalendarTable() {
+      renderCalendarStats();
+      const q = (document.getElementById('calSearch').value || '').trim().toLowerCase();
+      const pil = document.getElementById('calFilterPillar').value;
+      const st = document.getElementById('calFilterStatus').value;
+
+      const filtered = CALENDAR_ITEMS.map((item, idx) => ({ item, idx })).filter(({ item }) => {
+        if (pil && item.pillar !== pil) return false;
+        if (st && item.status !== st) return false;
+        if (q && !(item.date + ' ' + item.pillar + ' ' + item.topic + ' ' + item.ytTitle).toLowerCase().includes(q)) return false;
+        return true;
+      });
+
+      document.getElementById('calVisibleCount').textContent = `${filtered.length} exibidos`;
+      document.getElementById('calTableBody').innerHTML = filtered.map(({ item, idx }) => {
+        const cmd = `Produza o vídeo do canal Fatos em Papel (estilo papel recortado + Voz Mestre) sobre: "${item.topic}" (Pilar: ${item.pillar}, Título YT: "${item.ytTitle || item.topic}"). Gere MP4 9:16, thumbnails 16:9 e 9:16, prancha QA e atualize o studio.`;
+        return `
+          <tr>
+            <td><input type="text" value="${esc(item.date)}" onchange="updateCalField(${idx}, 'date', this.value)" /></td>
+            <td>
+              <select onchange="updateCalField(${idx}, 'pillar', this.value)">
+                ${['Corpo Humano', 'Natureza', 'Dia a Dia', 'Mente & Percepção', 'Física & Tecnologia'].map((p) =>
+                  `<option value="${esc(p)}" ${item.pillar === p ? 'selected' : ''}>${esc(p)}</option>`
+                ).join('')}
+              </select>
+            </td>
+            <td><input type="text" value="${esc(item.topic)}" onchange="updateCalField(${idx}, 'topic', this.value)" /></td>
+            <td><input type="text" value="${esc(item.ytTitle || '')}" onchange="updateCalField(${idx}, 'ytTitle', this.value)" /></td>
+            <td>
+              <select onchange="updateCalField(${idx}, 'status', this.value)">
+                ${['PENDENTE', 'PRODUZIDO', 'FEITO'].map((s) =>
+                  `<option value="${s}" ${item.status === s ? 'selected' : ''}>${s}</option>`
+                ).join('')}
+              </select>
+            </td>
+            <td>
+              <div style="display:flex;gap:5px;">
+                <button class="btn btn-primary" style="padding:5px 8px;font-size:11px;" onclick='copyText(${JSON.stringify(cmd)}, "Comando copiado! Cole no chat.")'>📋 Comando</button>
+                <button class="btn" style="padding:5px 8px;font-size:11px;" title="Remover pauta" onclick="removeCalRow(${idx})">🗑</button>
+              </div>
+            </td>
+          </tr>`;
+      }).join('') || '<tr><td colspan="6" style="text-align:center;color:var(--muted);padding:18px;">Nenhuma pauta encontrada.</td></tr>';
+    }
+
+    function updateCalField(idx, field, val) {
+      if (!CALENDAR_ITEMS[idx]) return;
+      CALENDAR_ITEMS[idx][field] = val;
+      localStorage.setItem('fatos_em_papel_calendar', JSON.stringify(CALENDAR_ITEMS));
+      renderCalendarStats();
+    }
+
+    function addCalendarRow() {
+      const topic = document.getElementById('newCalTopic').value.trim();
+      if (!topic) { showToast('Digite o tema da pauta!'); return; }
+      const date = document.getElementById('newCalDate').value.trim() || new Date().toLocaleDateString('pt-BR');
+      const pillar = document.getElementById('newCalPillar').value;
+      CALENDAR_ITEMS.push({ id: 'cal-' + Date.now().toString().slice(-4), date, pillar, topic, ytTitle: topic.slice(0, 60), status: 'PENDENTE' });
+      document.getElementById('newCalTopic').value = '';
+      localStorage.setItem('fatos_em_papel_calendar', JSON.stringify(CALENDAR_ITEMS));
+      renderCalendarTable();
+      showToast('Pauta adicionada! Clique em "Salvar Alterações" para gravar.');
+    }
+
+    function removeCalRow(idx) {
+      CALENDAR_ITEMS.splice(idx, 1);
+      localStorage.setItem('fatos_em_papel_calendar', JSON.stringify(CALENDAR_ITEMS));
+      renderCalendarTable();
+    }
+
+    function sortCalendar() {
+      const parseBr = (d) => {
+        const [dd, mm, yy] = String(d || '').split('/').map(Number);
+        return (yy || 9999) * 10000 + (mm || 99) * 100 + (dd || 99);
+      };
+      CALENDAR_ITEMS.sort((a, b) => parseBr(a.date) - parseBr(b.date));
+      renderCalendarTable();
+      showToast('Calendário ordenado por data!');
+    }
+
+    function downloadPautasTxt() {
+      const txt = [
+        '# CALENDÁRIO EDITORIAL — FATOS EM PAPEL',
+        '',
+        ...CALENDAR_ITEMS.map((it) => `[${it.status}] ${it.date} | ${it.pillar} | ${it.topic} | ${it.ytTitle || ''}`),
+        '',
+      ].join('\n');
+      const blob = new Blob([txt], { type: 'text/plain;charset=utf-8' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'pautas_fatos_em_papel.txt';
+      a.click();
+      URL.revokeObjectURL(a.href);
+    }
+
+    async function saveCalendarAll() {
+      localStorage.setItem('fatos_em_papel_calendar', JSON.stringify(CALENDAR_ITEMS));
+      if (IS_LOCAL_API) {
+        try {
+          const r = await fetch('/api/save-calendar', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ items: CALENDAR_ITEMS }),
+          });
+          if (r.ok) { showToast('Calendário salvo no disco (pautas_fatos_em_papel.txt)!'); return; }
+        } catch {}
+      }
+      showToast('Calendário salvo neste navegador!');
+    }
+
+    /* FILA DE IDEIAS */
+    async function addIdea() {
+      const title = document.getElementById('newTitle').value.trim();
+      if (!title) { showToast('Digite o título da ideia!'); return; }
+      const payload = {
+        title,
+        pillar: document.getElementById('newPillar').value,
+        first_image: document.getElementById('newFirst').value.trim(),
+        metaphor: document.getElementById('newMetaphor').value.trim(),
+      };
+      if (IS_LOCAL_API) {
+        try {
+          const r = await fetch('/api/backlog', {
+            method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload),
+          });
+          if (r.ok) {
+            document.getElementById('newTitle').value = '';
+            document.getElementById('newFirst').value = '';
+            document.getElementById('newMetaphor').value = '';
+            showToast('Ideia salva no Studio!');
+            await loadData(true);
+            return;
+          }
+        } catch {}
+      }
+      const item = {
+        id: 'idea-' + String(Date.now()).slice(-4),
+        pillar: payload.pillar || 'Corpo Humano',
+        title: payload.title,
+        first_image: payload.first_image || 'Metáfora visual de papel a definir',
+        metaphor: payload.metaphor || 'A inventar no storyboard',
+        status: 'ideia',
+      };
+      const saved = JSON.parse((localStorage.getItem('fatos_em_papel_local_ideas') || localStorage.getItem('lc_canal2_local_ideas')) || '[]');
+      saved.unshift(item);
+      localStorage.setItem('fatos_em_papel_local_ideas', JSON.stringify(saved));
+      STATE.studio.backlog.unshift(item);
+      document.getElementById('newTitle').value = '';
+      document.getElementById('newFirst').value = '';
+      document.getElementById('newMetaphor').value = '';
+      renderBacklog();
+      showToast('Ideia salva neste navegador!');
+    }
+
+    function setPillar(p) { ACTIVE_PILLAR = p; renderBacklog(); }
+
+    function renderBacklog() {
+      const items = STATE.studio.backlog || [];
+      document.getElementById('backlogCountPill').textContent = `${items.length} ideias`;
+      const pillars = ['Todos', ...new Set(items.map((x) => x.pillar))];
+      document.getElementById('pillarFilters').innerHTML = pillars.map((p) =>
+        `<button class="btn ${p === ACTIVE_PILLAR ? 'btn-coral' : ''}" onclick="setPillar('${esc(p)}')">${esc(p)}</button>`
+      ).join('');
+
+      const q = (document.getElementById('backlogSearch').value || '').trim().toLowerCase();
+      const shown = items.filter((x) => {
+        if (ACTIVE_PILLAR !== 'Todos' && x.pillar !== ACTIVE_PILLAR) return false;
+        if (q && !(x.title + ' ' + x.first_image + ' ' + x.metaphor).toLowerCase().includes(q)) return false;
+        return true;
+      });
+
+      document.getElementById('backlogGrid').innerHTML = shown.map((item) => {
+        const prompt = `Crie o próximo vídeo do Fatos em Papel (fatos-em-papel, estilo papel recortado) usando o Sistema de Voz Mestre: "${item.title}". Primeira imagem sugerida: ${item.first_image}. Metáfora de papel: ${item.metaphor}.`;
+        const statusCls = item.status === 'pronto_para_produzir' ? 'pill-ok' : (item.status === 'previa_pronta' ? 'pill-warn' : '');
+        return `
+          <div class="idea-card">
+            <div style="display:flex;gap:6px;flex-wrap:wrap;">
+              <span class="pill pill-sky">${esc(item.pillar)}</span>
+              <span class="pill ${statusCls}">${esc((item.status || 'ideia').replace(/_/g, ' '))}</span>
+            </div>
+            <h4>${esc(item.title)}</h4>
+            <div class="idea-meta"><strong>1ª imagem:</strong> ${esc(item.first_image)}</div>
+            <div class="idea-meta"><strong>Metáfora:</strong> ${esc(item.metaphor)}</div>
+            <div style="margin-top:auto;padding-top:6px;">
+              <button class="btn btn-primary" onclick='copyText(${JSON.stringify(prompt)}, "Prompt de produção copiado!")'>✨ Copiar Prompt</button>
+            </div>
+          </div>`;
+      }).join('') || '<div class="box" style="grid-column:1/-1;text-align:center;color:var(--muted);">Nenhuma ideia encontrada.</div>';
+    }
+
+    /* ================= ABA 4: PUBLICAÇÃO SOCIAL ================= */
+    function fitLimit(blocks, footer, maxChars) {
+      const suffix = '\n\n' + footer.trim();
+      const budget = Math.max(80, maxChars - suffix.length);
+      const kept = [];
+      let len = 0;
+      for (const b of blocks) {
+        const extra = (kept.length ? 2 : 0) + b.length;
+        if (len + extra <= budget) { kept.push(b); len += extra; }
+        else {
+          const rem = budget - len - (kept.length ? 2 : 0);
+          if (rem > 40) kept.push(b.slice(0, rem - 1).trimEnd() + '…');
+          break;
+        }
+      }
+      return (kept.join('\n\n') + suffix).trim().slice(0, maxChars);
+    }
+
+    function remodelSocial(baseText, ep) {
+      const raw = (baseText || (ep && ep.caption) || '').trim();
+      const lines = raw.split(/\n+/).map((l) => l.trim()).filter(Boolean);
+      const tagLine = lines.find((l) => /^#/.test(l)) || '#fatosempapel #curiosidades #ciencia';
+      const baseTags = tagLine.split(/\s+/).filter((t) => t.startsWith('#'));
+      const bodyBlocks = lines.filter((l) => !/^#/.test(l));
+      const sources = (ep && ep.sources && ep.sources.length)
+        ? 'Fontes científicas:\n' + ep.sources.map((s) => '• ' + s).join('\n')
+        : '';
+
+      const ytBlocks = [...bodyBlocks];
+      if (sources && !raw.toLowerCase().includes('fontes:')) ytBlocks.push(sources);
+      const ytTags = Array.from(new Set([...baseTags, '#FatosEmPapel', '#Shorts', '#CienciaExplicada', '#Curiosidades'])).slice(0, 12).join(' ');
+      const ytFooter = `Curtiu descobrir como funciona por dentro? Inscreva-se no Fatos em Papel e comente qual curiosidade você quer ver no próximo vídeo!\n\n${ytTags}`;
+      const youtube = fitLimit(ytBlocks, ytFooter, 5000);
+
+      const ttBlocks = bodyBlocks.map((b, i) => (i === 0 ? `✂️ ${b}` : b));
+      const ttTags = Array.from(new Set([...baseTags.slice(0, 6), '#fatosempapel', '#curiosidades', '#aprendanotiktok'])).slice(0, 9).join(' ');
+      const ttFooter = `Você já tinha reparado nisso? Comenta aqui 👇\n\n${ttTags}`;
+      const tiktok = fitLimit(ttBlocks, ttFooter, 4000);
+
+      const igBlocks = bodyBlocks.map((b, i) => (i === 0 ? `📌 ${b}` : b));
+      const igTags = Array.from(new Set([...baseTags.slice(0, 6), '#fatosempapel', '#curiosidades', '#reelsbrasil'])).slice(0, 8).join(' ');
+      const igFooter = `💾 Salve este Reels para mandar para alguém curioso!\n\n${igTags}`;
+      const instagram = fitLimit(igBlocks, igFooter, 2200);
+
+      return { youtube, tiktok, instagram };
+    }
+
+    function updateMeter(boxId, cntId, barId, maxChars) {
+      const len = document.getElementById(boxId).value.length;
+      const cnt = document.getElementById(cntId);
+      const bar = document.getElementById(barId);
+      cnt.textContent = `${len} / ${maxChars}`;
+      const pct = Math.min(100, (len / maxChars) * 100);
+      bar.style.width = pct + '%';
+      bar.classList.remove('warn', 'over');
+      cnt.classList.remove('pill-ok', 'pill-warn', 'pill-over');
+      if (len > maxChars) { bar.classList.add('over'); cnt.classList.add('pill-over'); }
+      else if (pct > 85) { bar.classList.add('warn'); cnt.classList.add('pill-warn'); }
+      else { cnt.classList.add('pill-ok'); }
+    }
+
+    function refreshSocialMeters() {
+      document.getElementById('baseCharCount').textContent = `${document.getElementById('socialBaseBox').value.length} caracteres`;
+      updateMeter('outYT', 'cntYT', 'barYT', 5000);
+      updateMeter('outTT', 'cntTT', 'barTT', 4000);
+      updateMeter('outIG', 'cntIG', 'barIG', 2200);
+    }
+
+    function loadEpisodeIntoSocial(epId) {
+      const ep = (STATE.studio.episodes || []).find((e) => e.id === epId) || STATE.studio.episodes[0];
+      if (!ep) return;
+      const savedLocal = JSON.parse(localStorage.getItem('fep_social_' + ep.id) || 'null');
+      document.getElementById('socialBaseBox').value = (savedLocal && savedLocal.base) || ep.caption || ep.script || '';
+      const out = (savedLocal && savedLocal.youtube) ? savedLocal : (ep.social && ep.social.youtube ? ep.social : remodelSocial(document.getElementById('socialBaseBox').value, ep));
+      document.getElementById('outYT').value = out.youtube;
+      document.getElementById('outTT').value = out.tiktok;
+      document.getElementById('outIG').value = out.instagram;
+      refreshSocialMeters();
+    }
+
+    async function saveSocialVersions() {
+      const epId = document.getElementById('socialEpSelect').value;
+      const payload = {
+        episodeId: epId,
+        base: document.getElementById('socialBaseBox').value,
+        youtube: document.getElementById('outYT').value,
+        tiktok: document.getElementById('outTT').value,
+        instagram: document.getElementById('outIG').value,
+      };
+      localStorage.setItem('fep_social_' + epId, JSON.stringify(payload));
+      if (IS_LOCAL_API) {
+        try {
+          const r = await fetch('/api/save-social', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
+          if (r.ok) { showToast('Versões sociais salvas no disco!'); return; }
+        } catch {}
+      }
+      showToast('Versões sociais salvas neste navegador!');
+    }
+
+    document.getElementById('socialEpSelect').addEventListener('change', (e) => loadEpisodeIntoSocial(e.target.value));
+    document.getElementById('btnRemodel').addEventListener('click', () => {
+      const ep = (STATE.studio.episodes || []).find((e) => e.id === document.getElementById('socialEpSelect').value);
+      const out = remodelSocial(document.getElementById('socialBaseBox').value, ep);
+      document.getElementById('outYT').value = out.youtube;
+      document.getElementById('outTT').value = out.tiktok;
+      document.getElementById('outIG').value = out.instagram;
+      refreshSocialMeters();
+      showToast('Descrições remodeladas para YouTube, TikTok e Instagram!');
+    });
+    ['socialBaseBox', 'outYT', 'outTT', 'outIG'].forEach((id) => {
+      document.getElementById(id).addEventListener('input', refreshSocialMeters);
+    });
+
+    /* ================= ABA 5: VOZ MESTRE ================= */
+    async function registerVoiceStudio() {
+      const log = document.getElementById('vsRegisterLog');
+      log.textContent = 'Registrando perfil no VoiceStudio...';
+      try {
+        const r = await fetch('/api/voice/register', { method: 'POST' });
+        const j = await r.json();
+        log.textContent = j.output || (j.ok ? 'Perfil registrado!' : 'VoiceStudio offline');
+        showToast(j.ok ? 'Voz clonada registrada!' : 'Abra o VoiceStudio local para clonar');
+      } catch {
+        log.textContent = 'Ação disponível apenas no servidor local com VoiceStudio aberto.';
+        showToast('Modo online: copie os comandos acima para rodar no PC');
+      }
+    }
+
+    /* ================= ABA 6: IDENTIDADE DO CANAL ================= */
+    document.getElementById('chkSafeArea').addEventListener('change', (e) => {
+      document.getElementById('safeOverlay').classList.toggle('show', e.target.checked);
+    });
+    document.getElementById('chanDescBox').addEventListener('input', (e) => {
+      document.getElementById('chanDescCount').textContent = `${e.target.value.length} / 1000`;
+    });
+
+    async function saveChannelDesc() {
+      const val = document.getElementById('chanDescBox').value;
+      localStorage.setItem('fep_channel_desc', val);
+      if (IS_LOCAL_API) {
+        try {
+          const r = await fetch('/api/save-channel-description', {
+            method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ description: val }),
+          });
+          if (r.ok) { showToast('Descrição oficial salva no disco!'); return; }
+        } catch {}
+      }
+      showToast('Descrição do canal salva neste navegador!');
+    }
+
+    async function regenerateBanner() {
+      const btn = document.getElementById('btnRegenBanner');
+      const name = document.getElementById('inChannelName').value.trim() || 'FATOS EM PAPEL';
+      const tagline = document.getElementById('inChannelTagline').value.trim() || 'CURIOSIDADES REAIS EM TEATRO DE PAPEL';
+      btn.disabled = true;
+      btn.textContent = '⏳ Gerando 2048×1152...';
+      try {
+        const canvas = document.getElementById('bannerHiddenCanvas');
+        const dataUrl = await renderBannerToCanvas(canvas, { name, tagline });
+        document.getElementById('brandBannerImg').src = dataUrl;
+        const dl = document.getElementById('dlBanner');
+        dl.href = dataUrl;
+        dl.download = 'fatos_em_papel_banner_2048x1152.png';
+
+        if (IS_LOCAL_API) {
+          try {
+            const r = await fetch('/api/save-banner', {
+              method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ dataUrl, name, tagline }),
+            });
+            if (r.ok) { showToast('Banner 2048×1152 regenerado e salvo no disco!'); return; }
+          } catch {}
+        }
+        showToast('Banner 2048×1152 regenerado! Clique em "⬇ Baixar Banner".');
+      } finally {
+        btn.disabled = false;
+        btn.textContent = '✨ Regenerar Banner';
+      }
+    }
+
+    /* ================= RENDER ALL ================= */
+    function renderAll() {
+      const { studio, voice, voicestudio_health } = STATE;
+      const ch = studio.channel || {};
+      document.getElementById('brandSub').textContent = `CENTRAL VISUAL DO CANAL · ${studio.studio.resolution} · PAPEL RECORTADO`;
+
+      // Branding assets (topbar + aba Identidade)
+      if (ch.avatar) {
+        const av = resolveRel(ch.avatar.url);
+        document.getElementById('navAvatar').src = av;
+        document.getElementById('brandAvatarSq').src = av;
+        document.getElementById('brandAvatarCirc').src = av;
+        document.getElementById('dlAvatar').href = av;
+        document.getElementById('dlAvatar').download = ch.avatar.name;
+        document.getElementById('avatarMeta').textContent = `${ch.avatar.dimensions || '800×800 px'} · ${ch.avatar.sizeLabel || ''} (limite YouTube: 4 MB)`;
+      }
+      if (ch.logoHorizontal) {
+        const lh = resolveRel(ch.logoHorizontal.url);
+        document.getElementById('brandLogoHoriz').src = lh;
+        document.getElementById('dlLogoHoriz').href = lh;
+        document.getElementById('dlLogoHoriz').download = ch.logoHorizontal.name;
+      }
+      if (ch.banner) {
+        const bn = resolveRel(ch.banner.url);
+        document.getElementById('brandBannerImg').src = bn;
+        document.getElementById('dlBanner').href = bn;
+        document.getElementById('dlBanner').download = ch.banner.name;
+      }
+      if (ch.name) document.getElementById('inChannelName').value = ch.name;
+      if (ch.tagline) document.getElementById('inChannelTagline').value = ch.tagline;
+
+      const savedDesc = !IS_LOCAL_API ? localStorage.getItem('fep_channel_desc') : null;
+      const descVal = savedDesc ?? (ch.description || '');
+      document.getElementById('chanDescBox').value = descVal;
+      document.getElementById('chanDescCount').textContent = `${descVal.length} / 1000`;
+
+      // VoiceStudio pill
+      const vsPill = document.getElementById('vsPill');
+      const vsDot = document.getElementById('vsDot');
+      const vsText = document.getElementById('vsText');
+      if (voicestudio_health) {
+        vsPill.className = 'pill pill-ok'; vsDot.className = 'dot live'; vsText.textContent = 'VoiceStudio ONLINE';
+      } else {
+        vsPill.className = 'pill pill-warn'; vsDot.className = 'dot off'; vsText.textContent = 'VoiceStudio (local)';
+      }
+
+      // Aba 1: Episódios
+      const eps = studio.episodes || [];
+      if (!ACTIVE_EP_ID && eps.length) ACTIVE_EP_ID = eps[0].id;
+      selectEpisode(ACTIVE_EP_ID);
+
+      // Aba 2: Thumbnails
+      populateThumbSelectors();
+      renderThumbGallery();
+
+      // Aba 3: Calendário & Backlog
+      const savedCal = !IS_LOCAL_API ? JSON.parse(localStorage.getItem('fatos_em_papel_calendar') || 'null') : null;
+      CALENDAR_ITEMS = (savedCal && savedCal.length) ? savedCal : JSON.parse(JSON.stringify(studio.calendar || []));
+      renderCalendarTable();
+      renderBacklog();
+
+      // Aba 4: Social
+      const sel = document.getElementById('socialEpSelect');
+      sel.innerHTML = eps.map((e) => `<option value="${esc(e.id)}">EP #${String(e.number || 1).padStart(2, '0')} — ${esc(e.title)}</option>`).join('');
+      if (eps.length) loadEpisodeIntoSocial(eps[0].id);
+
+      // Aba 5: Voz Mestre
+      const dna = voice.acoustic_dna;
+      const mc = voice.mastering_chain;
+      document.getElementById('voiceDna').innerHTML = `
+        <div class="metric-card"><strong>${dna.raw_wpm} → ${dna.mastered_wpm}</strong><span>WPM (x${mc.playback_speed})</span></div>
+        <div class="metric-card pass"><strong>${dna.target_lufs} LUFS</strong><span>Broadcast (raw ${dna.raw_lufs})</span></div>
+        <div class="metric-card"><strong>${dna.raw_lra_lu} LU</strong><span>Consistência Vocal</span></div>
+        <div class="metric-card"><strong>${mc.highpass_hz} Hz + EQ</strong><span>Cadeia Fixa</span></div>
+        <div class="metric-card"><strong>${esc(voice.voicestudio.profile_id || 'Pendente')}</strong><span>ID Perfil VoiceStudio</span></div>
+      `;
+      const np = 'paper-cut-studio\\voice-system\\narrate.py';
+      document.getElementById('voiceCommands').textContent =
+`# 1. Registrar clone da Voz Mestre no VoiceStudio (1 vez):
+python ${np} register-voicestudio
+
+# 2. Aplicar + masterizar narração em um novo episódio:
+python ${np} apply "caminho\\do\\audio.mp3" "videos\\novo-episodio"
+
+# 3. Ou puxar automaticamente o último áudio gerado no VoiceStudio:
+python ${np} pull-latest "videos\\novo-episodio"`;
+
+      // Aba 6: Paleta, Regras, Retenção & Benchmarks
+      document.getElementById('paletteGrid').innerHTML = (studio.bible.palette || []).map((c) => `
+        <div class="swatch" onclick="copyText('${esc(c.hex)}', 'Cor ${esc(c.hex)} copiada!')">
+          <div class="swatch-top" style="background:${esc(c.hex)};"></div>
+          <div class="swatch-body">
+            <strong>${esc(c.name)}</strong>
+            <code>${esc(c.hex)}</code>
+            <div style="color:var(--muted);margin-top:3px;">${esc(c.role)}</div>
+          </div>
+        </div>`).join('');
+
+      document.getElementById('rulesList').innerHTML = (studio.bible.rules || []).map((r, i) => `
+        <li><span class="pill pill-warn" style="margin-right:6px;">${i + 1}</span>${esc(r)}</li>`).join('');
+
+      document.getElementById('retentionGrid').innerHTML = (studio.retention_blueprint || []).map((r) => `
+        <div class="ret-card">
+          <span class="ret-win">${esc(r.window)}</span>
+          <div style="font-weight:900;font-size:14px;margin-bottom:5px;">${esc(r.name)}</div>
+          <div style="font-size:12.5px;color:var(--muted);line-height:1.45;">${esc(r.detail)}</div>
+        </div>`).join('');
+
+      document.getElementById('benchmarksGrid').innerHTML = (studio.benchmarks || []).map((b) => `
+        <div class="idea-card" style="background:var(--paper-soft);">
+          <span class="pill pill-coral" style="align-self:flex-start;">${esc(b.channel)}</span>
+          <h4>${esc(b.style)}</h4>
+          <div class="idea-meta"><strong>Ponto forte:</strong> ${esc(b.strength)}</div>
+          <div class="idea-meta"><strong>Aplicação:</strong> ${esc(b.takeaway)}</div>
+        </div>`).join('');
+
+      // Aba 7: Ativos & Props
+      document.getElementById('castGrid').innerHTML = (studio.bible.cast || []).map((c) => `
+        <div class="idea-card" style="background:var(--paper-soft);">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
+            <h4>${esc(c.name)}</h4>
+            <div style="display:flex;gap:4px;">${(c.colors || []).map((h) => `<span style="width:16px;height:16px;border-radius:5px;border:1.5px solid #1f1d38;background:${esc(h)};display:inline-block;"></span>`).join('')}</div>
+          </div>
+          <div class="idea-meta">${esc(c.role)}</div>
+          <div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--navy);margin-top:auto;">Expressões: ${esc((c.expressions || []).join(', '))}</div>
+        </div>`).join('');
+
+      const props = studio.bible.reusable_props || [];
+      document.getElementById('propsCount').textContent = `${props.length} props`;
+      document.getElementById('propsGrid').innerHTML = props.map((p) => `
+        <div class="idea-card" style="background:var(--paper-soft);">
+          <span class="pill pill-sky" style="align-self:flex-start;">${esc(p.category)}</span>
+          <h4>${esc(p.name)}</h4>
+          <div class="idea-meta">${esc(p.desc)}</div>
+          <code style="font-family:'JetBrains Mono',monospace;font-size:11.5px;color:var(--coral);margin-top:auto;">VK.${esc(p.id)}() · ${esc(p.file)}</code>
+        </div>`).join('');
+
+      const brandItems = [
+        ch.avatar && { label: 'Avatar YouTube (800×800)', ...ch.avatar },
+        ch.avatar1024 && { label: 'Logo Avatar HD (1024×1024)', ...ch.avatar1024 },
+        ch.logoHorizontal && { label: 'Logo Horizontal Transparente', ...ch.logoHorizontal },
+        ch.banner && { label: 'Banner YouTube (2048×1152)', ...ch.banner },
+      ].filter(Boolean);
+      document.getElementById('brandAssetsGrid').innerHTML = brandItems.map((it) => {
+        const u = resolveRel(it.url);
+        return `
+          <div class="thumb-card">
+            <img src="${u}" alt="${esc(it.label)}" onclick="openLightbox('${esc(u)}')" />
+            <div class="thumb-foot">
+              <span><strong>${esc(it.label)}</strong><br/><span style="color:var(--muted);">${esc(it.dimensions || '')} · ${esc(it.sizeLabel || '')}</span></span>
+              <a class="btn" href="${u}" download="${esc(it.name)}">⬇</a>
+            </div>
+          </div>`;
+      }).join('');
+    }
+
+    async function loadData(bust = false) {
+      let loaded = null;
+      if (IS_LOCAL_API) {
+        try {
+          const r = await fetch('/api/data' + (bust ? '?t=' + Date.now() : ''));
+          if (r.ok) loaded = await r.json();
+        } catch {}
+      }
+      if (!loaded) {
+        const q = bust ? '?t=' + Date.now() : '';
+        const [rs, rv] = await Promise.all([
+          fetch('./data/studio_data.json' + q),
+          fetch('./voice-system/voice_profile.json' + q),
+        ]);
+        const studio = await rs.json();
+        const voice = await rv.json();
+        const extra = JSON.parse((localStorage.getItem('fatos_em_papel_local_ideas') || localStorage.getItem('lc_canal2_local_ideas')) || '[]');
+        if (extra.length) studio.backlog = [...extra, ...(studio.backlog || [])];
+        loaded = { studio, voice, voicestudio_health: null };
+      }
+      STATE = loaded;
+      renderAll();
+      if (bust) showToast('Biblioteca do Fatos em Papel atualizada!');
+    }
+
+    // Expor handlers usados nos onclick inline
+    Object.assign(window, {
+      loadData, selectEpisode, sendToSocial, openThumbForEpisode, downloadEpisodeJson,
+      copyText, openLightbox, jumpVideo, saveGeneratedThumb,
+      updateCalField, addCalendarRow, removeCalRow, sortCalendar, downloadPautasTxt, saveCalendarAll,
+      addIdea, setPillar, renderBacklog, renderCalendarTable,
+      saveSocialVersions, registerVoiceStudio, saveChannelDesc, regenerateBanner,
+    });
+
+    loadData(false);
+  </script>
+</body>
+</html>

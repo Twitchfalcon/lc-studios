@@ -1,0 +1,60 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@800;900&display=swap" rel="stylesheet">
+<style>html,body{margin:0;background:#1f2547;overflow:hidden}</style></head>
+<body>
+<div id="b" style="width:2048px;height:1152px"></div>
+<script src="common.js"></script>
+<script>
+const q = new URLSearchParams(location.search);
+const name = (q.get('name') || 'FATOS EM PAPEL').toUpperCase();
+const tagline = (q.get('tagline') || 'CURIOSIDADES REAIS EM TEATRO DE PAPEL').toUpperCase();
+const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+const fit = (text, w, max) => Math.max(24, Math.min(max, (w * 0.9) / (Math.max(text.length, 1) * 0.60)));
+
+document.fonts.load('900 48px Figtree').then(() => {
+  const W = 2048, H = 1152;
+  // Safe area YouTube celular: 1235 x 338 centralizado em (1024, 576) -> x: 406..1641, y: 407..745
+  const sp = [
+    [220, 220, C.gold], [1820, 200, C.sky], [1860, 920, C.gold], [200, 940, C.coral],
+    [450, 445, C.gold], [1590, 445, C.mint], [470, 710, C.coral], [1575, 705, C.gold],
+  ].map(([x, y, c]) => sparkle(x, y, c)).join('');
+
+  const decoLeft = `<g transform="translate(215, 576) rotate(-8)" opacity="0.92" filter="url(#shadow)">
+    <rect x="-110" y="-155" width="220" height="310" rx="14" fill="${C.paper}" filter="url(#torn)"/>
+    <rect x="-92" y="-135" width="184" height="190" rx="8" fill="${C.sky}" filter="url(#torn2)"/>
+    <rect x="-80" y="75" width="160" height="24" rx="5" fill="${C.gold}" filter="url(#torn2)"/>
+    <rect x="-60" y="110" width="120" height="18" rx="5" fill="${C.coral}" filter="url(#torn2)"/>
+  </g>`;
+
+  const decoRight = `<g transform="translate(1833, 576) rotate(7)" opacity="0.92" filter="url(#shadow)">
+    <rect x="-110" y="-155" width="220" height="310" rx="14" fill="${C.paper}" filter="url(#torn)"/>
+    <rect x="-92" y="-135" width="184" height="190" rx="8" fill="${C.mint}" filter="url(#torn2)"/>
+    <circle cx="0" cy="-40" r="52" fill="${C.paper}" filter="url(#torn2)"/>
+    <text x="0" y="-14" text-anchor="middle" font-family="Figtree,sans-serif" font-weight="900" font-size="72" fill="${C.ink}">?!</text>
+    <rect x="-78" y="80" width="156" height="24" rx="5" fill="${C.coral}" filter="url(#torn2)"/>
+  </g>`;
+
+  const nameW = 790;
+  const tagW = 760;
+
+  document.getElementById('b').innerHTML = `<svg xmlns="${NS}" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
+    ${defs()}
+    ${rays(1024, 576, 28, 2200, '#1f2547', '#2a3360', W, H)}
+    ${grainOver(W, H)}
+    ${decoLeft}
+    ${decoRight}
+    ${sp}
+    <!-- Conteúdo principal 100% dentro da Safe Area Mobile (x: 406..1641, y: 407..745) -->
+    <g filter="url(#shadow)">
+      <circle cx="620" cy="576" r="142" fill="${C.paper}" filter="url(#torn)"/>
+      <circle cx="620" cy="576" r="128" fill="${C.sky}" filter="url(#torn2)"/>
+    </g>
+    ${mascot(620, 592, 0.98, 'wow')}
+    ${label(1185, 515, nameW, 122, C.coral, esc(name), fit(name, nameW, 88), C.paper, -1.5)}
+    ${label(1195, 650, tagW, 74, C.gold, esc(tagline), fit(tagline, tagW, 34), C.ink, 1)}
+  </svg>`;
+  document.title = 'ready';
+});
+</script>
+</body></html>

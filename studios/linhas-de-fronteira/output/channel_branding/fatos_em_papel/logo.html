@@ -1,0 +1,27 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@900&display=swap" rel="stylesheet">
+<style>html,body{margin:0;background:transparent}</style></head>
+<body>
+<div id="a" style="width:1024px;height:1024px"></div>
+<div id="w" style="width:1800px;height:640px"></div>
+<script src="common.js"></script>
+<script>
+document.fonts.load('900 40px Figtree').then(() => {
+  document.getElementById('a').innerHTML = `<svg xmlns="${NS}" width="1024" height="1024" viewBox="0 0 1024 1024">${defs()}
+<clipPath id="c"><circle cx="512" cy="512" r="500"/></clipPath>
+<g clip-path="url(#c)">${rays(512, 430, 20, 1400, '#bfe3ee', '#9fd0e2', 1024, 1024)}${grainOver(1024, 1024)}</g>
+<circle cx="512" cy="512" r="500" fill="none" stroke="${C.paper}" stroke-width="22" filter="url(#torn)"/>
+<circle cx="512" cy="512" r="500" fill="none" stroke="${C.ink}" stroke-width="6"/>
+${mascot(512, 330, 1.75, 'wow')}
+${label(512, 690, 560, 130, C.coral, 'FATOS', 108, C.paper, -3)}
+${label(512, 830, 520, 110, C.gold, 'EM PAPEL', 88, C.ink, 2)}</svg>`;
+
+  document.getElementById('w').innerHTML = `<svg xmlns="${NS}" width="1800" height="640" viewBox="0 0 1800 640">${defs()}
+${mascot(300, 330, 2.3, '')}
+${label(1090, 240, 1000, 200, C.coral, 'FATOS', 180, C.paper, -2)}
+${label(1090, 470, 880, 170, C.gold, 'EM PAPEL', 140, C.ink, 1.5)}</svg>`;
+  document.title = 'ready';
+});
+</script>
+</body></html>
