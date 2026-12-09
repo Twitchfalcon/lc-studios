@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-09T12:20:31",
-  "updatedAtLabel": "09/12/2026 às 12:20",
+  "updatedAt": "2026-12-09T12:21:01",
+  "updatedAtLabel": "09/12/2026 às 12:21",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-09T12:50:31",
-    "nextSyncLabel": "12:50"
+    "nextSyncAt": "2026-12-09T12:51:01",
+    "nextSyncLabel": "12:51"
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
@@ -37,7 +37,7 @@
       "queueLabel": "14/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "09/12/2026 às 12:20",
+        "collectedAt": "09/12/2026 às 12:21",
         "totals": {
           "followers": 22,
           "views": 3788,
@@ -198,7 +198,7 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "09/12/2026 12:20"
+            "syncedAt": "09/12/2026 12:21"
           }
         }
       },
@@ -250,7 +250,7 @@
       "queueTotal": 9,
       "queueLabel": "9 ideias no backlog",
       "social": {
-        "collectedAt": "09/12/2026 às 12:20",
+        "collectedAt": "09/12/2026 às 12:21",
         "totals": {
           "followers": 0,
           "views": 0,
