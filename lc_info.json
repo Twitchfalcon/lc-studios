@@ -1,23 +1,23 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-09T12:21:01",
-  "updatedAtLabel": "09/12/2026 às 12:21",
+  "updatedAt": "2026-12-09T12:49:22",
+  "updatedAtLabel": "09/12/2026 às 12:49",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-09T12:51:01",
-    "nextSyncLabel": "12:51"
+    "nextSyncAt": "2026-12-09T13:19:22",
+    "nextSyncLabel": "13:19"
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 3788,
+    "views": 3791,
     "followers": 22,
-    "likes": 252,
+    "likes": 253,
     "comments": 4,
     "onlineApis": 2
   },
@@ -37,11 +37,11 @@
       "queueLabel": "14/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "09/12/2026 às 12:21",
+        "collectedAt": "09/12/2026 às 12:49",
         "totals": {
           "followers": 22,
-          "views": 3788,
-          "likes": 252,
+          "views": 3791,
+          "likes": 253,
           "comments": 4,
           "posts": 23,
           "onlineCount": 2
@@ -99,7 +99,7 @@
                 "id": "wwCfsng_zIo",
                 "title": "Como foi a dissolução da União Soviética",
                 "publishedAt": "2026-12-09",
-                "views": 277,
+                "views": 291,
                 "likes": 8,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=wwCfsng_zIo"
@@ -114,7 +114,7 @@
                 "url": "https://www.youtube.com/watch?v=4llJKg7-SAE"
               }
             ],
-            "syncedAt": "09/12/2026 12:20"
+            "syncedAt": "09/12/2026 12:49"
           },
           "instagram": {
             "platform": "instagram",
@@ -131,8 +131,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 10,
-            "views": 1208,
-            "likes": 96,
+            "views": 1211,
+            "likes": 97,
             "comments": 4,
             "shares": 1,
             "posts": 7,
@@ -198,7 +198,7 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "09/12/2026 12:21"
+            "syncedAt": "09/12/2026 12:49"
           }
         }
       },
@@ -250,7 +250,7 @@
       "queueTotal": 9,
       "queueLabel": "9 ideias no backlog",
       "social": {
-        "collectedAt": "09/12/2026 às 12:21",
+        "collectedAt": "09/12/2026 às 12:49",
         "totals": {
           "followers": 0,
           "views": 0,
