@@ -1,23 +1,23 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-09T19:19:22",
-  "updatedAtLabel": "09/12/2026 às 19:19",
+  "updatedAt": "2026-12-09T19:49:24",
+  "updatedAtLabel": "09/12/2026 às 19:49",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-09T19:49:22",
-    "nextSyncLabel": "19:49"
+    "nextSyncAt": "2026-12-09T20:19:24",
+    "nextSyncLabel": "20:19"
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 3920,
+    "views": 3921,
     "followers": 24,
-    "likes": 263,
+    "likes": 264,
     "comments": 4,
     "onlineApis": 2
   },
@@ -37,11 +37,11 @@
       "queueLabel": "14/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "09/12/2026 às 19:19",
+        "collectedAt": "09/12/2026 às 19:49",
         "totals": {
           "followers": 24,
-          "views": 3920,
-          "likes": 263,
+          "views": 3921,
+          "likes": 264,
           "comments": 4,
           "posts": 23,
           "onlineCount": 2
@@ -55,7 +55,7 @@
             "handle": "@linhasdefronteira",
             "followers": 12,
             "views": 2604,
-            "likes": 156,
+            "likes": 157,
             "comments": 0,
             "posts": 16,
             "topContent": [
@@ -72,8 +72,8 @@
                 "id": "wwCfsng_zIo",
                 "title": "Como foi a dissolução da União Soviética",
                 "publishedAt": "2026-12-09",
-                "views": 390,
-                "likes": 8,
+                "views": 397,
+                "likes": 9,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=wwCfsng_zIo"
               },
@@ -114,7 +114,7 @@
                 "url": "https://www.youtube.com/watch?v=YPAqnKBX67U"
               }
             ],
-            "syncedAt": "09/12/2026 19:19"
+            "syncedAt": "09/12/2026 19:49"
           },
           "instagram": {
             "platform": "instagram",
@@ -131,7 +131,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 12,
-            "views": 1316,
+            "views": 1317,
             "likes": 107,
             "comments": 4,
             "shares": 1,
@@ -198,7 +198,7 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "09/12/2026 19:19"
+            "syncedAt": "09/12/2026 19:49"
           }
         }
       },
@@ -250,7 +250,7 @@
       "queueTotal": 9,
       "queueLabel": "9 ideias no backlog",
       "social": {
-        "collectedAt": "09/12/2026 às 19:19",
+        "collectedAt": "09/12/2026 às 19:49",
         "totals": {
           "followers": 0,
           "views": 0,
