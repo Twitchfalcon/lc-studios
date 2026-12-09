@@ -1,23 +1,23 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-09T12:49:22",
-  "updatedAtLabel": "09/12/2026 às 12:49",
+  "updatedAt": "2026-12-09T17:11:30",
+  "updatedAtLabel": "09/12/2026 às 17:11",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-09T13:19:22",
-    "nextSyncLabel": "13:19"
+    "nextSyncAt": "2026-12-09T17:41:30",
+    "nextSyncLabel": "17:41"
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 3791,
-    "followers": 22,
-    "likes": 253,
+    "views": 3865,
+    "followers": 24,
+    "likes": 263,
     "comments": 4,
     "onlineApis": 2
   },
@@ -37,11 +37,11 @@
       "queueLabel": "14/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "09/12/2026 às 12:49",
+        "collectedAt": "09/12/2026 às 17:11",
         "totals": {
-          "followers": 22,
-          "views": 3791,
-          "likes": 253,
+          "followers": 24,
+          "views": 3865,
+          "likes": 263,
           "comments": 4,
           "posts": 23,
           "onlineCount": 2
@@ -69,6 +69,15 @@
                 "url": "https://www.youtube.com/watch?v=HFCbrO4IiXs"
               },
               {
+                "id": "wwCfsng_zIo",
+                "title": "Como foi a dissolução da União Soviética",
+                "publishedAt": "2026-12-09",
+                "views": 372,
+                "likes": 8,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=wwCfsng_zIo"
+              },
+              {
                 "id": "rT9Ya3xyYBY",
                 "title": "Primeira Guerra Mundial (1914-1918) #curiosidades #guerra #primeiraguerramundial",
                 "publishedAt": "2026-12-04",
@@ -81,7 +90,7 @@
                 "id": "pTXiKO31Vi4",
                 "title": "Como surgiu o Império Romano",
                 "publishedAt": "2026-12-06",
-                "views": 317,
+                "views": 323,
                 "likes": 20,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
@@ -90,31 +99,22 @@
                 "id": "zI3nEj-60eE",
                 "title": "Por que existem duas Coreias?",
                 "publishedAt": "2026-12-08",
-                "views": 297,
+                "views": 308,
                 "likes": 13,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=zI3nEj-60eE"
               },
               {
-                "id": "wwCfsng_zIo",
-                "title": "Como foi a dissolução da União Soviética",
+                "id": "YPAqnKBX67U",
+                "title": "Guerra do Paraguai (1864-1870)",
                 "publishedAt": "2026-12-09",
-                "views": 291,
-                "likes": 8,
+                "views": 228,
+                "likes": 4,
                 "comments": 0,
-                "url": "https://www.youtube.com/watch?v=wwCfsng_zIo"
-              },
-              {
-                "id": "4llJKg7-SAE",
-                "title": "Como foi a divisão da Alemanha",
-                "publishedAt": "2026-12-07",
-                "views": 227,
-                "likes": 8,
-                "comments": 0,
-                "url": "https://www.youtube.com/watch?v=4llJKg7-SAE"
+                "url": "https://www.youtube.com/watch?v=YPAqnKBX67U"
               }
             ],
-            "syncedAt": "09/12/2026 12:49"
+            "syncedAt": "09/12/2026 17:11"
           },
           "instagram": {
             "platform": "instagram",
@@ -130,9 +130,9 @@
             "statusLabel": "API Online",
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
-            "followers": 10,
-            "views": 1211,
-            "likes": 97,
+            "followers": 12,
+            "views": 1285,
+            "likes": 107,
             "comments": 4,
             "shares": 1,
             "posts": 7,
@@ -191,14 +191,14 @@
                 "id": "7716542859003923719",
                 "title": "Em 1337, a disputa pela coroa francesa e por territórios estratégicos como a Aquitânia e F",
                 "publishedAt": "2026-12-07",
-                "views": 139,
+                "views": 140,
                 "likes": 18,
                 "comments": 0,
                 "shares": 1,
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "09/12/2026 12:49"
+            "syncedAt": "09/12/2026 17:11"
           }
         }
       },
@@ -250,7 +250,7 @@
       "queueTotal": 9,
       "queueLabel": "9 ideias no backlog",
       "social": {
-        "collectedAt": "09/12/2026 às 12:49",
+        "collectedAt": "09/12/2026 às 17:11",
         "totals": {
           "followers": 0,
           "views": 0,
