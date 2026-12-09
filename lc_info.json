@@ -1,21 +1,21 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-09T17:49:22",
-  "updatedAtLabel": "09/12/2026 às 17:49",
+  "updatedAt": "2026-12-09T18:19:23",
+  "updatedAtLabel": "09/12/2026 às 18:19",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-09T18:19:22",
-    "nextSyncLabel": "18:19"
+    "nextSyncAt": "2026-12-09T18:49:23",
+    "nextSyncLabel": "18:49"
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 3900,
+    "views": 3909,
     "followers": 24,
     "likes": 263,
     "comments": 4,
@@ -37,10 +37,10 @@
       "queueLabel": "14/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "09/12/2026 às 17:49",
+        "collectedAt": "09/12/2026 às 18:19",
         "totals": {
           "followers": 24,
-          "views": 3900,
+          "views": 3909,
           "likes": 263,
           "comments": 4,
           "posts": 23,
@@ -108,13 +108,13 @@
                 "id": "YPAqnKBX67U",
                 "title": "Guerra do Paraguai (1864-1870)",
                 "publishedAt": "2026-12-09",
-                "views": 228,
+                "views": 235,
                 "likes": 4,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=YPAqnKBX67U"
               }
             ],
-            "syncedAt": "09/12/2026 17:49"
+            "syncedAt": "09/12/2026 18:19"
           },
           "instagram": {
             "platform": "instagram",
@@ -131,7 +131,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 12,
-            "views": 1296,
+            "views": 1305,
             "likes": 107,
             "comments": 4,
             "shares": 1,
@@ -151,7 +151,7 @@
                 "id": "7715238463259282695",
                 "title": "PRIMEIRA GUERRA MUNDIAL Em junho de 1914, o atentado de Sarajevo desencadeou uma reação em",
                 "publishedAt": "2026-12-03",
-                "views": 212,
+                "views": 213,
                 "likes": 23,
                 "comments": 1,
                 "shares": 0,
@@ -198,7 +198,7 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "09/12/2026 17:49"
+            "syncedAt": "09/12/2026 18:19"
           }
         }
       },
@@ -250,7 +250,7 @@
       "queueTotal": 9,
       "queueLabel": "9 ideias no backlog",
       "social": {
-        "collectedAt": "09/12/2026 às 17:49",
+        "collectedAt": "09/12/2026 às 18:19",
         "totals": {
           "followers": 0,
           "views": 0,
