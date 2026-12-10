@@ -1,23 +1,23 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-10T10:49:22",
-  "updatedAtLabel": "10/12/2026 às 10:49",
+  "updatedAt": "2026-12-10T11:19:22",
+  "updatedAtLabel": "10/12/2026 às 11:19",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-10T11:19:22",
-    "nextSyncLabel": "11:19"
+    "nextSyncAt": "2026-12-10T11:49:22",
+    "nextSyncLabel": "11:49"
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 4807,
+    "views": 4808,
     "followers": 24,
-    "likes": 278,
+    "likes": 282,
     "comments": 4,
     "onlineApis": 2
   },
@@ -37,11 +37,11 @@
       "queueLabel": "17/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "10/12/2026 às 10:49",
+        "collectedAt": "10/12/2026 às 11:19",
         "totals": {
           "followers": 24,
-          "views": 4807,
-          "likes": 278,
+          "views": 4808,
+          "likes": 282,
           "comments": 4,
           "posts": 26,
           "onlineCount": 2
@@ -55,7 +55,7 @@
             "handle": "@linhasdefronteira",
             "followers": 12,
             "views": 3469,
-            "likes": 171,
+            "likes": 175,
             "comments": 0,
             "posts": 19,
             "topContent": [
@@ -63,7 +63,7 @@
                 "id": "wwCfsng_zIo",
                 "title": "Como foi a dissolução da União Soviética",
                 "publishedAt": "2026-12-09",
-                "views": 440,
+                "views": 447,
                 "likes": 10,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=wwCfsng_zIo"
@@ -114,7 +114,7 @@
                 "url": "https://www.youtube.com/watch?v=YPAqnKBX67U"
               }
             ],
-            "syncedAt": "10/12/2026 10:49"
+            "syncedAt": "10/12/2026 11:19"
           },
           "instagram": {
             "platform": "instagram",
@@ -131,7 +131,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 12,
-            "views": 1338,
+            "views": 1339,
             "likes": 107,
             "comments": 4,
             "shares": 1,
@@ -161,7 +161,7 @@
                 "id": "7715842717112225042",
                 "title": "🗺️ Em 1803, a Europa mergulhou em doze anos de conflitos que mudaram para sempre o mapa do",
                 "publishedAt": "2026-12-05",
-                "views": 161,
+                "views": 162,
                 "likes": 13,
                 "comments": 1,
                 "shares": 0,
@@ -198,7 +198,7 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "10/12/2026 10:49"
+            "syncedAt": "10/12/2026 11:19"
           }
         }
       },
@@ -250,7 +250,7 @@
       "queueTotal": 9,
       "queueLabel": "9 ideias no backlog",
       "social": {
-        "collectedAt": "10/12/2026 às 10:49",
+        "collectedAt": "10/12/2026 às 11:19",
         "totals": {
           "followers": 0,
           "views": 0,
