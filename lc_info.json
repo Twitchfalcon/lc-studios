@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-09T20:49:24",
-  "updatedAtLabel": "09/12/2026 às 20:49",
+  "updatedAt": "2026-12-09T21:19:24",
+  "updatedAtLabel": "09/12/2026 às 21:19",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-09T21:19:24",
-    "nextSyncLabel": "21:19"
+    "nextSyncAt": "2026-12-09T21:49:24",
+    "nextSyncLabel": "21:49"
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
@@ -37,7 +37,7 @@
       "queueLabel": "14/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "09/12/2026 às 20:49",
+        "collectedAt": "09/12/2026 às 21:19",
         "totals": {
           "followers": 25,
           "views": 3941,
@@ -63,7 +63,7 @@
                 "id": "HFCbrO4IiXs",
                 "title": "Segunda Guerra Mundial (1939-1945)",
                 "publishedAt": "2026-12-04",
-                "views": 422,
+                "views": 423,
                 "likes": 16,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=HFCbrO4IiXs"
@@ -108,13 +108,13 @@
                 "id": "YPAqnKBX67U",
                 "title": "Guerra do Paraguai (1864-1870)",
                 "publishedAt": "2026-12-09",
-                "views": 235,
+                "views": 241,
                 "likes": 4,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=YPAqnKBX67U"
               }
             ],
-            "syncedAt": "09/12/2026 20:49"
+            "syncedAt": "09/12/2026 21:19"
           },
           "instagram": {
             "platform": "instagram",
@@ -198,7 +198,7 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "09/12/2026 20:49"
+            "syncedAt": "09/12/2026 21:19"
           }
         }
       },
@@ -250,7 +250,7 @@
       "queueTotal": 9,
       "queueLabel": "9 ideias no backlog",
       "social": {
-        "collectedAt": "09/12/2026 às 20:49",
+        "collectedAt": "09/12/2026 às 21:19",
         "totals": {
           "followers": 0,
           "views": 0,
