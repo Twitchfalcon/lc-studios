@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-10T11:49:24",
-  "updatedAtLabel": "10/12/2026 às 11:49",
+  "updatedAt": "2026-12-10T12:19:23",
+  "updatedAtLabel": "10/12/2026 às 12:19",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-10T12:19:24",
-    "nextSyncLabel": "12:19"
+    "nextSyncAt": "2026-12-10T12:49:23",
+    "nextSyncLabel": "12:49"
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
@@ -17,7 +17,7 @@
   "socialTotals": {
     "views": 4808,
     "followers": 25,
-    "likes": 284,
+    "likes": 288,
     "comments": 4,
     "onlineApis": 2
   },
@@ -37,11 +37,11 @@
       "queueLabel": "17/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "10/12/2026 às 11:49",
+        "collectedAt": "10/12/2026 às 12:19",
         "totals": {
           "followers": 25,
           "views": 4808,
-          "likes": 284,
+          "likes": 288,
           "comments": 4,
           "posts": 26,
           "onlineCount": 2
@@ -55,7 +55,7 @@
             "handle": "@linhasdefronteira",
             "followers": 13,
             "views": 3469,
-            "likes": 177,
+            "likes": 181,
             "comments": 0,
             "posts": 19,
             "topContent": [
@@ -114,7 +114,7 @@
                 "url": "https://www.youtube.com/watch?v=YPAqnKBX67U"
               }
             ],
-            "syncedAt": "10/12/2026 11:49"
+            "syncedAt": "10/12/2026 12:19"
           },
           "instagram": {
             "platform": "instagram",
@@ -198,7 +198,7 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "10/12/2026 11:49"
+            "syncedAt": "10/12/2026 12:19"
           }
         }
       },
@@ -250,7 +250,7 @@
       "queueTotal": 9,
       "queueLabel": "9 ideias no backlog",
       "social": {
-        "collectedAt": "10/12/2026 às 11:49",
+        "collectedAt": "10/12/2026 às 12:19",
         "totals": {
           "followers": 0,
           "views": 0,
