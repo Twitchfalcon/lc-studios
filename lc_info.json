@@ -1,23 +1,23 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-09T23:49:22",
-  "updatedAtLabel": "09/12/2026 às 23:49",
+  "updatedAt": "2026-12-10T09:29:13",
+  "updatedAtLabel": "10/12/2026 às 09:29",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-10T00:19:22",
-    "nextSyncLabel": "00:19"
+    "nextSyncAt": "2026-12-10T09:59:13",
+    "nextSyncLabel": "09:59"
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 3942,
+    "views": 4807,
     "followers": 24,
-    "likes": 264,
+    "likes": 268,
     "comments": 4,
     "onlineApis": 2
   },
@@ -37,11 +37,11 @@
       "queueLabel": "14/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "09/12/2026 às 23:49",
+        "collectedAt": "10/12/2026 às 09:29",
         "totals": {
           "followers": 24,
-          "views": 3942,
-          "likes": 264,
+          "views": 4807,
+          "likes": 268,
           "comments": 4,
           "posts": 23,
           "onlineCount": 2
@@ -54,11 +54,20 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 12,
-            "views": 2604,
-            "likes": 157,
+            "views": 3469,
+            "likes": 161,
             "comments": 0,
             "posts": 16,
             "topContent": [
+              {
+                "id": "wwCfsng_zIo",
+                "title": "Como foi a dissolução da União Soviética",
+                "publishedAt": "2026-12-09",
+                "views": 440,
+                "likes": 10,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=wwCfsng_zIo"
+              },
               {
                 "id": "HFCbrO4IiXs",
                 "title": "Segunda Guerra Mundial (1939-1945)",
@@ -67,15 +76,6 @@
                 "likes": 16,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=HFCbrO4IiXs"
-              },
-              {
-                "id": "wwCfsng_zIo",
-                "title": "Como foi a dissolução da União Soviética",
-                "publishedAt": "2026-12-09",
-                "views": 410,
-                "likes": 9,
-                "comments": 0,
-                "url": "https://www.youtube.com/watch?v=wwCfsng_zIo"
               },
               {
                 "id": "rT9Ya3xyYBY",
@@ -99,8 +99,8 @@
                 "id": "zI3nEj-60eE",
                 "title": "Por que existem duas Coreias?",
                 "publishedAt": "2026-12-08",
-                "views": 311,
-                "likes": 13,
+                "views": 317,
+                "likes": 14,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=zI3nEj-60eE"
               },
@@ -108,13 +108,13 @@
                 "id": "YPAqnKBX67U",
                 "title": "Guerra do Paraguai (1864-1870)",
                 "publishedAt": "2026-12-09",
-                "views": 241,
+                "views": 246,
                 "likes": 4,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=YPAqnKBX67U"
               }
             ],
-            "syncedAt": "09/12/2026 23:49"
+            "syncedAt": "10/12/2026 09:29"
           },
           "instagram": {
             "platform": "instagram",
@@ -198,7 +198,7 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "09/12/2026 23:49"
+            "syncedAt": "10/12/2026 09:29"
           }
         }
       },
@@ -250,7 +250,7 @@
       "queueTotal": 9,
       "queueLabel": "9 ideias no backlog",
       "social": {
-        "collectedAt": "09/12/2026 às 23:49",
+        "collectedAt": "10/12/2026 às 09:29",
         "totals": {
           "followers": 0,
           "views": 0,
