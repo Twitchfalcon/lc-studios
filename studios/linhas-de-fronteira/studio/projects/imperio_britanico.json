@@ -1,0 +1,1737 @@
+{
+  "id": "imperio_britanico",
+  "title": "Como surgiu o Império Britânico",
+  "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+  "duration": 92.52,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitles": {
+    "enabled": true
+  },
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#E3DAC4",
+    "land": "#F6F1E5",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "No século dezesseis, a Inglaterra era apenas uma ilha periférica na borda da Europa, longe das grandes rotas terrestres e cercada por mares turbulentos. Mas esse isolamento geográfico virou sua maior arma. Após derrotar a Armada Espanhola em 1588 e fortalecer a Marinha Real, o Reino Unido transformou os oceanos em rodovias imperiais. Nos séculos dezessete e dezoito, companhias comerciais e colonos britânicos ocuparam a América do Norte e o Caribe. Mesmo perdendo os Estados Unidos em 1776, a coroa manteve o Canadá e voltou os olhos para o Oriente. Pela Companhia das Índias Orientais, os britânicos assumiram o controle da Índia, joia econômica do império, além de rotas vitais pelo Egito, Canal de Suez e Sudeste Asiático. No século dezenove, impulsionado pela Revolução Industrial, o domínio britânico se estendeu do Cairo à Cidade do Cabo na África, além de incorporar a Austrália e a Nova Zelândia. No auge sob a Rainha Vitória e após 1918, o Império Britânico cobria quase um quarto das terras do planeta, governando mais de quatrocentos milhões de pessoas em todos os continentes. Exaurido após duas guerras mundiais, o império se desfez com as independências entre 1947 e os anos sessenta. Assim terminou o maior império marítimo da história, deixando a língua inglesa e fronteiras que ainda moldam o mundo.",
+    "voice": "pt-BR-AntonioNeural",
+    "rate": "+0%",
+    "pitch": "-2Hz",
+    "leadIn": 0.65,
+    "autoDuration": true,
+    "segments": [
+      {
+        "id": "cap1_ilha",
+        "start": 0.65,
+        "rate": "+0%",
+        "text": "No século dezesseis, a Inglaterra era apenas uma ilha periférica na borda da Europa, longe das grandes rotas terrestres e cercada por mares turbulentos."
+      },
+      {
+        "id": "cap2_virada",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Mas esse isolamento geográfico virou sua maior arma. Após derrotar a Armada Espanhola em 1588 e fortalecer a Marinha Real, o Reino Unido transformou os oceanos em rodovias imperiais."
+      },
+      {
+        "id": "cap3_americas",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Nos séculos dezessete e dezoito, companhias comerciais e colonos britânicos ocuparam a América do Norte e o Caribe. Mesmo perdendo os Estados Unidos em 1776, a coroa manteve o Canadá e voltou os olhos para o Oriente."
+      },
+      {
+        "id": "cap4_india",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Pela Companhia das Índias Orientais, os britânicos assumiram o controle da Índia, joia econômica do império, além de rotas vitais pelo Egito, Canal de Suez e Sudeste Asiático."
+      },
+      {
+        "id": "cap5_africa_oceania",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "No século dezenove, impulsionado pela Revolução Industrial, o domínio britânico se estendeu do Cairo à Cidade do Cabo na África, além de incorporar a Austrália e a Nova Zelândia."
+      },
+      {
+        "id": "cap6_auge",
+        "gapBefore": 0.5,
+        "rate": "-2%",
+        "text": "No auge sob a Rainha Vitória e após 1918, o Império Britânico cobria quase um quarto das terras do planeta, governando mais de quatrocentos milhões de pessoas em todos os continentes."
+      },
+      {
+        "id": "cap7_desfecho",
+        "gapBefore": 0.55,
+        "rate": "-2%",
+        "text": "Exaurido após duas guerras mundiais, o império se desfez com as independências entre 1947 e os anos sessenta. Assim terminou o maior império marítimo da história, deixando a língua inglesa e fronteiras que ainda moldam o mundo."
+      }
+    ],
+    "audioFile": "assets/audio/imperio_britanico_narration.mp3",
+    "mixAudioFile": "assets/audio/imperio_britanico_mix.mp3",
+    "voiceEnd": 89.166,
+    "wordTimings": [
+      {
+        "word": "No",
+        "start": 0.75,
+        "end": 0.937
+      },
+      {
+        "word": "século",
+        "start": 0.95,
+        "end": 1.388
+      },
+      {
+        "word": "dezesseis",
+        "start": 1.4,
+        "end": 2.025
+      },
+      {
+        "word": "a",
+        "start": 2.237,
+        "end": 2.287
+      },
+      {
+        "word": "Inglaterra",
+        "start": 2.3,
+        "end": 2.875
+      },
+      {
+        "word": "era",
+        "start": 2.887,
+        "end": 2.987
+      },
+      {
+        "word": "apenas",
+        "start": 3.0,
+        "end": 3.288
+      },
+      {
+        "word": "uma",
+        "start": 3.3,
+        "end": 3.55
+      },
+      {
+        "word": "ilha",
+        "start": 3.563,
+        "end": 3.75
+      },
+      {
+        "word": "periférica",
+        "start": 3.762,
+        "end": 4.4
+      },
+      {
+        "word": "na",
+        "start": 4.413,
+        "end": 4.513
+      },
+      {
+        "word": "borda",
+        "start": 4.525,
+        "end": 4.887
+      },
+      {
+        "word": "da",
+        "start": 4.9,
+        "end": 4.962
+      },
+      {
+        "word": "Europa",
+        "start": 4.975,
+        "end": 5.425
+      },
+      {
+        "word": "longe",
+        "start": 5.738,
+        "end": 6.075
+      },
+      {
+        "word": "das",
+        "start": 6.088,
+        "end": 6.275
+      },
+      {
+        "word": "grandes",
+        "start": 6.288,
+        "end": 6.688
+      },
+      {
+        "word": "rotas",
+        "start": 6.7,
+        "end": 7.038
+      },
+      {
+        "word": "terrestres",
+        "start": 7.05,
+        "end": 7.55
+      },
+      {
+        "word": "e",
+        "start": 7.562,
+        "end": 7.675
+      },
+      {
+        "word": "cercada",
+        "start": 7.687,
+        "end": 8.212
+      },
+      {
+        "word": "por",
+        "start": 8.225,
+        "end": 8.4
+      },
+      {
+        "word": "mares",
+        "start": 8.413,
+        "end": 8.787
+      },
+      {
+        "word": "turbulentos",
+        "start": 8.8,
+        "end": 9.663
+      },
+      {
+        "word": "Mas",
+        "start": 10.409,
+        "end": 10.621
+      },
+      {
+        "word": "esse",
+        "start": 10.634,
+        "end": 10.972
+      },
+      {
+        "word": "isolamento",
+        "start": 10.984,
+        "end": 11.609
+      },
+      {
+        "word": "geográfico",
+        "start": 11.621,
+        "end": 12.222
+      },
+      {
+        "word": "virou",
+        "start": 12.234,
+        "end": 12.497
+      },
+      {
+        "word": "sua",
+        "start": 12.509,
+        "end": 12.722
+      },
+      {
+        "word": "maior",
+        "start": 12.734,
+        "end": 13.046
+      },
+      {
+        "word": "arma",
+        "start": 13.059,
+        "end": 13.421
+      },
+      {
+        "word": "Após",
+        "start": 14.284,
+        "end": 14.697
+      },
+      {
+        "word": "derrotar",
+        "start": 14.709,
+        "end": 15.184
+      },
+      {
+        "word": "a",
+        "start": 15.197,
+        "end": 15.222
+      },
+      {
+        "word": "Armada",
+        "start": 15.234,
+        "end": 15.596
+      },
+      {
+        "word": "Espanhola",
+        "start": 15.609,
+        "end": 16.146
+      },
+      {
+        "word": "em",
+        "start": 16.159,
+        "end": 16.705
+      },
+      {
+        "word": "1588",
+        "start": 16.705,
+        "end": 17.796
+      },
+      {
+        "word": "e",
+        "start": 17.809,
+        "end": 17.834
+      },
+      {
+        "word": "fortalecer",
+        "start": 17.846,
+        "end": 18.434
+      },
+      {
+        "word": "a",
+        "start": 18.446,
+        "end": 18.484
+      },
+      {
+        "word": "Marinha",
+        "start": 18.497,
+        "end": 18.821
+      },
+      {
+        "word": "Real",
+        "start": 18.834,
+        "end": 19.209
+      },
+      {
+        "word": "o",
+        "start": 19.596,
+        "end": 19.696
+      },
+      {
+        "word": "Reino",
+        "start": 19.709,
+        "end": 19.959
+      },
+      {
+        "word": "Unido",
+        "start": 19.971,
+        "end": 20.296
+      },
+      {
+        "word": "transformou",
+        "start": 20.309,
+        "end": 20.859
+      },
+      {
+        "word": "os",
+        "start": 20.871,
+        "end": 20.922
+      },
+      {
+        "word": "oceanos",
+        "start": 20.934,
+        "end": 21.471
+      },
+      {
+        "word": "em",
+        "start": 21.484,
+        "end": 21.621
+      },
+      {
+        "word": "rodovias",
+        "start": 21.634,
+        "end": 22.134
+      },
+      {
+        "word": "imperiais",
+        "start": 22.147,
+        "end": 22.934
+      },
+      {
+        "word": "Nos",
+        "start": 23.678,
+        "end": 23.928
+      },
+      {
+        "word": "séculos",
+        "start": 23.94,
+        "end": 24.403
+      },
+      {
+        "word": "dezessete",
+        "start": 24.416,
+        "end": 25.028
+      },
+      {
+        "word": "e",
+        "start": 25.04,
+        "end": 25.066
+      },
+      {
+        "word": "dezoito",
+        "start": 25.078,
+        "end": 25.616
+      },
+      {
+        "word": "companhias",
+        "start": 25.903,
+        "end": 26.591
+      },
+      {
+        "word": "comerciais",
+        "start": 26.603,
+        "end": 27.191
+      },
+      {
+        "word": "e",
+        "start": 27.203,
+        "end": 27.303
+      },
+      {
+        "word": "colonos",
+        "start": 27.316,
+        "end": 27.728
+      },
+      {
+        "word": "britânicos",
+        "start": 27.74,
+        "end": 28.303
+      },
+      {
+        "word": "ocuparam",
+        "start": 28.316,
+        "end": 28.841
+      },
+      {
+        "word": "a",
+        "start": 28.853,
+        "end": 28.89
+      },
+      {
+        "word": "América",
+        "start": 28.903,
+        "end": 29.328
+      },
+      {
+        "word": "do",
+        "start": 29.341,
+        "end": 29.441
+      },
+      {
+        "word": "Norte",
+        "start": 29.453,
+        "end": 29.916
+      },
+      {
+        "word": "e",
+        "start": 29.928,
+        "end": 29.965
+      },
+      {
+        "word": "o",
+        "start": 29.978,
+        "end": 30.028
+      },
+      {
+        "word": "Caribe",
+        "start": 30.041,
+        "end": 30.516
+      },
+      {
+        "word": "Mesmo",
+        "start": 31.378,
+        "end": 31.803
+      },
+      {
+        "word": "perdendo",
+        "start": 31.816,
+        "end": 32.203
+      },
+      {
+        "word": "os",
+        "start": 32.215,
+        "end": 32.24
+      },
+      {
+        "word": "Estados",
+        "start": 32.254,
+        "end": 32.728
+      },
+      {
+        "word": "Unidos",
+        "start": 32.74,
+        "end": 33.166
+      },
+      {
+        "word": "em",
+        "start": 33.178,
+        "end": 33.786
+      },
+      {
+        "word": "1776",
+        "start": 33.786,
+        "end": 35.004
+      },
+      {
+        "word": "a",
+        "start": 35.291,
+        "end": 35.365
+      },
+      {
+        "word": "coroa",
+        "start": 35.379,
+        "end": 35.691
+      },
+      {
+        "word": "manteve",
+        "start": 35.703,
+        "end": 36.129
+      },
+      {
+        "word": "o",
+        "start": 36.14,
+        "end": 36.166
+      },
+      {
+        "word": "Canadá",
+        "start": 36.178,
+        "end": 36.603
+      },
+      {
+        "word": "e",
+        "start": 36.615,
+        "end": 36.703
+      },
+      {
+        "word": "voltou",
+        "start": 36.715,
+        "end": 37.115
+      },
+      {
+        "word": "os",
+        "start": 37.129,
+        "end": 37.178
+      },
+      {
+        "word": "olhos",
+        "start": 37.191,
+        "end": 37.591
+      },
+      {
+        "word": "para",
+        "start": 37.603,
+        "end": 37.767
+      },
+      {
+        "word": "o",
+        "start": 37.778,
+        "end": 37.79
+      },
+      {
+        "word": "Oriente",
+        "start": 37.803,
+        "end": 38.303
+      },
+      {
+        "word": "Pela",
+        "start": 39.037,
+        "end": 39.275
+      },
+      {
+        "word": "Companhia",
+        "start": 39.287,
+        "end": 39.824
+      },
+      {
+        "word": "das",
+        "start": 39.837,
+        "end": 39.962
+      },
+      {
+        "word": "Índias",
+        "start": 39.975,
+        "end": 40.3
+      },
+      {
+        "word": "Orientais",
+        "start": 40.312,
+        "end": 40.975
+      },
+      {
+        "word": "os",
+        "start": 41.337,
+        "end": 41.437
+      },
+      {
+        "word": "britânicos",
+        "start": 41.45,
+        "end": 41.987
+      },
+      {
+        "word": "assumiram",
+        "start": 41.999,
+        "end": 42.549
+      },
+      {
+        "word": "o",
+        "start": 42.562,
+        "end": 42.6
+      },
+      {
+        "word": "controle",
+        "start": 42.612,
+        "end": 43.037
+      },
+      {
+        "word": "da",
+        "start": 43.049,
+        "end": 43.174
+      },
+      {
+        "word": "Índia",
+        "start": 43.187,
+        "end": 43.512
+      },
+      {
+        "word": "joia",
+        "start": 43.737,
+        "end": 44.024
+      },
+      {
+        "word": "econômica",
+        "start": 44.037,
+        "end": 44.599
+      },
+      {
+        "word": "do",
+        "start": 44.612,
+        "end": 44.674
+      },
+      {
+        "word": "império",
+        "start": 44.687,
+        "end": 45.2
+      },
+      {
+        "word": "além",
+        "start": 45.474,
+        "end": 45.749
+      },
+      {
+        "word": "de",
+        "start": 45.762,
+        "end": 45.875
+      },
+      {
+        "word": "rotas",
+        "start": 45.887,
+        "end": 46.275
+      },
+      {
+        "word": "vitais",
+        "start": 46.287,
+        "end": 46.712
+      },
+      {
+        "word": "pelo",
+        "start": 46.724,
+        "end": 46.887
+      },
+      {
+        "word": "Egito",
+        "start": 46.9,
+        "end": 47.312
+      },
+      {
+        "word": "Canal",
+        "start": 47.537,
+        "end": 47.912
+      },
+      {
+        "word": "de",
+        "start": 47.925,
+        "end": 48.037
+      },
+      {
+        "word": "Suez",
+        "start": 48.05,
+        "end": 48.362
+      },
+      {
+        "word": "e",
+        "start": 48.375,
+        "end": 48.487
+      },
+      {
+        "word": "Sudeste",
+        "start": 48.499,
+        "end": 48.974
+      },
+      {
+        "word": "Asiático",
+        "start": 48.987,
+        "end": 49.575
+      },
+      {
+        "word": "No",
+        "start": 50.319,
+        "end": 50.506
+      },
+      {
+        "word": "século",
+        "start": 50.519,
+        "end": 50.969
+      },
+      {
+        "word": "dezenove",
+        "start": 50.981,
+        "end": 51.531
+      },
+      {
+        "word": "impulsionado",
+        "start": 51.769,
+        "end": 52.581
+      },
+      {
+        "word": "pela",
+        "start": 52.594,
+        "end": 52.794
+      },
+      {
+        "word": "Revolução",
+        "start": 52.806,
+        "end": 53.369
+      },
+      {
+        "word": "Industrial",
+        "start": 53.382,
+        "end": 53.956
+      },
+      {
+        "word": "o",
+        "start": 54.319,
+        "end": 54.407
+      },
+      {
+        "word": "domínio",
+        "start": 54.419,
+        "end": 54.794
+      },
+      {
+        "word": "britânico",
+        "start": 54.807,
+        "end": 55.332
+      },
+      {
+        "word": "se",
+        "start": 55.344,
+        "end": 55.444
+      },
+      {
+        "word": "estendeu",
+        "start": 55.456,
+        "end": 55.881
+      },
+      {
+        "word": "do",
+        "start": 55.894,
+        "end": 56.006
+      },
+      {
+        "word": "Cairo",
+        "start": 56.019,
+        "end": 56.344
+      },
+      {
+        "word": "à",
+        "start": 56.357,
+        "end": 56.382
+      },
+      {
+        "word": "Cidade",
+        "start": 56.394,
+        "end": 56.831
+      },
+      {
+        "word": "do",
+        "start": 56.844,
+        "end": 56.969
+      },
+      {
+        "word": "Cabo",
+        "start": 56.982,
+        "end": 57.294
+      },
+      {
+        "word": "na",
+        "start": 57.307,
+        "end": 57.419
+      },
+      {
+        "word": "África",
+        "start": 57.432,
+        "end": 57.882
+      },
+      {
+        "word": "além",
+        "start": 58.157,
+        "end": 58.432
+      },
+      {
+        "word": "de",
+        "start": 58.444,
+        "end": 58.531
+      },
+      {
+        "word": "incorporar",
+        "start": 58.544,
+        "end": 59.106
+      },
+      {
+        "word": "a",
+        "start": 59.119,
+        "end": 59.131
+      },
+      {
+        "word": "Austrália",
+        "start": 59.144,
+        "end": 59.757
+      },
+      {
+        "word": "e",
+        "start": 59.769,
+        "end": 59.882
+      },
+      {
+        "word": "a",
+        "start": 59.894,
+        "end": 59.957
+      },
+      {
+        "word": "Nova",
+        "start": 59.969,
+        "end": 60.294
+      },
+      {
+        "word": "Zelândia",
+        "start": 60.307,
+        "end": 60.869
+      },
+      {
+        "word": "No",
+        "start": 61.606,
+        "end": 61.81
+      },
+      {
+        "word": "auge",
+        "start": 61.823,
+        "end": 62.129
+      },
+      {
+        "word": "sob",
+        "start": 62.142,
+        "end": 62.384
+      },
+      {
+        "word": "a",
+        "start": 62.397,
+        "end": 62.422
+      },
+      {
+        "word": "Rainha",
+        "start": 62.435,
+        "end": 62.754
+      },
+      {
+        "word": "Vitória",
+        "start": 62.767,
+        "end": 63.213
+      },
+      {
+        "word": "e",
+        "start": 63.226,
+        "end": 63.302
+      },
+      {
+        "word": "após",
+        "start": 63.315,
+        "end": 63.711
+      },
+      {
+        "word": "1918",
+        "start": 63.723,
+        "end": 65.063
+      },
+      {
+        "word": "o",
+        "start": 65.382,
+        "end": 65.458
+      },
+      {
+        "word": "Império",
+        "start": 65.471,
+        "end": 65.866
+      },
+      {
+        "word": "Britânico",
+        "start": 65.879,
+        "end": 66.415
+      },
+      {
+        "word": "cobria",
+        "start": 66.427,
+        "end": 66.836
+      },
+      {
+        "word": "quase",
+        "start": 66.848,
+        "end": 67.244
+      },
+      {
+        "word": "um",
+        "start": 67.257,
+        "end": 67.371
+      },
+      {
+        "word": "quarto",
+        "start": 67.384,
+        "end": 67.741
+      },
+      {
+        "word": "das",
+        "start": 67.754,
+        "end": 67.933
+      },
+      {
+        "word": "terras",
+        "start": 67.945,
+        "end": 68.226
+      },
+      {
+        "word": "do",
+        "start": 68.239,
+        "end": 68.328
+      },
+      {
+        "word": "planeta",
+        "start": 68.341,
+        "end": 68.825
+      },
+      {
+        "word": "governando",
+        "start": 69.144,
+        "end": 69.769
+      },
+      {
+        "word": "mais",
+        "start": 69.782,
+        "end": 70.05
+      },
+      {
+        "word": "de",
+        "start": 70.063,
+        "end": 70.165
+      },
+      {
+        "word": "quatrocentos",
+        "start": 70.177,
+        "end": 70.904
+      },
+      {
+        "word": "milhões",
+        "start": 70.917,
+        "end": 71.364
+      },
+      {
+        "word": "de",
+        "start": 71.376,
+        "end": 71.453
+      },
+      {
+        "word": "pessoas",
+        "start": 71.466,
+        "end": 71.912
+      },
+      {
+        "word": "em",
+        "start": 71.925,
+        "end": 72.129
+      },
+      {
+        "word": "todos",
+        "start": 72.142,
+        "end": 72.473
+      },
+      {
+        "word": "os",
+        "start": 72.486,
+        "end": 72.652
+      },
+      {
+        "word": "continentes",
+        "start": 72.665,
+        "end": 73.481
+      },
+      {
+        "word": "Exaurido",
+        "start": 74.287,
+        "end": 74.861
+      },
+      {
+        "word": "após",
+        "start": 74.874,
+        "end": 75.218
+      },
+      {
+        "word": "duas",
+        "start": 75.231,
+        "end": 75.55
+      },
+      {
+        "word": "guerras",
+        "start": 75.563,
+        "end": 75.881
+      },
+      {
+        "word": "mundiais",
+        "start": 75.894,
+        "end": 76.506
+      },
+      {
+        "word": "o",
+        "start": 76.8,
+        "end": 76.851
+      },
+      {
+        "word": "império",
+        "start": 76.864,
+        "end": 77.31
+      },
+      {
+        "word": "se",
+        "start": 77.323,
+        "end": 77.438
+      },
+      {
+        "word": "desfez",
+        "start": 77.45,
+        "end": 77.948
+      },
+      {
+        "word": "com",
+        "start": 77.961,
+        "end": 78.114
+      },
+      {
+        "word": "as",
+        "start": 78.126,
+        "end": 78.165
+      },
+      {
+        "word": "independências",
+        "start": 78.177,
+        "end": 79.006
+      },
+      {
+        "word": "entre",
+        "start": 79.019,
+        "end": 79.325
+      },
+      {
+        "word": "1947",
+        "start": 79.338,
+        "end": 80.409
+      },
+      {
+        "word": "e",
+        "start": 80.409,
+        "end": 80.945
+      },
+      {
+        "word": "os",
+        "start": 80.958,
+        "end": 81.022
+      },
+      {
+        "word": "anos",
+        "start": 81.034,
+        "end": 81.392
+      },
+      {
+        "word": "sessenta",
+        "start": 81.404,
+        "end": 81.953
+      },
+      {
+        "word": "Assim",
+        "start": 82.834,
+        "end": 83.268
+      },
+      {
+        "word": "terminou",
+        "start": 83.28,
+        "end": 83.663
+      },
+      {
+        "word": "o",
+        "start": 83.676,
+        "end": 83.701
+      },
+      {
+        "word": "maior",
+        "start": 83.714,
+        "end": 84.02
+      },
+      {
+        "word": "império",
+        "start": 84.033,
+        "end": 84.416
+      },
+      {
+        "word": "marítimo",
+        "start": 84.428,
+        "end": 84.9
+      },
+      {
+        "word": "da",
+        "start": 84.913,
+        "end": 85.002
+      },
+      {
+        "word": "história",
+        "start": 85.015,
+        "end": 85.487
+      },
+      {
+        "word": "deixando",
+        "start": 85.793,
+        "end": 86.227
+      },
+      {
+        "word": "a",
+        "start": 86.24,
+        "end": 86.278
+      },
+      {
+        "word": "língua",
+        "start": 86.291,
+        "end": 86.571
+      },
+      {
+        "word": "inglesa",
+        "start": 86.584,
+        "end": 87.043
+      },
+      {
+        "word": "e",
+        "start": 87.056,
+        "end": 87.094
+      },
+      {
+        "word": "fronteiras",
+        "start": 87.107,
+        "end": 87.706
+      },
+      {
+        "word": "que",
+        "start": 87.719,
+        "end": 87.834
+      },
+      {
+        "word": "ainda",
+        "start": 87.847,
+        "end": 88.153
+      },
+      {
+        "word": "moldam",
+        "start": 88.166,
+        "end": 88.586
+      },
+      {
+        "word": "o",
+        "start": 88.599,
+        "end": 88.625
+      },
+      {
+        "word": "mundo",
+        "start": 88.638,
+        "end": 89.02
+      }
+    ],
+    "segmentBounds": [
+      {
+        "id": "cap1_ilha",
+        "start": 0.65,
+        "speechStart": 0.75,
+        "speechEnd": 9.663,
+        "end": 9.809
+      },
+      {
+        "id": "cap2_virada",
+        "start": 10.309,
+        "speechStart": 10.409,
+        "speechEnd": 22.934,
+        "end": 23.078
+      },
+      {
+        "id": "cap3_americas",
+        "start": 23.578,
+        "speechStart": 23.678,
+        "speechEnd": 38.303,
+        "end": 38.437
+      },
+      {
+        "id": "cap4_india",
+        "start": 38.937,
+        "speechStart": 39.037,
+        "speechEnd": 49.575,
+        "end": 49.719
+      },
+      {
+        "id": "cap5_africa_oceania",
+        "start": 50.219,
+        "speechStart": 50.319,
+        "speechEnd": 60.869,
+        "end": 61.005
+      },
+      {
+        "id": "cap6_auge",
+        "start": 61.505,
+        "speechStart": 61.606,
+        "speechEnd": 73.481,
+        "end": 73.636
+      },
+      {
+        "id": "cap7_desfecho",
+        "start": 74.186,
+        "speechStart": 74.287,
+        "speechEnd": 89.02,
+        "end": 89.166
+      }
+    ]
+  },
+  "assets": {
+    "portraitCutout": "assets/rainha_vitoria_cutout.png",
+    "portraitScale": 0.78,
+    "documentStamp": "LONDRES · 1588–1922",
+    "documentTitle": "O IMPÉRIO ONDE O SOL NÃO SE PUNHA",
+    "documentExcerpt": "“Da vitória sobre a Armada Espanhola à Revolução Industrial, a Marinha Real conectou América, África, Índia e Oceania sob a coroa britânica.”",
+    "documentMeta": "ARQUIVO IMPERIAL · SÉC. XVI–XX"
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 10.05,
+      "atlasHeader": "ATLAS IMPERIAL · ILHAS BRITÂNICAS",
+      "regionLabel": "REINO DA INGLATERRA",
+      "coordinates": "51.5°N · 0.1°W · CANAL DA MANCHA",
+      "bigYear": "1588",
+      "yearAppearAt": 1.4,
+      "caption": "1588 · DE ILHA PERIFÉRICA A POTÊNCIA OCEÂNICA",
+      "callouts": [
+        {
+          "start": 4.2,
+          "end": 9.7,
+          "style": "note",
+          "kicker": "SÉCULO XVI · ATLÂNTICO NORTE",
+          "headline": "UMA ILHA NA BORDA",
+          "sub": "LONGE DAS ROTAS TERRESTRES DA EURÁSIA",
+          "x": 540,
+          "y": 385,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "start": 10.05,
+      "end": 23.35,
+      "initialTag": "COROA INSULAR · SÉC. XVI",
+      "initialName": "ILHA ISOLADA",
+      "finalName": "IMPÉRIO MARÍTIMO",
+      "transformAt": 14.3,
+      "highlightAt": 19.6,
+      "roleTag": "MARINHA REAL · COMÉRCIO GLOBAL · INDÚSTRIA"
+    },
+    "act3": {
+      "start": 23.35,
+      "end": 92.52,
+      "mapHeader": "EXPANSÃO GLOBAL BRITÂNICA · 1588–1947",
+      "mapTitle": "IMPÉRIO BRITÂNICO",
+      "legendAttacker": "GRÃ-BRETANHA (METRÓPOLE)",
+      "legendTerritory": "COLÔNIAS & DOMÍNIOS",
+      "legendRoutes": "ROTAS NAVAIS",
+      "legendDashed": "TRACEJADO: ROTA DE SUEZ, CABO & OCEANIA",
+      "endCardAt": 82.8,
+      "holdSeconds": 2.8,
+      "finalTitle": "Como surgiu o Império Britânico",
+      "finalSubtitle": "1588–1960 · O MAIOR IMPÉRIO MARÍTIMO DA HISTÓRIA",
+      "endDocStamp": "DESCOLONIZAÇÃO · 1947",
+      "endDocTitle": "LEGADO GLOBAL",
+      "endDocExcerpt": "Após duas guerras mundiais, a independência da Índia em 1947 abriu o fim do império que moldou fronteiras, comércio e idioma globais.",
+      "endDocMeta": "ARQUIVO IMPERIAL · MUNDO",
+      "yearStart": 1588,
+      "yearEnd": 1960,
+      "callouts": [
+        {
+          "start": 23.7,
+          "end": 38.3,
+          "style": "note",
+          "kicker": "1607–1776 · ATLÂNTICO",
+          "headline": "AMÉRICA & CANADÁ",
+          "sub": "CANADÁ MANTIDO APÓS INDEPENDÊNCIA DOS EUA",
+          "x": 455,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "start": 39.0,
+          "end": 49.6,
+          "style": "note",
+          "kicker": "1757–1882 · ROTA DAS ÍNDIAS",
+          "headline": "ÍNDIA & CANAL DE SUEZ",
+          "sub": "COMPANHIA DAS ÍNDIAS CONTROLA COMÉRCIO DO ÍNDICO",
+          "x": 455,
+          "y": 385,
+          "rot": 0.012
+        },
+        {
+          "start": 50.3,
+          "end": 60.9,
+          "style": "note",
+          "kicker": "SÉCULO XIX · REVOLUÇÃO INDUSTRIAL",
+          "headline": "ÁFRICA & OCEANIA",
+          "sub": "DO CAIRO AO CABO, MAIS AUSTRÁLIA E NOVA ZELÂNDIA",
+          "x": 455,
+          "y": 385,
+          "rot": -0.01
+        },
+        {
+          "start": 61.6,
+          "end": 73.5,
+          "style": "stat",
+          "kicker": "AUGE GLOBAL · 1922",
+          "headline": "~24% DA TERRA DO PLANETA",
+          "sub": "MAIS DE 400 MILHÕES DE SÚDITOS EM TODOS OS CONTINENTES",
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        }
+      ]
+    }
+  },
+  "map": {
+    "dataFile": "maps_world.js",
+    "focusCountry": "United Kingdom",
+    "projection": {
+      "minLon": -142,
+      "maxLon": 178,
+      "minLat": -48,
+      "maxLat": 72
+    },
+    "camera": {
+      "startLon": -2.5,
+      "startLat": 54.0,
+      "startZoom": 4.4,
+      "focusZoom": 2.9,
+      "act3StartLon": -42.0,
+      "act3StartLat": 45.0,
+      "act3StartZoom": 1.15,
+      "endLon": 15.0,
+      "endLat": 18.0,
+      "endZoom": 0.62
+    },
+    "cameraWaypoints": [
+      {
+        "t": 23.35,
+        "lon": -45.0,
+        "lat": 44.0,
+        "zoom": 1.05
+      },
+      {
+        "t": 37.0,
+        "lon": -55.0,
+        "lat": 44.0,
+        "zoom": 1.02
+      },
+      {
+        "t": 39.0,
+        "lon": 62.0,
+        "lat": 24.0,
+        "zoom": 1.12
+      },
+      {
+        "t": 48.5,
+        "lon": 62.0,
+        "lat": 24.0,
+        "zoom": 1.08
+      },
+      {
+        "t": 50.3,
+        "lon": 65.0,
+        "lat": -10.0,
+        "zoom": 0.72
+      },
+      {
+        "t": 61.6,
+        "lon": 18.0,
+        "lat": 18.0,
+        "zoom": 0.62
+      },
+      {
+        "t": 82.8,
+        "lon": 18.0,
+        "lat": 18.0,
+        "zoom": 0.6
+      }
+    ],
+    "focusPoint": {
+      "lon": -1.5,
+      "lat": 53.0
+    },
+    "mountainBelts": [
+      {
+        "lon": 82.0,
+        "lat": 29.0,
+        "rx": 65,
+        "ry": 14,
+        "rot": 0.18,
+        "label": "HIMALAIA"
+      },
+      {
+        "lon": -110.0,
+        "lat": 48.0,
+        "rx": 55,
+        "ry": 14,
+        "rot": 1.1,
+        "label": "ROCHOSAS"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "REINO UNIDO",
+        "lon": -2.5,
+        "lat": 55.5,
+        "size": 13,
+        "italic": false
+      },
+      {
+        "text": "CANADÁ",
+        "lon": -96.0,
+        "lat": 57.0,
+        "size": 15,
+        "italic": false
+      },
+      {
+        "text": "ÍNDIA",
+        "lon": 79.0,
+        "lat": 22.0,
+        "size": 15,
+        "italic": false
+      },
+      {
+        "text": "ÁFRICA",
+        "lon": 20.0,
+        "lat": 8.0,
+        "size": 15,
+        "italic": false
+      },
+      {
+        "text": "AUSTRÁLIA",
+        "lon": 134.0,
+        "lat": -25.0,
+        "size": 15,
+        "italic": false
+      },
+      {
+        "text": "OCEANO ATLÂNTICO",
+        "lon": -32.0,
+        "lat": 24.0,
+        "size": 14,
+        "italic": true
+      },
+      {
+        "text": "OCEANO ÍNDICO",
+        "lon": 76.0,
+        "lat": -14.0,
+        "size": 14,
+        "italic": true
+      }
+    ],
+    "homelandPolygon": [
+      [
+        -8.0,
+        50.0
+      ],
+      [
+        2.0,
+        50.0
+      ],
+      [
+        2.0,
+        59.0
+      ],
+      [
+        -8.0,
+        59.0
+      ]
+    ],
+    "territories": [
+      {
+        "id": "gra_bretanha",
+        "label": "Grã-Bretanha (Metrópole)",
+        "year": "1588",
+        "role": "attacker",
+        "revealDir": "fade",
+        "start": 23.4,
+        "end": 25.0,
+        "countries": [
+          "United Kingdom",
+          "Ireland"
+        ]
+      },
+      {
+        "id": "americas_caribe",
+        "label": "América do Norte & Caribe Britânicos",
+        "year": "1607–1776",
+        "role": "attacked",
+        "revealDir": "west",
+        "start": 24.8,
+        "end": 37.5,
+        "countries": [
+          "Canada",
+          "United States of America",
+          "Jamaica"
+        ]
+      },
+      {
+        "id": "india_suez",
+        "label": "Índia Britânica, Egito & Sudeste Asiático",
+        "year": "1757–1882",
+        "role": "attacked",
+        "revealDir": "east",
+        "start": 39.2,
+        "end": 49.2,
+        "countries": [
+          "India",
+          "Pakistan",
+          "Bangladesh",
+          "Myanmar",
+          "Malaysia",
+          "Sri Lanka",
+          "Egypt"
+        ]
+      },
+      {
+        "id": "africa_oceania",
+        "label": "África Britânica, Austrália & Nova Zelândia",
+        "year": "Séc. XIX–1922",
+        "role": "allied",
+        "revealDir": "south",
+        "start": 50.5,
+        "end": 60.5,
+        "countries": [
+          "Sudan",
+          "Kenya",
+          "Uganda",
+          "Tanzania",
+          "Zambia",
+          "Zimbabwe",
+          "Botswana",
+          "South Africa",
+          "Nigeria",
+          "Ghana",
+          "Australia",
+          "New Zealand"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "rota_atlantico_norte",
+        "label": "Expansão ao Atlântico & América do Norte",
+        "style": "solid",
+        "start": 24.2,
+        "end": 35.5,
+        "points": [
+          [
+            -1.5,
+            51.5
+          ],
+          [
+            -30.0,
+            48.0
+          ],
+          [
+            -71.0,
+            42.3
+          ],
+          [
+            -79.3,
+            43.6
+          ]
+        ]
+      },
+      {
+        "id": "rota_suez_india",
+        "label": "Rota Imperial: Mediterrâneo → Suez → Índia",
+        "style": "solid",
+        "start": 39.2,
+        "end": 49.0,
+        "points": [
+          [
+            -5.3,
+            36.1
+          ],
+          [
+            14.5,
+            35.8
+          ],
+          [
+            32.3,
+            30.5
+          ],
+          [
+            45.0,
+            12.8
+          ],
+          [
+            72.8,
+            19.0
+          ],
+          [
+            88.3,
+            22.5
+          ],
+          [
+            103.8,
+            1.35
+          ]
+        ]
+      },
+      {
+        "id": "rota_cabo_oceania",
+        "label": "Rotas do Cabo & Pacífico Sul",
+        "style": "dashed",
+        "start": 50.8,
+        "end": 60.2,
+        "points": [
+          [
+            31.2,
+            30.0
+          ],
+          [
+            36.8,
+            -1.2
+          ],
+          [
+            18.4,
+            -33.9
+          ],
+          [
+            115.8,
+            -31.9
+          ],
+          [
+            151.2,
+            -33.8
+          ],
+          [
+            174.7,
+            -41.2
+          ]
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "LONDRES",
+        "lon": -0.12,
+        "lat": 51.5,
+        "appearAt": 1.2,
+        "major": true
+      },
+      {
+        "name": "QUEBEC",
+        "lon": -71.2,
+        "lat": 46.8,
+        "appearAt": 28.5,
+        "major": false
+      },
+      {
+        "name": "CAIRO",
+        "lon": 31.2,
+        "lat": 30.0,
+        "appearAt": 46.8,
+        "major": true
+      },
+      {
+        "name": "BOMBAIM",
+        "lon": 72.8,
+        "lat": 19.0,
+        "appearAt": 42.5,
+        "major": true
+      },
+      {
+        "name": "CIDADE DO CABO",
+        "lon": 18.4,
+        "lat": -33.9,
+        "appearAt": 56.5,
+        "major": true
+      },
+      {
+        "name": "SYDNEY",
+        "lon": 151.2,
+        "lat": -33.8,
+        "appearAt": 59.0,
+        "major": false
+      }
+    ]
+  },
+  "sfxCues": [
+    {
+      "time": 0.55,
+      "type": "paper_slide",
+      "gain": 0.45
+    },
+    {
+      "time": 1.4,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 4.2,
+      "type": "pen_scratch",
+      "gain": 0.45
+    },
+    {
+      "time": 10.05,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 19.6,
+      "type": "highlighter_swipe",
+      "gain": 0.62
+    },
+    {
+      "time": 23.35,
+      "type": "camera_whoosh",
+      "gain": 0.52
+    },
+    {
+      "time": 39.0,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 50.3,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 61.6,
+      "type": "highlighter_swipe",
+      "gain": 0.55
+    },
+    {
+      "time": 82.8,
+      "type": "paper_slide",
+      "gain": 0.55
+    }
+  ]
+}

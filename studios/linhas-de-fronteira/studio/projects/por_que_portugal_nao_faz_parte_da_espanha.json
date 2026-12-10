@@ -1,0 +1,1504 @@
+{
+  "id": "por_que_portugal_nao_faz_parte_da_espanha",
+  "title": "Por que Portugal não faz parte da Espanha?",
+  "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+  "duration": 85.22,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitles": {
+    "enabled": true
+  },
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#E3DAC4",
+    "land": "#F6F1E5",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "Olhando para o mapa da Península Ibérica, surge uma dúvida imediata: por que Portugal ocupa essa faixa estreita no Atlântico em vez de fazer parte da Espanha? A resposta começa no século doze. Enquanto os outros reinos ibéricos se uniram por casamentos reais, Portugal nasceu de uma separação militar liderada por Dom Afonso Henriques. Em 1139, após vencer em Ourique e conquistar Lisboa em 1147, o Condado Portucalense virou um reino independente, reconhecido pelo Papa em 1179. Quando Castela e Aragão se uniram para formar a Espanha em 1479, Portugal já tinha fronteiras consolidadas há séculos e havia derrotado invasões decisivas, como em Aljubarrota em 1385. Entre 1580 e 1640, uma crise sucessória chegou a unir as duas coroas sob o rei espanhol, mas os portugueses se rebelaram na Restauração da Independência. Voltado para o Atlântico e protegido por uma aliança histórica com a Inglaterra, Portugal construiu um império marítimo próprio, consolidando língua, cultura e comércio distintos. Em 1668, o Tratado de Lisboa selou em definitivo a separação ibérica. Assim Portugal manteve suas fronteiras independentes ao lado da Espanha até os dias de hoje.",
+    "voice": "pt-BR-AntonioNeural",
+    "rate": "+0%",
+    "pitch": "-2Hz",
+    "leadIn": 0.65,
+    "autoDuration": true,
+    "segments": [
+      {
+        "id": "cap1_iberia",
+        "start": 0.65,
+        "rate": "+0%",
+        "text": "Olhando para o mapa da Península Ibérica, surge uma dúvida imediata: por que Portugal ocupa essa faixa estreita no Atlântico em vez de fazer parte da Espanha?"
+      },
+      {
+        "id": "cap2_virada",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "A resposta começa no século doze. Enquanto os outros reinos ibéricos se uniram por casamentos reais, Portugal nasceu de uma separação militar liderada por Dom Afonso Henriques."
+      },
+      {
+        "id": "cap3_1139",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Em 1139, após vencer em Ourique e conquistar Lisboa em 1147, o Condado Portucalense virou um reino independente, reconhecido pelo Papa em 1179."
+      },
+      {
+        "id": "cap4_aljubarrota",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Quando Castela e Aragão se uniram para formar a Espanha em 1479, Portugal já tinha fronteiras consolidadas há séculos e havia derrotado invasões decisivas, como em Aljubarrota em 1385."
+      },
+      {
+        "id": "cap5_uniao_iberica",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Entre 1580 e 1640, uma crise sucessória chegou a unir as duas coroas sob o rei espanhol, mas os portugueses se rebelaram na Restauração da Independência."
+      },
+      {
+        "id": "cap6_atlantico",
+        "gapBefore": 0.5,
+        "rate": "-2%",
+        "text": "Voltado para o Atlântico e protegido por uma aliança histórica com a Inglaterra, Portugal construiu um império marítimo próprio, consolidando língua, cultura e comércio distintos."
+      },
+      {
+        "id": "cap7_conclusao",
+        "gapBefore": 0.55,
+        "rate": "-2%",
+        "text": "Em 1668, o Tratado de Lisboa selou em definitivo a separação ibérica. Assim Portugal manteve suas fronteiras independentes ao lado da Espanha até os dias de hoje."
+      }
+    ],
+    "audioFile": "assets/audio/por_que_portugal_nao_faz_parte_da_espanha_narration.mp3",
+    "mixAudioFile": "assets/audio/por_que_portugal_nao_faz_parte_da_espanha_mix.mp3",
+    "voiceEnd": 81.87,
+    "wordTimings": [
+      {
+        "word": "Olhando",
+        "start": 0.75,
+        "end": 1.2
+      },
+      {
+        "word": "para",
+        "start": 1.212,
+        "end": 1.375
+      },
+      {
+        "word": "o",
+        "start": 1.388,
+        "end": 1.413
+      },
+      {
+        "word": "mapa",
+        "start": 1.425,
+        "end": 1.737
+      },
+      {
+        "word": "da",
+        "start": 1.75,
+        "end": 1.85
+      },
+      {
+        "word": "Península",
+        "start": 1.862,
+        "end": 2.325
+      },
+      {
+        "word": "Ibérica",
+        "start": 2.338,
+        "end": 2.775
+      },
+      {
+        "word": "surge",
+        "start": 3.05,
+        "end": 3.387
+      },
+      {
+        "word": "uma",
+        "start": 3.4,
+        "end": 3.55
+      },
+      {
+        "word": "dúvida",
+        "start": 3.563,
+        "end": 3.888
+      },
+      {
+        "word": "imediata",
+        "start": 3.9,
+        "end": 4.525
+      },
+      {
+        "word": "por",
+        "start": 4.8,
+        "end": 4.962
+      },
+      {
+        "word": "que",
+        "start": 4.975,
+        "end": 5.15
+      },
+      {
+        "word": "Portugal",
+        "start": 5.163,
+        "end": 5.663
+      },
+      {
+        "word": "ocupa",
+        "start": 5.675,
+        "end": 6.013
+      },
+      {
+        "word": "essa",
+        "start": 6.025,
+        "end": 6.25
+      },
+      {
+        "word": "faixa",
+        "start": 6.262,
+        "end": 6.538
+      },
+      {
+        "word": "estreita",
+        "start": 6.55,
+        "end": 6.938
+      },
+      {
+        "word": "no",
+        "start": 6.95,
+        "end": 7.025
+      },
+      {
+        "word": "Atlântico",
+        "start": 7.038,
+        "end": 7.563
+      },
+      {
+        "word": "em",
+        "start": 7.575,
+        "end": 7.675
+      },
+      {
+        "word": "vez",
+        "start": 7.687,
+        "end": 7.925
+      },
+      {
+        "word": "de",
+        "start": 7.937,
+        "end": 8.037
+      },
+      {
+        "word": "fazer",
+        "start": 8.05,
+        "end": 8.388
+      },
+      {
+        "word": "parte",
+        "start": 8.4,
+        "end": 8.738
+      },
+      {
+        "word": "da",
+        "start": 8.75,
+        "end": 8.825
+      },
+      {
+        "word": "Espanha",
+        "start": 8.838,
+        "end": 9.325
+      },
+      {
+        "word": "A",
+        "start": 10.076,
+        "end": 10.176
+      },
+      {
+        "word": "resposta",
+        "start": 10.188,
+        "end": 10.776
+      },
+      {
+        "word": "começa",
+        "start": 10.788,
+        "end": 11.238
+      },
+      {
+        "word": "no",
+        "start": 11.251,
+        "end": 11.351
+      },
+      {
+        "word": "século",
+        "start": 11.363,
+        "end": 11.838
+      },
+      {
+        "word": "doze",
+        "start": 11.851,
+        "end": 12.276
+      },
+      {
+        "word": "Enquanto",
+        "start": 13.139,
+        "end": 13.614
+      },
+      {
+        "word": "os",
+        "start": 13.626,
+        "end": 13.664
+      },
+      {
+        "word": "outros",
+        "start": 13.676,
+        "end": 14.038
+      },
+      {
+        "word": "reinos",
+        "start": 14.051,
+        "end": 14.301
+      },
+      {
+        "word": "ibéricos",
+        "start": 14.314,
+        "end": 14.889
+      },
+      {
+        "word": "se",
+        "start": 14.901,
+        "end": 15.001
+      },
+      {
+        "word": "uniram",
+        "start": 15.013,
+        "end": 15.313
+      },
+      {
+        "word": "por",
+        "start": 15.326,
+        "end": 15.463
+      },
+      {
+        "word": "casamentos",
+        "start": 15.476,
+        "end": 16.076
+      },
+      {
+        "word": "reais",
+        "start": 16.088,
+        "end": 16.526
+      },
+      {
+        "word": "Portugal",
+        "start": 16.801,
+        "end": 17.301
+      },
+      {
+        "word": "nasceu",
+        "start": 17.314,
+        "end": 17.689
+      },
+      {
+        "word": "de",
+        "start": 17.701,
+        "end": 17.776
+      },
+      {
+        "word": "uma",
+        "start": 17.788,
+        "end": 17.901
+      },
+      {
+        "word": "separação",
+        "start": 17.914,
+        "end": 18.488
+      },
+      {
+        "word": "militar",
+        "start": 18.501,
+        "end": 18.964
+      },
+      {
+        "word": "liderada",
+        "start": 18.976,
+        "end": 19.513
+      },
+      {
+        "word": "por",
+        "start": 19.526,
+        "end": 19.701
+      },
+      {
+        "word": "Dom",
+        "start": 19.714,
+        "end": 19.926
+      },
+      {
+        "word": "Afonso",
+        "start": 19.939,
+        "end": 20.364
+      },
+      {
+        "word": "Henriques",
+        "start": 20.376,
+        "end": 20.964
+      },
+      {
+        "word": "Em",
+        "start": 21.707,
+        "end": 22.174
+      },
+      {
+        "word": "1139",
+        "start": 22.174,
+        "end": 23.107
+      },
+      {
+        "word": "após",
+        "start": 23.345,
+        "end": 23.719
+      },
+      {
+        "word": "vencer",
+        "start": 23.732,
+        "end": 24.107
+      },
+      {
+        "word": "em",
+        "start": 24.12,
+        "end": 24.207
+      },
+      {
+        "word": "Ourique",
+        "start": 24.219,
+        "end": 24.569
+      },
+      {
+        "word": "e",
+        "start": 24.582,
+        "end": 24.62
+      },
+      {
+        "word": "conquistar",
+        "start": 24.632,
+        "end": 25.144
+      },
+      {
+        "word": "Lisboa",
+        "start": 25.157,
+        "end": 25.569
+      },
+      {
+        "word": "em",
+        "start": 25.582,
+        "end": 26.061
+      },
+      {
+        "word": "1147",
+        "start": 26.061,
+        "end": 27.019
+      },
+      {
+        "word": "o",
+        "start": 27.307,
+        "end": 27.382
+      },
+      {
+        "word": "Condado",
+        "start": 27.394,
+        "end": 27.907
+      },
+      {
+        "word": "Portucalense",
+        "start": 27.919,
+        "end": 28.657
+      },
+      {
+        "word": "virou",
+        "start": 28.669,
+        "end": 28.87
+      },
+      {
+        "word": "um",
+        "start": 28.882,
+        "end": 28.982
+      },
+      {
+        "word": "reino",
+        "start": 28.995,
+        "end": 29.257
+      },
+      {
+        "word": "independente",
+        "start": 29.269,
+        "end": 29.957
+      },
+      {
+        "word": "reconhecido",
+        "start": 30.22,
+        "end": 30.957
+      },
+      {
+        "word": "pelo",
+        "start": 30.97,
+        "end": 31.195
+      },
+      {
+        "word": "Papa",
+        "start": 31.207,
+        "end": 31.445
+      },
+      {
+        "word": "em",
+        "start": 31.457,
+        "end": 31.969
+      },
+      {
+        "word": "1179",
+        "start": 31.969,
+        "end": 32.994
+      },
+      {
+        "word": "Quando",
+        "start": 33.713,
+        "end": 34.0
+      },
+      {
+        "word": "Castela",
+        "start": 34.013,
+        "end": 34.488
+      },
+      {
+        "word": "e",
+        "start": 34.5,
+        "end": 34.525
+      },
+      {
+        "word": "Aragão",
+        "start": 34.538,
+        "end": 34.938
+      },
+      {
+        "word": "se",
+        "start": 34.95,
+        "end": 35.075
+      },
+      {
+        "word": "uniram",
+        "start": 35.088,
+        "end": 35.425
+      },
+      {
+        "word": "para",
+        "start": 35.438,
+        "end": 35.613
+      },
+      {
+        "word": "formar",
+        "start": 35.626,
+        "end": 36.013
+      },
+      {
+        "word": "a",
+        "start": 36.026,
+        "end": 36.063
+      },
+      {
+        "word": "Espanha",
+        "start": 36.075,
+        "end": 36.463
+      },
+      {
+        "word": "em",
+        "start": 36.475,
+        "end": 37.075
+      },
+      {
+        "word": "1479",
+        "start": 37.075,
+        "end": 38.275
+      },
+      {
+        "word": "Portugal",
+        "start": 38.563,
+        "end": 39.138
+      },
+      {
+        "word": "já",
+        "start": 39.15,
+        "end": 39.275
+      },
+      {
+        "word": "tinha",
+        "start": 39.288,
+        "end": 39.563
+      },
+      {
+        "word": "fronteiras",
+        "start": 39.576,
+        "end": 40.101
+      },
+      {
+        "word": "consolidadas",
+        "start": 40.113,
+        "end": 40.826
+      },
+      {
+        "word": "há",
+        "start": 40.838,
+        "end": 40.95
+      },
+      {
+        "word": "séculos",
+        "start": 40.963,
+        "end": 41.425
+      },
+      {
+        "word": "e",
+        "start": 41.438,
+        "end": 41.551
+      },
+      {
+        "word": "havia",
+        "start": 41.563,
+        "end": 41.863
+      },
+      {
+        "word": "derrotado",
+        "start": 41.875,
+        "end": 42.413
+      },
+      {
+        "word": "invasões",
+        "start": 42.425,
+        "end": 42.938
+      },
+      {
+        "word": "decisivas",
+        "start": 42.951,
+        "end": 43.675
+      },
+      {
+        "word": "como",
+        "start": 43.951,
+        "end": 44.15
+      },
+      {
+        "word": "em",
+        "start": 44.163,
+        "end": 44.238
+      },
+      {
+        "word": "Aljubarrota",
+        "start": 44.25,
+        "end": 44.925
+      },
+      {
+        "word": "em",
+        "start": 44.938,
+        "end": 45.509
+      },
+      {
+        "word": "1385",
+        "start": 45.509,
+        "end": 46.65
+      },
+      {
+        "word": "Entre",
+        "start": 47.409,
+        "end": 47.747
+      },
+      {
+        "word": "1580",
+        "start": 47.759,
+        "end": 48.6
+      },
+      {
+        "word": "e",
+        "start": 48.6,
+        "end": 49.021
+      },
+      {
+        "word": "1640",
+        "start": 49.034,
+        "end": 50.309
+      },
+      {
+        "word": "uma",
+        "start": 50.621,
+        "end": 50.834
+      },
+      {
+        "word": "crise",
+        "start": 50.847,
+        "end": 51.184
+      },
+      {
+        "word": "sucessória",
+        "start": 51.197,
+        "end": 51.784
+      },
+      {
+        "word": "chegou",
+        "start": 51.796,
+        "end": 52.159
+      },
+      {
+        "word": "a",
+        "start": 52.171,
+        "end": 52.234
+      },
+      {
+        "word": "unir",
+        "start": 52.247,
+        "end": 52.559
+      },
+      {
+        "word": "as",
+        "start": 52.572,
+        "end": 52.697
+      },
+      {
+        "word": "duas",
+        "start": 52.709,
+        "end": 53.034
+      },
+      {
+        "word": "coroas",
+        "start": 53.046,
+        "end": 53.521
+      },
+      {
+        "word": "sob",
+        "start": 53.534,
+        "end": 53.734
+      },
+      {
+        "word": "o",
+        "start": 53.747,
+        "end": 53.796
+      },
+      {
+        "word": "rei",
+        "start": 53.809,
+        "end": 53.984
+      },
+      {
+        "word": "espanhol",
+        "start": 53.997,
+        "end": 54.484
+      },
+      {
+        "word": "mas",
+        "start": 54.809,
+        "end": 54.921
+      },
+      {
+        "word": "os",
+        "start": 54.934,
+        "end": 55.109
+      },
+      {
+        "word": "portugueses",
+        "start": 55.121,
+        "end": 55.784
+      },
+      {
+        "word": "se",
+        "start": 55.797,
+        "end": 55.897
+      },
+      {
+        "word": "rebelaram",
+        "start": 55.909,
+        "end": 56.446
+      },
+      {
+        "word": "na",
+        "start": 56.459,
+        "end": 56.559
+      },
+      {
+        "word": "Restauração",
+        "start": 56.571,
+        "end": 57.247
+      },
+      {
+        "word": "da",
+        "start": 57.259,
+        "end": 57.346
+      },
+      {
+        "word": "Independência",
+        "start": 57.359,
+        "end": 58.121
+      },
+      {
+        "word": "Voltado",
+        "start": 58.882,
+        "end": 59.494
+      },
+      {
+        "word": "para",
+        "start": 59.507,
+        "end": 59.686
+      },
+      {
+        "word": "o",
+        "start": 59.698,
+        "end": 59.724
+      },
+      {
+        "word": "Atlântico",
+        "start": 59.737,
+        "end": 60.272
+      },
+      {
+        "word": "e",
+        "start": 60.285,
+        "end": 60.323
+      },
+      {
+        "word": "protegido",
+        "start": 60.336,
+        "end": 60.897
+      },
+      {
+        "word": "por",
+        "start": 60.91,
+        "end": 61.025
+      },
+      {
+        "word": "uma",
+        "start": 61.038,
+        "end": 61.14
+      },
+      {
+        "word": "aliança",
+        "start": 61.152,
+        "end": 61.561
+      },
+      {
+        "word": "histórica",
+        "start": 61.573,
+        "end": 62.071
+      },
+      {
+        "word": "com",
+        "start": 62.084,
+        "end": 62.224
+      },
+      {
+        "word": "a",
+        "start": 62.237,
+        "end": 62.262
+      },
+      {
+        "word": "Inglaterra",
+        "start": 62.275,
+        "end": 62.887
+      },
+      {
+        "word": "Portugal",
+        "start": 63.104,
+        "end": 63.652
+      },
+      {
+        "word": "construiu",
+        "start": 63.665,
+        "end": 64.163
+      },
+      {
+        "word": "um",
+        "start": 64.175,
+        "end": 64.265
+      },
+      {
+        "word": "império",
+        "start": 64.277,
+        "end": 64.647
+      },
+      {
+        "word": "marítimo",
+        "start": 64.66,
+        "end": 65.145
+      },
+      {
+        "word": "próprio",
+        "start": 65.158,
+        "end": 65.629
+      },
+      {
+        "word": "consolidando",
+        "start": 65.948,
+        "end": 66.663
+      },
+      {
+        "word": "língua",
+        "start": 66.675,
+        "end": 67.096
+      },
+      {
+        "word": "cultura",
+        "start": 67.339,
+        "end": 67.811
+      },
+      {
+        "word": "e",
+        "start": 67.823,
+        "end": 67.862
+      },
+      {
+        "word": "comércio",
+        "start": 67.874,
+        "end": 68.372
+      },
+      {
+        "word": "distintos",
+        "start": 68.385,
+        "end": 69.137
+      },
+      {
+        "word": "Em",
+        "start": 69.937,
+        "end": 70.528
+      },
+      {
+        "word": "1668",
+        "start": 70.528,
+        "end": 71.71
+      },
+      {
+        "word": "o",
+        "start": 72.003,
+        "end": 72.093
+      },
+      {
+        "word": "Tratado",
+        "start": 72.105,
+        "end": 72.603
+      },
+      {
+        "word": "de",
+        "start": 72.616,
+        "end": 72.705
+      },
+      {
+        "word": "Lisboa",
+        "start": 72.718,
+        "end": 73.151
+      },
+      {
+        "word": "selou",
+        "start": 73.164,
+        "end": 73.521
+      },
+      {
+        "word": "em",
+        "start": 73.534,
+        "end": 73.598
+      },
+      {
+        "word": "definitivo",
+        "start": 73.611,
+        "end": 74.312
+      },
+      {
+        "word": "a",
+        "start": 74.325,
+        "end": 74.363
+      },
+      {
+        "word": "separação",
+        "start": 74.376,
+        "end": 75.039
+      },
+      {
+        "word": "ibérica",
+        "start": 75.052,
+        "end": 75.549
+      },
+      {
+        "word": "Assim",
+        "start": 76.43,
+        "end": 76.864
+      },
+      {
+        "word": "Portugal",
+        "start": 76.877,
+        "end": 77.413
+      },
+      {
+        "word": "manteve",
+        "start": 77.425,
+        "end": 77.923
+      },
+      {
+        "word": "suas",
+        "start": 77.936,
+        "end": 78.178
+      },
+      {
+        "word": "fronteiras",
+        "start": 78.191,
+        "end": 78.688
+      },
+      {
+        "word": "independentes",
+        "start": 78.701,
+        "end": 79.441
+      },
+      {
+        "word": "ao",
+        "start": 79.453,
+        "end": 79.619
+      },
+      {
+        "word": "lado",
+        "start": 79.632,
+        "end": 79.964
+      },
+      {
+        "word": "da",
+        "start": 79.976,
+        "end": 80.053
+      },
+      {
+        "word": "Espanha",
+        "start": 80.066,
+        "end": 80.499
+      },
+      {
+        "word": "até",
+        "start": 80.512,
+        "end": 80.742
+      },
+      {
+        "word": "os",
+        "start": 80.754,
+        "end": 80.907
+      },
+      {
+        "word": "dias",
+        "start": 80.92,
+        "end": 81.214
+      },
+      {
+        "word": "de",
+        "start": 81.226,
+        "end": 81.354
+      },
+      {
+        "word": "hoje",
+        "start": 81.367,
+        "end": 81.737
+      }
+    ],
+    "segmentBounds": [
+      {
+        "id": "cap1_iberia",
+        "start": 0.65,
+        "speechStart": 0.75,
+        "speechEnd": 9.325,
+        "end": 9.476
+      },
+      {
+        "id": "cap2_virada",
+        "start": 9.976,
+        "speechStart": 10.076,
+        "speechEnd": 20.964,
+        "end": 21.107
+      },
+      {
+        "id": "cap3_1139",
+        "start": 21.607,
+        "speechStart": 21.707,
+        "speechEnd": 32.994,
+        "end": 33.113
+      },
+      {
+        "id": "cap4_aljubarrota",
+        "start": 33.613,
+        "speechStart": 33.713,
+        "speechEnd": 46.65,
+        "end": 46.809
+      },
+      {
+        "id": "cap5_uniao_iberica",
+        "start": 47.309,
+        "speechStart": 47.409,
+        "speechEnd": 58.121,
+        "end": 58.281
+      },
+      {
+        "id": "cap6_atlantico",
+        "start": 58.781,
+        "speechStart": 58.882,
+        "speechEnd": 69.137,
+        "end": 69.286
+      },
+      {
+        "id": "cap7_conclusao",
+        "start": 69.836,
+        "speechStart": 69.937,
+        "speechEnd": 81.737,
+        "end": 81.87
+      }
+    ]
+  },
+  "assets": {
+    "portraitCutout": "assets/afonso_henriques_cutout.png",
+    "portraitScale": 0.78,
+    "documentStamp": "PORTUCALE · 1139",
+    "documentTitle": "REINO INDEPENDENTE",
+    "documentExcerpt": "“Enquanto Castela e Aragão se uniram pela coroa, Dom Afonso Henriques consolidou Portugal pelas armas, pelo Atlântico e pelo reconhecimento papal.”",
+    "documentMeta": "ARQUIVO IBÉRICO · SÉC. XII–XVII"
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 9.7,
+      "atlasHeader": "ATLAS GEOPOLÍTICO · PENÍNSULA IBÉRICA",
+      "regionLabel": "REINO DE PORTUGAL",
+      "coordinates": "38.7°N · 9.1°W · FACHADA ATLÂNTICA",
+      "bigYear": "1139",
+      "yearAppearAt": 1.85,
+      "caption": "1139 · POR QUE A IBÉRIA NÃO VIROU UM SÓ PAÍS?",
+      "callouts": [
+        {
+          "start": 4.8,
+          "end": 9.4,
+          "style": "note",
+          "kicker": "FRONTEIRA MAIS ANTIGA DA EUROPA",
+          "headline": "FAIXA ATLÂNTICA",
+          "sub": "SEPARAÇÃO DE PORTUGAL ANTERIOR À FORMAÇÃO DA ESPANHA",
+          "x": 540,
+          "y": 385,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "start": 9.7,
+      "end": 21.35,
+      "initialTag": "PENÍNSULA IBÉRICA · SÉC. XII",
+      "initialName": "PROVÍNCIA IBÉRICA",
+      "finalName": "REINO DE PORTUGAL",
+      "transformAt": 16.8,
+      "highlightAt": 17.8,
+      "roleTag": "DOM AFONSO HENRIQUES · INDEPENDÊNCIA MILITAR"
+    },
+    "act3": {
+      "start": 21.35,
+      "end": 85.22,
+      "mapHeader": "FORMAÇÃO DA FRONTEIRA IBÉRICA · 1139–1668",
+      "mapTitle": "PORTUGAL & ESPANHA",
+      "legendAttacker": "CASTELA / ESPANHA",
+      "legendTerritory": "REINO DE PORTUGAL",
+      "legendRoutes": "CONSOLIDAÇÃO & INVASÕES",
+      "legendDashed": "TRACEJADO: ALIANÇA COM A INGLATERRA & ROTA ATLÂNTICA",
+      "endCardAt": 76.4,
+      "holdSeconds": 2.8,
+      "finalTitle": "Por que Portugal não faz parte da Espanha?",
+      "finalSubtitle": "1139–1668 · A FRONTEIRA MAIS ESTÁVEL DA EUROPA",
+      "endDocStamp": "TRATADO DE LISBOA · 1668",
+      "endDocTitle": "SOBERANIA DEFINITIVA",
+      "endDocExcerpt": "Após Aljubarrota (1385) e a Restauração (1640), o Tratado de Lisboa consolidou em definitivo a independência portuguesa.",
+      "endDocMeta": "ARQUIVO GEOPOLÍTICO · IBÉRIA",
+      "yearStart": 1139,
+      "yearEnd": 1668,
+      "callouts": [
+        {
+          "start": 21.7,
+          "end": 33.0,
+          "style": "note",
+          "kicker": "1139–1179 · RECONQUISTA",
+          "headline": "LISBOA & BULA PAPAL",
+          "sub": "CONDADO PORTUCALENSE RECONHECIDO COMO REINO",
+          "x": 455,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "start": 33.7,
+          "end": 46.7,
+          "style": "note",
+          "kicker": "1385 · BATALHA DE ALJUBARROTA",
+          "headline": "VITÓRIA CONTRA CASTELA",
+          "sub": "FRONTEIRAS DEFINIDAS ANTES DE 1479",
+          "x": 455,
+          "y": 385,
+          "rot": 0.012
+        },
+        {
+          "start": 47.4,
+          "end": 58.1,
+          "style": "note",
+          "kicker": "1580–1640 · UNIÃO IBÉRICA",
+          "headline": "RESTAURAÇÃO DE 1640",
+          "sub": "REVOLTA PORTUGUESA ROMPE DOMÍNIO DOS HABSBURGOS",
+          "x": 455,
+          "y": 385,
+          "rot": -0.01
+        },
+        {
+          "start": 58.9,
+          "end": 69.2,
+          "style": "stat",
+          "kicker": "ALIANÇA LUSO-BRITÂNICA DESDE 1386",
+          "headline": "+880 ANOS DE HISTÓRIA",
+          "sub": "VOCAÇÃO ATLÂNTICA GARANTIU LÍNGUA E SOBERANIA PRÓPRIAS",
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        }
+      ]
+    }
+  },
+  "map": {
+    "dataFile": "maps_world.js",
+    "focusCountry": "Portugal",
+    "projection": {
+      "minLon": -14,
+      "maxLon": 6,
+      "minLat": 34,
+      "maxLat": 54
+    },
+    "camera": {
+      "startLon": -8.2,
+      "startLat": 39.6,
+      "startZoom": 2.35,
+      "focusZoom": 1.65,
+      "act3StartLon": -5.8,
+      "act3StartLat": 39.8,
+      "act3StartZoom": 1.55,
+      "endLon": -4.8,
+      "endLat": 40.2,
+      "endZoom": 1.4
+    },
+    "cameraWaypoints": [
+      {
+        "t": 21.35,
+        "lon": -6.2,
+        "lat": 39.5,
+        "zoom": 1.55
+      },
+      {
+        "t": 33.7,
+        "lon": -5.0,
+        "lat": 40.0,
+        "zoom": 1.38
+      },
+      {
+        "t": 47.4,
+        "lon": -4.8,
+        "lat": 40.0,
+        "zoom": 1.38
+      },
+      {
+        "t": 58.9,
+        "lon": -5.0,
+        "lat": 44.5,
+        "zoom": 1.15
+      },
+      {
+        "t": 76.4,
+        "lon": -5.2,
+        "lat": 40.2,
+        "zoom": 1.35
+      }
+    ],
+    "focusPoint": {
+      "lon": -9.14,
+      "lat": 38.72
+    },
+    "mountainBelts": [
+      {
+        "lon": 0.5,
+        "lat": 42.6,
+        "rx": 92,
+        "ry": 20,
+        "rot": -0.15,
+        "label": "PIRINEUS"
+      },
+      {
+        "lon": -4.8,
+        "lat": 40.3,
+        "rx": 74,
+        "ry": 16,
+        "rot": -0.18,
+        "label": "SISTEMA CENTRAL"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "PORTUGAL",
+        "lon": -8.1,
+        "lat": 39.7,
+        "size": 15,
+        "italic": false
+      },
+      {
+        "text": "ESPANHA",
+        "lon": -3.7,
+        "lat": 40.4,
+        "size": 16,
+        "italic": false
+      },
+      {
+        "text": "FRANÇA",
+        "lon": 1.8,
+        "lat": 46.5,
+        "size": 15,
+        "italic": false
+      },
+      {
+        "text": "OCEANO ATLÂNTICO",
+        "lon": -11.5,
+        "lat": 41.5,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "MAR MEDITERRÂNEO",
+        "lon": 2.5,
+        "lat": 38.2,
+        "size": 14,
+        "italic": true
+      }
+    ],
+    "homelandPolygon": [
+      [
+        -9.5,
+        37.0
+      ],
+      [
+        -6.5,
+        37.0
+      ],
+      [
+        -6.5,
+        42.1
+      ],
+      [
+        -9.5,
+        42.1
+      ]
+    ],
+    "territories": [
+      {
+        "id": "portugal_reino",
+        "label": "Reino de Portugal (1139–1249)",
+        "year": "1139",
+        "role": "attacked",
+        "revealDir": "south",
+        "start": 21.8,
+        "end": 31.5,
+        "countries": [
+          "Portugal"
+        ]
+      },
+      {
+        "id": "espanha_castela",
+        "label": "Coroa de Castela & Aragão (Espanha)",
+        "year": "1385–1479",
+        "role": "attacker",
+        "revealDir": "west",
+        "start": 34.0,
+        "end": 46.0,
+        "countries": [
+          "Spain"
+        ]
+      },
+      {
+        "id": "inglaterra_alianca",
+        "label": "Reino da Inglaterra (Aliado Atlântico)",
+        "year": "1386",
+        "role": "allied",
+        "revealDir": "fade",
+        "start": 59.5,
+        "end": 68.5,
+        "countries": [
+          "United Kingdom"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "reconquista_portugal",
+        "label": "Expansão de Guimarães a Lisboa & Algarve (1139–1249)",
+        "style": "solid",
+        "start": 23.3,
+        "end": 32.0,
+        "points": [
+          [
+            -8.29,
+            41.44
+          ],
+          [
+            -8.42,
+            40.21
+          ],
+          [
+            -8.68,
+            39.23
+          ],
+          [
+            -9.14,
+            38.72
+          ],
+          [
+            -8.0,
+            37.1
+          ]
+        ]
+      },
+      {
+        "id": "invasao_castela",
+        "label": "Ofensiva Castelhana rumo a Aljubarrota (1385)",
+        "style": "solid",
+        "start": 35.5,
+        "end": 46.2,
+        "points": [
+          [
+            -4.02,
+            39.86
+          ],
+          [
+            -6.97,
+            38.88
+          ],
+          [
+            -8.95,
+            39.55
+          ]
+        ]
+      },
+      {
+        "id": "alianca_atlantica",
+        "label": "Aliança Luso-Britânica & Rotas Atlânticas",
+        "style": "dashed",
+        "start": 59.5,
+        "end": 68.8,
+        "points": [
+          [
+            -0.12,
+            51.5
+          ],
+          [
+            -6.5,
+            45.5
+          ],
+          [
+            -9.14,
+            38.72
+          ],
+          [
+            -12.5,
+            36.5
+          ]
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "GUIMARÃES",
+        "lon": -8.29,
+        "lat": 41.44,
+        "appearAt": 1.8,
+        "major": false
+      },
+      {
+        "name": "LISBOA",
+        "lon": -9.14,
+        "lat": 38.72,
+        "appearAt": 1.2,
+        "major": true
+      },
+      {
+        "name": "OURIQUE",
+        "lon": -8.22,
+        "lat": 37.65,
+        "appearAt": 24.0,
+        "major": false
+      },
+      {
+        "name": "ALJUBARROTA",
+        "lon": -8.95,
+        "lat": 39.55,
+        "appearAt": 44.0,
+        "major": true
+      },
+      {
+        "name": "MADRI",
+        "lon": -3.7,
+        "lat": 40.42,
+        "appearAt": 35.5,
+        "major": true
+      },
+      {
+        "name": "LONDRES",
+        "lon": -0.12,
+        "lat": 51.5,
+        "appearAt": 62.0,
+        "major": true
+      }
+    ]
+  },
+  "sfxCues": [
+    {
+      "time": 0.55,
+      "type": "paper_slide",
+      "gain": 0.45
+    },
+    {
+      "time": 1.85,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 4.8,
+      "type": "pen_scratch",
+      "gain": 0.45
+    },
+    {
+      "time": 9.7,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 17.8,
+      "type": "highlighter_swipe",
+      "gain": 0.62
+    },
+    {
+      "time": 21.35,
+      "type": "camera_whoosh",
+      "gain": 0.52
+    },
+    {
+      "time": 33.7,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 47.4,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 58.9,
+      "type": "highlighter_swipe",
+      "gain": 0.55
+    },
+    {
+      "time": 76.4,
+      "type": "paper_slide",
+      "gain": 0.55
+    }
+  ]
+}

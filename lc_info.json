@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-10T09:49:22",
-  "updatedAtLabel": "10/12/2026 às 09:49",
+  "updatedAt": "2026-12-10T10:10:17",
+  "updatedAtLabel": "10/12/2026 às 10:10",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-10T10:19:22",
-    "nextSyncLabel": "10:19"
+    "nextSyncAt": "2026-12-10T10:40:17",
+    "nextSyncLabel": "10:40"
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
@@ -30,14 +30,14 @@
       "style": "Editorial Vox · Mapas Reais 2.5D",
       "format": "9:16 Full HD · 30fps",
       "voiceSystem": "PT-BR Neural (Antonio) + Trilha & SFX",
-      "videosReady": 18,
-      "totalDurationSec": 1657.6,
-      "queueDone": 14,
+      "videosReady": 21,
+      "totalDurationSec": 1920.2,
+      "queueDone": 17,
       "queueTotal": 92,
-      "queueLabel": "14/92 calendário",
+      "queueLabel": "17/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "10/12/2026 às 09:49",
+        "collectedAt": "10/12/2026 às 10:10",
         "totals": {
           "followers": 24,
           "views": 4807,
@@ -114,7 +114,7 @@
                 "url": "https://www.youtube.com/watch?v=YPAqnKBX67U"
               }
             ],
-            "syncedAt": "10/12/2026 09:49"
+            "syncedAt": "10/12/2026 10:10"
           },
           "instagram": {
             "platform": "instagram",
@@ -198,11 +198,29 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "10/12/2026 09:49"
+            "syncedAt": "10/12/2026 10:10"
           }
         }
       },
       "recentEpisodes": [
+        {
+          "id": "imperio_britanico",
+          "title": "Como surgiu o Império Britânico",
+          "duration": 92.52,
+          "sizeLabel": "38.59 MB"
+        },
+        {
+          "id": "por_que_portugal_nao_faz_parte_da_espanha",
+          "title": "Por que Portugal não faz parte da Espanha?",
+          "duration": 85.22,
+          "sizeLabel": "32.33 MB"
+        },
+        {
+          "id": "as_cruzadas",
+          "title": "As Cruzadas (1095-1291)",
+          "duration": 84.85,
+          "sizeLabel": "63.03 MB"
+        },
         {
           "id": "imperio_bizantino",
           "title": "Como surgiu o Império Bizantino",
@@ -214,24 +232,6 @@
           "title": "Como foi a dissolução da União Soviética",
           "duration": 80.82,
           "sizeLabel": "39.01 MB"
-        },
-        {
-          "id": "guerra_do_paraguai",
-          "title": "Guerra do Paraguai (1864-1870)",
-          "duration": 85.19,
-          "sizeLabel": "37.22 MB"
-        },
-        {
-          "id": "imperio_otomano",
-          "title": "Como surgiu o Império Otomano",
-          "duration": 83.89,
-          "sizeLabel": "41.56 MB"
-        },
-        {
-          "id": "por_que_existem_duas_coreias",
-          "title": "Por que existem duas Coreias?",
-          "duration": 97.57,
-          "sizeLabel": "36.66 MB"
         }
       ]
     },
@@ -250,7 +250,7 @@
       "queueTotal": 9,
       "queueLabel": "9 ideias no backlog",
       "social": {
-        "collectedAt": "10/12/2026 às 09:49",
+        "collectedAt": "10/12/2026 às 10:10",
         "totals": {
           "followers": 0,
           "views": 0,
