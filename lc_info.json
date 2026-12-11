@@ -1,23 +1,23 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-10T21:38:41",
-  "updatedAtLabel": "10/12/2026 às 21:38",
+  "updatedAt": "2026-12-10T21:49:28",
+  "updatedAtLabel": "10/12/2026 às 21:49",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-10T22:08:41",
-    "nextSyncLabel": "22:08"
+    "nextSyncAt": "2026-12-10T22:19:28",
+    "nextSyncLabel": "22:19"
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 5016,
+    "views": 5018,
     "followers": 30,
-    "likes": 314,
+    "likes": 315,
     "comments": 5,
     "onlineApis": 2
   },
@@ -37,11 +37,11 @@
       "queueLabel": "17/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "10/12/2026 às 21:38",
+        "collectedAt": "10/12/2026 às 21:49",
         "totals": {
           "followers": 30,
-          "views": 5016,
-          "likes": 314,
+          "views": 5018,
+          "likes": 315,
           "comments": 5,
           "posts": 27,
           "onlineCount": 2
@@ -114,7 +114,7 @@
                 "url": "https://www.youtube.com/watch?v=x8ZeIDHo1g0"
               }
             ],
-            "syncedAt": "10/12/2026 21:38"
+            "syncedAt": "10/12/2026 21:49"
           },
           "instagram": {
             "platform": "instagram",
@@ -131,8 +131,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 14,
-            "views": 1474,
-            "likes": 127,
+            "views": 1476,
+            "likes": 128,
             "comments": 5,
             "shares": 1,
             "posts": 8,
@@ -198,7 +198,7 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "10/12/2026 21:38"
+            "syncedAt": "10/12/2026 21:49"
           }
         }
       },
@@ -250,7 +250,7 @@
       "queueTotal": 9,
       "queueLabel": "9 ideias no backlog",
       "social": {
-        "collectedAt": "10/12/2026 às 21:38",
+        "collectedAt": "10/12/2026 às 21:49",
         "totals": {
           "followers": 0,
           "views": 0,
