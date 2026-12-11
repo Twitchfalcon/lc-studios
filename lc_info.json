@@ -1,22 +1,22 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-11T11:49:21",
-  "updatedAtLabel": "11/12/2026 às 11:49",
+  "updatedAt": "2026-12-11T12:19:21",
+  "updatedAtLabel": "11/12/2026 às 12:19",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-11T12:19:21",
-    "nextSyncLabel": "12:19"
+    "nextSyncAt": "2026-12-11T12:49:21",
+    "nextSyncLabel": "12:49"
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 5754,
-    "followers": 33,
+    "views": 5841,
+    "followers": 32,
     "likes": 337,
     "comments": 6,
     "onlineApis": 2
@@ -37,10 +37,10 @@
       "queueLabel": "20/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "11/12/2026 às 11:49",
+        "collectedAt": "11/12/2026 às 12:19",
         "totals": {
-          "followers": 33,
-          "views": 5754,
+          "followers": 32,
+          "views": 5841,
           "likes": 337,
           "comments": 6,
           "posts": 31,
@@ -53,9 +53,9 @@
             "statusLabel": "API Online",
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
-            "followers": 19,
-            "views": 4256,
-            "likes": 206,
+            "followers": 18,
+            "views": 4336,
+            "likes": 205,
             "comments": 0,
             "posts": 22,
             "topContent": [
@@ -63,8 +63,8 @@
                 "id": "UKFdnnggwxI",
                 "title": "Como surgiu o Império Português",
                 "publishedAt": "2026-12-11",
-                "views": 744,
-                "likes": 11,
+                "views": 843,
+                "likes": 10,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=UKFdnnggwxI"
               },
@@ -114,7 +114,7 @@
                 "url": "https://www.youtube.com/watch?v=zI3nEj-60eE"
               }
             ],
-            "syncedAt": "11/12/2026 11:49"
+            "syncedAt": "11/12/2026 12:19"
           },
           "instagram": {
             "platform": "instagram",
@@ -131,8 +131,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 14,
-            "views": 1498,
-            "likes": 131,
+            "views": 1505,
+            "likes": 132,
             "comments": 6,
             "shares": 1,
             "posts": 9,
@@ -198,7 +198,7 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "11/12/2026 11:49"
+            "syncedAt": "11/12/2026 12:19"
           }
         }
       },
@@ -250,7 +250,7 @@
       "queueTotal": 9,
       "queueLabel": "9 ideias no backlog",
       "social": {
-        "collectedAt": "11/12/2026 às 11:49",
+        "collectedAt": "11/12/2026 às 12:19",
         "totals": {
           "followers": 0,
           "views": 0,
