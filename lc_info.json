@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-11T08:19:21",
-  "updatedAtLabel": "11/12/2026 às 08:19",
+  "updatedAt": "2026-12-11T08:49:21",
+  "updatedAtLabel": "11/12/2026 às 08:49",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-11T08:49:21",
-    "nextSyncLabel": "08:49"
+    "nextSyncAt": "2026-12-11T09:19:21",
+    "nextSyncLabel": "09:19"
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
@@ -17,7 +17,7 @@
   "socialTotals": {
     "views": 5736,
     "followers": 30,
-    "likes": 317,
+    "likes": 318,
     "comments": 5,
     "onlineApis": 2
   },
@@ -32,16 +32,16 @@
       "voiceSystem": "PT-BR Neural (Antonio) + Trilha & SFX",
       "videosReady": 21,
       "totalDurationSec": 1920.2,
-      "queueDone": 17,
+      "queueDone": 20,
       "queueTotal": 92,
-      "queueLabel": "17/92 calendário",
+      "queueLabel": "20/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "11/12/2026 às 08:19",
+        "collectedAt": "11/12/2026 às 08:49",
         "totals": {
           "followers": 30,
           "views": 5736,
-          "likes": 317,
+          "likes": 318,
           "comments": 5,
           "posts": 27,
           "onlineCount": 2
@@ -55,7 +55,7 @@
             "handle": "@linhasdefronteira",
             "followers": 16,
             "views": 4256,
-            "likes": 189,
+            "likes": 190,
             "comments": 0,
             "posts": 19,
             "topContent": [
@@ -109,12 +109,12 @@
                 "title": "Por que Portugal não faz parte da Espanha?",
                 "publishedAt": "2026-12-10",
                 "views": 311,
-                "likes": 12,
+                "likes": 13,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=x8ZeIDHo1g0"
               }
             ],
-            "syncedAt": "11/12/2026 08:19"
+            "syncedAt": "11/12/2026 08:49"
           },
           "instagram": {
             "platform": "instagram",
@@ -198,7 +198,7 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "11/12/2026 08:19"
+            "syncedAt": "11/12/2026 08:49"
           }
         }
       },
@@ -250,7 +250,7 @@
       "queueTotal": 9,
       "queueLabel": "9 ideias no backlog",
       "social": {
-        "collectedAt": "11/12/2026 às 08:19",
+        "collectedAt": "11/12/2026 às 08:49",
         "totals": {
           "followers": 0,
           "views": 0,
