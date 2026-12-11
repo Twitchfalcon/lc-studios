@@ -53,47 +53,153 @@
       "Saúde e finanças: sempre explicar mecanismos, nunca prescrever ou dar conselho."
     ],
     "palette": [
-      { "name": "Papel Creme", "hex": "#f4ead8", "role": "Fundo principal e superfícies quentes" },
-      { "name": "Tinta Navy", "hex": "#1f1d38", "role": "Tipografia, contornos e contrastes" },
-      { "name": "Coral Destaque", "hex": "#ff5268", "role": "Foco principal, via óssea e carimbos" },
-      { "name": "Ouro Placa", "hex": "#ffd54a", "role": "Placas-título, energia e pontos-chave" },
-      { "name": "Azul Ar", "hex": "#2fa8d8", "role": "Ondas aéreas, céu e fluxos leves" },
-      { "name": "Menta Positivo", "hex": "#38c19e", "role": "Confirmações, WhatsApp e selos OK" },
-      { "name": "Noite Estúdio", "hex": "#252c4a", "role": "Fundos de mistério, cortes anatômicos e mixer" },
-      { "name": "Osso Claro", "hex": "#f7efe0", "role": "Peças anatômicas e detalhes táteis" }
+      {
+        "name": "Papel Creme",
+        "hex": "#f4ead8",
+        "role": "Fundo principal e superfícies quentes"
+      },
+      {
+        "name": "Tinta Navy",
+        "hex": "#1f1d38",
+        "role": "Tipografia, contornos e contrastes"
+      },
+      {
+        "name": "Coral Destaque",
+        "hex": "#ff5268",
+        "role": "Foco principal, via óssea e carimbos"
+      },
+      {
+        "name": "Ouro Placa",
+        "hex": "#ffd54a",
+        "role": "Placas-título, energia e pontos-chave"
+      },
+      {
+        "name": "Azul Ar",
+        "hex": "#2fa8d8",
+        "role": "Ondas aéreas, céu e fluxos leves"
+      },
+      {
+        "name": "Menta Positivo",
+        "hex": "#38c19e",
+        "role": "Confirmações, WhatsApp e selos OK"
+      },
+      {
+        "name": "Noite Estúdio",
+        "hex": "#252c4a",
+        "role": "Fundos de mistério, cortes anatômicos e mixer"
+      },
+      {
+        "name": "Osso Claro",
+        "hex": "#f7efe0",
+        "role": "Peças anatômicas e detalhes táteis"
+      }
     ],
     "cast": [
       {
         "id": "curioso",
         "name": "Curioso",
-        "colors": ["#3c62b5", "#6b3e28", "#f0be96"],
+        "colors": [
+          "#3c62b5",
+          "#6b3e28",
+          "#f0be96"
+        ],
         "role": "Protagonista recorrente de camiseta azul que vive cada situação cotidiana e reage às revelações.",
-        "expressions": ["open", "shock", "cringe", "smile", "handsToEars", "wave"]
+        "expressions": [
+          "open",
+          "shock",
+          "cringe",
+          "smile",
+          "handsToEars",
+          "wave"
+        ]
       },
       {
         "id": "ouvintes",
         "name": "Elenco de Ouvintes",
-        "colors": ["#2d9c92", "#e3a52c", "#e85b6a"],
+        "colors": [
+          "#2d9c92",
+          "#e3a52c",
+          "#e85b6a"
+        ],
         "role": "Grupo colorido de 2 a 4 personagens de papel representando o resto das pessoas e o ponto de vista externo.",
-        "expressions": ["smile", "shock", "badges: OI! / É VOCÊ! / ???"]
+        "expressions": [
+          "smile",
+          "shock",
+          "badges: OI! / É VOCÊ! / ???"
+        ]
       },
       {
         "id": "estranho",
         "name": "Máscara Misteriosa",
-        "colors": ["#252c4a", "#ff5268", "#ffd54a"],
+        "colors": [
+          "#252c4a",
+          "#ff5268",
+          "#ffd54a"
+        ],
         "role": "Personagem simbólico de chapéu e bigode de papel usado para representar 'alguém estranho' ou um mito.",
-        "expressions": ["misterioso", "QUEM É?!"]
+        "expressions": [
+          "misterioso",
+          "QUEM É?!"
+        ]
       }
     ],
     "reusable_props": [
-      { "id": "phoneBody", "name": "Smartphone + Bolha WhatsApp", "category": "UI & Cotidiano", "file": "scenes/voz_kit.js", "desc": "Celular de papel com playhead animado, barras de áudio dançando e cronômetro." },
-      { "id": "headHingedFlap", "name": "Cabeça Pop-Up com Aba Dobrável", "category": "Anatomia", "file": "scenes/voz_kit.js", "desc": "Perfil lateral cuja aba de papel se abre como livro pop-up revelando o interior." },
-      { "id": "paperSkullInside", "name": "Crânio & Mandíbula Articulados", "category": "Anatomia", "file": "scenes/voz_kit.js", "desc": "Crânio e mandíbula de papel com vibração sincronizada e anéis de ressonância." },
-      { "id": "vocalCordsStrum", "name": "Pregas Vocais Vibrantes", "category": "Anatomia", "file": "scenes/voz_kit.js", "desc": "Fitas de papel na garganta que vibram como cordas ao falar." },
-      { "id": "eardrumDrum", "name": "Tambor do Tímpano", "category": "Acústica", "file": "scenes/voz_kit.js", "desc": "Membrana esticada que treme e solta ondas de impacto ao ser atingida." },
-      { "id": "cochleaSpiral", "name": "Cóclea em Espiral + Lupa", "category": "Anatomia", "file": "scenes/voz_kit.js", "desc": "Caracol de papel giratório destacado com lupa animada." },
-      { "id": "paperSubwoofer", "name": "Subwoofer & Equalizador", "category": "Estúdio", "file": "scenes/voz_kit.js", "desc": "Caixa de som pulsante + barras de equalizador + fader físico de grave com contador dB." },
-      { "id": "studioMicPaper", "name": "Microfone + Monitor + VU Analógico", "category": "Estúdio", "file": "scenes/voz_kit.js", "desc": "Microfone de papel com cone de captação, monitor de onda ao vivo e ponteiro VU." }
+      {
+        "id": "phoneBody",
+        "name": "Smartphone + Bolha WhatsApp",
+        "category": "UI & Cotidiano",
+        "file": "scenes/voz_kit.js",
+        "desc": "Celular de papel com playhead animado, barras de áudio dançando e cronômetro."
+      },
+      {
+        "id": "headHingedFlap",
+        "name": "Cabeça Pop-Up com Aba Dobrável",
+        "category": "Anatomia",
+        "file": "scenes/voz_kit.js",
+        "desc": "Perfil lateral cuja aba de papel se abre como livro pop-up revelando o interior."
+      },
+      {
+        "id": "paperSkullInside",
+        "name": "Crânio & Mandíbula Articulados",
+        "category": "Anatomia",
+        "file": "scenes/voz_kit.js",
+        "desc": "Crânio e mandíbula de papel com vibração sincronizada e anéis de ressonância."
+      },
+      {
+        "id": "vocalCordsStrum",
+        "name": "Pregas Vocais Vibrantes",
+        "category": "Anatomia",
+        "file": "scenes/voz_kit.js",
+        "desc": "Fitas de papel na garganta que vibram como cordas ao falar."
+      },
+      {
+        "id": "eardrumDrum",
+        "name": "Tambor do Tímpano",
+        "category": "Acústica",
+        "file": "scenes/voz_kit.js",
+        "desc": "Membrana esticada que treme e solta ondas de impacto ao ser atingida."
+      },
+      {
+        "id": "cochleaSpiral",
+        "name": "Cóclea em Espiral + Lupa",
+        "category": "Anatomia",
+        "file": "scenes/voz_kit.js",
+        "desc": "Caracol de papel giratório destacado com lupa animada."
+      },
+      {
+        "id": "paperSubwoofer",
+        "name": "Subwoofer & Equalizador",
+        "category": "Estúdio",
+        "file": "scenes/voz_kit.js",
+        "desc": "Caixa de som pulsante + barras de equalizador + fader físico de grave com contador dB."
+      },
+      {
+        "id": "studioMicPaper",
+        "name": "Microfone + Monitor + VU Analógico",
+        "category": "Estúdio",
+        "file": "scenes/voz_kit.js",
+        "desc": "Microfone de papel com cone de captação, monitor de onda ao vivo e ponteiro VU."
+      }
     ]
   },
   "benchmarks": [
@@ -129,10 +235,26 @@
     }
   ],
   "retention_blueprint": [
-    { "window": "0–3 s", "name": "Gancho + Open Loop", "detail": "Tema cristalino + resposta escondida + imagem forte sem som (ex.: personagem chocado com áudio + placa 'SUA VOZ GRAVADA?')." },
-    { "window": "3–8 s", "name": "Linha de Antecipação", "detail": "Dizer onde está o segredo sem entregar tudo ('A resposta está escondida nos ossos da sua cabeça') com revelação visual física." },
-    { "window": "8–38 s", "name": "Sanduíche de Micro-Viradas", "detail": "A cada 7–10 s, reabrir a pergunta ('Só que...', 'E o osso...') mudando paleta/cenário e ativando um novo prop físico." },
-    { "window": "38–52 s", "name": "Payoff Seco (ou Loop)", "detail": "Fechar o mistério com clímax visual memorável e parar logo no ponto final (tail < 0,5 s)." }
+    {
+      "window": "0–3 s",
+      "name": "Gancho + Open Loop",
+      "detail": "Tema cristalino + resposta escondida + imagem forte sem som (ex.: personagem chocado com áudio + placa 'SUA VOZ GRAVADA?')."
+    },
+    {
+      "window": "3–8 s",
+      "name": "Linha de Antecipação",
+      "detail": "Dizer onde está o segredo sem entregar tudo ('A resposta está escondida nos ossos da sua cabeça') com revelação visual física."
+    },
+    {
+      "window": "8–38 s",
+      "name": "Sanduíche de Micro-Viradas",
+      "detail": "A cada 7–10 s, reabrir a pergunta ('Só que...', 'E o osso...') mudando paleta/cenário e ativando um novo prop físico."
+    },
+    {
+      "window": "38–52 s",
+      "name": "Payoff Seco (ou Loop)",
+      "detail": "Fechar o mistério com clímax visual memorável e parar logo no ponto final (tail < 0,5 s)."
+    }
   ],
   "episodes": [
     {
@@ -184,59 +306,627 @@
         "flat_pct": 10,
         "sfx_count": 36
       },
-      "cover_timestamps": ["0:02", "0:26"],
+      "cover_timestamps": [
+        "0:02",
+        "0:26"
+      ],
       "frames": [
-        { "t": "0:02", "label": "01 · Gancho WhatsApp", "src": "/assets/frames/ep01_01_hook.jpg" },
-        { "t": "0:06", "label": "02 · Aba do Crânio", "src": "/assets/frames/ep01_02_cranio.jpg" },
-        { "t": "0:12", "label": "03 · Via 1 (Pelo Ar)", "src": "/assets/frames/ep01_03_ar.jpg" },
-        { "t": "0:26", "label": "04 · Via 2 (Osso → Cóclea)", "src": "/assets/frames/ep01_04_osso.jpg" },
-        { "t": "0:35", "label": "05 · Reforço de Grave (+12 dB)", "src": "/assets/frames/ep01_05_grave.jpg" },
-        { "t": "0:43", "label": "06 · Microfone + VU", "src": "/assets/frames/ep01_06_mic.jpg" },
-        { "t": "0:51", "label": "07 · Revelação Final", "src": "/assets/frames/ep01_07_final.jpg" }
+        {
+          "t": "0:02",
+          "label": "01 · Gancho WhatsApp",
+          "src": "/assets/frames/ep01_01_hook.jpg"
+        },
+        {
+          "t": "0:06",
+          "label": "02 · Aba do Crânio",
+          "src": "/assets/frames/ep01_02_cranio.jpg"
+        },
+        {
+          "t": "0:12",
+          "label": "03 · Via 1 (Pelo Ar)",
+          "src": "/assets/frames/ep01_03_ar.jpg"
+        },
+        {
+          "t": "0:26",
+          "label": "04 · Via 2 (Osso → Cóclea)",
+          "src": "/assets/frames/ep01_04_osso.jpg"
+        },
+        {
+          "t": "0:35",
+          "label": "05 · Reforço de Grave (+12 dB)",
+          "src": "/assets/frames/ep01_05_grave.jpg"
+        },
+        {
+          "t": "0:43",
+          "label": "06 · Microfone + VU",
+          "src": "/assets/frames/ep01_06_mic.jpg"
+        },
+        {
+          "t": "0:51",
+          "label": "07 · Revelação Final",
+          "src": "/assets/frames/ep01_07_final.jpg"
+        }
       ],
       "script": "Por que a sua voz parece de outra pessoa quando você ouve um áudio no WhatsApp? A resposta está escondida nos ossos da sua cabeça.\n\nQuando você fala, o som sai da boca, viaja pelo ar e bate no tímpano. Quem está perto escuta só esse caminho. Só que, para você, existe um segundo caminho rodando ao mesmo tempo.\n\nAs vibrações das pregas vocais sobem direto pela mandíbula e pelo crânio até a cóclea, no ouvido interno, pulando o tímpano. E o osso conduz muito melhor os sons graves do que o ar. Por isso, dentro da sua cabeça, a voz ganha um reforço de grave que mais ninguém escuta.\n\nNa gravação, o microfone capta só o som do ar. O grave extra dos ossos some de uma vez, e a voz volta mais fina.\n\nO celular gravou direitinho. Aquela voz esquisita é a que todo mundo ouve de você todo dia.",
       "caption": "Você nunca ouviu a sua própria voz do jeito que o resto do mundo escuta.\n\nQuando falamos, o som chega ao ouvido interno por dois caminhos ao mesmo tempo: pelo ar (passando pelo tímpano) e pelos ossos da mandíbula e do crânio (que conduzem melhor as frequências graves direto até a cóclea). O microfone grava apenas o som que viaja pelo ar. Fontes: ENT and Allergy Associates / Frontiers in Psychology / Ascent Audiology.\n\n#curiosidades #corpohumano #cienciaexplicada #acustica #vozes",
       "hooks": [
-        { "text": "Por que a sua voz parece de outra pessoa quando você ouve um áudio no WhatsApp?", "chosen": true, "used": true },
-        { "text": "O microfone do seu celular não estraga a sua voz. O problema está nos ossos da sua cabeça.", "chosen": true, "used": false },
-        { "text": "Ninguém no mundo já ouviu a voz que você escuta quando fala.", "chosen": true, "used": false },
-        { "text": "Você já travou de vergonha ao ouvir o próprio áudio? Existe um motivo físico para isso.", "chosen": false, "used": false },
-        { "text": "A sua voz gravada parece mais fina por causa de um filtro escondido no seu crânio.", "chosen": false, "used": false },
-        { "text": "Quando você fala, dois sons chegam ao seu ouvido ao mesmo tempo, mas o microfone só grava um.", "chosen": false, "used": false }
+        {
+          "text": "Por que a sua voz parece de outra pessoa quando você ouve um áudio no WhatsApp?",
+          "chosen": true,
+          "used": true
+        },
+        {
+          "text": "O microfone do seu celular não estraga a sua voz. O problema está nos ossos da sua cabeça.",
+          "chosen": true,
+          "used": false
+        },
+        {
+          "text": "Ninguém no mundo já ouviu a voz que você escuta quando fala.",
+          "chosen": true,
+          "used": false
+        },
+        {
+          "text": "Você já travou de vergonha ao ouvir o próprio áudio? Existe um motivo físico para isso.",
+          "chosen": false,
+          "used": false
+        },
+        {
+          "text": "A sua voz gravada parece mais fina por causa de um filtro escondido no seu crânio.",
+          "chosen": false,
+          "used": false
+        },
+        {
+          "text": "Quando você fala, dois sons chegam ao seu ouvido ao mesmo tempo, mas o microfone só grava um.",
+          "chosen": false,
+          "used": false
+        }
       ],
       "sources": [
         "Condução aérea vs condução óssea até a cóclea — ENT and Allergy Associates / Frontiers in Psychology",
         "Eficiência dos ossos do crânio para frequências graves — Ascent Audiology / AudioHertz",
         "Captação aérea do microfone e percepção externa — Irish Examiner"
       ]
+    },
+    {
+      "id": "ep02-flamingo-cinza",
+      "number": 2,
+      "slug": "flamingo-cinza",
+      "title": "Por que o flamingo nasce cinza?",
+      "date": "2026-12-11",
+      "status": "published_ready",
+      "format": "papel",
+      "duration_s": 53.03,
+      "words": 146,
+      "resolution": "1080x1920 @ 30fps",
+      "size_mb": 77.2,
+      "video_url": "/assets/videos/flamingo-cinza.mp4",
+      "audioMix": {
+        "url": "/assets/audio/ep02_flamingo_cinza_mix.mp3",
+        "name": "ep02_flamingo_cinza_mix.mp3",
+        "sizeLabel": "1.2 MB"
+      },
+      "thumb16x9": {
+        "url": "/assets/thumbs/ep02_flamingo_cinza_thumb_16x9.png",
+        "name": "ep02_flamingo_cinza_thumb_16x9.png",
+        "sizeLabel": "845 KB"
+      },
+      "thumb9x16": {
+        "url": "/assets/thumbs/ep02_flamingo_cinza_thumb_9x16.png",
+        "name": "ep02_flamingo_cinza_thumb_9x16.png",
+        "sizeLabel": "2.0 MB"
+      },
+      "qaSheet": {
+        "url": "/assets/thumbs/ep02_flamingo_cinza_qa_sheet.jpg",
+        "name": "ep02_flamingo_cinza_qa_sheet.jpg",
+        "sizeLabel": "169 KB"
+      },
+      "defaultThumb": {
+        "line1": "FLAMINGO CINZA?",
+        "line2": "O ROSA VEM DO PRATO!",
+        "tag": "FATOS EM PAPEL",
+        "theme": "day",
+        "mood": "wow"
+      },
+      "project_path": "C:\\Users\\luizc\\.gemini\\antigravity\\scratch\\war-history-vox-studio\\videos\\flamingo-nasce-cinza",
+      "metrics": {
+        "craft_lines_s": 35,
+        "craft_helpers_s": 2.7,
+        "motion": 5.41,
+        "big_per_s": 0.54,
+        "flat_pct": 4,
+        "sfx_count": 39
+      },
+      "cover_timestamps": [
+        "0:02",
+        "0:28"
+      ],
+      "frames": [
+        {
+          "t": "0:02",
+          "label": "01 · Gancho: filhote cinza x adulto rosa",
+          "src": "/assets/frames/ep02_01_hook.jpg"
+        },
+        {
+          "t": "0:05",
+          "label": "02 · A resposta no prato",
+          "src": "/assets/frames/ep02_02_prato.jpg"
+        },
+        {
+          "t": "0:08",
+          "label": "03 · Sai do ovo: 0% rosa",
+          "src": "/assets/frames/ep02_03_ovo.jpg"
+        },
+        {
+          "t": "0:20",
+          "label": "04 · Carotenoide (molécula comprida)",
+          "src": "/assets/frames/ep02_04_carotenoide.jpg"
+        },
+        {
+          "t": "0:28",
+          "label": "05 · Pena por pena (3 anos)",
+          "src": "/assets/frames/ep02_05_penas.jpg"
+        },
+        {
+          "t": "0:35",
+          "label": "06 · Leite vermelho dos pais",
+          "src": "/assets/frames/ep02_06_leite.jpg"
+        },
+        {
+          "t": "0:51",
+          "label": "07 · O primeiro rosa veio dos pais",
+          "src": "/assets/frames/ep02_07_final.jpg"
+        }
+      ],
+      "script": "Por que o flamingo nasce cinza, se ele é o bicho mais rosa do mundo? A resposta está no prato dele.\n\nO filhote sai do ovo coberto de uma penugem cinza, sem nenhum rosa. A cor só começa a chegar quando ele passa a comer algas e uns camarõezinhos minúsculos, cheios de um pigmento laranja-avermelhado chamado carotenoide.\n\nO corpo guarda esse pigmento na gordura e manda um pouquinho para cada pena nova que nasce. Leva uns dois a três anos para ele ficar rosa de verdade.\n\nSó que, antes disso, quem paga a conta são os pais. O pai e a mãe alimentam o filhote com um leite vermelho que sai da garganta deles, carregado do mesmo pigmento que deixava os dois cor-de-rosa. E, enquanto o filhote cresce, eles vão desbotando até ficar quase brancos.\n\nO primeiro rosa do filhote veio direto das penas dos pais.",
+      "caption": "Todo flamingo nasce cinza. O rosa ele ainda vai ter que comer.\n\nA cor vem dos carotenoides das algas e das artêmias: o corpo guarda o pigmento na gordura e leva de 2 a 3 anos para pintar cada pena nova. Antes disso, pai e mãe alimentam o filhote com um leite vermelho cheio desse mesmo pigmento, e desbotam até quase o branco. Fontes: Smithsonian National Zoo / National Geographic / Britannica / Live Science.\n\n#curiosidades #natureza #flamingo #animais #cienciaexplicada",
+      "hooks": [
+        {
+          "text": "Por que o flamingo nasce cinza, se ele é o bicho mais rosa do mundo?",
+          "chosen": true,
+          "used": true
+        },
+        {
+          "text": "Todo flamingo nasce cinza. O rosa ele ainda vai ter que comer.",
+          "chosen": true,
+          "used": false
+        },
+        {
+          "text": "Os pais do flamingo perdem a cor para alimentar o filhote.",
+          "chosen": true,
+          "used": false
+        },
+        {
+          "text": "Um flamingo que para de comer camarão começa a ficar branco.",
+          "chosen": false,
+          "used": false
+        },
+        {
+          "text": "O flamingo leva até três anos para virar rosa, e a cor vem do prato.",
+          "chosen": false,
+          "used": false
+        },
+        {
+          "text": "Existe um leite vermelho que sai da garganta do flamingo.",
+          "chosen": false,
+          "used": false
+        },
+        {
+          "text": "Se você visse um filhote de flamingo, não ia reconhecer o bicho.",
+          "chosen": false,
+          "used": false
+        },
+        {
+          "text": "O rosa do flamingo é emprestado: dos camarões, das algas e dos próprios pais.",
+          "chosen": false,
+          "used": false
+        },
+        {
+          "text": "Por que os flamingos do zoológico ganham pigmento na ração?",
+          "chosen": false,
+          "used": false
+        },
+        {
+          "text": "Pai e mãe flamingo desbotam juntos, e o motivo é o filhote.",
+          "chosen": false,
+          "used": false
+        }
+      ],
+      "sources": [
+        "Filhote nasce com penugem cinza; rosa adulto em ~2-3 anos — Live Science / ScienceABC",
+        "Cor vem dos carotenoides de algas e pequenos crustáceos — National Geographic / Britannica",
+        "Leite vermelho (crop milk) de macho e fêmea; pais desbotam ao alimentar — Smithsonian National Zoo / San Diego Zoo / A-Z Animals"
+      ],
+      "voice": "ElevenLabs · Malu (Casual Explainer) · eleven_v4 · x1.08"
     }
   ],
   "backlog": [
-    { "id": "idea-02", "pillar": "Corpo Humano", "title": "Por que o dedo enruga na água (e não é porque absorveu água)?", "first_image": "Mão de papel enrugada saindo da água + placa 'NÃO É INCHAÇO'", "metaphor": "Papel dobra em ranhuras como pneu de chuva comandado pelo sistema nervoso.", "status": "pronto_para_produzir" },
-    { "id": "idea-03", "pillar": "Corpo Humano", "title": "Por que a gente boceja quando vê alguém bocejando?", "first_image": "Fileira de 4 rostinhos de papel bocejando em efeito dominó", "metaphor": "Efeito dominó de cartolina + neurônios-espelho ligando em rede.", "status": "ideia" },
-    { "id": "idea-04", "pillar": "Corpo Humano", "title": "O que acontece quando o pé 'formiga'?", "first_image": "Perna dobrada comprimindo um fio amarelo de papel com faíscas", "metaphor": "Mangueira de papel dobrada travando sinais elétricos que disparam ao destravar.", "status": "ideia" },
-    { "id": "idea-05", "pillar": "Natureza", "title": "Por que o polvo tem 3 corações (e um deles para quando ele nada)?", "first_image": "Polvo de papel com 3 corações em abas, um com plaquinha 'PAUSA'", "metaphor": "Três bombas de papel coloridas trabalhando em turnos.", "status": "ideia" },
-    { "id": "idea-06", "pillar": "Natureza", "title": "Por que o flamingo nasce cinza?", "first_image": "Filhote cinza ao lado do adulto rosa + selo 'DIETA'", "metaphor": "Pigmento carotenóide tingindo as penas de papel camada por camada.", "status": "previa_pronta" },
-    { "id": "idea-07", "pillar": "Natureza", "title": "Como a girafa bebe água sem desmaiar?", "first_image": "Girafa de pescoço sanfonado descendo até a poça com válvulas", "metaphor": "Válvulas de papel travando a coluna de pressão no pescoço.", "status": "ideia" },
-    { "id": "idea-08", "pillar": "Dia a Dia", "title": "Por que o buraco da tampa da caneta existe?", "first_image": "Tampa gigante de papel com seta no furinho + 'NÃO É PRA TINTA'", "metaphor": "Passagem de ar de segurança desenhada em corte transversal.", "status": "ideia" },
-    { "id": "idea-09", "pillar": "Dia a Dia", "title": "Por que o pão endurece ainda mais rápido na geladeira?", "first_image": "Fatia de pão congelando com cristais de amido aparecendo", "metaphor": "Moléculas de amido se alinhando em cristais de papel duro no frio.", "status": "ideia" },
-    { "id": "idea-10", "pillar": "Dia a Dia", "title": "Por que o céu é azul se a luz do Sol é branca?", "first_image": "Tira branca de papel se rasgando em 7 cores, só o azul quicando", "metaphor": "Fita branca rasgando em tiras do arco-íris na atmosfera de bolinhas.", "status": "ideia" }
+    {
+      "id": "idea-02",
+      "pillar": "Corpo Humano",
+      "title": "Por que o dedo enruga na água (e não é porque absorveu água)?",
+      "first_image": "Mão de papel enrugada saindo da água + placa 'NÃO É INCHAÇO'",
+      "metaphor": "Papel dobra em ranhuras como pneu de chuva comandado pelo sistema nervoso.",
+      "status": "pronto_para_produzir"
+    },
+    {
+      "id": "idea-03",
+      "pillar": "Corpo Humano",
+      "title": "Por que a gente boceja quando vê alguém bocejando?",
+      "first_image": "Fileira de 4 rostinhos de papel bocejando em efeito dominó",
+      "metaphor": "Efeito dominó de cartolina + neurônios-espelho ligando em rede.",
+      "status": "ideia"
+    },
+    {
+      "id": "idea-04",
+      "pillar": "Corpo Humano",
+      "title": "O que acontece quando o pé 'formiga'?",
+      "first_image": "Perna dobrada comprimindo um fio amarelo de papel com faíscas",
+      "metaphor": "Mangueira de papel dobrada travando sinais elétricos que disparam ao destravar.",
+      "status": "ideia"
+    },
+    {
+      "id": "idea-05",
+      "pillar": "Natureza",
+      "title": "Por que o polvo tem 3 corações (e um deles para quando ele nada)?",
+      "first_image": "Polvo de papel com 3 corações em abas, um com plaquinha 'PAUSA'",
+      "metaphor": "Três bombas de papel coloridas trabalhando em turnos.",
+      "status": "ideia"
+    },
+    {
+      "id": "idea-07",
+      "pillar": "Natureza",
+      "title": "Como a girafa bebe água sem desmaiar?",
+      "first_image": "Girafa de pescoço sanfonado descendo até a poça com válvulas",
+      "metaphor": "Válvulas de papel travando a coluna de pressão no pescoço.",
+      "status": "ideia"
+    },
+    {
+      "id": "idea-08",
+      "pillar": "Dia a Dia",
+      "title": "Por que o buraco da tampa da caneta existe?",
+      "first_image": "Tampa gigante de papel com seta no furinho + 'NÃO É PRA TINTA'",
+      "metaphor": "Passagem de ar de segurança desenhada em corte transversal.",
+      "status": "ideia"
+    },
+    {
+      "id": "idea-09",
+      "pillar": "Dia a Dia",
+      "title": "Por que o pão endurece ainda mais rápido na geladeira?",
+      "first_image": "Fatia de pão congelando com cristais de amido aparecendo",
+      "metaphor": "Moléculas de amido se alinhando em cristais de papel duro no frio.",
+      "status": "ideia"
+    },
+    {
+      "id": "idea-10",
+      "pillar": "Dia a Dia",
+      "title": "Por que o céu é azul se a luz do Sol é branca?",
+      "first_image": "Tira branca de papel se rasgando em 7 cores, só o azul quicando",
+      "metaphor": "Fita branca rasgando em tiras do arco-íris na atmosfera de bolinhas.",
+      "status": "ideia"
+    },
+    {
+      "id": "idea-11",
+      "pillar": "Natureza",
+      "title": "Por que a cigarra canta tão alto no verão?",
+      "first_image": "Cigarra de papel numa árvore + placa 'SÓ O MACHO CANTA'",
+      "metaphor": "Placas do abdômen estalam como tampinha de lata; o corpo oco é a caixa de som.",
+      "status": "ideia"
+    },
+    {
+      "id": "idea-12",
+      "pillar": "Corpo Humano",
+      "title": "Por que sorvete dá dor de cabeça?",
+      "first_image": "Curioso com casquinha e raio na testa + placa 'CONGELOU O CÉREBRO?'",
+      "metaphor": "Frio no céu da boca aperta e solta os vasos; o nervo da face leva o alarme até a testa.",
+      "status": "ideia"
+    },
+    {
+      "id": "idea-13",
+      "pillar": "Dia a Dia",
+      "title": "Por que o pisca-pisca antigo apagava inteiro quando uma lâmpada queimava?",
+      "first_image": "Árvore de papel apagando de uma vez + placa 'UMA SÓ QUEIMOU'",
+      "metaphor": "Lâmpadas em fila como dominó elétrico: uma aberta corta o caminho de todas.",
+      "status": "ideia"
+    },
+    {
+      "id": "idea-14",
+      "pillar": "Corpo Humano",
+      "title": "Por que o soluço acontece?",
+      "first_image": "Curioso dando um pulo no meio da frase + placa 'HIC!'",
+      "metaphor": "Diafragma de papel dá um tranco, o ar entra de repente e a glote bate a porta.",
+      "status": "ideia"
+    },
+    {
+      "id": "idea-15",
+      "pillar": "Natureza",
+      "title": "Por que o pinheiro não perde as folhas no inverno?",
+      "first_image": "Pinheiro verde no meio de árvores peladas na neve + placa 'SÓ ELE FICOU'",
+      "metaphor": "Agulhas finas e enceradas como capa de chuva que guarda a água e aguenta o gelo.",
+      "status": "ideia"
+    },
+    {
+      "id": "idea-16",
+      "pillar": "Dia a Dia",
+      "title": "Por que cortar cebola faz a gente chorar?",
+      "first_image": "Faca cortando cebola de papel e nuvem saltando nos olhos + placa 'NÃO É TRISTEZA'",
+      "metaphor": "Corte mistura dois compartimentos e solta um gás que irrita os olhos.",
+      "status": "ideia"
+    },
+    {
+      "id": "idea-17",
+      "pillar": "Natureza",
+      "title": "Como o vaga-lume brilha?",
+      "first_image": "Vaga-lume acendendo no escuro + placa 'LUZ SEM CALOR'",
+      "metaphor": "Lanterna química de papel: luciferina + oxigênio viram luz quase sem calor.",
+      "status": "ideia"
+    },
+    {
+      "id": "idea-18",
+      "pillar": "Corpo Humano",
+      "title": "Por que a gente se arrepia?",
+      "first_image": "Braço de papel com pelos levantando + placa 'PELE DE GALINHA'",
+      "metaphor": "Músculos minúsculos puxam cada pelo, reflexo herdado de quando tínhamos pelagem.",
+      "status": "ideia"
+    },
+    {
+      "id": "idea-19",
+      "pillar": "Natureza",
+      "title": "Por que o mar é salgado e o rio não?",
+      "first_image": "Copo de rio ao lado de copo de mar + placa 'MESMA ÁGUA?'",
+      "metaphor": "Rios levam sal das rochas ao mar; a água evapora e o sal fica acumulando.",
+      "status": "ideia"
+    },
+    {
+      "id": "idea-20",
+      "pillar": "Corpo Humano",
+      "title": "Por que a gente fica vermelho de vergonha?",
+      "first_image": "Curioso ficando vermelho na frente dos Ouvintes + placa 'FICOU VERMELHO!'",
+      "metaphor": "Adrenalina abre as veias do rosto e o sangue sobe para a pele.",
+      "status": "ideia"
+    },
+    {
+      "id": "idea-21",
+      "pillar": "Natureza",
+      "title": "Por que o gato sempre cai em pé?",
+      "first_image": "Gato de papel girando no ar + placa 'SEMPRE EM PÉ?'",
+      "metaphor": "Gira a frente do corpo, depois a traseira, com coluna flexível como sanfona.",
+      "status": "ideia"
+    },
+    {
+      "id": "idea-22",
+      "pillar": "Dia a Dia",
+      "title": "Por que os fogos de artifício têm cores diferentes?",
+      "first_image": "Céu de réveillon explodindo em cores + placa 'CADA COR, UM METAL'",
+      "metaphor": "Cada metal aquecido brilha numa cor: estrôncio vermelho, bário verde, cobre azul.",
+      "status": "ideia"
+    }
   ],
   "calendar": [
-    { "id": "cal-01", "date": "07/12/2026", "pillar": "Corpo Humano", "topic": "Por que a sua voz muda quando você ouve gravada?", "ytTitle": "Por que sua voz muda no áudio?", "status": "PRODUZIDO" },
-    { "id": "cal-02", "date": "09/12/2026", "pillar": "Corpo Humano", "topic": "Por que o dedo enruga na água (e não é porque absorveu água)?", "ytTitle": "Por que o dedo enruga na água?", "status": "PENDENTE" },
-    { "id": "cal-03", "date": "10/12/2026", "pillar": "Natureza", "topic": "Por que o flamingo nasce cinza?", "ytTitle": "Por que o flamingo nasce cinza?", "status": "PENDENTE" },
-    { "id": "cal-04", "date": "11/12/2026", "pillar": "Corpo Humano", "topic": "Por que a gente boceja quando vê alguém bocejando?", "ytTitle": "Por que o bocejo contagia?", "status": "PENDENTE" },
-    { "id": "cal-05", "date": "12/12/2026", "pillar": "Dia a Dia", "topic": "Por que o buraco da tampa da caneta existe?", "ytTitle": "Para que serve o furo da tampa da caneta?", "status": "PENDENTE" },
-    { "id": "cal-06", "date": "13/12/2026", "pillar": "Natureza", "topic": "Por que o polvo tem 3 corações (e um deles para quando ele nada)?", "ytTitle": "Por que o polvo tem 3 corações?", "status": "PENDENTE" },
-    { "id": "cal-07", "date": "14/12/2026", "pillar": "Corpo Humano", "topic": "O que acontece quando o pé 'formiga'?", "ytTitle": "O que acontece quando o pé formiga?", "status": "PENDENTE" },
-    { "id": "cal-08", "date": "15/12/2026", "pillar": "Natureza", "topic": "Como a girafa bebe água sem desmaiar?", "ytTitle": "Como a girafa bebe água sem desmaiar?", "status": "PENDENTE" },
-    { "id": "cal-09", "date": "16/12/2026", "pillar": "Dia a Dia", "topic": "Por que o pão endurece ainda mais rápido na geladeira?", "ytTitle": "Por que o pão endurece na geladeira?", "status": "PENDENTE" },
-    { "id": "cal-10", "date": "17/12/2026", "pillar": "Dia a Dia", "topic": "Por que o céu é azul se a luz do Sol é branca?", "ytTitle": "Por que o céu é azul?", "status": "PENDENTE" }
+    {
+      "id": "cal-01",
+      "date": "07/12/2026",
+      "pillar": "Corpo Humano",
+      "topic": "Por que a sua voz muda quando você ouve gravada?",
+      "ytTitle": "Por que sua voz muda no áudio?",
+      "status": "PRODUZIDO"
+    },
+    {
+      "id": "cal-02",
+      "date": "11/12/2026",
+      "pillar": "Natureza",
+      "topic": "Por que o flamingo nasce cinza?",
+      "ytTitle": "Por que o flamingo nasce cinza?",
+      "status": "PRODUZIDO"
+    },
+    {
+      "id": "cal-03",
+      "date": "12/12/2026",
+      "pillar": "Corpo Humano",
+      "topic": "Por que o dedo enruga na água (e não é porque absorveu água)?",
+      "ytTitle": "Por que o dedo enruga na água?",
+      "status": "PENDENTE"
+    },
+    {
+      "id": "cal-04",
+      "date": "13/12/2026",
+      "pillar": "Dia a Dia",
+      "topic": "Por que o buraco da tampa da caneta existe?",
+      "ytTitle": "Para que serve o furo da tampa da caneta?",
+      "status": "PENDENTE"
+    },
+    {
+      "id": "cal-05",
+      "date": "14/12/2026",
+      "pillar": "Natureza",
+      "topic": "Por que o polvo tem 3 corações (e um deles para quando ele nada)?",
+      "ytTitle": "Por que o polvo tem 3 corações?",
+      "status": "PENDENTE"
+    },
+    {
+      "id": "cal-06",
+      "date": "15/12/2026",
+      "pillar": "Corpo Humano",
+      "topic": "Por que a gente boceja quando vê alguém bocejando?",
+      "ytTitle": "Por que o bocejo contagia?",
+      "status": "PENDENTE"
+    },
+    {
+      "id": "cal-07",
+      "date": "16/12/2026",
+      "pillar": "Dia a Dia",
+      "topic": "Por que o pão endurece ainda mais rápido na geladeira?",
+      "ytTitle": "Por que o pão endurece na geladeira?",
+      "status": "PENDENTE"
+    },
+    {
+      "id": "cal-08",
+      "date": "17/12/2026",
+      "pillar": "Natureza",
+      "topic": "Como a girafa bebe água sem desmaiar?",
+      "ytTitle": "Como a girafa bebe água sem desmaiar?",
+      "status": "PENDENTE"
+    },
+    {
+      "id": "cal-09",
+      "date": "18/12/2026",
+      "pillar": "Corpo Humano",
+      "topic": "O que acontece quando o pé 'formiga'?",
+      "ytTitle": "O que acontece quando o pé formiga?",
+      "status": "PENDENTE"
+    },
+    {
+      "id": "cal-10",
+      "date": "19/12/2026",
+      "pillar": "Dia a Dia",
+      "topic": "Por que o céu é azul se a luz do Sol é branca?",
+      "ytTitle": "Por que o céu é azul?",
+      "status": "PENDENTE"
+    },
+    {
+      "id": "cal-11",
+      "date": "20/12/2026",
+      "pillar": "Natureza",
+      "topic": "Por que a cigarra canta tão alto no verão?",
+      "ytTitle": "Por que a cigarra canta tão alto?",
+      "status": "PENDENTE"
+    },
+    {
+      "id": "cal-12",
+      "date": "21/12/2026",
+      "pillar": "Corpo Humano",
+      "topic": "Por que sorvete dá dor de cabeça?",
+      "ytTitle": "Por que sorvete dá dor de cabeça?",
+      "status": "PENDENTE"
+    },
+    {
+      "id": "cal-13",
+      "date": "22/12/2026",
+      "pillar": "Dia a Dia",
+      "topic": "Por que o pisca-pisca antigo apagava inteiro quando uma lâmpada queimava?",
+      "ytTitle": "Por que o pisca-pisca apagava inteiro?",
+      "status": "PENDENTE"
+    },
+    {
+      "id": "cal-14",
+      "date": "23/12/2026",
+      "pillar": "Corpo Humano",
+      "topic": "Por que o soluço acontece?",
+      "ytTitle": "O que é o soluço, de verdade?",
+      "status": "PENDENTE"
+    },
+    {
+      "id": "cal-15",
+      "date": "24/12/2026",
+      "pillar": "Natureza",
+      "topic": "Por que o pinheiro não perde as folhas no inverno?",
+      "ytTitle": "Por que o pinheiro não perde as folhas?",
+      "status": "PENDENTE"
+    },
+    {
+      "id": "cal-16",
+      "date": "25/12/2026",
+      "pillar": "Dia a Dia",
+      "topic": "Por que cortar cebola faz a gente chorar?",
+      "ytTitle": "Por que a cebola faz chorar?",
+      "status": "PENDENTE"
+    },
+    {
+      "id": "cal-17",
+      "date": "26/12/2026",
+      "pillar": "Natureza",
+      "topic": "Como o vaga-lume brilha?",
+      "ytTitle": "Como o vaga-lume acende?",
+      "status": "PENDENTE"
+    },
+    {
+      "id": "cal-18",
+      "date": "27/12/2026",
+      "pillar": "Corpo Humano",
+      "topic": "Por que a gente se arrepia?",
+      "ytTitle": "Por que a gente se arrepia?",
+      "status": "PENDENTE"
+    },
+    {
+      "id": "cal-19",
+      "date": "28/12/2026",
+      "pillar": "Natureza",
+      "topic": "Por que o mar é salgado e o rio não?",
+      "ytTitle": "Por que o mar é salgado?",
+      "status": "PENDENTE"
+    },
+    {
+      "id": "cal-20",
+      "date": "29/12/2026",
+      "pillar": "Corpo Humano",
+      "topic": "Por que a gente fica vermelho de vergonha?",
+      "ytTitle": "Por que a gente fica vermelho?",
+      "status": "PENDENTE"
+    },
+    {
+      "id": "cal-21",
+      "date": "30/12/2026",
+      "pillar": "Natureza",
+      "topic": "Por que o gato sempre cai em pé?",
+      "ytTitle": "Por que o gato cai em pé?",
+      "status": "PENDENTE"
+    },
+    {
+      "id": "cal-22",
+      "date": "31/12/2026",
+      "pillar": "Dia a Dia",
+      "topic": "Por que os fogos de artifício têm cores diferentes?",
+      "ytTitle": "De onde vêm as cores dos fogos?",
+      "status": "PENDENTE"
+    }
   ],
   "thumbnails": [
-    { "file": "ep01_voz_gravada_thumb_16x9.png", "url": "/assets/thumbs/ep01_voz_gravada_thumb_16x9.png", "fmt": "16x9", "episodeId": "ep01-voz-gravada", "label": "EP #01 · Thumbnail YouTube 16:9", "sizeLabel": "622 KB" },
-    { "file": "ep01_voz_gravada_thumb_9x16.png", "url": "/assets/thumbs/ep01_voz_gravada_thumb_9x16.png", "fmt": "9x16", "episodeId": "ep01-voz-gravada", "label": "EP #01 · Capa Shorts / Reels 9:16", "sizeLabel": "1.4 MB" },
-    { "file": "ep01_voz_gravada_qa_sheet.jpg", "url": "/assets/thumbs/ep01_voz_gravada_qa_sheet.jpg", "fmt": "qa", "episodeId": "ep01-voz-gravada", "label": "EP #01 · Prancha QA (6 Quadros)", "sizeLabel": "342 KB" }
+    {
+      "file": "ep01_voz_gravada_thumb_16x9.png",
+      "url": "/assets/thumbs/ep01_voz_gravada_thumb_16x9.png",
+      "fmt": "16x9",
+      "episodeId": "ep01-voz-gravada",
+      "label": "EP #01 · Thumbnail YouTube 16:9",
+      "sizeLabel": "622 KB"
+    },
+    {
+      "file": "ep01_voz_gravada_thumb_9x16.png",
+      "url": "/assets/thumbs/ep01_voz_gravada_thumb_9x16.png",
+      "fmt": "9x16",
+      "episodeId": "ep01-voz-gravada",
+      "label": "EP #01 · Capa Shorts / Reels 9:16",
+      "sizeLabel": "1.4 MB"
+    },
+    {
+      "file": "ep01_voz_gravada_qa_sheet.jpg",
+      "url": "/assets/thumbs/ep01_voz_gravada_qa_sheet.jpg",
+      "fmt": "qa",
+      "episodeId": "ep01-voz-gravada",
+      "label": "EP #01 · Prancha QA (6 Quadros)",
+      "sizeLabel": "342 KB"
+    },
+    {
+      "file": "ep02_flamingo_cinza_thumb_16x9.png",
+      "url": "/assets/thumbs/ep02_flamingo_cinza_thumb_16x9.png",
+      "fmt": "16x9",
+      "episodeId": "ep02-flamingo-cinza",
+      "label": "EP #02 · Thumbnail YouTube 16:9",
+      "sizeLabel": "845 KB"
+    },
+    {
+      "file": "ep02_flamingo_cinza_thumb_9x16.png",
+      "url": "/assets/thumbs/ep02_flamingo_cinza_thumb_9x16.png",
+      "fmt": "9x16",
+      "episodeId": "ep02-flamingo-cinza",
+      "label": "EP #02 · Capa Shorts / Reels 9:16",
+      "sizeLabel": "2.0 MB"
+    },
+    {
+      "file": "ep02_flamingo_cinza_qa_sheet.jpg",
+      "url": "/assets/thumbs/ep02_flamingo_cinza_qa_sheet.jpg",
+      "fmt": "qa",
+      "episodeId": "ep02-flamingo-cinza",
+      "label": "EP #02 · Prancha QA (8 Quadros)",
+      "sizeLabel": "169 KB"
+    }
   ]
 }
