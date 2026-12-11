@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-11T10:19:21",
-  "updatedAtLabel": "11/12/2026 às 10:19",
+  "updatedAt": "2026-12-11T10:32:04",
+  "updatedAtLabel": "11/12/2026 às 10:32",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-11T10:49:21",
-    "nextSyncLabel": "10:49"
+    "nextSyncAt": "2026-12-11T11:02:04",
+    "nextSyncLabel": "11:02"
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
@@ -17,7 +17,7 @@
   "socialTotals": {
     "views": 5746,
     "followers": 33,
-    "likes": 335,
+    "likes": 334,
     "comments": 5,
     "onlineApis": 2
   },
@@ -37,11 +37,11 @@
       "queueLabel": "20/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "11/12/2026 às 10:19",
+        "collectedAt": "11/12/2026 às 10:32",
         "totals": {
           "followers": 33,
           "views": 5746,
-          "likes": 335,
+          "likes": 334,
           "comments": 5,
           "posts": 31,
           "onlineCount": 2
@@ -55,7 +55,7 @@
             "handle": "@linhasdefronteira",
             "followers": 19,
             "views": 4256,
-            "likes": 206,
+            "likes": 205,
             "comments": 0,
             "posts": 22,
             "topContent": [
@@ -63,8 +63,8 @@
                 "id": "UKFdnnggwxI",
                 "title": "Como surgiu o Império Português",
                 "publishedAt": "2026-12-11",
-                "views": 716,
-                "likes": 12,
+                "views": 744,
+                "likes": 11,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=UKFdnnggwxI"
               },
@@ -114,7 +114,7 @@
                 "url": "https://www.youtube.com/watch?v=zI3nEj-60eE"
               }
             ],
-            "syncedAt": "11/12/2026 10:19"
+            "syncedAt": "11/12/2026 10:32"
           },
           "instagram": {
             "platform": "instagram",
@@ -198,40 +198,40 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "11/12/2026 10:19"
+            "syncedAt": "11/12/2026 10:32"
           }
         }
       },
       "recentEpisodes": [
         {
-          "id": "imperio_portugues",
-          "title": "Como surgiu o Império Português",
-          "duration": 105.89,
-          "sizeLabel": "38.81 MB"
+          "id": "segunda_guerra_mundial",
+          "title": "Segunda Guerra Mundial — O Conflito que Moldou o Mundo Atual",
+          "duration": 92.51,
+          "sizeLabel": "46.43 MB"
         },
         {
-          "id": "fragmentacao_da_iugoslavia",
-          "title": "Como foi a fragmentação da Iugoslávia",
-          "duration": 106.34,
-          "sizeLabel": "51.68 MB"
-        },
-        {
-          "id": "guerra_dos_trinta_anos",
-          "title": "Guerra dos Trinta Anos (1618-1648)",
-          "duration": 108.08,
-          "sizeLabel": "41.26 MB"
-        },
-        {
-          "id": "imperio_britanico",
-          "title": "Como surgiu o Império Britânico",
-          "duration": 92.52,
-          "sizeLabel": "38.59 MB"
+          "id": "primeira_guerra_mundial",
+          "title": "Primeira Guerra Mundial — O Fim de Quatro Impérios",
+          "duration": 81.62,
+          "sizeLabel": "46.85 MB"
         },
         {
           "id": "por_que_portugal_nao_faz_parte_da_espanha",
           "title": "Por que Portugal não faz parte da Espanha?",
           "duration": 85.22,
           "sizeLabel": "32.33 MB"
+        },
+        {
+          "id": "por_que_existem_duas_coreias",
+          "title": "Por que existem duas Coreias?",
+          "duration": 97.57,
+          "sizeLabel": "36.66 MB"
+        },
+        {
+          "id": "por_que_a_russia_e_tao_grande",
+          "title": "Por que a Rússia é tão grande?",
+          "duration": 98.51,
+          "sizeLabel": "61.09 MB"
         }
       ]
     },
@@ -250,7 +250,7 @@
       "queueTotal": 9,
       "queueLabel": "9 ideias no backlog",
       "social": {
-        "collectedAt": "11/12/2026 às 10:19",
+        "collectedAt": "11/12/2026 às 10:32",
         "totals": {
           "followers": 0,
           "views": 0,

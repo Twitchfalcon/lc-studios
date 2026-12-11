@@ -213,7 +213,7 @@
     c.height = totalH;
     const ctx = c.getContext("2d");
 
-    ctx.fillStyle = palette.ocean || "#E3DAC4";
+    ctx.fillStyle = palette.ocean || "#F5F0E4";
     ctx.fillRect(0, 0, totalW, totalH);
 
     // Subtle ocean horizontal engraving lines across full overscan area
@@ -252,7 +252,7 @@
         }
       }
 
-      ctx.fillStyle = palette.land || "#F6F1E5";
+      ctx.fillStyle = palette.land || "#E3DAC4";
       for (const country of mapData.countries) {
         for (const ring of country.rings) {
           ctx.beginPath();
@@ -321,7 +321,7 @@
           else ctx.lineTo(x, y);
         });
         ctx.closePath();
-        ctx.fillStyle = palette.ocean || "#E3DAC4";
+        ctx.fillStyle = palette.ocean || "#F5F0E4";
         ctx.fill();
         ctx.strokeStyle = "rgba(125, 115, 95, 0.65)";
         ctx.lineWidth = 1.3;
@@ -792,6 +792,253 @@
     ctx.restore();
   }
 
+  // ---------------------------------------------------------------------------
+  // Fluid camera track (Linhas de Fronteira)
+  // Waypoints accept:
+  //   { t, lon, lat, zoom }                         absolute time
+  //   { at: "cap3_x", phase: 0.4, lon, lat, zoom }  time from narration.segmentBounds
+  //   { at: "cap3_x", offset: 1.2, ... }            seconds after speechStart
+  //   { followRoute: "r_id", zoom?, lag? }          camera rides the arrow head while it draws
+  // The track is a monotone cubic spline (lon, lat, log-zoom): it passes through each key
+  // without stopping, only easing at real direction changes and at the very ends.
+  // ---------------------------------------------------------------------------
+  function resolveWaypointTime(wp, project) {
+    if (typeof wp.t === "number") return wp.t;
+    if (!wp.at) return null;
+    const bounds = (project.narration && project.narration.segmentBounds) || [];
+    const b = bounds.find((x) => x.id === wp.at);
+    if (!b) return null;
+    const s0 = b.speechStart ?? b.start;
+    const s1 = b.speechEnd ?? b.end;
+    if (typeof wp.phase === "number") return s0 + clamp(wp.phase) * (s1 - s0);
+    return s0 + (wp.offset || 0);
+  }
+
+  function pointAlongLonLat(points, frac) {
+    if (!points || !points.length) return null;
+    if (points.length === 1) return points[0];
+    const seg = [];
+    let total = 0;
+    for (let i = 0; i < points.length - 1; i++) {
+      const [a0, b0] = points[i];
+      const [a1, b1] = points[i + 1];
+      const k = Math.cos(((b0 + b1) * 0.5 * Math.PI) / 180);
+      const d = Math.hypot((a1 - a0) * k, b1 - b0);
+      seg.push(d);
+      total += d;
+    }
+    let target = clamp(frac) * total;
+    for (let i = 0; i < seg.length; i++) {
+      if (target <= seg[i] || i === seg.length - 1) {
+        const u = seg[i] > 0 ? clamp(target / seg[i]) : 0;
+        return [
+          lerp(points[i][0], points[i + 1][0], u),
+          lerp(points[i][1], points[i + 1][1], u),
+        ];
+      }
+      target -= seg[i];
+    }
+    return points[points.length - 1];
+  }
+
+  // Map elements may be anchored to a narration chapter instead of absolute seconds:
+  //   { "at": "cap3_x", "phase": [0.1, 0.7] }  -> start/end inside that chapter's speech
+  //   cities: { "at": "cap3_x", "phase": 0.3 }  -> appearAt
+  // Absolute numbers, when present, always win.
+  function resolveChapterAnchors(project) {
+    const bounds = (project.narration && project.narration.segmentBounds) || [];
+    if (!bounds.length || !project.map) return;
+    const span = (id) => {
+      const b = bounds.find((x) => x.id === id);
+      if (!b) return null;
+      return [b.speechStart ?? b.start, b.speechEnd ?? b.end];
+    };
+    const atPhase = (s, p) => s[0] + clamp(p) * (s[1] - s[0]);
+    const fixRange = (item, defEnd) => {
+      if (!item || !item.at || typeof item.start === "number") return;
+      const s = span(item.at);
+      if (!s) return;
+      const ph = Array.isArray(item.phase) ? item.phase : [item.phase ?? 0, defEnd];
+      item.start = +atPhase(s, ph[0]).toFixed(3);
+      item.end = +atPhase(s, ph[1] ?? defEnd).toFixed(3);
+      if (item.end <= item.start + 0.3) item.end = +(item.start + 0.3).toFixed(3);
+    };
+    (project.map.territories || []).forEach((x) => fixRange(x, 0.6));
+    (project.map.routes || []).forEach((x) => fixRange(x, 0.85));
+    const acts = project.acts || {};
+    for (const key of ["act1", "act3"]) {
+      ((acts[key] && acts[key].callouts) || []).forEach((x) => fixRange(x, 1.0));
+    }
+    (project.map.cities || []).forEach((c) => {
+      if (!c.at || typeof c.appearAt === "number") return;
+      const s = span(c.at);
+      if (s) c.appearAt = +atPhase(s, typeof c.phase === "number" ? c.phase : 0.2).toFixed(3);
+    });
+  }
+
+  const _camTrackCache = { sig: null, track: null };
+
+  function buildAct3CameraTrack(project, tStart, startState) {
+    const wps = project.map.cameraWaypoints;
+    if (!wps || !wps.length) return null;
+
+    const sig = JSON.stringify([
+      wps,
+      tStart,
+      startState,
+      (project.narration && project.narration.segmentBounds) || null,
+      wps.some((w) => w.followRoute) ? project.map.routes : null,
+    ]);
+    if (_camTrackCache.sig === sig) return _camTrackCache.track;
+
+    const raw = [];
+    let lastZoom = startState.zoom;
+    const resolved = wps
+      .map((wp, idx) => ({ wp, idx, t: resolveWaypointTime(wp, project) }))
+      .filter((x) => x.wp.followRoute || x.t !== null)
+      .sort((a, b) => {
+        const ta = a.wp.followRoute ? routeStart(a.wp) : a.t;
+        const tb = b.wp.followRoute ? routeStart(b.wp) : b.t;
+        return ta - tb || a.idx - b.idx;
+      });
+
+    function routeStart(wp) {
+      const r = (project.map.routes || []).find((x) => x.id === wp.followRoute);
+      return r ? r.start : Infinity;
+    }
+
+    for (const { wp, t } of resolved) {
+      if (wp.followRoute) {
+        const r = (project.map.routes || []).find((x) => x.id === wp.followRoute);
+        if (!r || !r.points || r.points.length < 2) continue;
+        const z = wp.zoom ?? lastZoom;
+        const lag = clamp(wp.lag ?? 0.12, 0, 0.5);
+        const span = Math.max(0.3, r.end - r.start);
+        const n = Math.max(3, Math.ceil(span / 0.55) + 1);
+        for (let i = 0; i < n; i++) {
+          const u = i / (n - 1);
+          const p = clamp(easeInOutCubic(u) - lag * Math.sin(u * Math.PI));
+          const pt = pointAlongLonLat(r.points, p);
+          raw.push({ t: r.start + span * u, lon: pt[0], lat: pt[1], zoom: z, follow: true });
+        }
+        lastZoom = z;
+      } else {
+        if (typeof wp.lon !== "number" || typeof wp.lat !== "number") continue;
+        const z = wp.zoom ?? lastZoom;
+        raw.push({ t, lon: wp.lon, lat: wp.lat, zoom: z, follow: false });
+        lastZoom = z;
+      }
+    }
+
+    // Start exactly where Act 2 left the camera, so the hand-off never jumps
+    const keys = [{ t: tStart, lon: startState.lon, lat: startState.lat, zoom: startState.zoom, follow: false }];
+    raw.sort((a, b) => a.t - b.t);
+    for (const k of raw) {
+      const kt = Math.max(k.t, tStart + 0.9);
+      const prev = keys[keys.length - 1];
+      if (k.follow && !prev.follow) {
+        // Arrow starts far from where the camera is: skip early samples and
+        // "catch" the arrow mid-flight instead of whipping across the map.
+        const kk = Math.cos(((k.lat + prev.lat) * 0.5 * Math.PI) / 180);
+        const dist = Math.hypot((k.lon - prev.lon) * kk, k.lat - prev.lat);
+        const maxSpeed = 16 / Math.max(0.4, Math.min(prev.zoom, k.zoom));
+        if (dist / Math.max(0.05, kt - prev.t) > maxSpeed) continue;
+      }
+      if (kt <= prev.t + 0.25) {
+        if (keys.length > 1) keys[keys.length - 1] = { ...k, t: prev.t };
+        else keys.push({ ...k, t: prev.t + 0.9 });
+      } else {
+        keys.push({ ...k, t: kt });
+      }
+    }
+    if (keys.length < 2) return null;
+
+    const ts = keys.map((k) => k.t);
+    const ch = {
+      lon: keys.map((k) => k.lon),
+      lat: keys.map((k) => k.lat),
+      lz: keys.map((k) => Math.log(Math.max(0.05, k.zoom))),
+    };
+    const tangents = {};
+    for (const name of Object.keys(ch)) tangents[name] = monotoneTangents(ts, ch[name]);
+
+    // Long jumps between free waypoints pull back a little mid-flight (map "breathes out")
+    const dips = [];
+    for (let i = 0; i < keys.length - 1; i++) {
+      const a = keys[i];
+      const b = keys[i + 1];
+      if (a.follow && b.follow) {
+        dips.push(0);
+        continue;
+      }
+      const k = Math.cos(((a.lat + b.lat) * 0.5 * Math.PI) / 180);
+      const dist = Math.hypot((b.lon - a.lon) * k, b.lat - a.lat);
+      dips.push(Math.min(0.25, dist / 140));
+    }
+
+    const track = { ts, ch, tangents, dips };
+    _camTrackCache.sig = sig;
+    _camTrackCache.track = track;
+    return track;
+  }
+
+  function monotoneTangents(ts, vs) {
+    const n = vs.length;
+    const m = new Array(n).fill(0);
+    if (n < 3) return m;
+    const h = [];
+    const d = [];
+    for (let i = 0; i < n - 1; i++) {
+      h.push(Math.max(1e-4, ts[i + 1] - ts[i]));
+      d.push((vs[i + 1] - vs[i]) / h[i]);
+    }
+    for (let i = 1; i < n - 1; i++) {
+      if (d[i - 1] * d[i] <= 0) {
+        m[i] = 0;
+      } else {
+        const w1 = 2 * h[i] + h[i - 1];
+        const w2 = h[i] + 2 * h[i - 1];
+        m[i] = (w1 + w2) / (w1 / d[i - 1] + w2 / d[i]);
+      }
+    }
+    // Ends ease in/out (zero velocity at the very start and very end of the track)
+    m[0] = 0;
+    m[n - 1] = 0;
+    return m;
+  }
+
+  function hermite(t0, t1, v0, v1, m0, m1, t) {
+    const h = Math.max(1e-4, t1 - t0);
+    const s = clamp((t - t0) / h);
+    const s2 = s * s;
+    const s3 = s2 * s;
+    return (
+      (2 * s3 - 3 * s2 + 1) * v0 +
+      (s3 - 2 * s2 + s) * h * m0 +
+      (-2 * s3 + 3 * s2) * v1 +
+      (s3 - s2) * h * m1
+    );
+  }
+
+  function sampleCameraTrack(track, t) {
+    const { ts, ch, tangents, dips } = track;
+    const n = ts.length;
+    if (t <= ts[0]) return { lon: ch.lon[0], lat: ch.lat[0], zoom: Math.exp(ch.lz[0]) };
+    if (t >= ts[n - 1]) {
+      return { lon: ch.lon[n - 1], lat: ch.lat[n - 1], zoom: Math.exp(ch.lz[n - 1]) };
+    }
+    let i = 0;
+    while (i < n - 2 && t > ts[i + 1]) i++;
+    const out = {};
+    for (const name of ["lon", "lat", "lz"]) {
+      out[name] = hermite(ts[i], ts[i + 1], ch[name][i], ch[name][i + 1], tangents[name][i], tangents[name][i + 1], t);
+    }
+    const u = clamp((t - ts[i]) / Math.max(1e-4, ts[i + 1] - ts[i]));
+    const sn = Math.sin(u * Math.PI);
+    out.lz -= dips[i] * sn * sn;
+    return { lon: out.lon, lat: out.lat, zoom: Math.exp(out.lz) };
+  }
+
   function getCameraState(t, project) {
     const acts = project.acts;
     const tA1End = acts.act1.end || 4.0;
@@ -835,25 +1082,20 @@
       return { lon, lat, zoom, rot };
     }
 
-    // Optional multi-chapter camera waypoints during Act 3 for full-length narratives
-    const wps = project.map.cameraWaypoints;
-    if (wps && wps.length >= 2) {
-      if (t <= wps[0].t) {
-        return { lon: wps[0].lon, lat: wps[0].lat, zoom: wps[0].zoom, rot: 0 };
-      }
-      for (let i = 0; i < wps.length - 1; i++) {
-        if (t >= wps[i].t && t <= wps[i + 1].t) {
-          const p = easeInOutCubic(invLerp(wps[i].t, wps[i + 1].t, t));
-          return {
-            lon: lerp(wps[i].lon, wps[i + 1].lon, p),
-            lat: lerp(wps[i].lat, wps[i + 1].lat, p),
-            zoom: lerp(wps[i].zoom, wps[i + 1].zoom, p),
-            rot: 0,
-          };
-        }
-      }
-      const last = wps[wps.length - 1];
-      return { lon: last.lon, lat: last.lat, zoom: last.zoom, rot: 0 };
+    // Fluid multi-chapter camera track during Act 3 (continuous spline, no stop at each waypoint)
+    const track = buildAct3CameraTrack(project, tA2End, {
+      lon: act3StartLon,
+      lat: act3StartLat,
+      zoom: act3StartZoom,
+    });
+    if (track) {
+      const s = sampleCameraTrack(track, t);
+      // Gentle "breathing" so the map never freezes between moves (deterministic, tiny)
+      const breath = invLerp(tA2End, tA2End + 1.2, t);
+      const pHold = invLerp(tEndCard, dur, t);
+      const zoom = s.zoom * (1 + 0.012 * Math.sin(t * 0.43) * breath) * (1 - 0.025 * pHold);
+      const rot = 0.0035 * Math.sin(t * 0.21 + 0.6) * breath;
+      return { lon: s.lon, lat: s.lat, zoom, rot };
     }
 
     const pExp = easeInOutCubic(invLerp(tA2End, tEndCard, t));
@@ -1886,6 +2128,7 @@
 
     const resp = await fetch(projectUrl);
     PROJECT = await resp.json();
+    resolveChapterAnchors(PROJECT);
     INITIAL_PROJECT_CLONE = JSON.parse(JSON.stringify(PROJECT));
 
     // Dynamically load the region map data specified by the project
