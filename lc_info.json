@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-11T08:51:45",
-  "updatedAtLabel": "11/12/2026 às 08:51",
+  "updatedAt": "2026-12-11T09:16:38",
+  "updatedAtLabel": "11/12/2026 às 09:16",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-11T09:21:45",
-    "nextSyncLabel": "09:21"
+    "nextSyncAt": "2026-12-11T09:46:38",
+    "nextSyncLabel": "09:46"
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
@@ -17,7 +17,7 @@
   "socialTotals": {
     "views": 5736,
     "followers": 30,
-    "likes": 318,
+    "likes": 315,
     "comments": 5,
     "onlineApis": 2
   },
@@ -37,13 +37,13 @@
       "queueLabel": "20/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "11/12/2026 às 08:51",
+        "collectedAt": "11/12/2026 às 09:16",
         "totals": {
           "followers": 30,
           "views": 5736,
-          "likes": 318,
+          "likes": 315,
           "comments": 5,
-          "posts": 27,
+          "posts": 30,
           "onlineCount": 2
         },
         "platforms": {
@@ -55,9 +55,9 @@
             "handle": "@linhasdefronteira",
             "followers": 16,
             "views": 4256,
-            "likes": 190,
+            "likes": 187,
             "comments": 0,
-            "posts": 19,
+            "posts": 22,
             "topContent": [
               {
                 "id": "wwCfsng_zIo",
@@ -99,7 +99,7 @@
                 "id": "zI3nEj-60eE",
                 "title": "Por que existem duas Coreias?",
                 "publishedAt": "2026-12-08",
-                "views": 319,
+                "views": 320,
                 "likes": 14,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=zI3nEj-60eE"
@@ -108,13 +108,13 @@
                 "id": "x8ZeIDHo1g0",
                 "title": "Por que Portugal não faz parte da Espanha?",
                 "publishedAt": "2026-12-10",
-                "views": 311,
+                "views": 312,
                 "likes": 13,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=x8ZeIDHo1g0"
               }
             ],
-            "syncedAt": "11/12/2026 08:51"
+            "syncedAt": "11/12/2026 09:16"
           },
           "instagram": {
             "platform": "instagram",
@@ -198,7 +198,7 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "11/12/2026 08:51"
+            "syncedAt": "11/12/2026 09:16"
           }
         }
       },
@@ -250,7 +250,7 @@
       "queueTotal": 9,
       "queueLabel": "9 ideias no backlog",
       "social": {
-        "collectedAt": "11/12/2026 às 08:51",
+        "collectedAt": "11/12/2026 às 09:16",
         "totals": {
           "followers": 0,
           "views": 0,
