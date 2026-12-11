@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-11T13:46:40",
-  "updatedAtLabel": "11/12/2026 às 13:46",
+  "updatedAt": "2026-12-11T13:49:21",
+  "updatedAtLabel": "11/12/2026 às 13:49",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-11T14:16:40",
-    "nextSyncLabel": "14:16"
+    "nextSyncAt": "2026-12-11T14:19:21",
+    "nextSyncLabel": "14:19"
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
@@ -37,7 +37,7 @@
       "queueLabel": "20/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "11/12/2026 às 13:46",
+        "collectedAt": "11/12/2026 às 13:49",
         "totals": {
           "followers": 32,
           "views": 5862,
@@ -114,7 +114,7 @@
                 "url": "https://www.youtube.com/watch?v=zI3nEj-60eE"
               }
             ],
-            "syncedAt": "11/12/2026 13:46"
+            "syncedAt": "11/12/2026 13:49"
           },
           "instagram": {
             "platform": "instagram",
@@ -198,7 +198,7 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "11/12/2026 13:46"
+            "syncedAt": "11/12/2026 13:49"
           }
         }
       },
@@ -250,7 +250,7 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "11/12/2026 às 13:46",
+        "collectedAt": "11/12/2026 às 13:49",
         "totals": {
           "followers": 5,
           "views": 1173,
@@ -285,7 +285,7 @@
                 "id": "s8Upoo8gkQw",
                 "title": "Por que o flamingo nasce cinza?",
                 "publishedAt": "2026-12-11",
-                "views": 253,
+                "views": 270,
                 "likes": 13,
                 "comments": 1,
                 "url": "https://www.youtube.com/watch?v=s8Upoo8gkQw"
@@ -300,7 +300,7 @@
                 "url": "https://www.youtube.com/watch?v=Oht0nkaR-fE"
               }
             ],
-            "syncedAt": "11/12/2026 13:46"
+            "syncedAt": "11/12/2026 13:49"
           },
           "instagram": {
             "platform": "instagram",
