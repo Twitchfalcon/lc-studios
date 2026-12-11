@@ -909,6 +909,7 @@
             <div class="sec-title">📈 Métricas Reais das APIs (Views, Seguidores &amp; Curtidas)</div>
             <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
               <select id="metricsChannelSelect" class="lc-btn" style="padding:6px 10px;" onchange="renderChannelMetrics(this.value)">
+                <option value="geral" selected>Geral (todos os canais)</option>
                 <option value="linhas-de-fronteira">Canal: Linhas de Fronteira</option>
                 <option value="fatos-em-papel">Canal: Fatos em Papel</option>
               </select>
@@ -1205,10 +1206,63 @@
       return Number(n || 0).toLocaleString('pt-BR');
     }
 
+    // Visão "Geral": soma todos os canais em todas as redes (só plataformas online entram nos números).
+    function combinedSocial(channels) {
+      const keys = ['youtube', 'instagram', 'tiktok'];
+      const totals = { views: 0, followers: 0, likes: 0, comments: 0, posts: 0, onlineCount: 0, apiCount: 0 };
+      const platforms = {};
+      let collectedAt = '';
+      keys.forEach((k) => {
+        const online = [];
+        let total = 0;
+        channels.forEach((c) => {
+          const p = c.social && c.social.platforms && c.social.platforms[k];
+          if (!p) return;
+          total += 1;
+          if (p.status === 'online') online.push({ p, ch: c });
+        });
+        const sum = (f) => online.reduce((a, o) => a + Number(o.p[f] || 0), 0);
+        const top = online
+          .flatMap((o) => (o.p.topContent || []).map((v) => Object.assign({}, v, { title: `${v.title} · ${o.ch.name}` })))
+          .sort((a, b) => Number(b.views || 0) - Number(a.views || 0));
+        platforms[k] = online.length
+          ? {
+              status: 'online',
+              statusLabel: `${online.length} de ${total} canais`,
+              handle: online.map((o) => o.p.handle || o.p.accountName || o.ch.name).join(' + '),
+              views: sum('views'),
+              followers: sum('followers'),
+              likes: sum('likes'),
+              comments: sum('comments'),
+              posts: sum('posts'),
+              topContent: top,
+            }
+          : (() => {
+              // nenhum online: mostra o estado real de quem tem a rede configurada (ex.: token bloqueado)
+              const cfg = channels
+                .map((c) => ({ ch: c, p: c.social && c.social.platforms && c.social.platforms[k] }))
+                .find((o) => o.p && o.p.status && o.p.status !== 'not_configured');
+              return cfg
+                ? { status: cfg.p.status, statusLabel: cfg.p.statusLabel || cfg.p.status, handle: cfg.p.handle || cfg.ch.name, note: `${cfg.ch.name}: ${cfg.p.note || cfg.p.statusLabel || ''}` }
+                : { status: 'not_configured', statusLabel: 'Nenhum canal conectado', note: 'Nenhum canal tem esta rede conectada.' };
+            })();
+        totals.apiCount += total;
+      });
+      channels.forEach((c) => {
+        const t = (c.social && c.social.totals) || {};
+        ['views', 'followers', 'likes', 'comments', 'posts', 'onlineCount'].forEach((f) => { totals[f] += Number(t[f] || 0); });
+        if (c.social && c.social.collectedAt && c.social.collectedAt > collectedAt) collectedAt = c.social.collectedAt;
+      });
+      return { totals, platforms, collectedAt };
+    }
+
     function renderChannelMetrics(channelId) {
       if (!LAST_DATA) return;
-      const ch = (LAST_DATA.channels || []).find((c) => c.id === channelId) || LAST_DATA.channels[0];
-      const soc = (ch && ch.social) || { totals: {}, platforms: {} };
+      const isGeral = channelId === 'geral';
+      const ch = isGeral
+        ? { name: 'Todos os canais' }
+        : (LAST_DATA.channels || []).find((c) => c.id === channelId) || LAST_DATA.channels[0];
+      const soc = isGeral ? combinedSocial(LAST_DATA.channels || []) : (ch && ch.social) || { totals: {}, platforms: {} };
       const tot = soc.totals || {};
 
       const syncInfo = LAST_DATA.autoSync || {};
@@ -1222,7 +1276,7 @@
       document.getElementById('socLikes').textContent = fmtNum(tot.likes || 0);
       document.getElementById('socComments').textContent = fmtNum(tot.comments || 0);
       document.getElementById('socViewsSub').textContent = `${tot.posts || 0} vídeos publicados nas redes online`;
-      document.getElementById('socApisOnline').textContent = `${tot.onlineCount || 0} de 3 APIs ativas`;
+      document.getElementById('socApisOnline').textContent = `${tot.onlineCount || 0} de ${tot.apiCount || 3} APIs ativas${isGeral ? ' (todos os canais)' : ''}`;
 
       const defs = [
         { key: 'youtube', cls: 'yt', icon: '▶', title: 'YouTube' },
@@ -1297,7 +1351,7 @@
       document.getElementById('kpiTotalDuration').textContent = fmtDuration(totalSec);
 
       const sel = document.getElementById('metricsChannelSelect');
-      renderChannelMetrics(sel ? sel.value : 'linhas-de-fronteira');
+      renderChannelMetrics(sel ? sel.value : 'geral');
 
       // Card 1 — Linhas de Fronteira
       document.getElementById('ldfVideos').textContent = String(ldf.videosReady || 0);
