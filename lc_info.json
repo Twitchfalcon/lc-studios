@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-11T08:49:21",
-  "updatedAtLabel": "11/12/2026 às 08:49",
+  "updatedAt": "2026-12-11T08:51:45",
+  "updatedAtLabel": "11/12/2026 às 08:51",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-11T09:19:21",
-    "nextSyncLabel": "09:19"
+    "nextSyncAt": "2026-12-11T09:21:45",
+    "nextSyncLabel": "09:21"
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
@@ -30,14 +30,14 @@
       "style": "Editorial Vox · Mapas Reais 2.5D",
       "format": "9:16 Full HD · 30fps",
       "voiceSystem": "PT-BR Neural (Antonio) + Trilha & SFX",
-      "videosReady": 21,
-      "totalDurationSec": 1920.2,
+      "videosReady": 24,
+      "totalDurationSec": 2240.5,
       "queueDone": 20,
       "queueTotal": 92,
       "queueLabel": "20/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "11/12/2026 às 08:49",
+        "collectedAt": "11/12/2026 às 08:51",
         "totals": {
           "followers": 30,
           "views": 5736,
@@ -114,7 +114,7 @@
                 "url": "https://www.youtube.com/watch?v=x8ZeIDHo1g0"
               }
             ],
-            "syncedAt": "11/12/2026 08:49"
+            "syncedAt": "11/12/2026 08:51"
           },
           "instagram": {
             "platform": "instagram",
@@ -198,11 +198,29 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "11/12/2026 08:49"
+            "syncedAt": "11/12/2026 08:51"
           }
         }
       },
       "recentEpisodes": [
+        {
+          "id": "imperio_portugues",
+          "title": "Como surgiu o Império Português",
+          "duration": 105.89,
+          "sizeLabel": "38.81 MB"
+        },
+        {
+          "id": "fragmentacao_da_iugoslavia",
+          "title": "Como foi a fragmentação da Iugoslávia",
+          "duration": 106.34,
+          "sizeLabel": "51.68 MB"
+        },
+        {
+          "id": "guerra_dos_trinta_anos",
+          "title": "Guerra dos Trinta Anos (1618-1648)",
+          "duration": 108.08,
+          "sizeLabel": "41.26 MB"
+        },
         {
           "id": "imperio_britanico",
           "title": "Como surgiu o Império Britânico",
@@ -214,24 +232,6 @@
           "title": "Por que Portugal não faz parte da Espanha?",
           "duration": 85.22,
           "sizeLabel": "32.33 MB"
-        },
-        {
-          "id": "as_cruzadas",
-          "title": "As Cruzadas (1095-1291)",
-          "duration": 84.85,
-          "sizeLabel": "63.03 MB"
-        },
-        {
-          "id": "imperio_bizantino",
-          "title": "Como surgiu o Império Bizantino",
-          "duration": 82.8,
-          "sizeLabel": "37.14 MB"
-        },
-        {
-          "id": "dissolucao_da_uniao_sovietica",
-          "title": "Como foi a dissolução da União Soviética",
-          "duration": 80.82,
-          "sizeLabel": "39.01 MB"
         }
       ]
     },
@@ -250,7 +250,7 @@
       "queueTotal": 9,
       "queueLabel": "9 ideias no backlog",
       "social": {
-        "collectedAt": "11/12/2026 às 08:49",
+        "collectedAt": "11/12/2026 às 08:51",
         "totals": {
           "followers": 0,
           "views": 0,

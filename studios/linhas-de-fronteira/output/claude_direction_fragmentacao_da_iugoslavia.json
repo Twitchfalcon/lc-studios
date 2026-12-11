@@ -1,0 +1,464 @@
+{
+  "id": "fragmentacao_da_iugoslavia",
+  "youtubeTitle": "Como foi a fragmentação da Iugoslávia",
+  "playlist": "Curiosidades Geopolíticas",
+  "portrait": {
+    "filename": "tito_cutout.png",
+    "prompt": "Retrato histórico fiel do marechal Josip Broz Tito, presidente da Iugoslávia, por volta de 1970-1975. Busto em três quartos, olhando levemente para a esquerda, expressão séria e confiante. Cabelo grisalho penteado para trás e rosto bem barbeado. Usa farda de marechal cinza-grafite escura, com dragonas douradas, gola bordada com folhas de carvalho douradas e uma fileira contida de condecorações no peito. Estilo de fotografia editorial de imprensa retocada, em halftone com sépia documental, grão de arquivo de jornal, sombras suaves e contraste moderado. Fundo branco sólido puro (#FFFFFF), uniforme e liso, com margens limpas ao redor da figura. Sem texto, sem letras, sem logotipo, sem borda, sem moldura, sem vinheta e sem sombra projetada no fundo."
+  },
+  "thumbnail": {
+    "badge": "1991–2008",
+    "line1": "UM PAÍS",
+    "line2": "VIROU SETE",
+    "subline": "Como a Iugoslávia se despedaçou nos Bálcãs"
+  },
+  "narrationSegments": [
+    {
+      "id": "cap1_estopim",
+      "start": 0.65,
+      "rate": "+0%",
+      "text": "Em 1980, morre Josip Broz Tito, o homem que mantinha a Iugoslávia de pé. Era um país com seis repúblicas, várias línguas, três religiões e dois alfabetos sob uma única bandeira."
+    },
+    {
+      "id": "cap2_virada",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "Sem Tito, a crise econômica abriu espaço para o nacionalismo. Em Belgrado, Slobodan Milošević prometia defender os sérvios onde quer que estivessem. A federação virou uma disputa por território."
+    },
+    {
+      "id": "cap3_independencias",
+      "gapBefore": 0.5,
+      "rate": "+0%",
+      "text": "Em junho de 1991, Eslovênia e Croácia declararam independência. A Eslovênia saiu após dez dias de guerra. Na Croácia, o Exército Iugoslavo arrasou Vukovar e cercou Dubrovnik. A Macedônia partiu em paz."
+    },
+    {
+      "id": "cap4_bosnia",
+      "gapBefore": 0.5,
+      "rate": "+0%",
+      "text": "Em 1992 foi a vez da Bósnia, a república mais misturada de todas. Sarajevo passou quase quatro anos sitiada. Em Srebrenica, em 1995, cerca de oito mil homens e meninos muçulmanos bósnios foram massacrados."
+    },
+    {
+      "id": "cap5_kosovo",
+      "gapBefore": 0.5,
+      "rate": "+0%",
+      "text": "O Acordo de Dayton encerrou a guerra na Bósnia no fim de 1995. Mas em 1999 o conflito chegou ao Kosovo, e a OTAN bombardeou a Sérvia por setenta e oito dias."
+    },
+    {
+      "id": "cap6_impacto",
+      "gapBefore": 0.5,
+      "rate": "+0%",
+      "text": "Ao todo, as guerras iugoslavas deixaram cerca de cento e quarenta mil mortos e milhões de deslocados. Foi o conflito mais sangrento da Europa desde a Segunda Guerra Mundial."
+    },
+    {
+      "id": "cap7_conclusao",
+      "gapBefore": 0.6,
+      "rate": "+0%",
+      "text": "Em 2006, Montenegro se separou da Sérvia. Em 2008, o Kosovo declarou independência, que a Sérvia ainda contesta. Assim terminou a Iugoslávia: um país que virou sete, e um alerta sobre o que acontece quando o nacionalismo vence a convivência."
+    }
+  ],
+  "assets": {
+    "documentStamp": "ARQUIVO FEDERAL",
+    "documentTitle": "Constituição da RSFI de 1974",
+    "documentExcerpt": "As repúblicas e as províncias autônomas exercem seus direitos soberanos... Após o presidente vitalício, a chefia do Estado passa a uma presidência coletiva com rodízio anual entre as repúblicas.",
+    "documentMeta": "Belgrado · 21 fev. 1974 · República Socialista Federativa da Iugoslávia"
+  },
+  "acts": {
+    "act1": {
+      "atlasHeader": "ATLAS DOS BÁLCÃS · 1980",
+      "regionLabel": "REPÚBLICA SOCIALISTA FEDERATIVA DA IUGOSLÁVIA",
+      "coordinates": "44°49′N · 20°27′E",
+      "bigYear": "1980",
+      "caption": "Belgrado, capital de uma federação de seis repúblicas e duas províncias autônomas",
+      "callout": {
+        "kicker": "4 DE MAIO DE 1980",
+        "headline": "MORRE TITO",
+        "sub": "6 repúblicas · 3 religiões · 2 alfabetos · ~22 milhões de habitantes"
+      }
+    },
+    "act2": {
+      "initialTag": "FEDERAÇÃO SOCIALISTA",
+      "initialName": "IRMANDADE E UNIDADE",
+      "finalName": "NAÇÕES EM GUERRA",
+      "roleTag": "JOSIP BROZ TITO · PRESIDENTE VITALÍCIO (1953–1980)"
+    },
+    "act3": {
+      "mapHeader": "BÁLCÃS OCIDENTAIS · 1991–2008",
+      "mapTitle": "O FIM DA IUGOSLÁVIA",
+      "legendAttacker": "Sérvia e Montenegro (Exército Iugoslavo)",
+      "legendTerritory": "Repúblicas que se separaram",
+      "legendRoutes": "Ofensivas militares",
+      "legendDashed": "Cercos e bombardeios aéreos",
+      "finalTitle": "UM PAÍS VIROU SETE",
+      "finalSubtitle": "Eslovênia · Croácia · Bósnia · Sérvia · Montenegro · Macedônia do Norte · Kosovo",
+      "endDocStamp": "PAZ ASSINADA",
+      "endDocTitle": "Acordo de Dayton",
+      "endDocExcerpt": "Acordo-Quadro Geral para a Paz na Bósnia e Herzegovina: as Partes respeitarão plenamente a igualdade soberana umas das outras e resolverão suas disputas por meios pacíficos.",
+      "endDocMeta": "Rubricado em Dayton (EUA), 21 nov. 1995 · Assinado em Paris, 14 dez. 1995",
+      "yearStart": 1991,
+      "yearEnd": 2008,
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "JUNHO DE 1991",
+          "headline": "GUERRA DOS DEZ DIAS",
+          "sub": "A Eslovênia rompe com Belgrado e sai praticamente intacta"
+        },
+        {
+          "style": "note",
+          "kicker": "CROÁCIA · 1991",
+          "headline": "VUKOVAR CAI APÓS 87 DIAS",
+          "sub": "A cidade às margens do Danúbio é reduzida a escombros"
+        },
+        {
+          "style": "note",
+          "kicker": "BÓSNIA · 1992–1996",
+          "headline": "CERCO DE SARAJEVO",
+          "sub": "Quase 1.425 dias sob fogo de artilharia e franco-atiradores"
+        },
+        {
+          "style": "stat",
+          "kicker": "SREBRENICA · JULHO DE 1995",
+          "headline": "~8 MIL MORTOS",
+          "sub": "O pior massacre na Europa desde 1945, reconhecido como genocídio"
+        },
+        {
+          "style": "note",
+          "kicker": "KOSOVO · 1999",
+          "headline": "78 DIAS DE BOMBARDEIOS",
+          "sub": "A OTAN ataca a Sérvia sem aval do Conselho de Segurança da ONU"
+        },
+        {
+          "style": "stat",
+          "kicker": "GUERRAS IUGOSLAVAS · 1991–2001",
+          "headline": "~140 MIL MORTOS",
+          "sub": "E milhões de deslocados pelos Bálcãs e pela Europa"
+        }
+      ]
+    }
+  },
+  "map": {
+    "focusCountry": "Serbia",
+    "projection": {
+      "minLon": 12,
+      "maxLon": 25,
+      "minLat": 39.5,
+      "maxLat": 48
+    },
+    "focusPoint": {
+      "lon": 18.6,
+      "lat": 44.2
+    },
+    "mountainBelts": [
+      {
+        "lon": 17.6,
+        "lat": 43.9,
+        "rx": 150,
+        "ry": 30,
+        "rot": -0.62,
+        "label": "Alpes Dináricos"
+      },
+      {
+        "lon": 14.3,
+        "lat": 46.4,
+        "rx": 70,
+        "ry": 18,
+        "rot": 0.0,
+        "label": "Alpes Julianos"
+      },
+      {
+        "lon": 22.3,
+        "lat": 44.9,
+        "rx": 60,
+        "ry": 18,
+        "rot": 0.9,
+        "label": "Cárpatos"
+      },
+      {
+        "lon": 20.8,
+        "lat": 42.3,
+        "rx": 55,
+        "ry": 16,
+        "rot": -0.3,
+        "label": "Montes Šar"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "Mar Adriático",
+        "lon": 15.6,
+        "lat": 42.9,
+        "size": 18,
+        "italic": true
+      },
+      {
+        "text": "Mar Jônico",
+        "lon": 18.6,
+        "lat": 39.9,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "Rio Danúbio",
+        "lon": 20.0,
+        "lat": 45.55,
+        "size": 13,
+        "italic": true
+      },
+      {
+        "text": "Rio Sava",
+        "lon": 17.4,
+        "lat": 45.25,
+        "size": 12,
+        "italic": true
+      },
+      {
+        "text": "Rio Drina",
+        "lon": 19.35,
+        "lat": 43.75,
+        "size": 11,
+        "italic": true
+      },
+      {
+        "text": "Planície Panônica",
+        "lon": 19.6,
+        "lat": 46.4,
+        "size": 13,
+        "italic": false
+      }
+    ],
+    "territories": [
+      {
+        "id": "t_servia_montenegro",
+        "label": "Sérvia e Montenegro · Exército Iugoslavo (JNA)",
+        "year": "1991",
+        "role": "attacker",
+        "revealDir": "fade",
+        "countries": [
+          "Serbia",
+          "Montenegro",
+          "Kosovo"
+        ]
+      },
+      {
+        "id": "t_eslovenia",
+        "label": "Eslovênia · independência",
+        "year": "1991",
+        "role": "attacked",
+        "revealDir": "west",
+        "countries": [
+          "Slovenia"
+        ]
+      },
+      {
+        "id": "t_croacia",
+        "label": "Croácia · guerra de independência",
+        "year": "1991–1995",
+        "role": "attacked",
+        "revealDir": "west",
+        "countries": [
+          "Croatia"
+        ]
+      },
+      {
+        "id": "t_macedonia",
+        "label": "Macedônia do Norte · saída pacífica",
+        "year": "1991",
+        "role": "allied",
+        "revealDir": "south",
+        "countries": [
+          "North Macedonia"
+        ]
+      },
+      {
+        "id": "t_bosnia",
+        "label": "Bósnia e Herzegovina · guerra",
+        "year": "1992–1995",
+        "role": "attacked",
+        "revealDir": "west",
+        "countries": [
+          "Bosnia and Herz."
+        ]
+      },
+      {
+        "id": "t_kosovo",
+        "label": "Kosovo · guerra e intervenção da OTAN",
+        "year": "1998–1999",
+        "role": "attacked",
+        "revealDir": "south",
+        "countries": [
+          "Kosovo"
+        ]
+      },
+      {
+        "id": "t_montenegro",
+        "label": "Montenegro · independência",
+        "year": "2006",
+        "role": "attacked",
+        "revealDir": "south",
+        "countries": [
+          "Montenegro"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "r_vukovar",
+        "label": "Ofensiva do JNA sobre Vukovar (1991)",
+        "style": "solid",
+        "points": [
+          [
+            20.46,
+            44.82
+          ],
+          [
+            19.85,
+            45.18
+          ],
+          [
+            19.0,
+            45.35
+          ]
+        ]
+      },
+      {
+        "id": "r_dubrovnik",
+        "label": "Cerco de Dubrovnik (1991)",
+        "style": "dashed",
+        "points": [
+          [
+            19.26,
+            42.44
+          ],
+          [
+            18.7,
+            42.48
+          ],
+          [
+            18.09,
+            42.65
+          ]
+        ]
+      },
+      {
+        "id": "r_sarajevo",
+        "label": "Cerco de Sarajevo (1992–1996)",
+        "style": "solid",
+        "points": [
+          [
+            20.46,
+            44.82
+          ],
+          [
+            19.55,
+            44.45
+          ],
+          [
+            18.41,
+            43.86
+          ]
+        ]
+      },
+      {
+        "id": "r_kosovo",
+        "label": "Ofensiva sérvia no Kosovo (1998–1999)",
+        "style": "solid",
+        "points": [
+          [
+            20.46,
+            44.82
+          ],
+          [
+            20.95,
+            43.7
+          ],
+          [
+            21.17,
+            42.67
+          ]
+        ]
+      },
+      {
+        "id": "r_otan",
+        "label": "Bombardeio da OTAN a partir da Itália (1999)",
+        "style": "dashed",
+        "points": [
+          [
+            12.6,
+            46.03
+          ],
+          [
+            16.4,
+            45.3
+          ],
+          [
+            20.46,
+            44.82
+          ]
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "Belgrado",
+        "lon": 20.46,
+        "lat": 44.82,
+        "major": true
+      },
+      {
+        "name": "Zagreb",
+        "lon": 15.98,
+        "lat": 45.81,
+        "major": true
+      },
+      {
+        "name": "Liubliana",
+        "lon": 14.51,
+        "lat": 46.06,
+        "major": true
+      },
+      {
+        "name": "Sarajevo",
+        "lon": 18.41,
+        "lat": 43.86,
+        "major": true
+      },
+      {
+        "name": "Escópia",
+        "lon": 21.43,
+        "lat": 42.0,
+        "major": false
+      },
+      {
+        "name": "Podgorica",
+        "lon": 19.26,
+        "lat": 42.44,
+        "major": false
+      },
+      {
+        "name": "Pristina",
+        "lon": 21.17,
+        "lat": 42.67,
+        "major": false
+      },
+      {
+        "name": "Vukovar",
+        "lon": 19.0,
+        "lat": 45.35,
+        "major": false
+      },
+      {
+        "name": "Srebrenica",
+        "lon": 19.3,
+        "lat": 44.1,
+        "major": false
+      },
+      {
+        "name": "Dubrovnik",
+        "lon": 18.09,
+        "lat": 42.65,
+        "major": false
+      }
+    ]
+  },
+  "youtubeDescription": "TÍTULOS SUGERIDOS:\n1. Como foi a fragmentação da Iugoslávia\n2. Como um país virou sete: o fim da Iugoslávia\n3. Por que a Iugoslávia deixou de existir?\n4. Do Tito a Dayton: como a Iugoslávia se despedaçou\n5. As guerras que apagaram a Iugoslávia do mapa\n\n====================================================================\nDESCRIÇÃO BASE:\n====================================================================\n\nUm país com seis repúblicas, três religiões e dois alfabetos sob uma só bandeira. Em menos de 30 anos, ele virou sete.\n\nNeste episódio do Linhas de Fronteira, mostramos no mapa real dos Bálcãs como a Iugoslávia se fragmentou: da morte de Tito em 1980 à independência do Kosovo em 2008.\n\nO que você vai ver:\n• Como Tito manteve unidos povos tão diferentes, e por que tudo desabou depois da morte dele\n• A crise econômica e o nacionalismo de Slobodan Milošević\n• 1991: Eslovênia e Croácia declaram independência, com a Guerra dos Dez Dias, a queda de Vukovar e o cerco de Dubrovnik\n• A saída pacífica da Macedônia\n• 1992–1995: a Guerra da Bósnia, o cerco de Sarajevo e o genocídio de Srebrenica\n• O Acordo de Dayton e o fim da guerra na Bósnia\n• 1999: a guerra do Kosovo e os 78 dias de bombardeios da OTAN\n• Cerca de 140 mil mortos e milhões de deslocados, o conflito mais sangrento da Europa desde 1945\n• 2006 e 2008: a separação de Montenegro e a independência do Kosovo, que a Sérvia ainda contesta\n\nNo fim, sete Estados ocupam o espaço onde antes existia a Iugoslávia: Eslovênia, Croácia, Bósnia e Herzegovina, Sérvia, Montenegro, Macedônia do Norte e Kosovo.\n\n📍 Linhas de Fronteira: guerras, impérios e geopolítica em mapas.\nSe você curtiu, deixe o like, inscreva-se no canal e ative o sininho para não perder os próximos episódios de Curiosidades Geopolíticas. Conte nos comentários qual fronteira você quer ver explicada no próximo vídeo!\n\n#Iugoslavia #Balcas #Geopolitica #HistoriaEmMapas #GuerraDaBosnia #Kosovo #Tito #Sarajevo #Srebrenica #HistoriaDaEuropa #LinhasDeFronteira #Shorts"
+}

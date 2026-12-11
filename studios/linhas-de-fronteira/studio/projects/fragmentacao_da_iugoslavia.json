@@ -1,0 +1,1877 @@
+{
+  "id": "fragmentacao_da_iugoslavia",
+  "title": "Como foi a fragmentação da Iugoslávia",
+  "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+  "duration": 106.34,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitles": {
+    "enabled": true
+  },
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#E3DAC4",
+    "land": "#F6F1E5",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "Em 1980, morre Josip Broz Tito, o homem que mantinha a Iugoslávia de pé. Era um país com seis repúblicas, várias línguas, três religiões e dois alfabetos sob uma única bandeira. Sem Tito, a crise econômica abriu espaço para o nacionalismo. Em Belgrado, Slobodan Milošević prometia defender os sérvios onde quer que estivessem. A federação virou uma disputa por território. Em junho de 1991, Eslovênia e Croácia declararam independência. A Eslovênia saiu após dez dias de guerra. Na Croácia, o Exército Iugoslavo arrasou Vukovar e cercou Dubrovnik. A Macedônia partiu em paz. Em 1992 foi a vez da Bósnia, a república mais misturada de todas. Sarajevo passou quase quatro anos sitiada. Em Srebrenica, em 1995, cerca de oito mil homens e meninos muçulmanos bósnios foram massacrados. O Acordo de Dayton encerrou a guerra na Bósnia no fim de 1995. Mas em 1999 o conflito chegou ao Kosovo, e a OTAN bombardeou a Sérvia por setenta e oito dias. Ao todo, as guerras iugoslavas deixaram cerca de cento e quarenta mil mortos e milhões de deslocados. Foi o conflito mais sangrento da Europa desde a Segunda Guerra Mundial. Em 2006, Montenegro se separou da Sérvia. Em 2008, o Kosovo declarou independência, que a Sérvia ainda contesta. Assim terminou a Iugoslávia: um país que virou sete, e um alerta sobre o que acontece quando o nacionalismo vence a convivência.",
+    "voice": "pt-BR-AntonioNeural",
+    "rate": "+0%",
+    "pitch": "-2Hz",
+    "leadIn": 0.65,
+    "autoDuration": true,
+    "segments": [
+      {
+        "id": "cap1_estopim",
+        "start": 0.65,
+        "rate": "+0%",
+        "text": "Em 1980, morre Josip Broz Tito, o homem que mantinha a Iugoslávia de pé. Era um país com seis repúblicas, várias línguas, três religiões e dois alfabetos sob uma única bandeira."
+      },
+      {
+        "id": "cap2_virada",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Sem Tito, a crise econômica abriu espaço para o nacionalismo. Em Belgrado, Slobodan Milošević prometia defender os sérvios onde quer que estivessem. A federação virou uma disputa por território."
+      },
+      {
+        "id": "cap3_independencias",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Em junho de 1991, Eslovênia e Croácia declararam independência. A Eslovênia saiu após dez dias de guerra. Na Croácia, o Exército Iugoslavo arrasou Vukovar e cercou Dubrovnik. A Macedônia partiu em paz."
+      },
+      {
+        "id": "cap4_bosnia",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Em 1992 foi a vez da Bósnia, a república mais misturada de todas. Sarajevo passou quase quatro anos sitiada. Em Srebrenica, em 1995, cerca de oito mil homens e meninos muçulmanos bósnios foram massacrados."
+      },
+      {
+        "id": "cap5_kosovo",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "O Acordo de Dayton encerrou a guerra na Bósnia no fim de 1995. Mas em 1999 o conflito chegou ao Kosovo, e a OTAN bombardeou a Sérvia por setenta e oito dias."
+      },
+      {
+        "id": "cap6_impacto",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Ao todo, as guerras iugoslavas deixaram cerca de cento e quarenta mil mortos e milhões de deslocados. Foi o conflito mais sangrento da Europa desde a Segunda Guerra Mundial."
+      },
+      {
+        "id": "cap7_conclusao",
+        "gapBefore": 0.6,
+        "rate": "+0%",
+        "text": "Em 2006, Montenegro se separou da Sérvia. Em 2008, o Kosovo declarou independência, que a Sérvia ainda contesta. Assim terminou a Iugoslávia: um país que virou sete, e um alerta sobre o que acontece quando o nacionalismo vence a convivência."
+      }
+    ],
+    "audioFile": "assets/audio/fragmentacao_da_iugoslavia_narration.mp3",
+    "mixAudioFile": "assets/audio/fragmentacao_da_iugoslavia_mix.mp3",
+    "wordTimings": [
+      {
+        "word": "Em",
+        "start": 0.75,
+        "end": 1.237
+      },
+      {
+        "word": "1980",
+        "start": 1.237,
+        "end": 2.212
+      },
+      {
+        "word": "morre",
+        "start": 2.475,
+        "end": 2.762
+      },
+      {
+        "word": "Josip",
+        "start": 2.775,
+        "end": 3.2
+      },
+      {
+        "word": "Broz",
+        "start": 3.212,
+        "end": 3.538
+      },
+      {
+        "word": "Tito",
+        "start": 3.55,
+        "end": 3.938
+      },
+      {
+        "word": "o",
+        "start": 4.137,
+        "end": 4.225
+      },
+      {
+        "word": "homem",
+        "start": 4.237,
+        "end": 4.563
+      },
+      {
+        "word": "que",
+        "start": 4.575,
+        "end": 4.675
+      },
+      {
+        "word": "mantinha",
+        "start": 4.687,
+        "end": 5.1
+      },
+      {
+        "word": "a",
+        "start": 5.113,
+        "end": 5.138
+      },
+      {
+        "word": "Iugoslávia",
+        "start": 5.15,
+        "end": 5.788
+      },
+      {
+        "word": "de",
+        "start": 5.8,
+        "end": 5.913
+      },
+      {
+        "word": "pé",
+        "start": 5.925,
+        "end": 6.175
+      },
+      {
+        "word": "Era",
+        "start": 7.038,
+        "end": 7.238
+      },
+      {
+        "word": "um",
+        "start": 7.25,
+        "end": 7.312
+      },
+      {
+        "word": "país",
+        "start": 7.325,
+        "end": 7.663
+      },
+      {
+        "word": "com",
+        "start": 7.675,
+        "end": 7.85
+      },
+      {
+        "word": "seis",
+        "start": 7.863,
+        "end": 8.1
+      },
+      {
+        "word": "repúblicas",
+        "start": 8.113,
+        "end": 8.838
+      },
+      {
+        "word": "várias",
+        "start": 9.062,
+        "end": 9.475
+      },
+      {
+        "word": "línguas",
+        "start": 9.488,
+        "end": 9.937
+      },
+      {
+        "word": "três",
+        "start": 10.1,
+        "end": 10.362
+      },
+      {
+        "word": "religiões",
+        "start": 10.375,
+        "end": 10.912
+      },
+      {
+        "word": "e",
+        "start": 10.925,
+        "end": 11.05
+      },
+      {
+        "word": "dois",
+        "start": 11.062,
+        "end": 11.3
+      },
+      {
+        "word": "alfabetos",
+        "start": 11.312,
+        "end": 11.988
+      },
+      {
+        "word": "sob",
+        "start": 12.0,
+        "end": 12.212
+      },
+      {
+        "word": "uma",
+        "start": 12.225,
+        "end": 12.375
+      },
+      {
+        "word": "única",
+        "start": 12.388,
+        "end": 12.738
+      },
+      {
+        "word": "bandeira",
+        "start": 12.75,
+        "end": 13.238
+      },
+      {
+        "word": "Sem",
+        "start": 14.042,
+        "end": 14.38
+      },
+      {
+        "word": "Tito",
+        "start": 14.392,
+        "end": 14.829
+      },
+      {
+        "word": "a",
+        "start": 14.942,
+        "end": 15.029
+      },
+      {
+        "word": "crise",
+        "start": 15.042,
+        "end": 15.355
+      },
+      {
+        "word": "econômica",
+        "start": 15.367,
+        "end": 15.917
+      },
+      {
+        "word": "abriu",
+        "start": 15.93,
+        "end": 16.167
+      },
+      {
+        "word": "espaço",
+        "start": 16.179,
+        "end": 16.63
+      },
+      {
+        "word": "para",
+        "start": 16.642,
+        "end": 16.817
+      },
+      {
+        "word": "o",
+        "start": 16.83,
+        "end": 16.842
+      },
+      {
+        "word": "nacionalismo",
+        "start": 16.855,
+        "end": 17.642
+      },
+      {
+        "word": "Em",
+        "start": 18.504,
+        "end": 18.617
+      },
+      {
+        "word": "Belgrado",
+        "start": 18.63,
+        "end": 19.179
+      },
+      {
+        "word": "Slobodan",
+        "start": 19.467,
+        "end": 19.98
+      },
+      {
+        "word": "Milošević",
+        "start": 19.992,
+        "end": 20.442
+      },
+      {
+        "word": "prometia",
+        "start": 20.455,
+        "end": 20.967
+      },
+      {
+        "word": "defender",
+        "start": 20.979,
+        "end": 21.404
+      },
+      {
+        "word": "os",
+        "start": 21.417,
+        "end": 21.517
+      },
+      {
+        "word": "sérvios",
+        "start": 21.53,
+        "end": 21.917
+      },
+      {
+        "word": "onde",
+        "start": 21.929,
+        "end": 22.242
+      },
+      {
+        "word": "quer",
+        "start": 22.254,
+        "end": 22.517
+      },
+      {
+        "word": "que",
+        "start": 22.53,
+        "end": 22.642
+      },
+      {
+        "word": "estivessem",
+        "start": 22.655,
+        "end": 23.305
+      },
+      {
+        "word": "A",
+        "start": 24.167,
+        "end": 24.292
+      },
+      {
+        "word": "federação",
+        "start": 24.305,
+        "end": 24.93
+      },
+      {
+        "word": "virou",
+        "start": 24.942,
+        "end": 25.18
+      },
+      {
+        "word": "uma",
+        "start": 25.192,
+        "end": 25.329
+      },
+      {
+        "word": "disputa",
+        "start": 25.342,
+        "end": 25.88
+      },
+      {
+        "word": "por",
+        "start": 25.892,
+        "end": 26.054
+      },
+      {
+        "word": "território",
+        "start": 26.067,
+        "end": 26.63
+      },
+      {
+        "word": "Em",
+        "start": 27.415,
+        "end": 27.59
+      },
+      {
+        "word": "junho",
+        "start": 27.602,
+        "end": 27.99
+      },
+      {
+        "word": "de",
+        "start": 28.003,
+        "end": 28.115
+      },
+      {
+        "word": "1991",
+        "start": 28.127,
+        "end": 29.465
+      },
+      {
+        "word": "Eslovênia",
+        "start": 29.79,
+        "end": 30.39
+      },
+      {
+        "word": "e",
+        "start": 30.402,
+        "end": 30.452
+      },
+      {
+        "word": "Croácia",
+        "start": 30.465,
+        "end": 30.94
+      },
+      {
+        "word": "declararam",
+        "start": 30.953,
+        "end": 31.49
+      },
+      {
+        "word": "independência",
+        "start": 31.503,
+        "end": 32.253
+      },
+      {
+        "word": "A",
+        "start": 33.115,
+        "end": 33.227
+      },
+      {
+        "word": "Eslovênia",
+        "start": 33.24,
+        "end": 33.828
+      },
+      {
+        "word": "saiu",
+        "start": 33.84,
+        "end": 34.203
+      },
+      {
+        "word": "após",
+        "start": 34.215,
+        "end": 34.578
+      },
+      {
+        "word": "dez",
+        "start": 34.59,
+        "end": 34.89
+      },
+      {
+        "word": "dias",
+        "start": 34.903,
+        "end": 35.203
+      },
+      {
+        "word": "de",
+        "start": 35.215,
+        "end": 35.315
+      },
+      {
+        "word": "guerra",
+        "start": 35.327,
+        "end": 35.753
+      },
+      {
+        "word": "Na",
+        "start": 36.615,
+        "end": 36.803
+      },
+      {
+        "word": "Croácia",
+        "start": 36.815,
+        "end": 37.365
+      },
+      {
+        "word": "o",
+        "start": 37.653,
+        "end": 37.753
+      },
+      {
+        "word": "Exército",
+        "start": 37.765,
+        "end": 38.34
+      },
+      {
+        "word": "Iugoslavo",
+        "start": 38.352,
+        "end": 38.94
+      },
+      {
+        "word": "arrasou",
+        "start": 38.952,
+        "end": 39.34
+      },
+      {
+        "word": "Vukovar",
+        "start": 39.352,
+        "end": 39.84
+      },
+      {
+        "word": "e",
+        "start": 39.852,
+        "end": 39.89
+      },
+      {
+        "word": "cercou",
+        "start": 39.903,
+        "end": 40.29
+      },
+      {
+        "word": "Dubrovnik",
+        "start": 40.303,
+        "end": 40.928
+      },
+      {
+        "word": "A",
+        "start": 41.79,
+        "end": 41.877
+      },
+      {
+        "word": "Macedônia",
+        "start": 41.89,
+        "end": 42.527
+      },
+      {
+        "word": "partiu",
+        "start": 42.54,
+        "end": 42.927
+      },
+      {
+        "word": "em",
+        "start": 42.94,
+        "end": 43.053
+      },
+      {
+        "word": "paz",
+        "start": 43.065,
+        "end": 43.49
+      },
+      {
+        "word": "Em",
+        "start": 44.239,
+        "end": 44.785
+      },
+      {
+        "word": "1992",
+        "start": 44.785,
+        "end": 45.877
+      },
+      {
+        "word": "foi",
+        "start": 45.889,
+        "end": 46.064
+      },
+      {
+        "word": "a",
+        "start": 46.077,
+        "end": 46.164
+      },
+      {
+        "word": "vez",
+        "start": 46.177,
+        "end": 46.389
+      },
+      {
+        "word": "da",
+        "start": 46.402,
+        "end": 46.514
+      },
+      {
+        "word": "Bósnia",
+        "start": 46.527,
+        "end": 46.977
+      },
+      {
+        "word": "a",
+        "start": 47.239,
+        "end": 47.302
+      },
+      {
+        "word": "república",
+        "start": 47.314,
+        "end": 47.926
+      },
+      {
+        "word": "mais",
+        "start": 47.939,
+        "end": 48.164
+      },
+      {
+        "word": "misturada",
+        "start": 48.176,
+        "end": 48.726
+      },
+      {
+        "word": "de",
+        "start": 48.739,
+        "end": 48.889
+      },
+      {
+        "word": "todas",
+        "start": 48.902,
+        "end": 49.414
+      },
+      {
+        "word": "Sarajevo",
+        "start": 50.277,
+        "end": 50.964
+      },
+      {
+        "word": "passou",
+        "start": 50.977,
+        "end": 51.289
+      },
+      {
+        "word": "quase",
+        "start": 51.301,
+        "end": 51.689
+      },
+      {
+        "word": "quatro",
+        "start": 51.701,
+        "end": 52.126
+      },
+      {
+        "word": "anos",
+        "start": 52.139,
+        "end": 52.401
+      },
+      {
+        "word": "sitiada",
+        "start": 52.414,
+        "end": 52.977
+      },
+      {
+        "word": "Em",
+        "start": 53.839,
+        "end": 53.989
+      },
+      {
+        "word": "Srebrenica",
+        "start": 54.002,
+        "end": 54.664
+      },
+      {
+        "word": "em",
+        "start": 54.839,
+        "end": 55.41
+      },
+      {
+        "word": "1995",
+        "start": 55.41,
+        "end": 56.551
+      },
+      {
+        "word": "cerca",
+        "start": 56.889,
+        "end": 57.227
+      },
+      {
+        "word": "de",
+        "start": 57.239,
+        "end": 57.376
+      },
+      {
+        "word": "oito",
+        "start": 57.389,
+        "end": 57.639
+      },
+      {
+        "word": "mil",
+        "start": 57.651,
+        "end": 57.864
+      },
+      {
+        "word": "homens",
+        "start": 57.877,
+        "end": 58.164
+      },
+      {
+        "word": "e",
+        "start": 58.176,
+        "end": 58.301
+      },
+      {
+        "word": "meninos",
+        "start": 58.314,
+        "end": 58.714
+      },
+      {
+        "word": "muçulmanos",
+        "start": 58.727,
+        "end": 59.377
+      },
+      {
+        "word": "bósnios",
+        "start": 59.389,
+        "end": 59.864
+      },
+      {
+        "word": "foram",
+        "start": 59.877,
+        "end": 60.114
+      },
+      {
+        "word": "massacrados",
+        "start": 60.127,
+        "end": 60.927
+      },
+      {
+        "word": "O",
+        "start": 61.674,
+        "end": 61.787
+      },
+      {
+        "word": "Acordo",
+        "start": 61.799,
+        "end": 62.287
+      },
+      {
+        "word": "de",
+        "start": 62.299,
+        "end": 62.412
+      },
+      {
+        "word": "Dayton",
+        "start": 62.424,
+        "end": 62.812
+      },
+      {
+        "word": "encerrou",
+        "start": 62.824,
+        "end": 63.224
+      },
+      {
+        "word": "a",
+        "start": 63.237,
+        "end": 63.312
+      },
+      {
+        "word": "guerra",
+        "start": 63.324,
+        "end": 63.599
+      },
+      {
+        "word": "na",
+        "start": 63.612,
+        "end": 63.724
+      },
+      {
+        "word": "Bósnia",
+        "start": 63.737,
+        "end": 64.161
+      },
+      {
+        "word": "no",
+        "start": 64.174,
+        "end": 64.299
+      },
+      {
+        "word": "fim",
+        "start": 64.311,
+        "end": 64.524
+      },
+      {
+        "word": "de",
+        "start": 64.536,
+        "end": 64.649
+      },
+      {
+        "word": "1995",
+        "start": 64.661,
+        "end": 66.287
+      },
+      {
+        "word": "Mas",
+        "start": 67.149,
+        "end": 67.337
+      },
+      {
+        "word": "em",
+        "start": 67.349,
+        "end": 67.87
+      },
+      {
+        "word": "1999",
+        "start": 67.87,
+        "end": 68.912
+      },
+      {
+        "word": "o",
+        "start": 68.924,
+        "end": 68.949
+      },
+      {
+        "word": "conflito",
+        "start": 68.962,
+        "end": 69.487
+      },
+      {
+        "word": "chegou",
+        "start": 69.499,
+        "end": 69.861
+      },
+      {
+        "word": "ao",
+        "start": 69.874,
+        "end": 69.987
+      },
+      {
+        "word": "Kosovo",
+        "start": 69.999,
+        "end": 70.512
+      },
+      {
+        "word": "e",
+        "start": 70.861,
+        "end": 70.961
+      },
+      {
+        "word": "a",
+        "start": 70.974,
+        "end": 71.037
+      },
+      {
+        "word": "OTAN",
+        "start": 71.049,
+        "end": 71.349
+      },
+      {
+        "word": "bombardeou",
+        "start": 71.361,
+        "end": 71.912
+      },
+      {
+        "word": "a",
+        "start": 71.924,
+        "end": 71.986
+      },
+      {
+        "word": "Sérvia",
+        "start": 71.999,
+        "end": 72.449
+      },
+      {
+        "word": "por",
+        "start": 72.461,
+        "end": 72.624
+      },
+      {
+        "word": "setenta",
+        "start": 72.636,
+        "end": 73.124
+      },
+      {
+        "word": "e",
+        "start": 73.136,
+        "end": 73.162
+      },
+      {
+        "word": "oito",
+        "start": 73.174,
+        "end": 73.424
+      },
+      {
+        "word": "dias",
+        "start": 73.437,
+        "end": 73.899
+      },
+      {
+        "word": "Ao",
+        "start": 74.643,
+        "end": 74.868
+      },
+      {
+        "word": "todo",
+        "start": 74.881,
+        "end": 75.243
+      },
+      {
+        "word": "as",
+        "start": 75.493,
+        "end": 75.668
+      },
+      {
+        "word": "guerras",
+        "start": 75.68,
+        "end": 76.005
+      },
+      {
+        "word": "iugoslavas",
+        "start": 76.018,
+        "end": 76.631
+      },
+      {
+        "word": "deixaram",
+        "start": 76.643,
+        "end": 77.043
+      },
+      {
+        "word": "cerca",
+        "start": 77.056,
+        "end": 77.443
+      },
+      {
+        "word": "de",
+        "start": 77.456,
+        "end": 77.568
+      },
+      {
+        "word": "cento",
+        "start": 77.581,
+        "end": 77.918
+      },
+      {
+        "word": "e",
+        "start": 77.931,
+        "end": 77.956
+      },
+      {
+        "word": "quarenta",
+        "start": 77.968,
+        "end": 78.355
+      },
+      {
+        "word": "mil",
+        "start": 78.368,
+        "end": 78.518
+      },
+      {
+        "word": "mortos",
+        "start": 78.53,
+        "end": 78.931
+      },
+      {
+        "word": "e",
+        "start": 78.943,
+        "end": 79.043
+      },
+      {
+        "word": "milhões",
+        "start": 79.056,
+        "end": 79.468
+      },
+      {
+        "word": "de",
+        "start": 79.481,
+        "end": 79.568
+      },
+      {
+        "word": "deslocados",
+        "start": 79.58,
+        "end": 80.33
+      },
+      {
+        "word": "Foi",
+        "start": 81.193,
+        "end": 81.418
+      },
+      {
+        "word": "o",
+        "start": 81.431,
+        "end": 81.481
+      },
+      {
+        "word": "conflito",
+        "start": 81.493,
+        "end": 82.043
+      },
+      {
+        "word": "mais",
+        "start": 82.056,
+        "end": 82.256
+      },
+      {
+        "word": "sangrento",
+        "start": 82.268,
+        "end": 82.768
+      },
+      {
+        "word": "da",
+        "start": 82.781,
+        "end": 82.843
+      },
+      {
+        "word": "Europa",
+        "start": 82.855,
+        "end": 83.318
+      },
+      {
+        "word": "desde",
+        "start": 83.33,
+        "end": 83.668
+      },
+      {
+        "word": "a",
+        "start": 83.68,
+        "end": 83.718
+      },
+      {
+        "word": "Segunda",
+        "start": 83.731,
+        "end": 84.18
+      },
+      {
+        "word": "Guerra",
+        "start": 84.193,
+        "end": 84.455
+      },
+      {
+        "word": "Mundial",
+        "start": 84.468,
+        "end": 85.018
+      },
+      {
+        "word": "Em",
+        "start": 85.855,
+        "end": 86.193
+      },
+      {
+        "word": "2006",
+        "start": 86.193,
+        "end": 86.868
+      },
+      {
+        "word": "Montenegro",
+        "start": 87.168,
+        "end": 87.805
+      },
+      {
+        "word": "se",
+        "start": 87.817,
+        "end": 87.943
+      },
+      {
+        "word": "separou",
+        "start": 87.955,
+        "end": 88.43
+      },
+      {
+        "word": "da",
+        "start": 88.443,
+        "end": 88.555
+      },
+      {
+        "word": "Sérvia",
+        "start": 88.567,
+        "end": 89.105
+      },
+      {
+        "word": "Em",
+        "start": 89.968,
+        "end": 90.28
+      },
+      {
+        "word": "2008",
+        "start": 90.28,
+        "end": 90.905
+      },
+      {
+        "word": "o",
+        "start": 91.205,
+        "end": 91.293
+      },
+      {
+        "word": "Kosovo",
+        "start": 91.305,
+        "end": 91.792
+      },
+      {
+        "word": "declarou",
+        "start": 91.805,
+        "end": 92.217
+      },
+      {
+        "word": "independência",
+        "start": 92.23,
+        "end": 92.992
+      },
+      {
+        "word": "que",
+        "start": 93.218,
+        "end": 93.343
+      },
+      {
+        "word": "a",
+        "start": 93.355,
+        "end": 93.417
+      },
+      {
+        "word": "Sérvia",
+        "start": 93.43,
+        "end": 93.892
+      },
+      {
+        "word": "ainda",
+        "start": 93.905,
+        "end": 94.218
+      },
+      {
+        "word": "contesta",
+        "start": 94.23,
+        "end": 94.817
+      },
+      {
+        "word": "Assim",
+        "start": 95.68,
+        "end": 96.093
+      },
+      {
+        "word": "terminou",
+        "start": 96.105,
+        "end": 96.505
+      },
+      {
+        "word": "a",
+        "start": 96.517,
+        "end": 96.555
+      },
+      {
+        "word": "Iugoslávia",
+        "start": 96.567,
+        "end": 97.267
+      },
+      {
+        "word": "um",
+        "start": 97.605,
+        "end": 97.755
+      },
+      {
+        "word": "país",
+        "start": 97.767,
+        "end": 98.117
+      },
+      {
+        "word": "que",
+        "start": 98.13,
+        "end": 98.218
+      },
+      {
+        "word": "virou",
+        "start": 98.23,
+        "end": 98.48
+      },
+      {
+        "word": "sete",
+        "start": 98.493,
+        "end": 98.955
+      },
+      {
+        "word": "e",
+        "start": 99.193,
+        "end": 99.28
+      },
+      {
+        "word": "um",
+        "start": 99.292,
+        "end": 99.43
+      },
+      {
+        "word": "alerta",
+        "start": 99.443,
+        "end": 99.83
+      },
+      {
+        "word": "sobre",
+        "start": 99.843,
+        "end": 100.08
+      },
+      {
+        "word": "o",
+        "start": 100.093,
+        "end": 100.118
+      },
+      {
+        "word": "que",
+        "start": 100.13,
+        "end": 100.193
+      },
+      {
+        "word": "acontece",
+        "start": 100.205,
+        "end": 100.805
+      },
+      {
+        "word": "quando",
+        "start": 100.817,
+        "end": 100.98
+      },
+      {
+        "word": "o",
+        "start": 100.993,
+        "end": 101.005
+      },
+      {
+        "word": "nacionalismo",
+        "start": 101.017,
+        "end": 101.717
+      },
+      {
+        "word": "vence",
+        "start": 101.73,
+        "end": 102.055
+      },
+      {
+        "word": "a",
+        "start": 102.067,
+        "end": 102.092
+      },
+      {
+        "word": "convivência",
+        "start": 102.105,
+        "end": 102.83
+      }
+    ],
+    "voiceEnd": 102.993,
+    "segmentBounds": [
+      {
+        "id": "cap1_estopim",
+        "start": 0.65,
+        "speechStart": 0.75,
+        "speechEnd": 13.238,
+        "end": 13.392
+      },
+      {
+        "id": "cap2_virada",
+        "start": 13.942,
+        "speechStart": 14.042,
+        "speechEnd": 26.63,
+        "end": 26.815
+      },
+      {
+        "id": "cap3_independencias",
+        "start": 27.315,
+        "speechStart": 27.415,
+        "speechEnd": 43.49,
+        "end": 43.639
+      },
+      {
+        "id": "cap4_bosnia",
+        "start": 44.139,
+        "speechStart": 44.239,
+        "speechEnd": 60.927,
+        "end": 61.074
+      },
+      {
+        "id": "cap5_kosovo",
+        "start": 61.574,
+        "speechStart": 61.674,
+        "speechEnd": 73.899,
+        "end": 74.043
+      },
+      {
+        "id": "cap6_impacto",
+        "start": 74.543,
+        "speechStart": 74.643,
+        "speechEnd": 85.018,
+        "end": 85.155
+      },
+      {
+        "id": "cap7_conclusao",
+        "start": 85.755,
+        "speechStart": 85.855,
+        "speechEnd": 102.83,
+        "end": 102.993
+      }
+    ]
+  },
+  "assets": {
+    "portraitCutout": "assets/tito_cutout.png",
+    "portraitScale": 0.78,
+    "documentStamp": "ARQUIVO FEDERAL",
+    "documentTitle": "Constituição da RSFI de 1974",
+    "documentExcerpt": "As repúblicas e as províncias autônomas exercem seus direitos soberanos... Após o presidente vitalício, a chefia do Estado passa a uma presidência coletiva com rodízio anual entre as repúblicas.",
+    "documentMeta": "Belgrado · 21 fev. 1974 · República Socialista Federativa da Iugoslávia"
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 13.6,
+      "atlasHeader": "ATLAS DOS BÁLCÃS · 1980",
+      "regionLabel": "IUGOSLÁVIA",
+      "coordinates": "44°49′N · 20°27′E",
+      "bigYear": "1980",
+      "yearAppearAt": 1.2,
+      "caption": "BELGRADO · CAPITAL DE 6 REPÚBLICAS FEDERADAS",
+      "callouts": [
+        {
+          "start": 3.5,
+          "end": 13.2,
+          "style": "note",
+          "kicker": "4 DE MAIO DE 1980",
+          "headline": "MORRE TITO",
+          "sub": "6 REPÚBLICAS · 3 RELIGIÕES · ~22 MILHÕES",
+          "x": 540,
+          "y": 385,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "start": 13.6,
+      "end": 27.1,
+      "initialTag": "FEDERAÇÃO SOCIALISTA",
+      "initialName": "IRMANDADE E UNIDADE",
+      "finalName": "NAÇÕES EM GUERRA",
+      "transformAt": 24.3,
+      "highlightAt": 25.3,
+      "roleTag": "JOSIP BROZ TITO · PRESIDENTE VITALÍCIO (1953–1980)"
+    },
+    "act3": {
+      "start": 27.1,
+      "end": 106.34,
+      "mapHeader": "BÁLCÃS OCIDENTAIS · 1991–2008",
+      "mapTitle": "O FIM DA IUGOSLÁVIA",
+      "legendAttacker": "Sérvia / JNA",
+      "legendTerritory": "Novos Estados",
+      "legendRoutes": "Ofensivas",
+      "legendDashed": "Tracejado: cercos navais e bombardeios",
+      "endCardAt": 95.6,
+      "holdSeconds": 2.8,
+      "finalTitle": "UM PAÍS VIROU SETE",
+      "finalSubtitle": "SETE NOVOS ESTADOS SURGEM NOS BÁLCÃS · 1991–2008",
+      "endDocStamp": "PAZ ASSINADA",
+      "endDocTitle": "Acordo de Dayton",
+      "endDocExcerpt": "O Acordo de Dayton encerra a guerra na Bósnia e consolida o redesenho das fronteiras balcânicas.",
+      "endDocMeta": "DAYTON & PARIS · 1995",
+      "yearStart": 1991,
+      "yearEnd": 2008,
+      "callouts": [
+        {
+          "start": 28.0,
+          "end": 36.4,
+          "style": "note",
+          "kicker": "JUNHO DE 1991",
+          "headline": "GUERRA DOS DEZ DIAS",
+          "sub": "A Eslovênia rompe com Belgrado e sai praticamente intacta",
+          "x": 455,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "start": 36.7,
+          "end": 43.5,
+          "style": "note",
+          "kicker": "CROÁCIA · 1991",
+          "headline": "VUKOVAR CAI APÓS 87 DIAS",
+          "sub": "A cidade às margens do Danúbio vira escombros",
+          "x": 455,
+          "y": 385,
+          "rot": 0.012
+        },
+        {
+          "start": 44.6,
+          "end": 53.6,
+          "style": "note",
+          "kicker": "BÓSNIA · 1992–1996",
+          "headline": "CERCO DE SARAJEVO",
+          "sub": "Quase 4 anos sob cerco de artilharia",
+          "x": 455,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "start": 53.9,
+          "end": 61.0,
+          "style": "stat",
+          "kicker": "SREBRENICA · JULHO DE 1995",
+          "headline": "~8 MIL MORTOS",
+          "sub": "Pior massacre na Europa desde 1945",
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        },
+        {
+          "start": 67.6,
+          "end": 73.9,
+          "style": "note",
+          "kicker": "KOSOVO · 1999",
+          "headline": "78 DIAS DE BOMBARDEIOS",
+          "sub": "OTAN ataca alvos militares na Sérvia em 1999",
+          "x": 455,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "start": 74.8,
+          "end": 85.0,
+          "style": "stat",
+          "kicker": "GUERRAS IUGOSLAVAS · 1991–2001",
+          "headline": "~140 MIL MORTOS",
+          "sub": "Milhões de deslocados pelos Bálcãs e Europa",
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        }
+      ]
+    }
+  },
+  "map": {
+    "dataFile": "maps_world.js",
+    "focusCountry": "Serbia",
+    "projection": {
+      "minLon": 12,
+      "maxLon": 25,
+      "minLat": 39.5,
+      "maxLat": 48
+    },
+    "camera": {
+      "startLon": 18.6,
+      "startLat": 44.2,
+      "startZoom": 1.85,
+      "focusZoom": 1.35,
+      "act3StartLon": 17.5,
+      "act3StartLat": 44.5,
+      "act3StartZoom": 1.15,
+      "endLon": 18.4,
+      "endLat": 43.8,
+      "endZoom": 1.05
+    },
+    "cameraWaypoints": [
+      {
+        "t": 27.1,
+        "lon": 16.8,
+        "lat": 45.2,
+        "zoom": 1.18
+      },
+      {
+        "t": 44.1,
+        "lon": 18.4,
+        "lat": 44.0,
+        "zoom": 1.28
+      },
+      {
+        "t": 67.5,
+        "lon": 19.0,
+        "lat": 43.2,
+        "zoom": 1.14
+      },
+      {
+        "t": 74.5,
+        "lon": 18.4,
+        "lat": 43.8,
+        "zoom": 1.04
+      },
+      {
+        "t": 95.6,
+        "lon": 18.4,
+        "lat": 43.8,
+        "zoom": 1.02
+      }
+    ],
+    "focusPoint": {
+      "lon": 18.6,
+      "lat": 44.2
+    },
+    "mountainBelts": [
+      {
+        "lon": 17.6,
+        "lat": 43.9,
+        "rx": 150,
+        "ry": 30,
+        "rot": -0.62,
+        "label": "Alpes Dináricos"
+      },
+      {
+        "lon": 14.3,
+        "lat": 46.4,
+        "rx": 70,
+        "ry": 18,
+        "rot": 0.0,
+        "label": "Alpes Julianos"
+      },
+      {
+        "lon": 22.3,
+        "lat": 44.9,
+        "rx": 60,
+        "ry": 18,
+        "rot": 0.9,
+        "label": "Cárpatos"
+      },
+      {
+        "lon": 20.8,
+        "lat": 42.3,
+        "rx": 55,
+        "ry": 16,
+        "rot": -0.3,
+        "label": "Montes Šar"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "Mar Adriático",
+        "lon": 15.6,
+        "lat": 42.9,
+        "size": 18,
+        "italic": true
+      },
+      {
+        "text": "Mar Jônico",
+        "lon": 18.6,
+        "lat": 39.9,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "Rio Danúbio",
+        "lon": 20.0,
+        "lat": 45.55,
+        "size": 13,
+        "italic": true
+      },
+      {
+        "text": "Rio Sava",
+        "lon": 17.4,
+        "lat": 45.25,
+        "size": 12,
+        "italic": true
+      },
+      {
+        "text": "Rio Drina",
+        "lon": 19.35,
+        "lat": 43.75,
+        "size": 11,
+        "italic": true
+      },
+      {
+        "text": "Planície Panônica",
+        "lon": 19.6,
+        "lat": 46.4,
+        "size": 13,
+        "italic": false
+      }
+    ],
+    "homelandPolygon": [
+      [
+        14.0,
+        46.5
+      ],
+      [
+        22.5,
+        46.5
+      ],
+      [
+        22.5,
+        41.0
+      ],
+      [
+        14.0,
+        41.0
+      ]
+    ],
+    "territories": [
+      {
+        "id": "t_servia_montenegro",
+        "label": "Sérvia e Montenegro · Exército Iugoslavo (JNA)",
+        "year": "1991",
+        "role": "attacker",
+        "revealDir": "fade",
+        "start": 27.2,
+        "end": 30.0,
+        "countries": [
+          "Serbia",
+          "Montenegro",
+          "Kosovo"
+        ]
+      },
+      {
+        "id": "t_eslovenia",
+        "label": "Eslovênia · independência",
+        "year": "1991",
+        "role": "attacked",
+        "revealDir": "west",
+        "start": 29.6,
+        "end": 34.8,
+        "countries": [
+          "Slovenia"
+        ]
+      },
+      {
+        "id": "t_croacia",
+        "label": "Croácia · guerra de independência",
+        "year": "1991–1995",
+        "role": "attacked",
+        "revealDir": "west",
+        "start": 30.4,
+        "end": 40.8,
+        "countries": [
+          "Croatia"
+        ]
+      },
+      {
+        "id": "t_macedonia",
+        "label": "Macedônia do Norte · saída pacífica",
+        "year": "1991",
+        "role": "allied",
+        "revealDir": "south",
+        "start": 41.5,
+        "end": 43.6,
+        "countries": [
+          "North Macedonia"
+        ]
+      },
+      {
+        "id": "t_bosnia",
+        "label": "Bósnia e Herzegovina · guerra",
+        "year": "1992–1995",
+        "role": "attacked",
+        "revealDir": "west",
+        "start": 46.2,
+        "end": 58.5,
+        "countries": [
+          "Bosnia and Herz."
+        ]
+      },
+      {
+        "id": "t_kosovo",
+        "label": "Kosovo · guerra e intervenção da OTAN",
+        "year": "1998–1999",
+        "role": "attacked",
+        "revealDir": "south",
+        "start": 69.5,
+        "end": 73.8,
+        "countries": [
+          "Kosovo"
+        ]
+      },
+      {
+        "id": "t_montenegro",
+        "label": "Montenegro · independência",
+        "year": "2006",
+        "role": "attacked",
+        "revealDir": "south",
+        "start": 86.8,
+        "end": 90.0,
+        "countries": [
+          "Montenegro"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "r_vukovar",
+        "label": "Ofensiva do JNA sobre Vukovar (1991)",
+        "style": "solid",
+        "start": 37.0,
+        "end": 40.2,
+        "points": [
+          [
+            20.46,
+            44.82
+          ],
+          [
+            19.85,
+            45.18
+          ],
+          [
+            19.0,
+            45.35
+          ]
+        ]
+      },
+      {
+        "id": "r_dubrovnik",
+        "label": "Cerco de Dubrovnik (1991)",
+        "style": "dashed",
+        "start": 40.0,
+        "end": 43.0,
+        "points": [
+          [
+            19.26,
+            42.44
+          ],
+          [
+            18.7,
+            42.48
+          ],
+          [
+            18.09,
+            42.65
+          ]
+        ]
+      },
+      {
+        "id": "r_sarajevo",
+        "label": "Cerco de Sarajevo (1992–1996)",
+        "style": "solid",
+        "start": 49.5,
+        "end": 55.5,
+        "points": [
+          [
+            20.46,
+            44.82
+          ],
+          [
+            19.55,
+            44.45
+          ],
+          [
+            18.41,
+            43.86
+          ]
+        ]
+      },
+      {
+        "id": "r_kosovo",
+        "label": "Ofensiva sérvia no Kosovo (1998–1999)",
+        "style": "solid",
+        "start": 68.0,
+        "end": 71.5,
+        "points": [
+          [
+            20.46,
+            44.82
+          ],
+          [
+            20.95,
+            43.7
+          ],
+          [
+            21.17,
+            42.67
+          ]
+        ]
+      },
+      {
+        "id": "r_otan",
+        "label": "Bombardeio da OTAN a partir da Itália (1999)",
+        "style": "dashed",
+        "start": 70.8,
+        "end": 73.9,
+        "points": [
+          [
+            12.6,
+            46.03
+          ],
+          [
+            16.4,
+            45.3
+          ],
+          [
+            20.46,
+            44.82
+          ]
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "Belgrado",
+        "lon": 20.46,
+        "lat": 44.82,
+        "appearAt": 1.0,
+        "major": true
+      },
+      {
+        "name": "Zagreb",
+        "lon": 15.98,
+        "lat": 45.81,
+        "appearAt": 30.5,
+        "major": true
+      },
+      {
+        "name": "Liubliana",
+        "lon": 14.51,
+        "lat": 46.06,
+        "appearAt": 29.8,
+        "major": true
+      },
+      {
+        "name": "Sarajevo",
+        "lon": 18.41,
+        "lat": 43.86,
+        "appearAt": 49.8,
+        "major": true
+      },
+      {
+        "name": "Escópia",
+        "lon": 21.43,
+        "lat": 42.0,
+        "appearAt": 41.8,
+        "major": false
+      },
+      {
+        "name": "Podgorica",
+        "lon": 19.26,
+        "lat": 42.44,
+        "appearAt": 87.0,
+        "major": false
+      },
+      {
+        "name": "Pristina",
+        "lon": 21.17,
+        "lat": 42.67,
+        "appearAt": 69.8,
+        "major": false
+      },
+      {
+        "name": "Vukovar",
+        "lon": 19.0,
+        "lat": 45.35,
+        "appearAt": 39.0,
+        "major": false
+      },
+      {
+        "name": "Srebrenica",
+        "lon": 19.3,
+        "lat": 44.1,
+        "appearAt": 53.8,
+        "major": false
+      },
+      {
+        "name": "Dubrovnik",
+        "lon": 18.09,
+        "lat": 42.65,
+        "appearAt": 40.2,
+        "major": false
+      }
+    ]
+  },
+  "sfxCues": [
+    {
+      "time": 0.55,
+      "type": "paper_slide",
+      "gain": 0.45
+    },
+    {
+      "time": 1.2,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 3.5,
+      "type": "pen_scratch",
+      "gain": 0.45
+    },
+    {
+      "time": 13.6,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 25.3,
+      "type": "highlighter_swipe",
+      "gain": 0.62
+    },
+    {
+      "time": 27.1,
+      "type": "camera_whoosh",
+      "gain": 0.52
+    },
+    {
+      "time": 44.6,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 53.9,
+      "type": "stamp_tick",
+      "gain": 0.52
+    },
+    {
+      "time": 67.6,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 74.8,
+      "type": "highlighter_swipe",
+      "gain": 0.55
+    },
+    {
+      "time": 95.6,
+      "type": "paper_slide",
+      "gain": 0.55
+    }
+  ]
+}

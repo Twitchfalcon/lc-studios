@@ -1,0 +1,599 @@
+{
+  "id": "imperio_portugues",
+  "youtubeTitle": "Como surgiu o Império Português",
+  "playlist": "Impérios e Civilizações",
+  "portrait": {
+    "filename": "infante_dom_henrique_cutout.png",
+    "prompt": "Retrato de busto do Infante Dom Henrique, o Navegador (1394-1460), no estilo dos Painéis de São Vicente de Fora, pintura a óleo e têmpera portuguesa do século XV. Homem de meia-idade, rosto magro e sério, bigode fino e escuro, olhar firme e contemplativo. Usa o característico chapeirão negro de abas largas e caídas e um gibão escuro de veludo negro com gola alta. Sobre o peito, um discreto colar dourado da Ordem de Cristo com a cruz vermelha. Pigmentos minerais envelhecidos, sombras suaves em ocre e siena, craquelê sutil de pintura antiga, luz lateral contida. Enquadramento do peito para cima, figura centralizada e totalmente isolada sobre fundo branco sólido puro (#FFFFFF), margens limpas e amplas para recorte. Sem texto, sem letras, sem borda, sem moldura, sem paisagem, sem sombra projetada no fundo."
+  },
+  "thumbnail": {
+    "badge": "1415–1999",
+    "line1": "O PRIMEIRO IMPÉRIO",
+    "line2": "GLOBAL DA HISTÓRIA",
+    "subline": "De Ceuta a Macau: como um reino pequeno dominou os oceanos"
+  },
+  "narrationSegments": [
+    {
+      "id": "cap1_estopim",
+      "start": 0.65,
+      "rate": "+0%",
+      "text": "Em 1415, um pequeno reino espremido entre a Espanha e o oceano cruzou o Estreito de Gibraltar e tomou Ceuta, no norte da África. Portugal tinha pouca terra e pouca gente, mas uma costa inteira virada para o Atlântico."
+    },
+    {
+      "id": "cap2_virada",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "Por trás dessa aposta estava o Infante Dom Henrique. Ele reuniu pilotos, cartógrafos e a caravela, um navio capaz de navegar contra o vento. O que parecia uma cruzada era, na verdade, uma corrida pelo ouro e pelas especiarias."
+    },
+    {
+      "id": "cap3_africa",
+      "gapBefore": 0.5,
+      "rate": "+0%",
+      "text": "Os navegadores desceram a costa africana passo a passo, fundando feitorias pelo caminho. Em 1488, Bartolomeu Dias dobrou o Cabo da Boa Esperança e provou que havia uma passagem para o Oceano Índico."
+    },
+    {
+      "id": "cap4_india",
+      "gapBefore": 0.5,
+      "rate": "+0%",
+      "text": "Dez anos depois, Vasco da Gama chegou a Calicute, na Índia. Pela primeira vez, a Europa tinha uma rota marítima direta até as especiarias, e Lisboa quebrou o monopólio de Veneza e dos mercadores árabes."
+    },
+    {
+      "id": "cap5_rede",
+      "gapBefore": 0.5,
+      "rate": "+0%",
+      "text": "Em 1500, Pedro Álvares Cabral chegou ao Brasil. Depois vieram Goa, Ormuz, Malaca e Macau. Não era um império de terras, mas uma rede de fortalezas e portos ligando quatro continentes."
+    },
+    {
+      "id": "cap6_impacto",
+      "gapBefore": 0.5,
+      "rate": "+0%",
+      "text": "Foi o primeiro império global da história e um dos mais longos. Mas sua riqueza também foi construída sobre o tráfico de quase seis milhões de africanos escravizados."
+    },
+    {
+      "id": "cap7_conclusao",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "O Brasil se tornou independente em 1822, as colônias africanas em 1975, e Macau voltou à China em 1999. Assim terminou o império que nasceu numa praia de Ceuta e deixou o português como língua de mais de 250 milhões de pessoas."
+    }
+  ],
+  "assets": {
+    "documentStamp": "ORDEM DE CRISTO",
+    "documentTitle": "Escola de Sagres — Navegação Atlântica",
+    "documentExcerpt": "“Navegar é preciso; viver não é preciso.” Caravelas de vela latina, astrolábio e portulanos: a nova ciência do mar a serviço da Coroa.",
+    "documentMeta": "Reino de Portugal · Lagos/Sagres · c. 1440"
+  },
+  "acts": {
+    "act1": {
+      "atlasHeader": "ATLAS DA EXPANSÃO MARÍTIMA",
+      "regionLabel": "PENÍNSULA IBÉRICA · ESTREITO DE GIBRALTAR",
+      "coordinates": "38°43′N · 9°08′W",
+      "bigYear": "1415",
+      "caption": "Portugal conquista Ceuta, no norte da África",
+      "callout": {
+        "kicker": "O PONTO DE PARTIDA",
+        "headline": "Conquista de Ceuta",
+        "sub": "A primeira possessão europeia fora da Europa desde as Cruzadas"
+      }
+    },
+    "act2": {
+      "initialTag": "APARÊNCIA",
+      "initialName": "CRUZADA RELIGIOSA",
+      "finalName": "CORRIDA PELAS ESPECIARIAS",
+      "roleTag": "INFANTE DOM HENRIQUE · O NAVEGADOR"
+    },
+    "act3": {
+      "mapHeader": "O IMPÉRIO DOS OCEANOS",
+      "mapTitle": "Rotas portuguesas · 1415–1999",
+      "legendAttacker": "Reino de Portugal",
+      "legendTerritory": "Colônias e possessões",
+      "legendRoutes": "Grandes viagens de descobrimento",
+      "legendDashed": "Rotas comerciais e expedições",
+      "finalTitle": "O PRIMEIRO IMPÉRIO GLOBAL",
+      "finalSubtitle": "584 anos, de Ceuta a Macau",
+      "endDocStamp": "1999",
+      "endDocTitle": "Devolução de Macau à China",
+      "endDocExcerpt": "À meia-noite de 20 de dezembro de 1999, a bandeira portuguesa é arriada em Macau. Encerra-se o último território do mais longo império colonial europeu.",
+      "endDocMeta": "Declaração Conjunta Luso-Chinesa · 1987 / 1999",
+      "yearStart": 1415,
+      "yearEnd": 1999,
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "1488 · BARTOLOMEU DIAS",
+          "headline": "Cabo da Boa Esperança",
+          "sub": "A prova de que o Atlântico se ligava ao Índico"
+        },
+        {
+          "style": "note",
+          "kicker": "1498 · VASCO DA GAMA",
+          "headline": "Chegada a Calicute",
+          "sub": "Primeira rota marítima direta da Europa à Índia"
+        },
+        {
+          "style": "note",
+          "kicker": "1500 · PEDRO ÁLVARES CABRAL",
+          "headline": "Chegada ao Brasil",
+          "sub": "A futura joia da Coroa portuguesa"
+        },
+        {
+          "style": "note",
+          "kicker": "SÉC. XVI · ESTADO DA ÍNDIA",
+          "headline": "Goa, Ormuz, Malaca, Macau",
+          "sub": "Uma rede de fortalezas e feitorias em quatro continentes"
+        },
+        {
+          "style": "stat",
+          "kicker": "TRÁFICO ATLÂNTICO",
+          "headline": "~6 MILHÕES",
+          "sub": "de africanos escravizados embarcados em navios portugueses e luso-brasileiros"
+        },
+        {
+          "style": "stat",
+          "kicker": "LEGADO",
+          "headline": "+250 MILHÕES",
+          "sub": "de falantes de português no mundo hoje"
+        }
+      ]
+    }
+  },
+  "map": {
+    "focusCountry": "Portugal",
+    "projection": {
+      "minLon": -60,
+      "maxLon": 125,
+      "minLat": -40,
+      "maxLat": 45
+    },
+    "focusPoint": {
+      "lon": -8.0,
+      "lat": 39.5
+    },
+    "mountainBelts": [
+      {
+        "lon": -5.5,
+        "lat": 31.5,
+        "rx": 70,
+        "ry": 18,
+        "rot": 0.35,
+        "label": "Atlas"
+      },
+      {
+        "lon": 29.0,
+        "lat": -29.0,
+        "rx": 55,
+        "ry": 16,
+        "rot": -0.9,
+        "label": "Drakensberg"
+      },
+      {
+        "lon": 75.0,
+        "lat": 14.0,
+        "rx": 60,
+        "ry": 12,
+        "rot": -1.35,
+        "label": "Gates Ocidentais"
+      },
+      {
+        "lon": 84.0,
+        "lat": 29.0,
+        "rx": 110,
+        "ry": 20,
+        "rot": -0.2,
+        "label": "Himalaia"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "OCEANO ATLÂNTICO",
+        "lon": -32.0,
+        "lat": 12.0,
+        "size": 18,
+        "italic": true
+      },
+      {
+        "text": "OCEANO ÍNDICO",
+        "lon": 75.0,
+        "lat": -18.0,
+        "size": 18,
+        "italic": true
+      },
+      {
+        "text": "Mar Mediterrâneo",
+        "lon": 18.0,
+        "lat": 35.0,
+        "size": 14,
+        "italic": true
+      },
+      {
+        "text": "Golfo da Guiné",
+        "lon": 2.0,
+        "lat": 1.0,
+        "size": 13,
+        "italic": true
+      },
+      {
+        "text": "Mar Arábico",
+        "lon": 64.0,
+        "lat": 14.0,
+        "size": 13,
+        "italic": true
+      },
+      {
+        "text": "Mar da China Meridional",
+        "lon": 113.0,
+        "lat": 13.0,
+        "size": 12,
+        "italic": true
+      },
+      {
+        "text": "Cabo da Boa Esperança",
+        "lon": 18.5,
+        "lat": -36.8,
+        "size": 13,
+        "italic": false
+      },
+      {
+        "text": "Estreito de Gibraltar",
+        "lon": -5.6,
+        "lat": 36.6,
+        "size": 12,
+        "italic": false
+      }
+    ],
+    "territories": [
+      {
+        "id": "t_portugal",
+        "label": "Reino de Portugal",
+        "year": "1415",
+        "role": "attacker",
+        "revealDir": "fade",
+        "countries": [
+          "Portugal"
+        ]
+      },
+      {
+        "id": "t_guine",
+        "label": "Guiné Portuguesa",
+        "year": "1446",
+        "role": "attacked",
+        "revealDir": "south",
+        "countries": [
+          "Guinea-Bissau"
+        ]
+      },
+      {
+        "id": "t_brasil",
+        "label": "Brasil",
+        "year": "1500",
+        "role": "attacked",
+        "revealDir": "west",
+        "countries": [
+          "Brazil"
+        ]
+      },
+      {
+        "id": "t_mocambique",
+        "label": "Moçambique",
+        "year": "1505",
+        "role": "attacked",
+        "revealDir": "south",
+        "countries": [
+          "Mozambique"
+        ]
+      },
+      {
+        "id": "t_timor",
+        "label": "Timor Português",
+        "year": "1515",
+        "role": "attacked",
+        "revealDir": "east",
+        "countries": [
+          "Timor-Leste"
+        ]
+      },
+      {
+        "id": "t_angola",
+        "label": "Angola",
+        "year": "1575",
+        "role": "attacked",
+        "revealDir": "south",
+        "countries": [
+          "Angola"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "r_ceuta",
+        "label": "Conquista de Ceuta (1415)",
+        "style": "solid",
+        "points": [
+          [
+            -9.14,
+            38.72
+          ],
+          [
+            -8.6,
+            37.0
+          ],
+          [
+            -6.8,
+            36.1
+          ],
+          [
+            -5.32,
+            35.89
+          ]
+        ]
+      },
+      {
+        "id": "r_dias",
+        "label": "Bartolomeu Dias (1487–1488)",
+        "style": "solid",
+        "points": [
+          [
+            -9.14,
+            38.72
+          ],
+          [
+            -13.0,
+            28.0
+          ],
+          [
+            -19.0,
+            15.0
+          ],
+          [
+            -15.0,
+            6.0
+          ],
+          [
+            -3.0,
+            2.0
+          ],
+          [
+            8.0,
+            -8.0
+          ],
+          [
+            11.5,
+            -20.0
+          ],
+          [
+            15.5,
+            -30.0
+          ],
+          [
+            18.5,
+            -35.5
+          ],
+          [
+            26.0,
+            -34.2
+          ]
+        ]
+      },
+      {
+        "id": "r_gama",
+        "label": "Vasco da Gama (1497–1498)",
+        "style": "solid",
+        "points": [
+          [
+            -9.14,
+            38.72
+          ],
+          [
+            -15.0,
+            25.0
+          ],
+          [
+            -23.5,
+            15.0
+          ],
+          [
+            -28.0,
+            -5.0
+          ],
+          [
+            -22.0,
+            -25.0
+          ],
+          [
+            0.0,
+            -36.0
+          ],
+          [
+            20.0,
+            -36.5
+          ],
+          [
+            32.0,
+            -29.0
+          ],
+          [
+            40.0,
+            -15.0
+          ],
+          [
+            40.5,
+            -3.2
+          ],
+          [
+            55.0,
+            6.0
+          ],
+          [
+            68.0,
+            10.5
+          ],
+          [
+            75.78,
+            11.25
+          ]
+        ]
+      },
+      {
+        "id": "r_cabral",
+        "label": "Pedro Álvares Cabral (1500)",
+        "style": "dashed",
+        "points": [
+          [
+            -9.14,
+            38.72
+          ],
+          [
+            -16.0,
+            24.0
+          ],
+          [
+            -24.0,
+            12.0
+          ],
+          [
+            -32.0,
+            -4.0
+          ],
+          [
+            -37.0,
+            -12.0
+          ],
+          [
+            -39.06,
+            -16.45
+          ]
+        ]
+      },
+      {
+        "id": "r_ormuz",
+        "label": "Ormuz (1507–1515)",
+        "style": "dashed",
+        "points": [
+          [
+            73.83,
+            15.49
+          ],
+          [
+            66.0,
+            19.5
+          ],
+          [
+            59.5,
+            24.5
+          ],
+          [
+            56.45,
+            27.1
+          ]
+        ]
+      },
+      {
+        "id": "r_malaca_macau",
+        "label": "Malaca (1511) e Macau (1557)",
+        "style": "dashed",
+        "points": [
+          [
+            73.83,
+            15.49
+          ],
+          [
+            77.0,
+            7.0
+          ],
+          [
+            86.0,
+            5.5
+          ],
+          [
+            96.0,
+            5.0
+          ],
+          [
+            102.25,
+            2.2
+          ],
+          [
+            106.5,
+            7.0
+          ],
+          [
+            110.0,
+            14.0
+          ],
+          [
+            113.55,
+            22.2
+          ]
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "Lisboa",
+        "lon": -9.14,
+        "lat": 38.72,
+        "major": true
+      },
+      {
+        "name": "Ceuta",
+        "lon": -5.32,
+        "lat": 35.89,
+        "major": true
+      },
+      {
+        "name": "Elmina",
+        "lon": -1.35,
+        "lat": 5.08,
+        "major": false
+      },
+      {
+        "name": "Luanda",
+        "lon": 13.23,
+        "lat": -8.84,
+        "major": false
+      },
+      {
+        "name": "Salvador",
+        "lon": -38.5,
+        "lat": -12.97,
+        "major": true
+      },
+      {
+        "name": "Porto Seguro",
+        "lon": -39.06,
+        "lat": -16.45,
+        "major": false
+      },
+      {
+        "name": "Calicute",
+        "lon": 75.78,
+        "lat": 11.25,
+        "major": true
+      },
+      {
+        "name": "Goa",
+        "lon": 73.83,
+        "lat": 15.49,
+        "major": true
+      },
+      {
+        "name": "Ormuz",
+        "lon": 56.45,
+        "lat": 27.1,
+        "major": false
+      },
+      {
+        "name": "Malaca",
+        "lon": 102.25,
+        "lat": 2.2,
+        "major": false
+      },
+      {
+        "name": "Macau",
+        "lon": 113.55,
+        "lat": 22.2,
+        "major": true
+      }
+    ]
+  },
+  "youtubeDescription": "TÍTULOS SUGERIDOS:\n1. Como surgiu o Império Português\n2. Como um reino minúsculo criou o primeiro império global da história\n3. De Ceuta a Macau: os 584 anos do Império Português em mapas\n4. Por que Portugal dominou os oceanos antes de todo mundo?\n\n====================================================================\nDESCRIÇÃO BASE:\n====================================================================\n\nPortugal tinha pouca terra, pouca gente e nenhum caminho por terra para o resto do mundo. Mesmo assim, foi o primeiro país a construir um império que se estendia por quatro continentes, e o último império colonial europeu a acabar.\n\nNeste vídeo do Linhas de Fronteira, contamos em mapas reais como surgiu o Império Português:\n\n• 1415: a conquista de Ceuta, no norte da África, o primeiro passo fora da Europa\n• O Infante Dom Henrique, a caravela e a nova ciência da navegação atlântica\n• A descida pela costa africana e a passagem de Bartolomeu Dias pelo Cabo da Boa Esperança (1488)\n• Vasco da Gama em Calicute (1498) e o fim do monopólio veneziano e árabe das especiarias\n• Pedro Álvares Cabral no Brasil (1500) e a rede de fortalezas de Goa, Ormuz, Malaca e Macau\n• O lado sombrio do império: o tráfico de quase seis milhões de africanos escravizados\n• O fim: independência do Brasil (1822), descolonização africana (1975) e a devolução de Macau à China (1999)\n\nUm império que não se apoiava em grandes territórios, e sim no controle do mar. Ele mudou o comércio mundial e deixou o português como língua de mais de 250 milhões de pessoas.\n\n📍 Linhas de Fronteira: guerras, impérios e geopolítica em mapas.\nInscreva-se e ative o sininho para acompanhar a playlist Impérios e Civilizações. Comente qual império devemos contar no próximo episódio!\n\n#ImpérioPortuguês #Portugal #HistóriaDePortugal #GrandesNavegações #VascoDaGama #InfanteDomHenrique #PedroÁlvaresCabral #Descobrimentos #HistóriaDoBrasil #Geopolítica #Mapas #História #LinhasDeFronteira #Shorts"
+}

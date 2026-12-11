@@ -1,0 +1,2120 @@
+{
+  "id": "imperio_portugues",
+  "title": "Como surgiu o Império Português",
+  "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+  "duration": 105.89,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitles": {
+    "enabled": true
+  },
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#E3DAC4",
+    "land": "#F6F1E5",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "Em 1415, um pequeno reino espremido entre a Espanha e o oceano cruzou o Estreito de Gibraltar e tomou Ceuta, no norte da África. Portugal tinha pouca terra e pouca gente, mas uma costa inteira virada para o Atlântico. Por trás dessa aposta estava o Infante Dom Henrique. Ele reuniu pilotos, cartógrafos e a caravela, um navio capaz de navegar contra o vento. O que parecia uma cruzada era, na verdade, uma corrida pelo ouro e pelas especiarias. Os navegadores desceram a costa africana passo a passo, fundando feitorias pelo caminho. Em 1488, Bartolomeu Dias dobrou o Cabo da Boa Esperança e provou que havia uma passagem para o Oceano Índico. Dez anos depois, Vasco da Gama chegou a Calicute, na Índia. Pela primeira vez, a Europa tinha uma rota marítima direta até as especiarias, e Lisboa quebrou o monopólio de Veneza e dos mercadores árabes. Em 1500, Pedro Álvares Cabral chegou ao Brasil. Depois vieram Goa, Ormuz, Malaca e Macau. Não era um império de terras, mas uma rede de fortalezas e portos ligando quatro continentes. Foi o primeiro império global da história e um dos mais longos. Mas sua riqueza também foi construída sobre o tráfico de quase seis milhões de africanos escravizados. O Brasil se tornou independente em 1822, as colônias africanas em 1975, e Macau voltou à China em 1999. Assim terminou o império que nasceu numa praia de Ceuta e deixou o português como língua de mais de 250 milhões de pessoas.",
+    "voice": "pt-BR-AntonioNeural",
+    "rate": "+0%",
+    "pitch": "-2Hz",
+    "leadIn": 0.65,
+    "autoDuration": true,
+    "segments": [
+      {
+        "id": "cap1_estopim",
+        "start": 0.65,
+        "rate": "+0%",
+        "text": "Em 1415, um pequeno reino espremido entre a Espanha e o oceano cruzou o Estreito de Gibraltar e tomou Ceuta, no norte da África. Portugal tinha pouca terra e pouca gente, mas uma costa inteira virada para o Atlântico."
+      },
+      {
+        "id": "cap2_virada",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Por trás dessa aposta estava o Infante Dom Henrique. Ele reuniu pilotos, cartógrafos e a caravela, um navio capaz de navegar contra o vento. O que parecia uma cruzada era, na verdade, uma corrida pelo ouro e pelas especiarias."
+      },
+      {
+        "id": "cap3_africa",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Os navegadores desceram a costa africana passo a passo, fundando feitorias pelo caminho. Em 1488, Bartolomeu Dias dobrou o Cabo da Boa Esperança e provou que havia uma passagem para o Oceano Índico."
+      },
+      {
+        "id": "cap4_india",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Dez anos depois, Vasco da Gama chegou a Calicute, na Índia. Pela primeira vez, a Europa tinha uma rota marítima direta até as especiarias, e Lisboa quebrou o monopólio de Veneza e dos mercadores árabes."
+      },
+      {
+        "id": "cap5_rede",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Em 1500, Pedro Álvares Cabral chegou ao Brasil. Depois vieram Goa, Ormuz, Malaca e Macau. Não era um império de terras, mas uma rede de fortalezas e portos ligando quatro continentes."
+      },
+      {
+        "id": "cap6_impacto",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Foi o primeiro império global da história e um dos mais longos. Mas sua riqueza também foi construída sobre o tráfico de quase seis milhões de africanos escravizados."
+      },
+      {
+        "id": "cap7_conclusao",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "O Brasil se tornou independente em 1822, as colônias africanas em 1975, e Macau voltou à China em 1999. Assim terminou o império que nasceu numa praia de Ceuta e deixou o português como língua de mais de 250 milhões de pessoas."
+      }
+    ],
+    "audioFile": "assets/audio/imperio_portugues_narration.mp3",
+    "mixAudioFile": "assets/audio/imperio_portugues_mix.mp3",
+    "wordTimings": [
+      {
+        "word": "Em",
+        "start": 0.75,
+        "end": 1.275
+      },
+      {
+        "word": "1415",
+        "start": 1.275,
+        "end": 2.325
+      },
+      {
+        "word": "um",
+        "start": 2.537,
+        "end": 2.65
+      },
+      {
+        "word": "pequeno",
+        "start": 2.663,
+        "end": 3.113
+      },
+      {
+        "word": "reino",
+        "start": 3.125,
+        "end": 3.375
+      },
+      {
+        "word": "espremido",
+        "start": 3.387,
+        "end": 3.875
+      },
+      {
+        "word": "entre",
+        "start": 3.887,
+        "end": 4.05
+      },
+      {
+        "word": "a",
+        "start": 4.063,
+        "end": 4.075
+      },
+      {
+        "word": "Espanha",
+        "start": 4.088,
+        "end": 4.6
+      },
+      {
+        "word": "e",
+        "start": 4.612,
+        "end": 4.675
+      },
+      {
+        "word": "o",
+        "start": 4.687,
+        "end": 4.7
+      },
+      {
+        "word": "oceano",
+        "start": 4.712,
+        "end": 5.175
+      },
+      {
+        "word": "cruzou",
+        "start": 5.187,
+        "end": 5.55
+      },
+      {
+        "word": "o",
+        "start": 5.562,
+        "end": 5.612
+      },
+      {
+        "word": "Estreito",
+        "start": 5.625,
+        "end": 6.05
+      },
+      {
+        "word": "de",
+        "start": 6.062,
+        "end": 6.15
+      },
+      {
+        "word": "Gibraltar",
+        "start": 6.163,
+        "end": 6.762
+      },
+      {
+        "word": "e",
+        "start": 6.775,
+        "end": 6.825
+      },
+      {
+        "word": "tomou",
+        "start": 6.838,
+        "end": 7.137
+      },
+      {
+        "word": "Ceuta",
+        "start": 7.15,
+        "end": 7.562
+      },
+      {
+        "word": "no",
+        "start": 7.812,
+        "end": 7.925
+      },
+      {
+        "word": "norte",
+        "start": 7.937,
+        "end": 8.338
+      },
+      {
+        "word": "da",
+        "start": 8.35,
+        "end": 8.475
+      },
+      {
+        "word": "África",
+        "start": 8.488,
+        "end": 8.988
+      },
+      {
+        "word": "Portugal",
+        "start": 9.85,
+        "end": 10.425
+      },
+      {
+        "word": "tinha",
+        "start": 10.437,
+        "end": 10.687
+      },
+      {
+        "word": "pouca",
+        "start": 10.7,
+        "end": 11.013
+      },
+      {
+        "word": "terra",
+        "start": 11.025,
+        "end": 11.287
+      },
+      {
+        "word": "e",
+        "start": 11.3,
+        "end": 11.35
+      },
+      {
+        "word": "pouca",
+        "start": 11.363,
+        "end": 11.7
+      },
+      {
+        "word": "gente",
+        "start": 11.712,
+        "end": 12.088
+      },
+      {
+        "word": "mas",
+        "start": 12.4,
+        "end": 12.5
+      },
+      {
+        "word": "uma",
+        "start": 12.513,
+        "end": 12.75
+      },
+      {
+        "word": "costa",
+        "start": 12.763,
+        "end": 13.063
+      },
+      {
+        "word": "inteira",
+        "start": 13.075,
+        "end": 13.388
+      },
+      {
+        "word": "virada",
+        "start": 13.4,
+        "end": 13.8
+      },
+      {
+        "word": "para",
+        "start": 13.812,
+        "end": 13.962
+      },
+      {
+        "word": "o",
+        "start": 13.975,
+        "end": 14.012
+      },
+      {
+        "word": "Atlântico",
+        "start": 14.025,
+        "end": 14.613
+      },
+      {
+        "word": "Por",
+        "start": 15.418,
+        "end": 15.605
+      },
+      {
+        "word": "trás",
+        "start": 15.618,
+        "end": 15.918
+      },
+      {
+        "word": "dessa",
+        "start": 15.931,
+        "end": 16.156
+      },
+      {
+        "word": "aposta",
+        "start": 16.168,
+        "end": 16.53
+      },
+      {
+        "word": "estava",
+        "start": 16.543,
+        "end": 16.856
+      },
+      {
+        "word": "o",
+        "start": 16.868,
+        "end": 16.88
+      },
+      {
+        "word": "Infante",
+        "start": 16.893,
+        "end": 17.418
+      },
+      {
+        "word": "Dom",
+        "start": 17.43,
+        "end": 17.693
+      },
+      {
+        "word": "Henrique",
+        "start": 17.706,
+        "end": 18.156
+      },
+      {
+        "word": "Ele",
+        "start": 19.018,
+        "end": 19.231
+      },
+      {
+        "word": "reuniu",
+        "start": 19.243,
+        "end": 19.605
+      },
+      {
+        "word": "pilotos",
+        "start": 19.618,
+        "end": 20.18
+      },
+      {
+        "word": "cartógrafos",
+        "start": 20.393,
+        "end": 21.068
+      },
+      {
+        "word": "e",
+        "start": 21.081,
+        "end": 21.18
+      },
+      {
+        "word": "a",
+        "start": 21.193,
+        "end": 21.243
+      },
+      {
+        "word": "caravela",
+        "start": 21.256,
+        "end": 21.818
+      },
+      {
+        "word": "um",
+        "start": 22.143,
+        "end": 22.243
+      },
+      {
+        "word": "navio",
+        "start": 22.256,
+        "end": 22.593
+      },
+      {
+        "word": "capaz",
+        "start": 22.605,
+        "end": 23.006
+      },
+      {
+        "word": "de",
+        "start": 23.018,
+        "end": 23.081
+      },
+      {
+        "word": "navegar",
+        "start": 23.093,
+        "end": 23.543
+      },
+      {
+        "word": "contra",
+        "start": 23.556,
+        "end": 23.88
+      },
+      {
+        "word": "o",
+        "start": 23.893,
+        "end": 23.918
+      },
+      {
+        "word": "vento",
+        "start": 23.931,
+        "end": 24.318
+      },
+      {
+        "word": "O",
+        "start": 25.181,
+        "end": 25.293
+      },
+      {
+        "word": "que",
+        "start": 25.306,
+        "end": 25.431
+      },
+      {
+        "word": "parecia",
+        "start": 25.443,
+        "end": 25.906
+      },
+      {
+        "word": "uma",
+        "start": 25.918,
+        "end": 26.055
+      },
+      {
+        "word": "cruzada",
+        "start": 26.068,
+        "end": 26.58
+      },
+      {
+        "word": "era",
+        "start": 26.593,
+        "end": 26.855
+      },
+      {
+        "word": "na",
+        "start": 27.156,
+        "end": 27.281
+      },
+      {
+        "word": "verdade",
+        "start": 27.293,
+        "end": 27.855
+      },
+      {
+        "word": "uma",
+        "start": 28.143,
+        "end": 28.305
+      },
+      {
+        "word": "corrida",
+        "start": 28.318,
+        "end": 28.743
+      },
+      {
+        "word": "pelo",
+        "start": 28.756,
+        "end": 28.98
+      },
+      {
+        "word": "ouro",
+        "start": 28.993,
+        "end": 29.268
+      },
+      {
+        "word": "e",
+        "start": 29.281,
+        "end": 29.331
+      },
+      {
+        "word": "pelas",
+        "start": 29.343,
+        "end": 29.568
+      },
+      {
+        "word": "especiarias",
+        "start": 29.58,
+        "end": 30.543
+      },
+      {
+        "word": "Os",
+        "start": 31.285,
+        "end": 31.423
+      },
+      {
+        "word": "navegadores",
+        "start": 31.435,
+        "end": 32.11
+      },
+      {
+        "word": "desceram",
+        "start": 32.123,
+        "end": 32.548
+      },
+      {
+        "word": "a",
+        "start": 32.56,
+        "end": 32.61
+      },
+      {
+        "word": "costa",
+        "start": 32.623,
+        "end": 32.91
+      },
+      {
+        "word": "africana",
+        "start": 32.923,
+        "end": 33.448
+      },
+      {
+        "word": "passo",
+        "start": 33.46,
+        "end": 33.735
+      },
+      {
+        "word": "a",
+        "start": 33.747,
+        "end": 33.785
+      },
+      {
+        "word": "passo",
+        "start": 33.797,
+        "end": 34.222
+      },
+      {
+        "word": "fundando",
+        "start": 34.535,
+        "end": 35.073
+      },
+      {
+        "word": "feitorias",
+        "start": 35.085,
+        "end": 35.66
+      },
+      {
+        "word": "pelo",
+        "start": 35.672,
+        "end": 35.873
+      },
+      {
+        "word": "caminho",
+        "start": 35.885,
+        "end": 36.335
+      },
+      {
+        "word": "Em",
+        "start": 37.198,
+        "end": 37.819
+      },
+      {
+        "word": "1488",
+        "start": 37.819,
+        "end": 39.06
+      },
+      {
+        "word": "Bartolomeu",
+        "start": 39.385,
+        "end": 40.01
+      },
+      {
+        "word": "Dias",
+        "start": 40.023,
+        "end": 40.298
+      },
+      {
+        "word": "dobrou",
+        "start": 40.31,
+        "end": 40.61
+      },
+      {
+        "word": "o",
+        "start": 40.623,
+        "end": 40.673
+      },
+      {
+        "word": "Cabo",
+        "start": 40.685,
+        "end": 41.01
+      },
+      {
+        "word": "da",
+        "start": 41.023,
+        "end": 41.123
+      },
+      {
+        "word": "Boa",
+        "start": 41.135,
+        "end": 41.385
+      },
+      {
+        "word": "Esperança",
+        "start": 41.398,
+        "end": 41.96
+      },
+      {
+        "word": "e",
+        "start": 41.972,
+        "end": 42.01
+      },
+      {
+        "word": "provou",
+        "start": 42.023,
+        "end": 42.398
+      },
+      {
+        "word": "que",
+        "start": 42.41,
+        "end": 42.51
+      },
+      {
+        "word": "havia",
+        "start": 42.523,
+        "end": 42.823
+      },
+      {
+        "word": "uma",
+        "start": 42.835,
+        "end": 42.972
+      },
+      {
+        "word": "passagem",
+        "start": 42.985,
+        "end": 43.535
+      },
+      {
+        "word": "para",
+        "start": 43.548,
+        "end": 43.71
+      },
+      {
+        "word": "o",
+        "start": 43.722,
+        "end": 43.735
+      },
+      {
+        "word": "Oceano",
+        "start": 43.747,
+        "end": 44.21
+      },
+      {
+        "word": "Índico",
+        "start": 44.222,
+        "end": 44.623
+      },
+      {
+        "word": "Dez",
+        "start": 45.388,
+        "end": 45.638
+      },
+      {
+        "word": "anos",
+        "start": 45.65,
+        "end": 45.988
+      },
+      {
+        "word": "depois",
+        "start": 46.001,
+        "end": 46.551
+      },
+      {
+        "word": "Vasco",
+        "start": 46.763,
+        "end": 47.176
+      },
+      {
+        "word": "da",
+        "start": 47.188,
+        "end": 47.3
+      },
+      {
+        "word": "Gama",
+        "start": 47.313,
+        "end": 47.6
+      },
+      {
+        "word": "chegou",
+        "start": 47.613,
+        "end": 47.963
+      },
+      {
+        "word": "a",
+        "start": 47.976,
+        "end": 48.038
+      },
+      {
+        "word": "Calicute",
+        "start": 48.051,
+        "end": 48.663
+      },
+      {
+        "word": "na",
+        "start": 48.826,
+        "end": 48.963
+      },
+      {
+        "word": "Índia",
+        "start": 48.976,
+        "end": 49.363
+      },
+      {
+        "word": "Pela",
+        "start": 50.226,
+        "end": 50.488
+      },
+      {
+        "word": "primeira",
+        "start": 50.501,
+        "end": 50.863
+      },
+      {
+        "word": "vez",
+        "start": 50.876,
+        "end": 51.263
+      },
+      {
+        "word": "a",
+        "start": 51.476,
+        "end": 51.513
+      },
+      {
+        "word": "Europa",
+        "start": 51.525,
+        "end": 51.988
+      },
+      {
+        "word": "tinha",
+        "start": 52.001,
+        "end": 52.176
+      },
+      {
+        "word": "uma",
+        "start": 52.188,
+        "end": 52.326
+      },
+      {
+        "word": "rota",
+        "start": 52.338,
+        "end": 52.6
+      },
+      {
+        "word": "marítima",
+        "start": 52.613,
+        "end": 53.126
+      },
+      {
+        "word": "direta",
+        "start": 53.138,
+        "end": 53.513
+      },
+      {
+        "word": "até",
+        "start": 53.526,
+        "end": 53.713
+      },
+      {
+        "word": "as",
+        "start": 53.726,
+        "end": 53.763
+      },
+      {
+        "word": "especiarias",
+        "start": 53.776,
+        "end": 54.676
+      },
+      {
+        "word": "e",
+        "start": 55.026,
+        "end": 55.113
+      },
+      {
+        "word": "Lisboa",
+        "start": 55.126,
+        "end": 55.588
+      },
+      {
+        "word": "quebrou",
+        "start": 55.6,
+        "end": 55.925
+      },
+      {
+        "word": "o",
+        "start": 55.938,
+        "end": 55.963
+      },
+      {
+        "word": "monopólio",
+        "start": 55.976,
+        "end": 56.538
+      },
+      {
+        "word": "de",
+        "start": 56.55,
+        "end": 56.625
+      },
+      {
+        "word": "Veneza",
+        "start": 56.638,
+        "end": 57.075
+      },
+      {
+        "word": "e",
+        "start": 57.088,
+        "end": 57.126
+      },
+      {
+        "word": "dos",
+        "start": 57.138,
+        "end": 57.325
+      },
+      {
+        "word": "mercadores",
+        "start": 57.338,
+        "end": 57.938
+      },
+      {
+        "word": "árabes",
+        "start": 57.95,
+        "end": 58.55
+      },
+      {
+        "word": "Em",
+        "start": 59.318,
+        "end": 59.689
+      },
+      {
+        "word": "1500",
+        "start": 59.689,
+        "end": 60.431
+      },
+      {
+        "word": "Pedro",
+        "start": 60.68,
+        "end": 60.993
+      },
+      {
+        "word": "Álvares",
+        "start": 61.006,
+        "end": 61.381
+      },
+      {
+        "word": "Cabral",
+        "start": 61.393,
+        "end": 61.805
+      },
+      {
+        "word": "chegou",
+        "start": 61.818,
+        "end": 62.206
+      },
+      {
+        "word": "ao",
+        "start": 62.218,
+        "end": 62.293
+      },
+      {
+        "word": "Brasil",
+        "start": 62.305,
+        "end": 62.793
+      },
+      {
+        "word": "Depois",
+        "start": 63.656,
+        "end": 64.181
+      },
+      {
+        "word": "vieram",
+        "start": 64.193,
+        "end": 64.518
+      },
+      {
+        "word": "Goa",
+        "start": 64.53,
+        "end": 64.843
+      },
+      {
+        "word": "Ormuz",
+        "start": 65.106,
+        "end": 65.718
+      },
+      {
+        "word": "Malaca",
+        "start": 65.906,
+        "end": 66.38
+      },
+      {
+        "word": "e",
+        "start": 66.393,
+        "end": 66.43
+      },
+      {
+        "word": "Macau",
+        "start": 66.443,
+        "end": 66.868
+      },
+      {
+        "word": "Não",
+        "start": 67.73,
+        "end": 68.055
+      },
+      {
+        "word": "era",
+        "start": 68.068,
+        "end": 68.218
+      },
+      {
+        "word": "um",
+        "start": 68.23,
+        "end": 68.305
+      },
+      {
+        "word": "império",
+        "start": 68.318,
+        "end": 68.693
+      },
+      {
+        "word": "de",
+        "start": 68.706,
+        "end": 68.831
+      },
+      {
+        "word": "terras",
+        "start": 68.843,
+        "end": 69.318
+      },
+      {
+        "word": "mas",
+        "start": 69.543,
+        "end": 69.668
+      },
+      {
+        "word": "uma",
+        "start": 69.681,
+        "end": 69.918
+      },
+      {
+        "word": "rede",
+        "start": 69.931,
+        "end": 70.255
+      },
+      {
+        "word": "de",
+        "start": 70.268,
+        "end": 70.356
+      },
+      {
+        "word": "fortalezas",
+        "start": 70.368,
+        "end": 71.018
+      },
+      {
+        "word": "e",
+        "start": 71.03,
+        "end": 71.143
+      },
+      {
+        "word": "portos",
+        "start": 71.156,
+        "end": 71.581
+      },
+      {
+        "word": "ligando",
+        "start": 71.593,
+        "end": 71.993
+      },
+      {
+        "word": "quatro",
+        "start": 72.005,
+        "end": 72.38
+      },
+      {
+        "word": "continentes",
+        "start": 72.393,
+        "end": 73.193
+      },
+      {
+        "word": "Foi",
+        "start": 73.939,
+        "end": 74.164
+      },
+      {
+        "word": "o",
+        "start": 74.177,
+        "end": 74.227
+      },
+      {
+        "word": "primeiro",
+        "start": 74.239,
+        "end": 74.539
+      },
+      {
+        "word": "império",
+        "start": 74.552,
+        "end": 74.926
+      },
+      {
+        "word": "global",
+        "start": 74.939,
+        "end": 75.364
+      },
+      {
+        "word": "da",
+        "start": 75.377,
+        "end": 75.464
+      },
+      {
+        "word": "história",
+        "start": 75.476,
+        "end": 75.964
+      },
+      {
+        "word": "e",
+        "start": 75.977,
+        "end": 76.052
+      },
+      {
+        "word": "um",
+        "start": 76.064,
+        "end": 76.202
+      },
+      {
+        "word": "dos",
+        "start": 76.214,
+        "end": 76.414
+      },
+      {
+        "word": "mais",
+        "start": 76.426,
+        "end": 76.664
+      },
+      {
+        "word": "longos",
+        "start": 76.676,
+        "end": 77.214
+      },
+      {
+        "word": "Mas",
+        "start": 78.076,
+        "end": 78.364
+      },
+      {
+        "word": "sua",
+        "start": 78.376,
+        "end": 78.576
+      },
+      {
+        "word": "riqueza",
+        "start": 78.589,
+        "end": 79.089
+      },
+      {
+        "word": "também",
+        "start": 79.102,
+        "end": 79.489
+      },
+      {
+        "word": "foi",
+        "start": 79.501,
+        "end": 79.664
+      },
+      {
+        "word": "construída",
+        "start": 79.677,
+        "end": 80.239
+      },
+      {
+        "word": "sobre",
+        "start": 80.251,
+        "end": 80.514
+      },
+      {
+        "word": "o",
+        "start": 80.527,
+        "end": 80.552
+      },
+      {
+        "word": "tráfico",
+        "start": 80.564,
+        "end": 80.976
+      },
+      {
+        "word": "de",
+        "start": 80.989,
+        "end": 81.089
+      },
+      {
+        "word": "quase",
+        "start": 81.102,
+        "end": 81.514
+      },
+      {
+        "word": "seis",
+        "start": 81.527,
+        "end": 81.889
+      },
+      {
+        "word": "milhões",
+        "start": 81.901,
+        "end": 82.364
+      },
+      {
+        "word": "de",
+        "start": 82.376,
+        "end": 82.427
+      },
+      {
+        "word": "africanos",
+        "start": 82.439,
+        "end": 82.964
+      },
+      {
+        "word": "escravizados",
+        "start": 82.976,
+        "end": 83.914
+      },
+      {
+        "word": "O",
+        "start": 84.718,
+        "end": 84.818
+      },
+      {
+        "word": "Brasil",
+        "start": 84.83,
+        "end": 85.306
+      },
+      {
+        "word": "se",
+        "start": 85.318,
+        "end": 85.455
+      },
+      {
+        "word": "tornou",
+        "start": 85.468,
+        "end": 85.743
+      },
+      {
+        "word": "independente",
+        "start": 85.755,
+        "end": 86.406
+      },
+      {
+        "word": "em",
+        "start": 86.418,
+        "end": 86.91
+      },
+      {
+        "word": "1822",
+        "start": 86.91,
+        "end": 87.893
+      },
+      {
+        "word": "as",
+        "start": 88.193,
+        "end": 88.343
+      },
+      {
+        "word": "colônias",
+        "start": 88.355,
+        "end": 88.73
+      },
+      {
+        "word": "africanas",
+        "start": 88.743,
+        "end": 89.368
+      },
+      {
+        "word": "em",
+        "start": 89.381,
+        "end": 89.964
+      },
+      {
+        "word": "1975",
+        "start": 89.964,
+        "end": 91.131
+      },
+      {
+        "word": "e",
+        "start": 91.468,
+        "end": 91.556
+      },
+      {
+        "word": "Macau",
+        "start": 91.568,
+        "end": 91.993
+      },
+      {
+        "word": "voltou",
+        "start": 92.006,
+        "end": 92.381
+      },
+      {
+        "word": "à",
+        "start": 92.393,
+        "end": 92.443
+      },
+      {
+        "word": "China",
+        "start": 92.456,
+        "end": 92.731
+      },
+      {
+        "word": "em",
+        "start": 92.743,
+        "end": 93.264
+      },
+      {
+        "word": "1999",
+        "start": 93.264,
+        "end": 94.306
+      },
+      {
+        "word": "Assim",
+        "start": 95.168,
+        "end": 95.581
+      },
+      {
+        "word": "terminou",
+        "start": 95.593,
+        "end": 95.993
+      },
+      {
+        "word": "o",
+        "start": 96.005,
+        "end": 96.03
+      },
+      {
+        "word": "império",
+        "start": 96.043,
+        "end": 96.493
+      },
+      {
+        "word": "que",
+        "start": 96.505,
+        "end": 96.593
+      },
+      {
+        "word": "nasceu",
+        "start": 96.606,
+        "end": 96.956
+      },
+      {
+        "word": "numa",
+        "start": 96.968,
+        "end": 97.218
+      },
+      {
+        "word": "praia",
+        "start": 97.231,
+        "end": 97.568
+      },
+      {
+        "word": "de",
+        "start": 97.581,
+        "end": 97.693
+      },
+      {
+        "word": "Ceuta",
+        "start": 97.706,
+        "end": 98.03
+      },
+      {
+        "word": "e",
+        "start": 98.043,
+        "end": 98.068
+      },
+      {
+        "word": "deixou",
+        "start": 98.081,
+        "end": 98.456
+      },
+      {
+        "word": "o",
+        "start": 98.468,
+        "end": 98.505
+      },
+      {
+        "word": "português",
+        "start": 98.518,
+        "end": 99.056
+      },
+      {
+        "word": "como",
+        "start": 99.068,
+        "end": 99.293
+      },
+      {
+        "word": "língua",
+        "start": 99.306,
+        "end": 99.655
+      },
+      {
+        "word": "de",
+        "start": 99.668,
+        "end": 99.768
+      },
+      {
+        "word": "mais",
+        "start": 99.78,
+        "end": 100.068
+      },
+      {
+        "word": "de",
+        "start": 100.081,
+        "end": 100.168
+      },
+      {
+        "word": "250",
+        "start": 100.18,
+        "end": 100.619
+      },
+      {
+        "word": "milhões",
+        "start": 100.619,
+        "end": 101.643
+      },
+      {
+        "word": "de",
+        "start": 101.656,
+        "end": 101.731
+      },
+      {
+        "word": "pessoas",
+        "start": 101.743,
+        "end": 102.38
+      }
+    ],
+    "voiceEnd": 102.542,
+    "segmentBounds": [
+      {
+        "id": "cap1_estopim",
+        "start": 0.65,
+        "speechStart": 0.75,
+        "speechEnd": 14.613,
+        "end": 14.768
+      },
+      {
+        "id": "cap2_virada",
+        "start": 15.318,
+        "speechStart": 15.418,
+        "speechEnd": 30.543,
+        "end": 30.685
+      },
+      {
+        "id": "cap3_africa",
+        "start": 31.185,
+        "speechStart": 31.285,
+        "speechEnd": 44.623,
+        "end": 44.788
+      },
+      {
+        "id": "cap4_india",
+        "start": 45.288,
+        "speechStart": 45.388,
+        "speechEnd": 58.55,
+        "end": 58.718
+      },
+      {
+        "id": "cap5_rede",
+        "start": 59.218,
+        "speechStart": 59.318,
+        "speechEnd": 73.193,
+        "end": 73.339
+      },
+      {
+        "id": "cap6_impacto",
+        "start": 73.839,
+        "speechStart": 73.939,
+        "speechEnd": 83.914,
+        "end": 84.068
+      },
+      {
+        "id": "cap7_conclusao",
+        "start": 84.618,
+        "speechStart": 84.718,
+        "speechEnd": 102.38,
+        "end": 102.542
+      }
+    ]
+  },
+  "assets": {
+    "portraitCutout": "assets/infante_dom_henrique_cutout.png",
+    "portraitScale": 0.78,
+    "documentStamp": "ORDEM DE CRISTO",
+    "documentTitle": "Escola de Sagres — Navegação Atlântica",
+    "documentExcerpt": "“Navegar é preciso; viver não é preciso.” Caravelas de vela latina, astrolábio e portulanos: a nova ciência do mar a serviço da Coroa.",
+    "documentMeta": "Reino de Portugal · Lagos/Sagres · c. 1440"
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 15.0,
+      "atlasHeader": "ATLAS DA EXPANSÃO MARÍTIMA",
+      "regionLabel": "PORTUGAL · LISBOA",
+      "coordinates": "38°43′N · 9°08′W",
+      "bigYear": "1415",
+      "yearAppearAt": 1.25,
+      "caption": "PORTUGAL CONQUISTA CEUTA NO NORTE DA ÁFRICA",
+      "callouts": [
+        {
+          "start": 4.0,
+          "end": 14.5,
+          "style": "note",
+          "kicker": "O PONTO DE PARTIDA",
+          "headline": "Conquista de Ceuta",
+          "sub": "PRIMEIRA POSSESSÃO EUROPEIA FORA DA EUROPA",
+          "x": 540,
+          "y": 385,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "start": 15.0,
+      "end": 31.0,
+      "initialTag": "APARÊNCIA",
+      "initialName": "CRUZADA RELIGIOSA",
+      "finalName": "CORRIDA PELAS ESPECIARIAS",
+      "transformAt": 25.4,
+      "highlightAt": 28.3,
+      "roleTag": "INFANTE DOM HENRIQUE · O NAVEGADOR"
+    },
+    "act3": {
+      "start": 31.0,
+      "end": 105.88,
+      "mapHeader": "O IMPÉRIO DOS OCEANOS",
+      "mapTitle": "IMPÉRIO PORTUGUÊS",
+      "legendAttacker": "Reino de Portugal",
+      "legendTerritory": "Possessões",
+      "legendRoutes": "Navegações",
+      "legendDashed": "Tracejado: rotas do Brasil, Ormuz, Malaca e Macau",
+      "endCardAt": 95.1,
+      "holdSeconds": 2.8,
+      "finalTitle": "O PRIMEIRO IMPÉRIO GLOBAL",
+      "finalSubtitle": "584 anos, de Ceuta a Macau",
+      "endDocStamp": "1999",
+      "endDocTitle": "Devolução de Macau à China",
+      "endDocExcerpt": "À meia-noite de 20 de dezembro de 1999, a bandeira portuguesa é arriada em Macau. Encerra-se o último território do mais longo império colonial europeu.",
+      "endDocMeta": "MACAU · 20 DEZ 1999",
+      "yearStart": 1415,
+      "yearEnd": 1999,
+      "callouts": [
+        {
+          "start": 37.5,
+          "end": 44.6,
+          "style": "note",
+          "kicker": "1488 · BARTOLOMEU DIAS",
+          "headline": "Cabo da Boa Esperança",
+          "sub": "A prova de que o Atlântico se ligava ao Índico",
+          "x": 455,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "start": 45.5,
+          "end": 58.5,
+          "style": "note",
+          "kicker": "1498 · VASCO DA GAMA",
+          "headline": "Chegada a Calicute",
+          "sub": "Primeira rota marítima direta da Europa à Índia",
+          "x": 455,
+          "y": 385,
+          "rot": 0.012
+        },
+        {
+          "start": 59.5,
+          "end": 64.0,
+          "style": "note",
+          "kicker": "1500 · PEDRO ÁLVARES CABRAL",
+          "headline": "Chegada ao Brasil",
+          "sub": "A futura joia da Coroa portuguesa",
+          "x": 455,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "start": 64.3,
+          "end": 73.2,
+          "style": "note",
+          "kicker": "SÉC. XVI · ESTADO DA ÍNDIA",
+          "headline": "Goa, Ormuz, Malaca, Macau",
+          "sub": "Rede de fortalezas e portos em 4 continentes",
+          "x": 455,
+          "y": 385,
+          "rot": 0.012
+        },
+        {
+          "start": 74.0,
+          "end": 83.9,
+          "style": "stat",
+          "kicker": "TRÁFICO ATLÂNTICO",
+          "headline": "~6 MILHÕES",
+          "sub": "Africanos escravizados no tráfico atlântico",
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        },
+        {
+          "start": 84.8,
+          "end": 94.5,
+          "style": "stat",
+          "kicker": "LEGADO",
+          "headline": "+250 MILHÕES",
+          "sub": "de falantes de português no mundo hoje",
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        }
+      ]
+    }
+  },
+  "map": {
+    "dataFile": "maps_world.js",
+    "focusCountry": "Portugal",
+    "projection": {
+      "minLon": -60,
+      "maxLon": 125,
+      "minLat": -40,
+      "maxLat": 45
+    },
+    "camera": {
+      "startLon": -8.0,
+      "startLat": 39.5,
+      "startZoom": 4.5,
+      "focusZoom": 2.8,
+      "act3StartLon": -5.0,
+      "act3StartLat": 22.0,
+      "act3StartZoom": 1.35,
+      "endLon": 22.0,
+      "endLat": 8.0,
+      "endZoom": 0.72
+    },
+    "cameraWaypoints": [
+      {
+        "t": 31.0,
+        "lon": -4.0,
+        "lat": 22.0,
+        "zoom": 1.15
+      },
+      {
+        "t": 37.5,
+        "lon": 12.0,
+        "lat": -18.0,
+        "zoom": 1.05
+      },
+      {
+        "t": 45.5,
+        "lon": 48.0,
+        "lat": -5.0,
+        "zoom": 0.92
+      },
+      {
+        "t": 59.3,
+        "lon": 12.0,
+        "lat": 5.0,
+        "zoom": 0.72
+      },
+      {
+        "t": 65.0,
+        "lon": 52.0,
+        "lat": 10.0,
+        "zoom": 0.76
+      },
+      {
+        "t": 74.0,
+        "lon": 18.0,
+        "lat": 6.0,
+        "zoom": 0.68
+      },
+      {
+        "t": 95.1,
+        "lon": 20.0,
+        "lat": 8.0,
+        "zoom": 0.66
+      }
+    ],
+    "focusPoint": {
+      "lon": -8.0,
+      "lat": 39.5
+    },
+    "mountainBelts": [
+      {
+        "lon": -5.5,
+        "lat": 31.5,
+        "rx": 70,
+        "ry": 18,
+        "rot": 0.35,
+        "label": "Atlas"
+      },
+      {
+        "lon": 29.0,
+        "lat": -29.0,
+        "rx": 55,
+        "ry": 16,
+        "rot": -0.9,
+        "label": "Drakensberg"
+      },
+      {
+        "lon": 75.0,
+        "lat": 14.0,
+        "rx": 60,
+        "ry": 12,
+        "rot": -1.35,
+        "label": "Gates Ocidentais"
+      },
+      {
+        "lon": 84.0,
+        "lat": 29.0,
+        "rx": 110,
+        "ry": 20,
+        "rot": -0.2,
+        "label": "Himalaia"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "OCEANO ATLÂNTICO",
+        "lon": -32.0,
+        "lat": 12.0,
+        "size": 18,
+        "italic": true
+      },
+      {
+        "text": "OCEANO ÍNDICO",
+        "lon": 75.0,
+        "lat": -18.0,
+        "size": 18,
+        "italic": true
+      },
+      {
+        "text": "Mar Mediterrâneo",
+        "lon": 18.0,
+        "lat": 35.0,
+        "size": 14,
+        "italic": true
+      },
+      {
+        "text": "Golfo da Guiné",
+        "lon": 2.0,
+        "lat": 1.0,
+        "size": 13,
+        "italic": true
+      },
+      {
+        "text": "Mar Arábico",
+        "lon": 64.0,
+        "lat": 14.0,
+        "size": 13,
+        "italic": true
+      },
+      {
+        "text": "Mar da China Meridional",
+        "lon": 113.0,
+        "lat": 13.0,
+        "size": 12,
+        "italic": true
+      },
+      {
+        "text": "Cabo da Boa Esperança",
+        "lon": 18.5,
+        "lat": -36.8,
+        "size": 13,
+        "italic": false
+      },
+      {
+        "text": "Estreito de Gibraltar",
+        "lon": -5.6,
+        "lat": 36.6,
+        "size": 12,
+        "italic": false
+      }
+    ],
+    "homelandPolygon": [
+      [
+        -9.5,
+        37.0
+      ],
+      [
+        -6.2,
+        37.0
+      ],
+      [
+        -6.2,
+        42.1
+      ],
+      [
+        -9.5,
+        42.1
+      ]
+    ],
+    "territories": [
+      {
+        "id": "t_portugal",
+        "label": "Reino de Portugal",
+        "year": "1415",
+        "role": "attacker",
+        "revealDir": "fade",
+        "start": 31.1,
+        "end": 33.8,
+        "countries": [
+          "Portugal"
+        ]
+      },
+      {
+        "id": "t_guine",
+        "label": "Guiné Portuguesa",
+        "year": "1446",
+        "role": "attacked",
+        "revealDir": "south",
+        "start": 33.2,
+        "end": 37.5,
+        "countries": [
+          "Guinea-Bissau"
+        ]
+      },
+      {
+        "id": "t_brasil",
+        "label": "Brasil",
+        "year": "1500",
+        "role": "attacked",
+        "revealDir": "west",
+        "start": 61.5,
+        "end": 66.0,
+        "countries": [
+          "Brazil"
+        ]
+      },
+      {
+        "id": "t_mocambique",
+        "label": "Moçambique",
+        "year": "1505",
+        "role": "attacked",
+        "revealDir": "south",
+        "start": 52.0,
+        "end": 57.5,
+        "countries": [
+          "Mozambique"
+        ]
+      },
+      {
+        "id": "t_timor",
+        "label": "Timor Português",
+        "year": "1515",
+        "role": "attacked",
+        "revealDir": "east",
+        "start": 66.2,
+        "end": 72.5,
+        "countries": [
+          "Timor-Leste"
+        ]
+      },
+      {
+        "id": "t_angola",
+        "label": "Angola",
+        "year": "1575",
+        "role": "attacked",
+        "revealDir": "south",
+        "start": 60.5,
+        "end": 65.0,
+        "countries": [
+          "Angola"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "r_ceuta",
+        "label": "Conquista de Ceuta (1415)",
+        "style": "solid",
+        "start": 31.1,
+        "end": 33.5,
+        "points": [
+          [
+            -9.14,
+            38.72
+          ],
+          [
+            -8.6,
+            37.0
+          ],
+          [
+            -6.8,
+            36.1
+          ],
+          [
+            -5.32,
+            35.89
+          ]
+        ]
+      },
+      {
+        "id": "r_dias",
+        "label": "Bartolomeu Dias (1487–1488)",
+        "style": "solid",
+        "start": 33.0,
+        "end": 44.5,
+        "points": [
+          [
+            -9.14,
+            38.72
+          ],
+          [
+            -13.0,
+            28.0
+          ],
+          [
+            -19.0,
+            15.0
+          ],
+          [
+            -15.0,
+            6.0
+          ],
+          [
+            -3.0,
+            2.0
+          ],
+          [
+            8.0,
+            -8.0
+          ],
+          [
+            11.5,
+            -20.0
+          ],
+          [
+            15.5,
+            -30.0
+          ],
+          [
+            18.5,
+            -35.5
+          ],
+          [
+            26.0,
+            -34.2
+          ]
+        ]
+      },
+      {
+        "id": "r_gama",
+        "label": "Vasco da Gama (1497–1498)",
+        "style": "solid",
+        "start": 45.3,
+        "end": 58.0,
+        "points": [
+          [
+            -9.14,
+            38.72
+          ],
+          [
+            -15.0,
+            25.0
+          ],
+          [
+            -23.5,
+            15.0
+          ],
+          [
+            -28.0,
+            -5.0
+          ],
+          [
+            -22.0,
+            -25.0
+          ],
+          [
+            0.0,
+            -36.0
+          ],
+          [
+            20.0,
+            -36.5
+          ],
+          [
+            32.0,
+            -29.0
+          ],
+          [
+            40.0,
+            -15.0
+          ],
+          [
+            40.5,
+            -3.2
+          ],
+          [
+            55.0,
+            6.0
+          ],
+          [
+            68.0,
+            10.5
+          ],
+          [
+            75.78,
+            11.25
+          ]
+        ]
+      },
+      {
+        "id": "r_cabral",
+        "label": "Pedro Álvares Cabral (1500)",
+        "style": "dashed",
+        "start": 59.4,
+        "end": 63.8,
+        "points": [
+          [
+            -9.14,
+            38.72
+          ],
+          [
+            -16.0,
+            24.0
+          ],
+          [
+            -24.0,
+            12.0
+          ],
+          [
+            -32.0,
+            -4.0
+          ],
+          [
+            -37.0,
+            -12.0
+          ],
+          [
+            -39.06,
+            -16.45
+          ]
+        ]
+      },
+      {
+        "id": "r_ormuz",
+        "label": "Ormuz (1507–1515)",
+        "style": "dashed",
+        "start": 64.4,
+        "end": 69.0,
+        "points": [
+          [
+            73.83,
+            15.49
+          ],
+          [
+            66.0,
+            19.5
+          ],
+          [
+            59.5,
+            24.5
+          ],
+          [
+            56.45,
+            27.1
+          ]
+        ]
+      },
+      {
+        "id": "r_malaca_macau",
+        "label": "Malaca (1511) e Macau (1557)",
+        "style": "dashed",
+        "start": 65.8,
+        "end": 72.8,
+        "points": [
+          [
+            73.83,
+            15.49
+          ],
+          [
+            77.0,
+            7.0
+          ],
+          [
+            86.0,
+            5.5
+          ],
+          [
+            96.0,
+            5.0
+          ],
+          [
+            102.25,
+            2.2
+          ],
+          [
+            106.5,
+            7.0
+          ],
+          [
+            110.0,
+            14.0
+          ],
+          [
+            113.55,
+            22.2
+          ]
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "Lisboa",
+        "lon": -9.14,
+        "lat": 38.72,
+        "appearAt": 1.0,
+        "major": true
+      },
+      {
+        "name": "Ceuta",
+        "lon": -5.32,
+        "lat": 35.89,
+        "appearAt": 7.0,
+        "major": true
+      },
+      {
+        "name": "Elmina",
+        "lon": -1.35,
+        "lat": 5.08,
+        "appearAt": 34.5,
+        "major": false
+      },
+      {
+        "name": "Luanda",
+        "lon": 13.23,
+        "lat": -8.84,
+        "appearAt": 36.8,
+        "major": false
+      },
+      {
+        "name": "Salvador",
+        "lon": -38.5,
+        "lat": -12.97,
+        "appearAt": 62.5,
+        "major": true
+      },
+      {
+        "name": "Porto Seguro",
+        "lon": -39.06,
+        "lat": -16.45,
+        "appearAt": 61.5,
+        "major": false
+      },
+      {
+        "name": "Calicute",
+        "lon": 75.78,
+        "lat": 11.25,
+        "appearAt": 47.8,
+        "major": true
+      },
+      {
+        "name": "Goa",
+        "lon": 73.83,
+        "lat": 15.49,
+        "appearAt": 64.5,
+        "major": true
+      },
+      {
+        "name": "Ormuz",
+        "lon": 56.45,
+        "lat": 27.1,
+        "appearAt": 65.1,
+        "major": false
+      },
+      {
+        "name": "Malaca",
+        "lon": 102.25,
+        "lat": 2.2,
+        "appearAt": 65.9,
+        "major": false
+      },
+      {
+        "name": "Macau",
+        "lon": 113.55,
+        "lat": 22.2,
+        "appearAt": 66.4,
+        "major": true
+      }
+    ]
+  },
+  "sfxCues": [
+    {
+      "time": 0.55,
+      "type": "paper_slide",
+      "gain": 0.45
+    },
+    {
+      "time": 1.25,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 4.0,
+      "type": "pen_scratch",
+      "gain": 0.45
+    },
+    {
+      "time": 15.0,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 28.3,
+      "type": "highlighter_swipe",
+      "gain": 0.62
+    },
+    {
+      "time": 31.0,
+      "type": "camera_whoosh",
+      "gain": 0.52
+    },
+    {
+      "time": 45.5,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 59.5,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 74.0,
+      "type": "highlighter_swipe",
+      "gain": 0.55
+    },
+    {
+      "time": 95.1,
+      "type": "paper_slide",
+      "gain": 0.55
+    }
+  ]
+}

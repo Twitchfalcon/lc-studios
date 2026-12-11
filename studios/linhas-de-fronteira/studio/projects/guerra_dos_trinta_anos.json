@@ -1,0 +1,1926 @@
+{
+  "id": "guerra_dos_trinta_anos",
+  "title": "Guerra dos Trinta Anos (1618-1648)",
+  "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+  "duration": 108.08,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitles": {
+    "enabled": true
+  },
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#E3DAC4",
+    "land": "#F6F1E5",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "Praga, maio de 1618. Nobres protestantes da Boêmia invadem o castelo e jogam dois representantes do imperador católico pela janela. Eles sobrevivem, mas a Europa não escaparia: começava a Guerra dos Trinta Anos. No centro estava Fernando Segundo, imperador Habsburgo, decidido a impor o catolicismo ao Sacro Império. Parecia uma guerra religiosa. Na prática, virou uma guerra pelo poder na Europa. Em 1620, na Montanha Branca, os Habsburgo esmagam a revolta boêmia. A Dinamarca protestante intervém em 1625, mas é derrotada e se retira em 1629. Então entra a Suécia. Em 1630, o rei Gustavo Adolfo desembarca na Pomerânia, vence em Breitenfeld e avança até a Baviera, mas morre em combate em Lützen, em 1632. Em 1635, a França católica do cardeal Richelieu entra em guerra contra os Habsburgo, também católicos. A fé já não importava: o que estava em jogo era o domínio da Europa. O preço foi brutal. Exércitos saquearam vilas, a fome e a peste se espalharam, e entre quatro e oito milhões de pessoas morreram. Algumas regiões alemãs perderam um terço da população. Em 1648, a Paz de Vestfália encerrou o conflito. Países Baixos e Suíça tiveram a independência reconhecida, França e Suécia saíram fortalecidas, e o imperador perdeu o controle real sobre os príncipes alemães. Assim terminou a Guerra dos Trinta Anos: das suas cinzas nasceu a Europa dos Estados soberanos.",
+    "voice": "pt-BR-AntonioNeural",
+    "rate": "+0%",
+    "pitch": "-2Hz",
+    "leadIn": 0.65,
+    "autoDuration": true,
+    "segments": [
+      {
+        "id": "cap1_estopim",
+        "start": 0.65,
+        "rate": "+0%",
+        "text": "Praga, maio de 1618. Nobres protestantes da Boêmia invadem o castelo e jogam dois representantes do imperador católico pela janela. Eles sobrevivem, mas a Europa não escaparia: começava a Guerra dos Trinta Anos."
+      },
+      {
+        "id": "cap2_virada",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "No centro estava Fernando Segundo, imperador Habsburgo, decidido a impor o catolicismo ao Sacro Império. Parecia uma guerra religiosa. Na prática, virou uma guerra pelo poder na Europa."
+      },
+      {
+        "id": "cap3_boemia_dinamarca",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Em 1620, na Montanha Branca, os Habsburgo esmagam a revolta boêmia. A Dinamarca protestante intervém em 1625, mas é derrotada e se retira em 1629."
+      },
+      {
+        "id": "cap4_suecia",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Então entra a Suécia. Em 1630, o rei Gustavo Adolfo desembarca na Pomerânia, vence em Breitenfeld e avança até a Baviera, mas morre em combate em Lützen, em 1632."
+      },
+      {
+        "id": "cap5_franca",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Em 1635, a França católica do cardeal Richelieu entra em guerra contra os Habsburgo, também católicos. A fé já não importava: o que estava em jogo era o domínio da Europa."
+      },
+      {
+        "id": "cap6_impacto",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "O preço foi brutal. Exércitos saquearam vilas, a fome e a peste se espalharam, e entre quatro e oito milhões de pessoas morreram. Algumas regiões alemãs perderam um terço da população."
+      },
+      {
+        "id": "cap7_conclusao",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Em 1648, a Paz de Vestfália encerrou o conflito. Países Baixos e Suíça tiveram a independência reconhecida, França e Suécia saíram fortalecidas, e o imperador perdeu o controle real sobre os príncipes alemães. Assim terminou a Guerra dos Trinta Anos: das suas cinzas nasceu a Europa dos Estados soberanos."
+      }
+    ],
+    "audioFile": "assets/audio/guerra_dos_trinta_anos_narration.mp3",
+    "mixAudioFile": "assets/audio/guerra_dos_trinta_anos_mix.mp3",
+    "wordTimings": [
+      {
+        "word": "Praga",
+        "start": 0.75,
+        "end": 1.162
+      },
+      {
+        "word": "maio",
+        "start": 1.425,
+        "end": 1.7
+      },
+      {
+        "word": "de",
+        "start": 1.712,
+        "end": 1.825
+      },
+      {
+        "word": "1618",
+        "start": 1.838,
+        "end": 3.288
+      },
+      {
+        "word": "Nobres",
+        "start": 4.15,
+        "end": 4.625
+      },
+      {
+        "word": "protestantes",
+        "start": 4.637,
+        "end": 5.325
+      },
+      {
+        "word": "da",
+        "start": 5.338,
+        "end": 5.425
+      },
+      {
+        "word": "Boêmia",
+        "start": 5.437,
+        "end": 5.838
+      },
+      {
+        "word": "invadem",
+        "start": 5.85,
+        "end": 6.3
+      },
+      {
+        "word": "o",
+        "start": 6.312,
+        "end": 6.362
+      },
+      {
+        "word": "castelo",
+        "start": 6.375,
+        "end": 6.962
+      },
+      {
+        "word": "e",
+        "start": 6.975,
+        "end": 7.025
+      },
+      {
+        "word": "jogam",
+        "start": 7.038,
+        "end": 7.475
+      },
+      {
+        "word": "dois",
+        "start": 7.488,
+        "end": 7.75
+      },
+      {
+        "word": "representantes",
+        "start": 7.762,
+        "end": 8.538
+      },
+      {
+        "word": "do",
+        "start": 8.55,
+        "end": 8.638
+      },
+      {
+        "word": "imperador",
+        "start": 8.65,
+        "end": 9.125
+      },
+      {
+        "word": "católico",
+        "start": 9.138,
+        "end": 9.7
+      },
+      {
+        "word": "pela",
+        "start": 9.712,
+        "end": 9.925
+      },
+      {
+        "word": "janela",
+        "start": 9.937,
+        "end": 10.462
+      },
+      {
+        "word": "Eles",
+        "start": 11.325,
+        "end": 11.613
+      },
+      {
+        "word": "sobrevivem",
+        "start": 11.625,
+        "end": 12.25
+      },
+      {
+        "word": "mas",
+        "start": 12.562,
+        "end": 12.687
+      },
+      {
+        "word": "a",
+        "start": 12.7,
+        "end": 12.8
+      },
+      {
+        "word": "Europa",
+        "start": 12.812,
+        "end": 13.238
+      },
+      {
+        "word": "não",
+        "start": 13.25,
+        "end": 13.425
+      },
+      {
+        "word": "escaparia",
+        "start": 13.437,
+        "end": 14.037
+      },
+      {
+        "word": "começava",
+        "start": 14.312,
+        "end": 14.875
+      },
+      {
+        "word": "a",
+        "start": 14.888,
+        "end": 14.925
+      },
+      {
+        "word": "Guerra",
+        "start": 14.937,
+        "end": 15.225
+      },
+      {
+        "word": "dos",
+        "start": 15.238,
+        "end": 15.475
+      },
+      {
+        "word": "Trinta",
+        "start": 15.488,
+        "end": 15.825
+      },
+      {
+        "word": "Anos",
+        "start": 15.838,
+        "end": 16.275
+      },
+      {
+        "word": "No",
+        "start": 17.071,
+        "end": 17.258
+      },
+      {
+        "word": "centro",
+        "start": 17.271,
+        "end": 17.659
+      },
+      {
+        "word": "estava",
+        "start": 17.671,
+        "end": 17.996
+      },
+      {
+        "word": "Fernando",
+        "start": 18.009,
+        "end": 18.471
+      },
+      {
+        "word": "Segundo",
+        "start": 18.483,
+        "end": 18.958
+      },
+      {
+        "word": "imperador",
+        "start": 19.196,
+        "end": 19.734
+      },
+      {
+        "word": "Habsburgo",
+        "start": 19.746,
+        "end": 20.308
+      },
+      {
+        "word": "decidido",
+        "start": 20.609,
+        "end": 21.121
+      },
+      {
+        "word": "a",
+        "start": 21.133,
+        "end": 21.159
+      },
+      {
+        "word": "impor",
+        "start": 21.171,
+        "end": 21.521
+      },
+      {
+        "word": "o",
+        "start": 21.533,
+        "end": 21.571
+      },
+      {
+        "word": "catolicismo",
+        "start": 21.583,
+        "end": 22.308
+      },
+      {
+        "word": "ao",
+        "start": 22.321,
+        "end": 22.409
+      },
+      {
+        "word": "Sacro",
+        "start": 22.421,
+        "end": 22.846
+      },
+      {
+        "word": "Império",
+        "start": 22.859,
+        "end": 23.283
+      },
+      {
+        "word": "Parecia",
+        "start": 24.146,
+        "end": 24.708
+      },
+      {
+        "word": "uma",
+        "start": 24.721,
+        "end": 24.883
+      },
+      {
+        "word": "guerra",
+        "start": 24.896,
+        "end": 25.196
+      },
+      {
+        "word": "religiosa",
+        "start": 25.209,
+        "end": 25.959
+      },
+      {
+        "word": "Na",
+        "start": 26.821,
+        "end": 27.008
+      },
+      {
+        "word": "prática",
+        "start": 27.021,
+        "end": 27.484
+      },
+      {
+        "word": "virou",
+        "start": 27.796,
+        "end": 28.021
+      },
+      {
+        "word": "uma",
+        "start": 28.033,
+        "end": 28.196
+      },
+      {
+        "word": "guerra",
+        "start": 28.209,
+        "end": 28.509
+      },
+      {
+        "word": "pelo",
+        "start": 28.521,
+        "end": 28.709
+      },
+      {
+        "word": "poder",
+        "start": 28.721,
+        "end": 29.033
+      },
+      {
+        "word": "na",
+        "start": 29.046,
+        "end": 29.121
+      },
+      {
+        "word": "Europa",
+        "start": 29.133,
+        "end": 29.608
+      },
+      {
+        "word": "Em",
+        "start": 30.365,
+        "end": 30.815
+      },
+      {
+        "word": "1620",
+        "start": 30.815,
+        "end": 31.715
+      },
+      {
+        "word": "na",
+        "start": 31.94,
+        "end": 32.027
+      },
+      {
+        "word": "Montanha",
+        "start": 32.04,
+        "end": 32.49
+      },
+      {
+        "word": "Branca",
+        "start": 32.502,
+        "end": 32.915
+      },
+      {
+        "word": "os",
+        "start": 33.227,
+        "end": 33.29
+      },
+      {
+        "word": "Habsburgo",
+        "start": 33.303,
+        "end": 33.94
+      },
+      {
+        "word": "esmagam",
+        "start": 33.953,
+        "end": 34.453
+      },
+      {
+        "word": "a",
+        "start": 34.465,
+        "end": 34.49
+      },
+      {
+        "word": "revolta",
+        "start": 34.502,
+        "end": 34.977
+      },
+      {
+        "word": "boêmia",
+        "start": 34.99,
+        "end": 35.502
+      },
+      {
+        "word": "A",
+        "start": 36.365,
+        "end": 36.49
+      },
+      {
+        "word": "Dinamarca",
+        "start": 36.502,
+        "end": 37.09
+      },
+      {
+        "word": "protestante",
+        "start": 37.103,
+        "end": 37.74
+      },
+      {
+        "word": "intervém",
+        "start": 37.752,
+        "end": 38.215
+      },
+      {
+        "word": "em",
+        "start": 38.228,
+        "end": 38.786
+      },
+      {
+        "word": "1625",
+        "start": 38.786,
+        "end": 39.903
+      },
+      {
+        "word": "mas",
+        "start": 40.228,
+        "end": 40.34
+      },
+      {
+        "word": "é",
+        "start": 40.353,
+        "end": 40.49
+      },
+      {
+        "word": "derrotada",
+        "start": 40.503,
+        "end": 41.09
+      },
+      {
+        "word": "e",
+        "start": 41.103,
+        "end": 41.14
+      },
+      {
+        "word": "se",
+        "start": 41.152,
+        "end": 41.265
+      },
+      {
+        "word": "retira",
+        "start": 41.277,
+        "end": 41.627
+      },
+      {
+        "word": "em",
+        "start": 41.64,
+        "end": 42.198
+      },
+      {
+        "word": "1629",
+        "start": 42.198,
+        "end": 43.315
+      },
+      {
+        "word": "Então",
+        "start": 44.042,
+        "end": 44.554
+      },
+      {
+        "word": "entra",
+        "start": 44.567,
+        "end": 44.78
+      },
+      {
+        "word": "a",
+        "start": 44.792,
+        "end": 44.817
+      },
+      {
+        "word": "Suécia",
+        "start": 44.829,
+        "end": 45.404
+      },
+      {
+        "word": "Em",
+        "start": 46.267,
+        "end": 46.725
+      },
+      {
+        "word": "1630",
+        "start": 46.725,
+        "end": 47.642
+      },
+      {
+        "word": "o",
+        "start": 47.992,
+        "end": 48.067
+      },
+      {
+        "word": "rei",
+        "start": 48.08,
+        "end": 48.292
+      },
+      {
+        "word": "Gustavo",
+        "start": 48.304,
+        "end": 48.779
+      },
+      {
+        "word": "Adolfo",
+        "start": 48.792,
+        "end": 49.179
+      },
+      {
+        "word": "desembarca",
+        "start": 49.192,
+        "end": 49.817
+      },
+      {
+        "word": "na",
+        "start": 49.83,
+        "end": 49.942
+      },
+      {
+        "word": "Pomerânia",
+        "start": 49.955,
+        "end": 50.48
+      },
+      {
+        "word": "vence",
+        "start": 50.804,
+        "end": 51.13
+      },
+      {
+        "word": "em",
+        "start": 51.142,
+        "end": 51.192
+      },
+      {
+        "word": "Breitenfeld",
+        "start": 51.205,
+        "end": 51.992
+      },
+      {
+        "word": "e",
+        "start": 52.004,
+        "end": 52.03
+      },
+      {
+        "word": "avança",
+        "start": 52.042,
+        "end": 52.479
+      },
+      {
+        "word": "até",
+        "start": 52.492,
+        "end": 52.667
+      },
+      {
+        "word": "a",
+        "start": 52.68,
+        "end": 52.717
+      },
+      {
+        "word": "Baviera",
+        "start": 52.729,
+        "end": 53.267
+      },
+      {
+        "word": "mas",
+        "start": 53.604,
+        "end": 53.817
+      },
+      {
+        "word": "morre",
+        "start": 53.829,
+        "end": 54.117
+      },
+      {
+        "word": "em",
+        "start": 54.13,
+        "end": 54.204
+      },
+      {
+        "word": "combate",
+        "start": 54.217,
+        "end": 54.742
+      },
+      {
+        "word": "em",
+        "start": 54.754,
+        "end": 54.842
+      },
+      {
+        "word": "Lützen",
+        "start": 54.854,
+        "end": 55.242
+      },
+      {
+        "word": "em",
+        "start": 55.479,
+        "end": 56.05
+      },
+      {
+        "word": "1632",
+        "start": 56.05,
+        "end": 57.192
+      },
+      {
+        "word": "Em",
+        "start": 57.947,
+        "end": 58.53
+      },
+      {
+        "word": "1635",
+        "start": 58.53,
+        "end": 59.697
+      },
+      {
+        "word": "a",
+        "start": 59.947,
+        "end": 60.047
+      },
+      {
+        "word": "França",
+        "start": 60.059,
+        "end": 60.522
+      },
+      {
+        "word": "católica",
+        "start": 60.535,
+        "end": 61.072
+      },
+      {
+        "word": "do",
+        "start": 61.084,
+        "end": 61.172
+      },
+      {
+        "word": "cardeal",
+        "start": 61.184,
+        "end": 61.659
+      },
+      {
+        "word": "Richelieu",
+        "start": 61.672,
+        "end": 62.209
+      },
+      {
+        "word": "entra",
+        "start": 62.222,
+        "end": 62.447
+      },
+      {
+        "word": "em",
+        "start": 62.459,
+        "end": 62.535
+      },
+      {
+        "word": "guerra",
+        "start": 62.547,
+        "end": 62.872
+      },
+      {
+        "word": "contra",
+        "start": 62.884,
+        "end": 63.247
+      },
+      {
+        "word": "os",
+        "start": 63.259,
+        "end": 63.285
+      },
+      {
+        "word": "Habsburgo",
+        "start": 63.297,
+        "end": 63.972
+      },
+      {
+        "word": "também",
+        "start": 64.209,
+        "end": 64.61
+      },
+      {
+        "word": "católicos",
+        "start": 64.622,
+        "end": 65.36
+      },
+      {
+        "word": "A",
+        "start": 66.222,
+        "end": 66.347
+      },
+      {
+        "word": "fé",
+        "start": 66.359,
+        "end": 66.559
+      },
+      {
+        "word": "já",
+        "start": 66.572,
+        "end": 66.709
+      },
+      {
+        "word": "não",
+        "start": 66.722,
+        "end": 66.847
+      },
+      {
+        "word": "importava",
+        "start": 66.859,
+        "end": 67.497
+      },
+      {
+        "word": "o",
+        "start": 67.797,
+        "end": 67.859
+      },
+      {
+        "word": "que",
+        "start": 67.872,
+        "end": 67.96
+      },
+      {
+        "word": "estava",
+        "start": 67.972,
+        "end": 68.259
+      },
+      {
+        "word": "em",
+        "start": 68.272,
+        "end": 68.335
+      },
+      {
+        "word": "jogo",
+        "start": 68.347,
+        "end": 68.685
+      },
+      {
+        "word": "era",
+        "start": 68.697,
+        "end": 68.785
+      },
+      {
+        "word": "o",
+        "start": 68.797,
+        "end": 68.822
+      },
+      {
+        "word": "domínio",
+        "start": 68.835,
+        "end": 69.222
+      },
+      {
+        "word": "da",
+        "start": 69.234,
+        "end": 69.297
+      },
+      {
+        "word": "Europa",
+        "start": 69.31,
+        "end": 69.785
+      },
+      {
+        "word": "O",
+        "start": 70.529,
+        "end": 70.679
+      },
+      {
+        "word": "preço",
+        "start": 70.692,
+        "end": 71.142
+      },
+      {
+        "word": "foi",
+        "start": 71.154,
+        "end": 71.304
+      },
+      {
+        "word": "brutal",
+        "start": 71.316,
+        "end": 71.766
+      },
+      {
+        "word": "Exércitos",
+        "start": 72.629,
+        "end": 73.329
+      },
+      {
+        "word": "saquearam",
+        "start": 73.342,
+        "end": 73.854
+      },
+      {
+        "word": "vilas",
+        "start": 73.867,
+        "end": 74.329
+      },
+      {
+        "word": "a",
+        "start": 74.529,
+        "end": 74.617
+      },
+      {
+        "word": "fome",
+        "start": 74.629,
+        "end": 74.991
+      },
+      {
+        "word": "e",
+        "start": 75.004,
+        "end": 75.041
+      },
+      {
+        "word": "a",
+        "start": 75.054,
+        "end": 75.154
+      },
+      {
+        "word": "peste",
+        "start": 75.166,
+        "end": 75.541
+      },
+      {
+        "word": "se",
+        "start": 75.554,
+        "end": 75.642
+      },
+      {
+        "word": "espalharam",
+        "start": 75.654,
+        "end": 76.216
+      },
+      {
+        "word": "e",
+        "start": 76.529,
+        "end": 76.629
+      },
+      {
+        "word": "entre",
+        "start": 76.642,
+        "end": 76.929
+      },
+      {
+        "word": "quatro",
+        "start": 76.942,
+        "end": 77.392
+      },
+      {
+        "word": "e",
+        "start": 77.404,
+        "end": 77.454
+      },
+      {
+        "word": "oito",
+        "start": 77.466,
+        "end": 77.679
+      },
+      {
+        "word": "milhões",
+        "start": 77.692,
+        "end": 78.104
+      },
+      {
+        "word": "de",
+        "start": 78.117,
+        "end": 78.192
+      },
+      {
+        "word": "pessoas",
+        "start": 78.204,
+        "end": 78.692
+      },
+      {
+        "word": "morreram",
+        "start": 78.704,
+        "end": 79.241
+      },
+      {
+        "word": "Algumas",
+        "start": 80.104,
+        "end": 80.579
+      },
+      {
+        "word": "regiões",
+        "start": 80.591,
+        "end": 80.941
+      },
+      {
+        "word": "alemãs",
+        "start": 80.954,
+        "end": 81.442
+      },
+      {
+        "word": "perderam",
+        "start": 81.454,
+        "end": 81.904
+      },
+      {
+        "word": "um",
+        "start": 81.917,
+        "end": 82.029
+      },
+      {
+        "word": "terço",
+        "start": 82.042,
+        "end": 82.367
+      },
+      {
+        "word": "da",
+        "start": 82.379,
+        "end": 82.491
+      },
+      {
+        "word": "população",
+        "start": 82.504,
+        "end": 83.216
+      },
+      {
+        "word": "Em",
+        "start": 84.022,
+        "end": 84.601
+      },
+      {
+        "word": "1648",
+        "start": 84.601,
+        "end": 85.76
+      },
+      {
+        "word": "a",
+        "start": 85.884,
+        "end": 85.984
+      },
+      {
+        "word": "Paz",
+        "start": 85.997,
+        "end": 86.222
+      },
+      {
+        "word": "de",
+        "start": 86.234,
+        "end": 86.31
+      },
+      {
+        "word": "Vestfália",
+        "start": 86.322,
+        "end": 86.872
+      },
+      {
+        "word": "encerrou",
+        "start": 86.884,
+        "end": 87.309
+      },
+      {
+        "word": "o",
+        "start": 87.322,
+        "end": 87.372
+      },
+      {
+        "word": "conflito",
+        "start": 87.384,
+        "end": 87.959
+      },
+      {
+        "word": "Países",
+        "start": 88.822,
+        "end": 89.297
+      },
+      {
+        "word": "Baixos",
+        "start": 89.31,
+        "end": 89.697
+      },
+      {
+        "word": "e",
+        "start": 89.709,
+        "end": 89.822
+      },
+      {
+        "word": "Suíça",
+        "start": 89.834,
+        "end": 90.272
+      },
+      {
+        "word": "tiveram",
+        "start": 90.284,
+        "end": 90.647
+      },
+      {
+        "word": "a",
+        "start": 90.659,
+        "end": 90.685
+      },
+      {
+        "word": "independência",
+        "start": 90.697,
+        "end": 91.447
+      },
+      {
+        "word": "reconhecida",
+        "start": 91.459,
+        "end": 92.159
+      },
+      {
+        "word": "França",
+        "start": 92.397,
+        "end": 92.797
+      },
+      {
+        "word": "e",
+        "start": 92.809,
+        "end": 92.847
+      },
+      {
+        "word": "Suécia",
+        "start": 92.86,
+        "end": 93.334
+      },
+      {
+        "word": "saíram",
+        "start": 93.347,
+        "end": 93.71
+      },
+      {
+        "word": "fortalecidas",
+        "start": 93.722,
+        "end": 94.647
+      },
+      {
+        "word": "e",
+        "start": 94.972,
+        "end": 95.047
+      },
+      {
+        "word": "o",
+        "start": 95.059,
+        "end": 95.097
+      },
+      {
+        "word": "imperador",
+        "start": 95.11,
+        "end": 95.635
+      },
+      {
+        "word": "perdeu",
+        "start": 95.647,
+        "end": 96.01
+      },
+      {
+        "word": "o",
+        "start": 96.022,
+        "end": 96.059
+      },
+      {
+        "word": "controle",
+        "start": 96.072,
+        "end": 96.497
+      },
+      {
+        "word": "real",
+        "start": 96.51,
+        "end": 96.847
+      },
+      {
+        "word": "sobre",
+        "start": 96.86,
+        "end": 97.11
+      },
+      {
+        "word": "os",
+        "start": 97.122,
+        "end": 97.222
+      },
+      {
+        "word": "príncipes",
+        "start": 97.234,
+        "end": 97.66
+      },
+      {
+        "word": "alemães",
+        "start": 97.672,
+        "end": 98.334
+      },
+      {
+        "word": "Assim",
+        "start": 99.197,
+        "end": 99.597
+      },
+      {
+        "word": "terminou",
+        "start": 99.61,
+        "end": 99.997
+      },
+      {
+        "word": "a",
+        "start": 100.009,
+        "end": 100.084
+      },
+      {
+        "word": "Guerra",
+        "start": 100.097,
+        "end": 100.347
+      },
+      {
+        "word": "dos",
+        "start": 100.36,
+        "end": 100.572
+      },
+      {
+        "word": "Trinta",
+        "start": 100.585,
+        "end": 100.922
+      },
+      {
+        "word": "Anos",
+        "start": 100.934,
+        "end": 101.322
+      },
+      {
+        "word": "das",
+        "start": 101.597,
+        "end": 101.797
+      },
+      {
+        "word": "suas",
+        "start": 101.809,
+        "end": 102.097
+      },
+      {
+        "word": "cinzas",
+        "start": 102.11,
+        "end": 102.472
+      },
+      {
+        "word": "nasceu",
+        "start": 102.484,
+        "end": 102.797
+      },
+      {
+        "word": "a",
+        "start": 102.809,
+        "end": 102.834
+      },
+      {
+        "word": "Europa",
+        "start": 102.847,
+        "end": 103.247
+      },
+      {
+        "word": "dos",
+        "start": 103.259,
+        "end": 103.347
+      },
+      {
+        "word": "Estados",
+        "start": 103.36,
+        "end": 103.884
+      },
+      {
+        "word": "soberanos",
+        "start": 103.897,
+        "end": 104.585
+      }
+    ],
+    "voiceEnd": 104.734,
+    "segmentBounds": [
+      {
+        "id": "cap1_estopim",
+        "start": 0.65,
+        "speechStart": 0.75,
+        "speechEnd": 16.275,
+        "end": 16.421
+      },
+      {
+        "id": "cap2_virada",
+        "start": 16.971,
+        "speechStart": 17.071,
+        "speechEnd": 29.608,
+        "end": 29.765
+      },
+      {
+        "id": "cap3_boemia_dinamarca",
+        "start": 30.265,
+        "speechStart": 30.365,
+        "speechEnd": 43.315,
+        "end": 43.442
+      },
+      {
+        "id": "cap4_suecia",
+        "start": 43.942,
+        "speechStart": 44.042,
+        "speechEnd": 57.192,
+        "end": 57.347
+      },
+      {
+        "id": "cap5_franca",
+        "start": 57.847,
+        "speechStart": 57.947,
+        "speechEnd": 69.785,
+        "end": 69.929
+      },
+      {
+        "id": "cap6_impacto",
+        "start": 70.429,
+        "speechStart": 70.529,
+        "speechEnd": 83.216,
+        "end": 83.372
+      },
+      {
+        "id": "cap7_conclusao",
+        "start": 83.922,
+        "speechStart": 84.022,
+        "speechEnd": 104.585,
+        "end": 104.734
+      }
+    ]
+  },
+  "assets": {
+    "portraitCutout": "assets/fernando_ii_cutout.png",
+    "portraitScale": 0.78,
+    "documentStamp": "PRAGA · 1618",
+    "documentTitle": "A Defenestração de Praga",
+    "documentExcerpt": "Em 23 de maio, nobres protestantes lançam os regentes imperiais Martinic e Slavata, com o secretário Fabricius, de uma janela do Castelo de Praga. Os três sobrevivem à queda de quase vinte metros, e a revolta da Boêmia contra os Habsburgo começa.",
+    "documentMeta": "Castelo de Praga · 23 mai. 1618 · Crônica da Boêmia"
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 16.6,
+      "atlasHeader": "ATLAS DA EUROPA CENTRAL · SÉC. XVII",
+      "regionLabel": "BOÊMIA · PRAGA",
+      "coordinates": "50°05′N · 14°25′E",
+      "bigYear": "1618",
+      "yearAppearAt": 1.8,
+      "caption": "UMA JANELA EM PRAGA INCENDEIA A EUROPA",
+      "callouts": [
+        {
+          "start": 4.15,
+          "end": 15.8,
+          "style": "note",
+          "kicker": "O ESTOPIM",
+          "headline": "Defenestração de Praga",
+          "sub": "PROTESTANTES BOÊMIOS CONTRA O IMPERADOR",
+          "x": 540,
+          "y": 385,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "start": 16.6,
+      "end": 30.0,
+      "initialTag": "O QUE PARECIA",
+      "initialName": "GUERRA RELIGIOSA",
+      "finalName": "GUERRA DE PODER",
+      "transformAt": 26.8,
+      "highlightAt": 28.2,
+      "roleTag": "FERNANDO II · IMPERADOR HABSBURGO"
+    },
+    "act3": {
+      "start": 30.0,
+      "end": 108.08,
+      "mapHeader": "TEATRO DE GUERRA · 1618–1648",
+      "mapTitle": "A Europa em chamas",
+      "legendAttacker": "Habsburgo",
+      "legendTerritory": "Terras devastadas",
+      "legendRoutes": "Ofensivas",
+      "legendDashed": "Tracejado: intervenções e rotas de suprimento",
+      "endCardAt": 99.1,
+      "holdSeconds": 2.8,
+      "finalTitle": "PAZ DE VESTFÁLIA",
+      "finalSubtitle": "O nascimento da Europa dos Estados soberanos",
+      "endDocStamp": "MÜNSTER · OSNABRÜCK · 1648",
+      "endDocTitle": "Tratados de Vestfália",
+      "endDocExcerpt": "Os príncipes do Império ganham soberania sobre seus territórios, os calvinistas obtêm reconhecimento, a Suíça e as Províncias Unidas tornam-se independentes, e França e Suécia anexam terras imperiais.",
+      "endDocMeta": "MÜNSTER & OSNABRÜCK · 1648",
+      "yearStart": 1618,
+      "yearEnd": 1648,
+      "callouts": [
+        {
+          "start": 31.5,
+          "end": 36.2,
+          "style": "note",
+          "kicker": "1620 · BOÊMIA",
+          "headline": "Montanha Branca",
+          "sub": "Exército imperial esmaga rebeldes em menos de 2h",
+          "x": 455,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "start": 36.5,
+          "end": 43.3,
+          "style": "note",
+          "kicker": "1625–1629 · DINAMARCA",
+          "headline": "Cristiano IV recua",
+          "sub": "Derrotado por Wallenstein e Tilly, assina a Paz de Lübeck",
+          "x": 455,
+          "y": 385,
+          "rot": 0.012
+        },
+        {
+          "start": 44.2,
+          "end": 57.1,
+          "style": "note",
+          "kicker": "1630–1632 · SUÉCIA",
+          "headline": "O Leão do Norte",
+          "sub": "Gustavo Adolfo vence em Breitenfeld e morre em Lützen",
+          "x": 455,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "start": 58.2,
+          "end": 69.7,
+          "style": "note",
+          "kicker": "1635 · FRANÇA",
+          "headline": "Católicos contra católicos",
+          "sub": "Richelieu enfrenta os Habsburgo por poder",
+          "x": 455,
+          "y": 385,
+          "rot": 0.012
+        },
+        {
+          "start": 70.5,
+          "end": 83.2,
+          "style": "stat",
+          "kicker": "ESCALA HUMANA",
+          "headline": "4 A 8 MILHÕES DE MORTOS",
+          "sub": "Algumas regiões alemãs perderam um terço da população",
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        }
+      ]
+    }
+  },
+  "map": {
+    "dataFile": "maps_world.js",
+    "focusCountry": "Czechia",
+    "projection": {
+      "minLon": -8,
+      "maxLon": 30,
+      "minLat": 38,
+      "maxLat": 62
+    },
+    "camera": {
+      "startLon": 14.42,
+      "startLat": 50.08,
+      "startZoom": 3.4,
+      "focusZoom": 2.1,
+      "act3StartLon": 14.0,
+      "act3StartLat": 49.5,
+      "act3StartZoom": 1.5,
+      "endLon": 11.5,
+      "endLat": 50.5,
+      "endZoom": 0.92
+    },
+    "cameraWaypoints": [
+      {
+        "t": 30.0,
+        "lon": 14.5,
+        "lat": 49.5,
+        "zoom": 1.48
+      },
+      {
+        "t": 36.4,
+        "lon": 11.8,
+        "lat": 53.0,
+        "zoom": 1.25
+      },
+      {
+        "t": 44.0,
+        "lon": 13.0,
+        "lat": 52.8,
+        "zoom": 1.15
+      },
+      {
+        "t": 58.0,
+        "lon": 8.0,
+        "lat": 49.5,
+        "zoom": 1.16
+      },
+      {
+        "t": 70.5,
+        "lon": 11.2,
+        "lat": 50.5,
+        "zoom": 0.9
+      },
+      {
+        "t": 99.1,
+        "lon": 11.2,
+        "lat": 50.5,
+        "zoom": 0.88
+      }
+    ],
+    "focusPoint": {
+      "lon": 14.42,
+      "lat": 50.08
+    },
+    "mountainBelts": [
+      {
+        "lon": 10.0,
+        "lat": 46.5,
+        "rx": 130,
+        "ry": 26,
+        "rot": -0.12,
+        "label": "Alpes"
+      },
+      {
+        "lon": 22.5,
+        "lat": 48.3,
+        "rx": 110,
+        "ry": 22,
+        "rot": 0.62,
+        "label": "Cárpatos"
+      },
+      {
+        "lon": 13.0,
+        "lat": 50.5,
+        "rx": 55,
+        "ry": 12,
+        "rot": -0.28,
+        "label": "Montes Metalíferos"
+      },
+      {
+        "lon": 0.6,
+        "lat": 42.7,
+        "rx": 80,
+        "ry": 16,
+        "rot": -0.08,
+        "label": "Pirineus"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "MAR DO NORTE",
+        "lon": 3.5,
+        "lat": 56.2,
+        "size": 16,
+        "italic": true
+      },
+      {
+        "text": "MAR BÁLTICO",
+        "lon": 18.5,
+        "lat": 56.4,
+        "size": 16,
+        "italic": true
+      },
+      {
+        "text": "OCEANO ATLÂNTICO",
+        "lon": -6.0,
+        "lat": 46.0,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "MAR MEDITERRÂNEO",
+        "lon": 5.5,
+        "lat": 40.0,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "Reno",
+        "lon": 7.4,
+        "lat": 50.1,
+        "size": 13,
+        "italic": true
+      },
+      {
+        "text": "Danúbio",
+        "lon": 13.8,
+        "lat": 48.45,
+        "size": 13,
+        "italic": true
+      },
+      {
+        "text": "Elba",
+        "lon": 11.9,
+        "lat": 52.6,
+        "size": 13,
+        "italic": true
+      },
+      {
+        "text": "SACRO IMPÉRIO",
+        "lon": 10.2,
+        "lat": 51.0,
+        "size": 18,
+        "italic": false
+      }
+    ],
+    "homelandPolygon": [
+      [
+        12.1,
+        50.3
+      ],
+      [
+        14.4,
+        51.0
+      ],
+      [
+        16.8,
+        50.4
+      ],
+      [
+        18.8,
+        49.5
+      ],
+      [
+        17.0,
+        48.7
+      ],
+      [
+        14.3,
+        48.6
+      ],
+      [
+        12.3,
+        49.5
+      ]
+    ],
+    "territories": [
+      {
+        "id": "bloco_habsburgo_austria",
+        "label": "Monarquia Habsburgo",
+        "year": "1618",
+        "role": "attacker",
+        "revealDir": "fade",
+        "start": 30.1,
+        "end": 34.8,
+        "countries": [
+          "Austria"
+        ]
+      },
+      {
+        "id": "bloco_habsburgo_espanha",
+        "label": "Espanha Habsburgo",
+        "year": "1618",
+        "role": "attacker",
+        "revealDir": "fade",
+        "start": 30.4,
+        "end": 35.0,
+        "countries": [
+          "Spain"
+        ]
+      },
+      {
+        "id": "revolta_boemia",
+        "label": "Revolta da Boêmia",
+        "year": "1618–1620",
+        "role": "attacked",
+        "revealDir": "north",
+        "start": 32.0,
+        "end": 35.8,
+        "countries": [
+          "Czechia"
+        ]
+      },
+      {
+        "id": "intervencao_dinamarquesa",
+        "label": "Dinamarca",
+        "year": "1625–1629",
+        "role": "allied",
+        "revealDir": "fade",
+        "start": 36.4,
+        "end": 43.2,
+        "countries": [
+          "Denmark"
+        ]
+      },
+      {
+        "id": "intervencao_sueca",
+        "label": "Suécia",
+        "year": "1630–1648",
+        "role": "allied",
+        "revealDir": "fade",
+        "start": 44.0,
+        "end": 48.8,
+        "countries": [
+          "Sweden"
+        ]
+      },
+      {
+        "id": "terras_alemas_devastadas",
+        "label": "Terras alemãs devastadas",
+        "year": "1630–1648",
+        "role": "attacked",
+        "revealDir": "south",
+        "start": 49.2,
+        "end": 57.0,
+        "countries": [
+          "Germany"
+        ]
+      },
+      {
+        "id": "intervencao_francesa",
+        "label": "França de Richelieu",
+        "year": "1635–1648",
+        "role": "allied",
+        "revealDir": "fade",
+        "start": 58.5,
+        "end": 69.5,
+        "countries": [
+          "France"
+        ]
+      },
+      {
+        "id": "independencias_vestfalia",
+        "label": "Independências reconhecidas",
+        "year": "1648",
+        "role": "allied",
+        "revealDir": "fade",
+        "start": 87.0,
+        "end": 95.0,
+        "countries": [
+          "Netherlands",
+          "Switzerland"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "repressao_habsburgo",
+        "label": "Montanha Branca · 1620",
+        "style": "solid",
+        "start": 31.8,
+        "end": 35.5,
+        "points": [
+          [
+            16.37,
+            48.21
+          ],
+          [
+            15.6,
+            49.1
+          ],
+          [
+            14.42,
+            50.08
+          ]
+        ]
+      },
+      {
+        "id": "caminho_espanhol",
+        "label": "Caminho Espanhol",
+        "style": "dashed",
+        "start": 34.0,
+        "end": 39.5,
+        "points": [
+          [
+            9.19,
+            45.46
+          ],
+          [
+            7.2,
+            46.9
+          ],
+          [
+            6.4,
+            48.6
+          ],
+          [
+            4.35,
+            50.85
+          ]
+        ]
+      },
+      {
+        "id": "expedicao_dinamarquesa",
+        "label": "Dinamarca · 1625",
+        "style": "dashed",
+        "start": 36.8,
+        "end": 42.8,
+        "points": [
+          [
+            12.57,
+            55.68
+          ],
+          [
+            10.4,
+            54.3
+          ],
+          [
+            10.0,
+            52.4
+          ]
+        ]
+      },
+      {
+        "id": "ofensiva_sueca",
+        "label": "Gustavo Adolfo · 1630–1632",
+        "style": "solid",
+        "start": 46.5,
+        "end": 56.5,
+        "points": [
+          [
+            18.07,
+            59.33
+          ],
+          [
+            15.5,
+            56.2
+          ],
+          [
+            13.1,
+            54.3
+          ],
+          [
+            12.37,
+            51.34
+          ],
+          [
+            11.0,
+            49.6
+          ],
+          [
+            11.58,
+            48.14
+          ]
+        ]
+      },
+      {
+        "id": "ofensiva_francesa",
+        "label": "França · 1635",
+        "style": "solid",
+        "start": 59.5,
+        "end": 69.0,
+        "points": [
+          [
+            2.35,
+            48.86
+          ],
+          [
+            5.2,
+            48.7
+          ],
+          [
+            7.75,
+            48.58
+          ],
+          [
+            8.4,
+            49.4
+          ]
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "Praga",
+        "lon": 14.42,
+        "lat": 50.08,
+        "appearAt": 1.0,
+        "major": true
+      },
+      {
+        "name": "Viena",
+        "lon": 16.37,
+        "lat": 48.21,
+        "appearAt": 30.5,
+        "major": true
+      },
+      {
+        "name": "Paris",
+        "lon": 2.35,
+        "lat": 48.86,
+        "appearAt": 59.5,
+        "major": true
+      },
+      {
+        "name": "Estocolmo",
+        "lon": 18.07,
+        "lat": 59.33,
+        "appearAt": 44.5,
+        "major": true
+      },
+      {
+        "name": "Madri",
+        "lon": -3.7,
+        "lat": 40.42,
+        "appearAt": 63.0,
+        "major": false
+      },
+      {
+        "name": "Copenhague",
+        "lon": 12.57,
+        "lat": 55.68,
+        "appearAt": 36.5,
+        "major": false
+      },
+      {
+        "name": "Magdeburgo",
+        "lon": 11.63,
+        "lat": 52.13,
+        "appearAt": 51.8,
+        "major": false
+      },
+      {
+        "name": "Breitenfeld",
+        "lon": 12.37,
+        "lat": 51.39,
+        "appearAt": 50.8,
+        "major": false
+      },
+      {
+        "name": "Lützen",
+        "lon": 12.14,
+        "lat": 51.26,
+        "appearAt": 54.5,
+        "major": false
+      },
+      {
+        "name": "Münster",
+        "lon": 7.63,
+        "lat": 51.96,
+        "appearAt": 86.0,
+        "major": true
+      },
+      {
+        "name": "Osnabrück",
+        "lon": 8.05,
+        "lat": 52.28,
+        "appearAt": 87.5,
+        "major": false
+      }
+    ]
+  },
+  "sfxCues": [
+    {
+      "time": 0.55,
+      "type": "paper_slide",
+      "gain": 0.45
+    },
+    {
+      "time": 1.8,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 4.15,
+      "type": "pen_scratch",
+      "gain": 0.45
+    },
+    {
+      "time": 16.6,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 28.2,
+      "type": "highlighter_swipe",
+      "gain": 0.62
+    },
+    {
+      "time": 30.0,
+      "type": "camera_whoosh",
+      "gain": 0.52
+    },
+    {
+      "time": 44.2,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 58.2,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 70.5,
+      "type": "highlighter_swipe",
+      "gain": 0.55
+    },
+    {
+      "time": 99.1,
+      "type": "paper_slide",
+      "gain": 0.55
+    }
+  ]
+}

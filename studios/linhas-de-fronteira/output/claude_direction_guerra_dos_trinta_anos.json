@@ -1,0 +1,507 @@
+{
+  "id": "guerra_dos_trinta_anos",
+  "youtubeTitle": "Guerra dos Trinta Anos (1618-1648)",
+  "playlist": "Grandes Guerras",
+  "portrait": {
+    "filename": "fernando_ii_cutout.png",
+    "prompt": "Retrato histórico de meio corpo do imperador Fernando II do Sacro Império Romano-Germânico (c. 1620-1630), em pintura a óleo barroca combinada com gravura em cobre de hachuras finas. Homem de cerca de 45 anos, rosto alongado com o queixo proeminente típico dos Habsburgo, bigode fino e cavanhaque castanho-escuro, cabelo curto penteado para trás e olhar sério e devoto em três quartos para a esquerda. Veste armadura de placas enegrecida com reflexos sutis de aço, gola larga de renda branca engomada, faixa carmesim com franjas douradas cruzando o peito e o colar da Ordem do Tosão de Ouro pendurado sobre a couraça. A mão direita repousa sobre um bastão de comando. Iluminação lateral suave à moda de Van Dyck, paleta contida de preto, carmesim, ouro velho e tons de pele quentes, textura de verniz envelhecido. Figura isolada e centralizada sobre fundo branco sólido puro (#FFFFFF), com margens limpas e amplas para recorte. Sem nenhum texto, letra, assinatura, borda, moldura, sombra projetada no fundo ou elemento decorativo."
+  },
+  "thumbnail": {
+    "badge": "1618–1648",
+    "line1": "30 ANOS",
+    "line2": "DE GUERRA",
+    "subline": "A guerra que criou a Europa moderna"
+  },
+  "narrationSegments": [
+    {
+      "id": "cap1_estopim",
+      "start": 0.65,
+      "rate": "+0%",
+      "text": "Praga, maio de 1618. Nobres protestantes da Boêmia invadem o castelo e jogam dois representantes do imperador católico pela janela. Eles sobrevivem, mas a Europa não escaparia: começava a Guerra dos Trinta Anos."
+    },
+    {
+      "id": "cap2_virada",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "No centro estava Fernando Segundo, imperador Habsburgo, decidido a impor o catolicismo ao Sacro Império. Parecia uma guerra religiosa. Na prática, virou uma guerra pelo poder na Europa."
+    },
+    {
+      "id": "cap3_boemia_dinamarca",
+      "gapBefore": 0.5,
+      "rate": "+0%",
+      "text": "Em 1620, na Montanha Branca, os Habsburgo esmagam a revolta boêmia. A Dinamarca protestante intervém em 1625, mas é derrotada e se retira em 1629."
+    },
+    {
+      "id": "cap4_suecia",
+      "gapBefore": 0.5,
+      "rate": "+0%",
+      "text": "Então entra a Suécia. Em 1630, o rei Gustavo Adolfo desembarca na Pomerânia, vence em Breitenfeld e avança até a Baviera, mas morre em combate em Lützen, em 1632."
+    },
+    {
+      "id": "cap5_franca",
+      "gapBefore": 0.5,
+      "rate": "+0%",
+      "text": "Em 1635, a França católica do cardeal Richelieu entra em guerra contra os Habsburgo, também católicos. A fé já não importava: o que estava em jogo era o domínio da Europa."
+    },
+    {
+      "id": "cap6_impacto",
+      "gapBefore": 0.5,
+      "rate": "+0%",
+      "text": "O preço foi brutal. Exércitos saquearam vilas, a fome e a peste se espalharam, e entre quatro e oito milhões de pessoas morreram. Algumas regiões alemãs perderam um terço da população."
+    },
+    {
+      "id": "cap7_conclusao",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "Em 1648, a Paz de Vestfália encerrou o conflito. Países Baixos e Suíça tiveram a independência reconhecida, França e Suécia saíram fortalecidas, e o imperador perdeu o controle real sobre os príncipes alemães. Assim terminou a Guerra dos Trinta Anos: das suas cinzas nasceu a Europa dos Estados soberanos."
+    }
+  ],
+  "assets": {
+    "documentStamp": "PRAGA · 1618",
+    "documentTitle": "A Defenestração de Praga",
+    "documentExcerpt": "Em 23 de maio, nobres protestantes lançam os regentes imperiais Martinic e Slavata, com o secretário Fabricius, de uma janela do Castelo de Praga. Os três sobrevivem à queda de quase vinte metros, e a revolta da Boêmia contra os Habsburgo começa.",
+    "documentMeta": "Castelo de Praga · 23 mai. 1618 · Crônica da Boêmia"
+  },
+  "acts": {
+    "act1": {
+      "atlasHeader": "ATLAS DA EUROPA CENTRAL · SÉC. XVII",
+      "regionLabel": "REINO DA BOÊMIA · SACRO IMPÉRIO",
+      "coordinates": "50°05′N · 14°25′E",
+      "bigYear": "1618",
+      "caption": "Uma janela em Praga incendeia o continente",
+      "callout": {
+        "kicker": "O ESTOPIM",
+        "headline": "Defenestração de Praga",
+        "sub": "Protestantes boêmios se revoltam contra o imperador católico"
+      }
+    },
+    "act2": {
+      "initialTag": "O QUE PARECIA",
+      "initialName": "GUERRA RELIGIOSA",
+      "finalName": "GUERRA DE PODER",
+      "roleTag": "FERNANDO II · IMPERADOR HABSBURGO"
+    },
+    "act3": {
+      "mapHeader": "TEATRO DE GUERRA · 1618–1648",
+      "mapTitle": "A Europa em chamas",
+      "legendAttacker": "Bloco Habsburgo (Áustria e Espanha)",
+      "legendTerritory": "Terras devastadas / revoltosas",
+      "legendRoutes": "Ofensivas principais",
+      "legendDashed": "Intervenções e linhas de suprimento",
+      "finalTitle": "PAZ DE VESTFÁLIA",
+      "finalSubtitle": "O nascimento da Europa dos Estados soberanos",
+      "endDocStamp": "MÜNSTER · OSNABRÜCK · 1648",
+      "endDocTitle": "Tratados de Vestfália",
+      "endDocExcerpt": "Os príncipes do Império ganham soberania sobre seus territórios, os calvinistas obtêm reconhecimento, a Suíça e as Províncias Unidas tornam-se independentes, e França e Suécia anexam terras imperiais.",
+      "endDocMeta": "Münster & Osnabrück · 24 out. 1648 · Instrumentum Pacis",
+      "yearStart": 1618,
+      "yearEnd": 1648,
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "1620 · BOÊMIA",
+          "headline": "Montanha Branca",
+          "sub": "Em menos de duas horas, o exército imperial esmaga os rebeldes protestantes"
+        },
+        {
+          "style": "note",
+          "kicker": "1625–1629 · DINAMARCA",
+          "headline": "Cristiano IV recua",
+          "sub": "Derrotado por Wallenstein e Tilly, assina a Paz de Lübeck"
+        },
+        {
+          "style": "note",
+          "kicker": "1630–1632 · SUÉCIA",
+          "headline": "O Leão do Norte",
+          "sub": "Gustavo Adolfo vence em Breitenfeld e morre em Lützen"
+        },
+        {
+          "style": "note",
+          "kicker": "1635 · FRANÇA",
+          "headline": "Católicos contra católicos",
+          "sub": "Richelieu entra em guerra para conter o cerco dos Habsburgo"
+        },
+        {
+          "style": "stat",
+          "kicker": "ESCALA HUMANA",
+          "headline": "4 A 8 MILHÕES DE MORTOS",
+          "sub": "Algumas regiões alemãs perderam um terço da população"
+        }
+      ]
+    }
+  },
+  "map": {
+    "focusCountry": "Czechia",
+    "projection": {
+      "minLon": -8,
+      "maxLon": 30,
+      "minLat": 38,
+      "maxLat": 62
+    },
+    "focusPoint": {
+      "lon": 14.42,
+      "lat": 50.08
+    },
+    "mountainBelts": [
+      {
+        "lon": 10.0,
+        "lat": 46.5,
+        "rx": 130,
+        "ry": 26,
+        "rot": -0.12,
+        "label": "Alpes"
+      },
+      {
+        "lon": 22.5,
+        "lat": 48.3,
+        "rx": 110,
+        "ry": 22,
+        "rot": 0.62,
+        "label": "Cárpatos"
+      },
+      {
+        "lon": 13.0,
+        "lat": 50.5,
+        "rx": 55,
+        "ry": 12,
+        "rot": -0.28,
+        "label": "Montes Metalíferos"
+      },
+      {
+        "lon": 0.6,
+        "lat": 42.7,
+        "rx": 80,
+        "ry": 16,
+        "rot": -0.08,
+        "label": "Pirineus"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "MAR DO NORTE",
+        "lon": 3.5,
+        "lat": 56.2,
+        "size": 16,
+        "italic": true
+      },
+      {
+        "text": "MAR BÁLTICO",
+        "lon": 18.5,
+        "lat": 56.4,
+        "size": 16,
+        "italic": true
+      },
+      {
+        "text": "OCEANO ATLÂNTICO",
+        "lon": -6.0,
+        "lat": 46.0,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "MAR MEDITERRÂNEO",
+        "lon": 5.5,
+        "lat": 40.0,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "Reno",
+        "lon": 7.4,
+        "lat": 50.1,
+        "size": 13,
+        "italic": true
+      },
+      {
+        "text": "Danúbio",
+        "lon": 13.8,
+        "lat": 48.45,
+        "size": 13,
+        "italic": true
+      },
+      {
+        "text": "Elba",
+        "lon": 11.9,
+        "lat": 52.6,
+        "size": 13,
+        "italic": true
+      },
+      {
+        "text": "SACRO IMPÉRIO",
+        "lon": 10.2,
+        "lat": 51.0,
+        "size": 18,
+        "italic": false
+      }
+    ],
+    "territories": [
+      {
+        "id": "bloco_habsburgo_austria",
+        "label": "Monarquia Habsburgo",
+        "year": "1618",
+        "role": "attacker",
+        "revealDir": "fade",
+        "countries": [
+          "Austria"
+        ]
+      },
+      {
+        "id": "bloco_habsburgo_espanha",
+        "label": "Espanha Habsburgo",
+        "year": "1618",
+        "role": "attacker",
+        "revealDir": "fade",
+        "countries": [
+          "Spain"
+        ]
+      },
+      {
+        "id": "revolta_boemia",
+        "label": "Revolta da Boêmia",
+        "year": "1618–1620",
+        "role": "attacked",
+        "revealDir": "north",
+        "countries": [
+          "Czechia"
+        ]
+      },
+      {
+        "id": "intervencao_dinamarquesa",
+        "label": "Dinamarca",
+        "year": "1625–1629",
+        "role": "allied",
+        "revealDir": "fade",
+        "countries": [
+          "Denmark"
+        ]
+      },
+      {
+        "id": "intervencao_sueca",
+        "label": "Suécia",
+        "year": "1630–1648",
+        "role": "allied",
+        "revealDir": "fade",
+        "countries": [
+          "Sweden"
+        ]
+      },
+      {
+        "id": "terras_alemas_devastadas",
+        "label": "Terras alemãs devastadas",
+        "year": "1630–1648",
+        "role": "attacked",
+        "revealDir": "south",
+        "countries": [
+          "Germany"
+        ]
+      },
+      {
+        "id": "intervencao_francesa",
+        "label": "França de Richelieu",
+        "year": "1635–1648",
+        "role": "allied",
+        "revealDir": "fade",
+        "countries": [
+          "France"
+        ]
+      },
+      {
+        "id": "independencias_vestfalia",
+        "label": "Independências reconhecidas",
+        "year": "1648",
+        "role": "allied",
+        "revealDir": "fade",
+        "countries": [
+          "Netherlands",
+          "Switzerland"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "repressao_habsburgo",
+        "label": "Montanha Branca · 1620",
+        "style": "solid",
+        "points": [
+          [
+            16.37,
+            48.21
+          ],
+          [
+            15.6,
+            49.1
+          ],
+          [
+            14.42,
+            50.08
+          ]
+        ]
+      },
+      {
+        "id": "caminho_espanhol",
+        "label": "Caminho Espanhol",
+        "style": "dashed",
+        "points": [
+          [
+            9.19,
+            45.46
+          ],
+          [
+            7.2,
+            46.9
+          ],
+          [
+            6.4,
+            48.6
+          ],
+          [
+            4.35,
+            50.85
+          ]
+        ]
+      },
+      {
+        "id": "expedicao_dinamarquesa",
+        "label": "Dinamarca · 1625",
+        "style": "dashed",
+        "points": [
+          [
+            12.57,
+            55.68
+          ],
+          [
+            10.4,
+            54.3
+          ],
+          [
+            10.0,
+            52.4
+          ]
+        ]
+      },
+      {
+        "id": "ofensiva_sueca",
+        "label": "Gustavo Adolfo · 1630–1632",
+        "style": "solid",
+        "points": [
+          [
+            18.07,
+            59.33
+          ],
+          [
+            15.5,
+            56.2
+          ],
+          [
+            13.1,
+            54.3
+          ],
+          [
+            12.37,
+            51.34
+          ],
+          [
+            11.0,
+            49.6
+          ],
+          [
+            11.58,
+            48.14
+          ]
+        ]
+      },
+      {
+        "id": "ofensiva_francesa",
+        "label": "França · 1635",
+        "style": "solid",
+        "points": [
+          [
+            2.35,
+            48.86
+          ],
+          [
+            5.2,
+            48.7
+          ],
+          [
+            7.75,
+            48.58
+          ],
+          [
+            8.4,
+            49.4
+          ]
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "Praga",
+        "lon": 14.42,
+        "lat": 50.08,
+        "major": true
+      },
+      {
+        "name": "Viena",
+        "lon": 16.37,
+        "lat": 48.21,
+        "major": true
+      },
+      {
+        "name": "Paris",
+        "lon": 2.35,
+        "lat": 48.86,
+        "major": true
+      },
+      {
+        "name": "Estocolmo",
+        "lon": 18.07,
+        "lat": 59.33,
+        "major": true
+      },
+      {
+        "name": "Madri",
+        "lon": -3.7,
+        "lat": 40.42,
+        "major": false
+      },
+      {
+        "name": "Copenhague",
+        "lon": 12.57,
+        "lat": 55.68,
+        "major": false
+      },
+      {
+        "name": "Magdeburgo",
+        "lon": 11.63,
+        "lat": 52.13,
+        "major": false
+      },
+      {
+        "name": "Breitenfeld",
+        "lon": 12.37,
+        "lat": 51.39,
+        "major": false
+      },
+      {
+        "name": "Lützen",
+        "lon": 12.14,
+        "lat": 51.26,
+        "major": false
+      },
+      {
+        "name": "Münster",
+        "lon": 7.63,
+        "lat": 51.96,
+        "major": true
+      },
+      {
+        "name": "Osnabrück",
+        "lon": 8.05,
+        "lat": 52.28,
+        "major": false
+      }
+    ]
+  },
+  "youtubeDescription": "TÍTULOS SUGERIDOS:\n1. Guerra dos Trinta Anos (1618-1648)\n2. Guerra dos Trinta Anos (1618-1648): a guerra que criou a Europa moderna\n3. Guerra dos Trinta Anos (1618-1648): de uma janela em Praga à Paz de Vestfália\n\n====================================================================\nDESCRIÇÃO BASE:\n====================================================================\n\nTudo começou com dois homens jogados por uma janela em Praga e terminou com o nascimento da Europa dos Estados soberanos. 🗺️⚔️\n\nNeste episódio do Linhas de Fronteira, você vê no mapa como a Guerra dos Trinta Anos (1618-1648) começou como um conflito entre católicos e protestantes e se transformou em uma disputa pelo poder no continente, uma das guerras mais destrutivas da história europeia.\n\n📌 O que você vai entender:\n• A Defenestração de Praga (1618) e a revolta protestante da Boêmia contra os Habsburgo\n• Fernando II e o plano de impor o catolicismo ao Sacro Império Romano-Germânico\n• A derrota boêmia na Montanha Branca (1620) e a intervenção fracassada da Dinamarca (1625-1629)\n• Gustavo Adolfo, o “Leão do Norte”: as vitórias suecas e sua morte em Lützen (1632)\n• Por que a França católica de Richelieu lutou contra os Habsburgo, também católicos (1635)\n• O custo humano: de 4 a 8 milhões de mortos, fome, peste e regiões alemãs que perderam um terço da população\n• A Paz de Vestfália (1648): independência dos Países Baixos e da Suíça, ascensão da França e da Suécia e a origem da ideia moderna de soberania\n\n🎯 Linhas de Fronteira: guerras, impérios e geopolítica explicados em mapas reais, no estilo editorial.\n👉 Inscreva-se no canal e ative o sininho para não perder os próximos episódios da playlist Grandes Guerras.\n💬 Na sua opinião, essa foi uma guerra religiosa ou uma guerra pelo poder? Conte nos comentários!\n\n#GuerraDosTrintaAnos #PazDeVestfalia #HistóriaDaEuropa #GrandesGuerras #História #Geopolítica #Mapas #GustavoAdolfo #Habsburgo #LinhasDeFronteira #Shorts"
+}
