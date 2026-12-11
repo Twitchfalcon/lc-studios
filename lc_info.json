@@ -1,21 +1,21 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-11T13:49:21",
-  "updatedAtLabel": "11/12/2026 às 13:49",
+  "updatedAt": "2026-12-11T14:19:22",
+  "updatedAtLabel": "11/12/2026 às 14:19",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-11T14:19:21",
-    "nextSyncLabel": "14:19"
+    "nextSyncAt": "2026-12-11T14:49:22",
+    "nextSyncLabel": "14:49"
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 7035,
+    "views": 7040,
     "followers": 37,
     "likes": 379,
     "comments": 7,
@@ -37,10 +37,10 @@
       "queueLabel": "20/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "11/12/2026 às 13:49",
+        "collectedAt": "11/12/2026 às 14:19",
         "totals": {
           "followers": 32,
-          "views": 5862,
+          "views": 5867,
           "likes": 340,
           "comments": 6,
           "posts": 31,
@@ -114,7 +114,7 @@
                 "url": "https://www.youtube.com/watch?v=zI3nEj-60eE"
               }
             ],
-            "syncedAt": "11/12/2026 13:49"
+            "syncedAt": "11/12/2026 14:19"
           },
           "instagram": {
             "platform": "instagram",
@@ -131,7 +131,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 14,
-            "views": 1526,
+            "views": 1531,
             "likes": 134,
             "comments": 6,
             "shares": 1,
@@ -198,7 +198,7 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "11/12/2026 13:49"
+            "syncedAt": "11/12/2026 14:19"
           }
         }
       },
@@ -250,7 +250,7 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "11/12/2026 às 13:49",
+        "collectedAt": "11/12/2026 às 14:19",
         "totals": {
           "followers": 5,
           "views": 1173,
@@ -285,7 +285,7 @@
                 "id": "s8Upoo8gkQw",
                 "title": "Por que o flamingo nasce cinza?",
                 "publishedAt": "2026-12-11",
-                "views": 270,
+                "views": 279,
                 "likes": 13,
                 "comments": 1,
                 "url": "https://www.youtube.com/watch?v=s8Upoo8gkQw"
@@ -300,7 +300,7 @@
                 "url": "https://www.youtube.com/watch?v=Oht0nkaR-fE"
               }
             ],
-            "syncedAt": "11/12/2026 13:49"
+            "syncedAt": "11/12/2026 14:19"
           },
           "instagram": {
             "platform": "instagram",
