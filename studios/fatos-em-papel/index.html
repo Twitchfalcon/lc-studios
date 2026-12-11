@@ -1438,9 +1438,16 @@
 
     function jumpVideo(sec) {
       const v = document.getElementById('epVideo');
-      if (!v) return;
-      v.currentTime = sec;
-      v.play().catch(() => {});
+      if (v) {
+        v.currentTime = sec;
+        v.play().catch(() => {});
+        return;
+      }
+      const yt = document.getElementById('epYt');
+      if (yt && yt.contentWindow) {
+        yt.contentWindow.postMessage(JSON.stringify({ event: 'command', func: 'seekTo', args: [sec, true] }), '*');
+        yt.contentWindow.postMessage(JSON.stringify({ event: 'command', func: 'playVideo', args: [] }), '*');
+      }
     }
 
     function switchTab(tabName) {
@@ -1502,7 +1509,9 @@
       ACTIVE_EP_ID = ep.id;
       renderEpisodeList();
 
-      const vUrl = resolveRel(ep.video_url);
+      // No site publicado o MP4 não é hospedado: o player vem do YouTube (ep.youtube). Localmente, toca o arquivo.
+      const vUrl = ep.video_url ? resolveRel(ep.video_url) : '';
+      const ytId = ep.youtube && ep.youtube.id;
       const coverBtns = (ep.cover_timestamps || ['0:02', '0:26']).map((ts) =>
         `<button class="btn" onclick="jumpVideo(${parseTime(ts)})">Capa ${esc(ts)}</button>`
       ).join('');
@@ -1539,7 +1548,7 @@
             <h2 class="detail-title">${esc(ep.title)}</h2>
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            <a class="btn btn-mint" href="${vUrl}" download="${esc(ep.slug || ep.id)}.mp4">⬇ Baixar MP4 (${ep.size_mb} MB)</a>
+            ${vUrl ? `<a class="btn btn-mint" href="${vUrl}" download="${esc(ep.slug || ep.id)}.mp4">⬇ Baixar MP4 (${ep.size_mb} MB)</a>` : ytId ? `<a class="btn btn-mint" href="https://www.youtube.com/watch?v=${ytId}" target="_blank" rel="noopener">▶ Assistir no YouTube</a>` : ''}
             <button class="btn btn-coral" onclick="openThumbForEpisode('${esc(ep.id)}')">🖼️ Gerar / Editar Thumbnail</button>
             <button class="btn btn-primary" onclick="sendToSocial('${esc(ep.id)}')">📣 YouTube / TikTok / IG</button>
             <button class="btn" onclick="downloadEpisodeJson('${esc(ep.id)}')">⬇ Projeto (.json)</button>
@@ -1550,9 +1559,13 @@
           <div>
             <div class="phone-shell">
               <div class="phone-notch"></div>
-              <video id="epVideo" controls playsinline preload="metadata" src="${vUrl}"></video>
+              ${vUrl
+                ? `<video id="epVideo" controls playsinline preload="metadata" src="${vUrl}"></video>`
+                : ytId
+                  ? `<iframe id="epYt" src="https://www.youtube-nocookie.com/embed/${ytId}?enablejsapi=1&rel=0&playsinline=1" title="${esc(ep.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="width:100%;aspect-ratio:9/16;border:0;display:block;background:#000;"></iframe>`
+                  : `<div style="aspect-ratio:9/16;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;color:#c9c2b0;background:#1f1d38;font-size:13px;">Vídeo ainda não publicado no YouTube.</div>`}
             </div>
-            <div class="video-actions">${coverBtns}</div>
+            <div class="video-actions">${coverBtns}${ytId ? `<a class="btn" href="https://www.youtube.com/watch?v=${ytId}" target="_blank" rel="noopener">▶ Ver no YouTube</a>` : ''}</div>
           </div>
 
           <div style="display:flex;flex-direction:column;gap:14px;">

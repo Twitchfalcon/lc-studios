@@ -925,7 +925,9 @@
 
       const edUrl = resolveAssetUrl(ep.editorUrl);
       const pjUrl = resolveAssetUrl(ep.projectUrl);
-      const mp4Url = ep.mp4 ? resolveAssetUrl(ep.mp4.url) : "";
+      // No site publicado o MP4 não é hospedado (mp4.url vazio): o player vem do YouTube (ep.youtube). Localmente, toca o arquivo.
+      const mp4Url = ep.mp4 && ep.mp4.url ? resolveAssetUrl(ep.mp4.url) : "";
+      const ytId = ep.youtube && ep.youtube.id;
       const audUrl = ep.audioMix ? resolveAssetUrl(ep.audioMix.url) : "";
 
       document.getElementById("epDetail").innerHTML = `
@@ -942,11 +944,18 @@
 
         <div class="detail-body">
           <div class="video-stage">
-            ${ep.mp4
+            ${mp4Url
               ? `<video controls playsinline preload="metadata" src="${mp4Url}?v=${ep.mp4.mtime}"></video>
                  <div class="video-actions">
                    <a class="btn btn-primary" style="flex:1;justify-content:center;" href="${mp4Url}" download="${ep.mp4.name}">⬇ Baixar MP4 (${ep.mp4.sizeLabel})</a>
                  </div>`
+              : ytId
+              ? `<iframe src="https://www.youtube-nocookie.com/embed/${ytId}?rel=0&playsinline=1" title="${ep.title}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="width:100%;aspect-ratio:9/16;border:0;display:block;background:#000;"></iframe>
+                 <div class="video-actions">
+                   <a class="btn btn-primary" style="flex:1;justify-content:center;" href="https://www.youtube.com/watch?v=${ytId}" target="_blank" rel="noopener">▶ Ver no YouTube</a>
+                 </div>`
+              : ep.mp4
+              ? `<div class="video-empty">Vídeo pronto (${ep.mp4.sizeLabel}), ainda não publicado no YouTube.</div>`
               : `<div class="video-empty">Vídeo MP4 ainda não renderizado.<br/><br/>Abra no Editor ao Vivo ou peça no chat para renderizar.</div>`
             }
           </div>

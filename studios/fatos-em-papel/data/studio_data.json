@@ -269,7 +269,7 @@
       "words": 152,
       "resolution": "1080x1920 @ 30fps",
       "size_mb": 75.6,
-      "video_url": "/assets/videos/voz-gravada.mp4",
+      "video_url": null,
       "audioMix": {
         "url": "/assets/audio/ep01_voz_gravada_mix.mp3",
         "name": "ep01_voz_gravada_mix.mp3",
@@ -385,7 +385,13 @@
         "Condução aérea vs condução óssea até a cóclea — ENT and Allergy Associates / Frontiers in Psychology",
         "Eficiência dos ossos do crânio para frequências graves — Ascent Audiology / AudioHertz",
         "Captação aérea do microfone e percepção externa — Irish Examiner"
-      ]
+      ],
+      "video_url_local": "/assets/videos/voz-gravada.mp4",
+      "youtube": {
+        "id": "YgV527E-ORI",
+        "url": "https://www.youtube.com/watch?v=YgV527E-ORI",
+        "embed": "https://www.youtube-nocookie.com/embed/YgV527E-ORI"
+      }
     },
     {
       "id": "ep02-flamingo-cinza",
@@ -399,7 +405,7 @@
       "words": 146,
       "resolution": "1080x1920 @ 30fps",
       "size_mb": 77.2,
-      "video_url": "/assets/videos/flamingo-cinza.mp4",
+      "video_url": null,
       "audioMix": {
         "url": "/assets/audio/ep02_flamingo_cinza_mix.mp3",
         "name": "ep02_flamingo_cinza_mix.mp3",
@@ -536,7 +542,13 @@
         "Cor vem dos carotenoides de algas e pequenos crustáceos — National Geographic / Britannica",
         "Leite vermelho (crop milk) de macho e fêmea; pais desbotam ao alimentar — Smithsonian National Zoo / San Diego Zoo / A-Z Animals"
       ],
-      "voice": "ElevenLabs · Malu (Casual Explainer) · eleven_v4 · x1.08"
+      "voice": "ElevenLabs · Malu (Casual Explainer) · eleven_v4 · x1.08",
+      "video_url_local": "/assets/videos/flamingo-cinza.mp4",
+      "youtube": {
+        "id": "s8Upoo8gkQw",
+        "url": "https://www.youtube.com/watch?v=s8Upoo8gkQw",
+        "embed": "https://www.youtube-nocookie.com/embed/s8Upoo8gkQw"
+      }
     }
   ],
   "backlog": [
