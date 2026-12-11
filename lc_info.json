@@ -1,24 +1,24 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-11T16:19:22",
-  "updatedAtLabel": "11/12/2026 às 16:19",
+  "updatedAt": "2026-12-11T18:19:28",
+  "updatedAtLabel": "11/12/2026 às 18:19",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-11T16:49:22",
-    "nextSyncLabel": "16:49"
+    "nextSyncAt": "2026-12-11T18:49:28",
+    "nextSyncLabel": "18:49"
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 7055,
-    "followers": 37,
-    "likes": 397,
-    "comments": 7,
+    "views": 7078,
+    "followers": 38,
+    "likes": 404,
+    "comments": 8,
     "onlineApis": 3
   },
   "channels": [
@@ -37,11 +37,11 @@
       "queueLabel": "20/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "11/12/2026 às 16:19",
+        "collectedAt": "11/12/2026 às 18:19",
         "totals": {
-          "followers": 32,
-          "views": 5882,
-          "likes": 342,
+          "followers": 33,
+          "views": 5905,
+          "likes": 343,
           "comments": 6,
           "posts": 31,
           "onlineCount": 2
@@ -99,7 +99,7 @@
                 "id": "x8ZeIDHo1g0",
                 "title": "Por que Portugal não faz parte da Espanha?",
                 "publishedAt": "2026-12-10",
-                "views": 330,
+                "views": 333,
                 "likes": 13,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=x8ZeIDHo1g0"
@@ -114,7 +114,7 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "11/12/2026 16:19"
+            "syncedAt": "11/12/2026 18:19"
           },
           "instagram": {
             "platform": "instagram",
@@ -130,9 +130,9 @@
             "statusLabel": "API Online",
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
-            "followers": 14,
-            "views": 1546,
-            "likes": 136,
+            "followers": 15,
+            "views": 1569,
+            "likes": 137,
             "comments": 6,
             "shares": 1,
             "posts": 9,
@@ -198,7 +198,7 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "11/12/2026 16:19"
+            "syncedAt": "11/12/2026 18:19"
           }
         }
       },
@@ -250,12 +250,12 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "11/12/2026 às 16:19",
+        "collectedAt": "11/12/2026 às 18:19",
         "totals": {
           "followers": 5,
           "views": 1173,
-          "likes": 55,
-          "comments": 1,
+          "likes": 61,
+          "comments": 2,
           "posts": 2,
           "onlineCount": 1
         },
@@ -268,10 +268,19 @@
             "handle": "@fatosempapell",
             "followers": 5,
             "views": 1173,
-            "likes": 55,
-            "comments": 1,
+            "likes": 61,
+            "comments": 2,
             "posts": 2,
             "topContent": [
+              {
+                "id": "s8Upoo8gkQw",
+                "title": "Por que o flamingo nasce cinza?",
+                "publishedAt": "2026-12-11",
+                "views": 1303,
+                "likes": 35,
+                "comments": 2,
+                "url": "https://www.youtube.com/watch?v=s8Upoo8gkQw"
+              },
               {
                 "id": "YgV527E-ORI",
                 "title": "Por que a sua voz muda quando você ouve gravada?",
@@ -280,15 +289,6 @@
                 "likes": 26,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=YgV527E-ORI"
-              },
-              {
-                "id": "s8Upoo8gkQw",
-                "title": "Por que o flamingo nasce cinza?",
-                "publishedAt": "2026-12-11",
-                "views": 777,
-                "likes": 29,
-                "comments": 1,
-                "url": "https://www.youtube.com/watch?v=s8Upoo8gkQw"
               },
               {
                 "id": "Oht0nkaR-fE",
@@ -300,7 +300,7 @@
                 "url": "https://www.youtube.com/watch?v=Oht0nkaR-fE"
               }
             ],
-            "syncedAt": "11/12/2026 16:19"
+            "syncedAt": "11/12/2026 18:19"
           },
           "instagram": {
             "platform": "instagram",
