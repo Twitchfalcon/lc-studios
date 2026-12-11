@@ -1,23 +1,23 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-11T09:19:20",
-  "updatedAtLabel": "11/12/2026 às 09:19",
+  "updatedAt": "2026-12-11T09:49:21",
+  "updatedAtLabel": "11/12/2026 às 09:49",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-11T09:49:20",
-    "nextSyncLabel": "09:49"
+    "nextSyncAt": "2026-12-11T10:19:21",
+    "nextSyncLabel": "10:19"
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 5736,
+    "views": 5744,
     "followers": 30,
-    "likes": 317,
+    "likes": 328,
     "comments": 5,
     "onlineApis": 2
   },
@@ -37,13 +37,13 @@
       "queueLabel": "20/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "11/12/2026 às 09:19",
+        "collectedAt": "11/12/2026 às 09:49",
         "totals": {
           "followers": 30,
-          "views": 5736,
-          "likes": 317,
+          "views": 5744,
+          "likes": 328,
           "comments": 5,
-          "posts": 30,
+          "posts": 31,
           "onlineCount": 2
         },
         "platforms": {
@@ -55,15 +55,24 @@
             "handle": "@linhasdefronteira",
             "followers": 16,
             "views": 4256,
-            "likes": 189,
+            "likes": 199,
             "comments": 0,
             "posts": 22,
             "topContent": [
               {
+                "id": "UKFdnnggwxI",
+                "title": "Como surgiu o Império Português",
+                "publishedAt": "2026-12-11",
+                "views": 489,
+                "likes": 6,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=UKFdnnggwxI"
+              },
+              {
                 "id": "wwCfsng_zIo",
                 "title": "Como foi a dissolução da União Soviética",
                 "publishedAt": "2026-12-09",
-                "views": 467,
+                "views": 468,
                 "likes": 10,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=wwCfsng_zIo"
@@ -103,18 +112,9 @@
                 "likes": 14,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=zI3nEj-60eE"
-              },
-              {
-                "id": "x8ZeIDHo1g0",
-                "title": "Por que Portugal não faz parte da Espanha?",
-                "publishedAt": "2026-12-10",
-                "views": 312,
-                "likes": 13,
-                "comments": 0,
-                "url": "https://www.youtube.com/watch?v=x8ZeIDHo1g0"
               }
             ],
-            "syncedAt": "11/12/2026 09:19"
+            "syncedAt": "11/12/2026 09:49"
           },
           "instagram": {
             "platform": "instagram",
@@ -131,11 +131,11 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 14,
-            "views": 1480,
-            "likes": 128,
+            "views": 1488,
+            "likes": 129,
             "comments": 5,
             "shares": 1,
-            "posts": 8,
+            "posts": 9,
             "topContent": [
               {
                 "id": "7715414020332768530",
@@ -198,7 +198,7 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "11/12/2026 09:19"
+            "syncedAt": "11/12/2026 09:49"
           }
         }
       },
@@ -250,7 +250,7 @@
       "queueTotal": 9,
       "queueLabel": "9 ideias no backlog",
       "social": {
-        "collectedAt": "11/12/2026 às 09:19",
+        "collectedAt": "11/12/2026 às 09:49",
         "totals": {
           "followers": 0,
           "views": 0,
