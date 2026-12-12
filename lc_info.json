@@ -1,15 +1,15 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-12T11:28:31",
-  "updatedAtLabel": "12/12/2026 às 11:28",
+  "updatedAt": "2026-12-12T11:49:56",
+  "updatedAtLabel": "12/12/2026 às 11:49",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-12T11:49:49",
-    "nextSyncLabel": "11:49",
-    "lastTrigger": "botao",
+    "nextSyncAt": "2026-12-12T12:19:19",
+    "nextSyncLabel": "12:19",
+    "lastTrigger": "agendado",
     "onDemand": true
   },
   "infra": {
@@ -17,9 +17,9 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 19543,
+    "views": 19617,
     "followers": 90,
-    "likes": 875,
+    "likes": 881,
     "comments": 11,
     "onlineApis": 6
   },
@@ -39,10 +39,10 @@
       "queueLabel": "23/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "12/12/2026 às 11:28",
+        "collectedAt": "12/12/2026 às 11:49",
         "totals": {
           "followers": 78,
-          "views": 15054,
+          "views": 15060,
           "likes": 745,
           "comments": 6,
           "posts": 43,
@@ -57,7 +57,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 18,
-            "views": 5615,
+            "views": 5621,
             "likes": 210,
             "comments": 0,
             "posts": 25,
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "12/12/2026 11:27",
-            "apiOkAt": "2026-12-12T11:28:07"
+            "syncedAt": "12/12/2026 11:49",
+            "apiOkAt": "2026-12-12T11:49:32"
           },
           "instagram": {
             "platform": "instagram",
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "12/12/2026 11:28",
-            "apiOkAt": "2026-12-12T11:28:07",
+            "syncedAt": "12/12/2026 11:49",
+            "apiOkAt": "2026-12-12T11:49:32",
             "publicCheck": {
               "followers": 45,
               "likes": null,
               "posts": 9,
               "views": null,
-              "checkedAt": "12/12/2026 11:28"
+              "checkedAt": "12/12/2026 11:49"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "12/12/2026 11:28",
-            "apiOkAt": "2026-12-12T11:28:07",
+            "syncedAt": "12/12/2026 11:49",
+            "apiOkAt": "2026-12-12T11:49:32",
             "publicCheck": {
               "followers": 15,
               "likes": 140,
               "posts": 9,
               "views": null,
-              "checkedAt": "12/12/2026 11:28"
+              "checkedAt": "12/12/2026 11:49"
             }
           }
         }
@@ -332,11 +332,11 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "12/12/2026 às 11:28",
+        "collectedAt": "12/12/2026 às 11:49",
         "totals": {
           "followers": 12,
-          "views": 4489,
-          "likes": 130,
+          "views": 4557,
+          "likes": 136,
           "comments": 5,
           "posts": 9,
           "onlineCount": 3,
@@ -350,8 +350,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 8,
-            "views": 3632,
-            "likes": 90,
+            "views": 3649,
+            "likes": 92,
             "comments": 2,
             "posts": 3,
             "topContent": [
@@ -359,7 +359,7 @@
                 "id": "s8Upoo8gkQw",
                 "title": "Por que o flamingo nasce cinza?",
                 "publishedAt": "2026-12-11",
-                "views": 2002,
+                "views": 2005,
                 "likes": 45,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=s8Upoo8gkQw"
@@ -377,14 +377,14 @@
                 "id": "o7acUerslng",
                 "title": "Por que o dedo enruga na água?",
                 "publishedAt": "2026-12-12",
-                "views": 453,
-                "likes": 17,
+                "views": 467,
+                "likes": 19,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=o7acUerslng"
               }
             ],
-            "syncedAt": "12/12/2026 11:28",
-            "apiOkAt": "2026-12-12T11:28:07"
+            "syncedAt": "12/12/2026 11:49",
+            "apiOkAt": "2026-12-12T11:49:32"
           },
           "instagram": {
             "platform": "instagram",
@@ -393,11 +393,20 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 2,
-            "views": 285,
-            "likes": 13,
+            "views": 327,
+            "likes": 15,
             "comments": 0,
             "posts": 3,
             "topContent": [
+              {
+                "id": "18195226501408027",
+                "title": "📌 A explicação da esponja para o dedo enrugado está errada.",
+                "publishedAt": "2026-12-12",
+                "views": 175,
+                "likes": 5,
+                "comments": 0,
+                "url": "https://www.instagram.com/reel/Dg2ZC_so7qb/"
+              },
               {
                 "id": "18137862064818522",
                 "title": "📌 Você nunca ouviu a sua própria voz do jeito que o resto do mundo escuta.",
@@ -406,15 +415,6 @@
                 "likes": 7,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DgtYkQ2oPhI/"
-              },
-              {
-                "id": "18195226501408027",
-                "title": "📌 A explicação da esponja para o dedo enrugado está errada.",
-                "publishedAt": "2026-12-12",
-                "views": 133,
-                "likes": 3,
-                "comments": 0,
-                "url": "https://www.instagram.com/reel/Dg2ZC_so7qb/"
               },
               {
                 "id": "18168627496537435",
@@ -427,14 +427,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "12/12/2026 11:28",
-            "apiOkAt": "2026-12-12T11:28:07",
+            "syncedAt": "12/12/2026 11:49",
+            "apiOkAt": "2026-12-12T11:49:32",
             "publicCheck": {
               "followers": 2,
               "likes": null,
               "posts": 3,
               "views": null,
-              "checkedAt": "12/12/2026 11:28"
+              "checkedAt": "12/12/2026 11:49"
             }
           },
           "tiktok": {
@@ -444,8 +444,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 2,
-            "views": 572,
-            "likes": 27,
+            "views": 581,
+            "likes": 29,
             "comments": 3,
             "shares": 0,
             "posts": 3,
@@ -464,8 +464,8 @@
                 "id": "7718405706356903175",
                 "title": "📌 A explicação da esponja para o dedo enrugado está errada. O dedo enrugado não é pele enc",
                 "publishedAt": "2026-12-12",
-                "views": 19,
-                "likes": 4,
+                "views": 28,
+                "likes": 6,
                 "comments": 1,
                 "shares": 0,
                 "url": "https://www.tiktok.com/@fatosempapel/video/7718405706356903175"
@@ -481,14 +481,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "12/12/2026 11:28",
-            "apiOkAt": "2026-12-12T11:28:07",
+            "syncedAt": "12/12/2026 11:49",
+            "apiOkAt": "2026-12-12T11:49:32",
             "publicCheck": {
               "followers": 2,
-              "likes": 27,
+              "likes": 29,
               "posts": 3,
               "views": null,
-              "checkedAt": "12/12/2026 11:28"
+              "checkedAt": "12/12/2026 11:49"
             }
           }
         }
