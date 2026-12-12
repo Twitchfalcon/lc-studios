@@ -1,7 +1,7 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-12T11:19:55",
-  "updatedAtLabel": "12/12/2026 às 11:19",
+  "updatedAt": "2026-12-12T11:28:31",
+  "updatedAtLabel": "12/12/2026 às 11:28",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
@@ -9,7 +9,7 @@
     "taskName": "LCStudios_SyncMetrics_30min",
     "nextSyncAt": "2026-12-12T11:49:49",
     "nextSyncLabel": "11:49",
-    "lastTrigger": "agendado",
+    "lastTrigger": "botao",
     "onDemand": true
   },
   "infra": {
@@ -17,9 +17,9 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 19510,
+    "views": 19543,
     "followers": 90,
-    "likes": 873,
+    "likes": 875,
     "comments": 11,
     "onlineApis": 6
   },
@@ -39,11 +39,11 @@
       "queueLabel": "23/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "12/12/2026 às 11:19",
+        "collectedAt": "12/12/2026 às 11:28",
         "totals": {
           "followers": 78,
-          "views": 15045,
-          "likes": 744,
+          "views": 15054,
+          "likes": 745,
           "comments": 6,
           "posts": 43,
           "onlineCount": 3,
@@ -57,8 +57,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 18,
-            "views": 5606,
-            "likes": 209,
+            "views": 5615,
+            "likes": 210,
             "comments": 0,
             "posts": 25,
             "topContent": [
@@ -111,14 +111,14 @@
                 "id": "pTXiKO31Vi4",
                 "title": "Como surgiu o Império Romano",
                 "publishedAt": "2026-12-06",
-                "views": 326,
+                "views": 331,
                 "likes": 20,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "12/12/2026 11:19",
-            "apiOkAt": "2026-12-12T11:19:31"
+            "syncedAt": "12/12/2026 11:27",
+            "apiOkAt": "2026-12-12T11:28:07"
           },
           "instagram": {
             "platform": "instagram",
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "12/12/2026 11:19",
-            "apiOkAt": "2026-12-12T11:19:31",
+            "syncedAt": "12/12/2026 11:28",
+            "apiOkAt": "2026-12-12T11:28:07",
             "publicCheck": {
               "followers": 45,
               "likes": null,
               "posts": 9,
               "views": null,
-              "checkedAt": "12/12/2026 11:19"
+              "checkedAt": "12/12/2026 11:28"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "12/12/2026 11:19",
-            "apiOkAt": "2026-12-12T11:19:31",
+            "syncedAt": "12/12/2026 11:28",
+            "apiOkAt": "2026-12-12T11:28:07",
             "publicCheck": {
               "followers": 15,
               "likes": 140,
               "posts": 9,
               "views": null,
-              "checkedAt": "12/12/2026 11:19"
+              "checkedAt": "12/12/2026 11:28"
             }
           }
         }
@@ -332,11 +332,11 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "12/12/2026 às 11:19",
+        "collectedAt": "12/12/2026 às 11:28",
         "totals": {
           "followers": 12,
-          "views": 4465,
-          "likes": 129,
+          "views": 4489,
+          "likes": 130,
           "comments": 5,
           "posts": 9,
           "onlineCount": 3,
@@ -350,7 +350,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 8,
-            "views": 3629,
+            "views": 3632,
             "likes": 90,
             "comments": 2,
             "posts": 3,
@@ -359,7 +359,7 @@
                 "id": "s8Upoo8gkQw",
                 "title": "Por que o flamingo nasce cinza?",
                 "publishedAt": "2026-12-11",
-                "views": 1999,
+                "views": 2002,
                 "likes": 45,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=s8Upoo8gkQw"
@@ -383,8 +383,8 @@
                 "url": "https://www.youtube.com/watch?v=o7acUerslng"
               }
             ],
-            "syncedAt": "12/12/2026 11:19",
-            "apiOkAt": "2026-12-12T11:19:31"
+            "syncedAt": "12/12/2026 11:28",
+            "apiOkAt": "2026-12-12T11:28:07"
           },
           "instagram": {
             "platform": "instagram",
@@ -393,7 +393,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 2,
-            "views": 275,
+            "views": 285,
             "likes": 13,
             "comments": 0,
             "posts": 3,
@@ -411,7 +411,7 @@
                 "id": "18195226501408027",
                 "title": "📌 A explicação da esponja para o dedo enrugado está errada.",
                 "publishedAt": "2026-12-12",
-                "views": 123,
+                "views": 133,
                 "likes": 3,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dg2ZC_so7qb/"
@@ -427,14 +427,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "12/12/2026 11:19",
-            "apiOkAt": "2026-12-12T11:19:31",
+            "syncedAt": "12/12/2026 11:28",
+            "apiOkAt": "2026-12-12T11:28:07",
             "publicCheck": {
               "followers": 2,
               "likes": null,
               "posts": 3,
               "views": null,
-              "checkedAt": "12/12/2026 11:19"
+              "checkedAt": "12/12/2026 11:28"
             }
           },
           "tiktok": {
@@ -444,8 +444,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 2,
-            "views": 561,
-            "likes": 26,
+            "views": 572,
+            "likes": 27,
             "comments": 3,
             "shares": 0,
             "posts": 3,
@@ -464,8 +464,8 @@
                 "id": "7718405706356903175",
                 "title": "📌 A explicação da esponja para o dedo enrugado está errada. O dedo enrugado não é pele enc",
                 "publishedAt": "2026-12-12",
-                "views": 8,
-                "likes": 3,
+                "views": 19,
+                "likes": 4,
                 "comments": 1,
                 "shares": 0,
                 "url": "https://www.tiktok.com/@fatosempapel/video/7718405706356903175"
@@ -481,14 +481,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "12/12/2026 11:19",
-            "apiOkAt": "2026-12-12T11:19:31",
+            "syncedAt": "12/12/2026 11:28",
+            "apiOkAt": "2026-12-12T11:28:07",
             "publicCheck": {
               "followers": 2,
-              "likes": 26,
+              "likes": 27,
               "posts": 3,
               "views": null,
-              "checkedAt": "12/12/2026 11:19"
+              "checkedAt": "12/12/2026 11:28"
             }
           }
         }
