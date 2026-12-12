@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-12T16:49:57",
-  "updatedAtLabel": "12/12/2026 às 16:49",
+  "updatedAt": "2026-12-12T18:01:14",
+  "updatedAtLabel": "12/12/2026 às 18:01",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-12T17:19:19",
-    "nextSyncLabel": "17:19",
+    "nextSyncAt": "2026-12-12T18:19:19",
+    "nextSyncLabel": "18:19",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 21252,
-    "followers": 92,
-    "likes": 939,
+    "views": 21534,
+    "followers": 93,
+    "likes": 954,
     "comments": 11,
     "onlineApis": 6
   },
@@ -39,11 +39,11 @@
       "queueLabel": "23/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "12/12/2026 às 16:49",
+        "collectedAt": "12/12/2026 às 18:00",
         "totals": {
-          "followers": 79,
-          "views": 15376,
-          "likes": 753,
+          "followers": 80,
+          "views": 15456,
+          "likes": 759,
           "comments": 6,
           "posts": 44,
           "onlineCount": 3,
@@ -57,8 +57,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 19,
-            "views": 5663,
-            "likes": 210,
+            "views": 5671,
+            "likes": 211,
             "comments": 0,
             "posts": 25,
             "topContent": [
@@ -111,14 +111,14 @@
                 "id": "pTXiKO31Vi4",
                 "title": "Como surgiu o Império Romano",
                 "publishedAt": "2026-12-06",
-                "views": 331,
+                "views": 332,
                 "likes": 20,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "12/12/2026 16:49",
-            "apiOkAt": "2026-12-12T16:49:32"
+            "syncedAt": "12/12/2026 18:00",
+            "apiOkAt": "2026-12-12T18:00:49"
           },
           "instagram": {
             "platform": "instagram",
@@ -126,9 +126,9 @@
             "statusLabel": "API Online",
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
-            "followers": 45,
-            "views": 8110,
-            "likes": 403,
+            "followers": 46,
+            "views": 8182,
+            "likes": 408,
             "comments": 0,
             "posts": 10,
             "topContent": [
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "12/12/2026 16:49",
-            "apiOkAt": "2026-12-12T16:49:32",
+            "syncedAt": "12/12/2026 18:00",
+            "apiOkAt": "2026-12-12T18:00:49",
             "publicCheck": {
               "followers": 45,
               "likes": null,
               "posts": 10,
               "views": null,
-              "checkedAt": "12/12/2026 16:49"
+              "checkedAt": "12/12/2026 18:01"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "12/12/2026 16:49",
-            "apiOkAt": "2026-12-12T16:49:32",
+            "syncedAt": "12/12/2026 18:00",
+            "apiOkAt": "2026-12-12T18:00:49",
             "publicCheck": {
               "followers": 15,
               "likes": 140,
               "posts": 9,
               "views": null,
-              "checkedAt": "12/12/2026 16:49"
+              "checkedAt": "12/12/2026 18:01"
             }
           }
         }
@@ -332,11 +332,11 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "12/12/2026 às 16:49",
+        "collectedAt": "12/12/2026 às 18:00",
         "totals": {
           "followers": 13,
-          "views": 5876,
-          "likes": 186,
+          "views": 6078,
+          "likes": 195,
           "comments": 5,
           "posts": 9,
           "onlineCount": 3,
@@ -350,8 +350,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 9,
-            "views": 4435,
-            "likes": 120,
+            "views": 4486,
+            "likes": 119,
             "comments": 2,
             "posts": 3,
             "topContent": [
@@ -365,6 +365,15 @@
                 "url": "https://www.youtube.com/watch?v=s8Upoo8gkQw"
               },
               {
+                "id": "o7acUerslng",
+                "title": "Por que o dedo enruga na água?",
+                "publishedAt": "2026-12-12",
+                "views": 1221,
+                "likes": 41,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=o7acUerslng"
+              },
+              {
                 "id": "YgV527E-ORI",
                 "title": "Por que a sua voz muda quando você ouve gravada?",
                 "publishedAt": "2026-12-09",
@@ -372,19 +381,10 @@
                 "likes": 28,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=YgV527E-ORI"
-              },
-              {
-                "id": "o7acUerslng",
-                "title": "Por que o dedo enruga na água?",
-                "publishedAt": "2026-12-12",
-                "views": 1170,
-                "likes": 42,
-                "comments": 0,
-                "url": "https://www.youtube.com/watch?v=o7acUerslng"
               }
             ],
-            "syncedAt": "12/12/2026 16:49",
-            "apiOkAt": "2026-12-12T16:49:32"
+            "syncedAt": "12/12/2026 18:00",
+            "apiOkAt": "2026-12-12T18:00:49"
           },
           "instagram": {
             "platform": "instagram",
@@ -393,8 +393,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 2,
-            "views": 621,
-            "likes": 28,
+            "views": 697,
+            "likes": 35,
             "comments": 0,
             "posts": 3,
             "topContent": [
@@ -402,8 +402,8 @@
                 "id": "18195226501408027",
                 "title": "📌 A explicação da esponja para o dedo enrugado está errada.",
                 "publishedAt": "2026-12-12",
-                "views": 469,
-                "likes": 18,
+                "views": 545,
+                "likes": 25,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dg2ZC_so7qb/"
               },
@@ -427,14 +427,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "12/12/2026 16:49",
-            "apiOkAt": "2026-12-12T16:49:32",
+            "syncedAt": "12/12/2026 18:00",
+            "apiOkAt": "2026-12-12T18:00:49",
             "publicCheck": {
               "followers": 2,
               "likes": null,
               "posts": 3,
               "views": null,
-              "checkedAt": "12/12/2026 16:49"
+              "checkedAt": "12/12/2026 18:01"
             }
           },
           "tiktok": {
@@ -444,10 +444,10 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 2,
-            "views": 820,
-            "likes": 38,
+            "views": 895,
+            "likes": 41,
             "comments": 3,
-            "shares": 0,
+            "shares": 1,
             "posts": 3,
             "topContent": [
               {
@@ -464,10 +464,10 @@
                 "id": "7718405706356903175",
                 "title": "📌 A explicação da esponja para o dedo enrugado está errada. O dedo enrugado não é pele enc",
                 "publishedAt": "2026-12-12",
-                "views": 267,
-                "likes": 15,
+                "views": 342,
+                "likes": 18,
                 "comments": 1,
-                "shares": 0,
+                "shares": 1,
                 "url": "https://www.tiktok.com/@fatosempapel/video/7718405706356903175"
               },
               {
@@ -481,14 +481,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "12/12/2026 16:49",
-            "apiOkAt": "2026-12-12T16:49:32",
+            "syncedAt": "12/12/2026 18:00",
+            "apiOkAt": "2026-12-12T18:00:49",
             "publicCheck": {
               "followers": 2,
-              "likes": 38,
+              "likes": 41,
               "posts": 3,
               "views": null,
-              "checkedAt": "12/12/2026 16:49"
+              "checkedAt": "12/12/2026 18:01"
             }
           }
         }
