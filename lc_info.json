@@ -1,25 +1,23 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-12T09:49:47",
-  "updatedAtLabel": "12/12/2026 às 09:49",
+  "updatedAt": "2026-12-12T10:07:08",
+  "updatedAtLabel": "12/12/2026 às 10:07",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-12T10:19:19",
-    "nextSyncLabel": "10:19",
-    "lastTrigger": "agendado",
-    "onDemand": true
+    "nextSyncAt": "2026-12-12T10:37:08",
+    "nextSyncLabel": "10:37"
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 10395,
-    "followers": 89,
-    "likes": 446,
+    "views": 10555,
+    "followers": 41,
+    "likes": 430,
     "comments": 8,
     "onlineApis": 3
   },
@@ -39,15 +37,15 @@
       "queueLabel": "23/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "12/12/2026 às 09:49",
+        "collectedAt": "12/12/2026 às 10:07",
         "totals": {
-          "followers": 78,
-          "views": 7207,
+          "followers": 33,
+          "views": 7208,
           "likes": 350,
           "comments": 6,
-          "posts": 43,
+          "posts": 34,
           "onlineCount": 2,
-          "publicCount": 1
+          "publicCount": 0
         },
         "platforms": {
           "youtube": {
@@ -57,7 +55,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 18,
-            "views": 5606,
+            "views": 5607,
             "likes": 210,
             "comments": 0,
             "posts": 25,
@@ -117,23 +115,15 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "12/12/2026 09:49"
+            "syncedAt": "12/12/2026 10:07"
           },
           "instagram": {
             "platform": "instagram",
-            "status": "public_page",
-            "statusLabel": "Página pública",
+            "status": "blocked",
+            "statusLabel": "Token Meta Bloqueado",
+            "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
-            "followers": 45,
-            "views": null,
-            "likes": null,
-            "comments": null,
-            "posts": 9,
-            "topContent": [],
-            "url": "https://www.instagram.com/linhasdefronteira/",
-            "apiStatus": "blocked",
-            "note": "Seguidores e posts lidos da página pública (a Meta bloqueou o acesso do app).",
-            "syncedAt": "12/12/2026 09:49"
+            "note": "API access blocked. (code 200, subcode None)"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -209,14 +199,7 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "12/12/2026 09:49",
-            "publicCheck": {
-              "followers": 15,
-              "likes": 140,
-              "posts": 9,
-              "views": null,
-              "checkedAt": "12/12/2026 09:49"
-            }
+            "syncedAt": "12/12/2026 10:07"
           }
         }
       },
@@ -262,21 +245,21 @@
       "format": "9:16 Full HD · 30fps",
       "voiceSystem": "Voz Mestre (173 WPM · -14.0 LUFS)",
       "voiceShort": "173 WPM",
-      "videosReady": 2,
-      "totalDurationSec": 105.6,
-      "queueDone": 2,
+      "videosReady": 3,
+      "totalDurationSec": 224.3,
+      "queueDone": 3,
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "12/12/2026 às 09:49",
+        "collectedAt": "12/12/2026 às 10:07",
         "totals": {
-          "followers": 11,
-          "views": 3188,
-          "likes": 96,
+          "followers": 8,
+          "views": 3347,
+          "likes": 80,
           "comments": 2,
-          "posts": 7,
+          "posts": 3,
           "onlineCount": 1,
-          "publicCount": 2
+          "publicCount": 0
         },
         "platforms": {
           "youtube": {
@@ -285,9 +268,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
-            "followers": 7,
-            "views": 3188,
-            "likes": 74,
+            "followers": 8,
+            "views": 3347,
+            "likes": 80,
             "comments": 2,
             "posts": 3,
             "topContent": [
@@ -295,7 +278,7 @@
                 "id": "s8Upoo8gkQw",
                 "title": "Por que o flamingo nasce cinza?",
                 "publishedAt": "2026-12-11",
-                "views": 1947,
+                "views": 1958,
                 "likes": 45,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=s8Upoo8gkQw"
@@ -313,45 +296,25 @@
                 "id": "o7acUerslng",
                 "title": "Por que o dedo enruga na água?",
                 "publishedAt": "2026-12-12",
-                "views": 64,
-                "likes": 1,
+                "views": 212,
+                "likes": 7,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=o7acUerslng"
               }
             ],
-            "syncedAt": "12/12/2026 09:49"
+            "syncedAt": "12/12/2026 10:07"
           },
           "instagram": {
             "platform": "instagram",
-            "status": "public_page",
-            "statusLabel": "Página pública",
-            "handle": "@fatosempapel",
-            "followers": 2,
-            "views": null,
-            "likes": null,
-            "comments": null,
-            "posts": 2,
-            "topContent": [],
-            "url": "https://www.instagram.com/fatosempapel/",
-            "apiStatus": "not_configured",
-            "note": "Seguidores e posts lidos da página pública (rede ainda não conectada ao painel).",
-            "syncedAt": "12/12/2026 09:49"
+            "status": "not_configured",
+            "statusLabel": "Não conectado",
+            "note": "Sem instagram_token.json nesta pasta de canal."
           },
           "tiktok": {
             "platform": "tiktok",
-            "status": "public_page",
-            "statusLabel": "Página pública",
-            "handle": "@fatosempapel",
-            "followers": 2,
-            "views": null,
-            "likes": 22,
-            "comments": null,
-            "posts": 2,
-            "topContent": [],
-            "url": "https://www.tiktok.com/@fatosempapel",
-            "apiStatus": "pending_oauth",
-            "note": "Seguidores e posts lidos da página pública (falta fazer o login do app).",
-            "syncedAt": "12/12/2026 09:49"
+            "status": "pending_oauth",
+            "statusLabel": "Aguardando Login OAuth",
+            "note": "App TikTok configurado; execute tiktok_upload.py --auth para salvar tiktok_token.json."
           }
         }
       },
@@ -369,6 +332,13 @@
           "duration": 53.03,
           "sizeLabel": "77.2 MB",
           "qualityBadge": "Craft 35 PASS"
+        },
+        {
+          "id": "ep03-por-que-o-dedo-enruga-na-agua",
+          "title": "Por que o dedo enruga na água?",
+          "duration": 118.7,
+          "sizeLabel": "172.1 MB",
+          "qualityBadge": "Craft  PASS"
         }
       ]
     }
