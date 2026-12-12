@@ -849,7 +849,7 @@
 
     <div class="lc-actions">
       <a id="btnOpenDirect" class="lc-btn" href="#" target="_blank" rel="noopener" style="display:none;">↗ Tela cheia</a>
-      <button class="lc-btn" onclick="loadInfo(true)">↻ Atualizar</button>
+      <button class="lc-btn" data-live-sync onclick="atualizarAgora()">↻ Atualizar</button>
     </div>
   </header>
 
@@ -913,8 +913,9 @@
                 <option value="linhas-de-fronteira">Canal: Linhas de Fronteira</option>
                 <option value="fatos-em-papel">Canal: Fatos em Papel</option>
               </select>
-              <button id="btnRefreshMetrics" class="lc-btn" style="padding:6px 10px;" onclick="loadInfo(true)">↻ Atualizar</button>
+              <button id="btnRefreshMetrics" class="lc-btn" data-live-sync style="padding:6px 10px;" onclick="atualizarAgora()">↻ Atualizar</button>
               <span class="sec-hint" id="metricsSyncTime">AUTO-SYNC 30 MIN · 0 TOKENS</span>
+              <span class="sec-hint" id="syncLiveStatus" style="display:none;color:var(--gold);"></span>
             </div>
           </div>
 
@@ -1180,24 +1181,96 @@
     let LAST_FETCH_TS = 0;
 
     async function loadInfo(forceReload = false) {
-      const btn = document.getElementById('btnRefreshMetrics');
-      if (btn && forceReload) {
-        btn.disabled = true;
-        btn.textContent = '↻ Atualizando...';
-      }
       try {
         const res = await fetch('./lc_info.json?t=' + Date.now(), { cache: 'no-store' });
         const data = await res.json();
         LAST_FETCH_TS = Date.now();
         renderInfo(data);
+        return data;
       } catch (err) {
         document.getElementById('lastUpdated').textContent = 'Erro ao carregar lc_info.json';
-      } finally {
-        if (btn) {
-          btn.disabled = false;
-          btn.textContent = '↻ Atualizar';
-        }
+        return null;
       }
+    }
+
+    // Botão Atualizar: pede ao PC (via ntfy.sh) uma consulta NA HORA às redes, acompanha o andamento e
+    // recarrega quando os números novos chegam ao site. Se o PC estiver desligado, mostra a última sincronização.
+    const LIVE_SYNC = { server: 'https://ntfy.sh', topic: 'lcstudios-sync-2c5a18bd5a06cd72' };
+    let LIVE_BUSY = false;
+    function setLiveMsg(t) {
+      const el = document.getElementById('syncLiveStatus');
+      if (!el) return;
+      el.textContent = t || '';
+      el.style.display = t ? '' : 'none';
+    }
+    function setLiveButtons(busy) {
+      document.querySelectorAll('[data-live-sync]').forEach((b) => {
+        b.disabled = busy;
+        b.textContent = busy ? '↻ Atualizando...' : '↻ Atualizar';
+      });
+    }
+    async function atualizarAgora() {
+      if (LIVE_BUSY) return;
+      LIVE_BUSY = true;
+      setLiveButtons(true);
+      const reqId = Math.random().toString(36).slice(2, 12);
+      let es = null;
+      let acked = false;
+      let finished = false;
+      let waiting = false;
+      const finish = (msg, keepMs = 8000) => {
+        if (finished) return;
+        finished = true;
+        LIVE_BUSY = false;
+        if (es) es.close();
+        setLiveButtons(false);
+        setLiveMsg(msg);
+        if (keepMs) setTimeout(() => { if (!LIVE_BUSY) setLiveMsg(''); }, keepMs);
+      };
+      const waitPublished = async (target) => {
+        if (waiting) return;
+        waiting = true;
+        const limit = Date.now() + 180000;
+        while (Date.now() < limit && !finished) {
+          const data = await loadInfo(false);
+          if (data && String(data.updatedAt || '') >= String(target || '')) {
+            finish('Atualizado agora ✓');
+            return;
+          }
+          await new Promise((r) => setTimeout(r, 5000));
+        }
+        finish('Números coletados; o site ainda está publicando, aparecem em instantes.', 15000);
+      };
+      setLiveMsg('Pedindo consulta às redes…');
+      try {
+        es = new EventSource(`${LIVE_SYNC.server}/${LIVE_SYNC.topic}-status/sse`);
+        es.onmessage = (e) => {
+          let m;
+          try { m = JSON.parse(JSON.parse(e.data).message || '{}'); } catch (_) { return; }
+          if (m.id !== reqId || finished) return;
+          acked = true;
+          if (m.etapa === 'consultando') setLiveMsg('Consultando YouTube, Instagram e TikTok…');
+          else if (m.etapa === 'publicando' || m.etapa === 'pronto') {
+            setLiveMsg(m.recente ? 'Consulta feita há instantes; carregando…' : 'Números coletados; publicando no site…');
+            waitPublished(m.updatedAt);
+          } else if (m.etapa === 'erro') {
+            loadInfo(false);
+            finish('Erro na consulta: ' + (m.motivo || 'desconhecido'), 15000);
+          }
+        };
+        await new Promise((r) => { es.onopen = r; setTimeout(r, 4000); });
+        await fetch(`${LIVE_SYNC.server}/${LIVE_SYNC.topic}`, { method: 'POST', body: JSON.stringify({ id: reqId }) });
+      } catch (err) {
+        await loadInfo(false);
+        finish('Não consegui pedir a consulta; mostrando a última sincronização.', 15000);
+        return;
+      }
+      setTimeout(async () => {
+        if (!acked && !finished) {
+          await loadInfo(false);
+          finish('O PC está desligado ou sem internet: mostrando a última sincronização.', 15000);
+        }
+      }, 20000);
     }
 
     let LAST_DATA = null;
@@ -1206,7 +1279,8 @@
       return Number(n || 0).toLocaleString('pt-BR');
     }
 
-    // Visão "Geral": soma todos os canais em todas as redes (só plataformas online entram nos números).
+    // Visão "Geral": soma todos os canais em todas as redes (entram as APIs online e as lidas na página pública).
+    const hasData = (p) => p && (p.status === 'online' || p.status === 'public_page');
     function combinedSocial(channels) {
       const keys = ['youtube', 'instagram', 'tiktok'];
       const totals = { views: 0, followers: 0, likes: 0, comments: 0, posts: 0, onlineCount: 0, apiCount: 0 };
@@ -1219,21 +1293,23 @@
           const p = c.social && c.social.platforms && c.social.platforms[k];
           if (!p) return;
           total += 1;
-          if (p.status === 'online') online.push({ p, ch: c });
+          if (hasData(p)) online.push({ p, ch: c });
         });
         const sum = (f) => online.reduce((a, o) => a + Number(o.p[f] || 0), 0);
         const top = online
           .flatMap((o) => (o.p.topContent || []).map((v) => Object.assign({}, v, { title: `${v.title} · ${o.ch.name}` })))
           .sort((a, b) => Number(b.views || 0) - Number(a.views || 0));
+        const allPublic = online.length && online.every((o) => o.p.status === 'public_page');
+        const anyNull = (f) => online.every((o) => o.p[f] === null || o.p[f] === undefined);
         platforms[k] = online.length
           ? {
-              status: 'online',
-              statusLabel: `${online.length} de ${total} canais`,
+              status: allPublic ? 'public_page' : 'online',
+              statusLabel: `${online.length} de ${total} canais${online.some((o) => o.p.status === 'public_page') ? ' · pág. pública' : ''}`,
               handle: online.map((o) => o.p.handle || o.p.accountName || o.ch.name).join(' + '),
-              views: sum('views'),
+              views: anyNull('views') ? null : sum('views'),
               followers: sum('followers'),
-              likes: sum('likes'),
-              comments: sum('comments'),
+              likes: anyNull('likes') ? null : sum('likes'),
+              comments: anyNull('comments') ? null : sum('comments'),
               posts: sum('posts'),
               topContent: top,
             }
@@ -1250,7 +1326,7 @@
       });
       channels.forEach((c) => {
         const t = (c.social && c.social.totals) || {};
-        ['views', 'followers', 'likes', 'comments', 'posts', 'onlineCount'].forEach((f) => { totals[f] += Number(t[f] || 0); });
+        ['views', 'followers', 'likes', 'comments', 'posts', 'onlineCount', 'publicCount'].forEach((f) => { totals[f] = Number(totals[f] || 0) + Number(t[f] || 0); });
         if (c.social && c.social.collectedAt && c.social.collectedAt > collectedAt) collectedAt = c.social.collectedAt;
       });
       return { totals, platforms, collectedAt };
@@ -1276,7 +1352,7 @@
       document.getElementById('socLikes').textContent = fmtNum(tot.likes || 0);
       document.getElementById('socComments').textContent = fmtNum(tot.comments || 0);
       document.getElementById('socViewsSub').textContent = `${tot.posts || 0} vídeos publicados nas redes online`;
-      document.getElementById('socApisOnline').textContent = `${tot.onlineCount || 0} de ${tot.apiCount || 3} APIs ativas${isGeral ? ' (todos os canais)' : ''}`;
+      document.getElementById('socApisOnline').textContent = `${tot.onlineCount || 0} de ${tot.apiCount || 3} APIs ativas${tot.publicCount ? ` + ${tot.publicCount} pela página pública` : ''}${isGeral ? ' (todos os canais)' : ''}`;
 
       const defs = [
         { key: 'youtube', cls: 'yt', icon: '▶', title: 'YouTube' },
@@ -1286,16 +1362,19 @@
 
       document.getElementById('apiCardsGrid').innerHTML = defs.map((d) => {
         const p = (soc.platforms && soc.platforms[d.key]) || { status: 'not_configured', statusLabel: 'Não conectado' };
-        const isOnline = p.status === 'online';
-        const badgeCls = isOnline ? 'active' : (p.status === 'blocked' || p.status === 'error' ? 'draft' : 'gold');
+        const isOnline = hasData(p);
+        const isPublic = p.status === 'public_page';
+        const badgeCls = p.status === 'online' ? 'active' : (p.status === 'blocked' || p.status === 'error' ? 'draft' : 'gold');
+        const nil = (v) => v === null || v === undefined;
         const statsHtml = isOnline
           ? `
             <div class="api-stats">
-              <div class="api-stat"><strong>${p.views === null || p.views === undefined ? '—' : fmtNum(p.views)}</strong><span>${p.views === null || p.views === undefined ? 'Views (ativar insights)' : 'Views'}</span></div>
+              <div class="api-stat"><strong>${nil(p.views) ? '—' : fmtNum(p.views)}</strong><span>${nil(p.views) ? (isPublic ? 'Views (só com a API)' : 'Views (ativar insights)') : 'Views'}</span></div>
               <div class="api-stat"><strong>${fmtNum(p.followers)}</strong><span>${d.key === 'youtube' ? 'Inscritos' : 'Seguidores'}</span></div>
-              <div class="api-stat"><strong>${fmtNum(p.likes)}</strong><span>Curtidas</span></div>
-              <div class="api-stat"><strong>${fmtNum(p.comments)}</strong><span>Comentários (${fmtNum(p.posts)} posts)</span></div>
+              <div class="api-stat"><strong>${nil(p.likes) ? '—' : fmtNum(p.likes)}</strong><span>${nil(p.likes) ? 'Curtidas (só com a API)' : 'Curtidas'}</span></div>
+              <div class="api-stat"><strong>${nil(p.comments) ? '—' : fmtNum(p.comments)}</strong><span>${nil(p.comments) ? 'Comentários' : 'Comentários'} (${fmtNum(p.posts)} posts)</span></div>
             </div>
+            ${isPublic && p.note ? `<div style="font-size:11px;color:var(--muted);line-height:1.4;">${esc(p.note)}${p.url ? ` · <a href="${esc(p.url)}" target="_blank" rel="noopener" style="color:var(--gold);">ver perfil</a>` : ''}</div>` : ''}
             ${(p.topContent && p.topContent.length) ? `
               <div>
                 <div style="font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--muted);margin-bottom:6px;letter-spacing:0.06em;">TOP CONTEÚDOS PUBLICADOS</div>
