@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-12T09:19:47",
-  "updatedAtLabel": "12/12/2026 às 09:19",
+  "updatedAt": "2026-12-12T09:49:47",
+  "updatedAtLabel": "12/12/2026 às 09:49",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-12T09:49:49",
-    "nextSyncLabel": "09:49",
+    "nextSyncAt": "2026-12-12T10:19:19",
+    "nextSyncLabel": "10:19",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 10304,
+    "views": 10395,
     "followers": 89,
-    "likes": 443,
+    "likes": 446,
     "comments": 8,
     "onlineApis": 3
   },
@@ -39,11 +39,11 @@
       "queueLabel": "23/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "12/12/2026 às 09:19",
+        "collectedAt": "12/12/2026 às 09:49",
         "totals": {
           "followers": 78,
-          "views": 7199,
-          "likes": 347,
+          "views": 7207,
+          "likes": 350,
           "comments": 6,
           "posts": 43,
           "onlineCount": 2,
@@ -57,8 +57,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 18,
-            "views": 5598,
-            "likes": 207,
+            "views": 5606,
+            "likes": 210,
             "comments": 0,
             "posts": 25,
             "topContent": [
@@ -117,7 +117,7 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "12/12/2026 09:19"
+            "syncedAt": "12/12/2026 09:49"
           },
           "instagram": {
             "platform": "instagram",
@@ -133,7 +133,7 @@
             "url": "https://www.instagram.com/linhasdefronteira/",
             "apiStatus": "blocked",
             "note": "Seguidores e posts lidos da página pública (a Meta bloqueou o acesso do app).",
-            "syncedAt": "12/12/2026 09:19"
+            "syncedAt": "12/12/2026 09:49"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -209,7 +209,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "12/12/2026 09:19"
+            "syncedAt": "12/12/2026 09:49",
+            "publicCheck": {
+              "followers": 15,
+              "likes": 140,
+              "posts": 9,
+              "views": null,
+              "checkedAt": "12/12/2026 09:49"
+            }
           }
         }
       },
@@ -261,13 +268,13 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "12/12/2026 às 09:19",
+        "collectedAt": "12/12/2026 às 09:49",
         "totals": {
           "followers": 11,
-          "views": 3105,
+          "views": 3188,
           "likes": 96,
           "comments": 2,
-          "posts": 6,
+          "posts": 7,
           "onlineCount": 1,
           "publicCount": 2
         },
@@ -279,17 +286,17 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 7,
-            "views": 3105,
+            "views": 3188,
             "likes": 74,
             "comments": 2,
-            "posts": 2,
+            "posts": 3,
             "topContent": [
               {
                 "id": "s8Upoo8gkQw",
                 "title": "Por que o flamingo nasce cinza?",
                 "publishedAt": "2026-12-11",
-                "views": 1928,
-                "likes": 46,
+                "views": 1947,
+                "likes": 45,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=s8Upoo8gkQw"
               },
@@ -301,9 +308,18 @@
                 "likes": 28,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=YgV527E-ORI"
+              },
+              {
+                "id": "o7acUerslng",
+                "title": "Por que o dedo enruga na água?",
+                "publishedAt": "2026-12-12",
+                "views": 64,
+                "likes": 1,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=o7acUerslng"
               }
             ],
-            "syncedAt": "12/12/2026 09:19"
+            "syncedAt": "12/12/2026 09:49"
           },
           "instagram": {
             "platform": "instagram",
@@ -319,7 +335,7 @@
             "url": "https://www.instagram.com/fatosempapel/",
             "apiStatus": "not_configured",
             "note": "Seguidores e posts lidos da página pública (rede ainda não conectada ao painel).",
-            "syncedAt": "12/12/2026 09:19"
+            "syncedAt": "12/12/2026 09:49"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -335,7 +351,7 @@
             "url": "https://www.tiktok.com/@fatosempapel",
             "apiStatus": "pending_oauth",
             "note": "Seguidores e posts lidos da página pública (falta fazer o login do app).",
-            "syncedAt": "12/12/2026 09:19"
+            "syncedAt": "12/12/2026 09:49"
           }
         }
       },
