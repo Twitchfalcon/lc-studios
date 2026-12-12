@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-12T01:49:46",
-  "updatedAtLabel": "12/12/2026 às 01:49",
+  "updatedAt": "2026-12-12T07:24:22",
+  "updatedAtLabel": "12/12/2026 às 07:24",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-12T02:19:19",
-    "nextSyncLabel": "02:19",
+    "nextSyncAt": "2026-12-12T07:49:49",
+    "nextSyncLabel": "07:49",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 10185,
+    "views": 10281,
     "followers": 89,
-    "likes": 438,
+    "likes": 441,
     "comments": 8,
     "onlineApis": 3
   },
@@ -39,10 +39,10 @@
       "queueLabel": "20/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "12/12/2026 às 01:49",
+        "collectedAt": "12/12/2026 às 07:23",
         "totals": {
           "followers": 78,
-          "views": 7177,
+          "views": 7189,
           "likes": 347,
           "comments": 6,
           "posts": 40,
@@ -57,7 +57,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 18,
-            "views": 5578,
+            "views": 5590,
             "likes": 207,
             "comments": 0,
             "posts": 22,
@@ -75,7 +75,7 @@
                 "id": "wwCfsng_zIo",
                 "title": "Como foi a dissolução da União Soviética",
                 "publishedAt": "2026-12-09",
-                "views": 477,
+                "views": 478,
                 "likes": 10,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=wwCfsng_zIo"
@@ -93,7 +93,7 @@
                 "id": "x8ZeIDHo1g0",
                 "title": "Por que Portugal não faz parte da Espanha?",
                 "publishedAt": "2026-12-10",
-                "views": 339,
+                "views": 341,
                 "likes": 13,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=x8ZeIDHo1g0"
@@ -117,7 +117,7 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "12/12/2026 01:49"
+            "syncedAt": "12/12/2026 07:23"
           },
           "instagram": {
             "platform": "instagram",
@@ -133,7 +133,7 @@
             "url": "https://www.instagram.com/linhasdefronteira/",
             "apiStatus": "blocked",
             "note": "Seguidores e posts lidos da página pública (a Meta bloqueou o acesso do app).",
-            "syncedAt": "12/12/2026 01:49"
+            "syncedAt": "12/12/2026 07:24"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -209,13 +209,13 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "12/12/2026 01:49",
+            "syncedAt": "12/12/2026 07:23",
             "publicCheck": {
               "followers": 15,
               "likes": 140,
               "posts": 9,
               "views": null,
-              "checkedAt": "12/12/2026 01:49"
+              "checkedAt": "12/12/2026 07:24"
             }
           }
         }
@@ -268,11 +268,11 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "12/12/2026 às 01:49",
+        "collectedAt": "12/12/2026 às 07:23",
         "totals": {
           "followers": 11,
-          "views": 3008,
-          "likes": 91,
+          "views": 3092,
+          "likes": 94,
           "comments": 2,
           "posts": 6,
           "onlineCount": 1,
@@ -286,8 +286,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 7,
-            "views": 3008,
-            "likes": 69,
+            "views": 3092,
+            "likes": 72,
             "comments": 2,
             "posts": 2,
             "topContent": [
@@ -295,8 +295,8 @@
                 "id": "s8Upoo8gkQw",
                 "title": "Por que o flamingo nasce cinza?",
                 "publishedAt": "2026-12-11",
-                "views": 1831,
-                "likes": 41,
+                "views": 1915,
+                "likes": 44,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=s8Upoo8gkQw"
               },
@@ -310,7 +310,7 @@
                 "url": "https://www.youtube.com/watch?v=YgV527E-ORI"
               }
             ],
-            "syncedAt": "12/12/2026 01:49"
+            "syncedAt": "12/12/2026 07:23"
           },
           "instagram": {
             "platform": "instagram",
@@ -326,7 +326,7 @@
             "url": "https://www.instagram.com/fatosempapel/",
             "apiStatus": "not_configured",
             "note": "Seguidores e posts lidos da página pública (rede ainda não conectada ao painel).",
-            "syncedAt": "12/12/2026 01:49"
+            "syncedAt": "12/12/2026 07:24"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -342,7 +342,7 @@
             "url": "https://www.tiktok.com/@fatosempapel",
             "apiStatus": "pending_oauth",
             "note": "Seguidores e posts lidos da página pública (falta fazer o login do app).",
-            "syncedAt": "12/12/2026 01:49"
+            "syncedAt": "12/12/2026 07:24"
           }
         }
       },
