@@ -1,25 +1,27 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-12T10:07:08",
-  "updatedAtLabel": "12/12/2026 às 10:07",
+  "updatedAt": "2026-12-12T10:19:49",
+  "updatedAtLabel": "12/12/2026 às 10:19",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-12T10:37:08",
-    "nextSyncLabel": "10:37"
+    "nextSyncAt": "2026-12-12T10:49:49",
+    "nextSyncLabel": "10:49",
+    "lastTrigger": "agendado",
+    "onDemand": true
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 10555,
-    "followers": 41,
-    "likes": 430,
-    "comments": 8,
-    "onlineApis": 3
+    "views": 9526,
+    "followers": 90,
+    "likes": 454,
+    "comments": 2,
+    "onlineApis": 2
   },
   "channels": [
     {
@@ -37,15 +39,15 @@
       "queueLabel": "23/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "12/12/2026 às 10:07",
+        "collectedAt": "12/12/2026 às 10:19",
         "totals": {
-          "followers": 33,
-          "views": 7208,
+          "followers": 78,
+          "views": 5607,
           "likes": 350,
-          "comments": 6,
-          "posts": 34,
-          "onlineCount": 2,
-          "publicCount": 0
+          "comments": 0,
+          "posts": 43,
+          "onlineCount": 1,
+          "publicCount": 2
         },
         "platforms": {
           "youtube": {
@@ -115,91 +117,39 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "12/12/2026 10:07"
+            "syncedAt": "12/12/2026 10:19"
           },
           "instagram": {
             "platform": "instagram",
-            "status": "blocked",
-            "statusLabel": "Token Meta Bloqueado",
-            "accountName": "Linhas de Fronteira",
+            "status": "public_page",
+            "statusLabel": "Página pública",
             "handle": "@linhasdefronteira",
-            "note": "API access blocked. (code 200, subcode None)"
+            "followers": 45,
+            "views": null,
+            "likes": null,
+            "comments": null,
+            "posts": 9,
+            "topContent": [],
+            "url": "https://www.instagram.com/linhasdefronteira/",
+            "apiStatus": "blocked",
+            "note": "Seguidores e posts lidos da página pública (a Meta bloqueou o acesso do app).",
+            "syncedAt": "12/12/2026 10:19"
           },
           "tiktok": {
             "platform": "tiktok",
-            "status": "online",
-            "statusLabel": "API Online",
-            "accountName": "Linhas de Fronteira",
+            "status": "public_page",
+            "statusLabel": "Página pública",
             "handle": "@linhasdefronteira",
             "followers": 15,
-            "views": 1601,
+            "views": null,
             "likes": 140,
-            "comments": 6,
-            "shares": 1,
+            "comments": null,
             "posts": 9,
-            "topContent": [
-              {
-                "id": "7715414020332768530",
-                "title": "🗺️ Em 1º de setembro de 1939, tanques e aviões alemães cruzaram a fronteira da Polônia e d",
-                "publishedAt": "2026-12-04",
-                "views": 374,
-                "likes": 15,
-                "comments": 1,
-                "shares": 0,
-                "url": "https://www.tiktok.com/@linhasdefronteira/video/7715414020332768530"
-              },
-              {
-                "id": "7715238463259282695",
-                "title": "PRIMEIRA GUERRA MUNDIAL Em junho de 1914, o atentado de Sarajevo desencadeou uma reação em",
-                "publishedAt": "2026-12-03",
-                "views": 214,
-                "likes": 23,
-                "comments": 1,
-                "shares": 0,
-                "url": "https://www.tiktok.com/@linhasdefronteira/video/7715238463259282695"
-              },
-              {
-                "id": "7715842717112225042",
-                "title": "🗺️ Em 1803, a Europa mergulhou em doze anos de conflitos que mudaram para sempre o mapa do",
-                "publishedAt": "2026-12-05",
-                "views": 162,
-                "likes": 13,
-                "comments": 1,
-                "shares": 0,
-                "url": "https://www.tiktok.com/@linhasdefronteira/video/7715842717112225042"
-              },
-              {
-                "id": "7715652061295119624",
-                "title": "🗺️ No início do século XIII, as estepes da Mongólia eram fragmentadas por tribos nômades e",
-                "publishedAt": "2026-12-05",
-                "views": 155,
-                "likes": 8,
-                "comments": 1,
-                "shares": 0,
-                "url": "https://www.tiktok.com/@linhasdefronteira/video/7715652061295119624"
-              },
-              {
-                "id": "7716196485116742920",
-                "title": "Em 334 a.C., um jovem rei macedônio de apenas 22 anos cruzou o Estreito de Dardanelos à fr",
-                "publishedAt": "2026-12-06",
-                "views": 150,
-                "likes": 7,
-                "comments": 0,
-                "shares": 0,
-                "url": "https://www.tiktok.com/@linhasdefronteira/video/7716196485116742920"
-              },
-              {
-                "id": "7716542859003923719",
-                "title": "Em 1337, a disputa pela coroa francesa e por territórios estratégicos como a Aquitânia e F",
-                "publishedAt": "2026-12-07",
-                "views": 145,
-                "likes": 18,
-                "comments": 0,
-                "shares": 1,
-                "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
-              }
-            ],
-            "syncedAt": "12/12/2026 10:07"
+            "topContent": [],
+            "url": "https://www.tiktok.com/@linhasdefronteira",
+            "apiStatus": "error",
+            "note": "Seguidores e posts lidos da página pública (a API deu erro).",
+            "syncedAt": "12/12/2026 10:19"
           }
         }
       },
@@ -251,15 +201,15 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "12/12/2026 às 10:07",
+        "collectedAt": "12/12/2026 às 10:19",
         "totals": {
-          "followers": 8,
-          "views": 3347,
-          "likes": 80,
+          "followers": 12,
+          "views": 3919,
+          "likes": 104,
           "comments": 2,
-          "posts": 3,
+          "posts": 9,
           "onlineCount": 1,
-          "publicCount": 0
+          "publicCount": 2
         },
         "platforms": {
           "youtube": {
@@ -269,7 +219,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 8,
-            "views": 3347,
+            "views": 3367,
             "likes": 80,
             "comments": 2,
             "posts": 3,
@@ -278,7 +228,7 @@
                 "id": "s8Upoo8gkQw",
                 "title": "Por que o flamingo nasce cinza?",
                 "publishedAt": "2026-12-11",
-                "views": 1958,
+                "views": 1962,
                 "likes": 45,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=s8Upoo8gkQw"
@@ -296,25 +246,45 @@
                 "id": "o7acUerslng",
                 "title": "Por que o dedo enruga na água?",
                 "publishedAt": "2026-12-12",
-                "views": 212,
+                "views": 228,
                 "likes": 7,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=o7acUerslng"
               }
             ],
-            "syncedAt": "12/12/2026 10:07"
+            "syncedAt": "12/12/2026 10:19"
           },
           "instagram": {
             "platform": "instagram",
-            "status": "not_configured",
-            "statusLabel": "Não conectado",
-            "note": "Sem instagram_token.json nesta pasta de canal."
+            "status": "public_page",
+            "statusLabel": "Página pública",
+            "handle": "@fatosempapel",
+            "followers": 2,
+            "views": null,
+            "likes": null,
+            "comments": null,
+            "posts": 3,
+            "topContent": [],
+            "url": "https://www.instagram.com/fatosempapel/",
+            "apiStatus": "not_configured",
+            "note": "Seguidores e posts lidos da página pública (rede ainda não conectada ao painel).",
+            "syncedAt": "12/12/2026 10:19"
           },
           "tiktok": {
             "platform": "tiktok",
-            "status": "pending_oauth",
-            "statusLabel": "Aguardando Login OAuth",
-            "note": "App TikTok configurado; execute tiktok_upload.py --auth para salvar tiktok_token.json."
+            "status": "public_page",
+            "statusLabel": "Página pública",
+            "handle": "@fatosempapel",
+            "followers": 2,
+            "views": 552,
+            "likes": 24,
+            "comments": null,
+            "posts": 3,
+            "topContent": [],
+            "url": "https://www.tiktok.com/@fatosempapel",
+            "apiStatus": "pending_oauth",
+            "note": "Seguidores e posts lidos da página pública (falta fazer o login do app).",
+            "syncedAt": "12/12/2026 10:19"
           }
         }
       },
