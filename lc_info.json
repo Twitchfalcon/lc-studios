@@ -1,7 +1,7 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-11T23:56:32",
-  "updatedAtLabel": "11/12/2026 às 23:56",
+  "updatedAt": "2026-12-12T00:00:04",
+  "updatedAtLabel": "12/12/2026 às 00:00",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
@@ -39,7 +39,7 @@
       "queueLabel": "20/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "11/12/2026 às 23:56",
+        "collectedAt": "11/12/2026 às 23:59",
         "totals": {
           "followers": 78,
           "views": 7170,
@@ -117,7 +117,7 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "11/12/2026 23:56"
+            "syncedAt": "11/12/2026 23:59"
           },
           "instagram": {
             "platform": "instagram",
@@ -133,7 +133,7 @@
             "url": "https://www.instagram.com/linhasdefronteira/",
             "apiStatus": "blocked",
             "note": "Números lidos da página pública (API: API access blocked. (code 200, subcode None))",
-            "syncedAt": "11/12/2026 23:56"
+            "syncedAt": "12/12/2026 00:00"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -209,13 +209,13 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "11/12/2026 23:56",
+            "syncedAt": "11/12/2026 23:59",
             "publicCheck": {
               "followers": 15,
               "likes": 140,
               "posts": 9,
               "views": null,
-              "checkedAt": "11/12/2026 23:56"
+              "checkedAt": "12/12/2026 00:00"
             }
           }
         }
@@ -268,7 +268,7 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "11/12/2026 às 23:56",
+        "collectedAt": "11/12/2026 às 23:59",
         "totals": {
           "followers": 11,
           "views": 2801,
@@ -310,7 +310,7 @@
                 "url": "https://www.youtube.com/watch?v=YgV527E-ORI"
               }
             ],
-            "syncedAt": "11/12/2026 23:56"
+            "syncedAt": "11/12/2026 23:59"
           },
           "instagram": {
             "platform": "instagram",
@@ -326,7 +326,7 @@
             "url": "https://www.instagram.com/fatosempapel/",
             "apiStatus": "not_configured",
             "note": "Números lidos da página pública (API: Sem instagram_token.json nesta pasta de canal.)",
-            "syncedAt": "11/12/2026 23:56"
+            "syncedAt": "12/12/2026 00:00"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -342,7 +342,7 @@
             "url": "https://www.tiktok.com/@fatosempapel",
             "apiStatus": "pending_oauth",
             "note": "Números lidos da página pública (API: App TikTok configurado; execute tiktok_upload.py --auth para salvar tiktok_token.json.)",
-            "syncedAt": "11/12/2026 23:56"
+            "syncedAt": "12/12/2026 00:00"
           }
         }
       },
