@@ -1,7 +1,7 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-12T10:49:48",
-  "updatedAtLabel": "12/12/2026 às 10:49",
+  "updatedAt": "2026-12-12T11:04:05",
+  "updatedAtLabel": "12/12/2026 às 11:04",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
@@ -9,7 +9,7 @@
     "taskName": "LCStudios_SyncMetrics_30min",
     "nextSyncAt": "2026-12-12T11:19:19",
     "nextSyncLabel": "11:19",
-    "lastTrigger": "agendado",
+    "lastTrigger": "manual",
     "onDemand": true
   },
   "infra": {
@@ -17,11 +17,11 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 11154,
+    "views": 19155,
     "followers": 90,
-    "likes": 456,
+    "likes": 856,
     "comments": 11,
-    "onlineApis": 4
+    "onlineApis": 5
   },
   "channels": [
     {
@@ -39,15 +39,15 @@
       "queueLabel": "23/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "12/12/2026 às 10:49",
+        "collectedAt": "12/12/2026 às 11:03",
         "totals": {
           "followers": 78,
-          "views": 7211,
-          "likes": 350,
+          "views": 15049,
+          "likes": 745,
           "comments": 6,
           "posts": 43,
-          "onlineCount": 2,
-          "publicCount": 1
+          "onlineCount": 3,
+          "publicCount": 0
         },
         "platforms": {
           "youtube": {
@@ -117,24 +117,86 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "12/12/2026 10:49",
-            "apiOkAt": "2026-12-12T10:49:24"
+            "syncedAt": "12/12/2026 11:03",
+            "apiOkAt": "2026-12-12T11:03:41"
           },
           "instagram": {
             "platform": "instagram",
-            "status": "public_page",
-            "statusLabel": "Página pública",
+            "status": "online",
+            "statusLabel": "API Online",
+            "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 45,
-            "views": null,
-            "likes": null,
-            "comments": null,
+            "views": 7838,
+            "likes": 395,
+            "comments": 0,
             "posts": 9,
-            "topContent": [],
-            "url": "https://www.instagram.com/linhasdefronteira/",
-            "apiStatus": "blocked",
-            "note": "Seguidores e posts lidos da página pública (a Meta bloqueou o acesso do app).",
-            "syncedAt": "12/12/2026 10:49"
+            "topContent": [
+              {
+                "id": "18197380183395122",
+                "title": "📍 No início do século XIII, as estepes da Mongólia eram fragmentadas por tribos nômades em",
+                "publishedAt": "2026-12-05",
+                "views": 1432,
+                "likes": 89,
+                "comments": 0,
+                "url": "https://www.instagram.com/reel/DgjSPnuBRZR/"
+              },
+              {
+                "id": "17897978889436210",
+                "title": "📍 Em 1803, a Europa mergulhou em doze anos de conflitos que mudaram para sempre o mapa do ",
+                "publishedAt": "2026-12-05",
+                "views": 1326,
+                "likes": 70,
+                "comments": 0,
+                "url": "https://www.instagram.com/reel/DgkmefOPZSJ/"
+              },
+              {
+                "id": "18384552667214311",
+                "title": "Em 334 a.C., um jovem rei macedônio de apenas 22 anos cruzou o Estreito de Dardanelos à fr",
+                "publishedAt": "2026-12-06",
+                "views": 1190,
+                "likes": 68,
+                "comments": 0,
+                "url": "https://www.instagram.com/reel/DgnJEvmADnO/"
+              },
+              {
+                "id": "18142975192647082",
+                "title": "Em 1954, o Vietnã foi dividido no Paralelo 17 entre um Norte comunista liderado por Ho Chi",
+                "publishedAt": "2026-12-08",
+                "views": 1174,
+                "likes": 50,
+                "comments": 0,
+                "url": "https://www.instagram.com/reel/Dgr_MyLBSu7/"
+              },
+              {
+                "id": "17915150988301602",
+                "title": "Em 1337, a disputa pela coroa francesa e por territórios estratégicos como a Aquitânia e F",
+                "publishedAt": "2026-12-07",
+                "views": 1145,
+                "likes": 36,
+                "comments": 0,
+                "url": "https://www.instagram.com/reel/DgpZEBeTiHE/"
+              },
+              {
+                "id": "18254269654312316",
+                "title": "📍 Em 1º de setembro de 1939, tanques e aviões alemães cruzaram a fronteira da Polônia e de",
+                "publishedAt": "2026-12-04",
+                "views": 687,
+                "likes": 41,
+                "comments": 0,
+                "url": "https://www.instagram.com/reel/DghoKplBiI_/"
+              }
+            ],
+            "note": "",
+            "syncedAt": "12/12/2026 11:03",
+            "apiOkAt": "2026-12-12T11:03:41",
+            "publicCheck": {
+              "followers": 45,
+              "likes": null,
+              "posts": 9,
+              "views": null,
+              "checkedAt": "12/12/2026 11:04"
+            }
           },
           "tiktok": {
             "platform": "tiktok",
@@ -210,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "12/12/2026 10:49",
-            "apiOkAt": "2026-12-12T10:49:24",
+            "syncedAt": "12/12/2026 11:03",
+            "apiOkAt": "2026-12-12T11:03:41",
             "publicCheck": {
               "followers": 15,
               "likes": 140,
               "posts": 9,
               "views": null,
-              "checkedAt": "12/12/2026 10:49"
+              "checkedAt": "12/12/2026 11:04"
             }
           }
         }
@@ -270,11 +332,11 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "12/12/2026 às 10:49",
+        "collectedAt": "12/12/2026 às 11:03",
         "totals": {
           "followers": 12,
-          "views": 3943,
-          "likes": 106,
+          "views": 4106,
+          "likes": 111,
           "comments": 5,
           "posts": 9,
           "onlineCount": 2,
@@ -288,8 +350,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 8,
-            "views": 3384,
-            "likes": 80,
+            "views": 3547,
+            "likes": 85,
             "comments": 2,
             "posts": 3,
             "topContent": [
@@ -297,7 +359,7 @@
                 "id": "s8Upoo8gkQw",
                 "title": "Por que o flamingo nasce cinza?",
                 "publishedAt": "2026-12-11",
-                "views": 1975,
+                "views": 1984,
                 "likes": 45,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=s8Upoo8gkQw"
@@ -315,14 +377,14 @@
                 "id": "o7acUerslng",
                 "title": "Por que o dedo enruga na água?",
                 "publishedAt": "2026-12-12",
-                "views": 232,
-                "likes": 7,
+                "views": 386,
+                "likes": 12,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=o7acUerslng"
               }
             ],
-            "syncedAt": "12/12/2026 10:49",
-            "apiOkAt": "2026-12-12T10:49:24"
+            "syncedAt": "12/12/2026 11:03",
+            "apiOkAt": "2026-12-12T11:03:41"
           },
           "instagram": {
             "platform": "instagram",
@@ -338,7 +400,7 @@
             "url": "https://www.instagram.com/fatosempapel/",
             "apiStatus": "not_configured",
             "note": "Seguidores e posts lidos da página pública (rede ainda não conectada ao painel).",
-            "syncedAt": "12/12/2026 10:49"
+            "syncedAt": "12/12/2026 11:04"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -384,14 +446,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "12/12/2026 10:49",
-            "apiOkAt": "2026-12-12T10:49:24",
+            "syncedAt": "12/12/2026 11:03",
+            "apiOkAt": "2026-12-12T11:03:41",
             "publicCheck": {
               "followers": 2,
               "likes": 26,
               "posts": 3,
               "views": null,
-              "checkedAt": "12/12/2026 10:49"
+              "checkedAt": "12/12/2026 11:04"
             }
           }
         }
