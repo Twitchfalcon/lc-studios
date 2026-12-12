@@ -1,16 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-12T08:49:46",
-  "updatedAtLabel": "12/12/2026 às 08:49",
+  "updatedAt": "2026-12-12T08:54:20",
+  "updatedAtLabel": "12/12/2026 às 08:54",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-12T09:19:19",
-    "nextSyncLabel": "09:19",
-    "lastTrigger": "agendado",
-    "onDemand": true
+    "nextSyncAt": "2026-12-12T09:24:20",
+    "nextSyncLabel": "09:24"
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
@@ -18,8 +16,8 @@
   },
   "socialTotals": {
     "views": 10296,
-    "followers": 89,
-    "likes": 443,
+    "followers": 40,
+    "likes": 421,
     "comments": 8,
     "onlineApis": 3
   },
@@ -39,15 +37,15 @@
       "queueLabel": "23/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "12/12/2026 às 08:49",
+        "collectedAt": "12/12/2026 às 08:54",
         "totals": {
-          "followers": 78,
+          "followers": 33,
           "views": 7191,
           "likes": 347,
           "comments": 6,
-          "posts": 40,
+          "posts": 34,
           "onlineCount": 2,
-          "publicCount": 1
+          "publicCount": 0
         },
         "platforms": {
           "youtube": {
@@ -60,7 +58,7 @@
             "views": 5590,
             "likes": 207,
             "comments": 0,
-            "posts": 22,
+            "posts": 25,
             "topContent": [
               {
                 "id": "UKFdnnggwxI",
@@ -117,23 +115,15 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "12/12/2026 08:49"
+            "syncedAt": "12/12/2026 08:54"
           },
           "instagram": {
             "platform": "instagram",
-            "status": "public_page",
-            "statusLabel": "Página pública",
+            "status": "blocked",
+            "statusLabel": "Token Meta Bloqueado",
+            "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
-            "followers": 45,
-            "views": null,
-            "likes": null,
-            "comments": null,
-            "posts": 9,
-            "topContent": [],
-            "url": "https://www.instagram.com/linhasdefronteira/",
-            "apiStatus": "blocked",
-            "note": "Seguidores e posts lidos da página pública (a Meta bloqueou o acesso do app).",
-            "syncedAt": "12/12/2026 08:49"
+            "note": "API access blocked. (code 200, subcode None)"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -209,14 +199,7 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "12/12/2026 08:49",
-            "publicCheck": {
-              "followers": 15,
-              "likes": 140,
-              "posts": 9,
-              "views": null,
-              "checkedAt": "12/12/2026 08:49"
-            }
+            "syncedAt": "12/12/2026 08:54"
           }
         }
       },
@@ -268,15 +251,15 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "12/12/2026 às 08:49",
+        "collectedAt": "12/12/2026 às 08:54",
         "totals": {
-          "followers": 11,
+          "followers": 7,
           "views": 3105,
-          "likes": 96,
+          "likes": 74,
           "comments": 2,
-          "posts": 6,
+          "posts": 2,
           "onlineCount": 1,
-          "publicCount": 2
+          "publicCount": 0
         },
         "platforms": {
           "youtube": {
@@ -310,39 +293,19 @@
                 "url": "https://www.youtube.com/watch?v=YgV527E-ORI"
               }
             ],
-            "syncedAt": "12/12/2026 08:49"
+            "syncedAt": "12/12/2026 08:54"
           },
           "instagram": {
             "platform": "instagram",
-            "status": "public_page",
-            "statusLabel": "Página pública",
-            "handle": "@fatosempapel",
-            "followers": 2,
-            "views": null,
-            "likes": null,
-            "comments": null,
-            "posts": 2,
-            "topContent": [],
-            "url": "https://www.instagram.com/fatosempapel/",
-            "apiStatus": "not_configured",
-            "note": "Seguidores e posts lidos da página pública (rede ainda não conectada ao painel).",
-            "syncedAt": "12/12/2026 08:49"
+            "status": "not_configured",
+            "statusLabel": "Não conectado",
+            "note": "Sem instagram_token.json nesta pasta de canal."
           },
           "tiktok": {
             "platform": "tiktok",
-            "status": "public_page",
-            "statusLabel": "Página pública",
-            "handle": "@fatosempapel",
-            "followers": 2,
-            "views": null,
-            "likes": 22,
-            "comments": null,
-            "posts": 2,
-            "topContent": [],
-            "url": "https://www.tiktok.com/@fatosempapel",
-            "apiStatus": "pending_oauth",
-            "note": "Seguidores e posts lidos da página pública (falta fazer o login do app).",
-            "syncedAt": "12/12/2026 08:49"
+            "status": "pending_oauth",
+            "statusLabel": "Aguardando Login OAuth",
+            "note": "App TikTok configurado; execute tiktok_upload.py --auth para salvar tiktok_token.json."
           }
         }
       },
