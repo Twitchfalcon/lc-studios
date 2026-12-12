@@ -1,7 +1,7 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-12T10:30:20",
-  "updatedAtLabel": "12/12/2026 às 10:30",
+  "updatedAt": "2026-12-12T10:37:37",
+  "updatedAtLabel": "12/12/2026 às 10:37",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
@@ -17,10 +17,10 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 11134,
+    "views": 11150,
     "followers": 90,
-    "likes": 454,
-    "comments": 10,
+    "likes": 456,
+    "comments": 11,
     "onlineApis": 4
   },
   "channels": [
@@ -39,10 +39,10 @@
       "queueLabel": "23/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "12/12/2026 às 10:29",
+        "collectedAt": "12/12/2026 às 10:37",
         "totals": {
           "followers": 78,
-          "views": 7208,
+          "views": 7210,
           "likes": 350,
           "comments": 6,
           "posts": 43,
@@ -57,7 +57,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 18,
-            "views": 5607,
+            "views": 5609,
             "likes": 210,
             "comments": 0,
             "posts": 25,
@@ -117,7 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "12/12/2026 10:29"
+            "syncedAt": "12/12/2026 10:37",
+            "apiOkAt": "2026-12-12T10:37:14"
           },
           "instagram": {
             "platform": "instagram",
@@ -133,7 +134,7 @@
             "url": "https://www.instagram.com/linhasdefronteira/",
             "apiStatus": "blocked",
             "note": "Seguidores e posts lidos da página pública (a Meta bloqueou o acesso do app).",
-            "syncedAt": "12/12/2026 10:30"
+            "syncedAt": "12/12/2026 10:37"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -209,13 +210,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "12/12/2026 10:29",
+            "syncedAt": "12/12/2026 10:37",
+            "apiOkAt": "2026-12-12T10:37:14",
             "publicCheck": {
               "followers": 15,
               "likes": 140,
               "posts": 9,
               "views": null,
-              "checkedAt": "12/12/2026 10:30"
+              "checkedAt": "12/12/2026 10:37"
             }
           }
         }
@@ -268,12 +270,12 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "12/12/2026 às 10:29",
+        "collectedAt": "12/12/2026 às 10:37",
         "totals": {
           "followers": 12,
-          "views": 3926,
-          "likes": 104,
-          "comments": 4,
+          "views": 3940,
+          "likes": 106,
+          "comments": 5,
           "posts": 9,
           "onlineCount": 2,
           "publicCount": 1
@@ -286,7 +288,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 8,
-            "views": 3374,
+            "views": 3383,
             "likes": 80,
             "comments": 2,
             "posts": 3,
@@ -295,7 +297,7 @@
                 "id": "s8Upoo8gkQw",
                 "title": "Por que o flamingo nasce cinza?",
                 "publishedAt": "2026-12-11",
-                "views": 1965,
+                "views": 1974,
                 "likes": 45,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=s8Upoo8gkQw"
@@ -319,7 +321,8 @@
                 "url": "https://www.youtube.com/watch?v=o7acUerslng"
               }
             ],
-            "syncedAt": "12/12/2026 10:29"
+            "syncedAt": "12/12/2026 10:37",
+            "apiOkAt": "2026-12-12T10:37:14"
           },
           "instagram": {
             "platform": "instagram",
@@ -335,7 +338,7 @@
             "url": "https://www.instagram.com/fatosempapel/",
             "apiStatus": "not_configured",
             "note": "Seguidores e posts lidos da página pública (rede ainda não conectada ao painel).",
-            "syncedAt": "12/12/2026 10:30"
+            "syncedAt": "12/12/2026 10:37"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -344,9 +347,9 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 2,
-            "views": 552,
-            "likes": 24,
-            "comments": 2,
+            "views": 557,
+            "likes": 26,
+            "comments": 3,
             "shares": 0,
             "posts": 3,
             "topContent": [
@@ -354,11 +357,21 @@
                 "id": "7718087999182900481",
                 "title": "✂️ Você nunca ouviu a sua própria voz do jeito que o resto do mundo escuta. Quando falamos",
                 "publishedAt": "2026-12-11",
-                "views": 550,
+                "views": 551,
                 "likes": 20,
                 "comments": 2,
                 "shares": 0,
                 "url": "https://www.tiktok.com/@fatosempapel/video/7718087999182900481"
+              },
+              {
+                "id": "7718405706356903175",
+                "title": "📌 A explicação da esponja para o dedo enrugado está errada. O dedo enrugado não é pele enc",
+                "publishedAt": "2026-12-12",
+                "views": 4,
+                "likes": 3,
+                "comments": 1,
+                "shares": 0,
+                "url": "https://www.tiktok.com/@fatosempapel/video/7718405706356903175"
               },
               {
                 "id": "7717108074867166471",
@@ -369,25 +382,16 @@
                 "comments": 0,
                 "shares": 0,
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
-              },
-              {
-                "id": "7718405706356903175",
-                "title": "📌 A explicação da esponja para o dedo enrugado está errada. O dedo enrugado não é pele enc",
-                "publishedAt": "2026-12-12",
-                "views": 0,
-                "likes": 1,
-                "comments": 0,
-                "shares": 0,
-                "url": "https://www.tiktok.com/@fatosempapel/video/7718405706356903175"
               }
             ],
-            "syncedAt": "12/12/2026 10:29",
+            "syncedAt": "12/12/2026 10:37",
+            "apiOkAt": "2026-12-12T10:37:14",
             "publicCheck": {
               "followers": 2,
-              "likes": 24,
+              "likes": 26,
               "posts": 3,
               "views": null,
-              "checkedAt": "12/12/2026 10:30"
+              "checkedAt": "12/12/2026 10:37"
             }
           }
         }
