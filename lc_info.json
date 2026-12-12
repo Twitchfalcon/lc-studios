@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-11T23:19:23",
-  "updatedAtLabel": "11/12/2026 às 23:19",
+  "updatedAt": "2026-12-11T23:44:22",
+  "updatedAtLabel": "11/12/2026 às 23:44",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-11T23:49:23",
-    "nextSyncLabel": "23:49"
+    "nextSyncAt": "2026-12-12T00:14:22",
+    "nextSyncLabel": "00:14"
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
@@ -37,7 +37,7 @@
       "queueLabel": "20/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "11/12/2026 às 23:19",
+        "collectedAt": "11/12/2026 às 23:44",
         "totals": {
           "followers": 33,
           "views": 5933,
@@ -87,6 +87,15 @@
                 "url": "https://www.youtube.com/watch?v=HFCbrO4IiXs"
               },
               {
+                "id": "x8ZeIDHo1g0",
+                "title": "Por que Portugal não faz parte da Espanha?",
+                "publishedAt": "2026-12-10",
+                "views": 339,
+                "likes": 13,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=x8ZeIDHo1g0"
+              },
+              {
                 "id": "rT9Ya3xyYBY",
                 "title": "Primeira Guerra Mundial (1914-1918) #curiosidades #guerra #primeiraguerramundial",
                 "publishedAt": "2026-12-04",
@@ -94,15 +103,6 @@
                 "likes": 12,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=rT9Ya3xyYBY"
-              },
-              {
-                "id": "x8ZeIDHo1g0",
-                "title": "Por que Portugal não faz parte da Espanha?",
-                "publishedAt": "2026-12-10",
-                "views": 334,
-                "likes": 13,
-                "comments": 0,
-                "url": "https://www.youtube.com/watch?v=x8ZeIDHo1g0"
               },
               {
                 "id": "pTXiKO31Vi4",
@@ -114,7 +114,7 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "11/12/2026 23:19"
+            "syncedAt": "11/12/2026 23:44"
           },
           "instagram": {
             "platform": "instagram",
@@ -198,7 +198,7 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "11/12/2026 23:19"
+            "syncedAt": "11/12/2026 23:44"
           }
         }
       },
@@ -250,7 +250,7 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "11/12/2026 às 23:19",
+        "collectedAt": "11/12/2026 às 23:44",
         "totals": {
           "followers": 7,
           "views": 1173,
@@ -276,7 +276,7 @@
                 "id": "s8Upoo8gkQw",
                 "title": "Por que o flamingo nasce cinza?",
                 "publishedAt": "2026-12-11",
-                "views": 1588,
+                "views": 1604,
                 "likes": 43,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=s8Upoo8gkQw"
@@ -300,7 +300,7 @@
                 "url": "https://www.youtube.com/watch?v=Oht0nkaR-fE"
               }
             ],
-            "syncedAt": "11/12/2026 23:19"
+            "syncedAt": "11/12/2026 23:44"
           },
           "instagram": {
             "platform": "instagram",
