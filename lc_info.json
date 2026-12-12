@@ -1,15 +1,15 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-12T00:02:22",
-  "updatedAtLabel": "12/12/2026 às 00:02",
+  "updatedAt": "2026-12-12T00:19:47",
+  "updatedAtLabel": "12/12/2026 às 00:19",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-12T00:19:19",
-    "nextSyncLabel": "00:19",
-    "lastTrigger": "botao",
+    "nextSyncAt": "2026-12-12T00:49:49",
+    "nextSyncLabel": "00:49",
+    "lastTrigger": "agendado",
     "onDemand": true
   },
   "infra": {
@@ -17,7 +17,7 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 9979,
+    "views": 9985,
     "followers": 89,
     "likes": 439,
     "comments": 8,
@@ -39,10 +39,10 @@
       "queueLabel": "20/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "12/12/2026 às 00:01",
+        "collectedAt": "12/12/2026 às 00:19",
         "totals": {
           "followers": 78,
-          "views": 7170,
+          "views": 7175,
           "likes": 347,
           "comments": 6,
           "posts": 40,
@@ -57,7 +57,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 18,
-            "views": 5573,
+            "views": 5578,
             "likes": 207,
             "comments": 0,
             "posts": 22,
@@ -117,7 +117,7 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "12/12/2026 00:01"
+            "syncedAt": "12/12/2026 00:19"
           },
           "instagram": {
             "platform": "instagram",
@@ -133,7 +133,7 @@
             "url": "https://www.instagram.com/linhasdefronteira/",
             "apiStatus": "blocked",
             "note": "Seguidores e posts lidos da página pública (a Meta bloqueou o acesso do app).",
-            "syncedAt": "12/12/2026 00:02"
+            "syncedAt": "12/12/2026 00:19"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -209,13 +209,13 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "12/12/2026 00:01",
+            "syncedAt": "12/12/2026 00:19",
             "publicCheck": {
               "followers": 15,
               "likes": 140,
               "posts": 9,
               "views": null,
-              "checkedAt": "12/12/2026 00:02"
+              "checkedAt": "12/12/2026 00:19"
             }
           }
         }
@@ -268,10 +268,10 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "12/12/2026 às 00:01",
+        "collectedAt": "12/12/2026 às 00:19",
         "totals": {
           "followers": 11,
-          "views": 2809,
+          "views": 2810,
           "likes": 92,
           "comments": 2,
           "posts": 6,
@@ -286,7 +286,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 7,
-            "views": 2809,
+            "views": 2810,
             "likes": 70,
             "comments": 2,
             "posts": 2,
@@ -304,13 +304,13 @@
                 "id": "YgV527E-ORI",
                 "title": "Por que a sua voz muda quando você ouve gravada?",
                 "publishedAt": "2026-12-09",
-                "views": 1175,
+                "views": 1176,
                 "likes": 28,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=YgV527E-ORI"
               }
             ],
-            "syncedAt": "12/12/2026 00:01"
+            "syncedAt": "12/12/2026 00:19"
           },
           "instagram": {
             "platform": "instagram",
@@ -326,7 +326,7 @@
             "url": "https://www.instagram.com/fatosempapel/",
             "apiStatus": "not_configured",
             "note": "Seguidores e posts lidos da página pública (rede ainda não conectada ao painel).",
-            "syncedAt": "12/12/2026 00:02"
+            "syncedAt": "12/12/2026 00:19"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -342,7 +342,7 @@
             "url": "https://www.tiktok.com/@fatosempapel",
             "apiStatus": "pending_oauth",
             "note": "Seguidores e posts lidos da página pública (falta fazer o login do app).",
-            "syncedAt": "12/12/2026 00:02"
+            "syncedAt": "12/12/2026 00:19"
           }
         }
       },
