@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-12T15:19:58",
-  "updatedAtLabel": "12/12/2026 às 15:19",
+  "updatedAt": "2026-12-12T15:50:00",
+  "updatedAtLabel": "12/12/2026 às 15:50",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-12T15:49:49",
-    "nextSyncLabel": "15:49",
+    "nextSyncAt": "2026-12-12T16:19:19",
+    "nextSyncLabel": "16:19",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 20957,
+    "views": 21076,
     "followers": 92,
-    "likes": 929,
+    "likes": 932,
     "comments": 11,
     "onlineApis": 6
   },
@@ -39,11 +39,11 @@
       "queueLabel": "23/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "12/12/2026 às 15:19",
+        "collectedAt": "12/12/2026 às 15:49",
         "totals": {
           "followers": 79,
-          "views": 15292,
-          "likes": 751,
+          "views": 15329,
+          "likes": 752,
           "comments": 6,
           "posts": 44,
           "onlineCount": 3,
@@ -57,7 +57,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 19,
-            "views": 5656,
+            "views": 5658,
             "likes": 210,
             "comments": 0,
             "posts": 25,
@@ -66,7 +66,7 @@
                 "id": "UKFdnnggwxI",
                 "title": "Como surgiu o Império Português",
                 "publishedAt": "2026-12-11",
-                "views": 892,
+                "views": 887,
                 "likes": 10,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=UKFdnnggwxI"
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "12/12/2026 15:19",
-            "apiOkAt": "2026-12-12T15:19:34"
+            "syncedAt": "12/12/2026 15:49",
+            "apiOkAt": "2026-12-12T15:49:34"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,8 +127,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 45,
-            "views": 8034,
-            "likes": 401,
+            "views": 8069,
+            "likes": 402,
             "comments": 0,
             "posts": 10,
             "topContent": [
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "12/12/2026 15:19",
-            "apiOkAt": "2026-12-12T15:19:34",
+            "syncedAt": "12/12/2026 15:49",
+            "apiOkAt": "2026-12-12T15:49:34",
             "publicCheck": {
               "followers": 45,
               "likes": null,
               "posts": 10,
               "views": null,
-              "checkedAt": "12/12/2026 15:19"
+              "checkedAt": "12/12/2026 15:50"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "12/12/2026 15:19",
-            "apiOkAt": "2026-12-12T15:19:34",
+            "syncedAt": "12/12/2026 15:49",
+            "apiOkAt": "2026-12-12T15:49:34",
             "publicCheck": {
               "followers": 15,
               "likes": 140,
               "posts": 9,
               "views": null,
-              "checkedAt": "12/12/2026 15:19"
+              "checkedAt": "12/12/2026 15:50"
             }
           }
         }
@@ -332,11 +332,11 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "12/12/2026 às 15:19",
+        "collectedAt": "12/12/2026 às 15:49",
         "totals": {
           "followers": 13,
-          "views": 5665,
-          "likes": 178,
+          "views": 5747,
+          "likes": 180,
           "comments": 5,
           "posts": 9,
           "onlineCount": 3,
@@ -350,7 +350,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 9,
-            "views": 4409,
+            "views": 4414,
             "likes": 116,
             "comments": 2,
             "posts": 3,
@@ -377,14 +377,14 @@
                 "id": "o7acUerslng",
                 "title": "Por que o dedo enruga na água?",
                 "publishedAt": "2026-12-12",
-                "views": 1144,
+                "views": 1149,
                 "likes": 38,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=o7acUerslng"
               }
             ],
-            "syncedAt": "12/12/2026 15:19",
-            "apiOkAt": "2026-12-12T15:19:34"
+            "syncedAt": "12/12/2026 15:49",
+            "apiOkAt": "2026-12-12T15:49:34"
           },
           "instagram": {
             "platform": "instagram",
@@ -393,7 +393,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 2,
-            "views": 539,
+            "views": 582,
             "likes": 27,
             "comments": 0,
             "posts": 3,
@@ -402,7 +402,7 @@
                 "id": "18195226501408027",
                 "title": "📌 A explicação da esponja para o dedo enrugado está errada.",
                 "publishedAt": "2026-12-12",
-                "views": 387,
+                "views": 430,
                 "likes": 17,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dg2ZC_so7qb/"
@@ -427,14 +427,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "12/12/2026 15:19",
-            "apiOkAt": "2026-12-12T15:19:34",
+            "syncedAt": "12/12/2026 15:49",
+            "apiOkAt": "2026-12-12T15:49:34",
             "publicCheck": {
               "followers": 2,
               "likes": null,
               "posts": 3,
               "views": null,
-              "checkedAt": "12/12/2026 15:19"
+              "checkedAt": "12/12/2026 15:50"
             }
           },
           "tiktok": {
@@ -444,8 +444,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 2,
-            "views": 717,
-            "likes": 35,
+            "views": 751,
+            "likes": 37,
             "comments": 3,
             "shares": 0,
             "posts": 3,
@@ -464,8 +464,8 @@
                 "id": "7718405706356903175",
                 "title": "📌 A explicação da esponja para o dedo enrugado está errada. O dedo enrugado não é pele enc",
                 "publishedAt": "2026-12-12",
-                "views": 164,
-                "likes": 12,
+                "views": 198,
+                "likes": 14,
                 "comments": 1,
                 "shares": 0,
                 "url": "https://www.tiktok.com/@fatosempapel/video/7718405706356903175"
@@ -481,14 +481,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "12/12/2026 15:19",
-            "apiOkAt": "2026-12-12T15:19:34",
+            "syncedAt": "12/12/2026 15:49",
+            "apiOkAt": "2026-12-12T15:49:34",
             "publicCheck": {
               "followers": 2,
-              "likes": 35,
+              "likes": 37,
               "posts": 3,
               "views": null,
-              "checkedAt": "12/12/2026 15:19"
+              "checkedAt": "12/12/2026 15:50"
             }
           }
         }
