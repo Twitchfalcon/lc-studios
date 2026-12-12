@@ -1,23 +1,23 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-11T22:20:01",
-  "updatedAtLabel": "11/12/2026 às 22:20",
+  "updatedAt": "2026-12-11T22:49:24",
+  "updatedAtLabel": "11/12/2026 às 22:49",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-11T22:50:01",
-    "nextSyncLabel": "22:50"
+    "nextSyncAt": "2026-12-11T23:19:24",
+    "nextSyncLabel": "23:19"
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 7105,
-    "followers": 39,
-    "likes": 415,
+    "views": 7106,
+    "followers": 40,
+    "likes": 418,
     "comments": 8,
     "onlineApis": 3
   },
@@ -37,10 +37,10 @@
       "queueLabel": "20/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "11/12/2026 às 22:19",
+        "collectedAt": "11/12/2026 às 22:49",
         "totals": {
           "followers": 33,
-          "views": 5932,
+          "views": 5933,
           "likes": 347,
           "comments": 6,
           "posts": 31,
@@ -63,7 +63,7 @@
                 "id": "UKFdnnggwxI",
                 "title": "Como surgiu o Império Português",
                 "publishedAt": "2026-12-11",
-                "views": 888,
+                "views": 890,
                 "likes": 10,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=UKFdnnggwxI"
@@ -114,7 +114,7 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "11/12/2026 22:19"
+            "syncedAt": "11/12/2026 22:49"
           },
           "instagram": {
             "platform": "instagram",
@@ -131,7 +131,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 15,
-            "views": 1596,
+            "views": 1597,
             "likes": 140,
             "comments": 6,
             "shares": 1,
@@ -198,7 +198,7 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "11/12/2026 22:19"
+            "syncedAt": "11/12/2026 22:49"
           }
         }
       },
@@ -250,11 +250,11 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "11/12/2026 às 22:20",
+        "collectedAt": "11/12/2026 às 22:49",
         "totals": {
-          "followers": 6,
+          "followers": 7,
           "views": 1173,
-          "likes": 68,
+          "likes": 71,
           "comments": 2,
           "posts": 2,
           "onlineCount": 1
@@ -266,9 +266,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
-            "followers": 6,
+            "followers": 7,
             "views": 1173,
-            "likes": 68,
+            "likes": 71,
             "comments": 2,
             "posts": 2,
             "topContent": [
@@ -276,8 +276,8 @@
                 "id": "s8Upoo8gkQw",
                 "title": "Por que o flamingo nasce cinza?",
                 "publishedAt": "2026-12-11",
-                "views": 1543,
-                "likes": 42,
+                "views": 1565,
+                "likes": 43,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=s8Upoo8gkQw"
               },
@@ -286,7 +286,7 @@
                 "title": "Por que a sua voz muda quando você ouve gravada?",
                 "publishedAt": "2026-12-09",
                 "views": 1175,
-                "likes": 26,
+                "likes": 28,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=YgV527E-ORI"
               },
@@ -300,7 +300,7 @@
                 "url": "https://www.youtube.com/watch?v=Oht0nkaR-fE"
               }
             ],
-            "syncedAt": "11/12/2026 22:20"
+            "syncedAt": "11/12/2026 22:49"
           },
           "instagram": {
             "platform": "instagram",
