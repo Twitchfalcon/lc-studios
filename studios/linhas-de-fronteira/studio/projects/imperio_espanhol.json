@@ -1,0 +1,2251 @@
+{
+  "id": "imperio_espanhol",
+  "title": "Como surgiu o Império Espanhol",
+  "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+  "duration": 122.7,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitles": {
+    "enabled": true
+  },
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#F5F0E4",
+    "land": "#E3DAC4",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "Janeiro de 1492. Em Granada, cai o último reino muçulmano da Península Ibérica. Castela e Aragão, unidas por Isabel e Fernando, viram a Espanha. Meses depois, do porto de Palos, três navios partem para o oeste. Mas o império nasce com o neto deles. Em 1516, Carlos herda a Espanha, os Países Baixos e o sul da Itália. Em 1519, é eleito imperador: Carlos Primeiro vira Carlos Quinto. E a sua fortuna estava do outro lado do mar. De Sevilha, os navios cruzaram o Atlântico até o Caribe, onde Hispaniola e Cuba viraram bases. Dali, Hernán Cortés desembarcou em Veracruz, subiu as montanhas e cercou Tenochtitlan. Em 1521, os astecas caíram. Seguindo para o sul, os espanhóis cruzaram o istmo do Panamá. Em 1532, Francisco Pizarro desceu a costa do Pacífico, capturou o imperador inca em Cajamarca e avançou até Cusco. O maior império das Américas desmoronou. Mais ao sul, nos Andes, em 1545, os espanhóis acharam a maior mina de prata do mundo: Potosí. Essa prata desceu ao litoral, subiu o Pacífico até Acapulco e, nos galeões, cruzou o oceano inteiro rumo a Manila. Do outro lado do mundo, o círculo se fechava. Em 1580, Filipe Segundo herdou também Portugal e o Brasil. Da Europa às Filipinas, era o império onde o sol nunca se punha. Mas a prata trouxe inflação, e as guerras esvaziaram o tesouro. Depois de Napoleão, as colônias americanas se libertaram; em 1898, caíram Cuba e Filipinas. O império acabou, mas a sua língua segue falada por quase quinhentos milhões de pessoas.",
+    "voice": "pt-BR-AntonioNeural",
+    "rate": "+0%",
+    "pitch": "-2Hz",
+    "leadIn": 0.65,
+    "autoDuration": true,
+    "segments": [
+      {
+        "id": "cap1_estopim",
+        "start": 0.65,
+        "rate": "+0%",
+        "text": "Janeiro de 1492. Em Granada, cai o último reino muçulmano da Península Ibérica. Castela e Aragão, unidas por Isabel e Fernando, viram a Espanha. Meses depois, do porto de Palos, três navios partem para o oeste."
+      },
+      {
+        "id": "cap2_virada",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Mas o império nasce com o neto deles. Em 1516, Carlos herda a Espanha, os Países Baixos e o sul da Itália. Em 1519, é eleito imperador: Carlos Primeiro vira Carlos Quinto. E a sua fortuna estava do outro lado do mar."
+      },
+      {
+        "id": "cap3_atlantico_mexico",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "De Sevilha, os navios cruzaram o Atlântico até o Caribe, onde Hispaniola e Cuba viraram bases. Dali, Hernán Cortés desembarcou em Veracruz, subiu as montanhas e cercou Tenochtitlan. Em 1521, os astecas caíram."
+      },
+      {
+        "id": "cap4_peru",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Seguindo para o sul, os espanhóis cruzaram o istmo do Panamá. Em 1532, Francisco Pizarro desceu a costa do Pacífico, capturou o imperador inca em Cajamarca e avançou até Cusco. O maior império das Américas desmoronou."
+      },
+      {
+        "id": "cap5_prata_pacifico",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Mais ao sul, nos Andes, em 1545, os espanhóis acharam a maior mina de prata do mundo: Potosí. Essa prata desceu ao litoral, subiu o Pacífico até Acapulco e, nos galeões, cruzou o oceano inteiro rumo a Manila."
+      },
+      {
+        "id": "cap6_impacto",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Do outro lado do mundo, o círculo se fechava. Em 1580, Filipe Segundo herdou também Portugal e o Brasil. Da Europa às Filipinas, era o império onde o sol nunca se punha."
+      },
+      {
+        "id": "cap7_conclusao",
+        "gapBefore": 0.6,
+        "rate": "+0%",
+        "text": "Mas a prata trouxe inflação, e as guerras esvaziaram o tesouro. Depois de Napoleão, as colônias americanas se libertaram; em 1898, caíram Cuba e Filipinas. O império acabou, mas a sua língua segue falada por quase quinhentos milhões de pessoas."
+      }
+    ],
+    "audioFile": "assets/audio/imperio_espanhol_narration.mp3",
+    "mixAudioFile": "assets/audio/imperio_espanhol_mix.mp3",
+    "voiceEnd": 119.551,
+    "wordTimings": [
+      {
+        "word": "Janeiro",
+        "start": 0.75,
+        "end": 1.3
+      },
+      {
+        "word": "de",
+        "start": 1.312,
+        "end": 1.425
+      },
+      {
+        "word": "1492",
+        "start": 1.437,
+        "end": 3.3
+      },
+      {
+        "word": "Em",
+        "start": 4.163,
+        "end": 4.275
+      },
+      {
+        "word": "Granada",
+        "start": 4.288,
+        "end": 4.8
+      },
+      {
+        "word": "cai",
+        "start": 5.0,
+        "end": 5.212
+      },
+      {
+        "word": "o",
+        "start": 5.225,
+        "end": 5.35
+      },
+      {
+        "word": "último",
+        "start": 5.363,
+        "end": 5.725
+      },
+      {
+        "word": "reino",
+        "start": 5.738,
+        "end": 6.013
+      },
+      {
+        "word": "muçulmano",
+        "start": 6.025,
+        "end": 6.637
+      },
+      {
+        "word": "da",
+        "start": 6.65,
+        "end": 6.75
+      },
+      {
+        "word": "Península",
+        "start": 6.762,
+        "end": 7.3
+      },
+      {
+        "word": "Ibérica",
+        "start": 7.312,
+        "end": 7.8
+      },
+      {
+        "word": "Castela",
+        "start": 8.662,
+        "end": 9.187
+      },
+      {
+        "word": "e",
+        "start": 9.2,
+        "end": 9.25
+      },
+      {
+        "word": "Aragão",
+        "start": 9.263,
+        "end": 9.675
+      },
+      {
+        "word": "unidas",
+        "start": 9.95,
+        "end": 10.363
+      },
+      {
+        "word": "por",
+        "start": 10.375,
+        "end": 10.512
+      },
+      {
+        "word": "Isabel",
+        "start": 10.525,
+        "end": 10.962
+      },
+      {
+        "word": "e",
+        "start": 10.975,
+        "end": 11.012
+      },
+      {
+        "word": "Fernando",
+        "start": 11.025,
+        "end": 11.55
+      },
+      {
+        "word": "viram",
+        "start": 11.888,
+        "end": 12.188
+      },
+      {
+        "word": "a",
+        "start": 12.2,
+        "end": 12.238
+      },
+      {
+        "word": "Espanha",
+        "start": 12.25,
+        "end": 12.738
+      },
+      {
+        "word": "Meses",
+        "start": 13.6,
+        "end": 14.037
+      },
+      {
+        "word": "depois",
+        "start": 14.05,
+        "end": 14.525
+      },
+      {
+        "word": "do",
+        "start": 14.787,
+        "end": 14.925
+      },
+      {
+        "word": "porto",
+        "start": 14.937,
+        "end": 15.275
+      },
+      {
+        "word": "de",
+        "start": 15.287,
+        "end": 15.4
+      },
+      {
+        "word": "Palos",
+        "start": 15.412,
+        "end": 15.862
+      },
+      {
+        "word": "três",
+        "start": 16.1,
+        "end": 16.375
+      },
+      {
+        "word": "navios",
+        "start": 16.388,
+        "end": 16.863
+      },
+      {
+        "word": "partem",
+        "start": 16.875,
+        "end": 17.275
+      },
+      {
+        "word": "para",
+        "start": 17.287,
+        "end": 17.45
+      },
+      {
+        "word": "o",
+        "start": 17.462,
+        "end": 17.475
+      },
+      {
+        "word": "oeste",
+        "start": 17.487,
+        "end": 17.962
+      },
+      {
+        "word": "Mas",
+        "start": 18.758,
+        "end": 18.958
+      },
+      {
+        "word": "o",
+        "start": 18.97,
+        "end": 19.083
+      },
+      {
+        "word": "império",
+        "start": 19.096,
+        "end": 19.533
+      },
+      {
+        "word": "nasce",
+        "start": 19.545,
+        "end": 19.933
+      },
+      {
+        "word": "com",
+        "start": 19.946,
+        "end": 20.121
+      },
+      {
+        "word": "o",
+        "start": 20.133,
+        "end": 20.158
+      },
+      {
+        "word": "neto",
+        "start": 20.17,
+        "end": 20.52
+      },
+      {
+        "word": "deles",
+        "start": 20.533,
+        "end": 20.995
+      },
+      {
+        "word": "Em",
+        "start": 21.858,
+        "end": 22.425
+      },
+      {
+        "word": "1516",
+        "start": 22.425,
+        "end": 23.558
+      },
+      {
+        "word": "Carlos",
+        "start": 23.758,
+        "end": 24.12
+      },
+      {
+        "word": "herda",
+        "start": 24.133,
+        "end": 24.445
+      },
+      {
+        "word": "a",
+        "start": 24.458,
+        "end": 24.483
+      },
+      {
+        "word": "Espanha",
+        "start": 24.496,
+        "end": 24.996
+      },
+      {
+        "word": "os",
+        "start": 25.27,
+        "end": 25.408
+      },
+      {
+        "word": "Países",
+        "start": 25.421,
+        "end": 25.858
+      },
+      {
+        "word": "Baixos",
+        "start": 25.871,
+        "end": 26.296
+      },
+      {
+        "word": "e",
+        "start": 26.308,
+        "end": 26.421
+      },
+      {
+        "word": "o",
+        "start": 26.433,
+        "end": 26.483
+      },
+      {
+        "word": "sul",
+        "start": 26.496,
+        "end": 26.72
+      },
+      {
+        "word": "da",
+        "start": 26.733,
+        "end": 26.858
+      },
+      {
+        "word": "Itália",
+        "start": 26.871,
+        "end": 27.346
+      },
+      {
+        "word": "Em",
+        "start": 28.208,
+        "end": 28.771
+      },
+      {
+        "word": "1519",
+        "start": 28.771,
+        "end": 29.896
+      },
+      {
+        "word": "é",
+        "start": 30.108,
+        "end": 30.208
+      },
+      {
+        "word": "eleito",
+        "start": 30.22,
+        "end": 30.558
+      },
+      {
+        "word": "imperador",
+        "start": 30.57,
+        "end": 31.108
+      },
+      {
+        "word": "Carlos",
+        "start": 31.32,
+        "end": 31.708
+      },
+      {
+        "word": "Primeiro",
+        "start": 31.72,
+        "end": 32.133
+      },
+      {
+        "word": "vira",
+        "start": 32.146,
+        "end": 32.383
+      },
+      {
+        "word": "Carlos",
+        "start": 32.396,
+        "end": 32.808
+      },
+      {
+        "word": "Quinto",
+        "start": 32.82,
+        "end": 33.22
+      },
+      {
+        "word": "E",
+        "start": 34.083,
+        "end": 34.196
+      },
+      {
+        "word": "a",
+        "start": 34.208,
+        "end": 34.271
+      },
+      {
+        "word": "sua",
+        "start": 34.283,
+        "end": 34.521
+      },
+      {
+        "word": "fortuna",
+        "start": 34.533,
+        "end": 35.021
+      },
+      {
+        "word": "estava",
+        "start": 35.033,
+        "end": 35.396
+      },
+      {
+        "word": "do",
+        "start": 35.408,
+        "end": 35.545
+      },
+      {
+        "word": "outro",
+        "start": 35.558,
+        "end": 35.87
+      },
+      {
+        "word": "lado",
+        "start": 35.883,
+        "end": 36.196
+      },
+      {
+        "word": "do",
+        "start": 36.208,
+        "end": 36.321
+      },
+      {
+        "word": "mar.",
+        "start": 36.333,
+        "end": 36.583
+      },
+      {
+        "word": "De",
+        "start": 37.384,
+        "end": 37.571
+      },
+      {
+        "word": "Sevilha",
+        "start": 37.584,
+        "end": 38.134
+      },
+      {
+        "word": "os",
+        "start": 38.384,
+        "end": 38.509
+      },
+      {
+        "word": "navios",
+        "start": 38.522,
+        "end": 38.909
+      },
+      {
+        "word": "cruzaram",
+        "start": 38.921,
+        "end": 39.422
+      },
+      {
+        "word": "o",
+        "start": 39.434,
+        "end": 39.484
+      },
+      {
+        "word": "Atlântico",
+        "start": 39.496,
+        "end": 40.009
+      },
+      {
+        "word": "até",
+        "start": 40.021,
+        "end": 40.234
+      },
+      {
+        "word": "o",
+        "start": 40.246,
+        "end": 40.296
+      },
+      {
+        "word": "Caribe",
+        "start": 40.309,
+        "end": 40.821
+      },
+      {
+        "word": "onde",
+        "start": 41.109,
+        "end": 41.334
+      },
+      {
+        "word": "Hispaniola",
+        "start": 41.346,
+        "end": 41.972
+      },
+      {
+        "word": "e",
+        "start": 41.984,
+        "end": 42.059
+      },
+      {
+        "word": "Cuba",
+        "start": 42.071,
+        "end": 42.384
+      },
+      {
+        "word": "viraram",
+        "start": 42.396,
+        "end": 42.771
+      },
+      {
+        "word": "bases",
+        "start": 42.784,
+        "end": 43.321
+      },
+      {
+        "word": "Dali",
+        "start": 44.184,
+        "end": 44.659
+      },
+      {
+        "word": "Hernán",
+        "start": 44.884,
+        "end": 45.234
+      },
+      {
+        "word": "Cortés",
+        "start": 45.247,
+        "end": 45.684
+      },
+      {
+        "word": "desembarcou",
+        "start": 45.696,
+        "end": 46.271
+      },
+      {
+        "word": "em",
+        "start": 46.284,
+        "end": 46.359
+      },
+      {
+        "word": "Veracruz",
+        "start": 46.372,
+        "end": 47.009
+      },
+      {
+        "word": "subiu",
+        "start": 47.272,
+        "end": 47.672
+      },
+      {
+        "word": "as",
+        "start": 47.684,
+        "end": 47.784
+      },
+      {
+        "word": "montanhas",
+        "start": 47.796,
+        "end": 48.321
+      },
+      {
+        "word": "e",
+        "start": 48.334,
+        "end": 48.447
+      },
+      {
+        "word": "cercou",
+        "start": 48.459,
+        "end": 48.846
+      },
+      {
+        "word": "Tenochtitlan",
+        "start": 48.859,
+        "end": 49.534
+      },
+      {
+        "word": "Em",
+        "start": 50.397,
+        "end": 50.922
+      },
+      {
+        "word": "1521",
+        "start": 50.922,
+        "end": 51.972
+      },
+      {
+        "word": "os",
+        "start": 52.272,
+        "end": 52.322
+      },
+      {
+        "word": "astecas",
+        "start": 52.334,
+        "end": 52.922
+      },
+      {
+        "word": "caíram",
+        "start": 52.934,
+        "end": 53.421
+      },
+      {
+        "word": "Seguindo",
+        "start": 54.159,
+        "end": 54.759
+      },
+      {
+        "word": "para",
+        "start": 54.772,
+        "end": 54.934
+      },
+      {
+        "word": "o",
+        "start": 54.946,
+        "end": 54.984
+      },
+      {
+        "word": "sul",
+        "start": 54.997,
+        "end": 55.309
+      },
+      {
+        "word": "os",
+        "start": 55.672,
+        "end": 55.734
+      },
+      {
+        "word": "espanhóis",
+        "start": 55.747,
+        "end": 56.396
+      },
+      {
+        "word": "cruzaram",
+        "start": 56.409,
+        "end": 56.972
+      },
+      {
+        "word": "o",
+        "start": 56.984,
+        "end": 57.059
+      },
+      {
+        "word": "istmo",
+        "start": 57.072,
+        "end": 57.484
+      },
+      {
+        "word": "do",
+        "start": 57.497,
+        "end": 57.597
+      },
+      {
+        "word": "Panamá",
+        "start": 57.609,
+        "end": 58.084
+      },
+      {
+        "word": "Em",
+        "start": 58.947,
+        "end": 59.514
+      },
+      {
+        "word": "1532",
+        "start": 59.514,
+        "end": 60.647
+      },
+      {
+        "word": "Francisco",
+        "start": 60.871,
+        "end": 61.534
+      },
+      {
+        "word": "Pizarro",
+        "start": 61.546,
+        "end": 62.034
+      },
+      {
+        "word": "desceu",
+        "start": 62.046,
+        "end": 62.384
+      },
+      {
+        "word": "a",
+        "start": 62.397,
+        "end": 62.471
+      },
+      {
+        "word": "costa",
+        "start": 62.484,
+        "end": 62.809
+      },
+      {
+        "word": "do",
+        "start": 62.821,
+        "end": 62.934
+      },
+      {
+        "word": "Pacífico",
+        "start": 62.946,
+        "end": 63.596
+      },
+      {
+        "word": "capturou",
+        "start": 63.884,
+        "end": 64.359
+      },
+      {
+        "word": "o",
+        "start": 64.371,
+        "end": 64.409
+      },
+      {
+        "word": "imperador",
+        "start": 64.422,
+        "end": 64.922
+      },
+      {
+        "word": "inca",
+        "start": 64.934,
+        "end": 65.147
+      },
+      {
+        "word": "em",
+        "start": 65.159,
+        "end": 65.221
+      },
+      {
+        "word": "Cajamarca",
+        "start": 65.234,
+        "end": 65.947
+      },
+      {
+        "word": "e",
+        "start": 65.959,
+        "end": 66.034
+      },
+      {
+        "word": "avançou",
+        "start": 66.047,
+        "end": 66.559
+      },
+      {
+        "word": "até",
+        "start": 66.571,
+        "end": 66.796
+      },
+      {
+        "word": "Cusco",
+        "start": 66.809,
+        "end": 67.234
+      },
+      {
+        "word": "O",
+        "start": 68.096,
+        "end": 68.196
+      },
+      {
+        "word": "maior",
+        "start": 68.209,
+        "end": 68.547
+      },
+      {
+        "word": "império",
+        "start": 68.559,
+        "end": 68.959
+      },
+      {
+        "word": "das",
+        "start": 68.971,
+        "end": 69.059
+      },
+      {
+        "word": "Américas",
+        "start": 69.071,
+        "end": 69.646
+      },
+      {
+        "word": "desmoronou",
+        "start": 69.659,
+        "end": 70.371
+      },
+      {
+        "word": "Mais",
+        "start": 71.108,
+        "end": 71.383
+      },
+      {
+        "word": "ao",
+        "start": 71.396,
+        "end": 71.608
+      },
+      {
+        "word": "sul",
+        "start": 71.621,
+        "end": 71.958
+      },
+      {
+        "word": "nos",
+        "start": 72.208,
+        "end": 72.333
+      },
+      {
+        "word": "Andes",
+        "start": 72.345,
+        "end": 72.845
+      },
+      {
+        "word": "em",
+        "start": 73.12,
+        "end": 73.699
+      },
+      {
+        "word": "1545",
+        "start": 73.699,
+        "end": 74.858
+      },
+      {
+        "word": "os",
+        "start": 75.208,
+        "end": 75.283
+      },
+      {
+        "word": "espanhóis",
+        "start": 75.295,
+        "end": 75.87
+      },
+      {
+        "word": "acharam",
+        "start": 75.883,
+        "end": 76.295
+      },
+      {
+        "word": "a",
+        "start": 76.308,
+        "end": 76.333
+      },
+      {
+        "word": "maior",
+        "start": 76.346,
+        "end": 76.671
+      },
+      {
+        "word": "mina",
+        "start": 76.683,
+        "end": 76.908
+      },
+      {
+        "word": "de",
+        "start": 76.92,
+        "end": 77.033
+      },
+      {
+        "word": "prata",
+        "start": 77.045,
+        "end": 77.37
+      },
+      {
+        "word": "do",
+        "start": 77.383,
+        "end": 77.483
+      },
+      {
+        "word": "mundo",
+        "start": 77.495,
+        "end": 77.808
+      },
+      {
+        "word": "Potosí",
+        "start": 78.058,
+        "end": 78.658
+      },
+      {
+        "word": "Essa",
+        "start": 79.52,
+        "end": 79.845
+      },
+      {
+        "word": "prata",
+        "start": 79.858,
+        "end": 80.183
+      },
+      {
+        "word": "desceu",
+        "start": 80.196,
+        "end": 80.583
+      },
+      {
+        "word": "ao",
+        "start": 80.596,
+        "end": 80.67
+      },
+      {
+        "word": "litoral",
+        "start": 80.683,
+        "end": 81.196
+      },
+      {
+        "word": "subiu",
+        "start": 81.458,
+        "end": 81.795
+      },
+      {
+        "word": "o",
+        "start": 81.808,
+        "end": 81.846
+      },
+      {
+        "word": "Pacífico",
+        "start": 81.858,
+        "end": 82.446
+      },
+      {
+        "word": "até",
+        "start": 82.458,
+        "end": 82.67
+      },
+      {
+        "word": "Acapulco",
+        "start": 82.683,
+        "end": 83.271
+      },
+      {
+        "word": "e",
+        "start": 83.283,
+        "end": 83.346
+      },
+      {
+        "word": "nos",
+        "start": 83.621,
+        "end": 83.783
+      },
+      {
+        "word": "galeões",
+        "start": 83.795,
+        "end": 84.346
+      },
+      {
+        "word": "cruzou",
+        "start": 84.608,
+        "end": 84.995
+      },
+      {
+        "word": "o",
+        "start": 85.008,
+        "end": 85.02
+      },
+      {
+        "word": "oceano",
+        "start": 85.033,
+        "end": 85.496
+      },
+      {
+        "word": "inteiro",
+        "start": 85.508,
+        "end": 85.895
+      },
+      {
+        "word": "rumo",
+        "start": 85.908,
+        "end": 86.146
+      },
+      {
+        "word": "a",
+        "start": 86.158,
+        "end": 86.17
+      },
+      {
+        "word": "Manila",
+        "start": 86.183,
+        "end": 86.658
+      },
+      {
+        "word": "Do",
+        "start": 87.47,
+        "end": 87.695
+      },
+      {
+        "word": "outro",
+        "start": 87.708,
+        "end": 88.033
+      },
+      {
+        "word": "lado",
+        "start": 88.045,
+        "end": 88.358
+      },
+      {
+        "word": "do",
+        "start": 88.37,
+        "end": 88.47
+      },
+      {
+        "word": "mundo",
+        "start": 88.483,
+        "end": 88.858
+      },
+      {
+        "word": "o",
+        "start": 89.182,
+        "end": 89.233
+      },
+      {
+        "word": "círculo",
+        "start": 89.245,
+        "end": 89.732
+      },
+      {
+        "word": "se",
+        "start": 89.745,
+        "end": 89.883
+      },
+      {
+        "word": "fechava",
+        "start": 89.895,
+        "end": 90.47
+      },
+      {
+        "word": "Em",
+        "start": 91.332,
+        "end": 91.861
+      },
+      {
+        "word": "1580",
+        "start": 91.861,
+        "end": 92.92
+      },
+      {
+        "word": "Filipe",
+        "start": 93.208,
+        "end": 93.608
+      },
+      {
+        "word": "Segundo",
+        "start": 93.62,
+        "end": 94.008
+      },
+      {
+        "word": "herdou",
+        "start": 94.02,
+        "end": 94.333
+      },
+      {
+        "word": "também",
+        "start": 94.345,
+        "end": 94.707
+      },
+      {
+        "word": "Portugal",
+        "start": 94.72,
+        "end": 95.308
+      },
+      {
+        "word": "e",
+        "start": 95.32,
+        "end": 95.395
+      },
+      {
+        "word": "o",
+        "start": 95.407,
+        "end": 95.445
+      },
+      {
+        "word": "Brasil",
+        "start": 95.458,
+        "end": 95.92
+      },
+      {
+        "word": "Da",
+        "start": 96.782,
+        "end": 96.945
+      },
+      {
+        "word": "Europa",
+        "start": 96.958,
+        "end": 97.407
+      },
+      {
+        "word": "às",
+        "start": 97.42,
+        "end": 97.52
+      },
+      {
+        "word": "Filipinas",
+        "start": 97.532,
+        "end": 98.195
+      },
+      {
+        "word": "era",
+        "start": 98.445,
+        "end": 98.558
+      },
+      {
+        "word": "o",
+        "start": 98.57,
+        "end": 98.582
+      },
+      {
+        "word": "império",
+        "start": 98.595,
+        "end": 99.058
+      },
+      {
+        "word": "onde",
+        "start": 99.07,
+        "end": 99.245
+      },
+      {
+        "word": "o",
+        "start": 99.257,
+        "end": 99.295
+      },
+      {
+        "word": "sol",
+        "start": 99.308,
+        "end": 99.583
+      },
+      {
+        "word": "nunca",
+        "start": 99.595,
+        "end": 99.995
+      },
+      {
+        "word": "se",
+        "start": 100.007,
+        "end": 100.157
+      },
+      {
+        "word": "punha",
+        "start": 100.17,
+        "end": 100.558
+      },
+      {
+        "word": "Mas",
+        "start": 101.392,
+        "end": 101.579
+      },
+      {
+        "word": "a",
+        "start": 101.592,
+        "end": 101.742
+      },
+      {
+        "word": "prata",
+        "start": 101.755,
+        "end": 102.13
+      },
+      {
+        "word": "trouxe",
+        "start": 102.142,
+        "end": 102.429
+      },
+      {
+        "word": "inflação",
+        "start": 102.442,
+        "end": 103.004
+      },
+      {
+        "word": "e",
+        "start": 103.292,
+        "end": 103.367
+      },
+      {
+        "word": "as",
+        "start": 103.379,
+        "end": 103.542
+      },
+      {
+        "word": "guerras",
+        "start": 103.555,
+        "end": 103.867
+      },
+      {
+        "word": "esvaziaram",
+        "start": 103.879,
+        "end": 104.567
+      },
+      {
+        "word": "o",
+        "start": 104.58,
+        "end": 104.617
+      },
+      {
+        "word": "tesouro",
+        "start": 104.629,
+        "end": 105.129
+      },
+      {
+        "word": "Depois",
+        "start": 105.992,
+        "end": 106.505
+      },
+      {
+        "word": "de",
+        "start": 106.517,
+        "end": 106.592
+      },
+      {
+        "word": "Napoleão",
+        "start": 106.604,
+        "end": 107.142
+      },
+      {
+        "word": "as",
+        "start": 107.454,
+        "end": 107.592
+      },
+      {
+        "word": "colônias",
+        "start": 107.604,
+        "end": 108.029
+      },
+      {
+        "word": "americanas",
+        "start": 108.042,
+        "end": 108.742
+      },
+      {
+        "word": "se",
+        "start": 108.755,
+        "end": 108.854
+      },
+      {
+        "word": "libertaram",
+        "start": 108.867,
+        "end": 109.542
+      },
+      {
+        "word": "em",
+        "start": 109.829,
+        "end": 110.379
+      },
+      {
+        "word": "1898",
+        "start": 110.379,
+        "end": 111.48
+      },
+      {
+        "word": "caíram",
+        "start": 111.73,
+        "end": 112.13
+      },
+      {
+        "word": "Cuba",
+        "start": 112.142,
+        "end": 112.48
+      },
+      {
+        "word": "e",
+        "start": 112.492,
+        "end": 112.529
+      },
+      {
+        "word": "Filipinas",
+        "start": 112.542,
+        "end": 113.28
+      },
+      {
+        "word": "O",
+        "start": 114.142,
+        "end": 114.23
+      },
+      {
+        "word": "império",
+        "start": 114.242,
+        "end": 114.667
+      },
+      {
+        "word": "acabou",
+        "start": 114.679,
+        "end": 115.054
+      },
+      {
+        "word": "mas",
+        "start": 115.342,
+        "end": 115.455
+      },
+      {
+        "word": "a",
+        "start": 115.467,
+        "end": 115.592
+      },
+      {
+        "word": "sua",
+        "start": 115.604,
+        "end": 115.817
+      },
+      {
+        "word": "língua",
+        "start": 115.829,
+        "end": 116.142
+      },
+      {
+        "word": "segue",
+        "start": 116.155,
+        "end": 116.48
+      },
+      {
+        "word": "falada",
+        "start": 116.492,
+        "end": 116.929
+      },
+      {
+        "word": "por",
+        "start": 116.942,
+        "end": 117.092
+      },
+      {
+        "word": "quase",
+        "start": 117.104,
+        "end": 117.504
+      },
+      {
+        "word": "quinhentos",
+        "start": 117.517,
+        "end": 118.18
+      },
+      {
+        "word": "milhões",
+        "start": 118.192,
+        "end": 118.629
+      },
+      {
+        "word": "de",
+        "start": 118.642,
+        "end": 118.742
+      },
+      {
+        "word": "pessoas",
+        "start": 118.754,
+        "end": 119.404
+      }
+    ],
+    "segmentBounds": [
+      {
+        "id": "cap1_estopim",
+        "start": 0.65,
+        "speechStart": 0.75,
+        "speechEnd": 17.962,
+        "end": 18.108
+      },
+      {
+        "id": "cap2_virada",
+        "start": 18.658,
+        "speechStart": 18.758,
+        "speechEnd": 36.583,
+        "end": 36.784
+      },
+      {
+        "id": "cap3_atlantico_mexico",
+        "start": 37.284,
+        "speechStart": 37.384,
+        "speechEnd": 53.421,
+        "end": 53.559
+      },
+      {
+        "id": "cap4_peru",
+        "start": 54.059,
+        "speechStart": 54.159,
+        "speechEnd": 70.371,
+        "end": 70.508
+      },
+      {
+        "id": "cap5_prata_pacifico",
+        "start": 71.008,
+        "speechStart": 71.108,
+        "speechEnd": 86.658,
+        "end": 86.82
+      },
+      {
+        "id": "cap6_impacto",
+        "start": 87.37,
+        "speechStart": 87.47,
+        "speechEnd": 100.558,
+        "end": 100.692
+      },
+      {
+        "id": "cap7_conclusao",
+        "start": 101.292,
+        "speechStart": 101.392,
+        "speechEnd": 119.404,
+        "end": 119.551
+      }
+    ]
+  },
+  "assets": {
+    "portraitCutout": "assets/carlos_v_cutout.png",
+    "portraitScale": 0.78,
+    "documentStamp": "1519",
+    "documentTitle": "Eleição Imperial",
+    "documentExcerpt": "Carlos de Habsburgo, rei de Castela e Aragão, senhor dos Países Baixos e de Nápoles, é eleito imperador do Sacro Império Romano-Germânico.",
+    "documentMeta": "Frankfurt · 28 jun 1519"
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 18.36,
+      "yearAppearAt": 1.44,
+      "atlasHeader": "ATLAS IBÉRICO · 1492",
+      "regionLabel": "PENÍNSULA IBÉRICA",
+      "coordinates": "37°10′N · 3°36′O",
+      "bigYear": "1492",
+      "caption": "Granada cai e Castela e Aragão viram a Espanha",
+      "callouts": [
+        {
+          "start": 4.29,
+          "end": 17.86,
+          "style": "note",
+          "kicker": "2 JAN 1492",
+          "headline": "Fim da Reconquista",
+          "sub": "Isabel e Fernando tomam Granada",
+          "x": 540,
+          "y": 385,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "start": 18.36,
+      "end": 37.03,
+      "transformAt": 32.15,
+      "highlightAt": 32.85,
+      "initialTag": "REI DA ESPANHA · 1516",
+      "initialName": "CARLOS I",
+      "finalName": "CARLOS V",
+      "roleTag": "IMPERADOR DE DOIS MUNDOS"
+    },
+    "act3": {
+      "start": 37.03,
+      "end": 122.7,
+      "endCardAt": 116.8,
+      "holdSeconds": 2.6,
+      "mapHeader": "IMPÉRIO ESPANHOL · 1492–1898",
+      "mapTitle": "De Sevilha a Manila",
+      "legendAttacker": "Coroa espanhola",
+      "legendTerritory": "Territórios conquistados",
+      "legendRoutes": "Expedições de conquista",
+      "legendDashed": "Rota da prata / galeões",
+      "finalTitle": "O IMPÉRIO ESPANHOL",
+      "finalSubtitle": "O império onde o sol nunca se punha",
+      "endDocStamp": "1898",
+      "endDocTitle": "Tratado de Paris",
+      "endDocExcerpt": "A Espanha renuncia a Cuba e cede Porto Rico e as Filipinas, encerrando quatro séculos de império ultramarino.",
+      "endDocMeta": "Paris · 10 dez 1898",
+      "yearStart": 1492,
+      "yearEnd": 1898,
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "1521",
+          "headline": "Queda de Tenochtitlan",
+          "sub": "Cortés e aliados indígenas derrubam os astecas",
+          "at": "cap3_atlantico_mexico",
+          "phase": [
+            0.68,
+            0.98
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "style": "note",
+          "kicker": "1532 · CAJAMARCA",
+          "headline": "~170 homens",
+          "sub": "Pizarro captura o imperador inca Atahualpa",
+          "at": "cap4_peru",
+          "phase": [
+            0.4,
+            0.82
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "style": "note",
+          "kicker": "GALEÃO DE MANILA · 1565–1815",
+          "headline": "Prata por seda",
+          "sub": "Prata americana trocada por seda e porcelana da China",
+          "at": "cap5_prata_pacifico",
+          "phase": [
+            0.6,
+            0.98
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "style": "stat",
+          "kicker": "FILIPE II · 1580",
+          "headline": "4 CONTINENTES",
+          "sub": "Europa, Américas, África e Ásia sob uma só coroa",
+          "at": "cap6_impacto",
+          "phase": [
+            0.58,
+            0.98
+          ],
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        },
+        {
+          "style": "stat",
+          "kicker": "LEGADO",
+          "headline": "~500 MILHÕES",
+          "sub": "de falantes nativos de espanhol hoje",
+          "at": "cap7_conclusao",
+          "phase": [
+            0.55,
+            0.82
+          ],
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        }
+      ]
+    }
+  },
+  "map": {
+    "dataFile": "maps_world.js",
+    "focusCountry": "Spain",
+    "projection": {
+      "minLon": -140,
+      "maxLon": 140,
+      "minLat": -45,
+      "maxLat": 60
+    },
+    "focusPoint": {
+      "lon": -3.6,
+      "lat": 37.18
+    },
+    "camera": {
+      "startLon": -3.6,
+      "startLat": 37.6,
+      "startZoom": 4.4,
+      "focusZoom": 2.9,
+      "act3StartLon": -8.0,
+      "act3StartLat": 36.5,
+      "act3StartZoom": 1.5,
+      "endLon": 0.0,
+      "endLat": 10.0,
+      "endZoom": 0.49
+    },
+    "geoJourney": [
+      "Granada",
+      "Palos",
+      "Sevilha",
+      "Ilhas Canárias",
+      "Oceano Atlântico",
+      "Hispaniola",
+      "Cuba",
+      "Veracruz",
+      "Tenochtitlan",
+      "Istmo do Panamá",
+      "Tumbes",
+      "Cajamarca",
+      "Cusco",
+      "Potosí",
+      "Arica",
+      "Callao",
+      "Acapulco",
+      "Oceano Pacífico",
+      "Manila",
+      "Lisboa",
+      "Países Baixos"
+    ],
+    "mountainBelts": [
+      {
+        "lon": -70.5,
+        "lat": -15.0,
+        "rx": 170,
+        "ry": 22,
+        "rot": 1.35,
+        "label": "ANDES"
+      },
+      {
+        "lon": -102.5,
+        "lat": 22.0,
+        "rx": 75,
+        "ry": 16,
+        "rot": 0.75,
+        "label": "SIERRA MADRE"
+      },
+      {
+        "lon": 0.5,
+        "lat": 42.7,
+        "rx": 40,
+        "ry": 8,
+        "rot": -0.08,
+        "label": "PIRINEUS"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "OCEANO ATLÂNTICO",
+        "lon": -40.0,
+        "lat": 26.0,
+        "size": 17,
+        "italic": true
+      },
+      {
+        "text": "OCEANO PACÍFICO",
+        "lon": -118.0,
+        "lat": 0.0,
+        "size": 17,
+        "italic": true
+      },
+      {
+        "text": "Mar do Caribe",
+        "lon": -75.0,
+        "lat": 14.5,
+        "size": 13,
+        "italic": true
+      },
+      {
+        "text": "Golfo do México",
+        "lon": -91.0,
+        "lat": 25.0,
+        "size": 13,
+        "italic": true
+      },
+      {
+        "text": "NOVA ESPANHA",
+        "lon": -104.0,
+        "lat": 26.5,
+        "size": 14,
+        "italic": false
+      },
+      {
+        "text": "VICE-REINO DO PERU",
+        "lon": -66.0,
+        "lat": -9.0,
+        "size": 14,
+        "italic": false
+      },
+      {
+        "text": "Mar da China Meridional",
+        "lon": 114.0,
+        "lat": 12.0,
+        "size": 12,
+        "italic": true
+      }
+    ],
+    "territories": [
+      {
+        "id": "t_espanha",
+        "label": "Coroa de Castela e Aragão",
+        "year": "1492",
+        "role": "attacker",
+        "revealDir": "fade",
+        "countries": [
+          "Spain"
+        ],
+        "at": "cap3_atlantico_mexico",
+        "phase": [
+          0.0,
+          0.14
+        ]
+      },
+      {
+        "id": "t_caribe",
+        "label": "Hispaniola e Cuba",
+        "year": "1492–1511",
+        "role": "attacked",
+        "revealDir": "west",
+        "countries": [
+          "Dominican Rep.",
+          "Haiti",
+          "Cuba"
+        ],
+        "at": "cap3_atlantico_mexico",
+        "phase": [
+          0.3,
+          0.5
+        ]
+      },
+      {
+        "id": "t_mexico",
+        "label": "Nova Espanha",
+        "year": "1519–1521",
+        "role": "attacked",
+        "revealDir": "west",
+        "countries": [
+          "Mexico"
+        ],
+        "at": "cap3_atlantico_mexico",
+        "phase": [
+          0.6,
+          0.95
+        ]
+      },
+      {
+        "id": "t_panama",
+        "label": "Istmo do Panamá",
+        "year": "1519",
+        "role": "attacked",
+        "revealDir": "south",
+        "countries": [
+          "Panama"
+        ],
+        "at": "cap4_peru",
+        "phase": [
+          0.05,
+          0.28
+        ]
+      },
+      {
+        "id": "t_peru",
+        "label": "Império Inca",
+        "year": "1532–1533",
+        "role": "attacked",
+        "revealDir": "south",
+        "countries": [
+          "Peru",
+          "Ecuador"
+        ],
+        "at": "cap4_peru",
+        "phase": [
+          0.45,
+          0.95
+        ]
+      },
+      {
+        "id": "t_potosi",
+        "label": "Alto Peru (Potosí)",
+        "year": "1545",
+        "role": "attacked",
+        "revealDir": "south",
+        "countries": [
+          "Bolivia"
+        ],
+        "at": "cap5_prata_pacifico",
+        "phase": [
+          0.1,
+          0.35
+        ]
+      },
+      {
+        "id": "t_filipinas",
+        "label": "Filipinas",
+        "year": "1565–1571",
+        "role": "attacked",
+        "revealDir": "west",
+        "countries": [
+          "Philippines"
+        ],
+        "at": "cap6_impacto",
+        "phase": [
+          0.12,
+          0.42
+        ]
+      },
+      {
+        "id": "t_uniao_iberica",
+        "label": "União Ibérica",
+        "year": "1580",
+        "role": "allied",
+        "revealDir": "fade",
+        "countries": [
+          "Portugal",
+          "Brazil"
+        ],
+        "at": "cap6_impacto",
+        "phase": [
+          0.34,
+          0.62
+        ]
+      },
+      {
+        "id": "t_paises_baixos",
+        "label": "Países Baixos espanhóis",
+        "year": "1516",
+        "role": "attacker",
+        "revealDir": "fade",
+        "countries": [
+          "Netherlands",
+          "Belgium",
+          "Luxembourg"
+        ],
+        "at": "cap6_impacto",
+        "phase": [
+          0.62,
+          0.85
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "r_atlantico",
+        "label": "Travessia do Atlântico",
+        "style": "solid",
+        "points": [
+          [
+            -6.0,
+            37.4
+          ],
+          [
+            -6.35,
+            36.78
+          ],
+          [
+            -15.5,
+            28.1
+          ],
+          [
+            -28.0,
+            25.0
+          ],
+          [
+            -45.0,
+            21.5
+          ],
+          [
+            -62.0,
+            18.0
+          ],
+          [
+            -69.9,
+            18.5
+          ],
+          [
+            -79.5,
+            21.6
+          ]
+        ],
+        "at": "cap3_atlantico_mexico",
+        "phase": [
+          0.02,
+          0.42
+        ]
+      },
+      {
+        "id": "r_cortes",
+        "label": "Cortés (1519–1521)",
+        "style": "solid",
+        "points": [
+          [
+            -81.5,
+            22.2
+          ],
+          [
+            -85.0,
+            21.6
+          ],
+          [
+            -87.0,
+            21.3
+          ],
+          [
+            -91.0,
+            19.9
+          ],
+          [
+            -96.1,
+            19.2
+          ],
+          [
+            -96.9,
+            19.5
+          ],
+          [
+            -98.2,
+            19.3
+          ],
+          [
+            -99.13,
+            19.43
+          ]
+        ],
+        "at": "cap3_atlantico_mexico",
+        "phase": [
+          0.44,
+          0.78
+        ]
+      },
+      {
+        "id": "r_pizarro",
+        "label": "Pizarro (1532)",
+        "style": "solid",
+        "points": [
+          [
+            -79.5,
+            8.95
+          ],
+          [
+            -79.9,
+            5.0
+          ],
+          [
+            -80.4,
+            1.0
+          ],
+          [
+            -80.45,
+            -3.57
+          ],
+          [
+            -79.6,
+            -6.0
+          ],
+          [
+            -78.5,
+            -7.16
+          ],
+          [
+            -76.6,
+            -10.5
+          ],
+          [
+            -71.97,
+            -13.53
+          ]
+        ],
+        "at": "cap4_peru",
+        "phase": [
+          0.15,
+          0.82
+        ]
+      },
+      {
+        "id": "r_prata",
+        "label": "Rota da prata e galeão de Manila",
+        "style": "dashed",
+        "points": [
+          [
+            -65.75,
+            -19.58
+          ],
+          [
+            -70.3,
+            -18.48
+          ],
+          [
+            -77.15,
+            -12.05
+          ],
+          [
+            -82.0,
+            -4.0
+          ],
+          [
+            -89.0,
+            6.0
+          ],
+          [
+            -99.9,
+            16.85
+          ],
+          [
+            -115.0,
+            15.0
+          ],
+          [
+            -136.0,
+            14.0
+          ]
+        ],
+        "at": "cap5_prata_pacifico",
+        "phase": [
+          0.3,
+          0.96
+        ]
+      },
+      {
+        "id": "r_galeao_manila",
+        "label": "Chegada a Manila",
+        "style": "dashed",
+        "points": [
+          [
+            138.0,
+            14.2
+          ],
+          [
+            132.0,
+            14.0
+          ],
+          [
+            126.0,
+            13.4
+          ],
+          [
+            120.98,
+            14.6
+          ]
+        ],
+        "at": "cap6_impacto",
+        "phase": [
+          0.08,
+          0.32
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "Sevilha",
+        "lon": -5.99,
+        "lat": 37.39,
+        "major": true,
+        "at": "cap3_atlantico_mexico",
+        "phase": 0.03
+      },
+      {
+        "name": "Santo Domingo",
+        "lon": -69.93,
+        "lat": 18.47,
+        "major": false,
+        "at": "cap3_atlantico_mexico",
+        "phase": 0.32
+      },
+      {
+        "name": "Veracruz",
+        "lon": -96.13,
+        "lat": 19.17,
+        "major": false,
+        "at": "cap3_atlantico_mexico",
+        "phase": 0.52
+      },
+      {
+        "name": "Tenochtitlan",
+        "lon": -99.13,
+        "lat": 19.43,
+        "major": true,
+        "at": "cap3_atlantico_mexico",
+        "phase": 0.68
+      },
+      {
+        "name": "Panamá",
+        "lon": -79.52,
+        "lat": 8.98,
+        "major": false,
+        "at": "cap4_peru",
+        "phase": 0.1
+      },
+      {
+        "name": "Cajamarca",
+        "lon": -78.5,
+        "lat": -7.16,
+        "major": false,
+        "at": "cap4_peru",
+        "phase": 0.48
+      },
+      {
+        "name": "Cusco",
+        "lon": -71.97,
+        "lat": -13.53,
+        "major": true,
+        "at": "cap4_peru",
+        "phase": 0.72
+      },
+      {
+        "name": "Potosí",
+        "lon": -65.75,
+        "lat": -19.58,
+        "major": true,
+        "at": "cap5_prata_pacifico",
+        "phase": 0.2
+      },
+      {
+        "name": "Acapulco",
+        "lon": -99.88,
+        "lat": 16.85,
+        "major": false,
+        "at": "cap5_prata_pacifico",
+        "phase": 0.66
+      },
+      {
+        "name": "Manila",
+        "lon": 120.98,
+        "lat": 14.6,
+        "major": true,
+        "at": "cap6_impacto",
+        "phase": 0.25
+      },
+      {
+        "name": "Lisboa",
+        "lon": -9.14,
+        "lat": 38.72,
+        "major": false,
+        "at": "cap6_impacto",
+        "phase": 0.45
+      }
+    ],
+    "cameraWaypoints": [
+      {
+        "at": "cap3_atlantico_mexico",
+        "phase": 0.0,
+        "lon": -8.0,
+        "lat": 36.5,
+        "zoom": 1.45
+      },
+      {
+        "followRoute": "r_atlantico",
+        "zoom": 1.15
+      },
+      {
+        "at": "cap3_atlantico_mexico",
+        "phase": 0.8,
+        "lon": -95.0,
+        "lat": 20.0,
+        "zoom": 1.2
+      },
+      {
+        "followRoute": "r_pizarro",
+        "zoom": 1.1
+      },
+      {
+        "at": "cap4_peru",
+        "phase": 0.9,
+        "lon": -73.0,
+        "lat": -12.0,
+        "zoom": 1.05
+      },
+      {
+        "at": "cap5_prata_pacifico",
+        "phase": 0.2,
+        "lon": -68.0,
+        "lat": -17.0,
+        "zoom": 1.0
+      },
+      {
+        "followRoute": "r_prata",
+        "zoom": 0.85
+      },
+      {
+        "at": "cap6_impacto",
+        "phase": 0.35,
+        "lon": -5.0,
+        "lat": 10.0,
+        "zoom": 0.55
+      },
+      {
+        "at": "cap6_impacto",
+        "phase": 0.75,
+        "lon": 0.0,
+        "lat": 10.0,
+        "zoom": 0.5
+      },
+      {
+        "at": "cap7_conclusao",
+        "phase": 0.4,
+        "lon": 0.0,
+        "lat": 10.0,
+        "zoom": 0.49
+      }
+    ],
+    "homelandPolygon": [
+      [
+        -9.5,
+        36.0
+      ],
+      [
+        3.3,
+        36.0
+      ],
+      [
+        3.3,
+        43.8
+      ],
+      [
+        -9.5,
+        43.8
+      ]
+    ]
+  },
+  "sfxCues": [
+    {
+      "time": 0.55,
+      "type": "paper_slide",
+      "gain": 0.45
+    },
+    {
+      "time": 1.44,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 4.29,
+      "type": "pen_scratch",
+      "gain": 0.45
+    },
+    {
+      "time": 18.36,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 32.85,
+      "type": "highlighter_swipe",
+      "gain": 0.62
+    },
+    {
+      "time": 37.03,
+      "type": "camera_whoosh",
+      "gain": 0.52
+    },
+    {
+      "time": 54.16,
+      "type": "stamp_tick",
+      "gain": 0.48
+    },
+    {
+      "time": 71.11,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 87.47,
+      "type": "highlighter_swipe",
+      "gain": 0.52
+    },
+    {
+      "time": 116.8,
+      "type": "paper_slide",
+      "gain": 0.55
+    }
+  ]
+}

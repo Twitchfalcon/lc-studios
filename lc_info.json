@@ -1,25 +1,23 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-12T08:19:46",
-  "updatedAtLabel": "12/12/2026 às 08:19",
+  "updatedAt": "2026-12-12T08:43:30",
+  "updatedAtLabel": "12/12/2026 às 08:43",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-12T08:49:49",
-    "nextSyncLabel": "08:49",
-    "lastTrigger": "agendado",
-    "onDemand": true
+    "nextSyncAt": "2026-12-12T09:13:30",
+    "nextSyncLabel": "09:13"
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 10291,
-    "followers": 89,
-    "likes": 442,
+    "views": 10296,
+    "followers": 40,
+    "likes": 421,
     "comments": 8,
     "onlineApis": 3
   },
@@ -32,22 +30,22 @@
       "style": "Editorial Vox · Mapas Reais 2.5D",
       "format": "9:16 Full HD · 30fps",
       "voiceSystem": "PT-BR Neural (Antonio) + Trilha & SFX",
-      "videosReady": 24,
-      "totalDurationSec": 2240.5,
-      "queueDone": 20,
+      "videosReady": 27,
+      "totalDurationSec": 2638.1,
+      "queueDone": 23,
       "queueTotal": 92,
-      "queueLabel": "20/92 calendário",
+      "queueLabel": "23/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "12/12/2026 às 08:19",
+        "collectedAt": "12/12/2026 às 08:43",
         "totals": {
-          "followers": 78,
+          "followers": 33,
           "views": 7191,
           "likes": 347,
           "comments": 6,
-          "posts": 40,
+          "posts": 31,
           "onlineCount": 2,
-          "publicCount": 1
+          "publicCount": 0
         },
         "platforms": {
           "youtube": {
@@ -117,23 +115,15 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "12/12/2026 08:19"
+            "syncedAt": "12/12/2026 08:43"
           },
           "instagram": {
             "platform": "instagram",
-            "status": "public_page",
-            "statusLabel": "Página pública",
+            "status": "blocked",
+            "statusLabel": "Token Meta Bloqueado",
+            "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
-            "followers": 45,
-            "views": null,
-            "likes": null,
-            "comments": null,
-            "posts": 9,
-            "topContent": [],
-            "url": "https://www.instagram.com/linhasdefronteira/",
-            "apiStatus": "blocked",
-            "note": "Seguidores e posts lidos da página pública (a Meta bloqueou o acesso do app).",
-            "syncedAt": "12/12/2026 08:19"
+            "note": "API access blocked. (code 200, subcode None)"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -209,18 +199,29 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "12/12/2026 08:19",
-            "publicCheck": {
-              "followers": 15,
-              "likes": 140,
-              "posts": 9,
-              "views": null,
-              "checkedAt": "12/12/2026 08:19"
-            }
+            "syncedAt": "12/12/2026 08:43"
           }
         }
       },
       "recentEpisodes": [
+        {
+          "id": "por_que_a_groenlandia_pertence_ao_reino_da_dinamarca",
+          "title": "Por que a Groenlândia pertence à Dinamarca?",
+          "duration": 141.21,
+          "sizeLabel": "193.08 MB"
+        },
+        {
+          "id": "imperio_espanhol",
+          "title": "Como surgiu o Império Espanhol",
+          "duration": 122.7,
+          "sizeLabel": "98.15 MB"
+        },
+        {
+          "id": "guerra_da_coreia",
+          "title": "Guerra da Coreia (1950-1953)",
+          "duration": 133.69,
+          "sizeLabel": "172.59 MB"
+        },
         {
           "id": "segunda_guerra_mundial",
           "title": "Segunda Guerra Mundial — O Conflito que Moldou o Mundo Atual",
@@ -232,24 +233,6 @@
           "title": "Primeira Guerra Mundial — O Fim de Quatro Impérios",
           "duration": 81.62,
           "sizeLabel": "104.71 MB"
-        },
-        {
-          "id": "por_que_portugal_nao_faz_parte_da_espanha",
-          "title": "Por que Portugal não faz parte da Espanha?",
-          "duration": 85.22,
-          "sizeLabel": "83.13 MB"
-        },
-        {
-          "id": "por_que_existem_duas_coreias",
-          "title": "Por que existem duas Coreias?",
-          "duration": 97.57,
-          "sizeLabel": "83.86 MB"
-        },
-        {
-          "id": "por_que_a_russia_e_tao_grande",
-          "title": "Por que a Rússia é tão grande?",
-          "duration": 98.51,
-          "sizeLabel": "139.48 MB"
         }
       ]
     },
@@ -268,15 +251,15 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "12/12/2026 às 08:19",
+        "collectedAt": "12/12/2026 às 08:43",
         "totals": {
-          "followers": 11,
-          "views": 3100,
-          "likes": 95,
+          "followers": 7,
+          "views": 3105,
+          "likes": 74,
           "comments": 2,
-          "posts": 6,
+          "posts": 2,
           "onlineCount": 1,
-          "publicCount": 2
+          "publicCount": 0
         },
         "platforms": {
           "youtube": {
@@ -286,8 +269,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 7,
-            "views": 3100,
-            "likes": 73,
+            "views": 3105,
+            "likes": 74,
             "comments": 2,
             "posts": 2,
             "topContent": [
@@ -295,8 +278,8 @@
                 "id": "s8Upoo8gkQw",
                 "title": "Por que o flamingo nasce cinza?",
                 "publishedAt": "2026-12-11",
-                "views": 1923,
-                "likes": 45,
+                "views": 1928,
+                "likes": 46,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=s8Upoo8gkQw"
               },
@@ -310,39 +293,19 @@
                 "url": "https://www.youtube.com/watch?v=YgV527E-ORI"
               }
             ],
-            "syncedAt": "12/12/2026 08:19"
+            "syncedAt": "12/12/2026 08:43"
           },
           "instagram": {
             "platform": "instagram",
-            "status": "public_page",
-            "statusLabel": "Página pública",
-            "handle": "@fatosempapel",
-            "followers": 2,
-            "views": null,
-            "likes": null,
-            "comments": null,
-            "posts": 2,
-            "topContent": [],
-            "url": "https://www.instagram.com/fatosempapel/",
-            "apiStatus": "not_configured",
-            "note": "Seguidores e posts lidos da página pública (rede ainda não conectada ao painel).",
-            "syncedAt": "12/12/2026 08:19"
+            "status": "not_configured",
+            "statusLabel": "Não conectado",
+            "note": "Sem instagram_token.json nesta pasta de canal."
           },
           "tiktok": {
             "platform": "tiktok",
-            "status": "public_page",
-            "statusLabel": "Página pública",
-            "handle": "@fatosempapel",
-            "followers": 2,
-            "views": null,
-            "likes": 22,
-            "comments": null,
-            "posts": 2,
-            "topContent": [],
-            "url": "https://www.tiktok.com/@fatosempapel",
-            "apiStatus": "pending_oauth",
-            "note": "Seguidores e posts lidos da página pública (falta fazer o login do app).",
-            "syncedAt": "12/12/2026 08:19"
+            "status": "pending_oauth",
+            "statusLabel": "Aguardando Login OAuth",
+            "note": "App TikTok configurado; execute tiktok_upload.py --auth para salvar tiktok_token.json."
           }
         }
       },

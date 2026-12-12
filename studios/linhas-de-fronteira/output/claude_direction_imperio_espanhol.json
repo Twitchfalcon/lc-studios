@@ -1,0 +1,787 @@
+{
+  "id": "imperio_espanhol",
+  "youtubeTitle": "Como surgiu o Império Espanhol",
+  "playlist": "Impérios e Civilizações",
+  "portrait": {
+    "filename": "carlos_v_cutout.png",
+    "prompt": "Bust portrait of Emperor Charles V (Carlos I of Spain, Holy Roman Emperor), circa 1530-1548, painted as a Renaissance oil portrait in the manner of Titian blended with fine 16th-century copperplate engraving hatching; three-quarter view facing slightly left, pronounced Habsburg jaw, short dark beard, serious contemplative gaze, flat black velvet cap, black doublet with subtle gold embroidery, collar of the Order of the Golden Fleece with the golden ram pendant on his chest; muted aged pigments, warm ochre skin tones, deep blacks; head and shoulders fully inside the frame with clean wide margins; isolated on a pure solid white #FFFFFF background, no text, no letters, no border, no frame, no shadow on background, no vignette."
+  },
+  "thumbnail": {
+    "badge": "1492–1898",
+    "line1": "O IMPÉRIO ONDE",
+    "line2": "O SOL NÃO SE PÕE",
+    "subline": "Como surgiu o Império Espanhol"
+  },
+  "narrationSegments": [
+    {
+      "id": "cap1_estopim",
+      "start": 0.65,
+      "rate": "+0%",
+      "text": "Janeiro de 1492. Em Granada, cai o último reino muçulmano da Península Ibérica. Castela e Aragão, unidas por Isabel e Fernando, viram a Espanha. Meses depois, do porto de Palos, três navios partem para o oeste."
+    },
+    {
+      "id": "cap2_virada",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "Mas o império nasce com o neto deles. Em 1516, Carlos herda a Espanha, os Países Baixos e o sul da Itália. Em 1519, é eleito imperador: Carlos Primeiro vira Carlos Quinto. E a sua fortuna estava do outro lado do mar."
+    },
+    {
+      "id": "cap3_atlantico_mexico",
+      "gapBefore": 0.5,
+      "rate": "+0%",
+      "text": "De Sevilha, os navios cruzaram o Atlântico até o Caribe, onde Hispaniola e Cuba viraram bases. Dali, Hernán Cortés desembarcou em Veracruz, subiu as montanhas e cercou Tenochtitlan. Em 1521, os astecas caíram."
+    },
+    {
+      "id": "cap4_peru",
+      "gapBefore": 0.5,
+      "rate": "+0%",
+      "text": "Seguindo para o sul, os espanhóis cruzaram o istmo do Panamá. Em 1532, Francisco Pizarro desceu a costa do Pacífico, capturou o imperador inca em Cajamarca e avançou até Cusco. O maior império das Américas desmoronou."
+    },
+    {
+      "id": "cap5_prata_pacifico",
+      "gapBefore": 0.5,
+      "rate": "+0%",
+      "text": "Mais ao sul, nos Andes, em 1545, os espanhóis acharam a maior mina de prata do mundo: Potosí. Essa prata desceu ao litoral, subiu o Pacífico até Acapulco e, nos galeões, cruzou o oceano inteiro rumo a Manila."
+    },
+    {
+      "id": "cap6_impacto",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "Do outro lado do mundo, o círculo se fechava. Em 1580, Filipe Segundo herdou também Portugal e o Brasil. Da Europa às Filipinas, era o império onde o sol nunca se punha."
+    },
+    {
+      "id": "cap7_conclusao",
+      "gapBefore": 0.6,
+      "rate": "+0%",
+      "text": "Mas a prata trouxe inflação, e as guerras esvaziaram o tesouro. Depois de Napoleão, as colônias americanas se libertaram; em 1898, caíram Cuba e Filipinas. O império acabou, mas a sua língua segue falada por quase quinhentos milhões de pessoas."
+    }
+  ],
+  "assets": {
+    "documentStamp": "1519",
+    "documentTitle": "Eleição Imperial",
+    "documentExcerpt": "Carlos de Habsburgo, rei de Castela e Aragão, senhor dos Países Baixos e de Nápoles, é eleito imperador do Sacro Império Romano-Germânico.",
+    "documentMeta": "Frankfurt · 28 jun 1519"
+  },
+  "acts": {
+    "act1": {
+      "atlasHeader": "ATLAS IBÉRICO · 1492",
+      "regionLabel": "PENÍNSULA IBÉRICA",
+      "coordinates": "37°10′N · 3°36′O",
+      "bigYear": "1492",
+      "caption": "Granada cai e Castela e Aragão viram a Espanha",
+      "callout": {
+        "kicker": "2 JAN 1492",
+        "headline": "Fim da Reconquista",
+        "sub": "Isabel e Fernando tomam Granada"
+      }
+    },
+    "act2": {
+      "initialTag": "REI DA ESPANHA · 1516",
+      "initialName": "CARLOS I",
+      "finalName": "CARLOS V",
+      "roleTag": "IMPERADOR DE DOIS MUNDOS"
+    },
+    "act3": {
+      "mapHeader": "IMPÉRIO ESPANHOL · 1492–1898",
+      "mapTitle": "De Sevilha a Manila",
+      "legendAttacker": "Coroa espanhola",
+      "legendTerritory": "Territórios conquistados",
+      "legendRoutes": "Expedições de conquista",
+      "legendDashed": "Rota da prata / galeões",
+      "finalTitle": "IMPÉRIO ESPANHOL",
+      "finalSubtitle": "O império onde o sol nunca se punha",
+      "endDocStamp": "1898",
+      "endDocTitle": "Tratado de Paris",
+      "endDocExcerpt": "A Espanha renuncia a Cuba e cede Porto Rico e as Filipinas, encerrando quatro séculos de império ultramarino.",
+      "endDocMeta": "Paris · 10 dez 1898",
+      "yearStart": 1492,
+      "yearEnd": 1898,
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "1521",
+          "headline": "Queda de Tenochtitlan",
+          "sub": "Cortés e aliados indígenas derrubam os astecas",
+          "at": "cap3_atlantico_mexico",
+          "phase": [
+            0.68,
+            0.98
+          ]
+        },
+        {
+          "style": "note",
+          "kicker": "1532 · CAJAMARCA",
+          "headline": "~170 homens",
+          "sub": "Pizarro captura o imperador inca Atahualpa",
+          "at": "cap4_peru",
+          "phase": [
+            0.4,
+            0.82
+          ]
+        },
+        {
+          "style": "note",
+          "kicker": "GALEÃO DE MANILA · 1565–1815",
+          "headline": "Prata por seda",
+          "sub": "Prata americana trocada por seda e porcelana da China",
+          "at": "cap5_prata_pacifico",
+          "phase": [
+            0.6,
+            0.98
+          ]
+        },
+        {
+          "style": "stat",
+          "kicker": "FILIPE II · 1580",
+          "headline": "4 CONTINENTES",
+          "sub": "Europa, Américas, África e Ásia sob uma só coroa",
+          "at": "cap6_impacto",
+          "phase": [
+            0.58,
+            0.98
+          ]
+        },
+        {
+          "style": "stat",
+          "kicker": "LEGADO",
+          "headline": "~500 MILHÕES",
+          "sub": "de falantes nativos de espanhol hoje",
+          "at": "cap7_conclusao",
+          "phase": [
+            0.68,
+            0.95
+          ]
+        }
+      ]
+    }
+  },
+  "map": {
+    "dataFile": "maps_world.js",
+    "focusCountry": "Spain",
+    "projection": {
+      "minLon": -140,
+      "maxLon": 140,
+      "minLat": -45,
+      "maxLat": 60
+    },
+    "focusPoint": {
+      "lon": -3.6,
+      "lat": 37.18
+    },
+    "camera": {
+      "startLon": -3.6,
+      "startLat": 37.6,
+      "startZoom": 4.4,
+      "focusZoom": 2.9,
+      "act3StartLon": -8.0,
+      "act3StartLat": 36.5,
+      "act3StartZoom": 1.5,
+      "endLon": 0.0,
+      "endLat": 10.0,
+      "endZoom": 0.49
+    },
+    "geoJourney": [
+      "Granada",
+      "Palos",
+      "Sevilha",
+      "Ilhas Canárias",
+      "Oceano Atlântico",
+      "Hispaniola",
+      "Cuba",
+      "Veracruz",
+      "Tenochtitlan",
+      "Istmo do Panamá",
+      "Tumbes",
+      "Cajamarca",
+      "Cusco",
+      "Potosí",
+      "Arica",
+      "Callao",
+      "Acapulco",
+      "Oceano Pacífico",
+      "Manila",
+      "Lisboa",
+      "Países Baixos"
+    ],
+    "mountainBelts": [
+      {
+        "lon": -70.5,
+        "lat": -15.0,
+        "rx": 170,
+        "ry": 22,
+        "rot": 1.35,
+        "label": "ANDES"
+      },
+      {
+        "lon": -102.5,
+        "lat": 22.0,
+        "rx": 75,
+        "ry": 16,
+        "rot": 0.75,
+        "label": "SIERRA MADRE"
+      },
+      {
+        "lon": 0.5,
+        "lat": 42.7,
+        "rx": 40,
+        "ry": 8,
+        "rot": -0.08,
+        "label": "PIRINEUS"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "OCEANO ATLÂNTICO",
+        "lon": -40.0,
+        "lat": 26.0,
+        "size": 17,
+        "italic": true
+      },
+      {
+        "text": "OCEANO PACÍFICO",
+        "lon": -118.0,
+        "lat": 0.0,
+        "size": 17,
+        "italic": true
+      },
+      {
+        "text": "Mar do Caribe",
+        "lon": -75.0,
+        "lat": 14.5,
+        "size": 13,
+        "italic": true
+      },
+      {
+        "text": "Golfo do México",
+        "lon": -91.0,
+        "lat": 25.0,
+        "size": 13,
+        "italic": true
+      },
+      {
+        "text": "NOVA ESPANHA",
+        "lon": -104.0,
+        "lat": 26.5,
+        "size": 14,
+        "italic": false
+      },
+      {
+        "text": "VICE-REINO DO PERU",
+        "lon": -66.0,
+        "lat": -9.0,
+        "size": 14,
+        "italic": false
+      },
+      {
+        "text": "Mar da China Meridional",
+        "lon": 114.0,
+        "lat": 12.0,
+        "size": 12,
+        "italic": true
+      }
+    ],
+    "territories": [
+      {
+        "id": "t_espanha",
+        "label": "Coroa de Castela e Aragão",
+        "year": "1492",
+        "role": "attacker",
+        "revealDir": "fade",
+        "countries": [
+          "Spain"
+        ],
+        "at": "cap3_atlantico_mexico",
+        "phase": [
+          0.0,
+          0.14
+        ]
+      },
+      {
+        "id": "t_caribe",
+        "label": "Hispaniola e Cuba",
+        "year": "1492–1511",
+        "role": "attacked",
+        "revealDir": "west",
+        "countries": [
+          "Dominican Republic",
+          "Haiti",
+          "Cuba"
+        ],
+        "at": "cap3_atlantico_mexico",
+        "phase": [
+          0.3,
+          0.5
+        ]
+      },
+      {
+        "id": "t_mexico",
+        "label": "Nova Espanha",
+        "year": "1519–1521",
+        "role": "attacked",
+        "revealDir": "west",
+        "countries": [
+          "Mexico"
+        ],
+        "at": "cap3_atlantico_mexico",
+        "phase": [
+          0.6,
+          0.95
+        ]
+      },
+      {
+        "id": "t_panama",
+        "label": "Istmo do Panamá",
+        "year": "1519",
+        "role": "attacked",
+        "revealDir": "south",
+        "countries": [
+          "Panama"
+        ],
+        "at": "cap4_peru",
+        "phase": [
+          0.05,
+          0.28
+        ]
+      },
+      {
+        "id": "t_peru",
+        "label": "Império Inca",
+        "year": "1532–1533",
+        "role": "attacked",
+        "revealDir": "south",
+        "countries": [
+          "Peru",
+          "Ecuador"
+        ],
+        "at": "cap4_peru",
+        "phase": [
+          0.45,
+          0.95
+        ]
+      },
+      {
+        "id": "t_potosi",
+        "label": "Alto Peru (Potosí)",
+        "year": "1545",
+        "role": "attacked",
+        "revealDir": "south",
+        "countries": [
+          "Bolivia"
+        ],
+        "at": "cap5_prata_pacifico",
+        "phase": [
+          0.1,
+          0.35
+        ]
+      },
+      {
+        "id": "t_filipinas",
+        "label": "Filipinas",
+        "year": "1565–1571",
+        "role": "attacked",
+        "revealDir": "west",
+        "countries": [
+          "Philippines"
+        ],
+        "at": "cap6_impacto",
+        "phase": [
+          0.12,
+          0.42
+        ]
+      },
+      {
+        "id": "t_uniao_iberica",
+        "label": "União Ibérica",
+        "year": "1580",
+        "role": "allied",
+        "revealDir": "fade",
+        "countries": [
+          "Portugal",
+          "Brazil"
+        ],
+        "at": "cap6_impacto",
+        "phase": [
+          0.34,
+          0.62
+        ]
+      },
+      {
+        "id": "t_paises_baixos",
+        "label": "Países Baixos espanhóis",
+        "year": "1516",
+        "role": "attacker",
+        "revealDir": "fade",
+        "countries": [
+          "Netherlands",
+          "Belgium",
+          "Luxembourg"
+        ],
+        "at": "cap6_impacto",
+        "phase": [
+          0.62,
+          0.85
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "r_atlantico",
+        "label": "Travessia do Atlântico",
+        "style": "solid",
+        "points": [
+          [
+            -6.0,
+            37.4
+          ],
+          [
+            -6.35,
+            36.78
+          ],
+          [
+            -15.5,
+            28.1
+          ],
+          [
+            -28.0,
+            25.0
+          ],
+          [
+            -45.0,
+            21.5
+          ],
+          [
+            -62.0,
+            18.0
+          ],
+          [
+            -69.9,
+            18.5
+          ],
+          [
+            -79.5,
+            21.6
+          ]
+        ],
+        "at": "cap3_atlantico_mexico",
+        "phase": [
+          0.02,
+          0.42
+        ]
+      },
+      {
+        "id": "r_cortes",
+        "label": "Cortés (1519–1521)",
+        "style": "solid",
+        "points": [
+          [
+            -81.5,
+            22.2
+          ],
+          [
+            -85.0,
+            21.6
+          ],
+          [
+            -87.0,
+            21.3
+          ],
+          [
+            -91.0,
+            19.9
+          ],
+          [
+            -96.1,
+            19.2
+          ],
+          [
+            -96.9,
+            19.5
+          ],
+          [
+            -98.2,
+            19.3
+          ],
+          [
+            -99.13,
+            19.43
+          ]
+        ],
+        "at": "cap3_atlantico_mexico",
+        "phase": [
+          0.44,
+          0.78
+        ]
+      },
+      {
+        "id": "r_pizarro",
+        "label": "Pizarro (1532)",
+        "style": "solid",
+        "points": [
+          [
+            -79.5,
+            8.95
+          ],
+          [
+            -79.9,
+            5.0
+          ],
+          [
+            -80.4,
+            1.0
+          ],
+          [
+            -80.45,
+            -3.57
+          ],
+          [
+            -79.6,
+            -6.0
+          ],
+          [
+            -78.5,
+            -7.16
+          ],
+          [
+            -76.6,
+            -10.5
+          ],
+          [
+            -71.97,
+            -13.53
+          ]
+        ],
+        "at": "cap4_peru",
+        "phase": [
+          0.15,
+          0.82
+        ]
+      },
+      {
+        "id": "r_prata",
+        "label": "Rota da prata e galeão de Manila",
+        "style": "dashed",
+        "points": [
+          [
+            -65.75,
+            -19.58
+          ],
+          [
+            -70.3,
+            -18.48
+          ],
+          [
+            -77.15,
+            -12.05
+          ],
+          [
+            -82.0,
+            -4.0
+          ],
+          [
+            -89.0,
+            6.0
+          ],
+          [
+            -99.9,
+            16.85
+          ],
+          [
+            -115.0,
+            15.0
+          ],
+          [
+            -136.0,
+            14.0
+          ]
+        ],
+        "at": "cap5_prata_pacifico",
+        "phase": [
+          0.3,
+          0.96
+        ]
+      },
+      {
+        "id": "r_galeao_manila",
+        "label": "Chegada a Manila",
+        "style": "dashed",
+        "points": [
+          [
+            138.0,
+            14.2
+          ],
+          [
+            132.0,
+            14.0
+          ],
+          [
+            126.0,
+            13.4
+          ],
+          [
+            120.98,
+            14.6
+          ]
+        ],
+        "at": "cap6_impacto",
+        "phase": [
+          0.08,
+          0.32
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "Sevilha",
+        "lon": -5.99,
+        "lat": 37.39,
+        "major": true,
+        "at": "cap3_atlantico_mexico",
+        "phase": 0.03
+      },
+      {
+        "name": "Santo Domingo",
+        "lon": -69.93,
+        "lat": 18.47,
+        "major": false,
+        "at": "cap3_atlantico_mexico",
+        "phase": 0.32
+      },
+      {
+        "name": "Veracruz",
+        "lon": -96.13,
+        "lat": 19.17,
+        "major": false,
+        "at": "cap3_atlantico_mexico",
+        "phase": 0.52
+      },
+      {
+        "name": "Tenochtitlan",
+        "lon": -99.13,
+        "lat": 19.43,
+        "major": true,
+        "at": "cap3_atlantico_mexico",
+        "phase": 0.68
+      },
+      {
+        "name": "Panamá",
+        "lon": -79.52,
+        "lat": 8.98,
+        "major": false,
+        "at": "cap4_peru",
+        "phase": 0.1
+      },
+      {
+        "name": "Cajamarca",
+        "lon": -78.5,
+        "lat": -7.16,
+        "major": false,
+        "at": "cap4_peru",
+        "phase": 0.48
+      },
+      {
+        "name": "Cusco",
+        "lon": -71.97,
+        "lat": -13.53,
+        "major": true,
+        "at": "cap4_peru",
+        "phase": 0.72
+      },
+      {
+        "name": "Potosí",
+        "lon": -65.75,
+        "lat": -19.58,
+        "major": true,
+        "at": "cap5_prata_pacifico",
+        "phase": 0.2
+      },
+      {
+        "name": "Acapulco",
+        "lon": -99.88,
+        "lat": 16.85,
+        "major": false,
+        "at": "cap5_prata_pacifico",
+        "phase": 0.66
+      },
+      {
+        "name": "Manila",
+        "lon": 120.98,
+        "lat": 14.6,
+        "major": true,
+        "at": "cap6_impacto",
+        "phase": 0.25
+      },
+      {
+        "name": "Lisboa",
+        "lon": -9.14,
+        "lat": 38.72,
+        "major": false,
+        "at": "cap6_impacto",
+        "phase": 0.45
+      }
+    ],
+    "cameraWaypoints": [
+      {
+        "at": "cap3_atlantico_mexico",
+        "phase": 0.0,
+        "lon": -8.0,
+        "lat": 36.5,
+        "zoom": 1.45
+      },
+      {
+        "followRoute": "r_atlantico",
+        "zoom": 1.15
+      },
+      {
+        "at": "cap3_atlantico_mexico",
+        "phase": 0.8,
+        "lon": -95.0,
+        "lat": 20.0,
+        "zoom": 1.2
+      },
+      {
+        "followRoute": "r_pizarro",
+        "zoom": 1.1
+      },
+      {
+        "at": "cap4_peru",
+        "phase": 0.9,
+        "lon": -73.0,
+        "lat": -12.0,
+        "zoom": 1.05
+      },
+      {
+        "at": "cap5_prata_pacifico",
+        "phase": 0.2,
+        "lon": -68.0,
+        "lat": -17.0,
+        "zoom": 1.0
+      },
+      {
+        "followRoute": "r_prata",
+        "zoom": 0.85
+      },
+      {
+        "at": "cap6_impacto",
+        "phase": 0.35,
+        "lon": -5.0,
+        "lat": 10.0,
+        "zoom": 0.55
+      },
+      {
+        "at": "cap6_impacto",
+        "phase": 0.75,
+        "lon": 0.0,
+        "lat": 10.0,
+        "zoom": 0.5
+      },
+      {
+        "at": "cap7_conclusao",
+        "phase": 0.4,
+        "lon": 0.0,
+        "lat": 10.0,
+        "zoom": 0.49
+      }
+    ]
+  },
+  "youtubeDescription": "TÍTULOS SUGERIDOS:\n1. Como surgiu o Império Espanhol\n2. O império onde o sol nunca se punha: a Espanha de 1492 a 1898\n3. De Granada a Manila: a ascensão do Império Espanhol em mapas\n\n====================================================================\nDESCRIÇÃO BASE:\n====================================================================\n\nEm 1492, Granada caiu e Castela e Aragão se tornaram a Espanha. Menos de um século depois, um único rei governava territórios da Europa às Filipinas: era o império onde o sol nunca se punha.\n\nNeste episódio do Linhas de Fronteira, a câmera atravessa o mapa junto com a história: de Sevilha ao Caribe, das montanhas do México aos Andes, da prata de Potosí aos galeões que cruzavam o Pacífico até Manila.\n\nO que você vai ver:\n• 1492: a queda de Granada, a união de Castela e Aragão e a partida de Colombo\n• Carlos I da Espanha, que se torna o imperador Carlos V em 1519\n• Hernán Cortés e a queda de Tenochtitlan e do Império Asteca (1519–1521)\n• Francisco Pizarro, Cajamarca e o colapso do Império Inca (1532)\n• Potosí, a maior mina de prata do mundo, e o Galeão de Manila\n• 1580: a União Ibérica sob Filipe II, com Portugal e o Brasil sob a mesma coroa\n• A inflação, as guerras, as independências americanas e o Tratado de Paris de 1898\n• O legado: quase 500 milhões de falantes nativos de espanhol hoje\n\n📍 Linhas de Fronteira: guerras, impérios e geopolítica em mapas.\nSe você curte história contada no mapa, inscreva-se, ative o sininho e deixe nos comentários qual império deve ser o próximo episódio da playlist Impérios e Civilizações.\n\n#ImperioEspanhol #HistoriaEmMapas #LinhasDeFronteira #Historia #CarlosV #Astecas #Incas #Potosi #GaleaoDeManila #ImperiosECivilizacoes #Shorts"
+}

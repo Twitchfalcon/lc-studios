@@ -1,0 +1,2386 @@
+{
+  "id": "por_que_a_groenlandia_pertence_ao_reino_da_dinamarca",
+  "title": "Por que a Groenlândia pertence à Dinamarca?",
+  "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+  "duration": 141.21,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitles": {
+    "enabled": true
+  },
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#F5F0E4",
+    "land": "#E3DAC4",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "A maior ilha do mundo fica na América do Norte, mas responde a um pequeno reino europeu. Tudo começou em 985, quando Erik, o Vermelho, partiu da Islândia, cruzou o mar gelado para oeste e fundou colônias no sul da Groenlândia. Ali, os colonos nórdicos resistiram quatro séculos e depois desapareceram. Mas a coroa da Dinamarca e da Noruega nunca esqueceu a ilha. Em 1721, o pastor Hans Egede desembarcou perto da atual Nuuk, e a Groenlândia passou a ser governada de Copenhague. Ao sul de Copenhague, em Kiel, o destino da ilha foi selado. Em 1814, derrotada ao lado de Napoleão, a Dinamarca entregou a Noruega à Suécia. Mas as ilhas do Atlântico ficaram com o rei: as Faroé, a Islândia e, no fim da rota, a Groenlândia. Do outro lado do gelo, na costa leste, um vizinho ainda cobiçava a ilha. Em 1931, caçadores noruegueses cruzaram o mar, desembarcaram ali e proclamaram a Terra de Erik, o Vermelho. A Dinamarca levou o caso à corte de Haia. Em 1933, venceu: a ilha inteira era dinamarquesa. Sete anos depois, a guerra mudou tudo. Em 1940, a Alemanha ocupou a Dinamarca, e a Groenlândia ficou sozinha. Então os Estados Unidos subiram pela costa do Canadá, ergueram bases no litoral oeste e, em 1951, chegaram a Thule, no extremo norte. Mas Washington queria mais do que bases. Em 1946, ofereceu cem milhões de dólares em ouro pela ilha. Copenhague recusou. Em 1953, a Groenlândia deixou de ser colônia e virou parte do Reino. Em 1979, ganhou autonomia. Em 2009, autogoverno. Assim, a Groenlândia pertence à Dinamarca por colonização, por um tratado e por uma sentença internacional. Hoje, ela governa a si mesma e pode escolher a independência quando quiser. A maior ilha do mundo segue no Reino, cada vez mais por decisão dos próprios groenlandeses.",
+    "voice": "pt-BR-AntonioNeural",
+    "rate": "+0%",
+    "pitch": "-2Hz",
+    "leadIn": 0.65,
+    "autoDuration": true,
+    "segments": [
+      {
+        "id": "cap1_estopim",
+        "start": 0.65,
+        "rate": "+0%",
+        "text": "A maior ilha do mundo fica na América do Norte, mas responde a um pequeno reino europeu. Tudo começou em 985, quando Erik, o Vermelho, partiu da Islândia, cruzou o mar gelado para oeste e fundou colônias no sul da Groenlândia."
+      },
+      {
+        "id": "cap2_virada",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Ali, os colonos nórdicos resistiram quatro séculos e depois desapareceram. Mas a coroa da Dinamarca e da Noruega nunca esqueceu a ilha. Em 1721, o pastor Hans Egede desembarcou perto da atual Nuuk, e a Groenlândia passou a ser governada de Copenhague."
+      },
+      {
+        "id": "cap3_kiel",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Ao sul de Copenhague, em Kiel, o destino da ilha foi selado. Em 1814, derrotada ao lado de Napoleão, a Dinamarca entregou a Noruega à Suécia. Mas as ilhas do Atlântico ficaram com o rei: as Faroé, a Islândia e, no fim da rota, a Groenlândia."
+      },
+      {
+        "id": "cap4_haia",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Do outro lado do gelo, na costa leste, um vizinho ainda cobiçava a ilha. Em 1931, caçadores noruegueses cruzaram o mar, desembarcaram ali e proclamaram a Terra de Erik, o Vermelho. A Dinamarca levou o caso à corte de Haia. Em 1933, venceu: a ilha inteira era dinamarquesa."
+      },
+      {
+        "id": "cap5_guerra",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Sete anos depois, a guerra mudou tudo. Em 1940, a Alemanha ocupou a Dinamarca, e a Groenlândia ficou sozinha. Então os Estados Unidos subiram pela costa do Canadá, ergueram bases no litoral oeste e, em 1951, chegaram a Thule, no extremo norte."
+      },
+      {
+        "id": "cap6_impacto",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Mas Washington queria mais do que bases. Em 1946, ofereceu cem milhões de dólares em ouro pela ilha. Copenhague recusou. Em 1953, a Groenlândia deixou de ser colônia e virou parte do Reino. Em 1979, ganhou autonomia. Em 2009, autogoverno."
+      },
+      {
+        "id": "cap7_conclusao",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Assim, a Groenlândia pertence à Dinamarca por colonização, por um tratado e por uma sentença internacional. Hoje, ela governa a si mesma e pode escolher a independência quando quiser. A maior ilha do mundo segue no Reino, cada vez mais por decisão dos próprios groenlandeses."
+      }
+    ],
+    "audioFile": "assets/audio/por_que_a_groenlandia_pertence_ao_reino_da_dinamarca_narration.mp3",
+    "mixAudioFile": "assets/audio/por_que_a_groenlandia_pertence_ao_reino_da_dinamarca_mix.mp3",
+    "voiceEnd": 138.056,
+    "wordTimings": [
+      {
+        "word": "A",
+        "start": 0.75,
+        "end": 0.838
+      },
+      {
+        "word": "maior",
+        "start": 0.85,
+        "end": 1.225
+      },
+      {
+        "word": "ilha",
+        "start": 1.238,
+        "end": 1.45
+      },
+      {
+        "word": "do",
+        "start": 1.462,
+        "end": 1.562
+      },
+      {
+        "word": "mundo",
+        "start": 1.575,
+        "end": 1.9
+      },
+      {
+        "word": "fica",
+        "start": 1.912,
+        "end": 2.138
+      },
+      {
+        "word": "na",
+        "start": 2.15,
+        "end": 2.263
+      },
+      {
+        "word": "América",
+        "start": 2.275,
+        "end": 2.663
+      },
+      {
+        "word": "do",
+        "start": 2.675,
+        "end": 2.775
+      },
+      {
+        "word": "Norte",
+        "start": 2.788,
+        "end": 3.212
+      },
+      {
+        "word": "mas",
+        "start": 3.512,
+        "end": 3.687
+      },
+      {
+        "word": "responde",
+        "start": 3.7,
+        "end": 4.187
+      },
+      {
+        "word": "a",
+        "start": 4.2,
+        "end": 4.225
+      },
+      {
+        "word": "um",
+        "start": 4.237,
+        "end": 4.313
+      },
+      {
+        "word": "pequeno",
+        "start": 4.325,
+        "end": 4.725
+      },
+      {
+        "word": "reino",
+        "start": 4.738,
+        "end": 5.0
+      },
+      {
+        "word": "europeu",
+        "start": 5.012,
+        "end": 5.512
+      },
+      {
+        "word": "Tudo",
+        "start": 6.375,
+        "end": 6.637
+      },
+      {
+        "word": "começou",
+        "start": 6.65,
+        "end": 7.075
+      },
+      {
+        "word": "em",
+        "start": 7.088,
+        "end": 7.137
+      },
+      {
+        "word": "985",
+        "start": 7.15,
+        "end": 8.613
+      },
+      {
+        "word": "quando",
+        "start": 8.937,
+        "end": 9.225
+      },
+      {
+        "word": "Erik",
+        "start": 9.238,
+        "end": 9.6
+      },
+      {
+        "word": "o",
+        "start": 9.937,
+        "end": 10.037
+      },
+      {
+        "word": "Vermelho",
+        "start": 10.05,
+        "end": 10.55
+      },
+      {
+        "word": "partiu",
+        "start": 10.775,
+        "end": 11.187
+      },
+      {
+        "word": "da",
+        "start": 11.2,
+        "end": 11.313
+      },
+      {
+        "word": "Islândia",
+        "start": 11.325,
+        "end": 11.813
+      },
+      {
+        "word": "cruzou",
+        "start": 12.062,
+        "end": 12.462
+      },
+      {
+        "word": "o",
+        "start": 12.475,
+        "end": 12.5
+      },
+      {
+        "word": "mar",
+        "start": 12.513,
+        "end": 12.725
+      },
+      {
+        "word": "gelado",
+        "start": 12.738,
+        "end": 13.2
+      },
+      {
+        "word": "para",
+        "start": 13.212,
+        "end": 13.388
+      },
+      {
+        "word": "oeste",
+        "start": 13.4,
+        "end": 13.775
+      },
+      {
+        "word": "e",
+        "start": 13.787,
+        "end": 13.812
+      },
+      {
+        "word": "fundou",
+        "start": 13.825,
+        "end": 14.163
+      },
+      {
+        "word": "colônias",
+        "start": 14.175,
+        "end": 14.687
+      },
+      {
+        "word": "no",
+        "start": 14.7,
+        "end": 14.813
+      },
+      {
+        "word": "sul",
+        "start": 14.825,
+        "end": 15.05
+      },
+      {
+        "word": "da",
+        "start": 15.062,
+        "end": 15.175
+      },
+      {
+        "word": "Groenlândia",
+        "start": 15.187,
+        "end": 15.85
+      },
+      {
+        "word": "Ali",
+        "start": 16.641,
+        "end": 17.016
+      },
+      {
+        "word": "os",
+        "start": 17.341,
+        "end": 17.491
+      },
+      {
+        "word": "colonos",
+        "start": 17.504,
+        "end": 18.016
+      },
+      {
+        "word": "nórdicos",
+        "start": 18.029,
+        "end": 18.529
+      },
+      {
+        "word": "resistiram",
+        "start": 18.541,
+        "end": 19.116
+      },
+      {
+        "word": "quatro",
+        "start": 19.128,
+        "end": 19.503
+      },
+      {
+        "word": "séculos",
+        "start": 19.516,
+        "end": 19.916
+      },
+      {
+        "word": "e",
+        "start": 19.929,
+        "end": 20.029
+      },
+      {
+        "word": "depois",
+        "start": 20.041,
+        "end": 20.429
+      },
+      {
+        "word": "desapareceram",
+        "start": 20.441,
+        "end": 21.278
+      },
+      {
+        "word": "Mas",
+        "start": 22.141,
+        "end": 22.353
+      },
+      {
+        "word": "a",
+        "start": 22.366,
+        "end": 22.491
+      },
+      {
+        "word": "coroa",
+        "start": 22.504,
+        "end": 22.829
+      },
+      {
+        "word": "da",
+        "start": 22.841,
+        "end": 22.941
+      },
+      {
+        "word": "Dinamarca",
+        "start": 22.953,
+        "end": 23.516
+      },
+      {
+        "word": "e",
+        "start": 23.528,
+        "end": 23.566
+      },
+      {
+        "word": "da",
+        "start": 23.578,
+        "end": 23.678
+      },
+      {
+        "word": "Noruega",
+        "start": 23.691,
+        "end": 24.191
+      },
+      {
+        "word": "nunca",
+        "start": 24.203,
+        "end": 24.616
+      },
+      {
+        "word": "esqueceu",
+        "start": 24.629,
+        "end": 25.129
+      },
+      {
+        "word": "a",
+        "start": 25.141,
+        "end": 25.254
+      },
+      {
+        "word": "ilha",
+        "start": 25.266,
+        "end": 25.578
+      },
+      {
+        "word": "Em",
+        "start": 26.441,
+        "end": 26.958
+      },
+      {
+        "word": "1721",
+        "start": 26.958,
+        "end": 27.991
+      },
+      {
+        "word": "o",
+        "start": 28.316,
+        "end": 28.391
+      },
+      {
+        "word": "pastor",
+        "start": 28.404,
+        "end": 28.841
+      },
+      {
+        "word": "Hans",
+        "start": 28.853,
+        "end": 29.041
+      },
+      {
+        "word": "Egede",
+        "start": 29.053,
+        "end": 29.503
+      },
+      {
+        "word": "desembarcou",
+        "start": 29.516,
+        "end": 30.116
+      },
+      {
+        "word": "perto",
+        "start": 30.129,
+        "end": 30.466
+      },
+      {
+        "word": "da",
+        "start": 30.479,
+        "end": 30.553
+      },
+      {
+        "word": "atual",
+        "start": 30.566,
+        "end": 30.879
+      },
+      {
+        "word": "Nuuk",
+        "start": 30.891,
+        "end": 31.241
+      },
+      {
+        "word": "e",
+        "start": 31.603,
+        "end": 31.691
+      },
+      {
+        "word": "a",
+        "start": 31.703,
+        "end": 31.766
+      },
+      {
+        "word": "Groenlândia",
+        "start": 31.779,
+        "end": 32.366
+      },
+      {
+        "word": "passou",
+        "start": 32.379,
+        "end": 32.729
+      },
+      {
+        "word": "a",
+        "start": 32.741,
+        "end": 32.779
+      },
+      {
+        "word": "ser",
+        "start": 32.791,
+        "end": 32.966
+      },
+      {
+        "word": "governada",
+        "start": 32.979,
+        "end": 33.641
+      },
+      {
+        "word": "de",
+        "start": 33.654,
+        "end": 33.741
+      },
+      {
+        "word": "Copenhague",
+        "start": 33.753,
+        "end": 34.416
+      },
+      {
+        "word": "Ao",
+        "start": 35.205,
+        "end": 35.392
+      },
+      {
+        "word": "sul",
+        "start": 35.405,
+        "end": 35.68
+      },
+      {
+        "word": "de",
+        "start": 35.693,
+        "end": 35.767
+      },
+      {
+        "word": "Copenhague",
+        "start": 35.78,
+        "end": 36.405
+      },
+      {
+        "word": "em",
+        "start": 36.58,
+        "end": 36.705
+      },
+      {
+        "word": "Kiel",
+        "start": 36.718,
+        "end": 37.13
+      },
+      {
+        "word": "o",
+        "start": 37.442,
+        "end": 37.518
+      },
+      {
+        "word": "destino",
+        "start": 37.53,
+        "end": 37.98
+      },
+      {
+        "word": "da",
+        "start": 37.993,
+        "end": 38.155
+      },
+      {
+        "word": "ilha",
+        "start": 38.167,
+        "end": 38.43
+      },
+      {
+        "word": "foi",
+        "start": 38.442,
+        "end": 38.592
+      },
+      {
+        "word": "selado",
+        "start": 38.605,
+        "end": 39.118
+      },
+      {
+        "word": "Em",
+        "start": 39.98,
+        "end": 40.522
+      },
+      {
+        "word": "1814",
+        "start": 40.522,
+        "end": 41.605
+      },
+      {
+        "word": "derrotada",
+        "start": 41.905,
+        "end": 42.493
+      },
+      {
+        "word": "ao",
+        "start": 42.505,
+        "end": 42.593
+      },
+      {
+        "word": "lado",
+        "start": 42.605,
+        "end": 42.917
+      },
+      {
+        "word": "de",
+        "start": 42.93,
+        "end": 43.018
+      },
+      {
+        "word": "Napoleão",
+        "start": 43.03,
+        "end": 43.568
+      },
+      {
+        "word": "a",
+        "start": 43.843,
+        "end": 43.905
+      },
+      {
+        "word": "Dinamarca",
+        "start": 43.917,
+        "end": 44.468
+      },
+      {
+        "word": "entregou",
+        "start": 44.48,
+        "end": 44.892
+      },
+      {
+        "word": "a",
+        "start": 44.905,
+        "end": 44.93
+      },
+      {
+        "word": "Noruega",
+        "start": 44.943,
+        "end": 45.443
+      },
+      {
+        "word": "à",
+        "start": 45.455,
+        "end": 45.467
+      },
+      {
+        "word": "Suécia",
+        "start": 45.48,
+        "end": 46.055
+      },
+      {
+        "word": "Mas",
+        "start": 46.917,
+        "end": 47.117
+      },
+      {
+        "word": "as",
+        "start": 47.13,
+        "end": 47.305
+      },
+      {
+        "word": "ilhas",
+        "start": 47.318,
+        "end": 47.693
+      },
+      {
+        "word": "do",
+        "start": 47.705,
+        "end": 47.818
+      },
+      {
+        "word": "Atlântico",
+        "start": 47.83,
+        "end": 48.405
+      },
+      {
+        "word": "ficaram",
+        "start": 48.417,
+        "end": 48.793
+      },
+      {
+        "word": "com",
+        "start": 48.805,
+        "end": 48.992
+      },
+      {
+        "word": "o",
+        "start": 49.005,
+        "end": 49.043
+      },
+      {
+        "word": "rei",
+        "start": 49.055,
+        "end": 49.293
+      },
+      {
+        "word": "as",
+        "start": 49.53,
+        "end": 49.693
+      },
+      {
+        "word": "Faroé",
+        "start": 49.705,
+        "end": 50.18
+      },
+      {
+        "word": "a",
+        "start": 50.543,
+        "end": 50.63
+      },
+      {
+        "word": "Islândia",
+        "start": 50.642,
+        "end": 51.167
+      },
+      {
+        "word": "e",
+        "start": 51.18,
+        "end": 51.23
+      },
+      {
+        "word": "no",
+        "start": 51.518,
+        "end": 51.667
+      },
+      {
+        "word": "fim",
+        "start": 51.68,
+        "end": 51.905
+      },
+      {
+        "word": "da",
+        "start": 51.917,
+        "end": 52.055
+      },
+      {
+        "word": "rota",
+        "start": 52.067,
+        "end": 52.467
+      },
+      {
+        "word": "a",
+        "start": 52.667,
+        "end": 52.73
+      },
+      {
+        "word": "Groenlândia",
+        "start": 52.742,
+        "end": 53.43
+      },
+      {
+        "word": "Do",
+        "start": 54.216,
+        "end": 54.428
+      },
+      {
+        "word": "outro",
+        "start": 54.441,
+        "end": 54.729
+      },
+      {
+        "word": "lado",
+        "start": 54.741,
+        "end": 55.054
+      },
+      {
+        "word": "do",
+        "start": 55.066,
+        "end": 55.178
+      },
+      {
+        "word": "gelo",
+        "start": 55.191,
+        "end": 55.554
+      },
+      {
+        "word": "na",
+        "start": 55.766,
+        "end": 55.916
+      },
+      {
+        "word": "costa",
+        "start": 55.928,
+        "end": 56.266
+      },
+      {
+        "word": "leste",
+        "start": 56.279,
+        "end": 56.703
+      },
+      {
+        "word": "um",
+        "start": 56.941,
+        "end": 57.054
+      },
+      {
+        "word": "vizinho",
+        "start": 57.066,
+        "end": 57.479
+      },
+      {
+        "word": "ainda",
+        "start": 57.491,
+        "end": 57.804
+      },
+      {
+        "word": "cobiçava",
+        "start": 57.816,
+        "end": 58.379
+      },
+      {
+        "word": "a",
+        "start": 58.391,
+        "end": 58.441
+      },
+      {
+        "word": "ilha",
+        "start": 58.454,
+        "end": 58.766
+      },
+      {
+        "word": "Em",
+        "start": 59.629,
+        "end": 60.137
+      },
+      {
+        "word": "1931",
+        "start": 60.137,
+        "end": 61.153
+      },
+      {
+        "word": "caçadores",
+        "start": 61.454,
+        "end": 62.104
+      },
+      {
+        "word": "noruegueses",
+        "start": 62.116,
+        "end": 62.716
+      },
+      {
+        "word": "cruzaram",
+        "start": 62.729,
+        "end": 63.216
+      },
+      {
+        "word": "o",
+        "start": 63.229,
+        "end": 63.266
+      },
+      {
+        "word": "mar",
+        "start": 63.278,
+        "end": 63.541
+      },
+      {
+        "word": "desembarcaram",
+        "start": 63.804,
+        "end": 64.566
+      },
+      {
+        "word": "ali",
+        "start": 64.579,
+        "end": 64.778
+      },
+      {
+        "word": "e",
+        "start": 64.791,
+        "end": 64.841
+      },
+      {
+        "word": "proclamaram",
+        "start": 64.854,
+        "end": 65.479
+      },
+      {
+        "word": "a",
+        "start": 65.491,
+        "end": 65.541
+      },
+      {
+        "word": "Terra",
+        "start": 65.554,
+        "end": 65.866
+      },
+      {
+        "word": "de",
+        "start": 65.878,
+        "end": 66.016
+      },
+      {
+        "word": "Erik",
+        "start": 66.028,
+        "end": 66.428
+      },
+      {
+        "word": "o",
+        "start": 66.741,
+        "end": 66.829
+      },
+      {
+        "word": "Vermelho",
+        "start": 66.841,
+        "end": 67.341
+      },
+      {
+        "word": "A",
+        "start": 68.204,
+        "end": 68.316
+      },
+      {
+        "word": "Dinamarca",
+        "start": 68.329,
+        "end": 68.903
+      },
+      {
+        "word": "levou",
+        "start": 68.916,
+        "end": 69.229
+      },
+      {
+        "word": "o",
+        "start": 69.241,
+        "end": 69.291
+      },
+      {
+        "word": "caso",
+        "start": 69.304,
+        "end": 69.653
+      },
+      {
+        "word": "à",
+        "start": 69.666,
+        "end": 69.716
+      },
+      {
+        "word": "corte",
+        "start": 69.729,
+        "end": 70.178
+      },
+      {
+        "word": "de",
+        "start": 70.191,
+        "end": 70.316
+      },
+      {
+        "word": "Haia",
+        "start": 70.328,
+        "end": 70.678
+      },
+      {
+        "word": "Em",
+        "start": 71.541,
+        "end": 72.108
+      },
+      {
+        "word": "1933",
+        "start": 72.108,
+        "end": 73.241
+      },
+      {
+        "word": "venceu",
+        "start": 73.416,
+        "end": 74.041
+      },
+      {
+        "word": "a",
+        "start": 74.328,
+        "end": 74.453
+      },
+      {
+        "word": "ilha",
+        "start": 74.466,
+        "end": 74.641
+      },
+      {
+        "word": "inteira",
+        "start": 74.654,
+        "end": 75.091
+      },
+      {
+        "word": "era",
+        "start": 75.104,
+        "end": 75.304
+      },
+      {
+        "word": "dinamarquesa",
+        "start": 75.316,
+        "end": 76.041
+      },
+      {
+        "word": "Sete",
+        "start": 76.85,
+        "end": 77.312
+      },
+      {
+        "word": "anos",
+        "start": 77.325,
+        "end": 77.587
+      },
+      {
+        "word": "depois",
+        "start": 77.6,
+        "end": 78.163
+      },
+      {
+        "word": "a",
+        "start": 78.387,
+        "end": 78.475
+      },
+      {
+        "word": "guerra",
+        "start": 78.488,
+        "end": 78.8
+      },
+      {
+        "word": "mudou",
+        "start": 78.812,
+        "end": 79.15
+      },
+      {
+        "word": "tudo",
+        "start": 79.163,
+        "end": 79.525
+      },
+      {
+        "word": "Em",
+        "start": 80.388,
+        "end": 80.892
+      },
+      {
+        "word": "1940",
+        "start": 80.892,
+        "end": 81.9
+      },
+      {
+        "word": "a",
+        "start": 82.15,
+        "end": 82.225
+      },
+      {
+        "word": "Alemanha",
+        "start": 82.237,
+        "end": 82.662
+      },
+      {
+        "word": "ocupou",
+        "start": 82.675,
+        "end": 83.05
+      },
+      {
+        "word": "a",
+        "start": 83.062,
+        "end": 83.112
+      },
+      {
+        "word": "Dinamarca",
+        "start": 83.125,
+        "end": 83.737
+      },
+      {
+        "word": "e",
+        "start": 84.013,
+        "end": 84.1
+      },
+      {
+        "word": "a",
+        "start": 84.112,
+        "end": 84.175
+      },
+      {
+        "word": "Groenlândia",
+        "start": 84.188,
+        "end": 84.787
+      },
+      {
+        "word": "ficou",
+        "start": 84.8,
+        "end": 85.113
+      },
+      {
+        "word": "sozinha",
+        "start": 85.125,
+        "end": 85.725
+      },
+      {
+        "word": "Então",
+        "start": 86.588,
+        "end": 87.025
+      },
+      {
+        "word": "os",
+        "start": 87.037,
+        "end": 87.075
+      },
+      {
+        "word": "Estados",
+        "start": 87.088,
+        "end": 87.55
+      },
+      {
+        "word": "Unidos",
+        "start": 87.562,
+        "end": 88.025
+      },
+      {
+        "word": "subiram",
+        "start": 88.037,
+        "end": 88.438
+      },
+      {
+        "word": "pela",
+        "start": 88.45,
+        "end": 88.688
+      },
+      {
+        "word": "costa",
+        "start": 88.7,
+        "end": 89.012
+      },
+      {
+        "word": "do",
+        "start": 89.025,
+        "end": 89.113
+      },
+      {
+        "word": "Canadá",
+        "start": 89.125,
+        "end": 89.6
+      },
+      {
+        "word": "ergueram",
+        "start": 89.887,
+        "end": 90.287
+      },
+      {
+        "word": "bases",
+        "start": 90.3,
+        "end": 90.713
+      },
+      {
+        "word": "no",
+        "start": 90.725,
+        "end": 90.8
+      },
+      {
+        "word": "litoral",
+        "start": 90.812,
+        "end": 91.25
+      },
+      {
+        "word": "oeste",
+        "start": 91.262,
+        "end": 91.712
+      },
+      {
+        "word": "e",
+        "start": 91.725,
+        "end": 91.762
+      },
+      {
+        "word": "em",
+        "start": 92.0,
+        "end": 92.542
+      },
+      {
+        "word": "1951",
+        "start": 92.542,
+        "end": 93.625
+      },
+      {
+        "word": "chegaram",
+        "start": 93.975,
+        "end": 94.425
+      },
+      {
+        "word": "a",
+        "start": 94.438,
+        "end": 94.5
+      },
+      {
+        "word": "Thule",
+        "start": 94.512,
+        "end": 94.812
+      },
+      {
+        "word": "no",
+        "start": 95.05,
+        "end": 95.137
+      },
+      {
+        "word": "extremo",
+        "start": 95.15,
+        "end": 95.55
+      },
+      {
+        "word": "norte",
+        "start": 95.562,
+        "end": 96.012
+      },
+      {
+        "word": "Mas",
+        "start": 96.79,
+        "end": 97.115
+      },
+      {
+        "word": "Washington",
+        "start": 97.128,
+        "end": 97.715
+      },
+      {
+        "word": "queria",
+        "start": 97.728,
+        "end": 98.053
+      },
+      {
+        "word": "mais",
+        "start": 98.065,
+        "end": 98.315
+      },
+      {
+        "word": "do",
+        "start": 98.327,
+        "end": 98.428
+      },
+      {
+        "word": "que",
+        "start": 98.44,
+        "end": 98.553
+      },
+      {
+        "word": "bases",
+        "start": 98.565,
+        "end": 99.103
+      },
+      {
+        "word": "Em",
+        "start": 99.965,
+        "end": 100.561
+      },
+      {
+        "word": "1946",
+        "start": 100.561,
+        "end": 101.752
+      },
+      {
+        "word": "ofereceu",
+        "start": 102.04,
+        "end": 102.577
+      },
+      {
+        "word": "cem",
+        "start": 102.59,
+        "end": 102.853
+      },
+      {
+        "word": "milhões",
+        "start": 102.865,
+        "end": 103.277
+      },
+      {
+        "word": "de",
+        "start": 103.29,
+        "end": 103.378
+      },
+      {
+        "word": "dólares",
+        "start": 103.39,
+        "end": 103.752
+      },
+      {
+        "word": "em",
+        "start": 103.765,
+        "end": 103.953
+      },
+      {
+        "word": "ouro",
+        "start": 103.965,
+        "end": 104.228
+      },
+      {
+        "word": "pela",
+        "start": 104.24,
+        "end": 104.502
+      },
+      {
+        "word": "ilha",
+        "start": 104.515,
+        "end": 104.815
+      },
+      {
+        "word": "Copenhague",
+        "start": 105.678,
+        "end": 106.353
+      },
+      {
+        "word": "recusou",
+        "start": 106.365,
+        "end": 106.953
+      },
+      {
+        "word": "Em",
+        "start": 107.815,
+        "end": 108.436
+      },
+      {
+        "word": "1953",
+        "start": 108.436,
+        "end": 109.678
+      },
+      {
+        "word": "a",
+        "start": 109.89,
+        "end": 109.965
+      },
+      {
+        "word": "Groenlândia",
+        "start": 109.977,
+        "end": 110.565
+      },
+      {
+        "word": "deixou",
+        "start": 110.577,
+        "end": 110.965
+      },
+      {
+        "word": "de",
+        "start": 110.977,
+        "end": 111.052
+      },
+      {
+        "word": "ser",
+        "start": 111.065,
+        "end": 111.227
+      },
+      {
+        "word": "colônia",
+        "start": 111.24,
+        "end": 111.765
+      },
+      {
+        "word": "e",
+        "start": 111.778,
+        "end": 111.865
+      },
+      {
+        "word": "virou",
+        "start": 111.878,
+        "end": 112.165
+      },
+      {
+        "word": "parte",
+        "start": 112.178,
+        "end": 112.54
+      },
+      {
+        "word": "do",
+        "start": 112.553,
+        "end": 112.665
+      },
+      {
+        "word": "Reino",
+        "start": 112.678,
+        "end": 113.065
+      },
+      {
+        "word": "Em",
+        "start": 113.928,
+        "end": 114.499
+      },
+      {
+        "word": "1979",
+        "start": 114.499,
+        "end": 115.64
+      },
+      {
+        "word": "ganhou",
+        "start": 115.865,
+        "end": 116.215
+      },
+      {
+        "word": "autonomia",
+        "start": 116.228,
+        "end": 116.878
+      },
+      {
+        "word": "Em",
+        "start": 117.74,
+        "end": 118.061
+      },
+      {
+        "word": "2009",
+        "start": 118.061,
+        "end": 118.702
+      },
+      {
+        "word": "autogoverno",
+        "start": 118.902,
+        "end": 119.702
+      },
+      {
+        "word": "Assim",
+        "start": 120.481,
+        "end": 120.993
+      },
+      {
+        "word": "a",
+        "start": 121.293,
+        "end": 121.356
+      },
+      {
+        "word": "Groenlândia",
+        "start": 121.369,
+        "end": 121.968
+      },
+      {
+        "word": "pertence",
+        "start": 121.981,
+        "end": 122.506
+      },
+      {
+        "word": "à",
+        "start": 122.519,
+        "end": 122.544
+      },
+      {
+        "word": "Dinamarca",
+        "start": 122.556,
+        "end": 123.181
+      },
+      {
+        "word": "por",
+        "start": 123.193,
+        "end": 123.343
+      },
+      {
+        "word": "colonização",
+        "start": 123.356,
+        "end": 124.169
+      },
+      {
+        "word": "por",
+        "start": 124.406,
+        "end": 124.531
+      },
+      {
+        "word": "um",
+        "start": 124.543,
+        "end": 124.618
+      },
+      {
+        "word": "tratado",
+        "start": 124.631,
+        "end": 125.131
+      },
+      {
+        "word": "e",
+        "start": 125.144,
+        "end": 125.193
+      },
+      {
+        "word": "por",
+        "start": 125.206,
+        "end": 125.344
+      },
+      {
+        "word": "uma",
+        "start": 125.356,
+        "end": 125.481
+      },
+      {
+        "word": "sentença",
+        "start": 125.493,
+        "end": 126.056
+      },
+      {
+        "word": "internacional",
+        "start": 126.069,
+        "end": 126.819
+      },
+      {
+        "word": "Hoje",
+        "start": 127.681,
+        "end": 128.118
+      },
+      {
+        "word": "ela",
+        "start": 128.281,
+        "end": 128.456
+      },
+      {
+        "word": "governa",
+        "start": 128.469,
+        "end": 128.906
+      },
+      {
+        "word": "a",
+        "start": 128.918,
+        "end": 128.943
+      },
+      {
+        "word": "si",
+        "start": 128.956,
+        "end": 129.143
+      },
+      {
+        "word": "mesma",
+        "start": 129.156,
+        "end": 129.543
+      },
+      {
+        "word": "e",
+        "start": 129.556,
+        "end": 129.606
+      },
+      {
+        "word": "pode",
+        "start": 129.619,
+        "end": 129.856
+      },
+      {
+        "word": "escolher",
+        "start": 129.869,
+        "end": 130.256
+      },
+      {
+        "word": "a",
+        "start": 130.268,
+        "end": 130.319
+      },
+      {
+        "word": "independência",
+        "start": 130.331,
+        "end": 131.131
+      },
+      {
+        "word": "quando",
+        "start": 131.143,
+        "end": 131.393
+      },
+      {
+        "word": "quiser",
+        "start": 131.406,
+        "end": 131.806
+      },
+      {
+        "word": "A",
+        "start": 132.668,
+        "end": 132.768
+      },
+      {
+        "word": "maior",
+        "start": 132.781,
+        "end": 133.131
+      },
+      {
+        "word": "ilha",
+        "start": 133.143,
+        "end": 133.356
+      },
+      {
+        "word": "do",
+        "start": 133.369,
+        "end": 133.456
+      },
+      {
+        "word": "mundo",
+        "start": 133.469,
+        "end": 133.793
+      },
+      {
+        "word": "segue",
+        "start": 133.806,
+        "end": 134.156
+      },
+      {
+        "word": "no",
+        "start": 134.168,
+        "end": 134.268
+      },
+      {
+        "word": "Reino",
+        "start": 134.281,
+        "end": 134.619
+      },
+      {
+        "word": "cada",
+        "start": 134.906,
+        "end": 135.168
+      },
+      {
+        "word": "vez",
+        "start": 135.181,
+        "end": 135.456
+      },
+      {
+        "word": "mais",
+        "start": 135.469,
+        "end": 135.756
+      },
+      {
+        "word": "por",
+        "start": 135.768,
+        "end": 135.931
+      },
+      {
+        "word": "decisão",
+        "start": 135.943,
+        "end": 136.381
+      },
+      {
+        "word": "dos",
+        "start": 136.393,
+        "end": 136.581
+      },
+      {
+        "word": "próprios",
+        "start": 136.593,
+        "end": 137.018
+      },
+      {
+        "word": "groenlandeses",
+        "start": 137.031,
+        "end": 137.906
+      }
+    ],
+    "segmentBounds": [
+      {
+        "id": "cap1_estopim",
+        "start": 0.65,
+        "speechStart": 0.75,
+        "speechEnd": 15.85,
+        "end": 15.991
+      },
+      {
+        "id": "cap2_virada",
+        "start": 16.541,
+        "speechStart": 16.641,
+        "speechEnd": 34.416,
+        "end": 34.555
+      },
+      {
+        "id": "cap3_kiel",
+        "start": 35.105,
+        "speechStart": 35.205,
+        "speechEnd": 53.43,
+        "end": 53.566
+      },
+      {
+        "id": "cap4_haia",
+        "start": 54.116,
+        "speechStart": 54.216,
+        "speechEnd": 76.041,
+        "end": 76.2
+      },
+      {
+        "id": "cap5_guerra",
+        "start": 76.75,
+        "speechStart": 76.85,
+        "speechEnd": 96.012,
+        "end": 96.14
+      },
+      {
+        "id": "cap6_impacto",
+        "start": 96.69,
+        "speechStart": 96.79,
+        "speechEnd": 119.702,
+        "end": 119.831
+      },
+      {
+        "id": "cap7_conclusao",
+        "start": 120.381,
+        "speechStart": 120.481,
+        "speechEnd": 137.906,
+        "end": 138.056
+      }
+    ]
+  },
+  "assets": {
+    "portraitCutout": "assets/hans_egede_cutout.png",
+    "portraitScale": 0.78,
+    "documentStamp": "GROENLÂNDIA · 1721",
+    "documentTitle": "Viagem de Hans Egede — 1721",
+    "documentExcerpt": "Partindo de Bergen a bordo do navio Haabet (Esperança), o pastor Hans Egede alcança a costa ocidental da Groenlândia e funda a missão que, em 1728, daria origem a Godthåb, a atual Nuuk.",
+    "documentMeta": "Bergen → Godthåb (Nuuk) · 1721"
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 16.24,
+      "yearAppearAt": 7.15,
+      "atlasHeader": "ATLAS DO ATLÂNTICO NORTE",
+      "regionLabel": "GROENLÂNDIA · KALAALLIT NUNAAT",
+      "coordinates": "72°00′N · 40°00′O",
+      "bigYear": "985",
+      "caption": "Erik, o Vermelho, cruza da Islândia ao sul da Groenlândia",
+      "callouts": [
+        {
+          "start": 1.1,
+          "end": 6.2,
+          "style": "note",
+          "kicker": "A MAIOR ILHA DO MUNDO",
+          "headline": "Na América do Norte, mas sob Copenhague",
+          "sub": "Território autônomo do Reino da Dinamarca",
+          "x": 540,
+          "y": 385,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "start": 16.24,
+      "end": 34.8,
+      "transformAt": 31.78,
+      "highlightAt": 32.98,
+      "initialTag": "SÉCULO X · ASSENTAMENTO NÓRDICO",
+      "initialName": "TERRA VIKING",
+      "finalName": "COLÔNIA DE COPENHAGUE",
+      "roleTag": "HANS EGEDE · MISSIONÁRIO · 1721"
+    },
+    "act3": {
+      "start": 34.8,
+      "end": 141.21,
+      "endCardAt": 132.67,
+      "holdSeconds": 2.6,
+      "mapHeader": "ATLÂNTICO NORTE · 1814–2009",
+      "mapTitle": "A ILHA E A DINAMARCA",
+      "legendAttacker": "Reino da Dinamarca",
+      "legendTerritory": "Domínios da coroa",
+      "legendRoutes": "EUA (1941–1951)",
+      "legendDashed": "Rotas da coroa e reivindicações",
+      "finalTitle": "UMA ILHA, UM REINO",
+      "finalSubtitle": "Colonização, tratado e sentença — e agora, escolha",
+      "endDocStamp": "AUTOGOVERNO · 2009",
+      "endDocTitle": "Lei do Autogoverno da Groenlândia",
+      "endDocExcerpt": "Reconhece o povo da Groenlândia como povo com direito à autodeterminação: a decisão sobre a independência cabe aos próprios groenlandeses.",
+      "endDocMeta": "Copenhague · Nuuk · 2009",
+      "yearStart": 985,
+      "yearEnd": 2009,
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "TRATADO DE KIEL · 1814",
+          "headline": "Noruega passa à Suécia",
+          "sub": "Groenlândia, Islândia e Faroé ficam com a Dinamarca",
+          "at": "cap3_kiel",
+          "phase": [
+            0.3,
+            0.68
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "style": "note",
+          "kicker": "CORTE PERMANENTE · HAIA",
+          "headline": "1933: vitória dinamarquesa",
+          "sub": "A ocupação norueguesa da costa leste é declarada inválida",
+          "at": "cap4_haia",
+          "phase": [
+            0.6,
+            0.98
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "style": "note",
+          "kicker": "9 DE ABRIL DE 1940",
+          "headline": "Alemanha ocupa a Dinamarca",
+          "sub": "Em 1941, os EUA assumem a defesa da ilha",
+          "at": "cap5_guerra",
+          "phase": [
+            0.05,
+            0.4
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "style": "stat",
+          "kicker": "MAIOR ILHA DO MUNDO",
+          "headline": "2,16 MILHÕES DE KM²",
+          "sub": "~57 mil habitantes · 80% coberta de gelo",
+          "at": "cap6_impacto",
+          "phase": [
+            0.45,
+            0.98
+          ],
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        }
+      ]
+    }
+  },
+  "map": {
+    "focusCountry": "Greenland",
+    "projection": {
+      "minLon": -80,
+      "maxLon": 30,
+      "minLat": 38,
+      "maxLat": 84
+    },
+    "focusPoint": {
+      "lon": -42,
+      "lat": 70
+    },
+    "camera": {
+      "startLon": -30,
+      "startLat": 66,
+      "startZoom": 3.4,
+      "focusZoom": 2.2,
+      "act3StartLon": 11.5,
+      "act3StartLat": 55.6,
+      "act3StartZoom": 1.5,
+      "endLon": -38,
+      "endLat": 66,
+      "endZoom": 0.58
+    },
+    "geoJourney": [
+      "Islândia",
+      "Sul da Groenlândia (Brattahlíð)",
+      "Nuuk",
+      "Copenhague",
+      "Kiel",
+      "Noruega e Suécia",
+      "Ilhas Faroé",
+      "Islândia",
+      "Cabo Farewell",
+      "Nuuk",
+      "Costa leste (Terra de Erik, o Vermelho)",
+      "Atlântico Norte",
+      "Costa leste dos EUA",
+      "Terra Nova",
+      "Narsarsuaq",
+      "Thule",
+      "Groenlândia inteira"
+    ],
+    "mountainBelts": [
+      {
+        "lon": -40,
+        "lat": 72,
+        "rx": 90,
+        "ry": 45,
+        "rot": -0.2,
+        "label": "Manto de gelo"
+      },
+      {
+        "lon": 14,
+        "lat": 64,
+        "rx": 70,
+        "ry": 18,
+        "rot": -0.9,
+        "label": "Alpes Escandinavos"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "Oceano Atlântico",
+        "lon": -30,
+        "lat": 52,
+        "size": 17,
+        "italic": true
+      },
+      {
+        "text": "Mar da Groenlândia",
+        "lon": -8,
+        "lat": 75,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "Baía de Baffin",
+        "lon": -64,
+        "lat": 73,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "Mar do Labrador",
+        "lon": -55,
+        "lat": 58,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "Estreito da Dinamarca",
+        "lon": -28,
+        "lat": 67,
+        "size": 12,
+        "italic": true
+      },
+      {
+        "text": "Mar do Norte",
+        "lon": 3,
+        "lat": 56,
+        "size": 13,
+        "italic": true
+      },
+      {
+        "text": "Mar da Noruega",
+        "lon": 2,
+        "lat": 67,
+        "size": 14,
+        "italic": true
+      }
+    ],
+    "territories": [
+      {
+        "id": "t_coroa_dk",
+        "label": "Reino da Dinamarca",
+        "year": "1814",
+        "role": "attacker",
+        "revealDir": "fade",
+        "countries": [
+          "Denmark"
+        ],
+        "at": "cap3_kiel",
+        "phase": [
+          0.05,
+          0.3
+        ]
+      },
+      {
+        "id": "t_noruega_suecia",
+        "label": "Noruega passa à Suécia",
+        "year": "1814",
+        "role": "allied",
+        "revealDir": "east",
+        "countries": [
+          "Norway",
+          "Sweden"
+        ],
+        "at": "cap3_kiel",
+        "phase": [
+          0.3,
+          0.55
+        ]
+      },
+      {
+        "id": "t_ilhas_atlantico",
+        "label": "Faroé e Islândia",
+        "year": "1814",
+        "role": "attacked",
+        "revealDir": "west",
+        "countries": [
+          "Iceland"
+        ],
+        "at": "cap3_kiel",
+        "phase": [
+          0.68,
+          0.86
+        ]
+      },
+      {
+        "id": "t_groenlandia",
+        "label": "Groenlândia",
+        "year": "1814",
+        "role": "attacked",
+        "revealDir": "west",
+        "countries": [
+          "Greenland"
+        ],
+        "at": "cap3_kiel",
+        "phase": [
+          0.84,
+          1.0
+        ]
+      },
+      {
+        "id": "t_terra_erik",
+        "label": "Terra de Erik, o Vermelho",
+        "year": "1931",
+        "role": "allied",
+        "revealDir": "west",
+        "countries": [
+          "Greenland"
+        ],
+        "clipBounds": {
+          "minLon": -32,
+          "maxLon": -20,
+          "minLat": 71.5,
+          "maxLat": 75.5
+        },
+        "at": "cap4_haia",
+        "phase": [
+          0.3,
+          0.55
+        ]
+      },
+      {
+        "id": "t_eua",
+        "label": "Estados Unidos",
+        "year": "1941",
+        "role": "allied",
+        "revealDir": "north",
+        "countries": [
+          "United States of America"
+        ],
+        "at": "cap5_guerra",
+        "phase": [
+          0.38,
+          0.56
+        ]
+      },
+      {
+        "id": "t_reino_1953",
+        "label": "Parte do Reino (1953)",
+        "year": "1953",
+        "role": "attacker",
+        "revealDir": "fade",
+        "countries": [
+          "Greenland"
+        ],
+        "at": "cap6_impacto",
+        "phase": [
+          0.3,
+          0.6
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "r_erik",
+        "label": "Erik, o Vermelho (985)",
+        "style": "dashed",
+        "points": [
+          [
+            -23.5,
+            65.0
+          ],
+          [
+            -27.5,
+            64.3
+          ],
+          [
+            -33.0,
+            62.5
+          ],
+          [
+            -39.0,
+            60.8
+          ],
+          [
+            -43.0,
+            60.2
+          ],
+          [
+            -45.5,
+            61.15
+          ]
+        ],
+        "at": "cap1_estopim",
+        "phase": [
+          0.55,
+          0.92
+        ]
+      },
+      {
+        "id": "r_atlantico",
+        "label": "Ilhas da coroa (1814)",
+        "style": "dashed",
+        "points": [
+          [
+            12.6,
+            55.7
+          ],
+          [
+            10.6,
+            57.9
+          ],
+          [
+            6.5,
+            58.2
+          ],
+          [
+            -3.0,
+            59.6
+          ],
+          [
+            -6.8,
+            62.0
+          ],
+          [
+            -14.0,
+            63.4
+          ],
+          [
+            -21.9,
+            64.1
+          ],
+          [
+            -30.0,
+            62.5
+          ],
+          [
+            -38.0,
+            60.2
+          ],
+          [
+            -43.5,
+            59.6
+          ],
+          [
+            -48.5,
+            61.5
+          ],
+          [
+            -51.7,
+            64.2
+          ]
+        ],
+        "at": "cap3_kiel",
+        "phase": [
+          0.5,
+          0.96
+        ]
+      },
+      {
+        "id": "r_noruega",
+        "label": "Ocupação norueguesa (1931)",
+        "style": "dashed",
+        "points": [
+          [
+            6.15,
+            62.47
+          ],
+          [
+            2.0,
+            65.5
+          ],
+          [
+            -3.5,
+            68.8
+          ],
+          [
+            -8.5,
+            71.0
+          ],
+          [
+            -14.5,
+            72.6
+          ],
+          [
+            -21.6,
+            73.5
+          ]
+        ],
+        "at": "cap4_haia",
+        "phase": [
+          0.1,
+          0.38
+        ]
+      },
+      {
+        "id": "r_eua",
+        "label": "Bases americanas (1941–1951)",
+        "style": "solid",
+        "points": [
+          [
+            -71.0,
+            42.4
+          ],
+          [
+            -63.5,
+            44.6
+          ],
+          [
+            -52.7,
+            47.6
+          ],
+          [
+            -50.5,
+            54.5
+          ],
+          [
+            -46.5,
+            59.5
+          ],
+          [
+            -45.4,
+            61.16
+          ],
+          [
+            -51.7,
+            64.2
+          ],
+          [
+            -56.5,
+            69.0
+          ],
+          [
+            -62.0,
+            73.5
+          ],
+          [
+            -68.7,
+            76.5
+          ]
+        ],
+        "at": "cap5_guerra",
+        "phase": [
+          0.4,
+          0.95
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "Brattahlíð",
+        "lon": -45.5,
+        "lat": 61.15,
+        "major": false,
+        "at": "cap1_estopim",
+        "phase": 0.85
+      },
+      {
+        "name": "Copenhague",
+        "lon": 12.57,
+        "lat": 55.68,
+        "major": true,
+        "at": "cap3_kiel",
+        "phase": 0.03
+      },
+      {
+        "name": "Kiel",
+        "lon": 10.13,
+        "lat": 54.32,
+        "major": false,
+        "at": "cap3_kiel",
+        "phase": 0.08
+      },
+      {
+        "name": "Reykjavík",
+        "lon": -21.9,
+        "lat": 64.15,
+        "major": false,
+        "at": "cap3_kiel",
+        "phase": 0.76
+      },
+      {
+        "name": "Nuuk",
+        "lon": -51.7,
+        "lat": 64.18,
+        "major": true,
+        "at": "cap3_kiel",
+        "phase": 0.95
+      },
+      {
+        "name": "Myggbukta",
+        "lon": -21.6,
+        "lat": 73.5,
+        "major": false,
+        "at": "cap4_haia",
+        "phase": 0.36
+      },
+      {
+        "name": "Narsarsuaq",
+        "lon": -45.4,
+        "lat": 61.16,
+        "major": false,
+        "at": "cap5_guerra",
+        "phase": 0.66
+      },
+      {
+        "name": "Thule",
+        "lon": -68.7,
+        "lat": 76.5,
+        "major": true,
+        "at": "cap5_guerra",
+        "phase": 0.9
+      },
+      {
+        "name": "Ilhas Faroé",
+        "lon": -6.8,
+        "lat": 62.0,
+        "major": false,
+        "at": "cap3_kiel",
+        "phase": 0.68
+      }
+    ],
+    "cameraWaypoints": [
+      {
+        "at": "cap3_kiel",
+        "phase": 0.0,
+        "lon": 11.5,
+        "lat": 55.6,
+        "zoom": 1.5
+      },
+      {
+        "at": "cap3_kiel",
+        "phase": 0.4,
+        "lon": 10.0,
+        "lat": 59.5,
+        "zoom": 1.2
+      },
+      {
+        "followRoute": "r_atlantico",
+        "zoom": 1.0
+      },
+      {
+        "at": "cap4_haia",
+        "phase": 0.2,
+        "lon": -16.0,
+        "lat": 70.0,
+        "zoom": 0.92
+      },
+      {
+        "at": "cap4_haia",
+        "phase": 0.7,
+        "lon": -22.0,
+        "lat": 72.5,
+        "zoom": 0.92
+      },
+      {
+        "at": "cap5_guerra",
+        "phase": 0.15,
+        "lon": -35.0,
+        "lat": 63.0,
+        "zoom": 0.78
+      },
+      {
+        "followRoute": "r_eua",
+        "zoom": 0.74
+      },
+      {
+        "at": "cap6_impacto",
+        "phase": 0.4,
+        "lon": -35.0,
+        "lat": 62.0,
+        "zoom": 0.55
+      },
+      {
+        "at": "cap7_conclusao",
+        "phase": 0.2,
+        "lon": -38.0,
+        "lat": 66.0,
+        "zoom": 0.58
+      }
+    ],
+    "dataFile": "maps_world.js",
+    "homelandPolygon": [
+      [
+        -55.0,
+        59.5
+      ],
+      [
+        -20.0,
+        59.5
+      ],
+      [
+        -20.0,
+        83.0
+      ],
+      [
+        -55.0,
+        83.0
+      ]
+    ]
+  },
+  "sfxCues": [
+    {
+      "time": 0.55,
+      "type": "paper_slide",
+      "gain": 0.45
+    },
+    {
+      "time": 7.15,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 16.24,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 32.98,
+      "type": "highlighter_swipe",
+      "gain": 0.62
+    },
+    {
+      "time": 34.8,
+      "type": "camera_whoosh",
+      "gain": 0.52
+    },
+    {
+      "time": 54.22,
+      "type": "stamp_tick",
+      "gain": 0.48
+    },
+    {
+      "time": 76.85,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 96.79,
+      "type": "highlighter_swipe",
+      "gain": 0.52
+    },
+    {
+      "time": 132.67,
+      "type": "paper_slide",
+      "gain": 0.55
+    }
+  ]
+}

@@ -1,0 +1,888 @@
+{
+  "id": "guerra_da_coreia",
+  "youtubeTitle": "Guerra da Coreia (1950-1953)",
+  "playlist": "Grandes Guerras",
+  "portrait": {
+    "filename": "kim_il_sung_cutout.png",
+    "prompt": "Retrato histórico de Kim Il-sung por volta de 1950, aos 38 anos, busto em três quartos, rosto redondo, cabelo escuro e curto penteado para trás, expressão séria e determinada, túnica militar de estilo soviético com gola alta fechada e dragonas, uma única medalha no peito. Estilo de fotografia editorial de imprensa do século XX retocada, em halftone sépia documental com grão de arquivo, iluminação lateral suave, contornos nítidos e limpos para recorte. Fundo branco sólido puro (#FFFFFF) com margens amplas e limpas, sem texto, sem borda, sem moldura, sem sombra no fundo, sem marca d'água."
+  },
+  "thumbnail": {
+    "badge": "1950–1953",
+    "line1": "A GUERRA QUE",
+    "line2": "NUNCA ACABOU",
+    "subline": "Guerra da Coreia em mapas"
+  },
+  "narrationSegments": [
+    {
+      "id": "cap1_estopim",
+      "start": 0.65,
+      "rate": "+0%",
+      "text": "Em 1945, com a derrota do Japão, a Coreia foi cortada ao meio por uma linha reta no mapa: o paralelo 38. Ao norte, os soviéticos. Ao sul, os americanos. Cinco anos depois, sobre essa mesma linha, a paz acabou."
+    },
+    {
+      "id": "cap2_virada",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "Na madrugada de 25 de junho de 1950, Kim Il-sung, com o aval de Stálin, mandou seus tanques cruzarem o paralelo. Parecia uma guerra entre irmãos. Era o primeiro grande confronto armado da Guerra Fria."
+    },
+    {
+      "id": "cap3_invasao",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "Da fronteira, os blindados desceram direto até Seul, que caiu em três dias. A ONU enviou tropas lideradas pelos Estados Unidos, mas o avanço seguiu para o sul, passou por Taejon e se espalhou pelo sudoeste, até encurralar os defensores num canto da península: o perímetro de Pusan."
+    },
+    {
+      "id": "cap4_incheon",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "Enquanto Pusan resistia, uma frota contornou a península pelo oeste e, em 15 de setembro, o general MacArthur desembarcou em Incheon, atrás das linhas inimigas. Cercado, o Norte recuou. As tropas da ONU retomaram Seul, cruzaram o paralelo, tomaram Pyongyang e subiram até o rio Yalu, na fronteira com a China."
+    },
+    {
+      "id": "cap5_china",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "Na margem do Yalu, a guerra virou de novo. Centenas de milhares de soldados chineses cruzaram o rio e empurraram a ONU de volta para o sul. Pyongyang caiu. Seul caiu outra vez. Só com um contra-ataque, em 1951, a frente voltou a parar perto do paralelo 38."
+    },
+    {
+      "id": "cap6_impacto",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "Ali, de costa a costa, a guerra se enterrou em trincheiras e colinas por mais dois anos, enquanto bombardeios arrasavam as cidades do Norte. No fim, cerca de três milhões de pessoas tinham morrido, boa parte delas civis."
+    },
+    {
+      "id": "cap7_conclusao",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "Em 27 de julho de 1953, em Panmunjom, foi assinado um armistício, não um tratado de paz. A fronteira ficou quase onde tudo começou, agora cercada por uma zona desmilitarizada. Assim terminou a Guerra da Coreia: sem vencedores, e com duas Coreias que até hoje nunca assinaram a paz."
+    }
+  ],
+  "assets": {
+    "documentStamp": "URGENTE",
+    "documentTitle": "Resolução 83 do Conselho de Segurança da ONU",
+    "documentExcerpt": "Recomenda que os membros das Nações Unidas prestem à República da Coreia a assistência necessária para repelir o ataque armado e restaurar a paz e a segurança internacionais na região.",
+    "documentMeta": "Nova York · 27 de junho de 1950"
+  },
+  "acts": {
+    "act1": {
+      "atlasHeader": "ATLAS DA GUERRA FRIA · PENÍNSULA COREANA",
+      "regionLabel": "PENÍNSULA COREANA",
+      "coordinates": "38°00′N · 127°00′E",
+      "bigYear": "1950",
+      "caption": "O paralelo 38 divide a Coreia desde 1945",
+      "callout": {
+        "kicker": "1945",
+        "headline": "UMA LINHA RETA NO MAPA",
+        "sub": "Soviéticos ao norte, americanos ao sul"
+      }
+    },
+    "act2": {
+      "initialTag": "O QUE PARECIA",
+      "initialName": "GUERRA CIVIL",
+      "finalName": "GUERRA FRIA",
+      "roleTag": "KIM IL-SUNG · LÍDER DA COREIA DO NORTE"
+    },
+    "act3": {
+      "mapHeader": "GUERRA DA COREIA · 1950–1953",
+      "mapTitle": "A guerra que desceu e subiu a península",
+      "legendAttacker": "Coreia do Norte e China",
+      "legendTerritory": "Áreas tomadas pelo Norte e pela China",
+      "legendRoutes": "Ofensivas principais",
+      "legendDashed": "Desembarque, ruptura e linha de frente",
+      "finalTitle": "DUAS COREIAS",
+      "finalSubtitle": "Um armistício, nenhum tratado de paz",
+      "endDocStamp": "ARMISTÍCIO",
+      "endDocTitle": "Acordo de Armistício Coreano",
+      "endDocExcerpt": "Cessação completa de todas as hostilidades na Coreia por todas as forças armadas sob controle dos signatários, até que se alcance uma solução pacífica definitiva.",
+      "endDocMeta": "Panmunjom · 27 de julho de 1953",
+      "yearStart": 1950,
+      "yearEnd": 1953,
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "25 JUN 1950",
+          "headline": "SEUL CAI EM 3 DIAS",
+          "sub": "A ONU autoriza a defesa do Sul: 16 países enviam tropas de combate",
+          "at": "cap3_invasao",
+          "phase": [
+            0.15,
+            0.6
+          ]
+        },
+        {
+          "style": "note",
+          "kicker": "15 SET 1950",
+          "headline": "DESEMBARQUE EM INCHEON",
+          "sub": "Cerca de 75 mil soldados e 260 navios atrás das linhas inimigas",
+          "at": "cap4_incheon",
+          "phase": [
+            0.1,
+            0.5
+          ]
+        },
+        {
+          "style": "note",
+          "kicker": "OUT–NOV 1950",
+          "headline": "A CHINA ENTRA NA GUERRA",
+          "sub": "Centenas de milhares de soldados cruzam o rio Yalu",
+          "at": "cap5_china",
+          "phase": [
+            0.1,
+            0.55
+          ]
+        },
+        {
+          "style": "stat",
+          "kicker": "1950–1953",
+          "headline": "~3 MILHÕES DE MORTOS",
+          "sub": "Estimativas somam militares e civis do Norte e do Sul",
+          "at": "cap6_impacto",
+          "phase": [
+            0.45,
+            0.95
+          ]
+        },
+        {
+          "style": "note",
+          "kicker": "27 JUL 1953",
+          "headline": "ARMISTÍCIO DE PANMUNJOM",
+          "sub": "Zona desmilitarizada: ~4 km de largura e ~250 km de extensão",
+          "at": "cap7_conclusao",
+          "phase": [
+            0.05,
+            0.55
+          ]
+        }
+      ]
+    }
+  },
+  "map": {
+    "focusCountry": "South Korea",
+    "projection": {
+      "minLon": 119,
+      "maxLon": 135,
+      "minLat": 31,
+      "maxLat": 44
+    },
+    "focusPoint": {
+      "lon": 127.0,
+      "lat": 38.0
+    },
+    "camera": {
+      "startLon": 127.2,
+      "startLat": 38.1,
+      "startZoom": 4.2,
+      "focusZoom": 2.4,
+      "act3StartLon": 126.6,
+      "act3StartLat": 38.2,
+      "act3StartZoom": 1.3,
+      "endLon": 127.5,
+      "endLat": 38.0,
+      "endZoom": 0.62
+    },
+    "geoJourney": [
+      "Paralelo 38",
+      "Pyongyang",
+      "Seul",
+      "Taejon",
+      "Sudoeste da Coreia",
+      "Perímetro de Pusan",
+      "Costa oeste / Mar Amarelo",
+      "Incheon",
+      "Seul",
+      "Pyongyang",
+      "Rio Yalu",
+      "Fronteira com a China",
+      "Seul",
+      "Paralelo 38",
+      "Panmunjom / Zona Desmilitarizada"
+    ],
+    "mountainBelts": [
+      {
+        "lon": 128.7,
+        "lat": 37.3,
+        "rx": 28,
+        "ry": 95,
+        "rot": 0.35,
+        "label": "Montes Taebaek"
+      },
+      {
+        "lon": 127.0,
+        "lat": 40.4,
+        "rx": 70,
+        "ry": 26,
+        "rot": -0.4,
+        "label": "Montes Nangnim"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "Mar Amarelo",
+        "lon": 124.0,
+        "lat": 36.4,
+        "size": 16,
+        "italic": true
+      },
+      {
+        "text": "Mar do Japão",
+        "lon": 131.2,
+        "lat": 39.4,
+        "size": 16,
+        "italic": true
+      },
+      {
+        "text": "Estreito da Coreia",
+        "lon": 129.4,
+        "lat": 34.2,
+        "size": 12,
+        "italic": true
+      },
+      {
+        "text": "Rio Yalu",
+        "lon": 125.6,
+        "lat": 40.75,
+        "size": 12,
+        "italic": true
+      },
+      {
+        "text": "PARALELO 38",
+        "lon": 128.9,
+        "lat": 38.0,
+        "size": 13,
+        "italic": false
+      },
+      {
+        "text": "CHINA",
+        "lon": 123.5,
+        "lat": 42.2,
+        "size": 18,
+        "italic": false
+      },
+      {
+        "text": "JAPÃO",
+        "lon": 132.4,
+        "lat": 34.2,
+        "size": 16,
+        "italic": false
+      }
+    ],
+    "territories": [
+      {
+        "id": "t_norte",
+        "label": "Coreia do Norte",
+        "year": "1950",
+        "role": "attacker",
+        "revealDir": "fade",
+        "countries": [
+          "North Korea"
+        ],
+        "at": "cap3_invasao",
+        "phase": [
+          0.0,
+          0.25
+        ]
+      },
+      {
+        "id": "t_sul_ocupado_centro",
+        "label": "Ocupação do Norte",
+        "year": "jun–jul 1950",
+        "role": "attacked",
+        "revealDir": "south",
+        "countries": [
+          "South Korea"
+        ],
+        "clipBounds": {
+          "minLon": 124.0,
+          "maxLon": 132.0,
+          "minLat": 35.9,
+          "maxLat": 39.0
+        },
+        "at": "cap3_invasao",
+        "phase": [
+          0.12,
+          0.55
+        ]
+      },
+      {
+        "id": "t_sul_ocupado_sudoeste",
+        "label": "Ocupação do sudoeste",
+        "year": "jul–ago 1950",
+        "role": "attacked",
+        "revealDir": "south",
+        "countries": [
+          "South Korea"
+        ],
+        "clipBounds": {
+          "minLon": 124.0,
+          "maxLon": 128.2,
+          "minLat": 33.0,
+          "maxLat": 36.0
+        },
+        "at": "cap3_invasao",
+        "phase": [
+          0.55,
+          0.85
+        ]
+      },
+      {
+        "id": "t_pusan",
+        "label": "Perímetro de Pusan",
+        "year": "ago–set 1950",
+        "role": "allied",
+        "revealDir": "fade",
+        "countries": [
+          "South Korea"
+        ],
+        "clipBounds": {
+          "minLon": 128.2,
+          "maxLon": 130.0,
+          "minLat": 34.5,
+          "maxLat": 36.1
+        },
+        "at": "cap3_invasao",
+        "phase": [
+          0.8,
+          1.0
+        ]
+      },
+      {
+        "id": "t_sul_retomado",
+        "label": "Sul retomado pela ONU",
+        "year": "set 1950",
+        "role": "allied",
+        "revealDir": "north",
+        "countries": [
+          "South Korea"
+        ],
+        "at": "cap4_incheon",
+        "phase": [
+          0.4,
+          0.7
+        ]
+      },
+      {
+        "id": "t_norte_onu",
+        "label": "Avanço da ONU",
+        "year": "out–nov 1950",
+        "role": "allied",
+        "revealDir": "north",
+        "countries": [
+          "North Korea"
+        ],
+        "at": "cap4_incheon",
+        "phase": [
+          0.68,
+          1.0
+        ]
+      },
+      {
+        "id": "t_china",
+        "label": "China",
+        "year": "out 1950",
+        "role": "attacker",
+        "revealDir": "fade",
+        "countries": [
+          "China"
+        ],
+        "at": "cap5_china",
+        "phase": [
+          0.05,
+          0.3
+        ]
+      },
+      {
+        "id": "t_norte_retomado",
+        "label": "Contraofensiva chinesa",
+        "year": "nov–dez 1950",
+        "role": "attacked",
+        "revealDir": "south",
+        "countries": [
+          "North Korea"
+        ],
+        "at": "cap5_china",
+        "phase": [
+          0.2,
+          0.55
+        ]
+      },
+      {
+        "id": "t_seul_cai",
+        "label": "Seul cai de novo",
+        "year": "jan 1951",
+        "role": "attacked",
+        "revealDir": "south",
+        "countries": [
+          "South Korea"
+        ],
+        "clipBounds": {
+          "minLon": 124.0,
+          "maxLon": 132.0,
+          "minLat": 36.9,
+          "maxLat": 39.0
+        },
+        "at": "cap5_china",
+        "phase": [
+          0.5,
+          0.72
+        ]
+      },
+      {
+        "id": "t_sul_reconquista",
+        "label": "Contra-ataque da ONU",
+        "year": "mar 1951",
+        "role": "allied",
+        "revealDir": "north",
+        "countries": [
+          "South Korea"
+        ],
+        "at": "cap5_china",
+        "phase": [
+          0.8,
+          1.0
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "r_invasao",
+        "label": "Invasão do Norte (jun 1950)",
+        "style": "solid",
+        "points": [
+          [
+            125.75,
+            39.02
+          ],
+          [
+            126.2,
+            38.45
+          ],
+          [
+            126.55,
+            37.97
+          ],
+          [
+            126.98,
+            37.57
+          ],
+          [
+            127.0,
+            37.27
+          ],
+          [
+            127.38,
+            36.35
+          ],
+          [
+            127.9,
+            36.1
+          ],
+          [
+            128.25,
+            35.95
+          ]
+        ],
+        "at": "cap3_invasao",
+        "phase": [
+          0.05,
+          0.6
+        ]
+      },
+      {
+        "id": "r_sudoeste",
+        "label": "Avanço pelo sudoeste (jul 1950)",
+        "style": "dashed",
+        "points": [
+          [
+            127.38,
+            36.35
+          ],
+          [
+            127.05,
+            35.8
+          ],
+          [
+            126.85,
+            35.16
+          ],
+          [
+            127.3,
+            34.95
+          ],
+          [
+            127.9,
+            35.1
+          ],
+          [
+            128.3,
+            35.2
+          ]
+        ],
+        "at": "cap3_invasao",
+        "phase": [
+          0.5,
+          0.85
+        ]
+      },
+      {
+        "id": "r_incheon",
+        "label": "Desembarque em Incheon (set 1950)",
+        "style": "dashed",
+        "points": [
+          [
+            129.05,
+            35.1
+          ],
+          [
+            128.2,
+            34.55
+          ],
+          [
+            127.0,
+            34.25
+          ],
+          [
+            126.1,
+            34.4
+          ],
+          [
+            125.7,
+            35.4
+          ],
+          [
+            125.9,
+            36.6
+          ],
+          [
+            126.6,
+            37.45
+          ]
+        ],
+        "at": "cap4_incheon",
+        "phase": [
+          0.05,
+          0.38
+        ]
+      },
+      {
+        "id": "r_ruptura",
+        "label": "Ruptura de Pusan",
+        "style": "dashed",
+        "points": [
+          [
+            128.6,
+            35.9
+          ],
+          [
+            128.0,
+            36.2
+          ],
+          [
+            127.4,
+            36.45
+          ],
+          [
+            127.1,
+            36.9
+          ],
+          [
+            127.0,
+            37.25
+          ]
+        ],
+        "at": "cap4_incheon",
+        "phase": [
+          0.35,
+          0.58
+        ]
+      },
+      {
+        "id": "r_norte",
+        "label": "Avanço da ONU até o Yalu (out 1950)",
+        "style": "solid",
+        "points": [
+          [
+            126.6,
+            37.45
+          ],
+          [
+            126.98,
+            37.57
+          ],
+          [
+            126.55,
+            37.97
+          ],
+          [
+            126.2,
+            38.45
+          ],
+          [
+            125.75,
+            39.02
+          ],
+          [
+            125.67,
+            39.62
+          ],
+          [
+            125.3,
+            40.1
+          ],
+          [
+            125.0,
+            40.45
+          ]
+        ],
+        "at": "cap4_incheon",
+        "phase": [
+          0.45,
+          0.95
+        ]
+      },
+      {
+        "id": "r_china",
+        "label": "Ofensiva chinesa (nov 1950–jan 1951)",
+        "style": "solid",
+        "points": [
+          [
+            124.9,
+            40.95
+          ],
+          [
+            125.3,
+            40.35
+          ],
+          [
+            125.67,
+            39.62
+          ],
+          [
+            125.75,
+            39.02
+          ],
+          [
+            126.2,
+            38.45
+          ],
+          [
+            126.55,
+            37.97
+          ],
+          [
+            126.98,
+            37.57
+          ],
+          [
+            127.3,
+            37.05
+          ]
+        ],
+        "at": "cap5_china",
+        "phase": [
+          0.1,
+          0.72
+        ]
+      },
+      {
+        "id": "r_contra",
+        "label": "Contra-ataque da ONU (1951)",
+        "style": "dashed",
+        "points": [
+          [
+            127.3,
+            36.95
+          ],
+          [
+            127.1,
+            37.35
+          ],
+          [
+            127.0,
+            37.65
+          ],
+          [
+            127.2,
+            38.05
+          ],
+          [
+            127.4,
+            38.25
+          ]
+        ],
+        "at": "cap5_china",
+        "phase": [
+          0.78,
+          1.0
+        ]
+      },
+      {
+        "id": "r_frente",
+        "label": "Linha de frente (1951–1953)",
+        "style": "dashed",
+        "points": [
+          [
+            126.1,
+            37.75
+          ],
+          [
+            126.68,
+            37.96
+          ],
+          [
+            127.1,
+            38.25
+          ],
+          [
+            127.6,
+            38.3
+          ],
+          [
+            128.1,
+            38.35
+          ],
+          [
+            128.4,
+            38.6
+          ]
+        ],
+        "at": "cap6_impacto",
+        "phase": [
+          0.05,
+          0.45
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "Pyongyang",
+        "lon": 125.75,
+        "lat": 39.02,
+        "major": true,
+        "at": "cap3_invasao",
+        "phase": 0.02
+      },
+      {
+        "name": "Seul",
+        "lon": 126.98,
+        "lat": 37.57,
+        "major": true,
+        "at": "cap3_invasao",
+        "phase": 0.18
+      },
+      {
+        "name": "Taejon",
+        "lon": 127.38,
+        "lat": 36.35,
+        "major": false,
+        "at": "cap3_invasao",
+        "phase": 0.5
+      },
+      {
+        "name": "Pusan",
+        "lon": 129.05,
+        "lat": 35.1,
+        "major": true,
+        "at": "cap3_invasao",
+        "phase": 0.85
+      },
+      {
+        "name": "Incheon",
+        "lon": 126.6,
+        "lat": 37.45,
+        "major": false,
+        "at": "cap4_incheon",
+        "phase": 0.25
+      },
+      {
+        "name": "Sinuiju",
+        "lon": 124.4,
+        "lat": 40.1,
+        "major": false,
+        "at": "cap4_incheon",
+        "phase": 0.88
+      },
+      {
+        "name": "Panmunjom",
+        "lon": 126.68,
+        "lat": 37.96,
+        "major": true,
+        "at": "cap7_conclusao",
+        "phase": 0.1
+      }
+    ],
+    "cameraWaypoints": [
+      {
+        "at": "cap3_invasao",
+        "phase": 0.0,
+        "lon": 126.6,
+        "lat": 38.2,
+        "zoom": 1.3
+      },
+      {
+        "followRoute": "r_invasao",
+        "zoom": 1.25
+      },
+      {
+        "at": "cap3_invasao",
+        "phase": 0.9,
+        "lon": 128.4,
+        "lat": 35.6,
+        "zoom": 1.22
+      },
+      {
+        "at": "cap4_incheon",
+        "phase": 0.08,
+        "lon": 127.6,
+        "lat": 35.1,
+        "zoom": 1.12
+      },
+      {
+        "followRoute": "r_incheon",
+        "zoom": 1.08
+      },
+      {
+        "followRoute": "r_norte",
+        "zoom": 1.0
+      },
+      {
+        "at": "cap4_incheon",
+        "phase": 0.97,
+        "lon": 125.4,
+        "lat": 40.0,
+        "zoom": 0.96
+      },
+      {
+        "at": "cap5_china",
+        "phase": 0.08,
+        "lon": 125.3,
+        "lat": 40.3,
+        "zoom": 0.94
+      },
+      {
+        "followRoute": "r_china",
+        "zoom": 0.9
+      },
+      {
+        "at": "cap5_china",
+        "phase": 0.92,
+        "lon": 127.1,
+        "lat": 37.7,
+        "zoom": 0.88
+      },
+      {
+        "at": "cap6_impacto",
+        "phase": 0.45,
+        "lon": 127.6,
+        "lat": 38.3,
+        "zoom": 0.66
+      },
+      {
+        "at": "cap7_conclusao",
+        "phase": 0.3,
+        "lon": 127.5,
+        "lat": 38.0,
+        "zoom": 0.62
+      }
+    ]
+  },
+  "youtubeDescription": "TÍTULOS SUGERIDOS:\n1. Guerra da Coreia (1950-1953)\n2. Guerra da Coreia: a guerra que nunca terminou\n3. Como uma linha no mapa dividiu a Coreia até hoje\n\n====================================================================\nDESCRIÇÃO BASE:\n====================================================================\n\nEm 1945, uma linha reta no mapa cortou a Coreia ao meio. Cinco anos depois, ela virou o primeiro grande campo de batalha da Guerra Fria, e até hoje nenhum tratado de paz foi assinado.\n\nNeste vídeo, acompanhamos a Guerra da Coreia pelo mapa, de cima a baixo da península:\n\n• O paralelo 38: soviéticos ao norte, americanos ao sul\n• 25 de junho de 1950: Kim Il-sung cruza a fronteira e Seul cai em três dias\n• O perímetro de Pusan, último canto livre do Sul\n• O desembarque de MacArthur em Incheon e o avanço da ONU até o rio Yalu\n• A entrada da China, que empurra a guerra de volta para o sul\n• Dois anos de trincheiras e cerca de 3 milhões de mortos\n• O armistício de Panmunjom (1953) e a zona desmilitarizada que separa as duas Coreias até hoje\n\nUma guerra sem vencedores, que terminou quase exatamente onde começou e nunca acabou oficialmente.\n\n📍 Linhas de Fronteira: guerras, impérios e geopolítica em mapas.\nSe você curte história contada pelo mapa, inscreva-se, ative o sininho e comente qual guerra você quer ver na próxima viagem pelo mapa.\n\n#GuerraDaCoreia #Coreia #GuerraFria #CoreiaDoNorte #CoreiaDoSul #História #Geopolítica #Mapas #LinhasDeFronteira #Shorts"
+}
