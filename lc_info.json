@@ -1,23 +1,21 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-13T08:49:57",
-  "updatedAtLabel": "13/12/2026 às 08:49",
+  "updatedAt": "2026-12-13T08:51:43",
+  "updatedAtLabel": "13/12/2026 às 08:51",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-13T09:19:19",
-    "nextSyncLabel": "09:19",
-    "lastTrigger": "agendado",
-    "onDemand": true
+    "nextSyncAt": "2026-12-13T09:21:43",
+    "nextSyncLabel": "09:21"
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 24110,
+    "views": 24111,
     "followers": 97,
     "likes": 1064,
     "comments": 12,
@@ -32,17 +30,17 @@
       "style": "Editorial Vox · Mapas Reais 2.5D",
       "format": "9:16 Full HD · 30fps",
       "voiceSystem": "PT-BR Neural (Antonio) + Trilha & SFX",
-      "videosReady": 29,
-      "totalDurationSec": 2868.1,
-      "queueDone": 25,
+      "videosReady": 30,
+      "totalDurationSec": 2999.3,
+      "queueDone": 26,
       "queueTotal": 92,
-      "queueLabel": "25/92 calendário",
+      "queueLabel": "26/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "13/12/2026 às 08:49",
+        "collectedAt": "13/12/2026 às 08:51",
         "totals": {
           "followers": 83,
-          "views": 16589,
+          "views": 16590,
           "likes": 813,
           "comments": 7,
           "posts": 44,
@@ -117,8 +115,7 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "13/12/2026 08:49",
-            "apiOkAt": "2026-12-13T08:49:32"
+            "syncedAt": "13/12/2026 08:51"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,7 +124,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 49,
-            "views": 9148,
+            "views": 9149,
             "likes": 459,
             "comments": 1,
             "posts": 10,
@@ -154,7 +151,7 @@
                 "id": "18020025089987513",
                 "title": "📍 A maior ilha do mundo fica na América do Norte, mas faz parte de um pequeno reino europe",
                 "publishedAt": "2026-12-12",
-                "views": 1270,
+                "views": 1271,
                 "likes": 57,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/Dg2o1bePidh/"
@@ -188,15 +185,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 08:49",
-            "apiOkAt": "2026-12-13T08:49:32",
-            "publicCheck": {
-              "followers": 45,
-              "likes": null,
-              "posts": 10,
-              "views": null,
-              "checkedAt": "13/12/2026 08:49"
-            }
+            "syncedAt": "13/12/2026 08:51"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -272,19 +261,17 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "13/12/2026 08:49",
-            "apiOkAt": "2026-12-13T08:49:32",
-            "publicCheck": {
-              "followers": 15,
-              "likes": 140,
-              "posts": 9,
-              "views": null,
-              "checkedAt": "13/12/2026 08:49"
-            }
+            "syncedAt": "13/12/2026 08:51"
           }
         }
       },
       "recentEpisodes": [
+        {
+          "id": "imperio_persa",
+          "title": "Como surgiu o Império Persa",
+          "duration": 131.26,
+          "sizeLabel": "191.64 MB"
+        },
         {
           "id": "a_divisao_da_coreia",
           "title": "Como foi a divisão da Coreia",
@@ -308,12 +295,6 @@
           "title": "Como surgiu o Império Espanhol",
           "duration": 122.7,
           "sizeLabel": "98.15 MB"
-        },
-        {
-          "id": "guerra_da_coreia",
-          "title": "Guerra da Coreia (1950-1953)",
-          "duration": 133.69,
-          "sizeLabel": "172.59 MB"
         }
       ]
     },
@@ -332,7 +313,7 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "13/12/2026 às 08:49",
+        "collectedAt": "13/12/2026 às 08:51",
         "totals": {
           "followers": 14,
           "views": 7521,
@@ -383,8 +364,7 @@
                 "url": "https://www.youtube.com/watch?v=YgV527E-ORI"
               }
             ],
-            "syncedAt": "13/12/2026 08:49",
-            "apiOkAt": "2026-12-13T08:49:32"
+            "syncedAt": "13/12/2026 08:51"
           },
           "instagram": {
             "platform": "instagram",
@@ -427,15 +407,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 08:49",
-            "apiOkAt": "2026-12-13T08:49:32",
-            "publicCheck": {
-              "followers": 2,
-              "likes": null,
-              "posts": 3,
-              "views": null,
-              "checkedAt": "13/12/2026 08:49"
-            }
+            "syncedAt": "13/12/2026 08:51"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -481,15 +453,7 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "13/12/2026 08:49",
-            "apiOkAt": "2026-12-13T08:49:32",
-            "publicCheck": {
-              "followers": 2,
-              "likes": 41,
-              "posts": 3,
-              "views": null,
-              "checkedAt": "13/12/2026 08:49"
-            }
+            "syncedAt": "13/12/2026 08:51"
           }
         }
       },
