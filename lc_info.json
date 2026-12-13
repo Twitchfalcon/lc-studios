@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-13T09:19:54",
-  "updatedAtLabel": "13/12/2026 às 09:19",
+  "updatedAt": "2026-12-13T09:50:04",
+  "updatedAtLabel": "13/12/2026 às 09:50",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-13T09:49:49",
-    "nextSyncLabel": "09:49",
+    "nextSyncAt": "2026-12-13T10:19:19",
+    "nextSyncLabel": "10:19",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 24291,
+    "views": 24395,
     "followers": 97,
-    "likes": 1067,
+    "likes": 1074,
     "comments": 12,
     "onlineApis": 6
   },
@@ -39,11 +39,11 @@
       "queueLabel": "26/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "13/12/2026 às 09:19",
+        "collectedAt": "13/12/2026 às 09:49",
         "totals": {
           "followers": 83,
-          "views": 16593,
-          "likes": 813,
+          "views": 16604,
+          "likes": 814,
           "comments": 7,
           "posts": 45,
           "onlineCount": 3,
@@ -57,8 +57,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 19,
-            "views": 5837,
-            "likes": 214,
+            "views": 5847,
+            "likes": 215,
             "comments": 0,
             "posts": 26,
             "topContent": [
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "13/12/2026 09:19",
-            "apiOkAt": "2026-12-13T09:19:30"
+            "syncedAt": "13/12/2026 09:49",
+            "apiOkAt": "2026-12-13T09:49:39"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,7 +127,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 49,
-            "views": 9150,
+            "views": 9151,
             "likes": 459,
             "comments": 1,
             "posts": 10,
@@ -154,7 +154,7 @@
                 "id": "18020025089987513",
                 "title": "📍 A maior ilha do mundo fica na América do Norte, mas faz parte de um pequeno reino europe",
                 "publishedAt": "2026-12-12",
-                "views": 1272,
+                "views": 1273,
                 "likes": 57,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/Dg2o1bePidh/"
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 09:19",
-            "apiOkAt": "2026-12-13T09:19:30",
+            "syncedAt": "13/12/2026 09:49",
+            "apiOkAt": "2026-12-13T09:49:39",
             "publicCheck": {
               "followers": 45,
               "likes": null,
               "posts": 10,
               "views": null,
-              "checkedAt": "13/12/2026 09:19"
+              "checkedAt": "13/12/2026 09:50"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "13/12/2026 09:19",
-            "apiOkAt": "2026-12-13T09:19:30",
+            "syncedAt": "13/12/2026 09:49",
+            "apiOkAt": "2026-12-13T09:49:39",
             "publicCheck": {
               "followers": 15,
               "likes": 140,
               "posts": 9,
               "views": null,
-              "checkedAt": "13/12/2026 09:19"
+              "checkedAt": "13/12/2026 09:50"
             }
           }
         }
@@ -332,13 +332,13 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "13/12/2026 às 09:19",
+        "collectedAt": "13/12/2026 às 09:49",
         "totals": {
           "followers": 14,
-          "views": 7698,
-          "likes": 254,
+          "views": 7791,
+          "likes": 260,
           "comments": 5,
-          "posts": 10,
+          "posts": 11,
           "onlineCount": 3,
           "publicCount": 0
         },
@@ -350,8 +350,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 9,
-            "views": 5280,
-            "likes": 129,
+            "views": 5359,
+            "likes": 131,
             "comments": 2,
             "posts": 4,
             "topContent": [
@@ -386,14 +386,14 @@
                 "id": "BSIHeAtjvBU",
                 "title": "Para que serve o furo da tampa da caneta?",
                 "publishedAt": "2026-12-13",
-                "views": 177,
-                "likes": 4,
+                "views": 256,
+                "likes": 6,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
               }
             ],
-            "syncedAt": "13/12/2026 09:19",
-            "apiOkAt": "2026-12-13T09:19:30"
+            "syncedAt": "13/12/2026 09:49",
+            "apiOkAt": "2026-12-13T09:49:39"
           },
           "instagram": {
             "platform": "instagram",
@@ -402,10 +402,10 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 3,
-            "views": 1515,
-            "likes": 84,
+            "views": 1528,
+            "likes": 88,
             "comments": 0,
-            "posts": 3,
+            "posts": 4,
             "topContent": [
               {
                 "id": "18195226501408027",
@@ -426,6 +426,15 @@
                 "url": "https://www.instagram.com/reel/DgtYkQ2oPhI/"
               },
               {
+                "id": "18100556888134496",
+                "title": "📌 O furo da tampa da caneta não tem nada a ver com a tinta.",
+                "publishedAt": "2026-12-13",
+                "views": 13,
+                "likes": 4,
+                "comments": 0,
+                "url": "https://www.instagram.com/reel/Dg43u1Ho47h/"
+              },
+              {
                 "id": "18168627496537435",
                 "title": "📌 Você nunca ouviu a sua própria voz do jeito que o resto do mundo escuta.",
                 "publishedAt": "2026-12-11",
@@ -436,14 +445,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 09:19",
-            "apiOkAt": "2026-12-13T09:19:30",
+            "syncedAt": "13/12/2026 09:49",
+            "apiOkAt": "2026-12-13T09:49:39",
             "publicCheck": {
               "followers": 2,
               "likes": null,
-              "posts": 3,
+              "posts": 4,
               "views": null,
-              "checkedAt": "13/12/2026 09:19"
+              "checkedAt": "13/12/2026 09:50"
             }
           },
           "tiktok": {
@@ -453,7 +462,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 2,
-            "views": 903,
+            "views": 904,
             "likes": 41,
             "comments": 3,
             "shares": 1,
@@ -463,7 +472,7 @@
                 "id": "7718087999182900481",
                 "title": "✂️ Todo flamingo nasce cinza. O rosa ele ainda vai ter que comer. A cor vem dos carotenoid",
                 "publishedAt": "2026-12-11",
-                "views": 551,
+                "views": 552,
                 "likes": 20,
                 "comments": 2,
                 "shares": 0,
@@ -490,14 +499,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "13/12/2026 09:19",
-            "apiOkAt": "2026-12-13T09:19:30",
+            "syncedAt": "13/12/2026 09:49",
+            "apiOkAt": "2026-12-13T09:49:39",
             "publicCheck": {
               "followers": 2,
               "likes": 41,
               "posts": 3,
               "views": null,
-              "checkedAt": "13/12/2026 09:19"
+              "checkedAt": "13/12/2026 09:50"
             }
           }
         }
