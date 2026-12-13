@@ -1,0 +1,35 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@800;900&display=swap" rel="stylesheet">
+<style>html,body{margin:0;background:transparent}</style></head>
+<body>
+<div id="a" style="width:1024px;height:1024px"></div>
+<div id="w" style="width:1800px;height:640px"></div>
+<script src="common.js"></script>
+<script>
+document.fonts.load('900 48px Nunito').then(() => {
+  // AVATAR 1024x1024 (circular-safe para YouTube/TikTok/Instagram)
+  document.getElementById('a').innerHTML = `<svg xmlns="${NS}" width="1024" height="1024" viewBox="0 0 1024 1024">
+    ${defs()}
+    <rect width="1024" height="1024" fill="url(#boardGrad)"/>
+    <rect width="1024" height="1024" fill="url(#gloss)"/>
+    <circle cx="512" cy="512" r="478" fill="none" stroke="${C.frame}" stroke-width="26"/>
+    <circle cx="512" cy="512" r="466" fill="none" stroke="${C.ink}" stroke-width="6" opacity="0.25"/>
+    ${guy(512, 415, 1.85, 'wow')}
+    ${markerBox(512, 745, 720, 140, C.red, -1.5)}
+    <text x="512" y="766" text-anchor="middle" font-family="Nunito,Arial,sans-serif" font-weight="900" font-size="88" fill="${C.ink}">fatos<tspan fill="${C.red}">na</tspan>lousa</text>
+    <path d="M210,835 Q512,855 814,832" fill="none" stroke="${C.blue}" stroke-width="9" stroke-linecap="round" filter="url(#wob)"/>
+  </svg>`;
+
+  // LOGO HORIZONTAL TRANSPARENTE 1800x640
+  document.getElementById('w').innerHTML = `<svg xmlns="${NS}" width="1800" height="640" viewBox="0 0 1800 640">
+    ${defs()}
+    ${guy(240, 360, 1.75, 'wow')}
+    ${markerBox(1080, 320, 1140, 220, C.red, -1)}
+    <text x="1080" y="352" text-anchor="middle" font-family="Nunito,Arial,sans-serif" font-weight="900" font-size="146" fill="${C.ink}">fatos<tspan fill="${C.red}">na</tspan>lousa</text>
+    <path d="M560,465 Q1080,492 1590,460" fill="none" stroke="${C.blue}" stroke-width="12" stroke-linecap="round" filter="url(#wob)"/>
+  </svg>`;
+
+  document.title = 'ready';
+});
+</script></body></html>

@@ -1,0 +1,489 @@
+{
+  "studio": {
+    "name": "fatosnalousa Studio",
+    "channel_id": "fatosnalousa",
+    "format": "pizarra-blanca",
+    "engine": "canvas2d",
+    "aspect": "9:16",
+    "resolution": "1080x1920",
+    "fps": 30,
+    "language": "pt-BR",
+    "tagline": "Métodos, hábitos, psicologia e números explicados em traço direto na lousa branca."
+  },
+  "channel": {
+    "name": "fatosnalousa",
+    "tagline": "MÉTODOS, HÁBITOS E IDEIAS EM TRAÇO DIRETO",
+    "description": "Bem-vindo ao fatosnalousa — onde métodos, hábitos, números e ideias complexas viram explicações simples em traço direto na lousa branca.\n\nEm menos de 1 minuto, transformamos conceitos de produtividade, psicologia, ciência e dia a dia em esquemas visuais claros: passo a passo, gráficos simples e comparações fáceis de aplicar.\n\nO que você encontra aqui:\n• Métodos práticos e hábitos explicados na lousa;\n• Gráficos, esquemas e lógica simples;\n• Ideias diretas ao ponto, sem enrolação.\n\nInscreva-se no fatosnalousa e entenda qualquer tema em poucos traços.",
+    "avatar": {
+      "url": "/assets/channel_branding/youtube_avatar_800x800.png",
+      "name": "youtube_avatar_800x800.png",
+      "sizeLabel": "352 KB",
+      "dimensions": "800×800 px"
+    },
+    "banner": {
+      "url": "/assets/channel_branding/youtube_banner_2048x1152.png",
+      "name": "youtube_banner_2048x1152.png",
+      "sizeLabel": "554 KB",
+      "dimensions": "2048×1152 px"
+    },
+    "logoHorizontal": {
+      "url": "/assets/channel_branding/fatosnalousa_logo_horizontal.png",
+      "name": "fatosnalousa_logo_horizontal.png",
+      "sizeLabel": "86 KB",
+      "dimensions": "1800×640 px"
+    }
+  },
+  "voice": {
+    "provider": "ElevenLabs",
+    "voice_name": "Muhammad - Warm Brazilian Narrator",
+    "voice_id": "MjS9ecoVZlOFzvnemirW",
+    "model": "eleven_v4",
+    "speed": 1.08,
+    "language": "pt-BR",
+    "tone": "Voz masculina madura, clara, didática e acolhedora — ritmo de conversa inteligente na lousa."
+  },
+  "bible": {
+    "audience": "Público curioso no Brasil (Instagram Reels, YouTube Shorts e TikTok) interessado em mente humana, produtividade prática, hábitos, lógica e mecanismos do dia a dia.",
+    "tone": "Explicação direta de quadro branco: clara, visual, com números concretos, curvas e exemplos do cotidiano — sem enrolação e sem sermão.",
+    "rules": [
+      "Lousa branca melamina brilhante (#f4f6f6) com moldura de alumínio e bandeja de marcadores na base.",
+      "Todo desenho nasce ao vivo sincronizado com a palavra falada (PB.draw) — nunca apenas aparece seco, exceto post-its e ímãs (PB.pop).",
+      "Marcador preto (#1b1f24) para o desenho principal, VERMELHO (#d42630) para o foco do beat, azul (#1f6feb) e verde (#1e8e5a) para comparações e confirmações.",
+      "Sempre mostrar o mecanismo (curva caindo, barras crescendo, setas empurrando, quadrantes) e nunca um slide estático de ícones.",
+      "Post-its amarelos/menta com ímã carregam dados curtos (números, fórmulas, palavras-chave) — no máximo 2 a 3 na lousa ao mesmo tempo.",
+      "Troca de seção feita pelo apagador de feltro (PB.eraseAt) nos 0,6 s antes do corte, limpando abaixo das legendas.",
+      "Legendas escritas em marcador preto no topo (y 200–420) palavra por palavra, com palavra-chave destacada em vermelho.",
+      "Final sem corte seco: segurar imagem final ~1,0 s com movimento leve e fade suave para a cor da lousa (#f4f6f6)."
+    ],
+    "palette": [
+      {
+        "name": "Lousa Branca",
+        "hex": "#f4f6f6",
+        "role": "Superfície principal de melamina com reflexo suave"
+      },
+      {
+        "name": "Marcador Preto",
+        "hex": "#1b1f24",
+        "role": "Traço base, gráficos, personagem e legendas"
+      },
+      {
+        "name": "Marcador Vermelho",
+        "hex": "#d42630",
+        "role": "Foco principal, círculos, caixas e palavra-chave"
+      },
+      {
+        "name": "Marcador Azul",
+        "hex": "#1f6feb",
+        "role": "Segunda ideia, camiseta do personagem e sublinhados"
+      },
+      {
+        "name": "Marcador Verde",
+        "hex": "#1e8e5a",
+        "role": "Solução, checks de acerto e curva positiva"
+      },
+      {
+        "name": "Post-it Amarelo",
+        "hex": "#fff08a",
+        "role": "Notas laterais, fórmulas e números com ímã"
+      },
+      {
+        "name": "Post-it Menta",
+        "hex": "#b9f3d8",
+        "role": "Regras curtas e resumos práticos"
+      },
+      {
+        "name": "Moldura Alumínio",
+        "hex": "#cfd5dc",
+        "role": "Borda da lousa e detalhes estruturais"
+      }
+    ],
+    "kit_primitives": [
+      {
+        "id": "PB.guy",
+        "name": "Personagem da Lousa",
+        "category": "Elenco",
+        "desc": "Boneco desenhado a marcador com camisa azul, expressões (smile, grin, frown, o, wow), piscada e gestos."
+      },
+      {
+        "id": "PB.axes + PB.plot",
+        "name": "Gráfico & Curvas Vivas",
+        "category": "Mecanismo",
+        "desc": "Eixos desenhados à mão e curvas matemáticas (exponencial, esquecimento, U invertido) traçadas ao vivo."
+      },
+      {
+        "id": "PB.bars",
+        "name": "Gráfico de Barras",
+        "category": "Comparação",
+        "desc": "Barras hachuradas em zigue-zague crescendo na palavra certa para comparações tipo 80/20 ou prazos."
+      },
+      {
+        "id": "PB.note + PB.magnet",
+        "name": "Post-it com Ímã",
+        "category": "Destaque",
+        "desc": "Bilhete colorido que gruda na lousa com mola (PB.pop) e leve balanço contínuo (PB.bob)."
+      },
+      {
+        "id": "PB.label + PB.loop",
+        "name": "Caixas & Círculos Vermelhos",
+        "category": "Foco",
+        "desc": "Palavra escrita à mão seguida de caixa ou círculo duplo rabiscado ao redor do ponto-chave."
+      },
+      {
+        "id": "PB.eraseAt",
+        "name": "Apagador de Feltro",
+        "category": "Transição",
+        "desc": "Passa em 3 movimentos apagando o bloco anterior e deixando marcas suaves de quadro usado."
+      }
+    ]
+  },
+  "episodes": [
+    {
+      "id": "ep01-regra-2-minutos",
+      "number": 1,
+      "slug": "teste-pizarra-blanca",
+      "title": "A Regra dos 2 Minutos para vencer a preguiça",
+      "date": "2026-12-13",
+      "status": "piloto_pronto",
+      "format": "pizarra-blanca",
+      "duration_s": 23.82,
+      "words": 69,
+      "resolution": "1080x1920 @ 30fps",
+      "size_mb": 8.3,
+      "video_url": null,
+      "video_url_local": null,
+      "audioMix": {
+        "url": "/assets/audio/ep01_regra_2_minutos_vo.mp3",
+        "name": "ep01_regra_2_minutos_vo.mp3",
+        "sizeLabel": "357 KB"
+      },
+      "thumb16x9": {
+        "url": "/assets/thumbs/ep01_regra_2_minutos_thumb_16x9.png",
+        "name": "ep01_regra_2_minutos_thumb_16x9.png",
+        "sizeLabel": "293 KB"
+      },
+      "thumb9x16": {
+        "url": "/assets/thumbs/ep01_regra_2_minutos_thumb_9x16.png",
+        "name": "ep01_regra_2_minutos_thumb_9x16.png",
+        "sizeLabel": "770 KB"
+      },
+      "qaSheet": {
+        "url": "/assets/thumbs/ep01_regra_2_minutos_qa_sheet.jpg",
+        "name": "ep01_regra_2_minutos_qa_sheet.jpg",
+        "sizeLabel": "72 KB"
+      },
+      "defaultThumb": {
+        "line1": "REGRA DOS 2 MIN",
+        "line2": "COMECE SEM TRAVAR",
+        "tag": "fatosnalousa",
+        "accent": "red"
+      },
+      "frames": [
+        {
+          "t": "0:03",
+          "label": "01 · Barreira Inicial",
+          "src": "/assets/frames/ep01_01_barreira.jpg"
+        },
+        {
+          "t": "0:06",
+          "label": "02 · Apagador (Corte)",
+          "src": "/assets/frames/ep01_02_apagador.jpg"
+        },
+        {
+          "t": "0:10",
+          "label": "03 · Regra dos 2 Min",
+          "src": "/assets/frames/ep01_03_regra.jpg"
+        },
+        {
+          "t": "0:16",
+          "label": "04 · Transição Lousa",
+          "src": "/assets/frames/ep01_04_transicao.jpg"
+        },
+        {
+          "t": "0:21",
+          "label": "05 · Curva da Partida",
+          "src": "/assets/frames/ep01_05_curva.jpg"
+        },
+        {
+          "t": "0:23",
+          "label": "06 · Continuar Fica Fácil",
+          "src": "/assets/frames/ep01_06_facil.jpg"
+        }
+      ],
+      "script": "Por que é tão difícil começar uma tarefa simples? Porque o seu cérebro odeia o esforço inicial.\n\nÉ aí que entra a regra dos dois minutos: qualquer hábito novo deve levar menos de dois minutos para começar.\n\nQuer ler mais? Leia só uma página. Quer treinar? Vista o tênis.\n\nO segredo não é terminar tudo hoje. É vencer a barreira da partida. Depois que você começa, continuar fica fácil.",
+      "caption": "O mais difícil não é terminar — é vencer os primeiros 2 minutos.\n\nA Regra dos 2 Minutos (popularizada por David Allen e James Clear) reduz o atrito inicial de qualquer hábito: em vez de prometer ler um capítulo inteiro ou treinar 1 hora, você reduz o passo inicial para algo que leve menos de 2 minutos. Vencida a barreira da partida, continuar fica muito mais fácil.\n\nQual hábito você vai destravar hoje com 2 minutos?\n\n#fatosnalousa #produtividade #habitos #psicologia #regradous2minutos #shorts"
+    }
+  ],
+  "calendar": [
+    {
+      "id": "fnl-01",
+      "date": "13/12/2026",
+      "pillar": "Métodos & Hábitos",
+      "topic": "A Regra dos 2 Minutos para vencer a preguiça",
+      "ytTitle": "A Regra dos 2 Minutos na prática",
+      "diagram": "Muro do esforço inicial → curva com pico na partida que cai para 'FÁCIL'",
+      "status": "PRODUZIDO"
+    },
+    {
+      "id": "fnl-02",
+      "date": "14/12/2026",
+      "pillar": "Mente & Psicologia",
+      "topic": "Por que você esquece 70% do que estuda em 24 horas (Curva de Ebbinghaus)",
+      "ytTitle": "Por que você esquece 70% em 24h",
+      "diagram": "Curva do esquecimento despencando de 100% a 30% + 3 picos verdes de revisão espaçada",
+      "status": "PENDENTE"
+    },
+    {
+      "id": "fnl-03",
+      "date": "15/12/2026",
+      "pillar": "Números & Lógica",
+      "topic": "A Regra dos 72: como calcular em segundos quando um valor dobra",
+      "ytTitle": "A conta de 2 segundos dos juros compostos",
+      "diagram": "Fórmula 72 ÷ taxa = anos em caixa vermelha + 3 barras dobrando",
+      "status": "PENDENTE"
+    },
+    {
+      "id": "fnl-04",
+      "date": "16/12/2026",
+      "pillar": "Mente & Psicologia",
+      "topic": "Efeito Zeigarnik: por que o cérebro não larga tarefas inacabadas",
+      "ytTitle": "Por que sua mente trava no que não terminou",
+      "diagram": "Duas listas na lousa: tarefa riscada em verde apaga; inacabada dispara alarme vermelho",
+      "status": "PENDENTE"
+    },
+    {
+      "id": "fnl-05",
+      "date": "17/12/2026",
+      "pillar": "Métodos & Hábitos",
+      "topic": "Lei de Parkinson: por que o trabalho sempre estica até o prazo final",
+      "ytTitle": "Por que tudo sempre fica para a última hora",
+      "diagram": "Duas barras de tempo (7 dias vs 2 horas) com a mesma tarefa esticando",
+      "status": "PENDENTE"
+    },
+    {
+      "id": "fnl-06",
+      "date": "18/12/2026",
+      "pillar": "Números & Lógica",
+      "topic": "Princípio 80/20 (Pareto): por que 20% das ações geram 80% do resultado",
+      "ytTitle": "A regra 80/20 explicada na lousa",
+      "diagram": "5 barras comparativas onde 1 barra vermelha entrega 80% do resultado",
+      "status": "PENDENTE"
+    },
+    {
+      "id": "fnl-07",
+      "date": "19/12/2026",
+      "pillar": "Mente & Psicologia",
+      "topic": "Paradoxo da Escolha: por que opções demais travam a sua decisão",
+      "ytTitle": "Por que ter 20 opções paralisa você",
+      "diagram": "Curva em U invertido: satisfação sobe até 4 opções e cai com excesso",
+      "status": "PENDENTE"
+    },
+    {
+      "id": "fnl-08",
+      "date": "20/12/2026",
+      "pillar": "Métodos & Hábitos",
+      "topic": "Técnica Feynman: o método em 4 passos para aprender qualquer coisa",
+      "ytTitle": "Como aprender qualquer tema em 4 passos",
+      "diagram": "Fluxograma em 4 caixas ligadas por setas: Estudar → Explicar simples → Achar falhas → Refinar",
+      "status": "PENDENTE"
+    },
+    {
+      "id": "fnl-09",
+      "date": "21/12/2026",
+      "pillar": "Números & Lógica",
+      "topic": "O efeito 1% ao dia: por que pequenas melhoras mudam o ano inteiro",
+      "ytTitle": "Quanto vale melhorar 1% ao dia em 1 ano",
+      "diagram": "Gráfico exponencial: 1,01^365 = 37,7x (verde) vs 0,99^365 = 0,03 (vermelho)",
+      "status": "PENDENTE"
+    },
+    {
+      "id": "fnl-10",
+      "date": "22/12/2026",
+      "pillar": "Mente & Psicologia",
+      "topic": "Custo de Troca: por que 1 olhada no celular custa 23 minutos de foco",
+      "ytTitle": "Por que 1 notificação custa 23 min de foco",
+      "diagram": "Linha do tempo com blocos de foco profundo cortados por pings vermelhos",
+      "status": "PENDENTE"
+    },
+    {
+      "id": "fnl-11",
+      "date": "23/12/2026",
+      "pillar": "Como Funciona",
+      "topic": "Efeito do Dígito à Esquerda: por que o cérebro cai no preço R$ 9,90",
+      "ytTitle": "O truque psicológico do R$ 9,90",
+      "diagram": "R$ 10,00 vs R$ 9,90 com lupa gigante no dígito 9 em vermelho",
+      "status": "PENDENTE"
+    },
+    {
+      "id": "fnl-12",
+      "date": "24/12/2026",
+      "pillar": "Mente & Psicologia",
+      "topic": "Viés da Sobrevivência: a lição dos aviões com furos na 2ª Guerra",
+      "ytTitle": "O erro invisível do viés da sobrevivência",
+      "diagram": "Avião na lousa com pontos vermelhos nas asas vs motor limpo (onde reforçar)",
+      "status": "PENDENTE"
+    },
+    {
+      "id": "fnl-13",
+      "date": "25/12/2026",
+      "pillar": "Métodos & Hábitos",
+      "topic": "Matriz de Eisenhower: separe urgente de importante em 1 minuto",
+      "ytTitle": "Organize seu dia com 4 quadrados",
+      "diagram": "Cruz dividindo a lousa em 4 quadrantes: Fazer / Agendar / Delegar / Eliminar",
+      "status": "PENDENTE"
+    },
+    {
+      "id": "fnl-14",
+      "date": "26/12/2026",
+      "pillar": "Números & Lógica",
+      "topic": "Por que a fila do lado no mercado quase sempre anda mais rápido",
+      "ytTitle": "A matemática da fila mais rápida",
+      "diagram": "3 filas paralelas com probabilidade de 2/3 de uma das outras ganhar",
+      "status": "PENDENTE"
+    },
+    {
+      "id": "fnl-15",
+      "date": "27/12/2026",
+      "pillar": "Mente & Psicologia",
+      "topic": "Efeito Dunning-Kruger: por que quem sabe pouco acha que sabe tudo",
+      "ytTitle": "A curva da falsa confiança (Dunning-Kruger)",
+      "diagram": "Curva na lousa: Pico da Confiança → Vale da Realidade → Subida da Experiência",
+      "status": "PENDENTE"
+    },
+    {
+      "id": "fnl-16",
+      "date": "28/12/2026",
+      "pillar": "Como Funciona",
+      "topic": "Efeito Chamariz: por que existe a pipoca média quase no preço da grande",
+      "ytTitle": "O truque da pipoca média no cinema",
+      "diagram": "3 baldes (P=15, M=26, G=28) com seta vermelha mostrando a âncora de preço",
+      "status": "PENDENTE"
+    },
+    {
+      "id": "fnl-17",
+      "date": "29/12/2026",
+      "pillar": "Métodos & Hábitos",
+      "topic": "Ciclo do Hábito: Gatilho, Rotina e Recompensa em 3 setas",
+      "ytTitle": "Como funciona o ciclo de qualquer hábito",
+      "diagram": "Loop triangular girando em 3 etapas com post-it trocando apenas a rotina",
+      "status": "PENDENTE"
+    },
+    {
+      "id": "fnl-18",
+      "date": "30/12/2026",
+      "pillar": "Números & Lógica",
+      "topic": "Paradoxo do Aniversário: por que 23 pessoas já dão 50% de datas iguais",
+      "ytTitle": "Por que 23 pessoas repetem aniversário",
+      "diagram": "Rede com 253 pares de conexões + curva saltando para 50%",
+      "status": "PENDENTE"
+    },
+    {
+      "id": "fnl-19",
+      "date": "31/12/2026",
+      "pillar": "Métodos & Hábitos",
+      "topic": "Por que metas de Ano Novo falham em fevereiro (e o ajuste de sistema)",
+      "ytTitle": "Por que metas de Ano Novo falham",
+      "diagram": "Comparação: seta longa da meta distante que quebra vs escada de sistema diário",
+      "status": "PENDENTE"
+    }
+  ],
+  "backlog": [
+    {
+      "id": "idea-02",
+      "pillar": "Mente & Psicologia",
+      "title": "Curva do Esquecimento (Ebbinghaus): por que você esquece 70% em 24h",
+      "first_image": "Gráfico despencando de 100% para 30% + post-it '24 HORAS'",
+      "metaphor": "3 revisões espaçadas em verde segurando a curva no topo.",
+      "status": "agendado_14_12"
+    },
+    {
+      "id": "idea-03",
+      "pillar": "Números & Lógica",
+      "title": "A Regra dos 72 para calcular juros compostos de cabeça",
+      "first_image": "Caixa vermelha gigante '72 ÷ TAXA'",
+      "metaphor": "Três barras dobrando de tamanho passo a passo na lousa.",
+      "status": "agendado_15_12"
+    },
+    {
+      "id": "idea-04",
+      "pillar": "Mente & Psicologia",
+      "title": "Efeito Zeigarnik: por que tarefas inacabadas não saem da cabeça",
+      "first_image": "Check verde calmo vs tarefa aberta com exclamação vermelha pulsando",
+      "metaphor": "Aba aberta no cérebro que só fecha quando você escreve o próximo passo.",
+      "status": "agendado_16_12"
+    },
+    {
+      "id": "idea-05",
+      "pillar": "Métodos & Hábitos",
+      "title": "Lei de Parkinson: o trabalho estica até ocupar todo o prazo",
+      "first_image": "Barra elástica esticando de 2 horas para 7 dias",
+      "metaphor": "Mesmo bloco de esforço se espalhando quando falta prazo curto.",
+      "status": "agendado_17_12"
+    },
+    {
+      "id": "idea-06",
+      "pillar": "Números & Lógica",
+      "title": "Princípio 80/20 (Pareto) desenhado na lousa",
+      "first_image": "5 barras onde só 1 vermelha vale 80% do total",
+      "metaphor": "Cortar o ruído e circular a única barra que move o ponteiro.",
+      "status": "agendado_18_12"
+    },
+    {
+      "id": "idea-07",
+      "pillar": "Mente & Psicologia",
+      "title": "Paradoxo da Escolha: por que muitas opções paralisam",
+      "first_image": "Boneco travado diante de 24 setas vs sorrindo com 3 opções",
+      "metaphor": "Curva em U invertido mostrando onde a satisfação despenca.",
+      "status": "agendado_19_12"
+    },
+    {
+      "id": "idea-08",
+      "pillar": "Métodos & Hábitos",
+      "title": "Técnica Feynman: aprender qualquer assunto em 4 passos",
+      "first_image": "4 caixas numeradas ligadas por setas na lousa",
+      "metaphor": "Explicar como se fosse para uma criança revela exatamente os buracos.",
+      "status": "agendado_20_12"
+    },
+    {
+      "id": "idea-09",
+      "pillar": "Números & Lógica",
+      "title": "Efeito 1% ao dia: 37,7x em um ano",
+      "first_image": "Post-it '1,01^365 = 37,7x' ao lado de curva exponencial verde",
+      "metaphor": "Duas curvas que parecem iguais no mês 1 e explodem no mês 12.",
+      "status": "agendado_21_12"
+    },
+    {
+      "id": "idea-10",
+      "pillar": "Mente & Psicologia",
+      "title": "Custo de Troca: 1 notificação rouba 23 minutos de foco",
+      "first_image": "Linha do tempo azul cortada por sininho vermelho",
+      "metaphor": "Foco profundo é uma rampa; cada interrupção joga de volta pro zero.",
+      "status": "agendado_22_12"
+    }
+  ],
+  "thumbnails": [
+    {
+      "file": "ep01_regra_2_minutos_thumb_16x9.png",
+      "url": "/assets/thumbs/ep01_regra_2_minutos_thumb_16x9.png",
+      "fmt": "16x9",
+      "episodeId": "ep01-regra-2-minutos",
+      "label": "EP #01 · Thumbnail YouTube 16:9",
+      "sizeLabel": "293 KB"
+    },
+    {
+      "file": "ep01_regra_2_minutos_thumb_9x16.png",
+      "url": "/assets/thumbs/ep01_regra_2_minutos_thumb_9x16.png",
+      "fmt": "9x16",
+      "episodeId": "ep01-regra-2-minutos",
+      "label": "EP #01 · Capa Shorts / Reels 9:16",
+      "sizeLabel": "770 KB"
+    },
+    {
+      "file": "ep01_regra_2_minutos_qa_sheet.jpg",
+      "url": "/assets/thumbs/ep01_regra_2_minutos_qa_sheet.jpg",
+      "fmt": "qa",
+      "episodeId": "ep01-regra-2-minutos",
+      "label": "EP #01 · Prancha QA (6 Quadros)",
+      "sizeLabel": "72 KB"
+    }
+  ]
+}

@@ -216,6 +216,11 @@
       color: #ffffff;
       border-color: var(--coral);
     }
+    .lc-btn.blue {
+      background: #1f6feb;
+      color: #ffffff;
+      border-color: #1f6feb;
+    }
 
     /* VIEWPORT CONTAINER */
     .lc-stage {
@@ -431,6 +436,7 @@
     }
     .studio-card.ldf { border-top: 3px solid var(--gold); }
     .studio-card.c2  { border-top: 3px solid var(--coral); }
+    .studio-card.fnl { border-top: 3px solid #1f6feb; }
     .studio-card.future {
       border: 1.5px dashed var(--border-strong);
       background: rgba(17, 17, 22, 0.45);
@@ -833,7 +839,7 @@
       <button class="lc-tab active" data-view="info">
         <span class="tab-dot" style="background:#ffffff;"></span>
         LC Studios Info
-        <span class="tab-pill" id="pillChannels">2 canais</span>
+        <span class="tab-pill" id="pillChannels">3 canais</span>
       </button>
       <button class="lc-tab" data-view="linhas-de-fronteira">
         <span class="tab-dot" style="background:#f6cf3b;"></span>
@@ -844,6 +850,11 @@
         <span class="tab-dot" style="background:#ff5268;"></span>
         Fatos em Papel
         <span class="tab-pill" id="pillC2Count">—</span>
+      </button>
+      <button class="lc-tab" data-view="fatosnalousa">
+        <span class="tab-dot" style="background:#1f6feb;"></span>
+        fatosnalousa
+        <span class="tab-pill" id="pillFnlCount">—</span>
       </button>
     </nav>
 
@@ -884,7 +895,7 @@
           <div class="kpi-grid">
             <div class="kpi-card">
               <div class="kpi-label">Estúdios Conectados</div>
-              <div class="kpi-val" id="kpiChannels">2</div>
+              <div class="kpi-val" id="kpiChannels">3</div>
               <div class="kpi-sub">Isolados em abas independentes</div>
             </div>
             <div class="kpi-card">
@@ -912,6 +923,7 @@
                 <option value="geral" selected>Geral (todos os canais)</option>
                 <option value="linhas-de-fronteira">Canal: Linhas de Fronteira</option>
                 <option value="fatos-em-papel">Canal: Fatos em Papel</option>
+                <option value="fatosnalousa">Canal: fatosnalousa</option>
               </select>
               <button id="btnRefreshMetrics" class="lc-btn" data-live-sync style="padding:6px 10px;" onclick="atualizarAgora()">↻ Atualizar</button>
               <span class="sec-hint" id="metricsSyncTime">AUTO-SYNC 30 MIN · 0 TOKENS</span>
@@ -1037,16 +1049,47 @@
               </div>
             </article>
 
-            <!-- CARD 3: SLOT FUTURO -->
-            <article class="studio-card future">
-              <div style="width:48px;height:48px;border-radius:14px;border:1.5px dashed var(--border-strong);display:grid;place-items:center;font-size:22px;color:var(--muted);">+</div>
-              <div>
-                <div style="font-size:16px;font-weight:800;margin-bottom:6px;">Pronto para Canal 3</div>
-                <p style="font-size:13px;color:var(--muted);max-width:280px;line-height:1.5;">
-                  A estrutura modular da <strong>LC STUDIOS</strong> permite plugar novos estúdios independentes em novas abas sem misturar arquivos ou identidades.
-                </p>
+            <!-- CARD 3: FATOSNALOUSA -->
+            <article class="studio-card fnl">
+              <div class="studio-top">
+                <div class="studio-id">
+                  <img id="fnlAvatar" class="studio-avatar" src="./studios/fatosnalousa/assets/channel_branding/youtube_avatar_800x800.png" alt="fatosnalousa" />
+                  <div>
+                    <div class="studio-name">fatosnalousa</div>
+                    <div class="studio-niche">Métodos, Hábitos &amp; Psicologia · Lousa Branca Animada</div>
+                  </div>
+                </div>
+                <span class="badge active">Ativo</span>
               </div>
-              <span class="badge gold">Arquitetura Escalável</span>
+
+              <div class="mini-stats">
+                <div class="mini-stat">
+                  <strong id="fnlVideos">—</strong>
+                  <span>Vídeos prontos</span>
+                </div>
+                <div class="mini-stat">
+                  <strong id="fnlCalendar">—</strong>
+                  <span>Calendário dez</span>
+                </div>
+                <div class="mini-stat">
+                  <strong id="fnlVoice">—</strong>
+                  <span>Voz ElevenLabs</span>
+                </div>
+              </div>
+
+              <div>
+                <div style="font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);margin-bottom:7px;letter-spacing:0.06em;">PRODUÇÃO &amp; QUALIDADE</div>
+                <div class="recent-list" id="fnlRecent"></div>
+              </div>
+
+              <div class="studio-foot">
+                <div class="platforms">
+                  <span class="plat-tag">Instagram</span>
+                  <span class="plat-tag">Shorts</span>
+                  <span class="plat-tag">TikTok</span>
+                </div>
+                <button class="lc-btn blue" onclick="switchView('fatosnalousa')">Abrir Estúdio →</button>
+              </div>
             </article>
           </div>
 
@@ -1129,12 +1172,25 @@
         allow="clipboard-write; fullscreen"
       ></iframe>
     </section>
+
+    <!-- VIEW 4: FATOSNALOUSA (ISOLATED STUDIO #3) -->
+    <section class="lc-view" id="view-fatosnalousa">
+      <iframe
+        id="frame-fatosnalousa"
+        class="studio-frame"
+        data-src="./studios/fatosnalousa/index.html"
+        src="about:blank"
+        title="fatosnalousa Studio"
+        allow="clipboard-write; fullscreen"
+      ></iframe>
+    </section>
   </main>
 
   <script>
     const DIRECT_URLS = {
       'linhas-de-fronteira': './studios/linhas-de-fronteira/index.html',
       'fatos-em-papel': './studios/fatos-em-papel/index.html',
+      'fatosnalousa': './studios/fatosnalousa/index.html',
     };
 
     function switchView(viewId) {
@@ -1409,6 +1465,7 @@
       LAST_DATA = data;
       const ldf = data.channels.find((c) => c.id === 'linhas-de-fronteira') || {};
       const c2 = data.channels.find((c) => c.id === 'fatos-em-papel' || c.id === 'canal-2') || {};
+      const fnl = data.channels.find((c) => c.id === 'fatosnalousa') || {};
 
       const syncMeta = data.autoSync || {};
       document.getElementById('lastUpdated').textContent = syncMeta.enabled
@@ -1417,16 +1474,18 @@
       document.getElementById('pillChannels').textContent = `${data.channels.length} canais`;
       document.getElementById('pillLdfCount').textContent = `${ldf.videosReady ?? 0} vídeos`;
       document.getElementById('pillC2Count').textContent = `${c2.videosReady ?? 0} vídeo${(c2.videosReady ?? 0) === 1 ? '' : 's'}`;
+      const pillFnl = document.getElementById('pillFnlCount');
+      if (pillFnl) pillFnl.textContent = `${fnl.videosReady ?? 0} vídeo${(fnl.videosReady ?? 0) === 1 ? '' : 's'}`;
 
-      const totalVideos = (ldf.videosReady || 0) + (c2.videosReady || 0);
-      const totalQueue = (ldf.queueTotal || 0) + (c2.queueTotal || 0);
-      const totalSec = (ldf.totalDurationSec || 0) + (c2.totalDurationSec || 0);
+      const totalVideos = (ldf.videosReady || 0) + (c2.videosReady || 0) + (fnl.videosReady || 0);
+      const totalQueue = (ldf.queueTotal || 0) + (c2.queueTotal || 0) + (fnl.queueTotal || 0);
+      const totalSec = (ldf.totalDurationSec || 0) + (c2.totalDurationSec || 0) + (fnl.totalDurationSec || 0);
 
       document.getElementById('kpiChannels').textContent = String(data.channels.length);
       document.getElementById('kpiTotalVideos').textContent = String(totalVideos);
-      document.getElementById('kpiVideosBreakdown').textContent = `${ldf.videosReady || 0} Linhas de Fronteira · ${c2.videosReady || 0} Fatos em Papel`;
+      document.getElementById('kpiVideosBreakdown').textContent = `${ldf.videosReady || 0} LDF · ${c2.videosReady || 0} Papel · ${fnl.videosReady || 0} Lousa`;
       document.getElementById('kpiTotalQueue').textContent = String(totalQueue);
-      document.getElementById('kpiQueueBreakdown').textContent = `${ldf.queueDone || 0}/${ldf.queueTotal || 0} calendário + ${c2.queueTotal || 0} ideias`;
+      document.getElementById('kpiQueueBreakdown').textContent = `${ldf.queueDone || 0}/${ldf.queueTotal || 0} LDF + ${c2.queueTotal || 0} Papel + ${fnl.queueTotal || 0} Lousa`;
       document.getElementById('kpiTotalDuration').textContent = fmtDuration(totalSec);
 
       const sel = document.getElementById('metricsChannelSelect');
@@ -1453,6 +1512,20 @@
           <span class="r-meta">${fmtDuration(ep.duration)} · ${esc(ep.qualityBadge || ep.sizeLabel || 'Full HD')}</span>
         </div>
       `).join('') || '<div class="recent-item"><span class="r-title">Nenhum episódio listado</span></div>';
+
+      // Card 3 — fatosnalousa
+      const fnlVideosEl = document.getElementById('fnlVideos');
+      if (fnlVideosEl) {
+        fnlVideosEl.textContent = String(fnl.videosReady || 0);
+        document.getElementById('fnlCalendar').textContent = `${fnl.queueDone || 0}/${fnl.queueTotal || 19}`;
+        document.getElementById('fnlVoice').textContent = fnl.voiceShort || 'Muhammad';
+        document.getElementById('fnlRecent').innerHTML = (fnl.recentEpisodes || []).slice(0, 3).map((ep) => `
+          <div class="recent-item">
+            <span class="r-title">${esc(ep.title)}</span>
+            <span class="r-meta">${fmtDuration(ep.duration)} · ${esc(ep.qualityBadge || ep.sizeLabel || 'Full HD')}</span>
+          </div>
+        `).join('') || '<div class="recent-item"><span class="r-title">Nenhum episódio listado</span></div>';
+      }
 
       // Comparative Table
       document.getElementById('channelsTableBody').innerHTML = data.channels.map((ch) => `
@@ -1497,10 +1570,10 @@
       noteTimer = setTimeout(() => { noteTag.style.opacity = '0'; }, 1400);
     });
 
-    // Respect URL hash (#linhas-de-fronteira, #fatos-em-papel, #canal-2 -> alias, #info)
+    // Respect URL hash (#linhas-de-fronteira, #fatos-em-papel, #fatosnalousa, #canal-2 -> alias, #info)
     const rawHash = (location.hash || '').replace(/^#/, '');
     const initHash = rawHash === 'canal-2' ? 'fatos-em-papel' : rawHash;
-    if (['info', 'linhas-de-fronteira', 'fatos-em-papel'].includes(initHash)) {
+    if (['info', 'linhas-de-fronteira', 'fatos-em-papel', 'fatosnalousa'].includes(initHash)) {
       switchView(initHash);
     }
 
