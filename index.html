@@ -1252,8 +1252,8 @@
     // A URL e a chave PUBLICÁVEL podem ficar no site (são públicas por natureza).
     // Tokens e chaves das APIs ficam só nos secrets da Edge Function.
     const CLOUD = {
-      url: '',            // ex.: 'https://<ref>.supabase.co'
-      publishableKey: '', // chave publicável (sb_publishable_...) ou anon
+      url: 'https://ufcarqmpnxdugpmmyoiy.supabase.co',
+      publishableKey: 'sb_publishable_AqIb5rQ8V7S1V_p1R4531g_qKg4kCKc', // pública por natureza (só lê o dashboard)
     };
     const CLOUD_ON = !!(CLOUD.url && CLOUD.publishableKey);
     const AUTO_REFRESH_MS = 5 * 60 * 1000; // relê o banco (não chama as APIs das redes)

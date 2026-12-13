@@ -6,7 +6,7 @@ arquivos que o sistema do PC já usa em  ~/.gemini/config/<canal>/ :
 Os arquivos do PC NÃO são alterados. Depois disso a coleta roda só na nuvem.
 
     python tools/importar_tokens.py --conferir                       # só mostra o que encontrou (sem segredos)
-    python tools/importar_tokens.py --url https://<ref>.supabase.co --key <chave publicável> --email voce@exemplo.com
+    python importar_tokens_supabase.py --email voce@exemplo.com      # pede a senha do Supabase Auth
 
 Pode rodar de novo quando quiser (ex.: depois de reconectar uma conta no PC): sobrescreve só as contas lidas.
 Também aceita um JSON no formato de tools/tokens.exemplo.json:  --arquivo tokens.json
@@ -125,8 +125,9 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--conferir", action="store_true", help="só lista o que foi encontrado; não envia nada")
     ap.add_argument("--arquivo", help="usar um JSON no formato de tools/tokens.exemplo.json em vez de ~/.gemini/config")
-    ap.add_argument("--url")
-    ap.add_argument("--key", help="chave publicável (sb_publishable_...) ou anon")
+    ap.add_argument("--url", default="https://ufcarqmpnxdugpmmyoiy.supabase.co")
+    ap.add_argument("--key", default="sb_publishable_AqIb5rQ8V7S1V_p1R4531g_qKg4kCKc",
+                    help="chave publicável (sb_publishable_...) ou anon")
     ap.add_argument("--email")
     ap.add_argument("--sem-teste", action="store_true", help="não dispara a consulta depois de importar")
     a = ap.parse_args()
@@ -150,7 +151,7 @@ def main():
     if not contas:
         sys.exit("Nada para enviar.")
     if not (a.url and a.key and a.email):
-        sys.exit("Informe --url, --key e --email (ou use --conferir).")
+        sys.exit("Informe --email (ou use --conferir).")
     base = a.url.rstrip("/")
 
     status, sess = call("POST", f"{base}/auth/v1/token?grant_type=password", {"apikey": a.key},
