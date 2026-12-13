@@ -1,7 +1,7 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-13T01:20:03",
-  "updatedAtLabel": "13/12/2026 às 01:20",
+  "updatedAt": "2026-12-13T01:36:53",
+  "updatedAtLabel": "13/12/2026 às 01:36",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
@@ -9,7 +9,7 @@
     "taskName": "LCStudios_SyncMetrics_30min",
     "nextSyncAt": "2026-12-13T01:49:49",
     "nextSyncLabel": "01:49",
-    "lastTrigger": "agendado",
+    "lastTrigger": "botao",
     "onDemand": true
   },
   "infra": {
@@ -17,11 +17,11 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 17960,
-    "followers": 78,
-    "likes": 838,
+    "views": 23734,
+    "followers": 97,
+    "likes": 1053,
     "comments": 12,
-    "onlineApis": 5
+    "onlineApis": 6
   },
   "channels": [
     {
@@ -39,22 +39,86 @@
       "queueLabel": "23/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "13/12/2026 às 01:19",
+        "collectedAt": "13/12/2026 às 01:36",
         "totals": {
-          "followers": 64,
-          "views": 10591,
-          "likes": 588,
+          "followers": 83,
+          "views": 16344,
+          "likes": 803,
           "comments": 7,
-          "posts": 19,
-          "onlineCount": 2,
+          "posts": 44,
+          "onlineCount": 3,
           "publicCount": 0
         },
         "platforms": {
           "youtube": {
             "platform": "youtube",
-            "status": "error",
-            "statusLabel": "Erro na API",
-            "note": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+            "status": "online",
+            "statusLabel": "API Online",
+            "accountName": "Linhas de Fronteira",
+            "handle": "@linhasdefronteira",
+            "followers": 19,
+            "views": 5708,
+            "likes": 212,
+            "comments": 0,
+            "posts": 25,
+            "topContent": [
+              {
+                "id": "UKFdnnggwxI",
+                "title": "Como surgiu o Império Português",
+                "publishedAt": "2026-12-11",
+                "views": 890,
+                "likes": 10,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=UKFdnnggwxI"
+              },
+              {
+                "id": "wwCfsng_zIo",
+                "title": "Como foi a dissolução da União Soviética",
+                "publishedAt": "2026-12-09",
+                "views": 478,
+                "likes": 10,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=wwCfsng_zIo"
+              },
+              {
+                "id": "HFCbrO4IiXs",
+                "title": "Segunda Guerra Mundial (1939-1945)",
+                "publishedAt": "2026-12-04",
+                "views": 423,
+                "likes": 16,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=HFCbrO4IiXs"
+              },
+              {
+                "id": "x8ZeIDHo1g0",
+                "title": "Por que Portugal não faz parte da Espanha?",
+                "publishedAt": "2026-12-10",
+                "views": 345,
+                "likes": 13,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=x8ZeIDHo1g0"
+              },
+              {
+                "id": "rT9Ya3xyYBY",
+                "title": "Primeira Guerra Mundial (1914-1918) #curiosidades #guerra #primeiraguerramundial",
+                "publishedAt": "2026-12-04",
+                "views": 336,
+                "likes": 12,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=rT9Ya3xyYBY"
+              },
+              {
+                "id": "pTXiKO31Vi4",
+                "title": "Como surgiu o Império Romano",
+                "publishedAt": "2026-12-06",
+                "views": 333,
+                "likes": 20,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
+              }
+            ],
+            "syncedAt": "13/12/2026 01:36",
+            "apiOkAt": "2026-12-13T01:36:30"
           },
           "instagram": {
             "platform": "instagram",
@@ -63,8 +127,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 49,
-            "views": 8985,
-            "likes": 448,
+            "views": 9030,
+            "likes": 451,
             "comments": 1,
             "posts": 10,
             "topContent": [
@@ -105,6 +169,15 @@
                 "url": "https://www.instagram.com/reel/Dgr_MyLBSu7/"
               },
               {
+                "id": "18020025089987513",
+                "title": "📍 A maior ilha do mundo fica na América do Norte, mas faz parte de um pequeno reino europe",
+                "publishedAt": "2026-12-12",
+                "views": 1175,
+                "likes": 54,
+                "comments": 1,
+                "url": "https://www.instagram.com/reel/Dg2o1bePidh/"
+              },
+              {
                 "id": "17915150988301602",
                 "title": "Em 1337, a disputa pela coroa francesa e por territórios estratégicos como a Aquitânia e F",
                 "publishedAt": "2026-12-07",
@@ -112,26 +185,17 @@
                 "likes": 36,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DgpZEBeTiHE/"
-              },
-              {
-                "id": "18020025089987513",
-                "title": "📍 A maior ilha do mundo fica na América do Norte, mas faz parte de um pequeno reino europe",
-                "publishedAt": "2026-12-12",
-                "views": 1130,
-                "likes": 51,
-                "comments": 1,
-                "url": "https://www.instagram.com/reel/Dg2o1bePidh/"
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 01:19",
-            "apiOkAt": "2026-12-13T01:19:39",
+            "syncedAt": "13/12/2026 01:36",
+            "apiOkAt": "2026-12-13T01:36:30",
             "publicCheck": {
               "followers": 45,
               "likes": null,
               "posts": 10,
               "views": null,
-              "checkedAt": "13/12/2026 01:20"
+              "checkedAt": "13/12/2026 01:36"
             }
           },
           "tiktok": {
@@ -208,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "13/12/2026 01:19",
-            "apiOkAt": "2026-12-13T01:19:39",
+            "syncedAt": "13/12/2026 01:36",
+            "apiOkAt": "2026-12-13T01:36:30",
             "publicCheck": {
               "followers": 15,
               "likes": 140,
               "posts": 9,
               "views": null,
-              "checkedAt": "13/12/2026 01:20"
+              "checkedAt": "13/12/2026 01:36"
             }
           }
         }
@@ -268,10 +332,10 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "13/12/2026 às 01:19",
+        "collectedAt": "13/12/2026 às 01:36",
         "totals": {
           "followers": 14,
-          "views": 7369,
+          "views": 7390,
           "likes": 250,
           "comments": 5,
           "posts": 9,
@@ -286,7 +350,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 9,
-            "views": 4952,
+            "views": 4973,
             "likes": 125,
             "comments": 2,
             "posts": 3,
@@ -295,7 +359,7 @@
                 "id": "s8Upoo8gkQw",
                 "title": "Por que o flamingo nasce cinza?",
                 "publishedAt": "2026-12-11",
-                "views": 2486,
+                "views": 2507,
                 "likes": 53,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=s8Upoo8gkQw"
@@ -319,8 +383,8 @@
                 "url": "https://www.youtube.com/watch?v=YgV527E-ORI"
               }
             ],
-            "syncedAt": "13/12/2026 01:19",
-            "apiOkAt": "2026-12-13T01:19:39"
+            "syncedAt": "13/12/2026 01:36",
+            "apiOkAt": "2026-12-13T01:36:30"
           },
           "instagram": {
             "platform": "instagram",
@@ -363,14 +427,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 01:19",
-            "apiOkAt": "2026-12-13T01:19:39",
+            "syncedAt": "13/12/2026 01:36",
+            "apiOkAt": "2026-12-13T01:36:30",
             "publicCheck": {
               "followers": 2,
               "likes": null,
               "posts": 3,
               "views": null,
-              "checkedAt": "13/12/2026 01:20"
+              "checkedAt": "13/12/2026 01:36"
             }
           },
           "tiktok": {
@@ -417,14 +481,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "13/12/2026 01:19",
-            "apiOkAt": "2026-12-13T01:19:39",
+            "syncedAt": "13/12/2026 01:36",
+            "apiOkAt": "2026-12-13T01:36:30",
             "publicCheck": {
               "followers": 2,
               "likes": 41,
               "posts": 3,
               "views": null,
-              "checkedAt": "13/12/2026 01:20"
+              "checkedAt": "13/12/2026 01:36"
             }
           }
         }
