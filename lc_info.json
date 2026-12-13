@@ -1,16 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-13T08:19:56",
-  "updatedAtLabel": "13/12/2026 às 08:19",
+  "updatedAt": "2026-12-13T08:21:53",
+  "updatedAtLabel": "13/12/2026 às 08:21",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-13T08:49:49",
-    "nextSyncLabel": "08:49",
-    "lastTrigger": "agendado",
-    "onDemand": true
+    "nextSyncAt": "2026-12-13T08:51:53",
+    "nextSyncLabel": "08:51"
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
@@ -32,14 +30,14 @@
       "style": "Editorial Vox · Mapas Reais 2.5D",
       "format": "9:16 Full HD · 30fps",
       "voiceSystem": "PT-BR Neural (Antonio) + Trilha & SFX",
-      "videosReady": 27,
-      "totalDurationSec": 2638.1,
-      "queueDone": 23,
+      "videosReady": 28,
+      "totalDurationSec": 2769.3,
+      "queueDone": 24,
       "queueTotal": 92,
-      "queueLabel": "23/92 calendário",
+      "queueLabel": "24/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "13/12/2026 às 08:19",
+        "collectedAt": "13/12/2026 às 08:21",
         "totals": {
           "followers": 83,
           "views": 16588,
@@ -117,8 +115,7 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "13/12/2026 08:19",
-            "apiOkAt": "2026-12-13T08:19:32"
+            "syncedAt": "13/12/2026 08:21"
           },
           "instagram": {
             "platform": "instagram",
@@ -188,15 +185,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 08:19",
-            "apiOkAt": "2026-12-13T08:19:32",
-            "publicCheck": {
-              "followers": 45,
-              "likes": null,
-              "posts": 10,
-              "views": null,
-              "checkedAt": "13/12/2026 08:19"
-            }
+            "syncedAt": "13/12/2026 08:21"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -272,19 +261,17 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "13/12/2026 08:19",
-            "apiOkAt": "2026-12-13T08:19:32",
-            "publicCheck": {
-              "followers": 15,
-              "likes": 140,
-              "posts": 9,
-              "views": null,
-              "checkedAt": "13/12/2026 08:19"
-            }
+            "syncedAt": "13/12/2026 08:21"
           }
         }
       },
       "recentEpisodes": [
+        {
+          "id": "guerra_dos_seis_dias",
+          "title": "Guerra dos Seis Dias (1967)",
+          "duration": 131.15,
+          "sizeLabel": "96.27 MB"
+        },
         {
           "id": "por_que_a_groenlandia_pertence_ao_reino_da_dinamarca",
           "title": "Por que a Groenlândia pertence à Dinamarca?",
@@ -308,12 +295,6 @@
           "title": "Segunda Guerra Mundial — O Conflito que Moldou o Mundo Atual",
           "duration": 92.51,
           "sizeLabel": "110.55 MB"
-        },
-        {
-          "id": "primeira_guerra_mundial",
-          "title": "Primeira Guerra Mundial — O Fim de Quatro Impérios",
-          "duration": 81.62,
-          "sizeLabel": "104.71 MB"
         }
       ]
     },
@@ -332,7 +313,7 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "13/12/2026 às 08:19",
+        "collectedAt": "13/12/2026 às 08:21",
         "totals": {
           "followers": 14,
           "views": 7521,
@@ -383,8 +364,7 @@
                 "url": "https://www.youtube.com/watch?v=YgV527E-ORI"
               }
             ],
-            "syncedAt": "13/12/2026 08:19",
-            "apiOkAt": "2026-12-13T08:19:32"
+            "syncedAt": "13/12/2026 08:21"
           },
           "instagram": {
             "platform": "instagram",
@@ -427,15 +407,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 08:19",
-            "apiOkAt": "2026-12-13T08:19:32",
-            "publicCheck": {
-              "followers": 2,
-              "likes": null,
-              "posts": 3,
-              "views": null,
-              "checkedAt": "13/12/2026 08:19"
-            }
+            "syncedAt": "13/12/2026 08:21"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -481,15 +453,7 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "13/12/2026 08:19",
-            "apiOkAt": "2026-12-13T08:19:32",
-            "publicCheck": {
-              "followers": 2,
-              "likes": 41,
-              "posts": 3,
-              "views": null,
-              "checkedAt": "13/12/2026 08:19"
-            }
+            "syncedAt": "13/12/2026 08:21"
           }
         }
       },

@@ -1,0 +1,2793 @@
+{
+  "id": "guerra_dos_seis_dias",
+  "title": "Guerra dos Seis Dias (1967)",
+  "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+  "duration": 131.15,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitles": {
+    "enabled": true
+  },
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#F5F0E4",
+    "land": "#E3DAC4",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "Maio de 1967. No extremo sul do Sinai, o Egito de Gamal Abdel Nasser fecha o estreito de Tiran e corta a saída de Israel para o mar Vermelho, em Eilat. Subindo pelo deserto, as tropas egípcias se acumulam na fronteira, e a Jordânia e a Síria apertam o cerco. Dali, os olhos se voltam para Tel Aviv. O novo ministro da Defesa, Moshe Dayan, conclui que esperar é perder. O que parecia um cerco árabe vira um ataque preventivo israelense. Na manhã de 5 de junho, os jatos decolam da costa, voam baixo sobre o Mediterrâneo e atingem as bases aéreas do Egito. Em poucas horas, a força aérea egípcia é destruída no chão. Sem cobertura no céu, os tanques avançam por Gaza, cruzam El Arish e o coração do Sinai e, em quatro dias, chegam ao canal de Suez. Enquanto isso, a leste, a Jordânia abre fogo em Jerusalém. Os paraquedistas cercam a Cidade Velha e chegam ao Muro das Lamentações em 7 de junho. Dali, as colunas descem até Jericó e o rio Jordão, e a Cisjordânia inteira muda de mãos. Subindo o vale do Jordão para o norte, resta a Síria. Em 9 de junho, os blindados escalam as colinas de Golã, de onde a artilharia síria bombardeava a Galileia. Um dia depois, entram em Quneitra. E o cessar-fogo é assinado. Do canal de Suez ao rio Jordão, de Sharm el-Sheikh, onde Tiran volta a se abrir, até Golã, Israel mais que triplica o território sob seu controle. Morrem menos de mil israelenses e mais de quinze mil árabes, e cerca de trezentos mil palestinos deixam suas casas. A guerra durou seis dias, mas o mapa que ela desenhou dura até hoje. A ONU passou a defender a troca de terra por paz. O Sinai só voltou ao Egito em 1982, enquanto Cisjordânia, Jerusalém Oriental e Golã seguem no centro da disputa. Seis dias que redesenharam o Oriente Médio por mais de meio século.",
+    "voice": "pt-BR-AntonioNeural",
+    "rate": "+0%",
+    "pitch": "-2Hz",
+    "leadIn": 0.65,
+    "autoDuration": true,
+    "segments": [
+      {
+        "id": "cap1_estopim",
+        "start": 0.65,
+        "rate": "+0%",
+        "text": "Maio de 1967. No extremo sul do Sinai, o Egito de Gamal Abdel Nasser fecha o estreito de Tiran e corta a saída de Israel para o mar Vermelho, em Eilat. Subindo pelo deserto, as tropas egípcias se acumulam na fronteira, e a Jordânia e a Síria apertam o cerco."
+      },
+      {
+        "id": "cap2_virada",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Dali, os olhos se voltam para Tel Aviv. O novo ministro da Defesa, Moshe Dayan, conclui que esperar é perder. O que parecia um cerco árabe vira um ataque preventivo israelense."
+      },
+      {
+        "id": "cap3_sinai",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Na manhã de 5 de junho, os jatos decolam da costa, voam baixo sobre o Mediterrâneo e atingem as bases aéreas do Egito. Em poucas horas, a força aérea egípcia é destruída no chão. Sem cobertura no céu, os tanques avançam por Gaza, cruzam El Arish e o coração do Sinai e, em quatro dias, chegam ao canal de Suez."
+      },
+      {
+        "id": "cap4_jerusalem",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Enquanto isso, a leste, a Jordânia abre fogo em Jerusalém. Os paraquedistas cercam a Cidade Velha e chegam ao Muro das Lamentações em 7 de junho. Dali, as colunas descem até Jericó e o rio Jordão, e a Cisjordânia inteira muda de mãos."
+      },
+      {
+        "id": "cap5_gola",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Subindo o vale do Jordão para o norte, resta a Síria. Em 9 de junho, os blindados escalam as colinas de Golã, de onde a artilharia síria bombardeava a Galileia. Um dia depois, entram em Quneitra. E o cessar-fogo é assinado."
+      },
+      {
+        "id": "cap6_impacto",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Do canal de Suez ao rio Jordão, de Sharm el-Sheikh, onde Tiran volta a se abrir, até Golã, Israel mais que triplica o território sob seu controle. Morrem menos de mil israelenses e mais de quinze mil árabes, e cerca de trezentos mil palestinos deixam suas casas."
+      },
+      {
+        "id": "cap7_conclusao",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "A guerra durou seis dias, mas o mapa que ela desenhou dura até hoje. A ONU passou a defender a troca de terra por paz. O Sinai só voltou ao Egito em 1982, enquanto Cisjordânia, Jerusalém Oriental e Golã seguem no centro da disputa. Seis dias que redesenharam o Oriente Médio por mais de meio século."
+      }
+    ],
+    "audioFile": "assets/audio/guerra_dos_seis_dias_narration.mp3",
+    "mixAudioFile": "assets/audio/guerra_dos_seis_dias_mix.mp3",
+    "voiceEnd": 128.0,
+    "wordTimings": [
+      {
+        "word": "Maio",
+        "start": 0.75,
+        "end": 1.113
+      },
+      {
+        "word": "de",
+        "start": 1.125,
+        "end": 1.238
+      },
+      {
+        "word": "1967",
+        "start": 1.25,
+        "end": 3.038
+      },
+      {
+        "word": "No",
+        "start": 3.9,
+        "end": 4.063
+      },
+      {
+        "word": "extremo",
+        "start": 4.075,
+        "end": 4.5
+      },
+      {
+        "word": "sul",
+        "start": 4.512,
+        "end": 4.788
+      },
+      {
+        "word": "do",
+        "start": 4.8,
+        "end": 4.925
+      },
+      {
+        "word": "Sinai",
+        "start": 4.937,
+        "end": 5.362
+      },
+      {
+        "word": "o",
+        "start": 5.687,
+        "end": 5.787
+      },
+      {
+        "word": "Egito",
+        "start": 5.8,
+        "end": 6.175
+      },
+      {
+        "word": "de",
+        "start": 6.187,
+        "end": 6.275
+      },
+      {
+        "word": "Gamal",
+        "start": 6.288,
+        "end": 6.637
+      },
+      {
+        "word": "Abdel",
+        "start": 6.65,
+        "end": 7.05
+      },
+      {
+        "word": "Nasser",
+        "start": 7.062,
+        "end": 7.375
+      },
+      {
+        "word": "fecha",
+        "start": 7.387,
+        "end": 7.7
+      },
+      {
+        "word": "o",
+        "start": 7.712,
+        "end": 7.738
+      },
+      {
+        "word": "estreito",
+        "start": 7.75,
+        "end": 8.187
+      },
+      {
+        "word": "de",
+        "start": 8.2,
+        "end": 8.325
+      },
+      {
+        "word": "Tiran",
+        "start": 8.338,
+        "end": 8.625
+      },
+      {
+        "word": "e",
+        "start": 8.637,
+        "end": 8.738
+      },
+      {
+        "word": "corta",
+        "start": 8.75,
+        "end": 9.1
+      },
+      {
+        "word": "a",
+        "start": 9.113,
+        "end": 9.138
+      },
+      {
+        "word": "saída",
+        "start": 9.15,
+        "end": 9.562
+      },
+      {
+        "word": "de",
+        "start": 9.575,
+        "end": 9.65
+      },
+      {
+        "word": "Israel",
+        "start": 9.662,
+        "end": 10.125
+      },
+      {
+        "word": "para",
+        "start": 10.138,
+        "end": 10.313
+      },
+      {
+        "word": "o",
+        "start": 10.325,
+        "end": 10.35
+      },
+      {
+        "word": "mar",
+        "start": 10.363,
+        "end": 10.562
+      },
+      {
+        "word": "Vermelho",
+        "start": 10.575,
+        "end": 11.1
+      },
+      {
+        "word": "em",
+        "start": 11.325,
+        "end": 11.525
+      },
+      {
+        "word": "Eilat",
+        "start": 11.537,
+        "end": 11.95
+      },
+      {
+        "word": "Subindo",
+        "start": 12.812,
+        "end": 13.35
+      },
+      {
+        "word": "pelo",
+        "start": 13.363,
+        "end": 13.562
+      },
+      {
+        "word": "deserto",
+        "start": 13.575,
+        "end": 14.113
+      },
+      {
+        "word": "as",
+        "start": 14.338,
+        "end": 14.525
+      },
+      {
+        "word": "tropas",
+        "start": 14.537,
+        "end": 14.85
+      },
+      {
+        "word": "egípcias",
+        "start": 14.863,
+        "end": 15.488
+      },
+      {
+        "word": "se",
+        "start": 15.5,
+        "end": 15.575
+      },
+      {
+        "word": "acumulam",
+        "start": 15.588,
+        "end": 16.062
+      },
+      {
+        "word": "na",
+        "start": 16.075,
+        "end": 16.2
+      },
+      {
+        "word": "fronteira",
+        "start": 16.212,
+        "end": 16.737
+      },
+      {
+        "word": "e",
+        "start": 17.063,
+        "end": 17.138
+      },
+      {
+        "word": "a",
+        "start": 17.15,
+        "end": 17.212
+      },
+      {
+        "word": "Jordânia",
+        "start": 17.225,
+        "end": 17.812
+      },
+      {
+        "word": "e",
+        "start": 17.825,
+        "end": 17.925
+      },
+      {
+        "word": "a",
+        "start": 17.938,
+        "end": 18.013
+      },
+      {
+        "word": "Síria",
+        "start": 18.025,
+        "end": 18.325
+      },
+      {
+        "word": "apertam",
+        "start": 18.338,
+        "end": 18.737
+      },
+      {
+        "word": "o",
+        "start": 18.75,
+        "end": 18.788
+      },
+      {
+        "word": "cerco",
+        "start": 18.8,
+        "end": 19.275
+      },
+      {
+        "word": "Dali",
+        "start": 20.072,
+        "end": 20.497
+      },
+      {
+        "word": "os",
+        "start": 20.847,
+        "end": 20.96
+      },
+      {
+        "word": "olhos",
+        "start": 20.972,
+        "end": 21.372
+      },
+      {
+        "word": "se",
+        "start": 21.385,
+        "end": 21.472
+      },
+      {
+        "word": "voltam",
+        "start": 21.484,
+        "end": 21.872
+      },
+      {
+        "word": "para",
+        "start": 21.885,
+        "end": 22.122
+      },
+      {
+        "word": "Tel",
+        "start": 22.135,
+        "end": 22.347
+      },
+      {
+        "word": "Aviv",
+        "start": 22.36,
+        "end": 22.772
+      },
+      {
+        "word": "O",
+        "start": 23.635,
+        "end": 23.747
+      },
+      {
+        "word": "novo",
+        "start": 23.76,
+        "end": 24.134
+      },
+      {
+        "word": "ministro",
+        "start": 24.147,
+        "end": 24.622
+      },
+      {
+        "word": "da",
+        "start": 24.634,
+        "end": 24.734
+      },
+      {
+        "word": "Defesa",
+        "start": 24.747,
+        "end": 25.26
+      },
+      {
+        "word": "Moshe",
+        "start": 25.509,
+        "end": 25.822
+      },
+      {
+        "word": "Dayan",
+        "start": 25.834,
+        "end": 26.209
+      },
+      {
+        "word": "conclui",
+        "start": 26.459,
+        "end": 26.934
+      },
+      {
+        "word": "que",
+        "start": 26.947,
+        "end": 27.022
+      },
+      {
+        "word": "esperar",
+        "start": 27.034,
+        "end": 27.422
+      },
+      {
+        "word": "é",
+        "start": 27.435,
+        "end": 27.472
+      },
+      {
+        "word": "perder",
+        "start": 27.485,
+        "end": 27.959
+      },
+      {
+        "word": "O",
+        "start": 28.822,
+        "end": 28.935
+      },
+      {
+        "word": "que",
+        "start": 28.947,
+        "end": 29.084
+      },
+      {
+        "word": "parecia",
+        "start": 29.097,
+        "end": 29.585
+      },
+      {
+        "word": "um",
+        "start": 29.597,
+        "end": 29.685
+      },
+      {
+        "word": "cerco",
+        "start": 29.697,
+        "end": 30.022
+      },
+      {
+        "word": "árabe",
+        "start": 30.034,
+        "end": 30.335
+      },
+      {
+        "word": "vira",
+        "start": 30.347,
+        "end": 30.56
+      },
+      {
+        "word": "um",
+        "start": 30.572,
+        "end": 30.647
+      },
+      {
+        "word": "ataque",
+        "start": 30.66,
+        "end": 31.047
+      },
+      {
+        "word": "preventivo",
+        "start": 31.06,
+        "end": 31.634
+      },
+      {
+        "word": "israelense",
+        "start": 31.647,
+        "end": 32.322
+      },
+      {
+        "word": "Na",
+        "start": 33.054,
+        "end": 33.204
+      },
+      {
+        "word": "manhã",
+        "start": 33.217,
+        "end": 33.542
+      },
+      {
+        "word": "de",
+        "start": 33.554,
+        "end": 33.679
+      },
+      {
+        "word": "5",
+        "start": 33.692,
+        "end": 33.881
+      },
+      {
+        "word": "de",
+        "start": 33.881,
+        "end": 34.069
+      },
+      {
+        "word": "junho",
+        "start": 34.069,
+        "end": 34.541
+      },
+      {
+        "word": "os",
+        "start": 34.829,
+        "end": 34.954
+      },
+      {
+        "word": "jatos",
+        "start": 34.967,
+        "end": 35.329
+      },
+      {
+        "word": "decolam",
+        "start": 35.342,
+        "end": 35.766
+      },
+      {
+        "word": "da",
+        "start": 35.779,
+        "end": 35.904
+      },
+      {
+        "word": "costa",
+        "start": 35.916,
+        "end": 36.316
+      },
+      {
+        "word": "voam",
+        "start": 36.604,
+        "end": 36.929
+      },
+      {
+        "word": "baixo",
+        "start": 36.941,
+        "end": 37.342
+      },
+      {
+        "word": "sobre",
+        "start": 37.354,
+        "end": 37.604
+      },
+      {
+        "word": "o",
+        "start": 37.616,
+        "end": 37.629
+      },
+      {
+        "word": "Mediterrâneo",
+        "start": 37.642,
+        "end": 38.316
+      },
+      {
+        "word": "e",
+        "start": 38.329,
+        "end": 38.392
+      },
+      {
+        "word": "atingem",
+        "start": 38.404,
+        "end": 38.917
+      },
+      {
+        "word": "as",
+        "start": 38.929,
+        "end": 39.066
+      },
+      {
+        "word": "bases",
+        "start": 39.079,
+        "end": 39.441
+      },
+      {
+        "word": "aéreas",
+        "start": 39.454,
+        "end": 39.941
+      },
+      {
+        "word": "do",
+        "start": 39.954,
+        "end": 40.092
+      },
+      {
+        "word": "Egito",
+        "start": 40.104,
+        "end": 40.516
+      },
+      {
+        "word": "Em",
+        "start": 41.379,
+        "end": 41.542
+      },
+      {
+        "word": "poucas",
+        "start": 41.554,
+        "end": 41.917
+      },
+      {
+        "word": "horas",
+        "start": 41.929,
+        "end": 42.392
+      },
+      {
+        "word": "a",
+        "start": 42.604,
+        "end": 42.692
+      },
+      {
+        "word": "força",
+        "start": 42.704,
+        "end": 43.042
+      },
+      {
+        "word": "aérea",
+        "start": 43.054,
+        "end": 43.341
+      },
+      {
+        "word": "egípcia",
+        "start": 43.354,
+        "end": 43.829
+      },
+      {
+        "word": "é",
+        "start": 43.841,
+        "end": 43.879
+      },
+      {
+        "word": "destruída",
+        "start": 43.892,
+        "end": 44.429
+      },
+      {
+        "word": "no",
+        "start": 44.442,
+        "end": 44.542
+      },
+      {
+        "word": "chão",
+        "start": 44.554,
+        "end": 44.904
+      },
+      {
+        "word": "Sem",
+        "start": 45.766,
+        "end": 46.091
+      },
+      {
+        "word": "cobertura",
+        "start": 46.104,
+        "end": 46.667
+      },
+      {
+        "word": "no",
+        "start": 46.679,
+        "end": 46.792
+      },
+      {
+        "word": "céu",
+        "start": 46.804,
+        "end": 47.167
+      },
+      {
+        "word": "os",
+        "start": 47.466,
+        "end": 47.629
+      },
+      {
+        "word": "tanques",
+        "start": 47.642,
+        "end": 47.954
+      },
+      {
+        "word": "avançam",
+        "start": 47.966,
+        "end": 48.504
+      },
+      {
+        "word": "por",
+        "start": 48.516,
+        "end": 48.654
+      },
+      {
+        "word": "Gaza",
+        "start": 48.667,
+        "end": 49.054
+      },
+      {
+        "word": "cruzam",
+        "start": 49.279,
+        "end": 49.692
+      },
+      {
+        "word": "El",
+        "start": 49.704,
+        "end": 49.829
+      },
+      {
+        "word": "Arish",
+        "start": 49.841,
+        "end": 50.067
+      },
+      {
+        "word": "e",
+        "start": 50.079,
+        "end": 50.129
+      },
+      {
+        "word": "o",
+        "start": 50.142,
+        "end": 50.204
+      },
+      {
+        "word": "coração",
+        "start": 50.216,
+        "end": 50.692
+      },
+      {
+        "word": "do",
+        "start": 50.704,
+        "end": 50.791
+      },
+      {
+        "word": "Sinai",
+        "start": 50.804,
+        "end": 51.242
+      },
+      {
+        "word": "e",
+        "start": 51.254,
+        "end": 51.304
+      },
+      {
+        "word": "em",
+        "start": 51.579,
+        "end": 51.716
+      },
+      {
+        "word": "quatro",
+        "start": 51.729,
+        "end": 52.091
+      },
+      {
+        "word": "dias",
+        "start": 52.104,
+        "end": 52.541
+      },
+      {
+        "word": "chegam",
+        "start": 52.779,
+        "end": 53.154
+      },
+      {
+        "word": "ao",
+        "start": 53.166,
+        "end": 53.279
+      },
+      {
+        "word": "canal",
+        "start": 53.291,
+        "end": 53.629
+      },
+      {
+        "word": "de",
+        "start": 53.642,
+        "end": 53.729
+      },
+      {
+        "word": "Suez",
+        "start": 53.742,
+        "end": 54.254
+      },
+      {
+        "word": "Enquanto",
+        "start": 54.999,
+        "end": 55.524
+      },
+      {
+        "word": "isso",
+        "start": 55.536,
+        "end": 55.849
+      },
+      {
+        "word": "a",
+        "start": 56.074,
+        "end": 56.149
+      },
+      {
+        "word": "leste",
+        "start": 56.161,
+        "end": 56.649
+      },
+      {
+        "word": "a",
+        "start": 56.837,
+        "end": 56.912
+      },
+      {
+        "word": "Jordânia",
+        "start": 56.924,
+        "end": 57.461
+      },
+      {
+        "word": "abre",
+        "start": 57.474,
+        "end": 57.749
+      },
+      {
+        "word": "fogo",
+        "start": 57.761,
+        "end": 58.074
+      },
+      {
+        "word": "em",
+        "start": 58.087,
+        "end": 58.149
+      },
+      {
+        "word": "Jerusalém",
+        "start": 58.162,
+        "end": 58.812
+      },
+      {
+        "word": "Os",
+        "start": 59.674,
+        "end": 59.849
+      },
+      {
+        "word": "paraquedistas",
+        "start": 59.862,
+        "end": 60.662
+      },
+      {
+        "word": "cercam",
+        "start": 60.674,
+        "end": 61.062
+      },
+      {
+        "word": "a",
+        "start": 61.074,
+        "end": 61.111
+      },
+      {
+        "word": "Cidade",
+        "start": 61.124,
+        "end": 61.524
+      },
+      {
+        "word": "Velha",
+        "start": 61.537,
+        "end": 61.924
+      },
+      {
+        "word": "e",
+        "start": 61.936,
+        "end": 61.986
+      },
+      {
+        "word": "chegam",
+        "start": 61.999,
+        "end": 62.374
+      },
+      {
+        "word": "ao",
+        "start": 62.386,
+        "end": 62.461
+      },
+      {
+        "word": "Muro",
+        "start": 62.474,
+        "end": 62.787
+      },
+      {
+        "word": "das",
+        "start": 62.799,
+        "end": 62.936
+      },
+      {
+        "word": "Lamentações",
+        "start": 62.949,
+        "end": 63.637
+      },
+      {
+        "word": "em",
+        "start": 63.649,
+        "end": 63.837
+      },
+      {
+        "word": "7",
+        "start": 63.849,
+        "end": 64.055
+      },
+      {
+        "word": "de",
+        "start": 64.055,
+        "end": 64.26
+      },
+      {
+        "word": "junho",
+        "start": 64.26,
+        "end": 64.774
+      },
+      {
+        "word": "Dali",
+        "start": 65.637,
+        "end": 66.099
+      },
+      {
+        "word": "as",
+        "start": 66.349,
+        "end": 66.499
+      },
+      {
+        "word": "colunas",
+        "start": 66.512,
+        "end": 66.974
+      },
+      {
+        "word": "descem",
+        "start": 66.987,
+        "end": 67.349
+      },
+      {
+        "word": "até",
+        "start": 67.362,
+        "end": 67.612
+      },
+      {
+        "word": "Jericó",
+        "start": 67.624,
+        "end": 68.049
+      },
+      {
+        "word": "e",
+        "start": 68.061,
+        "end": 68.161
+      },
+      {
+        "word": "o",
+        "start": 68.174,
+        "end": 68.237
+      },
+      {
+        "word": "rio",
+        "start": 68.249,
+        "end": 68.449
+      },
+      {
+        "word": "Jordão",
+        "start": 68.461,
+        "end": 68.949
+      },
+      {
+        "word": "e",
+        "start": 69.299,
+        "end": 69.387
+      },
+      {
+        "word": "a",
+        "start": 69.399,
+        "end": 69.461
+      },
+      {
+        "word": "Cisjordânia",
+        "start": 69.474,
+        "end": 70.186
+      },
+      {
+        "word": "inteira",
+        "start": 70.199,
+        "end": 70.574
+      },
+      {
+        "word": "muda",
+        "start": 70.587,
+        "end": 70.937
+      },
+      {
+        "word": "de",
+        "start": 70.949,
+        "end": 71.049
+      },
+      {
+        "word": "mãos",
+        "start": 71.062,
+        "end": 71.499
+      },
+      {
+        "word": "Subindo",
+        "start": 72.236,
+        "end": 72.798
+      },
+      {
+        "word": "o",
+        "start": 72.811,
+        "end": 72.836
+      },
+      {
+        "word": "vale",
+        "start": 72.849,
+        "end": 73.124
+      },
+      {
+        "word": "do",
+        "start": 73.136,
+        "end": 73.236
+      },
+      {
+        "word": "Jordão",
+        "start": 73.249,
+        "end": 73.649
+      },
+      {
+        "word": "para",
+        "start": 73.661,
+        "end": 73.824
+      },
+      {
+        "word": "o",
+        "start": 73.836,
+        "end": 73.848
+      },
+      {
+        "word": "norte",
+        "start": 73.861,
+        "end": 74.274
+      },
+      {
+        "word": "resta",
+        "start": 74.486,
+        "end": 74.824
+      },
+      {
+        "word": "a",
+        "start": 74.836,
+        "end": 74.861
+      },
+      {
+        "word": "Síria",
+        "start": 74.873,
+        "end": 75.298
+      },
+      {
+        "word": "Em",
+        "start": 76.161,
+        "end": 76.299
+      },
+      {
+        "word": "9",
+        "start": 76.311,
+        "end": 76.489
+      },
+      {
+        "word": "de",
+        "start": 76.489,
+        "end": 76.667
+      },
+      {
+        "word": "junho",
+        "start": 76.667,
+        "end": 77.111
+      },
+      {
+        "word": "os",
+        "start": 77.386,
+        "end": 77.511
+      },
+      {
+        "word": "blindados",
+        "start": 77.524,
+        "end": 78.099
+      },
+      {
+        "word": "escalam",
+        "start": 78.111,
+        "end": 78.661
+      },
+      {
+        "word": "as",
+        "start": 78.673,
+        "end": 78.773
+      },
+      {
+        "word": "colinas",
+        "start": 78.786,
+        "end": 79.186
+      },
+      {
+        "word": "de",
+        "start": 79.198,
+        "end": 79.274
+      },
+      {
+        "word": "Golã",
+        "start": 79.286,
+        "end": 79.624
+      },
+      {
+        "word": "de",
+        "start": 79.873,
+        "end": 80.011
+      },
+      {
+        "word": "onde",
+        "start": 80.024,
+        "end": 80.286
+      },
+      {
+        "word": "a",
+        "start": 80.298,
+        "end": 80.324
+      },
+      {
+        "word": "artilharia",
+        "start": 80.336,
+        "end": 80.861
+      },
+      {
+        "word": "síria",
+        "start": 80.874,
+        "end": 81.186
+      },
+      {
+        "word": "bombardeava",
+        "start": 81.198,
+        "end": 81.886
+      },
+      {
+        "word": "a",
+        "start": 81.898,
+        "end": 81.911
+      },
+      {
+        "word": "Galileia",
+        "start": 81.923,
+        "end": 82.461
+      },
+      {
+        "word": "Um",
+        "start": 83.324,
+        "end": 83.499
+      },
+      {
+        "word": "dia",
+        "start": 83.511,
+        "end": 83.761
+      },
+      {
+        "word": "depois",
+        "start": 83.773,
+        "end": 84.286
+      },
+      {
+        "word": "entram",
+        "start": 84.523,
+        "end": 84.848
+      },
+      {
+        "word": "em",
+        "start": 84.861,
+        "end": 84.936
+      },
+      {
+        "word": "Quneitra",
+        "start": 84.948,
+        "end": 85.511
+      },
+      {
+        "word": "E",
+        "start": 86.374,
+        "end": 86.499
+      },
+      {
+        "word": "o",
+        "start": 86.511,
+        "end": 86.561
+      },
+      {
+        "word": "cessar-fogo",
+        "start": 86.574,
+        "end": 87.236
+      },
+      {
+        "word": "é",
+        "start": 87.249,
+        "end": 87.299
+      },
+      {
+        "word": "assinado",
+        "start": 87.311,
+        "end": 87.899
+      },
+      {
+        "word": "Do",
+        "start": 88.661,
+        "end": 88.861
+      },
+      {
+        "word": "canal",
+        "start": 88.873,
+        "end": 89.236
+      },
+      {
+        "word": "de",
+        "start": 89.249,
+        "end": 89.348
+      },
+      {
+        "word": "Suez",
+        "start": 89.361,
+        "end": 89.648
+      },
+      {
+        "word": "ao",
+        "start": 89.661,
+        "end": 89.824
+      },
+      {
+        "word": "rio",
+        "start": 89.836,
+        "end": 90.061
+      },
+      {
+        "word": "Jordão",
+        "start": 90.073,
+        "end": 90.548
+      },
+      {
+        "word": "de",
+        "start": 90.798,
+        "end": 90.898
+      },
+      {
+        "word": "Sharm",
+        "start": 90.911,
+        "end": 91.324
+      },
+      {
+        "word": "el-Sheikh",
+        "start": 91.336,
+        "end": 91.911
+      },
+      {
+        "word": "onde",
+        "start": 92.161,
+        "end": 92.436
+      },
+      {
+        "word": "Tiran",
+        "start": 92.449,
+        "end": 92.724
+      },
+      {
+        "word": "volta",
+        "start": 92.736,
+        "end": 93.074
+      },
+      {
+        "word": "a",
+        "start": 93.086,
+        "end": 93.111
+      },
+      {
+        "word": "se",
+        "start": 93.123,
+        "end": 93.236
+      },
+      {
+        "word": "abrir",
+        "start": 93.249,
+        "end": 93.586
+      },
+      {
+        "word": "até",
+        "start": 93.836,
+        "end": 94.099
+      },
+      {
+        "word": "Golã",
+        "start": 94.111,
+        "end": 94.473
+      },
+      {
+        "word": "Israel",
+        "start": 94.811,
+        "end": 95.261
+      },
+      {
+        "word": "mais",
+        "start": 95.274,
+        "end": 95.586
+      },
+      {
+        "word": "que",
+        "start": 95.598,
+        "end": 95.698
+      },
+      {
+        "word": "triplica",
+        "start": 95.711,
+        "end": 96.149
+      },
+      {
+        "word": "o",
+        "start": 96.161,
+        "end": 96.198
+      },
+      {
+        "word": "território",
+        "start": 96.211,
+        "end": 96.736
+      },
+      {
+        "word": "sob",
+        "start": 96.749,
+        "end": 96.999
+      },
+      {
+        "word": "seu",
+        "start": 97.011,
+        "end": 97.186
+      },
+      {
+        "word": "controle",
+        "start": 97.198,
+        "end": 97.761
+      },
+      {
+        "word": "Morrem",
+        "start": 98.623,
+        "end": 99.011
+      },
+      {
+        "word": "menos",
+        "start": 99.024,
+        "end": 99.399
+      },
+      {
+        "word": "de",
+        "start": 99.411,
+        "end": 99.486
+      },
+      {
+        "word": "mil",
+        "start": 99.499,
+        "end": 99.674
+      },
+      {
+        "word": "israelenses",
+        "start": 99.686,
+        "end": 100.311
+      },
+      {
+        "word": "e",
+        "start": 100.323,
+        "end": 100.436
+      },
+      {
+        "word": "mais",
+        "start": 100.448,
+        "end": 100.749
+      },
+      {
+        "word": "de",
+        "start": 100.761,
+        "end": 100.873
+      },
+      {
+        "word": "quinze",
+        "start": 100.886,
+        "end": 101.298
+      },
+      {
+        "word": "mil",
+        "start": 101.311,
+        "end": 101.573
+      },
+      {
+        "word": "árabes",
+        "start": 101.586,
+        "end": 102.036
+      },
+      {
+        "word": "e",
+        "start": 102.361,
+        "end": 102.424
+      },
+      {
+        "word": "cerca",
+        "start": 102.436,
+        "end": 102.836
+      },
+      {
+        "word": "de",
+        "start": 102.848,
+        "end": 102.936
+      },
+      {
+        "word": "trezentos",
+        "start": 102.948,
+        "end": 103.511
+      },
+      {
+        "word": "mil",
+        "start": 103.524,
+        "end": 103.711
+      },
+      {
+        "word": "palestinos",
+        "start": 103.723,
+        "end": 104.311
+      },
+      {
+        "word": "deixam",
+        "start": 104.323,
+        "end": 104.698
+      },
+      {
+        "word": "suas",
+        "start": 104.711,
+        "end": 105.011
+      },
+      {
+        "word": "casas",
+        "start": 105.023,
+        "end": 105.573
+      },
+      {
+        "word": "A",
+        "start": 106.375,
+        "end": 106.525
+      },
+      {
+        "word": "guerra",
+        "start": 106.538,
+        "end": 106.888
+      },
+      {
+        "word": "durou",
+        "start": 106.9,
+        "end": 107.15
+      },
+      {
+        "word": "seis",
+        "start": 107.162,
+        "end": 107.5
+      },
+      {
+        "word": "dias",
+        "start": 107.513,
+        "end": 107.975
+      },
+      {
+        "word": "mas",
+        "start": 108.225,
+        "end": 108.387
+      },
+      {
+        "word": "o",
+        "start": 108.4,
+        "end": 108.525
+      },
+      {
+        "word": "mapa",
+        "start": 108.538,
+        "end": 108.888
+      },
+      {
+        "word": "que",
+        "start": 108.9,
+        "end": 109.012
+      },
+      {
+        "word": "ela",
+        "start": 109.025,
+        "end": 109.163
+      },
+      {
+        "word": "desenhou",
+        "start": 109.175,
+        "end": 109.625
+      },
+      {
+        "word": "dura",
+        "start": 109.637,
+        "end": 109.95
+      },
+      {
+        "word": "até",
+        "start": 109.963,
+        "end": 110.175
+      },
+      {
+        "word": "hoje",
+        "start": 110.188,
+        "end": 110.6
+      },
+      {
+        "word": "A",
+        "start": 111.463,
+        "end": 111.625
+      },
+      {
+        "word": "ONU",
+        "start": 111.637,
+        "end": 111.9
+      },
+      {
+        "word": "passou",
+        "start": 111.913,
+        "end": 112.275
+      },
+      {
+        "word": "a",
+        "start": 112.288,
+        "end": 112.337
+      },
+      {
+        "word": "defender",
+        "start": 112.35,
+        "end": 112.813
+      },
+      {
+        "word": "a",
+        "start": 112.825,
+        "end": 112.9
+      },
+      {
+        "word": "troca",
+        "start": 112.913,
+        "end": 113.275
+      },
+      {
+        "word": "de",
+        "start": 113.288,
+        "end": 113.425
+      },
+      {
+        "word": "terra",
+        "start": 113.437,
+        "end": 113.75
+      },
+      {
+        "word": "por",
+        "start": 113.762,
+        "end": 113.937
+      },
+      {
+        "word": "paz",
+        "start": 113.95,
+        "end": 114.375
+      },
+      {
+        "word": "O",
+        "start": 115.238,
+        "end": 115.337
+      },
+      {
+        "word": "Sinai",
+        "start": 115.35,
+        "end": 115.725
+      },
+      {
+        "word": "só",
+        "start": 115.738,
+        "end": 115.913
+      },
+      {
+        "word": "voltou",
+        "start": 115.925,
+        "end": 116.3
+      },
+      {
+        "word": "ao",
+        "start": 116.312,
+        "end": 116.425
+      },
+      {
+        "word": "Egito",
+        "start": 116.437,
+        "end": 116.8
+      },
+      {
+        "word": "em",
+        "start": 116.812,
+        "end": 117.341
+      },
+      {
+        "word": "1982",
+        "start": 117.341,
+        "end": 118.4
+      },
+      {
+        "word": "enquanto",
+        "start": 118.675,
+        "end": 119.062
+      },
+      {
+        "word": "Cisjordânia",
+        "start": 119.075,
+        "end": 119.8
+      },
+      {
+        "word": "Jerusalém",
+        "start": 120.087,
+        "end": 120.613
+      },
+      {
+        "word": "Oriental",
+        "start": 120.625,
+        "end": 121.162
+      },
+      {
+        "word": "e",
+        "start": 121.175,
+        "end": 121.213
+      },
+      {
+        "word": "Golã",
+        "start": 121.225,
+        "end": 121.6
+      },
+      {
+        "word": "seguem",
+        "start": 121.613,
+        "end": 122.0
+      },
+      {
+        "word": "no",
+        "start": 122.013,
+        "end": 122.113
+      },
+      {
+        "word": "centro",
+        "start": 122.125,
+        "end": 122.55
+      },
+      {
+        "word": "da",
+        "start": 122.563,
+        "end": 122.663
+      },
+      {
+        "word": "disputa",
+        "start": 122.675,
+        "end": 123.225
+      },
+      {
+        "word": "Seis",
+        "start": 124.087,
+        "end": 124.475
+      },
+      {
+        "word": "dias",
+        "start": 124.487,
+        "end": 124.875
+      },
+      {
+        "word": "que",
+        "start": 124.888,
+        "end": 124.988
+      },
+      {
+        "word": "redesenharam",
+        "start": 125.0,
+        "end": 125.675
+      },
+      {
+        "word": "o",
+        "start": 125.688,
+        "end": 125.7
+      },
+      {
+        "word": "Oriente",
+        "start": 125.713,
+        "end": 126.112
+      },
+      {
+        "word": "Médio",
+        "start": 126.125,
+        "end": 126.438
+      },
+      {
+        "word": "por",
+        "start": 126.45,
+        "end": 126.6
+      },
+      {
+        "word": "mais",
+        "start": 126.612,
+        "end": 126.912
+      },
+      {
+        "word": "de",
+        "start": 126.925,
+        "end": 127.025
+      },
+      {
+        "word": "meio",
+        "start": 127.037,
+        "end": 127.337
+      },
+      {
+        "word": "século",
+        "start": 127.35,
+        "end": 127.85
+      }
+    ],
+    "segmentBounds": [
+      {
+        "id": "cap1_estopim",
+        "start": 0.65,
+        "speechStart": 0.75,
+        "speechEnd": 19.275,
+        "end": 19.422
+      },
+      {
+        "id": "cap2_virada",
+        "start": 19.972,
+        "speechStart": 20.072,
+        "speechEnd": 32.322,
+        "end": 32.454
+      },
+      {
+        "id": "cap3_sinai",
+        "start": 32.954,
+        "speechStart": 33.054,
+        "speechEnd": 54.254,
+        "end": 54.399
+      },
+      {
+        "id": "cap4_jerusalem",
+        "start": 54.899,
+        "speechStart": 54.999,
+        "speechEnd": 71.499,
+        "end": 71.636
+      },
+      {
+        "id": "cap5_gola",
+        "start": 72.136,
+        "speechStart": 72.236,
+        "speechEnd": 87.899,
+        "end": 88.061
+      },
+      {
+        "id": "cap6_impacto",
+        "start": 88.561,
+        "speechStart": 88.661,
+        "speechEnd": 105.573,
+        "end": 105.725
+      },
+      {
+        "id": "cap7_conclusao",
+        "start": 106.275,
+        "speechStart": 106.375,
+        "speechEnd": 127.85,
+        "end": 128.0
+      }
+    ]
+  },
+  "assets": {
+    "portraitCutout": "assets/moshe_dayan_cutout.png",
+    "portraitScale": 0.78,
+    "documentStamp": "CONFIDENCIAL",
+    "documentTitle": "Ordem Operacional — Operação Moked (Foco)",
+    "documentExcerpt": "Ataque simultâneo às bases aéreas egípcias na manhã de 5 de junho. Voo rasante sobre o mar, abaixo dos radares. Prioridade absoluta: destruir as aeronaves no solo antes da decolagem.",
+    "documentMeta": "Estado-Maior das FDI · Tel Aviv · Junho de 1967 (síntese editorial)"
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 19.65,
+      "yearAppearAt": 1.25,
+      "atlasHeader": "ATLAS DO ORIENTE MÉDIO · 1967",
+      "regionLabel": "ESTREITO DE TIRAN",
+      "coordinates": "27°57′N · 34°27′E",
+      "bigYear": "1967",
+      "caption": "O Egito fecha o estreito de Tiran e cerca Israel",
+      "callouts": [
+        {
+          "start": 7.39,
+          "end": 19.15,
+          "style": "note",
+          "kicker": "22 DE MAIO DE 1967",
+          "headline": "Tiran fechado",
+          "sub": "Eilat isolada do mar Vermelho",
+          "x": 540,
+          "y": 385,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "start": 19.65,
+      "end": 32.7,
+      "transformAt": 30.35,
+      "highlightAt": 30.66,
+      "initialTag": "MAIO DE 1967",
+      "initialName": "CERCO ÁRABE",
+      "finalName": "ATAQUE PREVENTIVO",
+      "roleTag": "MOSHE DAYAN · MINISTRO DA DEFESA DE ISRAEL"
+    },
+    "act3": {
+      "start": 32.7,
+      "end": 131.15,
+      "endCardAt": 124.09,
+      "holdSeconds": 2.6,
+      "mapHeader": "JUNHO DE 1967 · 5 A 10 DE JUNHO",
+      "mapTitle": "Seis dias, três frentes",
+      "legendAttacker": "Israel antes da guerra",
+      "legendTerritory": "Territórios ocupados em 1967",
+      "legendRoutes": "Ofensivas terrestres",
+      "legendDashed": "Ataque aéreo e avanços secundários",
+      "finalTitle": "SEIS DIAS, MEIO SÉCULO",
+      "finalSubtitle": "A guerra que redesenhou o Oriente Médio",
+      "endDocStamp": "ONU",
+      "endDocTitle": "Resolução 242 do Conselho de Segurança",
+      "endDocExcerpt": "Retirada das forças armadas israelenses de territórios ocupados no conflito recente e respeito ao direito de todo Estado da região de viver em paz dentro de fronteiras seguras e reconhecidas.",
+      "endDocMeta": "Nova York · 22 de novembro de 1967",
+      "yearStart": 1967,
+      "yearEnd": 1967,
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "5 DE JUNHO · MANHÃ",
+          "headline": "Força aérea egípcia destruída no solo",
+          "sub": "Cerca de 300 aviões perdidos em poucas horas",
+          "at": "cap3_sinai",
+          "phase": [
+            0.22,
+            0.5
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "style": "note",
+          "kicker": "8 DE JUNHO",
+          "headline": "Israel chega ao canal de Suez",
+          "sub": "O Sinai inteiro cai em quatro dias",
+          "at": "cap3_sinai",
+          "phase": [
+            0.78,
+            1.0
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "style": "note",
+          "kicker": "7 DE JUNHO",
+          "headline": "Cidade Velha de Jerusalém",
+          "sub": "Paraquedistas chegam ao Muro das Lamentações",
+          "at": "cap4_jerusalem",
+          "phase": [
+            0.3,
+            0.62
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "style": "note",
+          "kicker": "9–10 DE JUNHO",
+          "headline": "Colinas de Golã",
+          "sub": "Quneitra tomada; cessar-fogo com a Síria",
+          "at": "cap5_gola",
+          "phase": [
+            0.4,
+            0.85
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "style": "stat",
+          "kicker": "EM SEIS DIAS",
+          "headline": "3× MAIS TERRITÓRIO",
+          "sub": "De ~20 mil km² para ~100 mil km² sob controle israelense",
+          "at": "cap6_impacto",
+          "phase": [
+            0.15,
+            0.5
+          ],
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        },
+        {
+          "style": "stat",
+          "kicker": "CUSTO HUMANO",
+          "headline": "~300 MIL REFUGIADOS",
+          "sub": "Mais de 15 mil árabes e menos de mil israelenses mortos",
+          "at": "cap6_impacto",
+          "phase": [
+            0.42,
+            0.92
+          ],
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        }
+      ]
+    }
+  },
+  "map": {
+    "focusCountry": "Israel",
+    "projection": {
+      "minLon": 29.5,
+      "maxLon": 38.5,
+      "minLat": 27.0,
+      "maxLat": 34.5
+    },
+    "focusPoint": {
+      "lon": 34.43,
+      "lat": 28.05
+    },
+    "camera": {
+      "startLon": 34.55,
+      "startLat": 28.5,
+      "startZoom": 3.0,
+      "focusZoom": 2.0,
+      "act3StartLon": 34.7,
+      "act3StartLat": 31.3,
+      "act3StartZoom": 1.3,
+      "endLon": 34.0,
+      "endLat": 30.6,
+      "endZoom": 0.6
+    },
+    "geoJourney": [
+      "Estreito de Tiran",
+      "Eilat",
+      "Tel Aviv",
+      "Mediterrâneo",
+      "Cairo",
+      "Gaza",
+      "El Arish",
+      "Sinai",
+      "Canal de Suez",
+      "Jerusalém",
+      "Jericó",
+      "Rio Jordão",
+      "Vale do Jordão",
+      "Colinas de Golã",
+      "Quneitra",
+      "Visão geral: Suez a Golã",
+      "Sharm el-Sheikh"
+    ],
+    "mountainBelts": [
+      {
+        "lon": 33.95,
+        "lat": 28.6,
+        "rx": 70,
+        "ry": 38,
+        "rot": -0.5,
+        "label": "Montes do Sinai"
+      },
+      {
+        "lon": 35.15,
+        "lat": 31.7,
+        "rx": 22,
+        "ry": 55,
+        "rot": 0.1,
+        "label": "Montes da Judeia"
+      },
+      {
+        "lon": 35.78,
+        "lat": 33.0,
+        "rx": 18,
+        "ry": 42,
+        "rot": 0.2,
+        "label": "Colinas de Golã"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "Mar Mediterrâneo",
+        "lon": 32.9,
+        "lat": 32.6,
+        "size": 17,
+        "italic": true
+      },
+      {
+        "text": "Deserto do Sinai",
+        "lon": 33.5,
+        "lat": 30.0,
+        "size": 15,
+        "italic": false
+      },
+      {
+        "text": "Canal de Suez",
+        "lon": 32.1,
+        "lat": 30.3,
+        "size": 12,
+        "italic": true
+      },
+      {
+        "text": "Golfo de Suez",
+        "lon": 32.85,
+        "lat": 29.0,
+        "size": 12,
+        "italic": true
+      },
+      {
+        "text": "Golfo de Ácaba",
+        "lon": 34.85,
+        "lat": 28.75,
+        "size": 12,
+        "italic": true
+      },
+      {
+        "text": "Mar Vermelho",
+        "lon": 34.6,
+        "lat": 27.4,
+        "size": 14,
+        "italic": true
+      },
+      {
+        "text": "Mar Morto",
+        "lon": 35.5,
+        "lat": 31.5,
+        "size": 11,
+        "italic": true
+      },
+      {
+        "text": "Mar da Galileia",
+        "lon": 35.58,
+        "lat": 32.82,
+        "size": 11,
+        "italic": true
+      },
+      {
+        "text": "Rio Jordão",
+        "lon": 35.6,
+        "lat": 32.3,
+        "size": 11,
+        "italic": true
+      }
+    ],
+    "territories": [
+      {
+        "id": "t_israel",
+        "label": "Israel",
+        "year": "1967",
+        "role": "attacker",
+        "revealDir": "fade",
+        "countries": [
+          "Israel"
+        ],
+        "at": "cap3_sinai",
+        "phase": [
+          0.0,
+          0.12
+        ]
+      },
+      {
+        "id": "t_gaza",
+        "label": "Faixa de Gaza",
+        "year": "1967",
+        "role": "attacked",
+        "revealDir": "south",
+        "countries": [
+          "Palestine"
+        ],
+        "clipBounds": {
+          "minLon": 34.15,
+          "maxLon": 34.6,
+          "minLat": 31.2,
+          "maxLat": 31.62
+        },
+        "at": "cap3_sinai",
+        "phase": [
+          0.58,
+          0.68
+        ]
+      },
+      {
+        "id": "t_sinai",
+        "label": "Península do Sinai",
+        "year": "1967",
+        "role": "attacked",
+        "revealDir": "west",
+        "at": "cap3_sinai",
+        "phase": [
+          0.66,
+          0.98
+        ],
+        "polygon": [
+          [
+            32.22,
+            31.29
+          ],
+          [
+            32.53,
+            31.1
+          ],
+          [
+            32.85,
+            31.12
+          ],
+          [
+            33.13,
+            31.17
+          ],
+          [
+            33.38,
+            31.13
+          ],
+          [
+            33.67,
+            31.13
+          ],
+          [
+            33.9,
+            31.18
+          ],
+          [
+            34.18,
+            31.3
+          ],
+          [
+            34.33,
+            31.0
+          ],
+          [
+            34.4,
+            30.83
+          ],
+          [
+            34.49,
+            30.6
+          ],
+          [
+            34.66,
+            30.19
+          ],
+          [
+            34.74,
+            29.98
+          ],
+          [
+            34.79,
+            29.81
+          ],
+          [
+            34.87,
+            29.56
+          ],
+          [
+            34.74,
+            29.27
+          ],
+          [
+            34.62,
+            28.76
+          ],
+          [
+            34.45,
+            28.36
+          ],
+          [
+            34.43,
+            28.11
+          ],
+          [
+            34.32,
+            27.89
+          ],
+          [
+            34.05,
+            27.83
+          ],
+          [
+            33.76,
+            28.05
+          ],
+          [
+            33.59,
+            28.26
+          ],
+          [
+            33.42,
+            28.39
+          ],
+          [
+            33.25,
+            28.57
+          ],
+          [
+            33.2,
+            28.78
+          ],
+          [
+            33.13,
+            28.98
+          ],
+          [
+            32.87,
+            29.29
+          ],
+          [
+            32.77,
+            29.45
+          ],
+          [
+            32.65,
+            29.8
+          ],
+          [
+            32.57,
+            29.97
+          ],
+          [
+            32.45,
+            30.35
+          ],
+          [
+            32.35,
+            30.6
+          ],
+          [
+            32.33,
+            30.95
+          ]
+        ]
+      },
+      {
+        "id": "t_cisjordania",
+        "label": "Cisjordânia e Jerusalém Oriental",
+        "year": "1967",
+        "role": "attacked",
+        "revealDir": "east",
+        "countries": [
+          "Palestine"
+        ],
+        "clipBounds": {
+          "minLon": 34.85,
+          "maxLon": 35.62,
+          "minLat": 31.3,
+          "maxLat": 32.6
+        },
+        "at": "cap4_jerusalem",
+        "phase": [
+          0.62,
+          0.95
+        ]
+      },
+      {
+        "id": "t_gola",
+        "label": "Colinas de Golã",
+        "year": "1967",
+        "role": "attacked",
+        "revealDir": "east",
+        "countries": [
+          "Syria"
+        ],
+        "clipBounds": {
+          "minLon": 35.6,
+          "maxLon": 35.95,
+          "minLat": 32.65,
+          "maxLat": 33.35
+        },
+        "at": "cap5_gola",
+        "phase": [
+          0.4,
+          0.78
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "r_ataque_aereo",
+        "label": "Ataque aéreo · 5 jun",
+        "style": "dashed",
+        "points": [
+          [
+            34.75,
+            32.05
+          ],
+          [
+            34.2,
+            31.9
+          ],
+          [
+            33.5,
+            31.75
+          ],
+          [
+            32.8,
+            31.5
+          ],
+          [
+            32.2,
+            31.1
+          ],
+          [
+            31.7,
+            30.6
+          ],
+          [
+            31.35,
+            30.15
+          ]
+        ],
+        "at": "cap3_sinai",
+        "phase": [
+          0.05,
+          0.32
+        ]
+      },
+      {
+        "id": "r_sinai_norte",
+        "label": "Eixo norte · Gaza–El Arish–Suez",
+        "style": "solid",
+        "points": [
+          [
+            34.45,
+            31.45
+          ],
+          [
+            34.2,
+            31.3
+          ],
+          [
+            33.8,
+            31.13
+          ],
+          [
+            33.4,
+            31.08
+          ],
+          [
+            32.9,
+            31.0
+          ],
+          [
+            32.55,
+            30.92
+          ],
+          [
+            32.32,
+            30.86
+          ]
+        ],
+        "at": "cap3_sinai",
+        "phase": [
+          0.55,
+          0.92
+        ]
+      },
+      {
+        "id": "r_sinai_centro",
+        "label": "Eixo central · Abu Ageila–Bir Gifgafa",
+        "style": "solid",
+        "points": [
+          [
+            34.5,
+            30.92
+          ],
+          [
+            34.1,
+            30.85
+          ],
+          [
+            33.65,
+            30.62
+          ],
+          [
+            33.13,
+            30.42
+          ],
+          [
+            32.7,
+            30.5
+          ],
+          [
+            32.35,
+            30.58
+          ]
+        ],
+        "at": "cap3_sinai",
+        "phase": [
+          0.62,
+          0.95
+        ]
+      },
+      {
+        "id": "r_jerusalem_jordao",
+        "label": "Jerusalém–Jericó–Jordão",
+        "style": "solid",
+        "points": [
+          [
+            34.95,
+            31.8
+          ],
+          [
+            35.12,
+            31.79
+          ],
+          [
+            35.23,
+            31.78
+          ],
+          [
+            35.35,
+            31.82
+          ],
+          [
+            35.45,
+            31.86
+          ],
+          [
+            35.55,
+            31.87
+          ]
+        ],
+        "at": "cap4_jerusalem",
+        "phase": [
+          0.1,
+          0.85
+        ]
+      },
+      {
+        "id": "r_norte_cisjordania",
+        "label": "Jenin–Nablus",
+        "style": "dashed",
+        "points": [
+          [
+            35.0,
+            32.5
+          ],
+          [
+            35.3,
+            32.46
+          ],
+          [
+            35.26,
+            32.22
+          ],
+          [
+            35.42,
+            32.1
+          ],
+          [
+            35.55,
+            32.05
+          ]
+        ],
+        "at": "cap4_jerusalem",
+        "phase": [
+          0.6,
+          0.92
+        ]
+      },
+      {
+        "id": "r_gola",
+        "label": "Subida a Golã · 9 jun",
+        "style": "solid",
+        "points": [
+          [
+            35.58,
+            33.22
+          ],
+          [
+            35.65,
+            33.24
+          ],
+          [
+            35.74,
+            33.2
+          ],
+          [
+            35.82,
+            33.13
+          ],
+          [
+            35.88,
+            33.05
+          ]
+        ],
+        "at": "cap5_gola",
+        "phase": [
+          0.25,
+          0.75
+        ]
+      },
+      {
+        "id": "r_gola_sul",
+        "label": "Avanço sul",
+        "style": "dashed",
+        "points": [
+          [
+            35.62,
+            32.74
+          ],
+          [
+            35.7,
+            32.85
+          ],
+          [
+            35.76,
+            32.96
+          ],
+          [
+            35.82,
+            33.06
+          ]
+        ],
+        "at": "cap5_gola",
+        "phase": [
+          0.35,
+          0.72
+        ]
+      },
+      {
+        "id": "r_sharm",
+        "label": "Sharm el-Sheikh · Tiran reaberto",
+        "style": "dashed",
+        "points": [
+          [
+            34.95,
+            29.52
+          ],
+          [
+            34.78,
+            29.05
+          ],
+          [
+            34.6,
+            28.55
+          ],
+          [
+            34.45,
+            28.15
+          ],
+          [
+            34.33,
+            27.92
+          ]
+        ],
+        "at": "cap6_impacto",
+        "phase": [
+          0.08,
+          0.32
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "Tel Aviv",
+        "lon": 34.78,
+        "lat": 32.08,
+        "major": true,
+        "at": "cap3_sinai",
+        "phase": 0.03
+      },
+      {
+        "name": "Cairo",
+        "lon": 31.24,
+        "lat": 30.04,
+        "major": true,
+        "at": "cap3_sinai",
+        "phase": 0.28
+      },
+      {
+        "name": "Gaza",
+        "lon": 34.45,
+        "lat": 31.5,
+        "major": false,
+        "at": "cap3_sinai",
+        "phase": 0.57
+      },
+      {
+        "name": "El Arish",
+        "lon": 33.8,
+        "lat": 31.13,
+        "major": false,
+        "at": "cap3_sinai",
+        "phase": 0.66
+      },
+      {
+        "name": "Ismailia",
+        "lon": 32.27,
+        "lat": 30.6,
+        "major": false,
+        "at": "cap3_sinai",
+        "phase": 0.88
+      },
+      {
+        "name": "Jerusalém",
+        "lon": 35.22,
+        "lat": 31.78,
+        "major": true,
+        "at": "cap4_jerusalem",
+        "phase": 0.12
+      },
+      {
+        "name": "Jericó",
+        "lon": 35.45,
+        "lat": 31.86,
+        "major": false,
+        "at": "cap4_jerusalem",
+        "phase": 0.68
+      },
+      {
+        "name": "Amã",
+        "lon": 35.93,
+        "lat": 31.95,
+        "major": true,
+        "at": "cap4_jerusalem",
+        "phase": 0.75
+      },
+      {
+        "name": "Quneitra",
+        "lon": 35.82,
+        "lat": 33.13,
+        "major": false,
+        "at": "cap5_gola",
+        "phase": 0.68
+      },
+      {
+        "name": "Damasco",
+        "lon": 36.29,
+        "lat": 33.51,
+        "major": true,
+        "at": "cap5_gola",
+        "phase": 0.75
+      },
+      {
+        "name": "Sharm el-Sheikh",
+        "lon": 34.33,
+        "lat": 27.91,
+        "major": false,
+        "at": "cap6_impacto",
+        "phase": 0.22
+      },
+      {
+        "name": "Eilat",
+        "lon": 34.95,
+        "lat": 29.55,
+        "major": false,
+        "at": "cap6_impacto",
+        "phase": 0.1
+      }
+    ],
+    "cameraWaypoints": [
+      {
+        "at": "cap3_sinai",
+        "phase": 0.0,
+        "lon": 34.4,
+        "lat": 31.4,
+        "zoom": 1.25
+      },
+      {
+        "at": "cap3_sinai",
+        "phase": 0.3,
+        "lon": 33.1,
+        "lat": 30.95,
+        "zoom": 1.0
+      },
+      {
+        "at": "cap3_sinai",
+        "phase": 0.85,
+        "lon": 33.0,
+        "lat": 30.8,
+        "zoom": 1.0
+      },
+      {
+        "at": "cap4_jerusalem",
+        "phase": 0.08,
+        "lon": 35.1,
+        "lat": 31.85,
+        "zoom": 1.15
+      },
+      {
+        "followRoute": "r_jerusalem_jordao",
+        "zoom": 1.2
+      },
+      {
+        "at": "cap5_gola",
+        "phase": 0.12,
+        "lon": 35.55,
+        "lat": 32.65,
+        "zoom": 1.15
+      },
+      {
+        "followRoute": "r_gola",
+        "zoom": 1.2
+      },
+      {
+        "at": "cap6_impacto",
+        "phase": 0.45,
+        "lon": 34.0,
+        "lat": 30.6,
+        "zoom": 0.62
+      },
+      {
+        "at": "cap7_conclusao",
+        "phase": 0.2,
+        "lon": 34.0,
+        "lat": 30.6,
+        "zoom": 0.6
+      }
+    ],
+    "dataFile": "maps_world.js",
+    "homelandPolygon": [
+      [
+        34.2,
+        29.5
+      ],
+      [
+        35.9,
+        29.5
+      ],
+      [
+        35.9,
+        33.4
+      ],
+      [
+        34.2,
+        33.4
+      ]
+    ]
+  },
+  "sfxCues": [
+    {
+      "time": 0.55,
+      "type": "paper_slide",
+      "gain": 0.45
+    },
+    {
+      "time": 1.25,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 7.39,
+      "type": "pen_scratch",
+      "gain": 0.45
+    },
+    {
+      "time": 19.65,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 30.66,
+      "type": "highlighter_swipe",
+      "gain": 0.62
+    },
+    {
+      "time": 32.7,
+      "type": "camera_whoosh",
+      "gain": 0.52
+    },
+    {
+      "time": 54.9,
+      "type": "stamp_tick",
+      "gain": 0.48
+    },
+    {
+      "time": 72.14,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 88.56,
+      "type": "highlighter_swipe",
+      "gain": 0.52
+    },
+    {
+      "time": 124.09,
+      "type": "paper_slide",
+      "gain": 0.55
+    }
+  ]
+}
