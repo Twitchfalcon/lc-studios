@@ -1,23 +1,25 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-13T09:02:40",
-  "updatedAtLabel": "13/12/2026 às 09:02",
+  "updatedAt": "2026-12-13T09:19:54",
+  "updatedAtLabel": "13/12/2026 às 09:19",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-13T09:32:40",
-    "nextSyncLabel": "09:32"
+    "nextSyncAt": "2026-12-13T09:49:49",
+    "nextSyncLabel": "09:49",
+    "lastTrigger": "agendado",
+    "onDemand": true
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 24111,
+    "views": 24291,
     "followers": 97,
-    "likes": 1063,
+    "likes": 1067,
     "comments": 12,
     "onlineApis": 6
   },
@@ -37,13 +39,13 @@
       "queueLabel": "26/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "13/12/2026 às 09:02",
+        "collectedAt": "13/12/2026 às 09:19",
         "totals": {
           "followers": 83,
-          "views": 16590,
+          "views": 16593,
           "likes": 813,
           "comments": 7,
-          "posts": 44,
+          "posts": 45,
           "onlineCount": 3,
           "publicCount": 0
         },
@@ -55,10 +57,10 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 19,
-            "views": 5835,
+            "views": 5837,
             "likes": 214,
             "comments": 0,
-            "posts": 25,
+            "posts": 26,
             "topContent": [
               {
                 "id": "UKFdnnggwxI",
@@ -115,7 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "13/12/2026 09:02"
+            "syncedAt": "13/12/2026 09:19",
+            "apiOkAt": "2026-12-13T09:19:30"
           },
           "instagram": {
             "platform": "instagram",
@@ -124,7 +127,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 49,
-            "views": 9149,
+            "views": 9150,
             "likes": 459,
             "comments": 1,
             "posts": 10,
@@ -151,7 +154,7 @@
                 "id": "18020025089987513",
                 "title": "📍 A maior ilha do mundo fica na América do Norte, mas faz parte de um pequeno reino europe",
                 "publishedAt": "2026-12-12",
-                "views": 1271,
+                "views": 1272,
                 "likes": 57,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/Dg2o1bePidh/"
@@ -185,7 +188,15 @@
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 09:02"
+            "syncedAt": "13/12/2026 09:19",
+            "apiOkAt": "2026-12-13T09:19:30",
+            "publicCheck": {
+              "followers": 45,
+              "likes": null,
+              "posts": 10,
+              "views": null,
+              "checkedAt": "13/12/2026 09:19"
+            }
           },
           "tiktok": {
             "platform": "tiktok",
@@ -261,7 +272,15 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "13/12/2026 09:02"
+            "syncedAt": "13/12/2026 09:19",
+            "apiOkAt": "2026-12-13T09:19:30",
+            "publicCheck": {
+              "followers": 15,
+              "likes": 140,
+              "posts": 9,
+              "views": null,
+              "checkedAt": "13/12/2026 09:19"
+            }
           }
         }
       },
@@ -313,11 +332,11 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "13/12/2026 às 09:02",
+        "collectedAt": "13/12/2026 às 09:19",
         "totals": {
           "followers": 14,
-          "views": 7521,
-          "likes": 250,
+          "views": 7698,
+          "likes": 254,
           "comments": 5,
           "posts": 10,
           "onlineCount": 3,
@@ -331,8 +350,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 9,
-            "views": 5103,
-            "likes": 125,
+            "views": 5280,
+            "likes": 129,
             "comments": 2,
             "posts": 4,
             "topContent": [
@@ -367,13 +386,14 @@
                 "id": "BSIHeAtjvBU",
                 "title": "Para que serve o furo da tampa da caneta?",
                 "publishedAt": "2026-12-13",
-                "views": 0,
-                "likes": 0,
+                "views": 177,
+                "likes": 4,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
               }
             ],
-            "syncedAt": "13/12/2026 09:02"
+            "syncedAt": "13/12/2026 09:19",
+            "apiOkAt": "2026-12-13T09:19:30"
           },
           "instagram": {
             "platform": "instagram",
@@ -416,7 +436,15 @@
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 09:02"
+            "syncedAt": "13/12/2026 09:19",
+            "apiOkAt": "2026-12-13T09:19:30",
+            "publicCheck": {
+              "followers": 2,
+              "likes": null,
+              "posts": 3,
+              "views": null,
+              "checkedAt": "13/12/2026 09:19"
+            }
           },
           "tiktok": {
             "platform": "tiktok",
@@ -462,7 +490,15 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "13/12/2026 09:02"
+            "syncedAt": "13/12/2026 09:19",
+            "apiOkAt": "2026-12-13T09:19:30",
+            "publicCheck": {
+              "followers": 2,
+              "likes": 41,
+              "posts": 3,
+              "views": null,
+              "checkedAt": "13/12/2026 09:19"
+            }
           }
         }
       },
