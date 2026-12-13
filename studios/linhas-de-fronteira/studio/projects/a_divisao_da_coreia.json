@@ -1,0 +1,1960 @@
+{
+  "id": "a_divisao_da_coreia",
+  "title": "Como foi a divisão da Coreia",
+  "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+  "duration": 98.78,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitles": {
+    "enabled": true
+  },
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#F5F0E4",
+    "land": "#E3DAC4",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "Por trinta e cinco anos, a Coreia foi colônia do Japão. Em agosto de 1945, o império japonês se rendeu, e tropas soviéticas desceram da Manchúria pela península. Enquanto isso, em Washington, dois oficiais riscaram às pressas uma linha no paralelo 38: soviéticos ao norte, americanos ao sul. Era para ser provisória. Em 1948, viraram dois países: Syngman Rhee em Seul, Kim Il-sung em Pyongyang. De Pyongyang, em junho de 1950, os tanques do norte cruzaram o paralelo, tomaram Seul em três dias e desceram até cercar o sul em Busan. Encurralado em Busan, o sul resistiu. Então a guerra trocou de costa: tropas da ONU desembarcaram em Incheon, retomaram Seul e subiram por Pyongyang até o rio Yalu. Do outro lado do Yalu, a China reagiu. Centenas de milhares de soldados cruzaram o rio e empurraram a ONU de volta ao sul. Em 1951, a frente parou perto de onde tudo começou. Ali, sobre o paralelo 38, a guerra virou trincheira por mais dois anos. No fim, cerca de três milhões de mortos, e a fronteira quase no mesmo lugar. Em 1953, em Panmunjom, assinou-se um armistício, não a paz. Uma zona desmilitarizada passou a separar as duas Coreias. Um risco provisório num mapa virou a fronteira mais vigiada do mundo, e a guerra nunca terminou oficialmente.",
+    "voice": "pt-BR-AntonioNeural",
+    "rate": "+0%",
+    "pitch": "-2Hz",
+    "leadIn": 0.65,
+    "autoDuration": true,
+    "segments": [
+      {
+        "id": "cap1_ocupacao",
+        "start": 0.65,
+        "rate": "+0%",
+        "text": "Por trinta e cinco anos, a Coreia foi colônia do Japão. Em agosto de 1945, o império japonês se rendeu, e tropas soviéticas desceram da Manchúria pela península."
+      },
+      {
+        "id": "cap2_virada",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Enquanto isso, em Washington, dois oficiais riscaram às pressas uma linha no paralelo 38: soviéticos ao norte, americanos ao sul. Era para ser provisória. Em 1948, viraram dois países: Syngman Rhee em Seul, Kim Il-sung em Pyongyang."
+      },
+      {
+        "id": "cap3_invasao",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "De Pyongyang, em junho de 1950, os tanques do norte cruzaram o paralelo, tomaram Seul em três dias e desceram até cercar o sul em Busan."
+      },
+      {
+        "id": "cap4_contra_ataque",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Encurralado em Busan, o sul resistiu. Então a guerra trocou de costa: tropas da ONU desembarcaram em Incheon, retomaram Seul e subiram por Pyongyang até o rio Yalu."
+      },
+      {
+        "id": "cap5_china",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Do outro lado do Yalu, a China reagiu. Centenas de milhares de soldados cruzaram o rio e empurraram a ONU de volta ao sul. Em 1951, a frente parou perto de onde tudo começou."
+      },
+      {
+        "id": "cap6_impacto",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Ali, sobre o paralelo 38, a guerra virou trincheira por mais dois anos. No fim, cerca de três milhões de mortos, e a fronteira quase no mesmo lugar."
+      },
+      {
+        "id": "cap7_conclusao",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Em 1953, em Panmunjom, assinou-se um armistício, não a paz. Uma zona desmilitarizada passou a separar as duas Coreias. Um risco provisório num mapa virou a fronteira mais vigiada do mundo, e a guerra nunca terminou oficialmente."
+      }
+    ],
+    "audioFile": "assets/audio/a_divisao_da_coreia_narration.mp3",
+    "mixAudioFile": "assets/audio/a_divisao_da_coreia_mix.mp3",
+    "voiceEnd": 95.63,
+    "wordTimings": [
+      {
+        "word": "Por",
+        "start": 0.75,
+        "end": 0.937
+      },
+      {
+        "word": "trinta",
+        "start": 0.95,
+        "end": 1.25
+      },
+      {
+        "word": "e",
+        "start": 1.263,
+        "end": 1.288
+      },
+      {
+        "word": "cinco",
+        "start": 1.3,
+        "end": 1.613
+      },
+      {
+        "word": "anos",
+        "start": 1.625,
+        "end": 1.962
+      },
+      {
+        "word": "a",
+        "start": 2.112,
+        "end": 2.175
+      },
+      {
+        "word": "Coreia",
+        "start": 2.188,
+        "end": 2.563
+      },
+      {
+        "word": "foi",
+        "start": 2.575,
+        "end": 2.712
+      },
+      {
+        "word": "colônia",
+        "start": 2.725,
+        "end": 3.15
+      },
+      {
+        "word": "do",
+        "start": 3.163,
+        "end": 3.238
+      },
+      {
+        "word": "Japão",
+        "start": 3.25,
+        "end": 3.7
+      },
+      {
+        "word": "Em",
+        "start": 4.563,
+        "end": 4.725
+      },
+      {
+        "word": "agosto",
+        "start": 4.738,
+        "end": 5.275
+      },
+      {
+        "word": "de",
+        "start": 5.288,
+        "end": 5.4
+      },
+      {
+        "word": "1945",
+        "start": 5.413,
+        "end": 7.062
+      },
+      {
+        "word": "o",
+        "start": 7.363,
+        "end": 7.438
+      },
+      {
+        "word": "império",
+        "start": 7.45,
+        "end": 7.85
+      },
+      {
+        "word": "japonês",
+        "start": 7.863,
+        "end": 8.363
+      },
+      {
+        "word": "se",
+        "start": 8.375,
+        "end": 8.462
+      },
+      {
+        "word": "rendeu",
+        "start": 8.475,
+        "end": 8.912
+      },
+      {
+        "word": "e",
+        "start": 9.225,
+        "end": 9.338
+      },
+      {
+        "word": "tropas",
+        "start": 9.35,
+        "end": 9.762
+      },
+      {
+        "word": "soviéticas",
+        "start": 9.775,
+        "end": 10.45
+      },
+      {
+        "word": "desceram",
+        "start": 10.462,
+        "end": 10.888
+      },
+      {
+        "word": "da",
+        "start": 10.9,
+        "end": 10.988
+      },
+      {
+        "word": "Manchúria",
+        "start": 11.0,
+        "end": 11.5
+      },
+      {
+        "word": "pela",
+        "start": 11.513,
+        "end": 11.725
+      },
+      {
+        "word": "península",
+        "start": 11.738,
+        "end": 12.35
+      },
+      {
+        "word": "Enquanto",
+        "start": 13.166,
+        "end": 13.716
+      },
+      {
+        "word": "isso",
+        "start": 13.728,
+        "end": 14.066
+      },
+      {
+        "word": "em",
+        "start": 14.254,
+        "end": 14.403
+      },
+      {
+        "word": "Washington",
+        "start": 14.416,
+        "end": 15.016
+      },
+      {
+        "word": "dois",
+        "start": 15.229,
+        "end": 15.454
+      },
+      {
+        "word": "oficiais",
+        "start": 15.466,
+        "end": 16.028
+      },
+      {
+        "word": "riscaram",
+        "start": 16.041,
+        "end": 16.491
+      },
+      {
+        "word": "às",
+        "start": 16.504,
+        "end": 16.641
+      },
+      {
+        "word": "pressas",
+        "start": 16.653,
+        "end": 16.991
+      },
+      {
+        "word": "uma",
+        "start": 17.004,
+        "end": 17.216
+      },
+      {
+        "word": "linha",
+        "start": 17.228,
+        "end": 17.466
+      },
+      {
+        "word": "no",
+        "start": 17.478,
+        "end": 17.566
+      },
+      {
+        "word": "paralelo",
+        "start": 17.579,
+        "end": 18.066
+      },
+      {
+        "word": "38",
+        "start": 18.079,
+        "end": 18.666
+      },
+      {
+        "word": "soviéticos",
+        "start": 19.004,
+        "end": 19.728
+      },
+      {
+        "word": "ao",
+        "start": 19.741,
+        "end": 19.903
+      },
+      {
+        "word": "norte",
+        "start": 19.916,
+        "end": 20.328
+      },
+      {
+        "word": "americanos",
+        "start": 20.516,
+        "end": 21.116
+      },
+      {
+        "word": "ao",
+        "start": 21.128,
+        "end": 21.328
+      },
+      {
+        "word": "sul.",
+        "start": 21.341,
+        "end": 21.666
+      },
+      {
+        "word": "Era",
+        "start": 22.529,
+        "end": 22.829
+      },
+      {
+        "word": "para",
+        "start": 22.841,
+        "end": 23.029
+      },
+      {
+        "word": "ser",
+        "start": 23.041,
+        "end": 23.228
+      },
+      {
+        "word": "provisória",
+        "start": 23.241,
+        "end": 23.966
+      },
+      {
+        "word": "Em",
+        "start": 24.828,
+        "end": 25.391
+      },
+      {
+        "word": "1948",
+        "start": 25.391,
+        "end": 26.516
+      },
+      {
+        "word": "viraram",
+        "start": 26.828,
+        "end": 27.191
+      },
+      {
+        "word": "dois",
+        "start": 27.203,
+        "end": 27.478
+      },
+      {
+        "word": "países",
+        "start": 27.491,
+        "end": 28.091
+      },
+      {
+        "word": "Syngman",
+        "start": 28.304,
+        "end": 28.716
+      },
+      {
+        "word": "Rhee",
+        "start": 28.728,
+        "end": 28.953
+      },
+      {
+        "word": "em",
+        "start": 28.966,
+        "end": 29.054
+      },
+      {
+        "word": "Seul",
+        "start": 29.066,
+        "end": 29.429
+      },
+      {
+        "word": "Kim",
+        "start": 29.691,
+        "end": 29.916
+      },
+      {
+        "word": "Il-sung",
+        "start": 29.929,
+        "end": 30.416
+      },
+      {
+        "word": "em",
+        "start": 30.429,
+        "end": 30.516
+      },
+      {
+        "word": "Pyongyang",
+        "start": 30.528,
+        "end": 31.278
+      },
+      {
+        "word": "De",
+        "start": 31.999,
+        "end": 32.211
+      },
+      {
+        "word": "Pyongyang",
+        "start": 32.224,
+        "end": 32.949
+      },
+      {
+        "word": "em",
+        "start": 33.174,
+        "end": 33.324
+      },
+      {
+        "word": "junho",
+        "start": 33.337,
+        "end": 33.711
+      },
+      {
+        "word": "de",
+        "start": 33.724,
+        "end": 33.824
+      },
+      {
+        "word": "1950",
+        "start": 33.837,
+        "end": 35.124
+      },
+      {
+        "word": "os",
+        "start": 35.437,
+        "end": 35.611
+      },
+      {
+        "word": "tanques",
+        "start": 35.624,
+        "end": 35.987
+      },
+      {
+        "word": "do",
+        "start": 35.999,
+        "end": 36.099
+      },
+      {
+        "word": "norte",
+        "start": 36.112,
+        "end": 36.487
+      },
+      {
+        "word": "cruzaram",
+        "start": 36.499,
+        "end": 36.936
+      },
+      {
+        "word": "o",
+        "start": 36.949,
+        "end": 36.986
+      },
+      {
+        "word": "paralelo",
+        "start": 36.999,
+        "end": 37.561
+      },
+      {
+        "word": "tomaram",
+        "start": 37.799,
+        "end": 38.174
+      },
+      {
+        "word": "Seul",
+        "start": 38.186,
+        "end": 38.474
+      },
+      {
+        "word": "em",
+        "start": 38.487,
+        "end": 38.587
+      },
+      {
+        "word": "três",
+        "start": 38.599,
+        "end": 38.924
+      },
+      {
+        "word": "dias",
+        "start": 38.936,
+        "end": 39.211
+      },
+      {
+        "word": "e",
+        "start": 39.224,
+        "end": 39.324
+      },
+      {
+        "word": "desceram",
+        "start": 39.337,
+        "end": 39.787
+      },
+      {
+        "word": "até",
+        "start": 39.799,
+        "end": 39.987
+      },
+      {
+        "word": "cercar",
+        "start": 39.999,
+        "end": 40.449
+      },
+      {
+        "word": "o",
+        "start": 40.461,
+        "end": 40.512
+      },
+      {
+        "word": "sul",
+        "start": 40.524,
+        "end": 40.799
+      },
+      {
+        "word": "em",
+        "start": 40.811,
+        "end": 40.911
+      },
+      {
+        "word": "Busan",
+        "start": 40.924,
+        "end": 41.311
+      },
+      {
+        "word": "Encurralado",
+        "start": 42.106,
+        "end": 42.881
+      },
+      {
+        "word": "em",
+        "start": 42.893,
+        "end": 42.981
+      },
+      {
+        "word": "Busan",
+        "start": 42.994,
+        "end": 43.456
+      },
+      {
+        "word": "o",
+        "start": 43.781,
+        "end": 43.843
+      },
+      {
+        "word": "sul",
+        "start": 43.856,
+        "end": 44.119
+      },
+      {
+        "word": "resistiu",
+        "start": 44.131,
+        "end": 44.781
+      },
+      {
+        "word": "Então",
+        "start": 45.644,
+        "end": 46.081
+      },
+      {
+        "word": "a",
+        "start": 46.094,
+        "end": 46.144
+      },
+      {
+        "word": "guerra",
+        "start": 46.156,
+        "end": 46.456
+      },
+      {
+        "word": "trocou",
+        "start": 46.469,
+        "end": 46.869
+      },
+      {
+        "word": "de",
+        "start": 46.881,
+        "end": 46.993
+      },
+      {
+        "word": "costa",
+        "start": 47.006,
+        "end": 47.444
+      },
+      {
+        "word": "tropas",
+        "start": 47.731,
+        "end": 48.118
+      },
+      {
+        "word": "da",
+        "start": 48.131,
+        "end": 48.269
+      },
+      {
+        "word": "ONU",
+        "start": 48.281,
+        "end": 48.519
+      },
+      {
+        "word": "desembarcaram",
+        "start": 48.531,
+        "end": 49.194
+      },
+      {
+        "word": "em",
+        "start": 49.206,
+        "end": 49.294
+      },
+      {
+        "word": "Incheon",
+        "start": 49.306,
+        "end": 49.694
+      },
+      {
+        "word": "retomaram",
+        "start": 49.981,
+        "end": 50.493
+      },
+      {
+        "word": "Seul",
+        "start": 50.506,
+        "end": 50.831
+      },
+      {
+        "word": "e",
+        "start": 50.844,
+        "end": 50.869
+      },
+      {
+        "word": "subiram",
+        "start": 50.881,
+        "end": 51.268
+      },
+      {
+        "word": "por",
+        "start": 51.281,
+        "end": 51.431
+      },
+      {
+        "word": "Pyongyang",
+        "start": 51.444,
+        "end": 52.094
+      },
+      {
+        "word": "até",
+        "start": 52.106,
+        "end": 52.331
+      },
+      {
+        "word": "o",
+        "start": 52.344,
+        "end": 52.406
+      },
+      {
+        "word": "rio",
+        "start": 52.418,
+        "end": 52.631
+      },
+      {
+        "word": "Yalu",
+        "start": 52.643,
+        "end": 53.031
+      },
+      {
+        "word": "Do",
+        "start": 53.783,
+        "end": 54.008
+      },
+      {
+        "word": "outro",
+        "start": 54.021,
+        "end": 54.32
+      },
+      {
+        "word": "lado",
+        "start": 54.333,
+        "end": 54.658
+      },
+      {
+        "word": "do",
+        "start": 54.671,
+        "end": 54.783
+      },
+      {
+        "word": "Yalu",
+        "start": 54.796,
+        "end": 55.233
+      },
+      {
+        "word": "a",
+        "start": 55.458,
+        "end": 55.545
+      },
+      {
+        "word": "China",
+        "start": 55.558,
+        "end": 55.946
+      },
+      {
+        "word": "reagiu",
+        "start": 55.958,
+        "end": 56.495
+      },
+      {
+        "word": "Centenas",
+        "start": 57.358,
+        "end": 58.071
+      },
+      {
+        "word": "de",
+        "start": 58.083,
+        "end": 58.158
+      },
+      {
+        "word": "milhares",
+        "start": 58.17,
+        "end": 58.608
+      },
+      {
+        "word": "de",
+        "start": 58.621,
+        "end": 58.696
+      },
+      {
+        "word": "soldados",
+        "start": 58.708,
+        "end": 59.296
+      },
+      {
+        "word": "cruzaram",
+        "start": 59.308,
+        "end": 59.845
+      },
+      {
+        "word": "o",
+        "start": 59.858,
+        "end": 59.883
+      },
+      {
+        "word": "rio",
+        "start": 59.896,
+        "end": 60.146
+      },
+      {
+        "word": "e",
+        "start": 60.158,
+        "end": 60.17
+      },
+      {
+        "word": "empurraram",
+        "start": 60.183,
+        "end": 60.758
+      },
+      {
+        "word": "a",
+        "start": 60.771,
+        "end": 60.821
+      },
+      {
+        "word": "ONU",
+        "start": 60.833,
+        "end": 61.108
+      },
+      {
+        "word": "de",
+        "start": 61.121,
+        "end": 61.22
+      },
+      {
+        "word": "volta",
+        "start": 61.233,
+        "end": 61.608
+      },
+      {
+        "word": "ao",
+        "start": 61.621,
+        "end": 61.72
+      },
+      {
+        "word": "sul.",
+        "start": 61.733,
+        "end": 62.071
+      },
+      {
+        "word": "Em",
+        "start": 62.933,
+        "end": 63.5
+      },
+      {
+        "word": "1951",
+        "start": 63.5,
+        "end": 64.633
+      },
+      {
+        "word": "a",
+        "start": 64.921,
+        "end": 65.008
+      },
+      {
+        "word": "frente",
+        "start": 65.021,
+        "end": 65.371
+      },
+      {
+        "word": "parou",
+        "start": 65.383,
+        "end": 65.645
+      },
+      {
+        "word": "perto",
+        "start": 65.658,
+        "end": 66.033
+      },
+      {
+        "word": "de",
+        "start": 66.046,
+        "end": 66.146
+      },
+      {
+        "word": "onde",
+        "start": 66.158,
+        "end": 66.42
+      },
+      {
+        "word": "tudo",
+        "start": 66.433,
+        "end": 66.745
+      },
+      {
+        "word": "começou",
+        "start": 66.758,
+        "end": 67.308
+      },
+      {
+        "word": "Ali",
+        "start": 68.049,
+        "end": 68.437
+      },
+      {
+        "word": "sobre",
+        "start": 68.649,
+        "end": 68.899
+      },
+      {
+        "word": "o",
+        "start": 68.912,
+        "end": 68.937
+      },
+      {
+        "word": "paralelo",
+        "start": 68.949,
+        "end": 69.424
+      },
+      {
+        "word": "38",
+        "start": 69.437,
+        "end": 70.074
+      },
+      {
+        "word": "a",
+        "start": 70.237,
+        "end": 70.337
+      },
+      {
+        "word": "guerra",
+        "start": 70.349,
+        "end": 70.637
+      },
+      {
+        "word": "virou",
+        "start": 70.649,
+        "end": 70.899
+      },
+      {
+        "word": "trincheira",
+        "start": 70.911,
+        "end": 71.486
+      },
+      {
+        "word": "por",
+        "start": 71.499,
+        "end": 71.661
+      },
+      {
+        "word": "mais",
+        "start": 71.674,
+        "end": 71.899
+      },
+      {
+        "word": "dois",
+        "start": 71.911,
+        "end": 72.137
+      },
+      {
+        "word": "anos",
+        "start": 72.149,
+        "end": 72.649
+      },
+      {
+        "word": "No",
+        "start": 73.511,
+        "end": 73.686
+      },
+      {
+        "word": "fim",
+        "start": 73.699,
+        "end": 73.962
+      },
+      {
+        "word": "cerca",
+        "start": 74.162,
+        "end": 74.524
+      },
+      {
+        "word": "de",
+        "start": 74.537,
+        "end": 74.674
+      },
+      {
+        "word": "três",
+        "start": 74.686,
+        "end": 74.974
+      },
+      {
+        "word": "milhões",
+        "start": 74.986,
+        "end": 75.411
+      },
+      {
+        "word": "de",
+        "start": 75.424,
+        "end": 75.474
+      },
+      {
+        "word": "mortos",
+        "start": 75.486,
+        "end": 75.961
+      },
+      {
+        "word": "e",
+        "start": 76.274,
+        "end": 76.336
+      },
+      {
+        "word": "a",
+        "start": 76.349,
+        "end": 76.424
+      },
+      {
+        "word": "fronteira",
+        "start": 76.437,
+        "end": 76.899
+      },
+      {
+        "word": "quase",
+        "start": 76.912,
+        "end": 77.299
+      },
+      {
+        "word": "no",
+        "start": 77.312,
+        "end": 77.399
+      },
+      {
+        "word": "mesmo",
+        "start": 77.412,
+        "end": 77.736
+      },
+      {
+        "word": "lugar",
+        "start": 77.749,
+        "end": 78.087
+      },
+      {
+        "word": "Em",
+        "start": 78.951,
+        "end": 79.555
+      },
+      {
+        "word": "1953",
+        "start": 79.555,
+        "end": 80.764
+      },
+      {
+        "word": "em",
+        "start": 81.001,
+        "end": 81.076
+      },
+      {
+        "word": "Panmunjom",
+        "start": 81.088,
+        "end": 81.688
+      },
+      {
+        "word": "assinou-se",
+        "start": 81.989,
+        "end": 82.501
+      },
+      {
+        "word": "um",
+        "start": 82.514,
+        "end": 82.639
+      },
+      {
+        "word": "armistício",
+        "start": 82.651,
+        "end": 83.276
+      },
+      {
+        "word": "não",
+        "start": 83.489,
+        "end": 83.751
+      },
+      {
+        "word": "a",
+        "start": 83.763,
+        "end": 83.826
+      },
+      {
+        "word": "paz",
+        "start": 83.838,
+        "end": 84.251
+      },
+      {
+        "word": "Uma",
+        "start": 85.114,
+        "end": 85.376
+      },
+      {
+        "word": "zona",
+        "start": 85.388,
+        "end": 85.726
+      },
+      {
+        "word": "desmilitarizada",
+        "start": 85.739,
+        "end": 86.676
+      },
+      {
+        "word": "passou",
+        "start": 86.689,
+        "end": 87.051
+      },
+      {
+        "word": "a",
+        "start": 87.064,
+        "end": 87.101
+      },
+      {
+        "word": "separar",
+        "start": 87.113,
+        "end": 87.576
+      },
+      {
+        "word": "as",
+        "start": 87.589,
+        "end": 87.726
+      },
+      {
+        "word": "duas",
+        "start": 87.738,
+        "end": 88.088
+      },
+      {
+        "word": "Coreias",
+        "start": 88.101,
+        "end": 88.701
+      },
+      {
+        "word": "Um",
+        "start": 89.564,
+        "end": 89.763
+      },
+      {
+        "word": "risco",
+        "start": 89.776,
+        "end": 90.114
+      },
+      {
+        "word": "provisório",
+        "start": 90.126,
+        "end": 90.689
+      },
+      {
+        "word": "num",
+        "start": 90.701,
+        "end": 90.826
+      },
+      {
+        "word": "mapa",
+        "start": 90.839,
+        "end": 91.151
+      },
+      {
+        "word": "virou",
+        "start": 91.163,
+        "end": 91.388
+      },
+      {
+        "word": "a",
+        "start": 91.401,
+        "end": 91.464
+      },
+      {
+        "word": "fronteira",
+        "start": 91.476,
+        "end": 91.913
+      },
+      {
+        "word": "mais",
+        "start": 91.926,
+        "end": 92.163
+      },
+      {
+        "word": "vigiada",
+        "start": 92.176,
+        "end": 92.638
+      },
+      {
+        "word": "do",
+        "start": 92.651,
+        "end": 92.739
+      },
+      {
+        "word": "mundo",
+        "start": 92.751,
+        "end": 93.114
+      },
+      {
+        "word": "e",
+        "start": 93.401,
+        "end": 93.501
+      },
+      {
+        "word": "a",
+        "start": 93.513,
+        "end": 93.601
+      },
+      {
+        "word": "guerra",
+        "start": 93.613,
+        "end": 93.901
+      },
+      {
+        "word": "nunca",
+        "start": 93.913,
+        "end": 94.301
+      },
+      {
+        "word": "terminou",
+        "start": 94.314,
+        "end": 94.714
+      },
+      {
+        "word": "oficialmente",
+        "start": 94.726,
+        "end": 95.501
+      }
+    ],
+    "segmentBounds": [
+      {
+        "id": "cap1_ocupacao",
+        "start": 0.65,
+        "speechStart": 0.75,
+        "speechEnd": 12.35,
+        "end": 12.516
+      },
+      {
+        "id": "cap2_virada",
+        "start": 13.066,
+        "speechStart": 13.166,
+        "speechEnd": 31.278,
+        "end": 31.399
+      },
+      {
+        "id": "cap3_invasao",
+        "start": 31.899,
+        "speechStart": 31.999,
+        "speechEnd": 41.311,
+        "end": 41.506
+      },
+      {
+        "id": "cap4_contra_ataque",
+        "start": 42.006,
+        "speechStart": 42.106,
+        "speechEnd": 53.031,
+        "end": 53.183
+      },
+      {
+        "id": "cap5_china",
+        "start": 53.683,
+        "speechStart": 53.783,
+        "speechEnd": 67.308,
+        "end": 67.449
+      },
+      {
+        "id": "cap6_impacto",
+        "start": 67.949,
+        "speechStart": 68.049,
+        "speechEnd": 78.087,
+        "end": 78.301
+      },
+      {
+        "id": "cap7_conclusao",
+        "start": 78.851,
+        "speechStart": 78.951,
+        "speechEnd": 95.501,
+        "end": 95.63
+      }
+    ]
+  },
+  "assets": {
+    "portraitCutout": "assets/kim_il_sung_1948_cutout.png",
+    "portraitScale": 0.78,
+    "documentStamp": "ULTRASSECRETO",
+    "documentTitle": "Ordem Geral nº 1 — Agosto de 1945",
+    "documentExcerpt": "As forças japonesas ao norte do paralelo 38 na Coreia renderão-se ao comandante soviético; as forças ao sul do paralelo 38 renderão-se ao comandante das forças dos Estados Unidos.",
+    "documentMeta": "Departamento de Guerra dos EUA · Washington · 1945"
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 12.75,
+      "yearAppearAt": 5.41,
+      "atlasHeader": "ATLAS DA GUERRA FRIA · ÁSIA ORIENTAL",
+      "regionLabel": "PENÍNSULA DA COREIA",
+      "coordinates": "38°00′N · 127°00′E",
+      "bigYear": "1945",
+      "caption": "Fim de 35 anos de domínio japonês (1910–1945)",
+      "callouts": [
+        {
+          "start": 8.38,
+          "end": 12.4,
+          "style": "note",
+          "kicker": "AGOSTO DE 1945",
+          "headline": "O Japão se rende",
+          "sub": "Tropas soviéticas entram pelo norte da península",
+          "x": 540,
+          "y": 385,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "start": 12.75,
+      "end": 31.65,
+      "transformAt": 26.83,
+      "highlightAt": 27.2,
+      "initialTag": "PARALELO 38 · 1945",
+      "initialName": "LINHA PROVISÓRIA",
+      "finalName": "DUAS COREIAS",
+      "roleTag": "KIM IL-SUNG · LÍDER DO NORTE · 1948"
+    },
+    "act3": {
+      "start": 31.65,
+      "end": 98.78,
+      "endCardAt": 89.56,
+      "holdSeconds": 2.6,
+      "mapHeader": "GUERRA DA COREIA · 1950–1953",
+      "mapTitle": "A linha que virou fronteira",
+      "legendAttacker": "Coreia do Norte e China",
+      "legendTerritory": "Território invadido / ocupado",
+      "legendRoutes": "Ofensivas principais",
+      "legendDashed": "Desembarques e contraofensivas",
+      "finalTitle": "DIVISÃO DA COREIA",
+      "finalSubtitle": "Um risco provisório que dura até hoje",
+      "endDocStamp": "ARMISTÍCIO",
+      "endDocTitle": "Acordo de Armistício de Panmunjom",
+      "endDocExcerpt": "Fica estabelecida uma linha de demarcação militar, e ambos os lados recuarão dois quilômetros a partir dela, criando uma zona desmilitarizada entre as forças opostas.",
+      "endDocMeta": "Panmunjom · 27 de julho de 1953",
+      "yearStart": 1945,
+      "yearEnd": 1953,
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "25 DE JUNHO DE 1950",
+          "headline": "O norte cruza o paralelo",
+          "sub": "Seul cai em três dias",
+          "at": "cap3_invasao",
+          "phase": [
+            0.15,
+            0.85
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "style": "note",
+          "kicker": "SETEMBRO DE 1950",
+          "headline": "Desembarque em Incheon",
+          "sub": "A ONU ataca pela retaguarda e avança até o Yalu",
+          "at": "cap4_contra_ataque",
+          "phase": [
+            0.35,
+            0.95
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "style": "note",
+          "kicker": "OUTUBRO DE 1950",
+          "headline": "A China entra na guerra",
+          "sub": "Centenas de milhares de soldados cruzam o Yalu",
+          "at": "cap5_china",
+          "phase": [
+            0.2,
+            0.8
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "style": "stat",
+          "kicker": "1950–1953",
+          "headline": "~3 MILHÕES DE MORTOS",
+          "sub": "Civis e militares, e a fronteira quase no mesmo lugar",
+          "at": "cap6_impacto",
+          "phase": [
+            0.45,
+            1.0
+          ],
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        },
+        {
+          "style": "note",
+          "kicker": "27 DE JULHO DE 1953",
+          "headline": "Armistício, não paz",
+          "sub": "Nasce a zona desmilitarizada de 4 km",
+          "at": "cap7_conclusao",
+          "phase": [
+            0.05,
+            0.5
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.014
+        }
+      ]
+    }
+  },
+  "map": {
+    "focusCountry": "South Korea",
+    "projection": {
+      "minLon": 119,
+      "maxLon": 137,
+      "minLat": 32,
+      "maxLat": 44
+    },
+    "focusPoint": {
+      "lon": 127.1,
+      "lat": 38.0
+    },
+    "camera": {
+      "startLon": 127.9,
+      "startLat": 38.1,
+      "startZoom": 3.3,
+      "focusZoom": 2.1,
+      "act3StartLon": 126.9,
+      "act3StartLat": 38.4,
+      "act3StartZoom": 1.4,
+      "endLon": 127.6,
+      "endLat": 38.0,
+      "endZoom": 0.72
+    },
+    "geoJourney": [
+      "Península da Coreia",
+      "Manchúria",
+      "Washington (anunciado na fala)",
+      "Paralelo 38",
+      "Pyongyang",
+      "Seul",
+      "Busan",
+      "Costa sudoeste",
+      "Incheon",
+      "Pyongyang",
+      "Rio Yalu",
+      "Seul",
+      "Paralelo 38",
+      "Panmunjom"
+    ],
+    "mountainBelts": [
+      {
+        "lon": 128.8,
+        "lat": 37.4,
+        "rx": 28,
+        "ry": 110,
+        "rot": -0.35,
+        "label": "Montes Taebaek"
+      },
+      {
+        "lon": 127.2,
+        "lat": 40.4,
+        "rx": 70,
+        "ry": 26,
+        "rot": 0.2,
+        "label": "Montes Nangnim"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "MAR DO JAPÃO",
+        "lon": 131.8,
+        "lat": 39.2,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "MAR AMARELO",
+        "lon": 123.6,
+        "lat": 36.4,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "Rio Yalu",
+        "lon": 125.6,
+        "lat": 40.75,
+        "size": 13,
+        "italic": true
+      },
+      {
+        "text": "MANCHÚRIA",
+        "lon": 126.5,
+        "lat": 43.0,
+        "size": 14,
+        "italic": false
+      },
+      {
+        "text": "JAPÃO",
+        "lon": 133.2,
+        "lat": 34.6,
+        "size": 14,
+        "italic": false
+      },
+      {
+        "text": "PARALELO 38°N",
+        "lon": 130.1,
+        "lat": 38.15,
+        "size": 13,
+        "italic": true
+      }
+    ],
+    "territories": [
+      {
+        "id": "t_norte",
+        "label": "Coreia do Norte (1948)",
+        "year": "1950",
+        "role": "attacker",
+        "revealDir": "fade",
+        "countries": [
+          "North Korea"
+        ],
+        "at": "cap3_invasao",
+        "phase": [
+          0.0,
+          0.3
+        ]
+      },
+      {
+        "id": "t_sul_invadido",
+        "label": "Sul invadido (jun.–set. 1950)",
+        "year": "1950",
+        "role": "attacked",
+        "revealDir": "south",
+        "countries": [
+          "South Korea"
+        ],
+        "at": "cap3_invasao",
+        "phase": [
+          0.42,
+          1.0
+        ]
+      },
+      {
+        "id": "t_sul_retomado",
+        "label": "Sul retomado pela ONU",
+        "year": "1950",
+        "role": "allied",
+        "revealDir": "north",
+        "countries": [
+          "South Korea"
+        ],
+        "at": "cap4_contra_ataque",
+        "phase": [
+          0.4,
+          0.7
+        ]
+      },
+      {
+        "id": "t_norte_onu",
+        "label": "Avanço da ONU (out. 1950)",
+        "year": "1950",
+        "role": "attacked",
+        "revealDir": "north",
+        "countries": [
+          "North Korea"
+        ],
+        "at": "cap4_contra_ataque",
+        "phase": [
+          0.65,
+          1.0
+        ]
+      },
+      {
+        "id": "t_china",
+        "label": "China entra na guerra",
+        "year": "1950",
+        "role": "attacker",
+        "revealDir": "fade",
+        "countries": [
+          "China"
+        ],
+        "at": "cap5_china",
+        "phase": [
+          0.0,
+          0.3
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "r_invasao_norte",
+        "label": "Ofensiva norte-coreana (jun. 1950)",
+        "style": "solid",
+        "points": [
+          [
+            125.75,
+            39.03
+          ],
+          [
+            126.4,
+            38.5
+          ],
+          [
+            126.85,
+            37.95
+          ],
+          [
+            126.98,
+            37.57
+          ],
+          [
+            127.15,
+            37.0
+          ],
+          [
+            127.4,
+            36.35
+          ],
+          [
+            127.95,
+            35.95
+          ],
+          [
+            128.45,
+            35.6
+          ],
+          [
+            128.9,
+            35.25
+          ]
+        ],
+        "at": "cap3_invasao",
+        "phase": [
+          0.25,
+          0.95
+        ]
+      },
+      {
+        "id": "r_incheon",
+        "label": "Desembarque em Incheon (set. 1950)",
+        "style": "dashed",
+        "points": [
+          [
+            129.0,
+            35.05
+          ],
+          [
+            128.0,
+            34.5
+          ],
+          [
+            126.6,
+            34.2
+          ],
+          [
+            125.7,
+            34.9
+          ],
+          [
+            125.7,
+            36.1
+          ],
+          [
+            126.1,
+            36.9
+          ],
+          [
+            126.63,
+            37.47
+          ]
+        ],
+        "at": "cap4_contra_ataque",
+        "phase": [
+          0.2,
+          0.5
+        ]
+      },
+      {
+        "id": "r_avanco_onu",
+        "label": "Avanço da ONU (set.–out. 1950)",
+        "style": "solid",
+        "points": [
+          [
+            126.63,
+            37.47
+          ],
+          [
+            126.98,
+            37.57
+          ],
+          [
+            126.6,
+            38.0
+          ],
+          [
+            126.0,
+            38.6
+          ],
+          [
+            125.75,
+            39.03
+          ],
+          [
+            125.55,
+            39.6
+          ],
+          [
+            125.0,
+            40.0
+          ],
+          [
+            124.5,
+            40.1
+          ]
+        ],
+        "at": "cap4_contra_ataque",
+        "phase": [
+          0.5,
+          1.0
+        ]
+      },
+      {
+        "id": "r_china",
+        "label": "Ofensiva chinesa (out. 1950–jan. 1951)",
+        "style": "solid",
+        "points": [
+          [
+            124.8,
+            40.6
+          ],
+          [
+            125.4,
+            40.2
+          ],
+          [
+            125.75,
+            39.6
+          ],
+          [
+            125.75,
+            39.03
+          ],
+          [
+            126.3,
+            38.4
+          ],
+          [
+            126.98,
+            37.57
+          ],
+          [
+            127.2,
+            37.1
+          ]
+        ],
+        "at": "cap5_china",
+        "phase": [
+          0.3,
+          0.78
+        ]
+      },
+      {
+        "id": "r_onu_1951",
+        "label": "Contraofensiva da ONU (1951)",
+        "style": "dashed",
+        "points": [
+          [
+            127.3,
+            37.05
+          ],
+          [
+            127.1,
+            37.5
+          ],
+          [
+            127.2,
+            37.9
+          ],
+          [
+            127.5,
+            38.2
+          ]
+        ],
+        "at": "cap5_china",
+        "phase": [
+          0.75,
+          1.0
+        ]
+      },
+      {
+        "id": "r_linha_armisticio",
+        "label": "Linha do armistício (1953)",
+        "style": "dashed",
+        "points": [
+          [
+            126.1,
+            37.75
+          ],
+          [
+            126.68,
+            37.95
+          ],
+          [
+            127.1,
+            38.2
+          ],
+          [
+            127.6,
+            38.3
+          ],
+          [
+            128.1,
+            38.3
+          ],
+          [
+            128.36,
+            38.6
+          ]
+        ],
+        "at": "cap6_impacto",
+        "phase": [
+          0.08,
+          0.6
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "Pyongyang",
+        "lon": 125.75,
+        "lat": 39.03,
+        "major": true,
+        "at": "cap3_invasao",
+        "phase": 0.05
+      },
+      {
+        "name": "Seul",
+        "lon": 126.98,
+        "lat": 37.57,
+        "major": true,
+        "at": "cap3_invasao",
+        "phase": 0.5
+      },
+      {
+        "name": "Busan",
+        "lon": 129.04,
+        "lat": 35.18,
+        "major": true,
+        "at": "cap3_invasao",
+        "phase": 0.88
+      },
+      {
+        "name": "Incheon",
+        "lon": 126.63,
+        "lat": 37.47,
+        "major": false,
+        "at": "cap4_contra_ataque",
+        "phase": 0.45
+      },
+      {
+        "name": "Sinuiju",
+        "lon": 124.4,
+        "lat": 40.1,
+        "major": false,
+        "at": "cap4_contra_ataque",
+        "phase": 0.93
+      },
+      {
+        "name": "Panmunjom",
+        "lon": 126.68,
+        "lat": 37.95,
+        "major": true,
+        "at": "cap7_conclusao",
+        "phase": 0.08
+      }
+    ],
+    "cameraWaypoints": [
+      {
+        "at": "cap3_invasao",
+        "phase": 0.0,
+        "lon": 126.2,
+        "lat": 38.8,
+        "zoom": 1.4
+      },
+      {
+        "followRoute": "r_invasao_norte",
+        "zoom": 1.3
+      },
+      {
+        "at": "cap4_contra_ataque",
+        "phase": 0.08,
+        "lon": 128.6,
+        "lat": 35.4,
+        "zoom": 1.25
+      },
+      {
+        "at": "cap4_contra_ataque",
+        "phase": 0.42,
+        "lon": 126.4,
+        "lat": 36.9,
+        "zoom": 1.18
+      },
+      {
+        "followRoute": "r_avanco_onu",
+        "zoom": 1.1
+      },
+      {
+        "at": "cap5_china",
+        "phase": 0.05,
+        "lon": 125.2,
+        "lat": 40.3,
+        "zoom": 1.05
+      },
+      {
+        "followRoute": "r_china",
+        "zoom": 0.98
+      },
+      {
+        "at": "cap6_impacto",
+        "phase": 0.1,
+        "lon": 127.2,
+        "lat": 38.1,
+        "zoom": 0.92
+      },
+      {
+        "at": "cap6_impacto",
+        "phase": 0.7,
+        "lon": 127.6,
+        "lat": 38.0,
+        "zoom": 0.74
+      },
+      {
+        "at": "cap7_conclusao",
+        "phase": 0.25,
+        "lon": 127.6,
+        "lat": 38.0,
+        "zoom": 0.72
+      }
+    ],
+    "dataFile": "maps_world.js",
+    "homelandPolygon": [
+      [
+        124.5,
+        34.5
+      ],
+      [
+        130.5,
+        34.5
+      ],
+      [
+        130.5,
+        42.5
+      ],
+      [
+        124.5,
+        42.5
+      ]
+    ]
+  },
+  "sfxCues": [
+    {
+      "time": 0.55,
+      "type": "paper_slide",
+      "gain": 0.45
+    },
+    {
+      "time": 5.41,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 8.38,
+      "type": "pen_scratch",
+      "gain": 0.45
+    },
+    {
+      "time": 12.75,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 27.2,
+      "type": "highlighter_swipe",
+      "gain": 0.62
+    },
+    {
+      "time": 31.65,
+      "type": "camera_whoosh",
+      "gain": 0.52
+    },
+    {
+      "time": 42.01,
+      "type": "stamp_tick",
+      "gain": 0.48
+    },
+    {
+      "time": 53.68,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 67.95,
+      "type": "highlighter_swipe",
+      "gain": 0.52
+    },
+    {
+      "time": 89.56,
+      "type": "paper_slide",
+      "gain": 0.55
+    }
+  ]
+}

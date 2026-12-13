@@ -20,6 +20,70 @@
   },
   "episodes": [
     {
+      "id": "a_divisao_da_coreia",
+      "title": "Como foi a divisão da Coreia",
+      "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+      "duration": 98.78,
+      "hasSubtitles": true,
+      "narrationText": "Por trinta e cinco anos, a Coreia foi colônia do Japão. Em agosto de 1945, o império japonês se rendeu, e tropas soviéticas desceram da Manchúria pela península. Enquanto isso, em Washington, dois oficiais riscaram às pressas uma linha no paralelo 38: soviéticos ao norte, americanos ao sul. Era para ser provisória. Em 1948, viraram dois países: Syngman Rhee em Seul, Kim Il-sung em Pyongyang. De Pyongyang, em junho de 1950, os tanques do norte cruzaram o paralelo, tomaram Seul em três dias e desceram até cercar o sul em Busan. Encurralado em Busan, o sul resistiu. Então a guerra trocou de costa: tropas da ONU desembarcaram em Incheon, retomaram Seul e subiram por Pyongyang até o rio Yalu. Do outro lado do Yalu, a China reagiu. Centenas de milhares de soldados cruzaram o rio e empurraram a ONU de volta ao sul. Em 1951, a frente parou perto de onde tudo começou. Ali, sobre o paralelo 38, a guerra virou trincheira por mais dois anos. No fim, cerca de três milhões de mortos, e a fronteira quase no mesmo lugar. Em 1953, em Panmunjom, assinou-se um armistício, não a paz. Uma zona desmilitarizada passou a separar as duas Coreias. Um risco provisório num mapa virou a fronteira mais vigiada do mundo, e a guerra nunca terminou oficialmente.",
+      "yearRange": "1945–1953",
+      "projectFile": "projects/a_divisao_da_coreia.json",
+      "projectUrl": "/studio/projects/a_divisao_da_coreia.json",
+      "editorUrl": "/studio/index.html?project=projects/a_divisao_da_coreia.json",
+      "mp4": {
+        "name": "a_divisao_da_coreia_9x16.mp4",
+        "url": null,
+        "sizeBytes": 123155571,
+        "sizeLabel": "117.45 MB",
+        "mtime": 1797161755,
+        "onSite": false
+      },
+      "thumb16x9": {
+        "name": "a_divisao_da_coreia_thumb_16x9.png",
+        "url": "/output/a_divisao_da_coreia_thumb_16x9.png",
+        "sizeBytes": 1300955,
+        "sizeLabel": "1.24 MB",
+        "mtime": 1797161065
+      },
+      "thumb9x16": {
+        "name": "a_divisao_da_coreia_thumb_9x16.png",
+        "url": "/output/a_divisao_da_coreia_thumb_9x16.png",
+        "sizeBytes": 2785049,
+        "sizeLabel": "2.66 MB",
+        "mtime": 1797161062
+      },
+      "qaSheet": {
+        "name": "qa_a_divisao_da_coreia.png",
+        "url": "/output/qa_a_divisao_da_coreia.png",
+        "sizeBytes": 1423140,
+        "sizeLabel": "1.36 MB",
+        "mtime": 1797161755
+      },
+      "portrait": {
+        "name": "kim_il_sung_1948_cutout.png",
+        "url": "/studio/assets/kim_il_sung_1948_cutout.png",
+        "sizeBytes": 1194447,
+        "sizeLabel": "1.14 MB",
+        "mtime": 1797159949
+      },
+      "audioMix": {
+        "name": "a_divisao_da_coreia_mix.mp3",
+        "url": "/studio/assets/audio/a_divisao_da_coreia_mix.mp3",
+        "sizeBytes": 2372012,
+        "sizeLabel": "2.26 MB",
+        "mtime": 1797161055
+      },
+      "descriptionFile": {
+        "name": "a_divisao_da_coreia_youtube_descricao.txt",
+        "url": "/output/a_divisao_da_coreia_youtube_descricao.txt",
+        "sizeBytes": 1598,
+        "sizeLabel": "2 KB",
+        "mtime": 1797160964
+      },
+      "descriptionText": "TÍTULOS SUGERIDOS:\n1. Como foi a divisão da Coreia\n2. Por que existem duas Coreias?\n3. A linha riscada às pressas que dividiu a Coreia\n4. Paralelo 38: como uma linha provisória virou fronteira\n\n====================================================================\nDESCRIÇÃO BASE:\n====================================================================\n\nEm agosto de 1945, dois oficiais americanos riscaram às pressas uma linha reta sobre o paralelo 38. Era para ser provisória. Ela está lá até hoje.\n\nNeste vídeo do Linhas de Fronteira, seguimos pelo mapa como a península da Coreia saiu do domínio japonês, foi dividida entre soviéticos e americanos e virou palco de uma das guerras mais sangrentas da Guerra Fria.\n\nO que você vai ver:\n• O fim de 35 anos de domínio japonês e a entrada soviética pelo norte (1945)\n• A Ordem Geral nº 1 e a linha do paralelo 38\n• O nascimento de duas Coreias: Syngman Rhee em Seul, Kim Il-sung em Pyongyang (1948)\n• A invasão do norte e o cerco de Busan (1950)\n• O desembarque em Incheon e o avanço da ONU até o rio Yalu\n• A entrada da China e a volta da frente ao paralelo 38\n• Cerca de 3 milhões de mortos e o armistício de Panmunjom (1953)\n• Por que, oficialmente, a guerra nunca terminou\n\nGuerras, impérios e geopolítica explicados em mapas reais. Inscreva-se no Linhas de Fronteira, ative o sininho e comente qual fronteira você quer ver no próximo vídeo!\n\n#Coreia #CoreiaDoNorte #CoreiaDoSul #GuerraDaCoreia #GuerraFria #Paralelo38 #Geopolítica #História #Mapas #LinhasDeFronteira #Shorts",
+      "socialPack": null
+    },
+    {
       "id": "guerra_dos_seis_dias",
       "title": "Guerra dos Seis Dias (1967)",
       "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
@@ -2354,7 +2418,7 @@
         "date": "13/12/2026",
         "playlist": "Curiosidades Geopolíticas",
         "topic": "A divisão da Coreia",
-        "status": "PENDENTE"
+        "status": "PRODUZIDO"
       },
       {
         "date": "13/12/2026",

@@ -1,21 +1,21 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-13T08:21:53",
-  "updatedAtLabel": "13/12/2026 às 08:21",
+  "updatedAt": "2026-12-13T08:36:53",
+  "updatedAtLabel": "13/12/2026 às 08:36",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-13T08:51:53",
-    "nextSyncLabel": "08:51"
+    "nextSyncAt": "2026-12-13T09:06:53",
+    "nextSyncLabel": "09:06"
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 24109,
+    "views": 24110,
     "followers": 97,
     "likes": 1064,
     "comments": 12,
@@ -30,17 +30,17 @@
       "style": "Editorial Vox · Mapas Reais 2.5D",
       "format": "9:16 Full HD · 30fps",
       "voiceSystem": "PT-BR Neural (Antonio) + Trilha & SFX",
-      "videosReady": 28,
-      "totalDurationSec": 2769.3,
-      "queueDone": 24,
+      "videosReady": 29,
+      "totalDurationSec": 2868.1,
+      "queueDone": 25,
       "queueTotal": 92,
-      "queueLabel": "24/92 calendário",
+      "queueLabel": "25/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "13/12/2026 às 08:21",
+        "collectedAt": "13/12/2026 às 08:36",
         "totals": {
           "followers": 83,
-          "views": 16588,
+          "views": 16589,
           "likes": 813,
           "comments": 7,
           "posts": 44,
@@ -115,7 +115,7 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "13/12/2026 08:21"
+            "syncedAt": "13/12/2026 08:36"
           },
           "instagram": {
             "platform": "instagram",
@@ -124,7 +124,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 49,
-            "views": 9147,
+            "views": 9148,
             "likes": 459,
             "comments": 1,
             "posts": 10,
@@ -151,7 +151,7 @@
                 "id": "18020025089987513",
                 "title": "📍 A maior ilha do mundo fica na América do Norte, mas faz parte de um pequeno reino europe",
                 "publishedAt": "2026-12-12",
-                "views": 1269,
+                "views": 1270,
                 "likes": 57,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/Dg2o1bePidh/"
@@ -185,7 +185,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 08:21"
+            "syncedAt": "13/12/2026 08:36"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -261,11 +261,17 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "13/12/2026 08:21"
+            "syncedAt": "13/12/2026 08:36"
           }
         }
       },
       "recentEpisodes": [
+        {
+          "id": "a_divisao_da_coreia",
+          "title": "Como foi a divisão da Coreia",
+          "duration": 98.78,
+          "sizeLabel": "117.45 MB"
+        },
         {
           "id": "guerra_dos_seis_dias",
           "title": "Guerra dos Seis Dias (1967)",
@@ -289,12 +295,6 @@
           "title": "Guerra da Coreia (1950-1953)",
           "duration": 133.69,
           "sizeLabel": "172.59 MB"
-        },
-        {
-          "id": "segunda_guerra_mundial",
-          "title": "Segunda Guerra Mundial — O Conflito que Moldou o Mundo Atual",
-          "duration": 92.51,
-          "sizeLabel": "110.55 MB"
         }
       ]
     },
@@ -313,7 +313,7 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "13/12/2026 às 08:21",
+        "collectedAt": "13/12/2026 às 08:36",
         "totals": {
           "followers": 14,
           "views": 7521,
@@ -364,7 +364,7 @@
                 "url": "https://www.youtube.com/watch?v=YgV527E-ORI"
               }
             ],
-            "syncedAt": "13/12/2026 08:21"
+            "syncedAt": "13/12/2026 08:36"
           },
           "instagram": {
             "platform": "instagram",
@@ -407,7 +407,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 08:21"
+            "syncedAt": "13/12/2026 08:36"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -453,7 +453,7 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "13/12/2026 08:21"
+            "syncedAt": "13/12/2026 08:36"
           }
         }
       },
