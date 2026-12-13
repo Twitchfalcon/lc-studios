@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-13T14:50:08",
-  "updatedAtLabel": "13/12/2026 às 14:50",
+  "updatedAt": "2026-12-13T15:20:11",
+  "updatedAtLabel": "13/12/2026 às 15:20",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-13T15:19:19",
-    "nextSyncLabel": "15:19",
+    "nextSyncAt": "2026-12-13T15:49:49",
+    "nextSyncLabel": "15:49",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 27161,
+    "views": 27213,
     "followers": 106,
-    "likes": 1177,
+    "likes": 1174,
     "comments": 13,
     "onlineApis": 9
   },
@@ -39,13 +39,13 @@
       "queueLabel": "26/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "13/12/2026 às 14:49",
+        "collectedAt": "13/12/2026 às 15:19",
         "totals": {
           "followers": 83,
-          "views": 16630,
+          "views": 16638,
           "likes": 815,
           "comments": 7,
-          "posts": 45,
+          "posts": 46,
           "onlineCount": 3,
           "publicCount": 0
         },
@@ -57,10 +57,10 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 19,
-            "views": 5861,
+            "views": 5869,
             "likes": 216,
             "comments": 0,
-            "posts": 26,
+            "posts": 27,
             "topContent": [
               {
                 "id": "UKFdnnggwxI",
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "13/12/2026 14:49",
-            "apiOkAt": "2026-12-13T14:49:42"
+            "syncedAt": "13/12/2026 15:19",
+            "apiOkAt": "2026-12-13T15:19:41"
           },
           "instagram": {
             "platform": "instagram",
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 14:49",
-            "apiOkAt": "2026-12-13T14:49:42",
+            "syncedAt": "13/12/2026 15:19",
+            "apiOkAt": "2026-12-13T15:19:41",
             "publicCheck": {
               "followers": 45,
               "likes": null,
               "posts": 10,
               "views": null,
-              "checkedAt": "13/12/2026 14:50"
+              "checkedAt": "13/12/2026 15:20"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "13/12/2026 14:49",
-            "apiOkAt": "2026-12-13T14:49:42",
+            "syncedAt": "13/12/2026 15:19",
+            "apiOkAt": "2026-12-13T15:19:41",
             "publicCheck": {
               "followers": 15,
               "likes": 140,
               "posts": 9,
               "views": null,
-              "checkedAt": "13/12/2026 14:50"
+              "checkedAt": "13/12/2026 15:20"
             }
           }
         }
@@ -332,11 +332,11 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "13/12/2026 às 14:49",
+        "collectedAt": "13/12/2026 às 15:19",
         "totals": {
           "followers": 18,
-          "views": 10368,
-          "likes": 349,
+          "views": 10412,
+          "likes": 346,
           "comments": 6,
           "posts": 11,
           "onlineCount": 3,
@@ -350,8 +350,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 13,
-            "views": 6428,
-            "likes": 163,
+            "views": 6469,
+            "likes": 160,
             "comments": 2,
             "posts": 4,
             "topContent": [
@@ -359,8 +359,8 @@
                 "id": "s8Upoo8gkQw",
                 "title": "Por que o flamingo nasce cinza?",
                 "publishedAt": "2026-12-11",
-                "views": 2697,
-                "likes": 57,
+                "views": 2732,
+                "likes": 55,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=s8Upoo8gkQw"
               },
@@ -377,8 +377,8 @@
                 "id": "BSIHeAtjvBU",
                 "title": "Para que serve o furo da tampa da caneta?",
                 "publishedAt": "2026-12-13",
-                "views": 1243,
-                "likes": 34,
+                "views": 1249,
+                "likes": 33,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
               },
@@ -392,8 +392,8 @@
                 "url": "https://www.youtube.com/watch?v=YgV527E-ORI"
               }
             ],
-            "syncedAt": "13/12/2026 14:49",
-            "apiOkAt": "2026-12-13T14:49:42"
+            "syncedAt": "13/12/2026 15:19",
+            "apiOkAt": "2026-12-13T15:19:41"
           },
           "instagram": {
             "platform": "instagram",
@@ -402,7 +402,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 3,
-            "views": 3034,
+            "views": 3037,
             "likes": 145,
             "comments": 1,
             "posts": 4,
@@ -411,7 +411,7 @@
                 "id": "18100556888134496",
                 "title": "📌 O furo da tampa da caneta não tem nada a ver com a tinta.",
                 "publishedAt": "2026-12-13",
-                "views": 1518,
+                "views": 1521,
                 "likes": 61,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/Dg43u1Ho47h/"
@@ -445,14 +445,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 14:49",
-            "apiOkAt": "2026-12-13T14:49:42",
+            "syncedAt": "13/12/2026 15:19",
+            "apiOkAt": "2026-12-13T15:19:41",
             "publicCheck": {
               "followers": 2,
               "likes": null,
               "posts": 4,
               "views": null,
-              "checkedAt": "13/12/2026 14:50"
+              "checkedAt": "13/12/2026 15:20"
             }
           },
           "tiktok": {
@@ -499,14 +499,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "13/12/2026 14:49",
-            "apiOkAt": "2026-12-13T14:49:42",
+            "syncedAt": "13/12/2026 15:19",
+            "apiOkAt": "2026-12-13T15:19:41",
             "publicCheck": {
               "followers": 2,
               "likes": 41,
               "posts": 3,
               "views": null,
-              "checkedAt": "13/12/2026 14:50"
+              "checkedAt": "13/12/2026 15:20"
             }
           }
         }
@@ -557,7 +557,7 @@
       "queueTotal": 20,
       "queueLabel": "2/20 dez (1/dia)",
       "social": {
-        "collectedAt": "13/12/2026 às 14:49",
+        "collectedAt": "13/12/2026 às 15:19",
         "totals": {
           "followers": 5,
           "views": 163,
@@ -590,8 +590,8 @@
                 "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
               }
             ],
-            "syncedAt": "13/12/2026 14:49",
-            "apiOkAt": "2026-12-13T14:49:42"
+            "syncedAt": "13/12/2026 15:19",
+            "apiOkAt": "2026-12-13T15:19:41"
           },
           "instagram": {
             "platform": "instagram",
@@ -616,8 +616,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 14:49",
-            "apiOkAt": "2026-12-13T14:49:42"
+            "syncedAt": "13/12/2026 15:19",
+            "apiOkAt": "2026-12-13T15:19:41"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -632,8 +632,8 @@
             "shares": 0,
             "posts": 0,
             "topContent": [],
-            "syncedAt": "13/12/2026 14:49",
-            "apiOkAt": "2026-12-13T14:49:42"
+            "syncedAt": "13/12/2026 15:19",
+            "apiOkAt": "2026-12-13T15:19:41"
           }
         }
       },
