@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-13T13:50:04",
-  "updatedAtLabel": "13/12/2026 às 13:50",
+  "updatedAt": "2026-12-13T14:20:15",
+  "updatedAtLabel": "13/12/2026 às 14:20",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-13T14:19:19",
-    "nextSyncLabel": "14:19",
+    "nextSyncAt": "2026-12-13T14:49:49",
+    "nextSyncLabel": "14:49",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,7 +17,7 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 26888,
+    "views": 27112,
     "followers": 106,
     "likes": 1175,
     "comments": 13,
@@ -39,10 +39,10 @@
       "queueLabel": "26/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "13/12/2026 às 13:49",
+        "collectedAt": "13/12/2026 às 14:19",
         "totals": {
           "followers": 83,
-          "views": 16625,
+          "views": 16628,
           "likes": 814,
           "comments": 7,
           "posts": 45,
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "13/12/2026 13:49",
-            "apiOkAt": "2026-12-13T13:49:40"
+            "syncedAt": "13/12/2026 14:19",
+            "apiOkAt": "2026-12-13T14:19:42"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,7 +127,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 49,
-            "views": 9159,
+            "views": 9162,
             "likes": 459,
             "comments": 1,
             "posts": 10,
@@ -154,7 +154,7 @@
                 "id": "18020025089987513",
                 "title": "📍 A maior ilha do mundo fica na América do Norte, mas faz parte de um pequeno reino europe",
                 "publishedAt": "2026-12-12",
-                "views": 1275,
+                "views": 1277,
                 "likes": 57,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/Dg2o1bePidh/"
@@ -181,21 +181,21 @@
                 "id": "17915150988301602",
                 "title": "Em 1337, a disputa pela coroa francesa e por territórios estratégicos como a Aquitânia e F",
                 "publishedAt": "2026-12-07",
-                "views": 1152,
+                "views": 1153,
                 "likes": 37,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DgpZEBeTiHE/"
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 13:49",
-            "apiOkAt": "2026-12-13T13:49:40",
+            "syncedAt": "13/12/2026 14:19",
+            "apiOkAt": "2026-12-13T14:19:42",
             "publicCheck": {
               "followers": 45,
               "likes": null,
               "posts": 10,
               "views": null,
-              "checkedAt": "13/12/2026 13:50"
+              "checkedAt": "13/12/2026 14:20"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "13/12/2026 13:49",
-            "apiOkAt": "2026-12-13T13:49:40",
+            "syncedAt": "13/12/2026 14:19",
+            "apiOkAt": "2026-12-13T14:19:42",
             "publicCheck": {
               "followers": 15,
               "likes": 140,
               "posts": 9,
               "views": null,
-              "checkedAt": "13/12/2026 13:50"
+              "checkedAt": "13/12/2026 14:20"
             }
           }
         }
@@ -332,10 +332,10 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "13/12/2026 às 13:49",
+        "collectedAt": "13/12/2026 às 14:19",
         "totals": {
           "followers": 18,
-          "views": 10103,
+          "views": 10322,
           "likes": 348,
           "comments": 6,
           "posts": 11,
@@ -350,7 +350,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 13,
-            "views": 6166,
+            "views": 6384,
             "likes": 162,
             "comments": 2,
             "posts": 4,
@@ -374,6 +374,15 @@
                 "url": "https://www.youtube.com/watch?v=o7acUerslng"
               },
               {
+                "id": "BSIHeAtjvBU",
+                "title": "Para que serve o furo da tampa da caneta?",
+                "publishedAt": "2026-12-13",
+                "views": 1201,
+                "likes": 34,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
+              },
+              {
                 "id": "YgV527E-ORI",
                 "title": "Por que a sua voz muda quando você ouve gravada?",
                 "publishedAt": "2026-12-09",
@@ -381,19 +390,10 @@
                 "likes": 28,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=YgV527E-ORI"
-              },
-              {
-                "id": "BSIHeAtjvBU",
-                "title": "Para que serve o furo da tampa da caneta?",
-                "publishedAt": "2026-12-13",
-                "views": 983,
-                "likes": 34,
-                "comments": 0,
-                "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
               }
             ],
-            "syncedAt": "13/12/2026 13:49",
-            "apiOkAt": "2026-12-13T13:49:40"
+            "syncedAt": "13/12/2026 14:19",
+            "apiOkAt": "2026-12-13T14:19:42"
           },
           "instagram": {
             "platform": "instagram",
@@ -402,7 +402,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 3,
-            "views": 3031,
+            "views": 3032,
             "likes": 145,
             "comments": 1,
             "posts": 4,
@@ -420,7 +420,7 @@
                 "id": "18195226501408027",
                 "title": "📌 A explicação da esponja para o dedo enrugado está errada.",
                 "publishedAt": "2026-12-12",
-                "views": 1363,
+                "views": 1364,
                 "likes": 74,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dg2ZC_so7qb/"
@@ -445,14 +445,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 13:49",
-            "apiOkAt": "2026-12-13T13:49:40",
+            "syncedAt": "13/12/2026 14:19",
+            "apiOkAt": "2026-12-13T14:19:42",
             "publicCheck": {
               "followers": 2,
               "likes": null,
               "posts": 4,
               "views": null,
-              "checkedAt": "13/12/2026 13:50"
+              "checkedAt": "13/12/2026 14:20"
             }
           },
           "tiktok": {
@@ -499,14 +499,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "13/12/2026 13:49",
-            "apiOkAt": "2026-12-13T13:49:40",
+            "syncedAt": "13/12/2026 14:19",
+            "apiOkAt": "2026-12-13T14:19:42",
             "publicCheck": {
               "followers": 2,
               "likes": 41,
               "posts": 3,
               "views": null,
-              "checkedAt": "13/12/2026 13:50"
+              "checkedAt": "13/12/2026 14:20"
             }
           }
         }
@@ -557,10 +557,10 @@
       "queueTotal": 20,
       "queueLabel": "2/20 dez (1/dia)",
       "social": {
-        "collectedAt": "13/12/2026 às 13:49",
+        "collectedAt": "13/12/2026 às 14:19",
         "totals": {
           "followers": 5,
-          "views": 160,
+          "views": 162,
           "likes": 13,
           "comments": 0,
           "posts": 2,
@@ -590,8 +590,8 @@
                 "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
               }
             ],
-            "syncedAt": "13/12/2026 13:49",
-            "apiOkAt": "2026-12-13T13:49:40"
+            "syncedAt": "13/12/2026 14:19",
+            "apiOkAt": "2026-12-13T14:19:42"
           },
           "instagram": {
             "platform": "instagram",
@@ -600,7 +600,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 3,
-            "views": 156,
+            "views": 158,
             "likes": 11,
             "comments": 0,
             "posts": 1,
@@ -609,15 +609,15 @@
                 "id": "17919209628515243",
                 "title": "📍 Já reparou que, quando você era criança, um ano parecia durar uma eternidade — e hoje de",
                 "publishedAt": "2026-12-13",
-                "views": 156,
+                "views": 158,
                 "likes": 11,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dg5HnhqhQed/"
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 13:49",
-            "apiOkAt": "2026-12-13T13:49:40"
+            "syncedAt": "13/12/2026 14:19",
+            "apiOkAt": "2026-12-13T14:19:42"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -632,8 +632,8 @@
             "shares": 0,
             "posts": 0,
             "topContent": [],
-            "syncedAt": "13/12/2026 13:49",
-            "apiOkAt": "2026-12-13T13:49:40"
+            "syncedAt": "13/12/2026 14:19",
+            "apiOkAt": "2026-12-13T14:19:42"
           }
         }
       },
