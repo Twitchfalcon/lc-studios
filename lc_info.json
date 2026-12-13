@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-13T00:20:00",
-  "updatedAtLabel": "13/12/2026 às 00:20",
+  "updatedAt": "2026-12-13T00:49:59",
+  "updatedAtLabel": "13/12/2026 às 00:49",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-13T00:49:49",
-    "nextSyncLabel": "00:49",
+    "nextSyncAt": "2026-12-13T01:19:19",
+    "nextSyncLabel": "01:19",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 23326,
+    "views": 23484,
     "followers": 97,
-    "likes": 1036,
+    "likes": 1042,
     "comments": 12,
     "onlineApis": 6
   },
@@ -39,11 +39,11 @@
       "queueLabel": "23/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "13/12/2026 às 00:19",
+        "collectedAt": "13/12/2026 às 00:49",
         "totals": {
           "followers": 83,
-          "views": 16018,
-          "likes": 786,
+          "views": 16139,
+          "likes": 792,
           "comments": 7,
           "posts": 44,
           "onlineCount": 3,
@@ -120,7 +120,7 @@
             "syncedAt": "12/12/2026 18:49",
             "apiOkAt": "2026-12-12T18:49:38",
             "stale": true,
-            "note": "A API falhou às 00:19; mostrando os números da última leitura (18:49). Motivo: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+            "note": "A API falhou às 00:49; mostrando os números da última leitura (18:49). Motivo: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
           },
           "instagram": {
             "platform": "instagram",
@@ -129,8 +129,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 49,
-            "views": 8739,
-            "likes": 435,
+            "views": 8860,
+            "likes": 441,
             "comments": 1,
             "posts": 10,
             "topContent": [
@@ -148,7 +148,7 @@
                 "title": "📍 Em 1803, a Europa mergulhou em doze anos de conflitos que mudaram para sempre o mapa do ",
                 "publishedAt": "2026-12-05",
                 "views": 1328,
-                "likes": 70,
+                "likes": 71,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DgkmefOPZSJ/"
               },
@@ -183,21 +183,21 @@
                 "id": "18020025089987513",
                 "title": "📍 A maior ilha do mundo fica na América do Norte, mas faz parte de um pequeno reino europe",
                 "publishedAt": "2026-12-12",
-                "views": 886,
-                "likes": 39,
+                "views": 1006,
+                "likes": 44,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/Dg2o1bePidh/"
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 00:19",
-            "apiOkAt": "2026-12-13T00:19:35",
+            "syncedAt": "13/12/2026 00:49",
+            "apiOkAt": "2026-12-13T00:49:35",
             "publicCheck": {
               "followers": 45,
               "likes": null,
               "posts": 10,
               "views": null,
-              "checkedAt": "13/12/2026 00:20"
+              "checkedAt": "13/12/2026 00:49"
             }
           },
           "tiktok": {
@@ -274,14 +274,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "13/12/2026 00:19",
-            "apiOkAt": "2026-12-13T00:19:35",
+            "syncedAt": "13/12/2026 00:49",
+            "apiOkAt": "2026-12-13T00:49:35",
             "publicCheck": {
               "followers": 15,
               "likes": 140,
               "posts": 9,
               "views": null,
-              "checkedAt": "13/12/2026 00:20"
+              "checkedAt": "13/12/2026 00:49"
             }
           }
         }
@@ -334,10 +334,10 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "13/12/2026 às 00:19",
+        "collectedAt": "13/12/2026 às 00:49",
         "totals": {
           "followers": 14,
-          "views": 7308,
+          "views": 7345,
           "likes": 250,
           "comments": 5,
           "posts": 9,
@@ -352,7 +352,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 9,
-            "views": 4891,
+            "views": 4928,
             "likes": 125,
             "comments": 2,
             "posts": 3,
@@ -361,7 +361,7 @@
                 "id": "s8Upoo8gkQw",
                 "title": "Por que o flamingo nasce cinza?",
                 "publishedAt": "2026-12-11",
-                "views": 2429,
+                "views": 2462,
                 "likes": 53,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=s8Upoo8gkQw"
@@ -370,7 +370,7 @@
                 "id": "o7acUerslng",
                 "title": "Por que o dedo enruga na água?",
                 "publishedAt": "2026-12-12",
-                "views": 1284,
+                "views": 1288,
                 "likes": 44,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=o7acUerslng"
@@ -385,8 +385,8 @@
                 "url": "https://www.youtube.com/watch?v=YgV527E-ORI"
               }
             ],
-            "syncedAt": "13/12/2026 00:19",
-            "apiOkAt": "2026-12-13T00:19:35"
+            "syncedAt": "13/12/2026 00:49",
+            "apiOkAt": "2026-12-13T00:49:35"
           },
           "instagram": {
             "platform": "instagram",
@@ -429,14 +429,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 00:19",
-            "apiOkAt": "2026-12-13T00:19:35",
+            "syncedAt": "13/12/2026 00:49",
+            "apiOkAt": "2026-12-13T00:49:35",
             "publicCheck": {
               "followers": 2,
               "likes": null,
               "posts": 3,
               "views": null,
-              "checkedAt": "13/12/2026 00:20"
+              "checkedAt": "13/12/2026 00:49"
             }
           },
           "tiktok": {
@@ -483,14 +483,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "13/12/2026 00:19",
-            "apiOkAt": "2026-12-13T00:19:35",
+            "syncedAt": "13/12/2026 00:49",
+            "apiOkAt": "2026-12-13T00:49:35",
             "publicCheck": {
               "followers": 2,
               "likes": 41,
               "posts": 3,
               "views": null,
-              "checkedAt": "13/12/2026 00:20"
+              "checkedAt": "13/12/2026 00:49"
             }
           }
         }
