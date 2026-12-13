@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-13T12:50:00",
-  "updatedAtLabel": "13/12/2026 às 12:50",
+  "updatedAt": "2026-12-13T13:20:01",
+  "updatedAtLabel": "13/12/2026 às 13:20",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-13T13:19:19",
-    "nextSyncLabel": "13:19",
+    "nextSyncAt": "2026-12-13T13:49:49",
+    "nextSyncLabel": "13:49",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 26713,
+    "views": 26855,
     "followers": 106,
-    "likes": 1174,
+    "likes": 1175,
     "comments": 13,
     "onlineApis": 9
   },
@@ -39,7 +39,7 @@
       "queueLabel": "26/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "13/12/2026 às 12:49",
+        "collectedAt": "13/12/2026 às 13:19",
         "totals": {
           "followers": 83,
           "views": 16624,
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "13/12/2026 12:49",
-            "apiOkAt": "2026-12-13T12:49:35"
+            "syncedAt": "13/12/2026 13:19",
+            "apiOkAt": "2026-12-13T13:19:38"
           },
           "instagram": {
             "platform": "instagram",
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 12:49",
-            "apiOkAt": "2026-12-13T12:49:35",
+            "syncedAt": "13/12/2026 13:19",
+            "apiOkAt": "2026-12-13T13:19:38",
             "publicCheck": {
               "followers": 45,
               "likes": null,
               "posts": 10,
               "views": null,
-              "checkedAt": "13/12/2026 12:50"
+              "checkedAt": "13/12/2026 13:20"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "13/12/2026 12:49",
-            "apiOkAt": "2026-12-13T12:49:35",
+            "syncedAt": "13/12/2026 13:19",
+            "apiOkAt": "2026-12-13T13:19:38",
             "publicCheck": {
               "followers": 15,
               "likes": 140,
               "posts": 9,
               "views": null,
-              "checkedAt": "13/12/2026 12:50"
+              "checkedAt": "13/12/2026 13:20"
             }
           }
         }
@@ -332,10 +332,10 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "13/12/2026 às 12:49",
+        "collectedAt": "13/12/2026 às 13:19",
         "totals": {
           "followers": 18,
-          "views": 9956,
+          "views": 10074,
           "likes": 348,
           "comments": 6,
           "posts": 11,
@@ -350,7 +350,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 13,
-            "views": 6031,
+            "views": 6140,
             "likes": 162,
             "comments": 2,
             "posts": 4,
@@ -359,7 +359,7 @@
                 "id": "s8Upoo8gkQw",
                 "title": "Por que o flamingo nasce cinza?",
                 "publishedAt": "2026-12-11",
-                "views": 2685,
+                "views": 2697,
                 "likes": 57,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=s8Upoo8gkQw"
@@ -386,14 +386,14 @@
                 "id": "BSIHeAtjvBU",
                 "title": "Para que serve o furo da tampa da caneta?",
                 "publishedAt": "2026-12-13",
-                "views": 860,
+                "views": 957,
                 "likes": 34,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
               }
             ],
-            "syncedAt": "13/12/2026 12:49",
-            "apiOkAt": "2026-12-13T12:49:35"
+            "syncedAt": "13/12/2026 13:19",
+            "apiOkAt": "2026-12-13T13:19:38"
           },
           "instagram": {
             "platform": "instagram",
@@ -402,7 +402,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 3,
-            "views": 3019,
+            "views": 3028,
             "likes": 145,
             "comments": 1,
             "posts": 4,
@@ -411,7 +411,7 @@
                 "id": "18100556888134496",
                 "title": "📌 O furo da tampa da caneta não tem nada a ver com a tinta.",
                 "publishedAt": "2026-12-13",
-                "views": 1504,
+                "views": 1513,
                 "likes": 61,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/Dg43u1Ho47h/"
@@ -445,14 +445,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 12:49",
-            "apiOkAt": "2026-12-13T12:49:35",
+            "syncedAt": "13/12/2026 13:19",
+            "apiOkAt": "2026-12-13T13:19:38",
             "publicCheck": {
               "followers": 2,
               "likes": null,
               "posts": 4,
               "views": null,
-              "checkedAt": "13/12/2026 12:50"
+              "checkedAt": "13/12/2026 13:20"
             }
           },
           "tiktok": {
@@ -499,14 +499,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "13/12/2026 12:49",
-            "apiOkAt": "2026-12-13T12:49:35",
+            "syncedAt": "13/12/2026 13:19",
+            "apiOkAt": "2026-12-13T13:19:38",
             "publicCheck": {
               "followers": 2,
               "likes": 41,
               "posts": 3,
               "views": null,
-              "checkedAt": "13/12/2026 12:50"
+              "checkedAt": "13/12/2026 13:20"
             }
           }
         }
@@ -557,11 +557,11 @@
       "queueTotal": 20,
       "queueLabel": "2/20 dez (1/dia)",
       "social": {
-        "collectedAt": "13/12/2026 às 12:49",
+        "collectedAt": "13/12/2026 às 13:19",
         "totals": {
           "followers": 5,
-          "views": 133,
-          "likes": 12,
+          "views": 157,
+          "likes": 13,
           "comments": 0,
           "posts": 2,
           "onlineCount": 3,
@@ -590,8 +590,8 @@
                 "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
               }
             ],
-            "syncedAt": "13/12/2026 12:49",
-            "apiOkAt": "2026-12-13T12:49:35"
+            "syncedAt": "13/12/2026 13:19",
+            "apiOkAt": "2026-12-13T13:19:38"
           },
           "instagram": {
             "platform": "instagram",
@@ -600,8 +600,8 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 3,
-            "views": 129,
-            "likes": 10,
+            "views": 153,
+            "likes": 11,
             "comments": 0,
             "posts": 1,
             "topContent": [
@@ -609,15 +609,15 @@
                 "id": "17919209628515243",
                 "title": "📍 Já reparou que, quando você era criança, um ano parecia durar uma eternidade — e hoje de",
                 "publishedAt": "2026-12-13",
-                "views": 129,
-                "likes": 10,
+                "views": 153,
+                "likes": 11,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dg5HnhqhQed/"
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 12:49",
-            "apiOkAt": "2026-12-13T12:49:35"
+            "syncedAt": "13/12/2026 13:19",
+            "apiOkAt": "2026-12-13T13:19:38"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -632,8 +632,8 @@
             "shares": 0,
             "posts": 0,
             "topContent": [],
-            "syncedAt": "13/12/2026 12:49",
-            "apiOkAt": "2026-12-13T12:49:35"
+            "syncedAt": "13/12/2026 13:19",
+            "apiOkAt": "2026-12-13T13:19:38"
           }
         }
       },
