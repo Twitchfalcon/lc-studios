@@ -1,15 +1,15 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-13T01:36:53",
-  "updatedAtLabel": "13/12/2026 às 01:36",
+  "updatedAt": "2026-12-13T01:49:54",
+  "updatedAtLabel": "13/12/2026 às 01:49",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-13T01:49:49",
-    "nextSyncLabel": "01:49",
-    "lastTrigger": "botao",
+    "nextSyncAt": "2026-12-13T02:19:19",
+    "nextSyncLabel": "02:19",
+    "lastTrigger": "agendado",
     "onDemand": true
   },
   "infra": {
@@ -17,9 +17,9 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 23734,
+    "views": 23784,
     "followers": 97,
-    "likes": 1053,
+    "likes": 1056,
     "comments": 12,
     "onlineApis": 6
   },
@@ -39,11 +39,11 @@
       "queueLabel": "23/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "13/12/2026 às 01:36",
+        "collectedAt": "13/12/2026 às 01:49",
         "totals": {
           "followers": 83,
-          "views": 16344,
-          "likes": 803,
+          "views": 16383,
+          "likes": 805,
           "comments": 7,
           "posts": 44,
           "onlineCount": 3,
@@ -57,7 +57,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 19,
-            "views": 5708,
+            "views": 5711,
             "likes": 212,
             "comments": 0,
             "posts": 25,
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "13/12/2026 01:36",
-            "apiOkAt": "2026-12-13T01:36:30"
+            "syncedAt": "13/12/2026 01:49",
+            "apiOkAt": "2026-12-13T01:49:30"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,8 +127,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 49,
-            "views": 9030,
-            "likes": 451,
+            "views": 9066,
+            "likes": 453,
             "comments": 1,
             "posts": 10,
             "topContent": [
@@ -151,6 +151,15 @@
                 "url": "https://www.instagram.com/reel/DgkmefOPZSJ/"
               },
               {
+                "id": "18020025089987513",
+                "title": "📍 A maior ilha do mundo fica na América do Norte, mas faz parte de um pequeno reino europe",
+                "publishedAt": "2026-12-12",
+                "views": 1211,
+                "likes": 56,
+                "comments": 1,
+                "url": "https://www.instagram.com/reel/Dg2o1bePidh/"
+              },
+              {
                 "id": "18384552667214311",
                 "title": "Em 334 a.C., um jovem rei macedônio de apenas 22 anos cruzou o Estreito de Dardanelos à fr",
                 "publishedAt": "2026-12-06",
@@ -169,15 +178,6 @@
                 "url": "https://www.instagram.com/reel/Dgr_MyLBSu7/"
               },
               {
-                "id": "18020025089987513",
-                "title": "📍 A maior ilha do mundo fica na América do Norte, mas faz parte de um pequeno reino europe",
-                "publishedAt": "2026-12-12",
-                "views": 1175,
-                "likes": 54,
-                "comments": 1,
-                "url": "https://www.instagram.com/reel/Dg2o1bePidh/"
-              },
-              {
                 "id": "17915150988301602",
                 "title": "Em 1337, a disputa pela coroa francesa e por territórios estratégicos como a Aquitânia e F",
                 "publishedAt": "2026-12-07",
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 01:36",
-            "apiOkAt": "2026-12-13T01:36:30",
+            "syncedAt": "13/12/2026 01:49",
+            "apiOkAt": "2026-12-13T01:49:30",
             "publicCheck": {
               "followers": 45,
               "likes": null,
               "posts": 10,
               "views": null,
-              "checkedAt": "13/12/2026 01:36"
+              "checkedAt": "13/12/2026 01:49"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "13/12/2026 01:36",
-            "apiOkAt": "2026-12-13T01:36:30",
+            "syncedAt": "13/12/2026 01:49",
+            "apiOkAt": "2026-12-13T01:49:30",
             "publicCheck": {
               "followers": 15,
               "likes": 140,
               "posts": 9,
               "views": null,
-              "checkedAt": "13/12/2026 01:36"
+              "checkedAt": "13/12/2026 01:49"
             }
           }
         }
@@ -332,11 +332,11 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "13/12/2026 às 01:36",
+        "collectedAt": "13/12/2026 às 01:49",
         "totals": {
           "followers": 14,
-          "views": 7390,
-          "likes": 250,
+          "views": 7401,
+          "likes": 251,
           "comments": 5,
           "posts": 9,
           "onlineCount": 3,
@@ -350,8 +350,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 9,
-            "views": 4973,
-            "likes": 125,
+            "views": 4984,
+            "likes": 126,
             "comments": 2,
             "posts": 3,
             "topContent": [
@@ -359,8 +359,8 @@
                 "id": "s8Upoo8gkQw",
                 "title": "Por que o flamingo nasce cinza?",
                 "publishedAt": "2026-12-11",
-                "views": 2507,
-                "likes": 53,
+                "views": 2518,
+                "likes": 54,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=s8Upoo8gkQw"
               },
@@ -383,8 +383,8 @@
                 "url": "https://www.youtube.com/watch?v=YgV527E-ORI"
               }
             ],
-            "syncedAt": "13/12/2026 01:36",
-            "apiOkAt": "2026-12-13T01:36:30"
+            "syncedAt": "13/12/2026 01:49",
+            "apiOkAt": "2026-12-13T01:49:30"
           },
           "instagram": {
             "platform": "instagram",
@@ -427,14 +427,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 01:36",
-            "apiOkAt": "2026-12-13T01:36:30",
+            "syncedAt": "13/12/2026 01:49",
+            "apiOkAt": "2026-12-13T01:49:30",
             "publicCheck": {
               "followers": 2,
               "likes": null,
               "posts": 3,
               "views": null,
-              "checkedAt": "13/12/2026 01:36"
+              "checkedAt": "13/12/2026 01:49"
             }
           },
           "tiktok": {
@@ -481,14 +481,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "13/12/2026 01:36",
-            "apiOkAt": "2026-12-13T01:36:30",
+            "syncedAt": "13/12/2026 01:49",
+            "apiOkAt": "2026-12-13T01:49:30",
             "publicCheck": {
               "followers": 2,
               "likes": 41,
               "posts": 3,
               "views": null,
-              "checkedAt": "13/12/2026 01:36"
+              "checkedAt": "13/12/2026 01:49"
             }
           }
         }
