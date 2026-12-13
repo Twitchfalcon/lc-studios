@@ -1,24 +1,24 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-13T10:51:15",
-  "updatedAtLabel": "13/12/2026 às 10:51",
+  "updatedAt": "2026-12-13T11:00:25",
+  "updatedAtLabel": "13/12/2026 às 11:00",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-13T11:21:15",
-    "nextSyncLabel": "11:21"
+    "nextSyncAt": "2026-12-13T11:30:25",
+    "nextSyncLabel": "11:30"
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 25356,
+    "views": 25671,
     "followers": 101,
-    "likes": 1104,
-    "comments": 12,
+    "likes": 1122,
+    "comments": 13,
     "onlineApis": 7
   },
   "channels": [
@@ -37,10 +37,10 @@
       "queueLabel": "26/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "13/12/2026 às 10:51",
+        "collectedAt": "13/12/2026 às 11:00",
         "totals": {
           "followers": 83,
-          "views": 16607,
+          "views": 16612,
           "likes": 814,
           "comments": 7,
           "posts": 45,
@@ -115,7 +115,7 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "13/12/2026 10:51"
+            "syncedAt": "13/12/2026 11:00"
           },
           "instagram": {
             "platform": "instagram",
@@ -124,7 +124,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 49,
-            "views": 9152,
+            "views": 9157,
             "likes": 459,
             "comments": 1,
             "posts": 10,
@@ -133,7 +133,7 @@
                 "id": "18197380183395122",
                 "title": "📍 No início do século XIII, as estepes da Mongólia eram fragmentadas por tribos nômades em",
                 "publishedAt": "2026-12-05",
-                "views": 1436,
+                "views": 1437,
                 "likes": 90,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DgjSPnuBRZR/"
@@ -151,7 +151,7 @@
                 "id": "18020025089987513",
                 "title": "📍 A maior ilha do mundo fica na América do Norte, mas faz parte de um pequeno reino europe",
                 "publishedAt": "2026-12-12",
-                "views": 1273,
+                "views": 1274,
                 "likes": 57,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/Dg2o1bePidh/"
@@ -160,7 +160,7 @@
                 "id": "18384552667214311",
                 "title": "Em 334 a.C., um jovem rei macedônio de apenas 22 anos cruzou o Estreito de Dardanelos à fr",
                 "publishedAt": "2026-12-06",
-                "views": 1196,
+                "views": 1197,
                 "likes": 69,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DgnJEvmADnO/"
@@ -178,14 +178,14 @@
                 "id": "17915150988301602",
                 "title": "Em 1337, a disputa pela coroa francesa e por territórios estratégicos como a Aquitânia e F",
                 "publishedAt": "2026-12-07",
-                "views": 1150,
+                "views": 1151,
                 "likes": 37,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DgpZEBeTiHE/"
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 10:51"
+            "syncedAt": "13/12/2026 11:00"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -261,7 +261,7 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "13/12/2026 10:51"
+            "syncedAt": "13/12/2026 11:00"
           }
         }
       },
@@ -313,12 +313,12 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "13/12/2026 às 10:51",
+        "collectedAt": "13/12/2026 às 11:00",
         "totals": {
           "followers": 16,
-          "views": 8749,
-          "likes": 290,
-          "comments": 5,
+          "views": 9059,
+          "likes": 308,
+          "comments": 6,
           "posts": 11,
           "onlineCount": 3,
           "publicCount": 0
@@ -331,8 +331,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 11,
-            "views": 5571,
-            "likes": 140,
+            "views": 5592,
+            "likes": 141,
             "comments": 2,
             "posts": 4,
             "topContent": [
@@ -340,8 +340,8 @@
                 "id": "s8Upoo8gkQw",
                 "title": "Por que o flamingo nasce cinza?",
                 "publishedAt": "2026-12-11",
-                "views": 2644,
-                "likes": 54,
+                "views": 2651,
+                "likes": 55,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=s8Upoo8gkQw"
               },
@@ -367,13 +367,13 @@
                 "id": "BSIHeAtjvBU",
                 "title": "Para que serve o furo da tampa da caneta?",
                 "publishedAt": "2026-12-13",
-                "views": 442,
+                "views": 456,
                 "likes": 15,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
               }
             ],
-            "syncedAt": "13/12/2026 10:51"
+            "syncedAt": "13/12/2026 11:00"
           },
           "instagram": {
             "platform": "instagram",
@@ -382,9 +382,9 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 3,
-            "views": 2273,
-            "likes": 109,
-            "comments": 0,
+            "views": 2562,
+            "likes": 126,
+            "comments": 1,
             "posts": 4,
             "topContent": [
               {
@@ -400,9 +400,9 @@
                 "id": "18100556888134496",
                 "title": "📌 O furo da tampa da caneta não tem nada a ver com a tinta.",
                 "publishedAt": "2026-12-13",
-                "views": 758,
-                "likes": 25,
-                "comments": 0,
+                "views": 1047,
+                "likes": 42,
+                "comments": 1,
                 "url": "https://www.instagram.com/reel/Dg43u1Ho47h/"
               },
               {
@@ -425,7 +425,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 10:51"
+            "syncedAt": "13/12/2026 11:00"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -471,7 +471,7 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "13/12/2026 10:51"
+            "syncedAt": "13/12/2026 11:00"
           }
         }
       },
@@ -521,7 +521,7 @@
       "queueTotal": 19,
       "queueLabel": "1/19 dez (1/dia)",
       "social": {
-        "collectedAt": "13/12/2026 às 10:51",
+        "collectedAt": "13/12/2026 às 11:00",
         "totals": {
           "followers": 2,
           "views": 0,
@@ -551,7 +551,7 @@
             "posts": 0,
             "topContent": [],
             "note": "",
-            "syncedAt": "13/12/2026 10:51"
+            "syncedAt": "13/12/2026 11:00"
           },
           "tiktok": {
             "platform": "tiktok",
