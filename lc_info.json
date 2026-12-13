@@ -1,23 +1,25 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-13T11:45:35",
-  "updatedAtLabel": "13/12/2026 às 11:45",
+  "updatedAt": "2026-12-13T11:49:58",
+  "updatedAtLabel": "13/12/2026 às 11:49",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-13T12:15:35",
-    "nextSyncLabel": "12:15"
+    "nextSyncAt": "2026-12-13T12:19:19",
+    "nextSyncLabel": "12:19",
+    "lastTrigger": "agendado",
+    "onDemand": true
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 26305,
-    "followers": 101,
-    "likes": 1150,
+    "views": 26324,
+    "followers": 104,
+    "likes": 1152,
     "comments": 13,
     "onlineApis": 9
   },
@@ -37,7 +39,7 @@
       "queueLabel": "26/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "13/12/2026 às 11:45",
+        "collectedAt": "13/12/2026 às 11:49",
         "totals": {
           "followers": 83,
           "views": 16617,
@@ -115,7 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "13/12/2026 11:45"
+            "syncedAt": "13/12/2026 11:49",
+            "apiOkAt": "2026-12-13T11:49:35"
           },
           "instagram": {
             "platform": "instagram",
@@ -185,7 +188,15 @@
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 11:45"
+            "syncedAt": "13/12/2026 11:49",
+            "apiOkAt": "2026-12-13T11:49:35",
+            "publicCheck": {
+              "followers": 45,
+              "likes": null,
+              "posts": 10,
+              "views": null,
+              "checkedAt": "13/12/2026 11:49"
+            }
           },
           "tiktok": {
             "platform": "tiktok",
@@ -261,7 +272,15 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "13/12/2026 11:45"
+            "syncedAt": "13/12/2026 11:49",
+            "apiOkAt": "2026-12-13T11:49:35",
+            "publicCheck": {
+              "followers": 15,
+              "likes": 140,
+              "posts": 9,
+              "views": null,
+              "checkedAt": "13/12/2026 11:49"
+            }
           }
         }
       },
@@ -313,10 +332,10 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "13/12/2026 às 11:45",
+        "collectedAt": "13/12/2026 às 11:49",
         "totals": {
           "followers": 16,
-          "views": 9686,
+          "views": 9700,
           "likes": 334,
           "comments": 6,
           "posts": 11,
@@ -331,7 +350,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 11,
-            "views": 5790,
+            "views": 5799,
             "likes": 149,
             "comments": 2,
             "posts": 4,
@@ -367,13 +386,14 @@
                 "id": "BSIHeAtjvBU",
                 "title": "Para que serve o furo da tampa da caneta?",
                 "publishedAt": "2026-12-13",
-                "views": 652,
+                "views": 661,
                 "likes": 23,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
               }
             ],
-            "syncedAt": "13/12/2026 11:45"
+            "syncedAt": "13/12/2026 11:49",
+            "apiOkAt": "2026-12-13T11:49:35"
           },
           "instagram": {
             "platform": "instagram",
@@ -382,7 +402,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 3,
-            "views": 2991,
+            "views": 2995,
             "likes": 144,
             "comments": 1,
             "posts": 4,
@@ -391,7 +411,7 @@
                 "id": "18100556888134496",
                 "title": "📌 O furo da tampa da caneta não tem nada a ver com a tinta.",
                 "publishedAt": "2026-12-13",
-                "views": 1476,
+                "views": 1480,
                 "likes": 60,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/Dg43u1Ho47h/"
@@ -425,7 +445,15 @@
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 11:45"
+            "syncedAt": "13/12/2026 11:49",
+            "apiOkAt": "2026-12-13T11:49:35",
+            "publicCheck": {
+              "followers": 2,
+              "likes": null,
+              "posts": 4,
+              "views": null,
+              "checkedAt": "13/12/2026 11:49"
+            }
           },
           "tiktok": {
             "platform": "tiktok",
@@ -434,7 +462,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 2,
-            "views": 905,
+            "views": 906,
             "likes": 41,
             "comments": 3,
             "shares": 1,
@@ -444,7 +472,7 @@
                 "id": "7718087999182900481",
                 "title": "✂️ Todo flamingo nasce cinza. O rosa ele ainda vai ter que comer. A cor vem dos carotenoid",
                 "publishedAt": "2026-12-11",
-                "views": 553,
+                "views": 554,
                 "likes": 20,
                 "comments": 2,
                 "shares": 0,
@@ -471,7 +499,15 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "13/12/2026 11:45"
+            "syncedAt": "13/12/2026 11:49",
+            "apiOkAt": "2026-12-13T11:49:35",
+            "publicCheck": {
+              "followers": 2,
+              "likes": 41,
+              "posts": 3,
+              "views": null,
+              "checkedAt": "13/12/2026 11:49"
+            }
           }
         }
       },
@@ -521,11 +557,11 @@
       "queueTotal": 20,
       "queueLabel": "2/20 dez (1/dia)",
       "social": {
-        "collectedAt": "13/12/2026 às 11:45",
+        "collectedAt": "13/12/2026 às 11:49",
         "totals": {
-          "followers": 2,
-          "views": 2,
-          "likes": 2,
+          "followers": 5,
+          "views": 7,
+          "likes": 4,
           "comments": 0,
           "posts": 2,
           "onlineCount": 3,
@@ -538,8 +574,8 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 0,
-            "views": 2,
+            "followers": 1,
+            "views": 4,
             "likes": 2,
             "comments": 0,
             "posts": 1,
@@ -548,13 +584,14 @@
                 "id": "M7Qgie4Wf5A",
                 "title": "Por que o tempo passa mais rápido quando você envelhece? #shorts",
                 "publishedAt": "2026-12-13",
-                "views": 2,
+                "views": 4,
                 "likes": 2,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
               }
             ],
-            "syncedAt": "13/12/2026 11:45"
+            "syncedAt": "13/12/2026 11:49",
+            "apiOkAt": "2026-12-13T11:49:35"
           },
           "instagram": {
             "platform": "instagram",
@@ -562,9 +599,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 2,
-            "views": 0,
-            "likes": 0,
+            "followers": 3,
+            "views": 3,
+            "likes": 2,
             "comments": 0,
             "posts": 1,
             "topContent": [
@@ -572,14 +609,15 @@
                 "id": "17919209628515243",
                 "title": "📍 Já reparou que, quando você era criança, um ano parecia durar uma eternidade — e hoje de",
                 "publishedAt": "2026-12-13",
-                "views": 0,
-                "likes": 0,
+                "views": 3,
+                "likes": 2,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dg5HnhqhQed/"
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 11:45"
+            "syncedAt": "13/12/2026 11:49",
+            "apiOkAt": "2026-12-13T11:49:35"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -587,14 +625,15 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "",
-            "followers": 0,
+            "followers": 1,
             "views": 0,
             "likes": 0,
             "comments": 0,
             "shares": 0,
             "posts": 0,
             "topContent": [],
-            "syncedAt": "13/12/2026 11:45"
+            "syncedAt": "13/12/2026 11:49",
+            "apiOkAt": "2026-12-13T11:49:35"
           }
         }
       },
