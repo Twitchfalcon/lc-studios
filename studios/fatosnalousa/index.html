@@ -715,7 +715,9 @@
               <div class="ep-item-title">${esc(ep.title)}</div>
               <div class="ep-item-meta">
                 <span>${Math.round(ep.duration_s)}s</span>
-                <span class="pill pill-yellow" style="padding:1px 6px;font-size:9px;">PILOTO</span>
+                ${ep.status === 'publicado'
+                  ? `<span class="pill pill-ok" style="padding:1px 6px;font-size:9px;">PUBLICADO</span>`
+                  : `<span class="pill pill-yellow" style="padding:1px 6px;font-size:9px;">PILOTO</span>`}
                 ${ep.thumb16x9 ? `<span class="pill pill-ok" style="padding:1px 6px;font-size:9px;">THUMB</span>` : ''}
               </div>
             </div>
@@ -752,8 +754,9 @@
           </div>`;
       }).join('')}</div>`;
 
-      const playerHtml = ep.youtube && ep.youtube.embedUrl
-        ? `<iframe src="${esc(ep.youtube.embedUrl)}" allowfullscreen></iframe>`
+      const ytEmbed = ep.youtube && (ep.youtube.embed || ep.youtube.embedUrl || (ep.youtube.id ? `https://www.youtube-nocookie.com/embed/${ep.youtube.id}` : ''));
+      const playerHtml = ytEmbed
+        ? `<iframe src="${esc(ytEmbed)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`
         : (ep.video_url
           ? `<video controls playsinline preload="metadata" src="${resolveRel(ep.video_url)}"></video>`
           : `<div class="phone-empty">
@@ -774,6 +777,8 @@
             <h2 class="detail-title">${esc(ep.title)}</h2>
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            ${ep.youtube && ep.youtube.url ? `<a class="btn" href="${esc(ep.youtube.url)}" target="_blank" rel="noopener">▶ YouTube</a>` : ''}
+            ${ep.instagram && ep.instagram.url ? `<a class="btn" href="${esc(ep.instagram.url)}" target="_blank" rel="noopener">📷 Instagram</a>` : ''}
             <button class="btn btn-red" onclick="openThumbForEpisode('${esc(ep.id)}')">🖼️ Gerar / Editar Thumbnail</button>
             <button class="btn btn-primary" onclick="sendToSocial('${esc(ep.id)}')">📣 YouTube / TikTok / IG</button>
           </div>
