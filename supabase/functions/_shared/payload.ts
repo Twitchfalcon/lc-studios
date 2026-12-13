@@ -32,19 +32,19 @@ export async function buildDashboardPayload(sql: Sql, now = new Date()) {
   const accounts = await sql`
     select a.id, a.channel_id, c.name as channel_name, c.sort_order, a.platform, a.handle, a.account_name,
            a.status, a.last_success_at, a.last_attempt_at, a.last_error, a.last_error_at
-      from public.social_accounts a
-      join public.channels c on c.id = a.channel_id
+      from lc_metrics.social_accounts a
+      join lc_metrics.channels c on c.id = a.channel_id
      where a.enabled
      order by c.sort_order, a.platform`;
   const snaps = await sql`
     select distinct on (account_id) account_id, collected_at, followers, views, likes, comments, shares, posts
-      from public.metric_snapshots
+      from lc_metrics.metric_snapshots
      order by account_id, collected_at desc`;
   const tops = await sql`
     select * from (
       select cm.*, row_number() over (partition by account_id
                order by cm.views desc nulls last, cm.likes desc nulls last, cm.published_at desc nulls last) as rn
-        from public.content_metrics cm) t
+        from lc_metrics.content_metrics cm) t
      where rn <= 6
      order by account_id, rn`;
 
@@ -139,7 +139,7 @@ export async function buildDashboardPayload(sql: Sql, now = new Date()) {
 export async function storeDashboardPayload(sql: Sql, now = new Date()) {
   const payload = await buildDashboardPayload(sql, now);
   await sql`
-    insert into public.dashboard_cache (id, payload, updated_at) values (1, ${sql.json(payload)}, now())
+    insert into lc_metrics.dashboard_cache (id, payload, updated_at) values (1, ${sql.json(payload)}, now())
     on conflict (id) do update set payload = excluded.payload, updated_at = excluded.updated_at`;
   return payload;
 }

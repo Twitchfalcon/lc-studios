@@ -1,5 +1,5 @@
 {
-  "_como_preencher": "Copie para tokens.json (fora do Git), troque os COLE_... pelos tokens que o sistema do PC já usa e rode tools/importar_tokens.py. Contas ainda com COLE_ são ignoradas. Datas em ISO (2027-01-31T12:00:00Z) ou use expires_in em segundos.",
+  "_normalmente_nao_precisa": "O importador lê sozinho ~/.gemini/config/<canal>/. Use este modelo só com --arquivo. Copie para tokens.json (fora do Git), troque os COLE_... pelos tokens que o sistema do PC já usa e rode tools/importar_tokens.py. Contas ainda com COLE_ são ignoradas. Datas em ISO (2027-01-31T12:00:00Z) ou use expires_in em segundos.",
   "accounts": [
     { "channel_id": "linhas-de-fronteira", "platform": "youtube", "auth_flow": "google_oauth",
       "access_token": "COLE_ACCESS_TOKEN", "refresh_token": "COLE_REFRESH_TOKEN", "access_expires_at": null },

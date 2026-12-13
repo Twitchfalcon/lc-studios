@@ -22,3 +22,7 @@ create schema if not exists net;
 create table if not exists net._calls (id bigserial primary key, url text, headers jsonb, body jsonb, at timestamptz default now());
 create or replace function net.http_post(url text, body jsonb default '{}', params jsonb default '{}', headers jsonb default '{}', timeout_milliseconds int default 5000)
 returns bigint language sql as $$ insert into net._calls(url, headers, body) values (url, headers, body) returning id $$;
+
+-- O projeto real já tem as tabelas do app LC Studios Analytics; a migração não pode tocar nelas.
+create table if not exists public.social_accounts (id uuid primary key default gen_random_uuid(), user_id uuid, platform text, handle text, total_views bigint);
+insert into public.social_accounts (platform, handle, total_views) values ('youtube', '@analytics-app', 42);

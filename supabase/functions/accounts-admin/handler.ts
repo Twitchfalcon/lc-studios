@@ -1,7 +1,7 @@
 // Importa/atualiza tokens das contas (uso único, a partir do PC, via tools/importar_tokens.py)
 // e lista o estado das credenciais sem nunca devolver tokens.
 // deno-lint-ignore-file no-explicit-any
-import { bearer, isAdmin, json, type AuthUser } from '../_shared/server.ts';
+import { bearer, isAdmin, json, withTokenKey, type AuthUser } from '../_shared/server.ts';
 import { saveCredential } from '../_shared/sync.ts';
 import type { AuthFlow, Credential, Env } from '../_shared/types.ts';
 
@@ -31,8 +31,9 @@ export function createAdminHandler(o: {
         const rows = await sql`
           select a.channel_id, a.platform, a.handle, a.status, a.last_success_at, a.last_error,
                  o.auth_flow, (o.access_token_enc is not null) as has_access_token,
-                 (o.refresh_token_enc is not null) as has_refresh_token, o.access_expires_at, o.refresh_expires_at
-            from public.social_accounts a left join private.oauth_credentials o on o.account_id = a.id
+                 (o.refresh_token_enc is not null) as has_refresh_token, (o.client_secret_enc is not null) as has_client_secret,
+                 o.client_id, o.access_expires_at, o.refresh_expires_at
+            from lc_metrics.social_accounts a left join lc_metrics.oauth_credentials o on o.account_id = a.id
            order by a.channel_id, a.platform`;
         return json({ accounts: rows }, 200);
       }
@@ -42,6 +43,7 @@ export function createAdminHandler(o: {
       const list: any[] = Array.isArray(body?.accounts) ? body.accounts : [];
       if (!list.length) return json({ error: 'Envie { "accounts": [ ... ] }.' }, 400);
       const now = (o.now ?? (() => new Date()))();
+      const env = await withTokenKey(sql, o.env);
       const results: any[] = [];
 
       for (const item of list) {
@@ -53,7 +55,7 @@ export function createAdminHandler(o: {
           if (item.auth_flow !== 'youtube_api_key' && !item.access_token && !item.refresh_token) {
             throw new Error('informe access_token e/ou refresh_token');
           }
-          const [acc] = await sql`select id from public.social_accounts where channel_id = ${item.channel_id} and platform = ${item.platform}`;
+          const [acc] = await sql`select id from lc_metrics.social_accounts where channel_id = ${item.channel_id} and platform = ${item.platform}`;
           if (!acc) throw new Error('conta não encontrada (confira channel_id)');
           const cred: Credential = {
             authFlow: item.auth_flow,
@@ -64,11 +66,13 @@ export function createAdminHandler(o: {
             refreshExpiresAt: item.refresh_expires_in ? new Date(now.getTime() + Number(item.refresh_expires_in) * 1000).toISOString()
               : isoOrNull(item.refresh_expires_at),
             scopes: Array.isArray(item.scopes) ? item.scopes : [],
+            clientId: item.client_id || null,
+            clientSecret: item.client_secret || null,
             extra: typeof item.extra === 'object' && item.extra ? item.extra : {},
             lastRefreshedAt: null,
             dirty: true,
           };
-          await saveCredential(sql, o.env, acc.id, cred);
+          await saveCredential(sql, env, acc.id, cred);
           results.push({ account: label, ok: true });
         } catch (err) {
           results.push({ account: label, ok: false, error: String(err instanceof Error ? err.message : err) });

@@ -22,6 +22,14 @@ export function connectDb(url = Deno.env.get('SUPABASE_DB_URL') || '') {
   return postgres(url, { max: 3, prepare: false, idle_timeout: 5, connect_timeout: 10, onnotice: () => {} });
 }
 
+/** Usa TOKEN_ENCRYPTION_KEY do ambiente; se não houver, lê a chave gerada no Vault pela migração. */
+export async function withTokenKey(sql: any, env: Env): Promise<Env> {
+  if (env.TOKEN_ENCRYPTION_KEY) return env;
+  const [row] = await sql`select decrypted_secret from vault.decrypted_secrets where name = 'lc_token_key'`;
+  if (!row?.decrypted_secret) throw new Error('Chave de criptografia ausente (TOKEN_ENCRYPTION_KEY ou Vault lc_token_key).');
+  return { ...env, TOKEN_ENCRYPTION_KEY: row.decrypted_secret };
+}
+
 export interface AuthUser { id: string; email?: string }
 
 /** Valida o JWT da sessão do Supabase Auth chamando o próprio Auth do projeto. */
@@ -39,7 +47,7 @@ export async function verifySupabaseUser(token: string, f: typeof fetch = fetch)
 }
 
 export async function isAdmin(sql: any, userId: string): Promise<boolean> {
-  const r = await sql`select 1 from public.app_admins where user_id = ${userId}`;
+  const r = await sql`select 1 from lc_metrics.app_admins where user_id = ${userId}`;
   return r.length > 0;
 }
 

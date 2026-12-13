@@ -1,6 +1,6 @@
 // deno-lint-ignore-file no-explicit-any
 import { safeEqual } from '../_shared/crypto.ts';
-import { bearer, cors, isAdmin, json, type AuthUser } from '../_shared/server.ts';
+import { bearer, cors, isAdmin, json, withTokenKey, type AuthUser } from '../_shared/server.ts';
 import { runSync } from '../_shared/sync.ts';
 import type { Env, FetchFn } from '../_shared/types.ts';
 
@@ -13,6 +13,7 @@ export interface HandlerOptions {
   manualCooldownS?: number;
   manualPerHour?: number;
   now?: () => Date;
+  retryDelayMs?: number;
 }
 
 const REASONS: Record<string, string> = {
@@ -46,14 +47,14 @@ export function createHandler(o: HandlerOptions) {
       }
 
       const [{ r: begin }] = await sql`
-        select private.begin_sync(${trigger}, ${user?.id ?? null}::uuid, ${o.manualCooldownS ?? 120}, ${o.manualPerHour ?? 6}) as r`;
+        select lc_metrics.begin_sync(${trigger}, ${user?.id ?? null}::uuid, ${o.manualCooldownS ?? 120}, ${o.manualPerHour ?? 6}) as r`;
       if (!begin.ok) {
         const body = { ok: false, code: begin.reason, error: REASONS[begin.reason] || begin.reason, retryAfter: begin.retry_after };
         if (trigger === 'cron') return json({ ...body, skipped: true }, 200, ch);
         return json(body, 429, { ...ch, 'Retry-After': String(begin.retry_after ?? 60) });
       }
 
-      const { outcomes } = await runSync({ sql, env: o.env, fetch: o.fetch, now: o.now }, begin.run_id);
+      const { outcomes } = await runSync({ sql, env: await withTokenKey(sql, o.env), fetch: o.fetch, now: o.now, retryDelayMs: o.retryDelayMs }, begin.run_id);
       const [{ d: dashboard }] = await sql`select public.get_social_dashboard() as d`;
       const errors = outcomes.filter((x) => x.status === 'error')
         .map((x) => ({ channel: x.channelName, channelId: x.channelId, platform: x.platform, stage: x.stage, kind: x.kind, message: x.message }));

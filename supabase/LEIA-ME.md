@@ -10,7 +10,7 @@ Geração, edição e publicação de vídeos não foram tocadas.
 | **Supabase Cron** (`lc-sync-metricas-30min`) | Às :00 e :30 chama a Edge Function, com PC desligado e site fechado. |
 | **Edge Function `sync-metrics`** | Consulta YouTube, Instagram e TikTok. Cada conta roda isolada: se uma falhar, as outras seguem. Renova tokens OAuth sozinha. Também atende o botão **Atualizar** (login + limite de frequência). |
 | **Edge Function `accounts-admin`** | Recebe os tokens uma vez (script `tools/importar_tokens.py`) e lista o estado das contas, sem nunca devolver tokens. |
-| **Database** | `metric_snapshots` (histórico a cada 30 min), `content_metrics` (top conteúdos), `sync_runs` e `sync_errors` (erros por plataforma), `private.oauth_credentials` (tokens criptografados com AES-GCM). |
+| **Database** | `metric_snapshots` (histórico a cada 30 min), `content_metrics` (top conteúdos), `sync_runs` e `sync_errors` (erros por plataforma), `lc_metrics.oauth_credentials` (tokens criptografados com AES-GCM). |
 | **Dashboard** (`index.html`) | Lê `get_social_dashboard()` (só leitura, sem tokens). O catálogo dos estúdios continua vindo do `lc_info.json`. |
 
 ## Limites respeitados
@@ -23,38 +23,29 @@ Geração, edição e publicação de vídeos não foram tocadas.
 
 ## Implantação (uma vez)
 
-```bash
-# 1. Projeto (plano Free) e migrações
-supabase link --project-ref <REF>
-supabase db push
+Vai no projeto que já existe (`ufcarqmpnxdugpmmyoiy`). Tudo fica no schema próprio `lc_metrics`,
+separado das tabelas do app LC Studios Analytics (`public.social_accounts` etc.), que não são tocadas.
 
-# 2. URL do projeto no Vault (o segredo do Cron já é gerado pela migração)
-#    no SQL Editor:  select vault.create_secret('https://<REF>.supabase.co', 'lc_project_url');
+1. **Banco**: rode as duas migrações de `supabase/migrations/` (SQL Editor ou `supabase db push`). Depois:
+   `select vault.create_secret('https://ufcarqmpnxdugpmmyoiy.supabase.co', 'lc_project_url');`
+   O segredo do Cron e a chave de criptografia dos tokens são gerados pela própria migração, no Vault.
+2. **Funções**: `supabase functions deploy sync-metrics --no-verify-jwt` e `supabase functions deploy accounts-admin --no-verify-jwt`.
+   Secrets opcionais: `ALLOWED_ORIGINS` (padrão `https://twitchfalcon.github.io`), `TOKEN_ENCRYPTION_KEY` (substitui a chave do Vault).
+   Client ID/secret de cada app (Google, TikTok) vêm dos arquivos do PC no passo 4, um por canal.
+3. **Admin do botão**: use o seu usuário do Supabase Auth (cadastros públicos desligados) e rode
+   `insert into lc_metrics.app_admins (user_id) select id from auth.users where email = 'SEU_EMAIL';`
+4. **Tokens** (no PC): `python tools/importar_tokens.py --conferir` mostra o que foi achado em `~/.gemini/config/<canal>/`, sem segredos.
+   Depois: `python tools/importar_tokens.py --url https://ufcarqmpnxdugpmmyoiy.supabase.co --key <chave publicável> --email SEU_EMAIL`.
+   Os arquivos do PC não são alterados. Pode rodar de novo sempre que reconectar uma conta no PC.
+5. **Site**: em `index.html`, preencha `CLOUD.url` e `CLOUD.publishableKey` (a chave publicável pode ficar no site).
+6. **Keep-alive** (opcional): variáveis `SUPABASE_URL` e `SUPABASE_PUBLISHABLE_KEY` no GitHub Actions.
+7. **PC**: desative a tarefa `LCStudios_SyncMetrics_30min` e a escuta do ntfy (`sync_on_demand.py`).
+   O `publish_lc_studios.py` continua igual: ele ainda monta o catálogo (vídeos, filas) no `lc_info.json` ao publicar.
 
-# 3. Secrets das Edge Functions (ficam só no backend)
-supabase secrets set TOKEN_ENCRYPTION_KEY=$(openssl rand -hex 32) \
-  YOUTUBE_CLIENT_ID=... YOUTUBE_CLIENT_SECRET=... \
-  META_APP_ID=... META_APP_SECRET=... \
-  TIKTOK_CLIENT_KEY=... TIKTOK_CLIENT_SECRET=... \
-  ALLOWED_ORIGINS=https://twitchfalcon.github.io
-#    opcionais: YOUTUBE_API_KEY, GRAPH_API_VERSION (padrão v24.0)
-
-# 4. Funções (fazem a própria autenticação)
-supabase functions deploy sync-metrics --no-verify-jwt
-supabase functions deploy accounts-admin --no-verify-jwt
-```
-
-5. **Login do botão**: em *Authentication → Users*, crie o seu usuário e desligue cadastros públicos. Depois, no SQL Editor:
-   `insert into public.app_admins (user_id) select id from auth.users where email = 'SEU_EMAIL';`
-6. **Tokens**: copie `tools/tokens.exemplo.json` para `tools/tokens.json`, cole os tokens que o sistema do PC já usa e rode
-   `python tools/importar_tokens.py tools/tokens.json --url https://<REF>.supabase.co --key <chave publicável> --email SEU_EMAIL`.
-   Depois apague o `tokens.json`.
-7. **Site**: em `index.html`, preencha `CLOUD.url` e `CLOUD.publishableKey`. A chave publicável pode ficar no site.
-8. **Keep-alive** (opcional): em *GitHub → Settings → Variables*, crie `SUPABASE_URL` e `SUPABASE_PUBLISHABLE_KEY`.
-9. **PC**: desligue só a parte de métricas da tarefa local. O resto do `lc_info.json` (vídeos, filas) continua igual.
-
-> **TikTok**: ao renovar, o TikTok pode trocar o refresh token. Se o módulo de publicação do PC usa o **mesmo** token, ele pode deixar de funcionar.
-> O mais seguro é autorizar o app de novo só para a nuvem e importar esse token separado.
+> **Tokens compartilhados com a publicação**: YouTube e Instagram podem ser usados pela nuvem e pelo PC ao mesmo tempo.
+> No TikTok, a renovação pode trocar o refresh token. Se o PC publicar e renovar depois da nuvem (ou o contrário),
+> uma das cópias pode ficar inválida. A nuvem marca a conta como "Reconectar" e basta rodar o passo 4 de novo.
+> Diferença em relação ao PC: a conferência pelas páginas públicas (Playwright) não roda na nuvem.
 
 ## Testes locais (sem nenhum serviço do PC)
 

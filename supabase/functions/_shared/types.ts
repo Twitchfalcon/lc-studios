@@ -22,6 +22,9 @@ export interface Credential {
   accessExpiresAt: string | null;
   refreshExpiresAt: string | null;
   scopes: string[];
+  /** App OAuth próprio da conta (o PC guarda um por canal); se ausente, usa os secrets globais. */
+  clientId: string | null;
+  clientSecret: string | null;
   extra: Record<string, unknown>;
   lastRefreshedAt: string | null;
   /** true quando algo mudou (token renovado, id descoberto) e precisa ser salvo. */

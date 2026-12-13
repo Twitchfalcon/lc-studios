@@ -55,13 +55,18 @@ export function mockFetch(state: MockState): typeof fetch {
       }
       if (url.pathname.endsWith('/videos')) {
         const ids = (url.searchParams.get('id') || '').split(',');
-        return ok({ items: ids.map((id, i) => ({ id, snippet: { title: `Vídeo ${i} ${y.title}`, publishedAt: '2026-12-1' + i + 'T12:00:00Z' },
-          statistics: { viewCount: String(100 * (i + 1)), likeCount: String(10 + i), commentCount: String(i) } })) });
+        const priv = { id: y.id + '_privado', snippet: { title: 'Duplicado privado' }, status: { privacyStatus: 'private' },
+          statistics: { viewCount: '99999', likeCount: '999', commentCount: '9' } };
+        return ok({ items: [priv, ...ids.map((id, i) => ({ id, status: { privacyStatus: 'public' }, snippet: { title: `Vídeo ${i} ${y.title}`, publishedAt: '2026-12-1' + i + 'T12:00:00Z' },
+          statistics: { viewCount: String(100 * (i + 1)), likeCount: String(10 + i), commentCount: String(i) } }))] });
       }
     }
     // ---------- Meta Graph ----------
     if (url.host === 'graph.facebook.com') {
       const token = url.searchParams.get('access_token') || url.searchParams.get('fb_exchange_token') || '';
+      if (url.pathname.endsWith('/debug_token')) {
+        return ok({ data: { is_valid: true, expires_at: 0, data_access_expires_at: 1790000000 } });
+      }
       if (url.pathname.endsWith('/oauth/access_token')) {
         return ok({ access_token: token.replace('-v1', '-v2'), token_type: 'bearer', expires_in: 5183944 });
       }
@@ -100,6 +105,7 @@ export function mockFetch(state: MockState): typeof fetch {
         const rt = form?.get('refresh_token') || '';
         const ch = chFromToken(rt);
         if (!ch) return err(400, { error: 'invalid_grant', error_description: 'Refresh token is invalid or expired.' });
+        if (form?.get('client_key') !== `ttapp-${ch}`) return err(400, { error: 'invalid_client', error_description: 'Client key does not match.' });
         state.tiktokRotation += 1;
         return ok({ access_token: `tt-access-${ch}-v2`, expires_in: 86400, refresh_token: `tt-refresh-${ch}-rot${state.tiktokRotation}`,
           refresh_expires_in: 31536000, open_id: 'oid', scope: 'user.info.basic,user.info.stats,video.list', token_type: 'Bearer' });
@@ -118,7 +124,7 @@ export function mockFetch(state: MockState): typeof fetch {
         const body = JSON.parse(String(init.body || '{}'));
         const page = body.cursor ? 1 : 0;
         return ok({ data: { videos: [{ id: `${ch}_t${page}`, title: `TikTok ${page}`, create_time: 1765000000 + page,
-          view_count: 300 + page, like_count: 15, comment_count: 1, share_count: page, share_url: `https://www.tiktok.com/@x/video/${page}` }],
+          view_count: 300 + page, like_count: 15, comment_count: 1, share_count: page, share_url: `https://www.tiktok.com/@tt${ch.replace(/-/g, '')}/video/${page}?is_from_webapp=1` }],
           cursor: page === 0 ? 1765000000 : 0, has_more: page === 0 }, error: { code: 'ok', message: '' } });
       }
     }

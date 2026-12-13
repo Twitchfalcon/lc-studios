@@ -5,7 +5,7 @@ import { ApiError, requestJson } from '../http.ts';
 import type { Account, CollectResult, ContentItem, Credential, Env, FetchFn, PlatformAdapter } from '../types.ts';
 
 const API = 'https://www.googleapis.com/youtube/v3';
-const MAX_UPLOAD_PAGES = 4; // até 200 vídeos
+const MAX_UPLOAD_PAGES = 20; // até 1.000 vídeos (igual ao coletor do PC)
 
 function authParts(cred: Credential, env: Env): { qs: string; headers: HeadersInit } {
   if (cred.authFlow === 'youtube_api_key') {
@@ -19,8 +19,8 @@ function authParts(cred: Credential, env: Env): { qs: string; headers: HeadersIn
 
 async function refreshGoogle(cred: Credential, env: Env, f: FetchFn, now: Date): Promise<boolean> {
   if (cred.authFlow !== 'google_oauth' || !cred.refreshToken) return false;
-  const clientId = (cred.extra.client_id as string) || env.YOUTUBE_CLIENT_ID;
-  const clientSecret = env.YOUTUBE_CLIENT_SECRET;
+  const clientId = cred.clientId || env.YOUTUBE_CLIENT_ID;
+  const clientSecret = cred.clientSecret || env.YOUTUBE_CLIENT_SECRET;
   if (!clientId || !clientSecret) {
     throw new ApiError('youtube', 'config', 'YOUTUBE_CLIENT_ID/YOUTUBE_CLIENT_SECRET não configurados nos secrets.');
   }
@@ -79,11 +79,13 @@ export const youtube: PlatformAdapter = {
     for (let i = 0; i < ids.length; i += 50) {
       const chunk = ids.slice(i, i + 50);
       const vids = await requestJson(f, 'youtube',
-        `${API}/videos?part=snippet,statistics&id=${encodeURIComponent(chunk.join(','))}${qs ? '&' + qs : ''}`, { headers });
+        `${API}/videos?part=snippet,statistics,status&id=${encodeURIComponent(chunk.join(','))}${qs ? '&' + qs : ''}`, { headers });
       for (const v of vids.items ?? []) {
+        // Igual ao PC: privados/não listados (ex.: uploads duplicados) não entram no painel
+        if (v.status?.privacyStatus && v.status.privacyStatus !== 'public') continue;
         contents.push({
           externalId: v.id,
-          title: v.snippet?.title || 'Vídeo sem título',
+          title: v.snippet?.title || 'Sem título',
           url: `https://www.youtube.com/watch?v=${v.id}`,
           publishedAt: v.snippet?.publishedAt || null,
           views: Number(v.statistics?.viewCount ?? 0),
@@ -101,11 +103,12 @@ export const youtube: PlatformAdapter = {
       accountName: item.snippet?.title ?? account.accountName,
       handle: item.snippet?.customUrl ?? account.handle,
       followers: Number(item.statistics?.subscriberCount ?? 0),
-      views: Number(item.statistics?.viewCount ?? contents.reduce((a, c) => a + (c.views ?? 0), 0)),
+      // O viewCount do canal só atualiza ~1x/dia; a soma dos vídeos é mais recente (mesma regra do PC).
+      views: Math.max(Number(item.statistics?.viewCount ?? 0), contents.reduce((a, c) => a + (c.views ?? 0), 0)),
       likes: sum('likes'),
       comments: sum('comments'),
       shares: null,
-      posts: Number(item.statistics?.videoCount ?? contents.length),
+      posts: uploads ? contents.length : Number(item.statistics?.videoCount ?? 0),
       contents,
     };
   },

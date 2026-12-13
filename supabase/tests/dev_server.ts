@@ -10,7 +10,7 @@ import { mockFetch, newState } from './mock_apis.ts';
 const ROOT = new URL('../../', import.meta.url).pathname;
 const PORT = Number(Deno.env.get('PORT') || 8787);
 const DB = { host: '/tmp', port: Number(Deno.env.get('PGPORT') || 54329), database: 'lc_test', username: 'postgres' };
-const connect = () => postgres({ ...DB, max: 3, prepare: false, onnotice: () => {} });
+const connect = () => postgres({ ...DB, max: 3, prepare: false, onnotice: () => {}, connection: { search_path: 'lc_metrics,public' } });
 const ADMIN = '11111111-1111-1111-1111-111111111111';
 const env = {
   TOKEN_ENCRYPTION_KEY: 'teste-chave-de-criptografia-com-mais-de-32-chars',
@@ -27,13 +27,13 @@ const sync = createHandler({ connect, env, fetch: mockFetch(state), verifyUser, 
   if (!p.success) throw new Error('reset_db falhou');
   const sql = connect();
   await sql`insert into auth.users (id, email) values (${ADMIN}, 'dono@lcstudios')`;
-  await sql`insert into public.app_admins (user_id) values (${ADMIN})`;
+  await sql`insert into lc_metrics.app_admins (user_id) values (${ADMIN})`;
   const now = Date.now();
   const accounts: any[] = [];
   for (const ch of ['linhas-de-fronteira', 'fatos-em-papel', 'fatosnalousa']) {
     accounts.push({ channel_id: ch, platform: 'youtube', auth_flow: 'google_oauth', access_token: `yt-access-${ch}-v1`, refresh_token: `yt-refresh-${ch}`, access_expires_at: new Date(now - 1000).toISOString() });
     accounts.push({ channel_id: ch, platform: 'instagram', auth_flow: 'facebook_login', access_token: `EAA-ig-${ch}-v1`, access_expires_at: new Date(now + 50 * 86400_000).toISOString() });
-    accounts.push({ channel_id: ch, platform: 'tiktok', auth_flow: 'tiktok_oauth', access_token: `tt-access-${ch}-v1`, refresh_token: `tt-refresh-${ch}`, expires_in: -1 });
+    accounts.push({ channel_id: ch, platform: 'tiktok', auth_flow: 'tiktok_oauth', client_id: `ttapp-${ch}`, client_secret: 's', access_token: `tt-access-${ch}-v1`, refresh_token: `tt-refresh-${ch}`, expires_in: -1 });
   }
   await createAdminHandler({ connect, env, verifyUser })(new Request('http://x', { method: 'POST', headers: { Authorization: 'Bearer jwt-admin' }, body: JSON.stringify({ accounts }) }));
   const [{ decrypted_secret: secret }] = await sql`select decrypted_secret from vault.decrypted_secrets where name = 'lc_cron_secret'`;

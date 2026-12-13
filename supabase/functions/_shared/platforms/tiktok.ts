@@ -9,14 +9,16 @@ const MAX_PAGES = 5; // até 100 vídeos
 async function refreshTikTok(cred: Credential, env: Env, f: FetchFn, now: Date): Promise<boolean> {
   if (!cred.refreshToken) return false;
   if (cred.refreshExpiresAt && Date.parse(cred.refreshExpiresAt) <= now.getTime()) return false;
-  if (!env.TIKTOK_CLIENT_KEY || !env.TIKTOK_CLIENT_SECRET) {
-    throw new ApiError('tiktok', 'config', 'TIKTOK_CLIENT_KEY/TIKTOK_CLIENT_SECRET não configurados nos secrets.');
+  const clientKey = cred.clientId || env.TIKTOK_CLIENT_KEY;
+  const clientSecret = cred.clientSecret || env.TIKTOK_CLIENT_SECRET;
+  if (!clientKey || !clientSecret) {
+    throw new ApiError('tiktok', 'config', 'Faltam client_key/client_secret do app TikTok desta conta.');
   }
   const body = await requestJson(f, 'tiktok', `${API}/oauth/token/`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
     body: new URLSearchParams({
-      client_key: env.TIKTOK_CLIENT_KEY, client_secret: env.TIKTOK_CLIENT_SECRET,
+      client_key: clientKey, client_secret: clientSecret,
       grant_type: 'refresh_token', refresh_token: cred.refreshToken,
     }),
   });
@@ -63,7 +65,7 @@ export const tiktok: PlatformAdapter = {
         contents.push({
           externalId: String(v.id),
           title: String(v.title || v.video_description || 'Vídeo TikTok').replace(/\s+/g, ' ').slice(0, 90),
-          url: v.share_url ?? null,
+          url: v.share_url ? String(v.share_url).split('?')[0] : null,
           publishedAt: v.create_time ? new Date(Number(v.create_time) * 1000).toISOString() : null,
           views: Number(v.view_count ?? 0),
           likes: Number(v.like_count ?? 0),
@@ -76,10 +78,11 @@ export const tiktok: PlatformAdapter = {
     }
 
     const sum = (k: 'likes' | 'comments' | 'shares') => contents.reduce((a, c) => a + Number(c[k] ?? 0), 0);
+    const fromUrl = contents.map((c) => c.url?.match(/\/@([^/?]+)/)?.[1]).find(Boolean);
     return {
       externalId: user.open_id,
       accountName: user.display_name || account.accountName,
-      handle: account.handle,
+      handle: fromUrl ? '@' + fromUrl : account.handle,
       followers: Number(user.follower_count ?? 0),
       views: contents.reduce((a, c) => a + (c.views ?? 0), 0),
       likes: user.likes_count !== undefined ? Number(user.likes_count) : sum('likes'),

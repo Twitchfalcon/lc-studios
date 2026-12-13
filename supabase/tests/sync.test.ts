@@ -20,7 +20,7 @@ const env: Env = {
   META_APP_ID: 'meta-app', META_APP_SECRET: 'meta-secret',
   TIKTOK_CLIENT_KEY: 'tt-key', TIKTOK_CLIENT_SECRET: 'tt-secret',
 };
-const connect = () => postgres({ ...DB, max: 3, prepare: false, onnotice: () => {} });
+const connect = () => postgres({ ...DB, max: 3, prepare: false, onnotice: () => {}, connection: { search_path: 'lc_metrics,public' } });
 const verifyUser = async (t: string) => t === 'jwt-admin' ? { id: ADMIN } : t === 'jwt-other' ? { id: OTHER } : null;
 const ALLOWED_HOSTS = ['oauth2.googleapis.com', 'www.googleapis.com', 'graph.facebook.com', 'graph.instagram.com', 'open.tiktokapis.com'];
 
@@ -29,7 +29,7 @@ async function resetDb() {
   if (!p.success) throw new Error(new TextDecoder().decode(p.stderr));
   const sql = connect();
   await sql`insert into auth.users (id, email) values (${ADMIN}, 'dono@lcstudios'), (${OTHER}, 'outro@x')`;
-  await sql`insert into public.app_admins (user_id) values (${ADMIN})`;
+  await sql`insert into lc_metrics.app_admins (user_id) values (${ADMIN})`;
   await sql.end();
 }
 
@@ -43,7 +43,7 @@ function importBody(now = Date.now()) {
     accounts.push({ channel_id: ch, platform: 'instagram', auth_flow: 'facebook_login',
       access_token: `EAA-ig-${ch}-v1`, access_expires_at: new Date(now + (ch === 'fatosnalousa' ? 5 : 50) * 86400_000).toISOString() });
     // TikTok com access token vencido -> renova e rotaciona o refresh token
-    accounts.push({ channel_id: ch, platform: 'tiktok', auth_flow: 'tiktok_oauth',
+    accounts.push({ channel_id: ch, platform: 'tiktok', auth_flow: 'tiktok_oauth', client_id: `ttapp-${ch}`, client_secret: `ttsecret-${ch}`,
       access_token: `tt-access-${ch}-v1`, refresh_token: `tt-refresh-${ch}`, expires_in: -10, refresh_expires_in: 31536000 });
   }
   return { accounts };
@@ -60,7 +60,7 @@ async function cronSecret() {
 }
 
 function handler(state: MockState, extra: Partial<Parameters<typeof createHandler>[0]> = {}) {
-  return createHandler({ connect, env, fetch: mockFetch(state), verifyUser, allowedOrigins: [ORIGIN], ...extra });
+  return createHandler({ connect, env, fetch: mockFetch(state), verifyUser, allowedOrigins: [ORIGIN], retryDelayMs: 0, ...extra });
 }
 
 async function importTokens() {
@@ -80,14 +80,14 @@ Deno.test({ name: 'importação de tokens: só admin, tokens ficam criptografado
   assertEquals(body.results.filter((r: any) => r.ok).length, 9);
 
   const sql = connect();
-  const rows = await sql`select access_token_enc, refresh_token_enc from private.oauth_credentials`;
+  const rows = await sql`select access_token_enc, refresh_token_enc from lc_metrics.oauth_credentials`;
   assertEquals(rows.length, 9);
   for (const r of rows) {
     assertMatch(r.access_token_enc, /^v1:/);
-    assert(!/yt-access|EAA|tt-access/.test(r.access_token_enc + (r.refresh_token_enc ?? '')), 'token em texto puro no banco');
+    assert(!/yt-access|EAA|tt-access|ttsecret/.test(r.access_token_enc + (r.refresh_token_enc ?? '') + (r.client_secret_enc ?? '')), 'segredo em texto puro no banco');
   }
   const list = await (await admin(new Request('http://e', { headers: { Authorization: 'Bearer jwt-admin' } }))).text();
-  assert(!/yt-access|EAA-ig|tt-access|tt-refresh/.test(list), 'GET não pode devolver tokens');
+  assert(!/yt-access|EAA-ig|tt-access|tt-refresh|ttsecret/.test(list), 'GET não pode devolver tokens');
   await sql.end();
 }});
 
@@ -115,7 +115,11 @@ Deno.test({ name: 'Cron: consulta as 9 contas, renova tokens e grava histórico'
   const ldf = d.channels['linhas-de-fronteira'].social;
   assertEquals(ldf.platforms.youtube.status, 'online');
   assertEquals(ldf.platforms.youtube.followers, 19);
-  assertEquals(ldf.platforms.youtube.views, 5894);
+  assertEquals(ldf.platforms.youtube.views, 5894);          // max(canal, soma dos públicos)
+  assertEquals(ldf.platforms.youtube.posts, 3);             // vídeo privado fica de fora
+  assert(!ldf.platforms.youtube.topContent.some((v: any) => v.title === 'Duplicado privado'));
+  assertEquals(ldf.platforms.tiktok.handle, '@ttlinhasdefronteira'); // tirado do share_url
+  assert(!ldf.platforms.tiktok.topContent[0].url.includes('?'));
   assertEquals(ldf.platforms.youtube.likes, 10 + 11 + 12);
   assertEquals(ldf.platforms.youtube.topContent[0].views, 300); // ordenado por views
   assertEquals(ldf.platforms.instagram.views, 1000 + 1001);
@@ -128,12 +132,19 @@ Deno.test({ name: 'Cron: consulta as 9 contas, renova tokens e grava histórico'
   assertEquals(d.sync.lastRun.trigger, 'cron');
 
   const sql = connect();
-  const creds = await sql`select a.channel_id, a.platform, o.* from private.oauth_credentials o join social_accounts a on a.id = o.account_id`;
+  const creds = await sql`select a.channel_id, a.platform, o.* from lc_metrics.oauth_credentials o join social_accounts a on a.id = o.account_id`;
+  // tabela homônima do app Analytics continua intacta
+  const [legacy] = await sql`select handle, total_views from public.social_accounts`;
+  assertEquals(legacy, { handle: '@analytics-app', total_views: '42' });
   for (const c of creds) {
     const at = await decryptSecret(c.access_token_enc, env.TOKEN_ENCRYPTION_KEY);
     const rt = await decryptSecret(c.refresh_token_enc, env.TOKEN_ENCRYPTION_KEY);
     if (c.platform === 'youtube') assertEquals(at, `yt-access-${c.channel_id}-v2`);
-    if (c.platform === 'tiktok') { assertEquals(at, `tt-access-${c.channel_id}-v2`); assertMatch(rt!, /-rot\d+$/); }
+    if (c.platform === 'tiktok') {
+      assertEquals(at, `tt-access-${c.channel_id}-v2`); assertMatch(rt!, /-rot\d+$/);
+      assertEquals(c.client_id, `ttapp-${c.channel_id}`);
+      assertEquals(await decryptSecret(c.client_secret_enc, env.TOKEN_ENCRYPTION_KEY), `ttsecret-${c.channel_id}`);
+    }
     if (c.platform === 'instagram') {
       assertEquals(at, c.channel_id === 'fatosnalousa' ? `EAA-ig-${c.channel_id}-v2` : `EAA-ig-${c.channel_id}-v1`);
       assertEquals(c.extra.ig_user_id, `ig_${c.channel_id}`); // descoberto e guardado
@@ -168,7 +179,7 @@ Deno.test({ name: 'falha de uma plataforma não interrompe as outras', sanitizeR
   state.failures['instagram:fatos-em-papel'] = { status: 500, body: { error: { message: 'An unexpected error has occurred.', code: 2 } } };
   state.failures['youtube:fatosnalousa'] = { status: 403, body: { error: { code: 403, message: 'quota', errors: [{ reason: 'quotaExceeded' }] } } };
   // TikTok do LDF: token revogado e refresh inválido
-  await sql`update private.oauth_credentials o set access_token_enc = null, refresh_token_enc = null, access_expires_at = now() - interval '1 day'
+  await sql`update lc_metrics.oauth_credentials o set access_token_enc = null, refresh_token_enc = null, access_expires_at = now() - interval '1 day'
               from social_accounts a where a.id = o.account_id and a.channel_id = 'linhas-de-fronteira' and a.platform = 'tiktok'`;
 
   const body = await (await h(req({}, { 'x-cron-secret': secret }))).json();
@@ -251,10 +262,40 @@ Deno.test({ name: 'segurança: anon só lê o dashboard, nunca tabelas ou tokens
     catch (e) { return String((e as Error).message); }
   };
   assertEquals(await tryAs('select public.get_social_dashboard()'), 'ok');
-  for (const q of ['select * from public.social_accounts', 'select * from private.oauth_credentials',
-                   'select * from public.sync_errors', "select private.begin_sync('manual')",
-                   'insert into public.metric_snapshots (account_id) values (gen_random_uuid())']) {
+  for (const q of ['select * from lc_metrics.social_accounts', 'select * from lc_metrics.oauth_credentials',
+                   'select * from lc_metrics.sync_errors', "select lc_metrics.begin_sync('manual')",
+                   'insert into lc_metrics.metric_snapshots (account_id) values (gen_random_uuid())']) {
     assertMatch(await tryAs(q), /permission denied/, q);
   }
   await sql.end();
+}});
+
+Deno.test({ name: 'falha passageira ganha 2ª tentativa (como o _com_retry do PC)', sanitizeResources: false, sanitizeOps: false, async fn() {
+  await resetDb();
+  await importTokens();
+  const state = newState();
+  let n = 0;
+  const base = mockFetch(state);
+  const flaky = (async (input: any, init?: any) => {
+    const u = String(input);
+    if (u.includes('open.tiktokapis.com/v2/user/info') && u.length && n++ === 0) {
+      return new Response('{"error":{"code":"internal_error","message":"x"}}', { status: 503 });
+    }
+    return base(input, init);
+  }) as typeof fetch;
+  const h = createHandler({ connect, env, fetch: flaky, verifyUser, allowedOrigins: [ORIGIN], retryDelayMs: 0 });
+  const body = await (await h(req({}, { 'x-cron-secret': await cronSecret() }))).json();
+  assertEquals(body.okCount, 9);
+  assertEquals(body.errorCount, 0);
+}});
+
+Deno.test({ name: 'sem TOKEN_ENCRYPTION_KEY: usa a chave gerada no Vault', sanitizeResources: false, sanitizeOps: false, async fn() {
+  await resetDb();
+  const env2 = { ...env, TOKEN_ENCRYPTION_KEY: '' };
+  const admin = createAdminHandler({ connect, env: env2, verifyUser });
+  const r = await (await admin(new Request('http://e', { method: 'POST', headers: { Authorization: 'Bearer jwt-admin' }, body: JSON.stringify(importBody()) }))).json();
+  assertEquals(r.results.filter((x: any) => x.ok).length, 9);
+  const h = createHandler({ connect, env: env2, fetch: mockFetch(newState()), verifyUser, allowedOrigins: [ORIGIN], retryDelayMs: 0 });
+  const body = await (await h(req({}, { 'x-cron-secret': await cronSecret() }))).json();
+  assertEquals(body.okCount, 9);
 }});
