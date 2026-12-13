@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-13T15:50:03",
-  "updatedAtLabel": "13/12/2026 às 15:50",
+  "updatedAt": "2026-12-13T16:20:01",
+  "updatedAtLabel": "13/12/2026 às 16:20",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-13T16:19:19",
-    "nextSyncLabel": "16:19",
+    "nextSyncAt": "2026-12-13T16:49:49",
+    "nextSyncLabel": "16:49",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,8 +17,8 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 27244,
-    "followers": 106,
+    "views": 27263,
+    "followers": 108,
     "likes": 1175,
     "comments": 13,
     "onlineApis": 9
@@ -39,10 +39,10 @@
       "queueLabel": "26/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "13/12/2026 às 15:49",
+        "collectedAt": "13/12/2026 às 16:19",
         "totals": {
-          "followers": 83,
-          "views": 16646,
+          "followers": 84,
+          "views": 16653,
           "likes": 815,
           "comments": 7,
           "posts": 46,
@@ -57,7 +57,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 19,
-            "views": 5874,
+            "views": 5879,
             "likes": 216,
             "comments": 0,
             "posts": 27,
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "13/12/2026 15:49",
-            "apiOkAt": "2026-12-13T15:49:39"
+            "syncedAt": "13/12/2026 16:19",
+            "apiOkAt": "2026-12-13T16:19:37"
           },
           "instagram": {
             "platform": "instagram",
@@ -126,8 +126,8 @@
             "statusLabel": "API Online",
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
-            "followers": 49,
-            "views": 9165,
+            "followers": 50,
+            "views": 9167,
             "likes": 459,
             "comments": 1,
             "posts": 10,
@@ -154,7 +154,7 @@
                 "id": "18020025089987513",
                 "title": "📍 A maior ilha do mundo fica na América do Norte, mas faz parte de um pequeno reino europe",
                 "publishedAt": "2026-12-12",
-                "views": 1277,
+                "views": 1278,
                 "likes": 57,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/Dg2o1bePidh/"
@@ -181,21 +181,21 @@
                 "id": "17915150988301602",
                 "title": "Em 1337, a disputa pela coroa francesa e por territórios estratégicos como a Aquitânia e F",
                 "publishedAt": "2026-12-07",
-                "views": 1153,
+                "views": 1154,
                 "likes": 37,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DgpZEBeTiHE/"
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 15:49",
-            "apiOkAt": "2026-12-13T15:49:39",
+            "syncedAt": "13/12/2026 16:19",
+            "apiOkAt": "2026-12-13T16:19:37",
             "publicCheck": {
               "followers": 45,
               "likes": null,
               "posts": 10,
               "views": null,
-              "checkedAt": "13/12/2026 15:50"
+              "checkedAt": "13/12/2026 16:20"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "13/12/2026 15:49",
-            "apiOkAt": "2026-12-13T15:49:39",
+            "syncedAt": "13/12/2026 16:19",
+            "apiOkAt": "2026-12-13T16:19:37",
             "publicCheck": {
               "followers": 15,
               "likes": 140,
               "posts": 9,
               "views": null,
-              "checkedAt": "13/12/2026 15:50"
+              "checkedAt": "13/12/2026 16:20"
             }
           }
         }
@@ -332,10 +332,10 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "13/12/2026 às 15:49",
+        "collectedAt": "13/12/2026 às 16:19",
         "totals": {
-          "followers": 18,
-          "views": 10435,
+          "followers": 19,
+          "views": 10447,
           "likes": 347,
           "comments": 6,
           "posts": 11,
@@ -350,7 +350,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 13,
-            "views": 6491,
+            "views": 6503,
             "likes": 161,
             "comments": 2,
             "posts": 4,
@@ -359,7 +359,7 @@
                 "id": "s8Upoo8gkQw",
                 "title": "Por que o flamingo nasce cinza?",
                 "publishedAt": "2026-12-11",
-                "views": 2749,
+                "views": 2761,
                 "likes": 56,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=s8Upoo8gkQw"
@@ -392,8 +392,8 @@
                 "url": "https://www.youtube.com/watch?v=YgV527E-ORI"
               }
             ],
-            "syncedAt": "13/12/2026 15:49",
-            "apiOkAt": "2026-12-13T15:49:39"
+            "syncedAt": "13/12/2026 16:19",
+            "apiOkAt": "2026-12-13T16:19:37"
           },
           "instagram": {
             "platform": "instagram",
@@ -401,7 +401,7 @@
             "statusLabel": "API Online",
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
-            "followers": 3,
+            "followers": 4,
             "views": 3038,
             "likes": 145,
             "comments": 1,
@@ -445,14 +445,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 15:49",
-            "apiOkAt": "2026-12-13T15:49:39",
+            "syncedAt": "13/12/2026 16:19",
+            "apiOkAt": "2026-12-13T16:19:37",
             "publicCheck": {
               "followers": 2,
               "likes": null,
               "posts": 4,
               "views": null,
-              "checkedAt": "13/12/2026 15:50"
+              "checkedAt": "13/12/2026 16:20"
             }
           },
           "tiktok": {
@@ -499,14 +499,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "13/12/2026 15:49",
-            "apiOkAt": "2026-12-13T15:49:39",
+            "syncedAt": "13/12/2026 16:19",
+            "apiOkAt": "2026-12-13T16:19:37",
             "publicCheck": {
               "followers": 2,
               "likes": 41,
               "posts": 3,
               "views": null,
-              "checkedAt": "13/12/2026 15:50"
+              "checkedAt": "13/12/2026 16:20"
             }
           }
         }
@@ -557,7 +557,7 @@
       "queueTotal": 20,
       "queueLabel": "2/20 dez (1/dia)",
       "social": {
-        "collectedAt": "13/12/2026 às 15:49",
+        "collectedAt": "13/12/2026 às 16:19",
         "totals": {
           "followers": 5,
           "views": 163,
@@ -590,8 +590,8 @@
                 "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
               }
             ],
-            "syncedAt": "13/12/2026 15:49",
-            "apiOkAt": "2026-12-13T15:49:39"
+            "syncedAt": "13/12/2026 16:19",
+            "apiOkAt": "2026-12-13T16:19:37"
           },
           "instagram": {
             "platform": "instagram",
@@ -616,8 +616,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 15:49",
-            "apiOkAt": "2026-12-13T15:49:39"
+            "syncedAt": "13/12/2026 16:19",
+            "apiOkAt": "2026-12-13T16:19:37"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -632,8 +632,8 @@
             "shares": 0,
             "posts": 0,
             "topContent": [],
-            "syncedAt": "13/12/2026 15:49",
-            "apiOkAt": "2026-12-13T15:49:39"
+            "syncedAt": "13/12/2026 16:19",
+            "apiOkAt": "2026-12-13T16:19:37"
           }
         }
       },
