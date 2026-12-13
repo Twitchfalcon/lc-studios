@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>fatosnalousa — Central Visual do Canal</title>
+  <title>Fatos na Lousa — Central Visual do Canal</title>
   <link rel="icon" type="image/png" href="./favicon-192.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -268,14 +268,14 @@
 <body>
   <header class="topbar">
     <div class="brand">
-      <img id="navAvatar" class="brand-avatar" src="./assets/channel_branding/youtube_avatar_800x800.png" alt="fatosnalousa" />
+      <img id="navAvatar" class="brand-avatar" src="./assets/channel_branding/youtube_avatar_800x800.png" alt="Fatos na Lousa" />
       <div>
-        <div class="brand-title">fatos<span>na</span>lousa</div>
+        <div class="brand-title">Fatos <span>na</span> Lousa</div>
         <div class="brand-sub" id="brandSub">CENTRAL VISUAL DO CANAL · LOUSA BRANCA (PIZARRA-BLANCA)</div>
       </div>
     </div>
 
-    <nav class="tabs" aria-label="Abas do fatosnalousa Studio">
+    <nav class="tabs" aria-label="Abas do Fatos na Lousa Studio">
       <button class="tab-btn active" data-tab="videos">📺 Vídeos &amp; Entregas</button>
       <button class="tab-btn" data-tab="thumb">🖼️ Thumbnails</button>
       <button class="tab-btn" data-tab="automation">📅 Calendário (13–31/12)</button>
@@ -286,7 +286,7 @@
     </nav>
 
     <div class="top-actions">
-      <span class="pill pill-ok">IG @fatosnalousa ONLINE</span>
+      <span class="pill pill-ok">YT · IG · TT 3/3 ONLINE</span>
       <button class="btn" onclick="loadData(true)">↻ Atualizar</button>
     </div>
   </header>
@@ -333,7 +333,7 @@
           </div>
           <div class="field">
             <label for="thTag">Post-it amarelo</label>
-            <input id="thTag" class="input" value="fatosnalousa" />
+            <input id="thTag" class="input" value="Fatos na Lousa" />
           </div>
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
             <div class="field">
@@ -408,7 +408,7 @@
 
       <div class="box">
         <div class="box-head">
-          <h3>⚡ Pipeline fatosnalousa</h3>
+          <h3>⚡ Pipeline Fatos na Lousa</h3>
           <span class="pill pill-blue">pizarra-blanca · 9:16</span>
         </div>
         <div style="display:flex;flex-direction:column;gap:8px;font-size:12.5px;">
@@ -555,12 +555,12 @@
   <section class="pane" id="pane-voice">
     <div class="box">
       <div class="box-head">
-        <h3>🎙️ Voz Oficial do fatosnalousa — ElevenLabs</h3>
+        <h3>🎙️ Voz Oficial do Fatos na Lousa — ElevenLabs</h3>
         <span class="pill pill-ok">Adicionada à sua conta</span>
       </div>
       <div class="metrics-grid" id="voiceDna"></div>
       <p style="font-size:13.5px;color:var(--muted);line-height:1.55;">
-        Voz masculina oficial configurada para todos os vídeos do <strong>fatosnalousa</strong>: <strong>Muhammad - Warm Brazilian Narrator</strong> (<code>MjS9ecoVZlOFzvnemirW</code>), modelo <code>eleven_v4</code>, velocidade <code>x1.08</code>.
+        Voz masculina oficial configurada para todos os vídeos do <strong>Fatos na Lousa</strong>: <strong>Muhammad - Warm Brazilian Narrator</strong> (<code>MjS9ecoVZlOFzvnemirW</code>), modelo <code>eleven_v4</code>, velocidade <code>x1.08</code>.
       </p>
     </div>
 
@@ -623,11 +623,11 @@
             </div>
           </div>
           <div class="banner-stage">
-            <img id="brandBannerImg" src="./assets/channel_branding/youtube_banner_2048x1152.png" alt="Banner fatosnalousa" onclick="openLightbox(this.src)" />
+            <img id="brandBannerImg" src="./assets/channel_branding/youtube_banner_2048x1152.png" alt="Banner Fatos na Lousa" onclick="openLightbox(this.src)" />
             <div class="safe-overlay" id="safeOverlay"><div class="safe-mobile-box"></div></div>
           </div>
           <div class="form-row">
-            <input type="text" id="inChannelName" value="fatosnalousa" placeholder="Nome do canal" />
+            <input type="text" id="inChannelName" value="Fatos na Lousa" placeholder="Nome do canal" />
             <input type="text" id="inChannelTagline" value="MÉTODOS, HÁBITOS E IDEIAS EM TRAÇO DIRETO" placeholder="Subtítulo do banner" />
             <button class="btn btn-red" id="btnRegenBanner" onclick="regenerateBanner()">✨ Regenerar Banner</button>
           </div>
@@ -854,7 +854,7 @@
       if (ep && ep.defaultThumb) {
         document.getElementById('thLine1').value = ep.defaultThumb.line1 || '';
         document.getElementById('thLine2').value = ep.defaultThumb.line2 || '';
-        document.getElementById('thTag').value = ep.defaultThumb.tag || 'fatosnalousa';
+        document.getElementById('thTag').value = ep.defaultThumb.tag || 'Fatos na Lousa';
       }
       updateLiveThumbPreview();
     }
@@ -941,7 +941,7 @@
       });
       document.getElementById('calVisibleCount').textContent = `${filtered.length} exibidos`;
       document.getElementById('calTableBody').innerHTML = filtered.map(({ item, idx }) => {
-        const cmd = `Produza o vídeo do canal fatosnalousa (formato pizarra-blanca, voz Muhammad MjS9ecoVZlOFzvnemirW) sobre: "${item.topic}" (Data: ${item.date}, Pilar: ${item.pillar}). Diagrama na lousa: ${item.diagram || 'desenho passo a passo'}.`;
+        const cmd = `Produza o vídeo do canal Fatos na Lousa (formato pizarra-blanca, voz Muhammad MjS9ecoVZlOFzvnemirW) sobre: "${item.topic}" (Data: ${item.date}, Pilar: ${item.pillar}). Diagrama na lousa: ${item.diagram || 'desenho passo a passo'}.`;
         return `
           <tr>
             <td><input type="text" value="${esc(item.date)}" onchange="updateCalField(${idx}, 'date', this.value)" /></td>
@@ -969,7 +969,7 @@
       CALENDAR_ITEMS.sort((a, b) => br(a.date) - br(b.date)); renderCalendarTable(); showToast('Ordenado por data!');
     }
     function downloadPautasTxt() {
-      const txt = ['# CALENDÁRIO EDITORIAL — fatosnalousa', '', ...CALENDAR_ITEMS.map((it) => `[${it.status}] ${it.date} | ${it.pillar} | ${it.topic} | ${it.ytTitle || ''}`), ''].join('\n');
+      const txt = ['# CALENDÁRIO EDITORIAL — Fatos na Lousa', '', ...CALENDAR_ITEMS.map((it) => `[${it.status}] ${it.date} | ${it.pillar} | ${it.topic} | ${it.ytTitle || ''}`), ''].join('\n');
       const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type: 'text/plain;charset=utf-8' })); a.download = 'pautas_fatosnalousa.txt'; a.click();
     }
     async function saveCalendarAll() {
@@ -995,7 +995,7 @@
     function remodelSocial(base) {
       const clean = (base || '').trim();
       return {
-        youtube: `${clean}\n\nInscreva-se no fatosnalousa para entender 1 conceito prático por dia na lousa branca!\n\n#fatosnalousa #shorts #produtividade #psicologia #habitos`.slice(0, 5000),
+        youtube: `${clean}\n\nInscreva-se no Fatos na Lousa para entender conceitos práticos explicados na lousa branca!\n\n#fatosnalousa #shorts #produtividade #psicologia #habitos`.slice(0, 5000),
         tiktok: `✏️ ${clean}\n\nQual assunto você quer ver na lousa amanhã? 👇\n\n#fatosnalousa #curiosidades #aprendanotiktok #habitos`.slice(0, 4000),
         instagram: `📌 ${clean}\n\n💾 Salve este Reels para aplicar hoje!\n\n#fatosnalousa #reelsbrasil #produtividade #mente`.slice(0, 2200),
       };
@@ -1026,7 +1026,7 @@
     }
     async function regenerateBanner() {
       const btn = document.getElementById('btnRegenBanner');
-      const name = document.getElementById('inChannelName').value.trim() || 'fatosnalousa';
+      const name = document.getElementById('inChannelName').value.trim() || 'Fatos na Lousa';
       const tagline = document.getElementById('inChannelTagline').value.trim() || 'MÉTODOS, HÁBITOS E IDEIAS EM TRAÇO DIRETO';
       btn.disabled = true; btn.textContent = '⏳ Gerando...';
       try {
@@ -1077,7 +1077,7 @@
         <div class="metric-card"><strong>${esc(v.voice_id || '')}</strong><span>Voice ID</span></div>
       `;
       document.getElementById('voiceCommands').textContent =
-`# Gerar narração oficial do fatosnalousa (voz Muhammad):
+`# Gerar narração oficial do Fatos na Lousa (voz Muhammad):
 python C:\\Users\\luizc\\.gemini\\config\\skills\\luis-alcorta\\tools\\tts.py videos\\<slug> --voice MjS9ecoVZlOFzvnemirW --cost`;
 
       document.getElementById('paletteGrid').innerHTML = (studio.bible.palette || []).map((c) => `
@@ -1115,7 +1115,7 @@ python C:\\Users\\luizc\\.gemini\\config\\skills\\luis-alcorta\\tools\\tts.py vi
       }
       STATE = loaded;
       renderAll();
-      if (bust) showToast('Biblioteca do fatosnalousa atualizada!');
+      if (bust) showToast('Biblioteca do Fatos na Lousa atualizada!');
     }
 
     Object.assign(window, {

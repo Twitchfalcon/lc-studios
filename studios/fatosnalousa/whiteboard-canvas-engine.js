@@ -203,7 +203,7 @@ export async function renderWhiteboardThumb(canvas, opts = {}) {
   const accent = accentMap[opts.accent] || WB_COLORS.red;
   const line1 = String(opts.line1 || 'REGRA DOS 2 MIN').trim().toUpperCase();
   const line2 = String(opts.line2 || '').trim().toUpperCase();
-  const tag = String(opts.tag || 'fatosnalousa').trim();
+  const tag = String(opts.tag || 'Fatos na Lousa').trim();
   const mood = opts.mood === 'smile' ? 'smile' : 'wow';
   const frameImg = opts.frameSrc ? await loadImage(opts.frameSrc) : null;
 
@@ -296,7 +296,7 @@ export async function renderWhiteboardBanner(canvas, opts = {}) {
   canvas.height = H;
   const ctx = canvas.getContext('2d');
 
-  const name = String(opts.name || 'fatosnalousa').trim();
+  const name = String(opts.name || 'Fatos na Lousa').trim();
   const tagline = String(opts.tagline || 'MÉTODOS, HÁBITOS E IDEIAS EM TRAÇO DIRETO').trim().toUpperCase();
 
   drawBoardBg(ctx, W, H);
