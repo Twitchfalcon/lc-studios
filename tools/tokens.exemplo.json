@@ -1,0 +1,28 @@
+{
+  "_como_preencher": "Copie para tokens.json (fora do Git), troque os COLE_... pelos tokens que o sistema do PC já usa e rode tools/importar_tokens.py. Contas ainda com COLE_ são ignoradas. Datas em ISO (2027-01-31T12:00:00Z) ou use expires_in em segundos.",
+  "accounts": [
+    { "channel_id": "linhas-de-fronteira", "platform": "youtube", "auth_flow": "google_oauth",
+      "access_token": "COLE_ACCESS_TOKEN", "refresh_token": "COLE_REFRESH_TOKEN", "access_expires_at": null },
+    { "channel_id": "linhas-de-fronteira", "platform": "instagram", "auth_flow": "facebook_login",
+      "access_token": "COLE_TOKEN_LONGO_DA_META", "access_expires_at": "2027-02-10T00:00:00Z",
+      "extra": { "ig_user_id": "opcional: id da conta Instagram Profissional" } },
+    { "channel_id": "linhas-de-fronteira", "platform": "tiktok", "auth_flow": "tiktok_oauth",
+      "access_token": "COLE_ACCESS_TOKEN", "refresh_token": "COLE_REFRESH_TOKEN",
+      "access_expires_at": null, "refresh_expires_at": null },
+
+    { "channel_id": "fatos-em-papel", "platform": "youtube", "auth_flow": "google_oauth",
+      "access_token": "COLE_ACCESS_TOKEN", "refresh_token": "COLE_REFRESH_TOKEN" },
+    { "channel_id": "fatos-em-papel", "platform": "instagram", "auth_flow": "facebook_login",
+      "access_token": "COLE_TOKEN_LONGO_DA_META", "access_expires_at": null },
+    { "channel_id": "fatos-em-papel", "platform": "tiktok", "auth_flow": "tiktok_oauth",
+      "access_token": "COLE_ACCESS_TOKEN", "refresh_token": "COLE_REFRESH_TOKEN" },
+
+    { "channel_id": "fatosnalousa", "platform": "youtube", "auth_flow": "youtube_api_key",
+      "extra": { "channel_id": "COLE_ID_DO_CANAL_UC..." },
+      "_nota": "modo só leitura com YOUTUBE_API_KEY (sem OAuth); se preferir OAuth, use o mesmo formato dos outros canais" },
+    { "channel_id": "fatosnalousa", "platform": "instagram", "auth_flow": "facebook_login",
+      "access_token": "COLE_TOKEN_LONGO_DA_META" },
+    { "channel_id": "fatosnalousa", "platform": "tiktok", "auth_flow": "tiktok_oauth",
+      "access_token": "COLE_ACCESS_TOKEN", "refresh_token": "COLE_REFRESH_TOKEN" }
+  ]
+}

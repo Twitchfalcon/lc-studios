@@ -1,0 +1,11 @@
+project_id = "lc-studios"
+
+[auth]
+# Só o dono usa o login (botão Atualizar). Crie o usuário no painel e desative cadastros públicos.
+enable_signup = false
+
+[functions.sync-metrics]
+verify_jwt = false   # autentica sozinha: x-cron-secret (Cron) ou JWT + app_admins (botão)
+
+[functions.accounts-admin]
+verify_jwt = false   # autentica sozinha: JWT + app_admins

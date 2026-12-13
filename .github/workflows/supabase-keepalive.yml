@@ -1,0 +1,18 @@
+# Lê o dashboard 1x por dia para o projeto Supabase (plano gratuito) não ser pausado por inatividade.
+# Não usa o PC. Configure em Settings → Secrets and variables → Actions → Variables:
+#   SUPABASE_URL (https://<ref>.supabase.co) e SUPABASE_PUBLISHABLE_KEY (chave publicável).
+name: Supabase keep-alive
+on:
+  schedule:
+    - cron: '23 11 * * *'
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    if: ${{ vars.SUPABASE_URL != '' }}
+    steps:
+      - name: Ler get_social_dashboard
+        run: |
+          curl -fsS -X POST "${{ vars.SUPABASE_URL }}/rest/v1/rpc/get_social_dashboard" \
+            -H "apikey: ${{ vars.SUPABASE_PUBLISHABLE_KEY }}" -H "Content-Type: application/json" -d '{}' \
+            | head -c 300
