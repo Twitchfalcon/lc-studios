@@ -8,12 +8,13 @@
     "resolution": "1080x1920",
     "fps": 30,
     "language": "pt-BR",
+    "duration_policy": "Tempo livre — sem limite fixo de segundos; o vídeo dura o necessário para entregar a informação completa.",
     "tagline": "Métodos, hábitos, psicologia e números explicados em traço direto na lousa branca."
   },
   "channel": {
     "name": "fatosnalousa",
     "tagline": "MÉTODOS, HÁBITOS E IDEIAS EM TRAÇO DIRETO",
-    "description": "Bem-vindo ao fatosnalousa — onde métodos, hábitos, números e ideias complexas viram explicações simples em traço direto na lousa branca.\n\nEm menos de 1 minuto, transformamos conceitos de produtividade, psicologia, ciência e dia a dia em esquemas visuais claros: passo a passo, gráficos simples e comparações fáceis de aplicar.\n\nO que você encontra aqui:\n• Métodos práticos e hábitos explicados na lousa;\n• Gráficos, esquemas e lógica simples;\n• Ideias diretas ao ponto, sem enrolação.\n\nInscreva-se no fatosnalousa e entenda qualquer tema em poucos traços.",
+    "description": "Bem-vindo ao fatosnalousa — onde métodos, hábitos, números e ideias complexas viram explicações simples em traço direto na lousa branca.\n\nDe forma visual e completa, transformamos conceitos de produtividade, psicologia, ciência e dia a dia em esquemas claros na lousa: passo a passo, gráficos simples e comparações fáceis de aplicar.\n\nO que você encontra aqui:\n• Métodos práticos e hábitos explicados na lousa;\n• Gráficos, esquemas e lógica simples;\n• Ideias completas e diretas ao ponto, sem enrolação.\n\nInscreva-se no fatosnalousa e entenda qualquer tema em poucos traços.",
     "avatar": {
       "url": "/assets/channel_branding/youtube_avatar_800x800.png",
       "name": "youtube_avatar_800x800.png",
@@ -53,6 +54,7 @@
       "Post-its amarelos/menta com ímã carregam dados curtos (números, fórmulas, palavras-chave) — no máximo 2 a 3 na lousa ao mesmo tempo.",
       "Troca de seção feita pelo apagador de feltro (PB.eraseAt) nos 0,6 s antes do corte, limpando abaixo das legendas.",
       "Legendas escritas em marcador preto no topo (y 200–420) palavra por palavra, com palavra-chave destacada em vermelho.",
+      "Tempo livre guiado pela explicação completa: sem limite artificial de segundos — o vídeo dura o necessário para entregar o assunto por inteiro com começo, mecanismo visual e fechamento claro.",
       "Final sem corte seco: segurar imagem final ~1,0 s com movimento leve e fade suave para a cor da lousa (#f4f6f6)."
     ],
     "palette": [
