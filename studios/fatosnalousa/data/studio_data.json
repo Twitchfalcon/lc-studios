@@ -140,6 +140,90 @@
   },
   "episodes": [
     {
+      "id": "ep02-por-que-o-tempo-voa",
+      "number": 2,
+      "slug": "por-que-o-tempo-voa",
+      "title": "Por que o tempo passa mais rápido quando você envelhece?",
+      "date": "2026-12-13",
+      "status": "publicado",
+      "format": "pizarra-blanca",
+      "duration_s": 108.22,
+      "words": 306,
+      "resolution": "1080x1920 @ 30fps",
+      "size_mb": 34.7,
+      "video_url": null,
+      "video_url_local": null,
+      "youtube": {
+        "id": "M7Qgie4Wf5A",
+        "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A",
+        "embed": "https://www.youtube-nocookie.com/embed/M7Qgie4Wf5A"
+      },
+      "instagram": {
+        "media_id": "17919209628515243",
+        "url": "https://www.instagram.com/reel/Dg5HnhqhQed/"
+      },
+      "audioMix": {
+        "url": "/assets/audio/ep02_por_que_o_tempo_voa_vo.mp3",
+        "name": "ep02_por_que_o_tempo_voa_vo.mp3",
+        "sizeLabel": "2505 KB"
+      },
+      "thumb16x9": {
+        "url": "/assets/thumbs/ep02_por_que_o_tempo_voa_thumb_16x9.png",
+        "name": "ep02_por_que_o_tempo_voa_thumb_16x9.png",
+        "sizeLabel": "353 KB"
+      },
+      "thumb9x16": {
+        "url": "/assets/thumbs/ep02_por_que_o_tempo_voa_thumb_9x16.png",
+        "name": "ep02_por_que_o_tempo_voa_thumb_9x16.png",
+        "sizeLabel": "772 KB"
+      },
+      "qaSheet": {
+        "url": "/assets/thumbs/ep02_por_que_o_tempo_voa_qa_sheet.jpg",
+        "name": "ep02_por_que_o_tempo_voa_qa_sheet.jpg",
+        "sizeLabel": "170 KB"
+      },
+      "defaultThumb": {
+        "line1": "POR QUE O TEMPO VOA?",
+        "line2": "20% → 2% NA LOUSA",
+        "tag": "fatosnalousa",
+        "accent": "red"
+      },
+      "frames": [
+        {
+          "t": "0:12",
+          "label": "01 · Gancho Dezembro",
+          "src": "/assets/frames/ep02_01_gancho.jpg"
+        },
+        {
+          "t": "0:42",
+          "label": "02 · Paul Janet 20%→2%",
+          "src": "/assets/frames/ep02_02_matematica.jpg"
+        },
+        {
+          "t": "1:01",
+          "label": "03 · Viagem vs Rotina",
+          "src": "/assets/frames/ep02_03_viagem.jpg"
+        },
+        {
+          "t": "1:12",
+          "label": "04 · Densidade de Memória",
+          "src": "/assets/frames/ep02_04_eagleman.jpg"
+        },
+        {
+          "t": "1:30",
+          "label": "05 · Infância vs Adulto",
+          "src": "/assets/frames/ep02_05_infancia_adulto.jpg"
+        },
+        {
+          "t": "1:46",
+          "label": "06 · Quebre o Piloto Auto",
+          "src": "/assets/frames/ep02_06_solucao.jpg"
+        }
+      ],
+      "script": "Já reparou que, quando você era criança, um ano parecia durar uma eternidade, e hoje dezembro chega num piscar de olhos?\n\nExistem dois motivos concretos para o seu cérebro sentir isso, e o primeiro é pura matemática.\n\nEm 1877, o filósofo francês Paul Janet reparou que a gente mede cada ano novo comparando com tudo o que já viveu.\n\nQuando você tem 5 anos, 1 ano inteiro representa 20 por cento da sua vida. É uma fatia gigante.\n\nAos 10 anos, esse mesmo ano já cai para 10 por cento.\n\nE aos 50 anos, um ano passa a ser apenas 2 por cento de tudo o que você viveu. No relógio os 365 dias continuam idênticos, só que a proporção encolhe dez vezes.\n\nMas a fração sozinha não conta a história toda.\n\nPensa numa viagem de 7 dias para um lugar desconhecido. Enquanto você está lá, o tempo passa cheio de detalhes. E, quando olha para trás, parece que aquela semana durou quase um mês.\n\nJá um mês inteiro na mesma rotina, fazendo o mesmo caminho todo dia, some da memória em segundos.\n\nO neurocientista David Eagleman explica isso pela densidade de memória. O cérebro grava o passado contando quantas informações novas precisou registrar, e não rodando um cronômetro.\n\nNa infância, quase tudo acontece pela primeira vez. O cérebro anota cada cheiro, rua e conversa, e esse arquivo cheio faz o ano parecer enorme.\n\nNa vida adulta, o cérebro economiza energia no piloto automático. Se terça-feira repete segunda, ele comprime semanas inteiras num bloco bem fino.\n\nPor isso quebrar a rotina muda o ritmo do seu ano. Trocar o caminho do trabalho, aprender uma habilidade diferente ou conhecer lugares novos obriga o cérebro a voltar a gravar memórias densas.\n\nAs horas no relógio continuam iguais, só que cada ano volta a parecer grande na sua lembrança.",
+      "caption": "Já reparou que, quando você era criança, um ano parecia durar uma eternidade — e hoje dezembro chega num piscar de olhos?\n\nNeste vídeo do fatosnalousa, desenhamos na lousa os dois motivos reais por trás dessa sensação:\n\n1️⃣ A matemática da idade (Paul Janet, 1877):\nAos 5 anos, 1 ano inteiro representa 20% de toda a sua vida. Aos 10 anos, cai para 10%. Aos 50 anos, o mesmo ano passa a ser só 2% — uma proporção 10 vezes menor, mesmo com os mesmos 365 dias no relógio.\n\n2️⃣ A densidade de memória (David Eagleman / William James):\nO cérebro não guarda um cronômetro para o passado; ele estima quanto tempo passou contando quantas informações novas precisou gravar. Por isso uma viagem de 7 dias para um lugar desconhecido parece durar quase um mês na lembrança, enquanto semanas na mesma rotina são comprimidas num bloco fino.\n\nFontes consultadas:\n• Paul Janet (1877) — \"Une illusion d'optique interne\", Revue Philosophique de la France et de l'Étranger (Teoria Proporcional da Percepção do Tempo).\n• David Eagleman (Stanford University) & William James (1890) — pesquisas sobre densidade de memória, novidade e percepção temporal retrospectiva.\n\nO que você vai fazer de diferente esta semana para quebrar o piloto automático? Conta nos comentários!\n\n#fatosnalousa #curiosidades #psicologia #neurociencia #tempo #ciencia #shorts"
+    },
+    {
       "id": "ep01-regra-2-minutos",
       "number": 1,
       "slug": "teste-pizarra-blanca",
@@ -216,6 +300,15 @@
     }
   ],
   "calendar": [
+    {
+      "id": "fnl-01b",
+      "date": "13/12/2026",
+      "pillar": "Mente & Psicologia",
+      "topic": "Por que o tempo passa mais rápido quando você envelhece (Paul Janet + Eagleman)",
+      "ytTitle": "Por que o tempo passa mais rápido quando você envelhece? #shorts",
+      "diagram": "Barras 5/10/50 anos (20% → 2%) + viagem 7 dias vs mês de rotina comprimido",
+      "status": "POSTADO"
+    },
     {
       "id": "fnl-01",
       "date": "13/12/2026",
@@ -463,6 +556,30 @@
     }
   ],
   "thumbnails": [
+    {
+      "file": "ep02_por_que_o_tempo_voa_qa_sheet.jpg",
+      "url": "/assets/thumbs/ep02_por_que_o_tempo_voa_qa_sheet.jpg",
+      "fmt": "qa",
+      "episodeId": "ep02-por-que-o-tempo-voa",
+      "label": "EP #02 · Prancha QA (12 Quadros)",
+      "sizeLabel": "170 KB"
+    },
+    {
+      "file": "ep02_por_que_o_tempo_voa_thumb_16x9.png",
+      "url": "/assets/thumbs/ep02_por_que_o_tempo_voa_thumb_16x9.png",
+      "fmt": "16x9",
+      "episodeId": "ep02-por-que-o-tempo-voa",
+      "label": "EP #02 · Thumbnail 16:9 (Tempo Voa)",
+      "sizeLabel": "353 KB"
+    },
+    {
+      "file": "ep02_por_que_o_tempo_voa_thumb_9x16.png",
+      "url": "/assets/thumbs/ep02_por_que_o_tempo_voa_thumb_9x16.png",
+      "fmt": "9x16",
+      "episodeId": "ep02-por-que-o-tempo-voa",
+      "label": "EP #02 · Capa 9:16 (Tempo Voa)",
+      "sizeLabel": "772 KB"
+    },
     {
       "file": "ep01_regra_2_minutos_thumb_16x9.png",
       "url": "/assets/thumbs/ep01_regra_2_minutos_thumb_16x9.png",

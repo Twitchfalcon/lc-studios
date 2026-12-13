@@ -1,25 +1,23 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-13T11:35:24",
-  "updatedAtLabel": "13/12/2026 às 11:35",
+  "updatedAt": "2026-12-13T11:45:35",
+  "updatedAtLabel": "13/12/2026 às 11:45",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-13T11:49:49",
-    "nextSyncLabel": "11:49",
-    "lastTrigger": "botao",
-    "onDemand": true
+    "nextSyncAt": "2026-12-13T12:15:35",
+    "nextSyncLabel": "12:15"
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 26280,
+    "views": 26305,
     "followers": 101,
-    "likes": 1148,
+    "likes": 1150,
     "comments": 13,
     "onlineApis": 9
   },
@@ -39,10 +37,10 @@
       "queueLabel": "26/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "13/12/2026 às 11:34",
+        "collectedAt": "13/12/2026 às 11:45",
         "totals": {
           "followers": 83,
-          "views": 16616,
+          "views": 16617,
           "likes": 814,
           "comments": 7,
           "posts": 45,
@@ -117,8 +115,7 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "13/12/2026 11:34",
-            "apiOkAt": "2026-12-13T11:35:00"
+            "syncedAt": "13/12/2026 11:45"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,7 +124,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 49,
-            "views": 9157,
+            "views": 9158,
             "likes": 459,
             "comments": 1,
             "posts": 10,
@@ -154,7 +151,7 @@
                 "id": "18020025089987513",
                 "title": "📍 A maior ilha do mundo fica na América do Norte, mas faz parte de um pequeno reino europe",
                 "publishedAt": "2026-12-12",
-                "views": 1274,
+                "views": 1275,
                 "likes": 57,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/Dg2o1bePidh/"
@@ -188,15 +185,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 11:34",
-            "apiOkAt": "2026-12-13T11:35:00",
-            "publicCheck": {
-              "followers": 45,
-              "likes": null,
-              "posts": 10,
-              "views": null,
-              "checkedAt": "13/12/2026 11:35"
-            }
+            "syncedAt": "13/12/2026 11:45"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -272,15 +261,7 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "13/12/2026 11:34",
-            "apiOkAt": "2026-12-13T11:35:00",
-            "publicCheck": {
-              "followers": 15,
-              "likes": 140,
-              "posts": 9,
-              "views": null,
-              "checkedAt": "13/12/2026 11:35"
-            }
+            "syncedAt": "13/12/2026 11:45"
           }
         }
       },
@@ -332,10 +313,10 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "13/12/2026 às 11:34",
+        "collectedAt": "13/12/2026 às 11:45",
         "totals": {
           "followers": 16,
-          "views": 9664,
+          "views": 9686,
           "likes": 334,
           "comments": 6,
           "posts": 11,
@@ -350,7 +331,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 11,
-            "views": 5780,
+            "views": 5790,
             "likes": 149,
             "comments": 2,
             "posts": 4,
@@ -386,14 +367,13 @@
                 "id": "BSIHeAtjvBU",
                 "title": "Para que serve o furo da tampa da caneta?",
                 "publishedAt": "2026-12-13",
-                "views": 642,
+                "views": 652,
                 "likes": 23,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
               }
             ],
-            "syncedAt": "13/12/2026 11:34",
-            "apiOkAt": "2026-12-13T11:35:00"
+            "syncedAt": "13/12/2026 11:45"
           },
           "instagram": {
             "platform": "instagram",
@@ -402,7 +382,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 3,
-            "views": 2979,
+            "views": 2991,
             "likes": 144,
             "comments": 1,
             "posts": 4,
@@ -411,7 +391,7 @@
                 "id": "18100556888134496",
                 "title": "📌 O furo da tampa da caneta não tem nada a ver com a tinta.",
                 "publishedAt": "2026-12-13",
-                "views": 1464,
+                "views": 1476,
                 "likes": 60,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/Dg43u1Ho47h/"
@@ -445,15 +425,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 11:34",
-            "apiOkAt": "2026-12-13T11:35:00",
-            "publicCheck": {
-              "followers": 2,
-              "likes": null,
-              "posts": 4,
-              "views": null,
-              "checkedAt": "13/12/2026 11:35"
-            }
+            "syncedAt": "13/12/2026 11:45"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -499,15 +471,7 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "13/12/2026 11:34",
-            "apiOkAt": "2026-12-13T11:35:00",
-            "publicCheck": {
-              "followers": 2,
-              "likes": 41,
-              "posts": 3,
-              "views": null,
-              "checkedAt": "13/12/2026 11:35"
-            }
+            "syncedAt": "13/12/2026 11:45"
           }
         }
       },
@@ -551,19 +515,19 @@
       "format": "9:16 Full HD · 30fps",
       "voiceSystem": "ElevenLabs · Muhammad (PT-BR · x1.08)",
       "voiceShort": "Muhammad",
-      "videosReady": 1,
-      "totalDurationSec": 23.8,
-      "queueDone": 1,
-      "queueTotal": 19,
-      "queueLabel": "1/19 dez (1/dia)",
+      "videosReady": 2,
+      "totalDurationSec": 132.0,
+      "queueDone": 2,
+      "queueTotal": 20,
+      "queueLabel": "2/20 dez (1/dia)",
       "social": {
-        "collectedAt": "13/12/2026 às 11:35",
+        "collectedAt": "13/12/2026 às 11:45",
         "totals": {
           "followers": 2,
-          "views": 0,
-          "likes": 0,
+          "views": 2,
+          "likes": 2,
           "comments": 0,
-          "posts": 0,
+          "posts": 2,
           "onlineCount": 3,
           "publicCount": 0
         },
@@ -575,13 +539,22 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 0,
-            "views": 0,
-            "likes": 0,
+            "views": 2,
+            "likes": 2,
             "comments": 0,
-            "posts": 0,
-            "topContent": [],
-            "syncedAt": "13/12/2026 11:34",
-            "apiOkAt": "2026-12-13T11:35:00"
+            "posts": 1,
+            "topContent": [
+              {
+                "id": "M7Qgie4Wf5A",
+                "title": "Por que o tempo passa mais rápido quando você envelhece? #shorts",
+                "publishedAt": "2026-12-13",
+                "views": 2,
+                "likes": 2,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
+              }
+            ],
+            "syncedAt": "13/12/2026 11:45"
           },
           "instagram": {
             "platform": "instagram",
@@ -590,14 +563,23 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 2,
-            "views": null,
+            "views": 0,
             "likes": 0,
             "comments": 0,
-            "posts": 0,
-            "topContent": [],
+            "posts": 1,
+            "topContent": [
+              {
+                "id": "17919209628515243",
+                "title": "📍 Já reparou que, quando você era criança, um ano parecia durar uma eternidade — e hoje de",
+                "publishedAt": "2026-12-13",
+                "views": 0,
+                "likes": 0,
+                "comments": 0,
+                "url": "https://www.instagram.com/reel/Dg5HnhqhQed/"
+              }
+            ],
             "note": "",
-            "syncedAt": "13/12/2026 11:34",
-            "apiOkAt": "2026-12-13T11:35:00"
+            "syncedAt": "13/12/2026 11:45"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -612,12 +594,18 @@
             "shares": 0,
             "posts": 0,
             "topContent": [],
-            "syncedAt": "13/12/2026 11:35",
-            "apiOkAt": "2026-12-13T11:35:00"
+            "syncedAt": "13/12/2026 11:45"
           }
         }
       },
       "recentEpisodes": [
+        {
+          "id": "ep02-por-que-o-tempo-voa",
+          "title": "Por que o tempo passa mais rápido quando você envelhece?",
+          "duration": 108.22,
+          "sizeLabel": "34.7 MB",
+          "qualityBadge": "Piloto Lousa PASS"
+        },
         {
           "id": "ep01-regra-2-minutos",
           "title": "A Regra dos 2 Minutos para vencer a preguiça",
