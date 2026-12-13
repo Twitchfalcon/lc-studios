@@ -1,14 +1,16 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-13T08:36:53",
-  "updatedAtLabel": "13/12/2026 às 08:36",
+  "updatedAt": "2026-12-13T08:49:57",
+  "updatedAtLabel": "13/12/2026 às 08:49",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-13T09:06:53",
-    "nextSyncLabel": "09:06"
+    "nextSyncAt": "2026-12-13T09:19:19",
+    "nextSyncLabel": "09:19",
+    "lastTrigger": "agendado",
+    "onDemand": true
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
@@ -37,7 +39,7 @@
       "queueLabel": "25/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "13/12/2026 às 08:36",
+        "collectedAt": "13/12/2026 às 08:49",
         "totals": {
           "followers": 83,
           "views": 16589,
@@ -115,7 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "13/12/2026 08:36"
+            "syncedAt": "13/12/2026 08:49",
+            "apiOkAt": "2026-12-13T08:49:32"
           },
           "instagram": {
             "platform": "instagram",
@@ -185,7 +188,15 @@
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 08:36"
+            "syncedAt": "13/12/2026 08:49",
+            "apiOkAt": "2026-12-13T08:49:32",
+            "publicCheck": {
+              "followers": 45,
+              "likes": null,
+              "posts": 10,
+              "views": null,
+              "checkedAt": "13/12/2026 08:49"
+            }
           },
           "tiktok": {
             "platform": "tiktok",
@@ -261,7 +272,15 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "13/12/2026 08:36"
+            "syncedAt": "13/12/2026 08:49",
+            "apiOkAt": "2026-12-13T08:49:32",
+            "publicCheck": {
+              "followers": 15,
+              "likes": 140,
+              "posts": 9,
+              "views": null,
+              "checkedAt": "13/12/2026 08:49"
+            }
           }
         }
       },
@@ -313,7 +332,7 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "13/12/2026 às 08:36",
+        "collectedAt": "13/12/2026 às 08:49",
         "totals": {
           "followers": 14,
           "views": 7521,
@@ -364,7 +383,8 @@
                 "url": "https://www.youtube.com/watch?v=YgV527E-ORI"
               }
             ],
-            "syncedAt": "13/12/2026 08:36"
+            "syncedAt": "13/12/2026 08:49",
+            "apiOkAt": "2026-12-13T08:49:32"
           },
           "instagram": {
             "platform": "instagram",
@@ -407,7 +427,15 @@
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 08:36"
+            "syncedAt": "13/12/2026 08:49",
+            "apiOkAt": "2026-12-13T08:49:32",
+            "publicCheck": {
+              "followers": 2,
+              "likes": null,
+              "posts": 3,
+              "views": null,
+              "checkedAt": "13/12/2026 08:49"
+            }
           },
           "tiktok": {
             "platform": "tiktok",
@@ -424,7 +452,7 @@
             "topContent": [
               {
                 "id": "7718087999182900481",
-                "title": "✂️ Você nunca ouviu a sua própria voz do jeito que o resto do mundo escuta. Quando falamos",
+                "title": "✂️ Todo flamingo nasce cinza. O rosa ele ainda vai ter que comer. A cor vem dos carotenoid",
                 "publishedAt": "2026-12-11",
                 "views": 551,
                 "likes": 20,
@@ -453,7 +481,15 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "13/12/2026 08:36"
+            "syncedAt": "13/12/2026 08:49",
+            "apiOkAt": "2026-12-13T08:49:32",
+            "publicCheck": {
+              "followers": 2,
+              "likes": 41,
+              "posts": 3,
+              "views": null,
+              "checkedAt": "13/12/2026 08:49"
+            }
           }
         }
       },
