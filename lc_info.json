@@ -1,7 +1,7 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-13T11:20:01",
-  "updatedAtLabel": "13/12/2026 às 11:20",
+  "updatedAt": "2026-12-13T11:34:06",
+  "updatedAtLabel": "13/12/2026 às 11:34",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
@@ -9,7 +9,7 @@
     "taskName": "LCStudios_SyncMetrics_30min",
     "nextSyncAt": "2026-12-13T11:49:49",
     "nextSyncLabel": "11:49",
-    "lastTrigger": "agendado",
+    "lastTrigger": "botao",
     "onDemand": true
   },
   "infra": {
@@ -17,11 +17,11 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 26153,
+    "views": 26273,
     "followers": 101,
-    "likes": 1145,
+    "likes": 1148,
     "comments": 13,
-    "onlineApis": 8
+    "onlineApis": 9
   },
   "channels": [
     {
@@ -39,7 +39,7 @@
       "queueLabel": "26/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "13/12/2026 às 11:19",
+        "collectedAt": "13/12/2026 às 11:33",
         "totals": {
           "followers": 83,
           "views": 16616,
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "13/12/2026 11:19",
-            "apiOkAt": "2026-12-13T11:19:38"
+            "syncedAt": "13/12/2026 11:33",
+            "apiOkAt": "2026-12-13T11:33:42"
           },
           "instagram": {
             "platform": "instagram",
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 11:19",
-            "apiOkAt": "2026-12-13T11:19:38",
+            "syncedAt": "13/12/2026 11:33",
+            "apiOkAt": "2026-12-13T11:33:42",
             "publicCheck": {
               "followers": 45,
               "likes": null,
               "posts": 10,
               "views": null,
-              "checkedAt": "13/12/2026 11:20"
+              "checkedAt": "13/12/2026 11:34"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "13/12/2026 11:19",
-            "apiOkAt": "2026-12-13T11:19:38",
+            "syncedAt": "13/12/2026 11:33",
+            "apiOkAt": "2026-12-13T11:33:42",
             "publicCheck": {
               "followers": 15,
               "likes": 140,
               "posts": 9,
               "views": null,
-              "checkedAt": "13/12/2026 11:20"
+              "checkedAt": "13/12/2026 11:34"
             }
           }
         }
@@ -332,11 +332,11 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "13/12/2026 às 11:19",
+        "collectedAt": "13/12/2026 às 11:33",
         "totals": {
           "followers": 16,
-          "views": 9537,
-          "likes": 331,
+          "views": 9657,
+          "likes": 334,
           "comments": 6,
           "posts": 11,
           "onlineCount": 3,
@@ -350,8 +350,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 11,
-            "views": 5699,
-            "likes": 147,
+            "views": 5773,
+            "likes": 149,
             "comments": 2,
             "posts": 4,
             "topContent": [
@@ -386,14 +386,14 @@
                 "id": "BSIHeAtjvBU",
                 "title": "Para que serve o furo da tampa da caneta?",
                 "publishedAt": "2026-12-13",
-                "views": 561,
-                "likes": 21,
+                "views": 635,
+                "likes": 23,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
               }
             ],
-            "syncedAt": "13/12/2026 11:19",
-            "apiOkAt": "2026-12-13T11:19:38"
+            "syncedAt": "13/12/2026 11:33",
+            "apiOkAt": "2026-12-13T11:33:42"
           },
           "instagram": {
             "platform": "instagram",
@@ -402,8 +402,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 3,
-            "views": 2933,
-            "likes": 143,
+            "views": 2979,
+            "likes": 144,
             "comments": 1,
             "posts": 4,
             "topContent": [
@@ -411,8 +411,8 @@
                 "id": "18100556888134496",
                 "title": "📌 O furo da tampa da caneta não tem nada a ver com a tinta.",
                 "publishedAt": "2026-12-13",
-                "views": 1418,
-                "likes": 59,
+                "views": 1464,
+                "likes": 60,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/Dg43u1Ho47h/"
               },
@@ -445,14 +445,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 11:19",
-            "apiOkAt": "2026-12-13T11:19:38",
+            "syncedAt": "13/12/2026 11:33",
+            "apiOkAt": "2026-12-13T11:33:42",
             "publicCheck": {
               "followers": 2,
               "likes": null,
               "posts": 4,
               "views": null,
-              "checkedAt": "13/12/2026 11:20"
+              "checkedAt": "13/12/2026 11:34"
             }
           },
           "tiktok": {
@@ -499,14 +499,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "13/12/2026 11:19",
-            "apiOkAt": "2026-12-13T11:19:38",
+            "syncedAt": "13/12/2026 11:33",
+            "apiOkAt": "2026-12-13T11:33:42",
             "publicCheck": {
               "followers": 2,
               "likes": 41,
               "posts": 3,
               "views": null,
-              "checkedAt": "13/12/2026 11:20"
+              "checkedAt": "13/12/2026 11:34"
             }
           }
         }
@@ -557,22 +557,31 @@
       "queueTotal": 19,
       "queueLabel": "1/19 dez (1/dia)",
       "social": {
-        "collectedAt": "13/12/2026 às 11:19",
+        "collectedAt": "13/12/2026 às 11:33",
         "totals": {
           "followers": 2,
           "views": 0,
           "likes": 0,
           "comments": 0,
           "posts": 0,
-          "onlineCount": 2,
+          "onlineCount": 3,
           "publicCount": 0
         },
         "platforms": {
           "youtube": {
             "platform": "youtube",
-            "status": "not_configured",
-            "statusLabel": "Não conectado",
-            "note": "Sem youtube_token.json nesta pasta de canal."
+            "status": "online",
+            "statusLabel": "API Online",
+            "accountName": "Fatos na Lousa",
+            "handle": "@fatosnalousa",
+            "followers": 0,
+            "views": 0,
+            "likes": 0,
+            "comments": 0,
+            "posts": 0,
+            "topContent": [],
+            "syncedAt": "13/12/2026 11:33",
+            "apiOkAt": "2026-12-13T11:33:42"
           },
           "instagram": {
             "platform": "instagram",
@@ -587,8 +596,8 @@
             "posts": 0,
             "topContent": [],
             "note": "",
-            "syncedAt": "13/12/2026 11:19",
-            "apiOkAt": "2026-12-13T11:19:38"
+            "syncedAt": "13/12/2026 11:33",
+            "apiOkAt": "2026-12-13T11:33:42"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -603,8 +612,8 @@
             "shares": 0,
             "posts": 0,
             "topContent": [],
-            "syncedAt": "13/12/2026 11:19",
-            "apiOkAt": "2026-12-13T11:19:38"
+            "syncedAt": "13/12/2026 11:33",
+            "apiOkAt": "2026-12-13T11:33:42"
           }
         }
       },
