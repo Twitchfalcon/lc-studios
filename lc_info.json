@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-13T16:50:11",
-  "updatedAtLabel": "13/12/2026 às 16:50",
+  "updatedAt": "2026-12-13T17:50:14",
+  "updatedAtLabel": "13/12/2026 às 17:50",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-13T17:19:19",
-    "nextSyncLabel": "17:19",
+    "nextSyncAt": "2026-12-13T18:19:19",
+    "nextSyncLabel": "18:19",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 27282,
+    "views": 27308,
     "followers": 108,
-    "likes": 1180,
+    "likes": 1179,
     "comments": 13,
     "onlineApis": 9
   },
@@ -39,10 +39,10 @@
       "queueLabel": "26/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "13/12/2026 às 16:49",
+        "collectedAt": "13/12/2026 às 17:49",
         "totals": {
           "followers": 84,
-          "views": 16669,
+          "views": 16674,
           "likes": 818,
           "comments": 7,
           "posts": 46,
@@ -57,7 +57,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 19,
-            "views": 5894,
+            "views": 5896,
             "likes": 217,
             "comments": 0,
             "posts": 27,
@@ -66,7 +66,7 @@
                 "id": "UKFdnnggwxI",
                 "title": "Como surgiu o Império Português",
                 "publishedAt": "2026-12-11",
-                "views": 1009,
+                "views": 1006,
                 "likes": 12,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=UKFdnnggwxI"
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "13/12/2026 16:49",
-            "apiOkAt": "2026-12-13T16:49:44"
+            "syncedAt": "13/12/2026 17:49",
+            "apiOkAt": "2026-12-13T17:49:45"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,7 +127,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 50,
-            "views": 9167,
+            "views": 9169,
             "likes": 459,
             "comments": 1,
             "posts": 10,
@@ -154,7 +154,7 @@
                 "id": "18020025089987513",
                 "title": "📍 A maior ilha do mundo fica na América do Norte, mas faz parte de um pequeno reino europe",
                 "publishedAt": "2026-12-12",
-                "views": 1278,
+                "views": 1279,
                 "likes": 57,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/Dg2o1bePidh/"
@@ -181,21 +181,21 @@
                 "id": "17915150988301602",
                 "title": "Em 1337, a disputa pela coroa francesa e por territórios estratégicos como a Aquitânia e F",
                 "publishedAt": "2026-12-07",
-                "views": 1154,
+                "views": 1155,
                 "likes": 37,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DgpZEBeTiHE/"
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 16:49",
-            "apiOkAt": "2026-12-13T16:49:44",
+            "syncedAt": "13/12/2026 17:49",
+            "apiOkAt": "2026-12-13T17:49:45",
             "publicCheck": {
               "followers": 45,
               "likes": null,
               "posts": 10,
               "views": null,
-              "checkedAt": "13/12/2026 16:50"
+              "checkedAt": "13/12/2026 17:50"
             }
           },
           "tiktok": {
@@ -205,7 +205,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 15,
-            "views": 1608,
+            "views": 1609,
             "likes": 142,
             "comments": 6,
             "shares": 1,
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "13/12/2026 16:49",
-            "apiOkAt": "2026-12-13T16:49:44",
+            "syncedAt": "13/12/2026 17:49",
+            "apiOkAt": "2026-12-13T17:49:45",
             "publicCheck": {
               "followers": 15,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "13/12/2026 16:50"
+              "checkedAt": "13/12/2026 17:50"
             }
           }
         }
@@ -332,11 +332,11 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "13/12/2026 às 16:49",
+        "collectedAt": "13/12/2026 às 17:49",
         "totals": {
           "followers": 19,
-          "views": 10449,
-          "likes": 347,
+          "views": 10470,
+          "likes": 346,
           "comments": 6,
           "posts": 11,
           "onlineCount": 3,
@@ -350,8 +350,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 13,
-            "views": 6503,
-            "likes": 161,
+            "views": 6523,
+            "likes": 160,
             "comments": 2,
             "posts": 4,
             "topContent": [
@@ -359,8 +359,8 @@
                 "id": "s8Upoo8gkQw",
                 "title": "Por que o flamingo nasce cinza?",
                 "publishedAt": "2026-12-11",
-                "views": 2761,
-                "likes": 56,
+                "views": 2770,
+                "likes": 55,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=s8Upoo8gkQw"
               },
@@ -368,8 +368,8 @@
                 "id": "o7acUerslng",
                 "title": "Por que o dedo enruga na água?",
                 "publishedAt": "2026-12-12",
-                "views": 1314,
-                "likes": 44,
+                "views": 1318,
+                "likes": 43,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=o7acUerslng"
               },
@@ -377,8 +377,8 @@
                 "id": "BSIHeAtjvBU",
                 "title": "Para que serve o furo da tampa da caneta?",
                 "publishedAt": "2026-12-13",
-                "views": 1249,
-                "likes": 33,
+                "views": 1256,
+                "likes": 34,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
               },
@@ -392,8 +392,8 @@
                 "url": "https://www.youtube.com/watch?v=YgV527E-ORI"
               }
             ],
-            "syncedAt": "13/12/2026 16:49",
-            "apiOkAt": "2026-12-13T16:49:44"
+            "syncedAt": "13/12/2026 17:49",
+            "apiOkAt": "2026-12-13T17:49:45"
           },
           "instagram": {
             "platform": "instagram",
@@ -402,7 +402,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 4,
-            "views": 3040,
+            "views": 3041,
             "likes": 145,
             "comments": 1,
             "posts": 4,
@@ -411,7 +411,7 @@
                 "id": "18100556888134496",
                 "title": "📌 O furo da tampa da caneta não tem nada a ver com a tinta.",
                 "publishedAt": "2026-12-13",
-                "views": 1524,
+                "views": 1525,
                 "likes": 61,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/Dg43u1Ho47h/"
@@ -445,14 +445,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 16:49",
-            "apiOkAt": "2026-12-13T16:49:44",
+            "syncedAt": "13/12/2026 17:49",
+            "apiOkAt": "2026-12-13T17:49:45",
             "publicCheck": {
               "followers": 2,
               "likes": null,
               "posts": 4,
               "views": null,
-              "checkedAt": "13/12/2026 16:50"
+              "checkedAt": "13/12/2026 17:50"
             }
           },
           "tiktok": {
@@ -499,14 +499,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "13/12/2026 16:49",
-            "apiOkAt": "2026-12-13T16:49:44",
+            "syncedAt": "13/12/2026 17:49",
+            "apiOkAt": "2026-12-13T17:49:45",
             "publicCheck": {
               "followers": 2,
               "likes": 41,
               "posts": 3,
               "views": null,
-              "checkedAt": "13/12/2026 16:50"
+              "checkedAt": "13/12/2026 17:50"
             }
           }
         }
@@ -557,7 +557,7 @@
       "queueTotal": 20,
       "queueLabel": "2/20 dez (1/dia)",
       "social": {
-        "collectedAt": "13/12/2026 às 16:49",
+        "collectedAt": "13/12/2026 às 17:49",
         "totals": {
           "followers": 5,
           "views": 164,
@@ -590,8 +590,8 @@
                 "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
               }
             ],
-            "syncedAt": "13/12/2026 16:49",
-            "apiOkAt": "2026-12-13T16:49:44"
+            "syncedAt": "13/12/2026 17:49",
+            "apiOkAt": "2026-12-13T17:49:45"
           },
           "instagram": {
             "platform": "instagram",
@@ -616,8 +616,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 16:49",
-            "apiOkAt": "2026-12-13T16:49:44"
+            "syncedAt": "13/12/2026 17:49",
+            "apiOkAt": "2026-12-13T17:49:45"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -643,8 +643,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "13/12/2026 16:49",
-            "apiOkAt": "2026-12-13T16:49:44"
+            "syncedAt": "13/12/2026 17:49",
+            "apiOkAt": "2026-12-13T17:49:45"
           }
         }
       },
