@@ -1,7 +1,7 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-13T17:50:14",
-  "updatedAtLabel": "13/12/2026 às 17:50",
+  "updatedAt": "2026-12-13T17:54:34",
+  "updatedAtLabel": "13/12/2026 às 17:54",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
@@ -9,7 +9,7 @@
     "taskName": "LCStudios_SyncMetrics_30min",
     "nextSyncAt": "2026-12-13T18:19:19",
     "nextSyncLabel": "18:19",
-    "lastTrigger": "agendado",
+    "lastTrigger": "botao",
     "onDemand": true
   },
   "infra": {
@@ -17,7 +17,7 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 27308,
+    "views": 27320,
     "followers": 108,
     "likes": 1179,
     "comments": 13,
@@ -39,10 +39,10 @@
       "queueLabel": "26/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "13/12/2026 às 17:49",
+        "collectedAt": "13/12/2026 às 17:54",
         "totals": {
           "followers": 84,
-          "views": 16674,
+          "views": 16685,
           "likes": 818,
           "comments": 7,
           "posts": 46,
@@ -57,7 +57,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 19,
-            "views": 5896,
+            "views": 5903,
             "likes": 217,
             "comments": 0,
             "posts": 27,
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "13/12/2026 17:49",
-            "apiOkAt": "2026-12-13T17:49:45"
+            "syncedAt": "13/12/2026 17:53",
+            "apiOkAt": "2026-12-13T17:54:11"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,7 +127,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 50,
-            "views": 9169,
+            "views": 9173,
             "likes": 459,
             "comments": 1,
             "posts": 10,
@@ -154,7 +154,7 @@
                 "id": "18020025089987513",
                 "title": "📍 A maior ilha do mundo fica na América do Norte, mas faz parte de um pequeno reino europe",
                 "publishedAt": "2026-12-12",
-                "views": 1279,
+                "views": 1281,
                 "likes": 57,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/Dg2o1bePidh/"
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 17:49",
-            "apiOkAt": "2026-12-13T17:49:45",
+            "syncedAt": "13/12/2026 17:54",
+            "apiOkAt": "2026-12-13T17:54:11",
             "publicCheck": {
               "followers": 45,
               "likes": null,
               "posts": 10,
               "views": null,
-              "checkedAt": "13/12/2026 17:50"
+              "checkedAt": "13/12/2026 17:54"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "13/12/2026 17:49",
-            "apiOkAt": "2026-12-13T17:49:45",
+            "syncedAt": "13/12/2026 17:54",
+            "apiOkAt": "2026-12-13T17:54:11",
             "publicCheck": {
               "followers": 15,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "13/12/2026 17:50"
+              "checkedAt": "13/12/2026 17:54"
             }
           }
         }
@@ -332,7 +332,7 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "13/12/2026 às 17:49",
+        "collectedAt": "13/12/2026 às 17:54",
         "totals": {
           "followers": 19,
           "views": 10470,
@@ -392,8 +392,8 @@
                 "url": "https://www.youtube.com/watch?v=YgV527E-ORI"
               }
             ],
-            "syncedAt": "13/12/2026 17:49",
-            "apiOkAt": "2026-12-13T17:49:45"
+            "syncedAt": "13/12/2026 17:54",
+            "apiOkAt": "2026-12-13T17:54:11"
           },
           "instagram": {
             "platform": "instagram",
@@ -445,14 +445,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 17:49",
-            "apiOkAt": "2026-12-13T17:49:45",
+            "syncedAt": "13/12/2026 17:54",
+            "apiOkAt": "2026-12-13T17:54:11",
             "publicCheck": {
               "followers": 2,
               "likes": null,
               "posts": 4,
               "views": null,
-              "checkedAt": "13/12/2026 17:50"
+              "checkedAt": "13/12/2026 17:54"
             }
           },
           "tiktok": {
@@ -499,14 +499,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "13/12/2026 17:49",
-            "apiOkAt": "2026-12-13T17:49:45",
+            "syncedAt": "13/12/2026 17:54",
+            "apiOkAt": "2026-12-13T17:54:11",
             "publicCheck": {
               "followers": 2,
               "likes": 41,
               "posts": 3,
               "views": null,
-              "checkedAt": "13/12/2026 17:50"
+              "checkedAt": "13/12/2026 17:54"
             }
           }
         }
@@ -557,10 +557,10 @@
       "queueTotal": 20,
       "queueLabel": "2/20 dez (1/dia)",
       "social": {
-        "collectedAt": "13/12/2026 às 17:49",
+        "collectedAt": "13/12/2026 às 17:54",
         "totals": {
           "followers": 5,
-          "views": 164,
+          "views": 165,
           "likes": 15,
           "comments": 0,
           "posts": 3,
@@ -590,8 +590,8 @@
                 "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
               }
             ],
-            "syncedAt": "13/12/2026 17:49",
-            "apiOkAt": "2026-12-13T17:49:45"
+            "syncedAt": "13/12/2026 17:54",
+            "apiOkAt": "2026-12-13T17:54:11"
           },
           "instagram": {
             "platform": "instagram",
@@ -600,7 +600,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 3,
-            "views": 159,
+            "views": 160,
             "likes": 11,
             "comments": 0,
             "posts": 1,
@@ -609,15 +609,15 @@
                 "id": "17919209628515243",
                 "title": "📍 Já reparou que, quando você era criança, um ano parecia durar uma eternidade — e hoje de",
                 "publishedAt": "2026-12-13",
-                "views": 159,
+                "views": 160,
                 "likes": 11,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dg5HnhqhQed/"
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 17:49",
-            "apiOkAt": "2026-12-13T17:49:45"
+            "syncedAt": "13/12/2026 17:54",
+            "apiOkAt": "2026-12-13T17:54:11"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -643,8 +643,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "13/12/2026 17:49",
-            "apiOkAt": "2026-12-13T17:49:45"
+            "syncedAt": "13/12/2026 17:54",
+            "apiOkAt": "2026-12-13T17:54:11"
           }
         }
       },
