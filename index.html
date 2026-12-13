@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>LC STUDIOS — Central de Estúdios &amp; Info dos Canais</title>
+  <title>LC Studios — Central de Estúdios &amp; Info dos Canais</title>
   <meta name="theme-color" content="#0B0B0F" />
   <link rel="icon" type="image/png" href="./assets/favicon-192.png" />
   <link rel="apple-touch-icon" href="./assets/favicon-192.png" />
@@ -47,7 +47,7 @@
       overflow: hidden;
     }
 
-    /* TOP NAVIGATION BAR — LC STUDIOS IDENTITY */
+    /* TOP NAVIGATION BAR — LC Studios IDENTITY */
     .lc-topbar {
       height: var(--header-h);
       flex: 0 0 var(--header-h);
@@ -98,7 +98,7 @@
     .lc-brand-name {
       font-weight: 800;
       font-size: 15px;
-      letter-spacing: 0.14em;
+      letter-spacing: 0.03em;
       color: var(--white);
     }
     .lc-brand-sub {
@@ -243,7 +243,7 @@
       background: #0d0d11;
     }
 
-    /* DASHBOARD / LC STUDIOS INFO VIEW */
+    /* DASHBOARD / LC Studios INFO VIEW */
     .info-scroll {
       height: 100%;
       overflow-y: auto;
@@ -648,7 +648,7 @@
       .api-grid { grid-template-columns: 1fr; }
     }
 
-    /* LC STUDIOS INFO PANEL (COMPARATIVE TABLE + ANALYTICS) */
+    /* LC Studios INFO PANEL (COMPARATIVE TABLE + ANALYTICS) */
     .info-panel-grid {
       display: grid;
       grid-template-columns: 1.55fr 1fr;
@@ -758,7 +758,7 @@
       }
       .lc-brand { gap: 9px; }
       .lc-logo-box { width: 34px; height: 34px; border-radius: 9px; padding: 4px; }
-      .lc-brand-name { font-size: 14px; letter-spacing: 0.11em; }
+      .lc-brand-name { font-size: 14px; letter-spacing: 0.03em; }
       .lc-brand-sub { display: none; }
       .lc-actions { margin-left: auto; gap: 6px; }
       .lc-actions .lc-btn { padding: 7px 10px; font-size: 11.5px; min-height: 36px; }
@@ -822,14 +822,14 @@
   <header class="lc-topbar">
     <div class="lc-brand" onclick="switchView('info')" title="Voltar para LC Studios Info">
       <div class="lc-logo-box">
-        <img src="./assets/lc-logo-light.png" alt="LC STUDIOS" />
+        <img src="./assets/lc-logo-light.png" alt="LC Studios" />
       </div>
       <div class="lc-brand-text">
-        <span class="lc-brand-name">LC STUDIOS</span>
+        <span class="lc-brand-name">LC Studios</span>
       </div>
     </div>
 
-    <nav class="lc-tabs" aria-label="Estúdios LC STUDIOS">
+    <nav class="lc-tabs" aria-label="Estúdios LC Studios">
       <button class="lc-tab active" data-view="info">
         <span class="tab-dot" style="background:#ffffff;"></span>
         LC Studios Info
@@ -855,7 +855,7 @@
 
   <!-- MAIN STAGE -->
   <main class="lc-stage">
-    <!-- VIEW 1: LC STUDIOS INFO (DASHBOARD EXECUTIVO DOS CANAIS) -->
+    <!-- VIEW 1: LC Studios INFO (DASHBOARD EXECUTIVO DOS CANAIS) -->
     <section class="lc-view active" id="view-info">
       <div class="info-scroll">
         <div class="info-wrap">
@@ -863,13 +863,13 @@
           <div class="hero">
             <div class="hero-left">
               <div class="hero-emblem">
-                <img src="./assets/lc-logo-light.png" alt="LC STUDIOS Logo" />
+                <img src="./assets/lc-logo-light.png" alt="LC Studios Logo" />
               </div>
               <div>
-                <div class="hero-kicker">LC STUDIOS INFO · CENTRAL MULTI-CANAIS</div>
+                <div class="hero-kicker">LC Studios INFO · CENTRAL MULTI-CANAIS</div>
                 <h1>Painel Geral dos Canais</h1>
                 <p>
-                  Todos os seus estúdios de criação organizados sob a marca <strong>LC STUDIOS</strong>.
+                  Todos os seus estúdios de criação organizados sob a marca <strong>LC Studios</strong>.
                   Cada canal permanece 100% independente na sua própria aba — aqui você acompanha o panorama geral, produção, filas e informações estratégicas.
                 </p>
               </div>
@@ -1043,14 +1043,14 @@
               <div>
                 <div style="font-size:16px;font-weight:800;margin-bottom:6px;">Pronto para Canal 3</div>
                 <p style="font-size:13px;color:var(--muted);max-width:280px;line-height:1.5;">
-                  A estrutura modular da <strong>LC STUDIOS</strong> permite plugar novos estúdios independentes em novas abas sem misturar arquivos ou identidades.
+                  A estrutura modular da <strong>LC Studios</strong> permite plugar novos estúdios independentes em novas abas sem misturar arquivos ou identidades.
                 </p>
               </div>
               <span class="badge gold">Arquitetura Escalável</span>
             </article>
           </div>
 
-          <!-- LC STUDIOS INFO: COMPARATIVE & ANALYTICS -->
+          <!-- LC Studios INFO: COMPARATIVE & ANALYTICS -->
           <div class="sec-head">
             <div class="sec-title">📊 LC Studios Info — Detalhes dos Canais</div>
             <div class="sec-hint">VISÃO COMPARATIVA · INFRAESTRUTURA · ANOTAÇÕES</div>
@@ -1476,7 +1476,7 @@
       const infra = data.infra || {};
       const autoSync = data.autoSync || {};
       document.getElementById('infraList').innerHTML = [
-        ['Marca / Central', 'LC STUDIOS'],
+        ['Marca / Central', 'LC Studios'],
         ['Canais Ativos', `${data.channels.length} estúdios isolados`],
         ['Auto-Sync Canais', autoSync.enabled ? `A cada ${autoSync.intervalMinutes || 30} min (0 tokens · local)` : 'Manual'],
         ['Mapa Global', 'maps_world.js (230 países · 0 recortes)'],
@@ -1485,7 +1485,7 @@
       ].map(([k, v]) => `<div class="kv-row"><span>${esc(k)}</span><strong>${esc(v)}</strong></div>`).join('');
     }
 
-    // Local persistent notes for LC STUDIOS Info
+    // Local persistent notes for LC Studios Info
     const notesEl = document.getElementById('lcNotes');
     const noteTag = document.getElementById('noteSavedTag');
     notesEl.value = localStorage.getItem('lc_studios_info_notes') || '';
