@@ -1,23 +1,21 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-14T10:20:00",
-  "updatedAtLabel": "14/12/2026 às 10:20",
+  "updatedAt": "2026-12-14T10:41:54",
+  "updatedAtLabel": "14/12/2026 às 10:41",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-14T10:49:49",
-    "nextSyncLabel": "10:49",
-    "lastTrigger": "agendado",
-    "onDemand": true
+    "nextSyncAt": "2026-12-14T11:11:54",
+    "nextSyncLabel": "11:11"
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 27728,
+    "views": 27736,
     "followers": 106,
     "likes": 1186,
     "comments": 13,
@@ -39,10 +37,10 @@
       "queueLabel": "29/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "14/12/2026 às 10:19",
+        "collectedAt": "14/12/2026 às 10:41",
         "totals": {
           "followers": 83,
-          "views": 16903,
+          "views": 16911,
           "likes": 824,
           "comments": 7,
           "posts": 48,
@@ -57,7 +55,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 19,
-            "views": 6113,
+            "views": 6120,
             "likes": 223,
             "comments": 0,
             "posts": 29,
@@ -117,8 +115,7 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "14/12/2026 10:19",
-            "apiOkAt": "2026-12-14T10:19:36"
+            "syncedAt": "14/12/2026 10:41"
           },
           "instagram": {
             "platform": "instagram",
@@ -188,15 +185,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "14/12/2026 10:19",
-            "apiOkAt": "2026-12-14T10:19:36",
-            "publicCheck": {
-              "followers": 49,
-              "likes": null,
-              "posts": 10,
-              "views": null,
-              "checkedAt": "14/12/2026 10:20"
-            }
+            "syncedAt": "14/12/2026 10:41"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -205,7 +194,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 15,
-            "views": 1609,
+            "views": 1610,
             "likes": 142,
             "comments": 6,
             "shares": 1,
@@ -265,22 +254,14 @@
                 "id": "7716542859003923719",
                 "title": "Em 1337, a disputa pela coroa francesa e por territórios estratégicos como a Aquitânia e F",
                 "publishedAt": "2026-12-07",
-                "views": 147,
+                "views": 148,
                 "likes": 18,
                 "comments": 0,
                 "shares": 1,
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "14/12/2026 10:19",
-            "apiOkAt": "2026-12-14T10:19:36",
-            "publicCheck": {
-              "followers": 15,
-              "likes": 142,
-              "posts": 9,
-              "views": null,
-              "checkedAt": "14/12/2026 10:20"
-            }
+            "syncedAt": "14/12/2026 10:41"
           }
         }
       },
@@ -326,13 +307,13 @@
       "format": "9:16 Full HD · 30fps",
       "voiceSystem": "Voz Mestre (173 WPM · -14.0 LUFS)",
       "voiceShort": "173 WPM",
-      "videosReady": 4,
-      "totalDurationSec": 328.9,
-      "queueDone": 4,
-      "queueTotal": 20,
-      "queueLabel": "20 ideias no backlog",
+      "videosReady": 5,
+      "totalDurationSec": 434.8,
+      "queueDone": 5,
+      "queueTotal": 19,
+      "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "14/12/2026 às 10:19",
+        "collectedAt": "14/12/2026 às 10:41",
         "totals": {
           "followers": 19,
           "views": 10656,
@@ -392,8 +373,7 @@
                 "url": "https://www.youtube.com/watch?v=YgV527E-ORI"
               }
             ],
-            "syncedAt": "14/12/2026 10:19",
-            "apiOkAt": "2026-12-14T10:19:36"
+            "syncedAt": "14/12/2026 10:41"
           },
           "instagram": {
             "platform": "instagram",
@@ -445,15 +425,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "14/12/2026 10:19",
-            "apiOkAt": "2026-12-14T10:19:36",
-            "publicCheck": {
-              "followers": 3,
-              "likes": null,
-              "posts": 4,
-              "views": null,
-              "checkedAt": "14/12/2026 10:20"
-            }
+            "syncedAt": "14/12/2026 10:41"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -499,15 +471,7 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "14/12/2026 10:19",
-            "apiOkAt": "2026-12-14T10:19:36",
-            "publicCheck": {
-              "followers": 2,
-              "likes": 41,
-              "posts": 3,
-              "views": null,
-              "checkedAt": "14/12/2026 10:20"
-            }
+            "syncedAt": "14/12/2026 10:41"
           }
         }
       },
@@ -539,6 +503,13 @@
           "duration": 104.6,
           "sizeLabel": "151.7 MB",
           "qualityBadge": "Craft  PASS"
+        },
+        {
+          "id": "ep05-por-que-o-polvo-tem-3-coracoes",
+          "title": "Por que o polvo tem 3 corações (e um deles para quando ele nada)?",
+          "duration": 105.93,
+          "sizeLabel": "154.41 MB",
+          "qualityBadge": "Craft 40.6 PASS"
         }
       ]
     },
@@ -551,13 +522,13 @@
       "format": "9:16 Full HD · 30fps",
       "voiceSystem": "ElevenLabs · Muhammad (PT-BR · x1.08)",
       "voiceShort": "Muhammad",
-      "videosReady": 2,
-      "totalDurationSec": 132.0,
-      "queueDone": 2,
+      "videosReady": 3,
+      "totalDurationSec": 246.0,
+      "queueDone": 3,
       "queueTotal": 20,
-      "queueLabel": "2/20 dez (1/dia)",
+      "queueLabel": "3/20 dez (1/dia)",
       "social": {
-        "collectedAt": "14/12/2026 às 10:19",
+        "collectedAt": "14/12/2026 às 10:41",
         "totals": {
           "followers": 4,
           "views": 169,
@@ -590,8 +561,7 @@
                 "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
               }
             ],
-            "syncedAt": "14/12/2026 10:19",
-            "apiOkAt": "2026-12-14T10:19:36"
+            "syncedAt": "14/12/2026 10:41"
           },
           "instagram": {
             "platform": "instagram",
@@ -616,8 +586,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "14/12/2026 10:19",
-            "apiOkAt": "2026-12-14T10:19:36"
+            "syncedAt": "14/12/2026 10:41"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -643,12 +612,18 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "14/12/2026 10:19",
-            "apiOkAt": "2026-12-14T10:19:36"
+            "syncedAt": "14/12/2026 10:41"
           }
         }
       },
       "recentEpisodes": [
+        {
+          "id": "ep03-curva-do-esquecimento",
+          "title": "Por que você esquece quase tudo em 24 horas? (Curva de Ebbinghaus)",
+          "duration": 113.96,
+          "sizeLabel": "36.72 MB",
+          "qualityBadge": "Piloto Lousa PASS"
+        },
         {
           "id": "ep02-por-que-o-tempo-voa",
           "title": "Por que o tempo passa mais rápido quando você envelhece?",

@@ -858,6 +858,100 @@
         "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU",
         "embed": "https://www.youtube-nocookie.com/embed/BSIHeAtjvBU"
       }
+    },
+    {
+      "id": "ep05-por-que-o-polvo-tem-3-coracoes",
+      "number": 5,
+      "slug": "por-que-o-polvo-tem-3-coracoes",
+      "title": "Por que o polvo tem 3 corações (e um deles para quando ele nada)?",
+      "date": "2026-12-14",
+      "status": "awaiting_approval",
+      "format": "papel",
+      "duration_s": 105.93,
+      "words": 308,
+      "resolution": "1080x1920 @ 30fps",
+      "size_mb": 154.41,
+      "video_url": null,
+      "video_url_local": null,
+      "audioMix": {
+        "url": "/assets/audio/ep05_polvo_mix.mp3",
+        "name": "ep05_polvo_mix.mp3",
+        "sizeLabel": "1656 KB"
+      },
+      "thumb16x9": {
+        "url": "/assets/thumbs/ep05_polvo_thumb_16x9.png",
+        "name": "ep05_polvo_thumb_16x9.png",
+        "sizeLabel": "611 KB"
+      },
+      "thumb9x16": {
+        "url": "/assets/thumbs/ep05_polvo_thumb_9x16.png",
+        "name": "ep05_polvo_thumb_9x16.png",
+        "sizeLabel": "1877 KB"
+      },
+      "qaSheet": {
+        "url": "/assets/thumbs/ep05_polvo_qa_sheet.jpg",
+        "name": "ep05_polvo_qa_sheet.jpg",
+        "sizeLabel": "246 KB"
+      },
+      "defaultThumb": {
+        "line1": "3 CORAÇÕES?",
+        "line2": "1 PARA QUANDO ELE NADA!",
+        "tag": "FATOS EM PAPEL",
+        "theme": "sea",
+        "mood": "wow"
+      },
+      "project_path": "C:\\Users\\luizc\\.gemini\\antigravity\\scratch\\war-history-vox-studio\\videos\\por-que-o-polvo-tem-3-coracoes",
+      "metrics": {
+        "craft_lines_s": 40.6,
+        "craft_helpers_s": 1.2,
+        "motion": 5.55,
+        "big_per_s": 0.51,
+        "flat_pct": 0,
+        "sfx_count": 88
+      },
+      "cover_timestamps": [
+        "0:04",
+        "1:43"
+      ],
+      "frames": [
+        {
+          "t": "0:04",
+          "label": "01 · 3 Corações & Parou?!",
+          "src": "/assets/frames/ep05_01_hook.jpg"
+        },
+        {
+          "t": "0:12",
+          "label": "02 · Sangue Azul na Lupa",
+          "src": "/assets/frames/ep05_02_azul.jpg"
+        },
+        {
+          "t": "0:20",
+          "label": "03 · Cobre (Hemocianina)",
+          "src": "/assets/frames/ep05_03_cobre.jpg"
+        },
+        {
+          "t": "0:35",
+          "label": "04 · 2 Brânquias por Dentro",
+          "src": "/assets/frames/ep05_04_branquias.jpg"
+        },
+        {
+          "t": "0:60",
+          "label": "05 · Coração Maior do Corpo",
+          "src": "/assets/frames/ep05_05_maior.jpg"
+        },
+        {
+          "t": "0:80",
+          "label": "06 · Pressão no Máximo",
+          "src": "/assets/frames/ep05_06_pressao.jpg"
+        },
+        {
+          "t": "1:43",
+          "label": "07 · Pausa ao Nadar",
+          "src": "/assets/frames/ep05_07_pausa.jpg"
+        }
+      ],
+      "script": "O polvo tem três corações. E um deles para de bater toda vez que ele sai nadando.\n\nPara entender isso, a gente precisa seguir o sangue dele. E esse sangue é azul.\n\nNo nosso sangue, quem carrega o oxigênio é a hemoglobina, que usa ferro. No polvo, é a hemocianina, que usa cobre. Quando pega oxigênio, ela deixa o sangue azulado. E ela funciona bem na água fria e com pouco oxigênio, onde muito polvo vive.\n\nAgora, o caminho. O polvo respira com duas brânquias, que ficam dentro do manto, aquela bolsa atrás da cabeça. O sangue chega nelas usado, sem oxigênio, e precisa atravessar uma rede de vasos fininhos. Empurrar sangue por ali dá trabalho. Então, na base de cada brânquia, tem um coração pequeno. Esses são dois dos três. Cada um bombeia o sangue pela sua brânquia, e ali ele troca o gás carbônico por oxigênio.\n\nSó que o sangue sai da brânquia fraco, quase sem pressão. Aí entra o terceiro, o coração do corpo. Ele é o maior, e dá um novo empurrão para levar o sangue cheio de oxigênio até os braços, o cérebro e o resto do polvo.\n\nMas aí vem a parte estranha. Quando quer fugir, o polvo nada a jato: enche o manto de água e espreme tudo de uma vez por um tubinho, o sifão. Esse aperto aumenta a pressão em volta dos vasos, e o sangue tem dificuldade de voltar. Então, durante o jato, o coração do corpo para de bater por alguns instantes.\n\nSem o coração que leva oxigênio ao corpo, nadar cansa rápido. Por isso o polvo nada pouco. Na maior parte do tempo, ele prefere andar pelo fundo com os braços, com os três corações batendo.\n\nDois corações cuidam das brânquias. O do corpo é o que tira uma pausa quando o polvo nada.",
+      "caption": "O polvo tem 3 corações, sangue azul — e o coração principal dele simplesmente para de bater toda vez que ele sai nadando!\n\nNeste vídeo do Fatos em Papel, você descobre como essa engenharia biológica funciona por dentro:\n• O sangue do polvo usa hemocianina (à base de cobre, não ferro), que fica azul e transporta oxigênio muito bem em águas frias e profundas.\n• Dois corações menores (branquiais) empurram o sangue pela rede fininha das brânquias.\n• O terceiro coração (sistêmico) recupera a pressão e leva o sangue oxigenado para o corpo todo.\n• Mas, quando o polvo nada a jato espremendo água pelo sifão, a pressão interna no manto sobe tanto que o coração principal tira uma pausa — por isso nadar cansa muito, e na maior parte do tempo ele prefere andar pelo fundo do mar com os braços!\n\nFontes consultadas:\n• Smithsonian Magazine — \"Ten Curious Facts About Octopuses\"\n• Live Science — \"How Many Hearts Does an Octopus Have?\"\n• Wells et al. (1987), Journal of Experimental Biology — \"Blood Flow and Pressure Changes in Exercising Octopuses\"\n\nQual outra curiosidade da natureza você quer ver explicada em papel? Comenta aqui!\n\n#fatosempapel #curiosidades #polvo #natureza #biologia #ciencia #shorts"
     }
   ],
   "backlog": [
@@ -883,14 +977,6 @@
       "title": "O que acontece quando o pé 'formiga'?",
       "first_image": "Perna dobrada comprimindo um fio amarelo de papel com faíscas",
       "metaphor": "Mangueira de papel dobrada travando sinais elétricos que disparam ao destravar.",
-      "status": "ideia"
-    },
-    {
-      "id": "idea-05",
-      "pillar": "Natureza",
-      "title": "Por que o polvo tem 3 corações (e um deles para quando ele nada)?",
-      "first_image": "Polvo de papel com 3 corações em abas, um com plaquinha 'PAUSA'",
-      "metaphor": "Três bombas de papel coloridas trabalhando em turnos.",
       "status": "ideia"
     },
     {
@@ -1061,7 +1147,7 @@
       "pillar": "Natureza",
       "topic": "Por que o polvo tem 3 corações (e um deles para quando ele nada)?",
       "ytTitle": "Por que o polvo tem 3 corações?",
-      "status": "PENDENTE"
+      "status": "PRODUZIDO"
     },
     {
       "id": "cal-06",
