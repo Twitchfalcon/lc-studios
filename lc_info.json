@@ -1,16 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-14T08:19:59",
-  "updatedAtLabel": "14/12/2026 às 08:19",
+  "updatedAt": "2026-12-14T08:23:40",
+  "updatedAtLabel": "14/12/2026 às 08:23",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-14T08:49:49",
-    "nextSyncLabel": "08:49",
-    "lastTrigger": "agendado",
-    "onDemand": true
+    "nextSyncAt": "2026-12-14T08:53:40",
+    "nextSyncLabel": "08:53"
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
@@ -32,14 +30,14 @@
       "style": "Editorial Vox · Mapas Reais 2.5D",
       "format": "9:16 Full HD · 30fps",
       "voiceSystem": "PT-BR Neural (Antonio) + Trilha & SFX",
-      "videosReady": 30,
-      "totalDurationSec": 2999.3,
-      "queueDone": 26,
+      "videosReady": 31,
+      "totalDurationSec": 3155.6,
+      "queueDone": 27,
       "queueTotal": 92,
-      "queueLabel": "26/92 calendário",
+      "queueLabel": "27/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "14/12/2026 às 08:19",
+        "collectedAt": "14/12/2026 às 08:23",
         "totals": {
           "followers": 83,
           "views": 16835,
@@ -117,8 +115,7 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "14/12/2026 08:19",
-            "apiOkAt": "2026-12-14T08:19:36"
+            "syncedAt": "14/12/2026 08:23"
           },
           "instagram": {
             "platform": "instagram",
@@ -188,15 +185,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "14/12/2026 08:19",
-            "apiOkAt": "2026-12-14T08:19:36",
-            "publicCheck": {
-              "followers": 49,
-              "likes": null,
-              "posts": 10,
-              "views": null,
-              "checkedAt": "14/12/2026 08:19"
-            }
+            "syncedAt": "14/12/2026 08:23"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -272,19 +261,17 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "14/12/2026 08:19",
-            "apiOkAt": "2026-12-14T08:19:36",
-            "publicCheck": {
-              "followers": 15,
-              "likes": 142,
-              "posts": 9,
-              "views": null,
-              "checkedAt": "14/12/2026 08:19"
-            }
+            "syncedAt": "14/12/2026 08:23"
           }
         }
       },
       "recentEpisodes": [
+        {
+          "id": "guerra_de_inverno",
+          "title": "Guerra de Inverno (1939-1940)",
+          "duration": 156.29,
+          "sizeLabel": "333.84 MB"
+        },
         {
           "id": "imperio_persa",
           "title": "Como surgiu o Império Persa",
@@ -308,12 +295,6 @@
           "title": "Por que a Groenlândia pertence à Dinamarca?",
           "duration": 141.21,
           "sizeLabel": "193.08 MB"
-        },
-        {
-          "id": "imperio_espanhol",
-          "title": "Como surgiu o Império Espanhol",
-          "duration": 122.7,
-          "sizeLabel": "98.15 MB"
         }
       ]
     },
@@ -332,7 +313,7 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "14/12/2026 às 08:19",
+        "collectedAt": "14/12/2026 às 08:23",
         "totals": {
           "followers": 19,
           "views": 10653,
@@ -392,8 +373,7 @@
                 "url": "https://www.youtube.com/watch?v=YgV527E-ORI"
               }
             ],
-            "syncedAt": "14/12/2026 08:19",
-            "apiOkAt": "2026-12-14T08:19:36"
+            "syncedAt": "14/12/2026 08:23"
           },
           "instagram": {
             "platform": "instagram",
@@ -445,15 +425,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "14/12/2026 08:19",
-            "apiOkAt": "2026-12-14T08:19:36",
-            "publicCheck": {
-              "followers": 3,
-              "likes": null,
-              "posts": 4,
-              "views": null,
-              "checkedAt": "14/12/2026 08:19"
-            }
+            "syncedAt": "14/12/2026 08:23"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -499,15 +471,7 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "14/12/2026 08:19",
-            "apiOkAt": "2026-12-14T08:19:36",
-            "publicCheck": {
-              "followers": 2,
-              "likes": 41,
-              "posts": 3,
-              "views": null,
-              "checkedAt": "14/12/2026 08:19"
-            }
+            "syncedAt": "14/12/2026 08:23"
           }
         }
       },
@@ -557,7 +521,7 @@
       "queueTotal": 20,
       "queueLabel": "2/20 dez (1/dia)",
       "social": {
-        "collectedAt": "14/12/2026 às 08:19",
+        "collectedAt": "14/12/2026 às 08:23",
         "totals": {
           "followers": 5,
           "views": 169,
@@ -590,8 +554,7 @@
                 "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
               }
             ],
-            "syncedAt": "14/12/2026 08:19",
-            "apiOkAt": "2026-12-14T08:19:36"
+            "syncedAt": "14/12/2026 08:23"
           },
           "instagram": {
             "platform": "instagram",
@@ -616,8 +579,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "14/12/2026 08:19",
-            "apiOkAt": "2026-12-14T08:19:36"
+            "syncedAt": "14/12/2026 08:23"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -643,8 +605,7 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "14/12/2026 08:19",
-            "apiOkAt": "2026-12-14T08:19:36"
+            "syncedAt": "14/12/2026 08:23"
           }
         }
       },

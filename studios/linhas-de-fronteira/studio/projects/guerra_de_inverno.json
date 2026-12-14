@@ -1,0 +1,2619 @@
+{
+  "id": "guerra_de_inverno",
+  "title": "Guerra de Inverno (1939-1940)",
+  "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+  "duration": 156.29,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitles": {
+    "enabled": true
+  },
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#F5F0E4",
+    "land": "#E3DAC4",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "Novembro de 1939. Na fronteira entre a União Soviética e a Finlândia, a poucos quilômetros de Leningrado, tiros de artilharia atingem a vila soviética de Mainila. Moscou culpa os finlandeses. Mas tudo indica que os disparos partiram do próprio lado soviético. Era o pretexto que Stalin queria. Ele exigia o istmo da Carélia, a faixa de terra entre o golfo da Finlândia e o lago Ladoga, e esperava engolir o país inteiro em poucas semanas. Do outro lado, o velho marechal Mannerheim reuniu um exército pequeno e mal armado, mas que conhecia cada palmo de floresta. O passeio de duas semanas viraria a Guerra de Inverno. Em 30 de novembro, sem declaração de guerra, aviões soviéticos bombardearam Helsinque, e o Exército Vermelho cruzou a fronteira no istmo da Carélia. Avançou até esbarrar na Linha Mannerheim: bunkers, trincheiras e rochas de ponta a ponta do istmo. E ali, parou. Seguindo a fronteira para o norte, pelas florestas do Ladoga até Suomussalmi, a guerra mudou de cara. A quarenta graus negativos, divisões soviéticas inteiras avançaram por estradas estreitas, como a de Raate. Esquiadores finlandeses vestidos de branco surgiam da neve, cortavam as colunas em pedaços e cercavam cada um deles. Os finlandeses chamavam esses bolsões de motti. Enquanto o norte resistia, de volta ao sul, no istmo, Stalin trocou os generais. Em fevereiro de 1940, uma artilharia gigantesca martelou a Linha Mannerheim dia e noite. Em Summa, a linha finalmente cedeu, e os soviéticos avançaram até as portas de Viipuri. A Finlândia, exausta, aceitou a paz. Pelo Tratado de Moscou, em março de 1940, entregou cerca de um décimo do território, com a Carélia e Viipuri, e mais de quatrocentos mil carelianos deixaram suas casas. Mas o preço soviético foi brutal: mais de cento e vinte mil mortos, contra cerca de vinte e cinco mil finlandeses. Assim terminou a Guerra de Inverno, depois de cento e cinco dias. A Finlândia perdeu a Carélia, mas não perdeu a independência. E, de longe, Hitler tirou sua conclusão: o Exército Vermelho parecia fraco. Em 1941, ele apostaria nisso. Num único inverno, um pequeno país mudou os cálculos de toda a guerra.",
+    "voice": "pt-BR-AntonioNeural",
+    "rate": "+0%",
+    "pitch": "-2Hz",
+    "leadIn": 0.65,
+    "autoDuration": true,
+    "segments": [
+      {
+        "id": "cap1_estopim",
+        "start": 0.65,
+        "rate": "+0%",
+        "text": "Novembro de 1939. Na fronteira entre a União Soviética e a Finlândia, a poucos quilômetros de Leningrado, tiros de artilharia atingem a vila soviética de Mainila. Moscou culpa os finlandeses. Mas tudo indica que os disparos partiram do próprio lado soviético."
+      },
+      {
+        "id": "cap2_virada",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Era o pretexto que Stalin queria. Ele exigia o istmo da Carélia, a faixa de terra entre o golfo da Finlândia e o lago Ladoga, e esperava engolir o país inteiro em poucas semanas. Do outro lado, o velho marechal Mannerheim reuniu um exército pequeno e mal armado, mas que conhecia cada palmo de floresta. O passeio de duas semanas viraria a Guerra de Inverno."
+      },
+      {
+        "id": "cap3_invasao",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Em 30 de novembro, sem declaração de guerra, aviões soviéticos bombardearam Helsinque, e o Exército Vermelho cruzou a fronteira no istmo da Carélia. Avançou até esbarrar na Linha Mannerheim: bunkers, trincheiras e rochas de ponta a ponta do istmo. E ali, parou."
+      },
+      {
+        "id": "cap4_florestas",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Seguindo a fronteira para o norte, pelas florestas do Ladoga até Suomussalmi, a guerra mudou de cara. A quarenta graus negativos, divisões soviéticas inteiras avançaram por estradas estreitas, como a de Raate. Esquiadores finlandeses vestidos de branco surgiam da neve, cortavam as colunas em pedaços e cercavam cada um deles. Os finlandeses chamavam esses bolsões de motti."
+      },
+      {
+        "id": "cap5_ruptura",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Enquanto o norte resistia, de volta ao sul, no istmo, Stalin trocou os generais. Em fevereiro de 1940, uma artilharia gigantesca martelou a Linha Mannerheim dia e noite. Em Summa, a linha finalmente cedeu, e os soviéticos avançaram até as portas de Viipuri."
+      },
+      {
+        "id": "cap6_impacto",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "A Finlândia, exausta, aceitou a paz. Pelo Tratado de Moscou, em março de 1940, entregou cerca de um décimo do território, com a Carélia e Viipuri, e mais de quatrocentos mil carelianos deixaram suas casas. Mas o preço soviético foi brutal: mais de cento e vinte mil mortos, contra cerca de vinte e cinco mil finlandeses."
+      },
+      {
+        "id": "cap7_conclusao",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Assim terminou a Guerra de Inverno, depois de cento e cinco dias. A Finlândia perdeu a Carélia, mas não perdeu a independência. E, de longe, Hitler tirou sua conclusão: o Exército Vermelho parecia fraco. Em 1941, ele apostaria nisso. Num único inverno, um pequeno país mudou os cálculos de toda a guerra."
+      }
+    ],
+    "audioFile": "assets/audio/guerra_de_inverno_narration.mp3",
+    "mixAudioFile": "assets/audio/guerra_de_inverno_mix.mp3",
+    "voiceEnd": 153.136,
+    "wordTimings": [
+      {
+        "word": "Novembro",
+        "start": 0.75,
+        "end": 1.363
+      },
+      {
+        "word": "de",
+        "start": 1.375,
+        "end": 1.488
+      },
+      {
+        "word": "1939",
+        "start": 1.5,
+        "end": 3.088
+      },
+      {
+        "word": "Na",
+        "start": 3.95,
+        "end": 4.125
+      },
+      {
+        "word": "fronteira",
+        "start": 4.137,
+        "end": 4.625
+      },
+      {
+        "word": "entre",
+        "start": 4.637,
+        "end": 4.825
+      },
+      {
+        "word": "a",
+        "start": 4.838,
+        "end": 4.863
+      },
+      {
+        "word": "União",
+        "start": 4.875,
+        "end": 5.2
+      },
+      {
+        "word": "Soviética",
+        "start": 5.212,
+        "end": 5.85
+      },
+      {
+        "word": "e",
+        "start": 5.863,
+        "end": 5.913
+      },
+      {
+        "word": "a",
+        "start": 5.925,
+        "end": 6.0
+      },
+      {
+        "word": "Finlândia",
+        "start": 6.012,
+        "end": 6.6
+      },
+      {
+        "word": "a",
+        "start": 6.863,
+        "end": 6.975
+      },
+      {
+        "word": "poucos",
+        "start": 6.988,
+        "end": 7.35
+      },
+      {
+        "word": "quilômetros",
+        "start": 7.363,
+        "end": 7.913
+      },
+      {
+        "word": "de",
+        "start": 7.925,
+        "end": 8.0
+      },
+      {
+        "word": "Leningrado",
+        "start": 8.012,
+        "end": 8.637
+      },
+      {
+        "word": "tiros",
+        "start": 8.925,
+        "end": 9.212
+      },
+      {
+        "word": "de",
+        "start": 9.225,
+        "end": 9.287
+      },
+      {
+        "word": "artilharia",
+        "start": 9.3,
+        "end": 9.788
+      },
+      {
+        "word": "atingem",
+        "start": 9.8,
+        "end": 10.238
+      },
+      {
+        "word": "a",
+        "start": 10.25,
+        "end": 10.325
+      },
+      {
+        "word": "vila",
+        "start": 10.338,
+        "end": 10.588
+      },
+      {
+        "word": "soviética",
+        "start": 10.6,
+        "end": 11.287
+      },
+      {
+        "word": "de",
+        "start": 11.3,
+        "end": 11.4
+      },
+      {
+        "word": "Mainila",
+        "start": 11.412,
+        "end": 11.937
+      },
+      {
+        "word": "Moscou",
+        "start": 12.8,
+        "end": 13.288
+      },
+      {
+        "word": "culpa",
+        "start": 13.3,
+        "end": 13.588
+      },
+      {
+        "word": "os",
+        "start": 13.6,
+        "end": 13.7
+      },
+      {
+        "word": "finlandeses",
+        "start": 13.712,
+        "end": 14.588
+      },
+      {
+        "word": "Mas",
+        "start": 15.45,
+        "end": 15.813
+      },
+      {
+        "word": "tudo",
+        "start": 15.825,
+        "end": 16.113
+      },
+      {
+        "word": "indica",
+        "start": 16.125,
+        "end": 16.55
+      },
+      {
+        "word": "que",
+        "start": 16.562,
+        "end": 16.65
+      },
+      {
+        "word": "os",
+        "start": 16.662,
+        "end": 16.737
+      },
+      {
+        "word": "disparos",
+        "start": 16.75,
+        "end": 17.325
+      },
+      {
+        "word": "partiram",
+        "start": 17.338,
+        "end": 17.787
+      },
+      {
+        "word": "do",
+        "start": 17.8,
+        "end": 17.912
+      },
+      {
+        "word": "próprio",
+        "start": 17.925,
+        "end": 18.338
+      },
+      {
+        "word": "lado",
+        "start": 18.35,
+        "end": 18.662
+      },
+      {
+        "word": "soviético",
+        "start": 18.675,
+        "end": 19.375
+      },
+      {
+        "word": "Era",
+        "start": 20.177,
+        "end": 20.352
+      },
+      {
+        "word": "o",
+        "start": 20.364,
+        "end": 20.389
+      },
+      {
+        "word": "pretexto",
+        "start": 20.402,
+        "end": 20.964
+      },
+      {
+        "word": "que",
+        "start": 20.977,
+        "end": 21.052
+      },
+      {
+        "word": "Stalin",
+        "start": 21.065,
+        "end": 21.465
+      },
+      {
+        "word": "queria",
+        "start": 21.477,
+        "end": 21.914
+      },
+      {
+        "word": "Ele",
+        "start": 22.777,
+        "end": 22.94
+      },
+      {
+        "word": "exigia",
+        "start": 22.952,
+        "end": 23.327
+      },
+      {
+        "word": "o",
+        "start": 23.34,
+        "end": 23.465
+      },
+      {
+        "word": "istmo",
+        "start": 23.477,
+        "end": 23.852
+      },
+      {
+        "word": "da",
+        "start": 23.865,
+        "end": 23.952
+      },
+      {
+        "word": "Carélia",
+        "start": 23.965,
+        "end": 24.402
+      },
+      {
+        "word": "a",
+        "start": 24.702,
+        "end": 24.802
+      },
+      {
+        "word": "faixa",
+        "start": 24.814,
+        "end": 25.202
+      },
+      {
+        "word": "de",
+        "start": 25.215,
+        "end": 25.365
+      },
+      {
+        "word": "terra",
+        "start": 25.377,
+        "end": 25.639
+      },
+      {
+        "word": "entre",
+        "start": 25.652,
+        "end": 25.84
+      },
+      {
+        "word": "o",
+        "start": 25.852,
+        "end": 25.889
+      },
+      {
+        "word": "golfo",
+        "start": 25.902,
+        "end": 26.227
+      },
+      {
+        "word": "da",
+        "start": 26.239,
+        "end": 26.339
+      },
+      {
+        "word": "Finlândia",
+        "start": 26.352,
+        "end": 26.927
+      },
+      {
+        "word": "e",
+        "start": 26.939,
+        "end": 26.977
+      },
+      {
+        "word": "o",
+        "start": 26.989,
+        "end": 27.015
+      },
+      {
+        "word": "lago",
+        "start": 27.027,
+        "end": 27.327
+      },
+      {
+        "word": "Ladoga",
+        "start": 27.34,
+        "end": 27.827
+      },
+      {
+        "word": "e",
+        "start": 28.177,
+        "end": 28.227
+      },
+      {
+        "word": "esperava",
+        "start": 28.239,
+        "end": 28.677
+      },
+      {
+        "word": "engolir",
+        "start": 28.69,
+        "end": 29.04
+      },
+      {
+        "word": "o",
+        "start": 29.052,
+        "end": 29.102
+      },
+      {
+        "word": "país",
+        "start": 29.114,
+        "end": 29.402
+      },
+      {
+        "word": "inteiro",
+        "start": 29.415,
+        "end": 29.877
+      },
+      {
+        "word": "em",
+        "start": 29.889,
+        "end": 29.977
+      },
+      {
+        "word": "poucas",
+        "start": 29.989,
+        "end": 30.352
+      },
+      {
+        "word": "semanas",
+        "start": 30.364,
+        "end": 30.977
+      },
+      {
+        "word": "Do",
+        "start": 31.839,
+        "end": 32.052
+      },
+      {
+        "word": "outro",
+        "start": 32.065,
+        "end": 32.34
+      },
+      {
+        "word": "lado",
+        "start": 32.352,
+        "end": 32.677
+      },
+      {
+        "word": "o",
+        "start": 32.927,
+        "end": 33.04
+      },
+      {
+        "word": "velho",
+        "start": 33.052,
+        "end": 33.352
+      },
+      {
+        "word": "marechal",
+        "start": 33.364,
+        "end": 33.765
+      },
+      {
+        "word": "Mannerheim",
+        "start": 33.777,
+        "end": 34.164
+      },
+      {
+        "word": "reuniu",
+        "start": 34.177,
+        "end": 34.577
+      },
+      {
+        "word": "um",
+        "start": 34.589,
+        "end": 34.714
+      },
+      {
+        "word": "exército",
+        "start": 34.727,
+        "end": 35.239
+      },
+      {
+        "word": "pequeno",
+        "start": 35.252,
+        "end": 35.715
+      },
+      {
+        "word": "e",
+        "start": 35.727,
+        "end": 35.802
+      },
+      {
+        "word": "mal",
+        "start": 35.815,
+        "end": 36.002
+      },
+      {
+        "word": "armado",
+        "start": 36.015,
+        "end": 36.44
+      },
+      {
+        "word": "mas",
+        "start": 36.765,
+        "end": 36.94
+      },
+      {
+        "word": "que",
+        "start": 36.952,
+        "end": 37.065
+      },
+      {
+        "word": "conhecia",
+        "start": 37.077,
+        "end": 37.627
+      },
+      {
+        "word": "cada",
+        "start": 37.639,
+        "end": 37.927
+      },
+      {
+        "word": "palmo",
+        "start": 37.94,
+        "end": 38.277
+      },
+      {
+        "word": "de",
+        "start": 38.289,
+        "end": 38.389
+      },
+      {
+        "word": "floresta",
+        "start": 38.402,
+        "end": 38.964
+      },
+      {
+        "word": "O",
+        "start": 39.827,
+        "end": 39.94
+      },
+      {
+        "word": "passeio",
+        "start": 39.952,
+        "end": 40.427
+      },
+      {
+        "word": "de",
+        "start": 40.44,
+        "end": 40.565
+      },
+      {
+        "word": "duas",
+        "start": 40.577,
+        "end": 40.902
+      },
+      {
+        "word": "semanas",
+        "start": 40.914,
+        "end": 41.414
+      },
+      {
+        "word": "viraria",
+        "start": 41.427,
+        "end": 41.865
+      },
+      {
+        "word": "a",
+        "start": 41.877,
+        "end": 41.915
+      },
+      {
+        "word": "Guerra",
+        "start": 41.927,
+        "end": 42.24
+      },
+      {
+        "word": "de",
+        "start": 42.252,
+        "end": 42.339
+      },
+      {
+        "word": "Inverno",
+        "start": 42.352,
+        "end": 42.864
+      },
+      {
+        "word": "Em",
+        "start": 43.66,
+        "end": 43.86
+      },
+      {
+        "word": "30",
+        "start": 43.872,
+        "end": 44.026
+      },
+      {
+        "word": "de",
+        "start": 44.026,
+        "end": 44.181
+      },
+      {
+        "word": "novembro",
+        "start": 44.181,
+        "end": 44.798
+      },
+      {
+        "word": "sem",
+        "start": 45.085,
+        "end": 45.26
+      },
+      {
+        "word": "declaração",
+        "start": 45.272,
+        "end": 45.835
+      },
+      {
+        "word": "de",
+        "start": 45.848,
+        "end": 45.96
+      },
+      {
+        "word": "guerra",
+        "start": 45.973,
+        "end": 46.31
+      },
+      {
+        "word": "aviões",
+        "start": 46.522,
+        "end": 46.96
+      },
+      {
+        "word": "soviéticos",
+        "start": 46.973,
+        "end": 47.635
+      },
+      {
+        "word": "bombardearam",
+        "start": 47.648,
+        "end": 48.26
+      },
+      {
+        "word": "Helsinque",
+        "start": 48.273,
+        "end": 48.86
+      },
+      {
+        "word": "e",
+        "start": 49.16,
+        "end": 49.248
+      },
+      {
+        "word": "o",
+        "start": 49.26,
+        "end": 49.31
+      },
+      {
+        "word": "Exército",
+        "start": 49.323,
+        "end": 49.848
+      },
+      {
+        "word": "Vermelho",
+        "start": 49.86,
+        "end": 50.297
+      },
+      {
+        "word": "cruzou",
+        "start": 50.31,
+        "end": 50.685
+      },
+      {
+        "word": "a",
+        "start": 50.698,
+        "end": 50.773
+      },
+      {
+        "word": "fronteira",
+        "start": 50.785,
+        "end": 51.272
+      },
+      {
+        "word": "no",
+        "start": 51.285,
+        "end": 51.422
+      },
+      {
+        "word": "istmo",
+        "start": 51.435,
+        "end": 51.785
+      },
+      {
+        "word": "da",
+        "start": 51.798,
+        "end": 51.885
+      },
+      {
+        "word": "Carélia",
+        "start": 51.898,
+        "end": 52.36
+      },
+      {
+        "word": "Avançou",
+        "start": 53.222,
+        "end": 53.81
+      },
+      {
+        "word": "até",
+        "start": 53.822,
+        "end": 54.035
+      },
+      {
+        "word": "esbarrar",
+        "start": 54.048,
+        "end": 54.56
+      },
+      {
+        "word": "na",
+        "start": 54.572,
+        "end": 54.672
+      },
+      {
+        "word": "Linha",
+        "start": 54.685,
+        "end": 54.947
+      },
+      {
+        "word": "Mannerheim",
+        "start": 54.96,
+        "end": 55.448
+      },
+      {
+        "word": "bunkers",
+        "start": 55.697,
+        "end": 56.235
+      },
+      {
+        "word": "trincheiras",
+        "start": 56.46,
+        "end": 56.998
+      },
+      {
+        "word": "e",
+        "start": 57.01,
+        "end": 57.122
+      },
+      {
+        "word": "rochas",
+        "start": 57.135,
+        "end": 57.547
+      },
+      {
+        "word": "de",
+        "start": 57.56,
+        "end": 57.673
+      },
+      {
+        "word": "ponta",
+        "start": 57.685,
+        "end": 58.01
+      },
+      {
+        "word": "a",
+        "start": 58.023,
+        "end": 58.073
+      },
+      {
+        "word": "ponta",
+        "start": 58.085,
+        "end": 58.435
+      },
+      {
+        "word": "do",
+        "start": 58.447,
+        "end": 58.585
+      },
+      {
+        "word": "istmo",
+        "start": 58.597,
+        "end": 59.035
+      },
+      {
+        "word": "E",
+        "start": 59.897,
+        "end": 60.035
+      },
+      {
+        "word": "ali",
+        "start": 60.048,
+        "end": 60.423
+      },
+      {
+        "word": "parou",
+        "start": 60.697,
+        "end": 61.122
+      },
+      {
+        "word": "Seguindo",
+        "start": 61.898,
+        "end": 62.423
+      },
+      {
+        "word": "a",
+        "start": 62.435,
+        "end": 62.486
+      },
+      {
+        "word": "fronteira",
+        "start": 62.498,
+        "end": 62.986
+      },
+      {
+        "word": "para",
+        "start": 62.998,
+        "end": 63.173
+      },
+      {
+        "word": "o",
+        "start": 63.185,
+        "end": 63.21
+      },
+      {
+        "word": "norte",
+        "start": 63.223,
+        "end": 63.635
+      },
+      {
+        "word": "pelas",
+        "start": 63.885,
+        "end": 64.16
+      },
+      {
+        "word": "florestas",
+        "start": 64.173,
+        "end": 64.711
+      },
+      {
+        "word": "do",
+        "start": 64.723,
+        "end": 64.81
+      },
+      {
+        "word": "Ladoga",
+        "start": 64.823,
+        "end": 65.26
+      },
+      {
+        "word": "até",
+        "start": 65.273,
+        "end": 65.448
+      },
+      {
+        "word": "Suomussalmi",
+        "start": 65.461,
+        "end": 66.186
+      },
+      {
+        "word": "a",
+        "start": 66.46,
+        "end": 66.573
+      },
+      {
+        "word": "guerra",
+        "start": 66.585,
+        "end": 66.898
+      },
+      {
+        "word": "mudou",
+        "start": 66.91,
+        "end": 67.273
+      },
+      {
+        "word": "de",
+        "start": 67.285,
+        "end": 67.41
+      },
+      {
+        "word": "cara",
+        "start": 67.423,
+        "end": 67.785
+      },
+      {
+        "word": "A",
+        "start": 68.648,
+        "end": 68.76
+      },
+      {
+        "word": "quarenta",
+        "start": 68.773,
+        "end": 69.26
+      },
+      {
+        "word": "graus",
+        "start": 69.273,
+        "end": 69.535
+      },
+      {
+        "word": "negativos",
+        "start": 69.548,
+        "end": 70.261
+      },
+      {
+        "word": "divisões",
+        "start": 70.548,
+        "end": 71.085
+      },
+      {
+        "word": "soviéticas",
+        "start": 71.098,
+        "end": 71.636
+      },
+      {
+        "word": "inteiras",
+        "start": 71.648,
+        "end": 72.098
+      },
+      {
+        "word": "avançaram",
+        "start": 72.11,
+        "end": 72.685
+      },
+      {
+        "word": "por",
+        "start": 72.698,
+        "end": 72.823
+      },
+      {
+        "word": "estradas",
+        "start": 72.835,
+        "end": 73.236
+      },
+      {
+        "word": "estreitas",
+        "start": 73.248,
+        "end": 73.91
+      },
+      {
+        "word": "como",
+        "start": 74.161,
+        "end": 74.436
+      },
+      {
+        "word": "a",
+        "start": 74.448,
+        "end": 74.536
+      },
+      {
+        "word": "de",
+        "start": 74.548,
+        "end": 74.661
+      },
+      {
+        "word": "Raate",
+        "start": 74.673,
+        "end": 75.185
+      },
+      {
+        "word": "Esquiadores",
+        "start": 76.048,
+        "end": 76.773
+      },
+      {
+        "word": "finlandeses",
+        "start": 76.786,
+        "end": 77.473
+      },
+      {
+        "word": "vestidos",
+        "start": 77.486,
+        "end": 77.973
+      },
+      {
+        "word": "de",
+        "start": 77.986,
+        "end": 78.086
+      },
+      {
+        "word": "branco",
+        "start": 78.098,
+        "end": 78.486
+      },
+      {
+        "word": "surgiam",
+        "start": 78.498,
+        "end": 78.96
+      },
+      {
+        "word": "da",
+        "start": 78.973,
+        "end": 79.086
+      },
+      {
+        "word": "neve",
+        "start": 79.098,
+        "end": 79.473
+      },
+      {
+        "word": "cortavam",
+        "start": 79.76,
+        "end": 80.335
+      },
+      {
+        "word": "as",
+        "start": 80.348,
+        "end": 80.448
+      },
+      {
+        "word": "colunas",
+        "start": 80.461,
+        "end": 80.86
+      },
+      {
+        "word": "em",
+        "start": 80.873,
+        "end": 81.048
+      },
+      {
+        "word": "pedaços",
+        "start": 81.06,
+        "end": 81.56
+      },
+      {
+        "word": "e",
+        "start": 81.573,
+        "end": 81.673
+      },
+      {
+        "word": "cercavam",
+        "start": 81.685,
+        "end": 82.248
+      },
+      {
+        "word": "cada",
+        "start": 82.26,
+        "end": 82.523
+      },
+      {
+        "word": "um",
+        "start": 82.536,
+        "end": 82.723
+      },
+      {
+        "word": "deles",
+        "start": 82.736,
+        "end": 83.211
+      },
+      {
+        "word": "Os",
+        "start": 84.073,
+        "end": 84.26
+      },
+      {
+        "word": "finlandeses",
+        "start": 84.273,
+        "end": 84.986
+      },
+      {
+        "word": "chamavam",
+        "start": 84.998,
+        "end": 85.448
+      },
+      {
+        "word": "esses",
+        "start": 85.461,
+        "end": 85.686
+      },
+      {
+        "word": "bolsões",
+        "start": 85.698,
+        "end": 86.21
+      },
+      {
+        "word": "de",
+        "start": 86.223,
+        "end": 86.298
+      },
+      {
+        "word": "motti",
+        "start": 86.31,
+        "end": 86.736
+      },
+      {
+        "word": "Enquanto",
+        "start": 87.525,
+        "end": 88.025
+      },
+      {
+        "word": "o",
+        "start": 88.038,
+        "end": 88.063
+      },
+      {
+        "word": "norte",
+        "start": 88.075,
+        "end": 88.437
+      },
+      {
+        "word": "resistia",
+        "start": 88.45,
+        "end": 89.05
+      },
+      {
+        "word": "de",
+        "start": 89.288,
+        "end": 89.413
+      },
+      {
+        "word": "volta",
+        "start": 89.425,
+        "end": 89.762
+      },
+      {
+        "word": "ao",
+        "start": 89.775,
+        "end": 89.863
+      },
+      {
+        "word": "sul",
+        "start": 89.875,
+        "end": 90.2
+      },
+      {
+        "word": "no",
+        "start": 90.4,
+        "end": 90.575
+      },
+      {
+        "word": "istmo",
+        "start": 90.588,
+        "end": 91.0
+      },
+      {
+        "word": "Stalin",
+        "start": 91.313,
+        "end": 91.7
+      },
+      {
+        "word": "trocou",
+        "start": 91.712,
+        "end": 92.05
+      },
+      {
+        "word": "os",
+        "start": 92.063,
+        "end": 92.162
+      },
+      {
+        "word": "generais",
+        "start": 92.175,
+        "end": 92.8
+      },
+      {
+        "word": "Em",
+        "start": 93.662,
+        "end": 93.787
+      },
+      {
+        "word": "fevereiro",
+        "start": 93.8,
+        "end": 94.313
+      },
+      {
+        "word": "de",
+        "start": 94.325,
+        "end": 94.425
+      },
+      {
+        "word": "1940",
+        "start": 94.438,
+        "end": 95.725
+      },
+      {
+        "word": "uma",
+        "start": 96.038,
+        "end": 96.175
+      },
+      {
+        "word": "artilharia",
+        "start": 96.187,
+        "end": 96.7
+      },
+      {
+        "word": "gigantesca",
+        "start": 96.712,
+        "end": 97.4
+      },
+      {
+        "word": "martelou",
+        "start": 97.413,
+        "end": 97.913
+      },
+      {
+        "word": "a",
+        "start": 97.925,
+        "end": 97.975
+      },
+      {
+        "word": "Linha",
+        "start": 97.987,
+        "end": 98.25
+      },
+      {
+        "word": "Mannerheim",
+        "start": 98.263,
+        "end": 98.7
+      },
+      {
+        "word": "dia",
+        "start": 98.712,
+        "end": 98.95
+      },
+      {
+        "word": "e",
+        "start": 98.962,
+        "end": 99.0
+      },
+      {
+        "word": "noite",
+        "start": 99.013,
+        "end": 99.438
+      },
+      {
+        "word": "Em",
+        "start": 100.3,
+        "end": 100.487
+      },
+      {
+        "word": "Summa",
+        "start": 100.5,
+        "end": 100.937
+      },
+      {
+        "word": "a",
+        "start": 101.138,
+        "end": 101.2
+      },
+      {
+        "word": "linha",
+        "start": 101.212,
+        "end": 101.525
+      },
+      {
+        "word": "finalmente",
+        "start": 101.538,
+        "end": 102.05
+      },
+      {
+        "word": "cedeu",
+        "start": 102.062,
+        "end": 102.525
+      },
+      {
+        "word": "e",
+        "start": 102.788,
+        "end": 102.85
+      },
+      {
+        "word": "os",
+        "start": 102.863,
+        "end": 102.962
+      },
+      {
+        "word": "soviéticos",
+        "start": 102.975,
+        "end": 103.613
+      },
+      {
+        "word": "avançaram",
+        "start": 103.625,
+        "end": 104.275
+      },
+      {
+        "word": "até",
+        "start": 104.288,
+        "end": 104.487
+      },
+      {
+        "word": "as",
+        "start": 104.5,
+        "end": 104.637
+      },
+      {
+        "word": "portas",
+        "start": 104.65,
+        "end": 105.05
+      },
+      {
+        "word": "de",
+        "start": 105.062,
+        "end": 105.15
+      },
+      {
+        "word": "Viipuri",
+        "start": 105.163,
+        "end": 105.663
+      },
+      {
+        "word": "A",
+        "start": 106.474,
+        "end": 106.599
+      },
+      {
+        "word": "Finlândia",
+        "start": 106.611,
+        "end": 107.224
+      },
+      {
+        "word": "exausta",
+        "start": 107.474,
+        "end": 108.099
+      },
+      {
+        "word": "aceitou",
+        "start": 108.299,
+        "end": 108.812
+      },
+      {
+        "word": "a",
+        "start": 108.824,
+        "end": 108.899
+      },
+      {
+        "word": "paz",
+        "start": 108.912,
+        "end": 109.324
+      },
+      {
+        "word": "Pelo",
+        "start": 110.186,
+        "end": 110.424
+      },
+      {
+        "word": "Tratado",
+        "start": 110.436,
+        "end": 110.899
+      },
+      {
+        "word": "de",
+        "start": 110.911,
+        "end": 110.999
+      },
+      {
+        "word": "Moscou",
+        "start": 111.012,
+        "end": 111.499
+      },
+      {
+        "word": "em",
+        "start": 111.736,
+        "end": 111.849
+      },
+      {
+        "word": "março",
+        "start": 111.861,
+        "end": 112.211
+      },
+      {
+        "word": "de",
+        "start": 112.224,
+        "end": 112.336
+      },
+      {
+        "word": "1940",
+        "start": 112.349,
+        "end": 113.674
+      },
+      {
+        "word": "entregou",
+        "start": 113.899,
+        "end": 114.337
+      },
+      {
+        "word": "cerca",
+        "start": 114.349,
+        "end": 114.749
+      },
+      {
+        "word": "de",
+        "start": 114.761,
+        "end": 114.886
+      },
+      {
+        "word": "um",
+        "start": 114.899,
+        "end": 115.012
+      },
+      {
+        "word": "décimo",
+        "start": 115.024,
+        "end": 115.462
+      },
+      {
+        "word": "do",
+        "start": 115.474,
+        "end": 115.574
+      },
+      {
+        "word": "território",
+        "start": 115.587,
+        "end": 116.149
+      },
+      {
+        "word": "com",
+        "start": 116.449,
+        "end": 116.599
+      },
+      {
+        "word": "a",
+        "start": 116.612,
+        "end": 116.649
+      },
+      {
+        "word": "Carélia",
+        "start": 116.661,
+        "end": 117.074
+      },
+      {
+        "word": "e",
+        "start": 117.087,
+        "end": 117.137
+      },
+      {
+        "word": "Viipuri",
+        "start": 117.149,
+        "end": 117.637
+      },
+      {
+        "word": "e",
+        "start": 117.987,
+        "end": 118.087
+      },
+      {
+        "word": "mais",
+        "start": 118.099,
+        "end": 118.386
+      },
+      {
+        "word": "de",
+        "start": 118.399,
+        "end": 118.499
+      },
+      {
+        "word": "quatrocentos",
+        "start": 118.511,
+        "end": 119.249
+      },
+      {
+        "word": "mil",
+        "start": 119.261,
+        "end": 119.474
+      },
+      {
+        "word": "carelianos",
+        "start": 119.487,
+        "end": 120.087
+      },
+      {
+        "word": "deixaram",
+        "start": 120.099,
+        "end": 120.562
+      },
+      {
+        "word": "suas",
+        "start": 120.574,
+        "end": 120.911
+      },
+      {
+        "word": "casas",
+        "start": 120.924,
+        "end": 121.462
+      },
+      {
+        "word": "Mas",
+        "start": 122.324,
+        "end": 122.524
+      },
+      {
+        "word": "o",
+        "start": 122.537,
+        "end": 122.674
+      },
+      {
+        "word": "preço",
+        "start": 122.686,
+        "end": 123.011
+      },
+      {
+        "word": "soviético",
+        "start": 123.024,
+        "end": 123.649
+      },
+      {
+        "word": "foi",
+        "start": 123.662,
+        "end": 123.799
+      },
+      {
+        "word": "brutal",
+        "start": 123.812,
+        "end": 124.249
+      },
+      {
+        "word": "mais",
+        "start": 124.537,
+        "end": 124.762
+      },
+      {
+        "word": "de",
+        "start": 124.774,
+        "end": 124.886
+      },
+      {
+        "word": "cento",
+        "start": 124.899,
+        "end": 125.261
+      },
+      {
+        "word": "e",
+        "start": 125.274,
+        "end": 125.299
+      },
+      {
+        "word": "vinte",
+        "start": 125.312,
+        "end": 125.574
+      },
+      {
+        "word": "mil",
+        "start": 125.586,
+        "end": 125.749
+      },
+      {
+        "word": "mortos",
+        "start": 125.761,
+        "end": 126.261
+      },
+      {
+        "word": "contra",
+        "start": 126.537,
+        "end": 126.849
+      },
+      {
+        "word": "cerca",
+        "start": 126.862,
+        "end": 127.237
+      },
+      {
+        "word": "de",
+        "start": 127.249,
+        "end": 127.349
+      },
+      {
+        "word": "vinte",
+        "start": 127.362,
+        "end": 127.612
+      },
+      {
+        "word": "e",
+        "start": 127.624,
+        "end": 127.649
+      },
+      {
+        "word": "cinco",
+        "start": 127.662,
+        "end": 127.974
+      },
+      {
+        "word": "mil",
+        "start": 127.987,
+        "end": 128.186
+      },
+      {
+        "word": "finlandeses",
+        "start": 128.199,
+        "end": 129.049
+      },
+      {
+        "word": "Assim",
+        "start": 129.843,
+        "end": 130.268
+      },
+      {
+        "word": "terminou",
+        "start": 130.28,
+        "end": 130.681
+      },
+      {
+        "word": "a",
+        "start": 130.693,
+        "end": 130.755
+      },
+      {
+        "word": "Guerra",
+        "start": 130.768,
+        "end": 131.03
+      },
+      {
+        "word": "de",
+        "start": 131.043,
+        "end": 131.143
+      },
+      {
+        "word": "Inverno",
+        "start": 131.156,
+        "end": 131.631
+      },
+      {
+        "word": "depois",
+        "start": 131.83,
+        "end": 132.23
+      },
+      {
+        "word": "de",
+        "start": 132.243,
+        "end": 132.33
+      },
+      {
+        "word": "cento",
+        "start": 132.343,
+        "end": 132.718
+      },
+      {
+        "word": "e",
+        "start": 132.73,
+        "end": 132.78
+      },
+      {
+        "word": "cinco",
+        "start": 132.793,
+        "end": 133.118
+      },
+      {
+        "word": "dias",
+        "start": 133.131,
+        "end": 133.606
+      },
+      {
+        "word": "A",
+        "start": 134.468,
+        "end": 134.58
+      },
+      {
+        "word": "Finlândia",
+        "start": 134.593,
+        "end": 135.13
+      },
+      {
+        "word": "perdeu",
+        "start": 135.143,
+        "end": 135.518
+      },
+      {
+        "word": "a",
+        "start": 135.53,
+        "end": 135.58
+      },
+      {
+        "word": "Carélia",
+        "start": 135.593,
+        "end": 136.055
+      },
+      {
+        "word": "mas",
+        "start": 136.355,
+        "end": 136.543
+      },
+      {
+        "word": "não",
+        "start": 136.555,
+        "end": 136.718
+      },
+      {
+        "word": "perdeu",
+        "start": 136.73,
+        "end": 137.155
+      },
+      {
+        "word": "a",
+        "start": 137.168,
+        "end": 137.193
+      },
+      {
+        "word": "independência",
+        "start": 137.206,
+        "end": 138.006
+      },
+      {
+        "word": "E",
+        "start": 138.868,
+        "end": 139.118
+      },
+      {
+        "word": "de",
+        "start": 139.331,
+        "end": 139.481
+      },
+      {
+        "word": "longe",
+        "start": 139.493,
+        "end": 139.905
+      },
+      {
+        "word": "Hitler",
+        "start": 140.168,
+        "end": 140.555
+      },
+      {
+        "word": "tirou",
+        "start": 140.568,
+        "end": 140.83
+      },
+      {
+        "word": "sua",
+        "start": 140.843,
+        "end": 141.055
+      },
+      {
+        "word": "conclusão",
+        "start": 141.068,
+        "end": 141.643
+      },
+      {
+        "word": "o",
+        "start": 142.005,
+        "end": 142.093
+      },
+      {
+        "word": "Exército",
+        "start": 142.106,
+        "end": 142.668
+      },
+      {
+        "word": "Vermelho",
+        "start": 142.681,
+        "end": 143.155
+      },
+      {
+        "word": "parecia",
+        "start": 143.168,
+        "end": 143.656
+      },
+      {
+        "word": "fraco",
+        "start": 143.668,
+        "end": 144.106
+      },
+      {
+        "word": "Em",
+        "start": 144.968,
+        "end": 145.514
+      },
+      {
+        "word": "1941",
+        "start": 145.514,
+        "end": 146.606
+      },
+      {
+        "word": "ele",
+        "start": 146.943,
+        "end": 147.043
+      },
+      {
+        "word": "apostaria",
+        "start": 147.055,
+        "end": 147.618
+      },
+      {
+        "word": "nisso",
+        "start": 147.63,
+        "end": 148.055
+      },
+      {
+        "word": "Num",
+        "start": 148.918,
+        "end": 149.193
+      },
+      {
+        "word": "único",
+        "start": 149.205,
+        "end": 149.493
+      },
+      {
+        "word": "inverno",
+        "start": 149.505,
+        "end": 149.981
+      },
+      {
+        "word": "um",
+        "start": 150.231,
+        "end": 150.38
+      },
+      {
+        "word": "pequeno",
+        "start": 150.393,
+        "end": 150.83
+      },
+      {
+        "word": "país",
+        "start": 150.843,
+        "end": 151.193
+      },
+      {
+        "word": "mudou",
+        "start": 151.205,
+        "end": 151.493
+      },
+      {
+        "word": "os",
+        "start": 151.505,
+        "end": 151.655
+      },
+      {
+        "word": "cálculos",
+        "start": 151.668,
+        "end": 152.118
+      },
+      {
+        "word": "de",
+        "start": 152.13,
+        "end": 152.255
+      },
+      {
+        "word": "toda",
+        "start": 152.268,
+        "end": 152.53
+      },
+      {
+        "word": "a",
+        "start": 152.543,
+        "end": 152.581
+      },
+      {
+        "word": "guerra",
+        "start": 152.593,
+        "end": 152.981
+      }
+    ],
+    "segmentBounds": [
+      {
+        "id": "cap1_estopim",
+        "start": 0.65,
+        "speechStart": 0.75,
+        "speechEnd": 19.375,
+        "end": 19.527
+      },
+      {
+        "id": "cap2_virada",
+        "start": 20.077,
+        "speechStart": 20.177,
+        "speechEnd": 42.864,
+        "end": 43.01
+      },
+      {
+        "id": "cap3_invasao",
+        "start": 43.56,
+        "speechStart": 43.66,
+        "speechEnd": 61.122,
+        "end": 61.248
+      },
+      {
+        "id": "cap4_florestas",
+        "start": 61.798,
+        "speechStart": 61.898,
+        "speechEnd": 86.736,
+        "end": 86.875
+      },
+      {
+        "id": "cap5_ruptura",
+        "start": 87.425,
+        "speechStart": 87.525,
+        "speechEnd": 105.663,
+        "end": 105.824
+      },
+      {
+        "id": "cap6_impacto",
+        "start": 106.374,
+        "speechStart": 106.474,
+        "speechEnd": 129.049,
+        "end": 129.193
+      },
+      {
+        "id": "cap7_conclusao",
+        "start": 129.743,
+        "speechStart": 129.843,
+        "speechEnd": 152.981,
+        "end": 153.136
+      }
+    ]
+  },
+  "assets": {
+    "portraitCutout": "assets/mannerheim_cutout.png",
+    "portraitScale": 0.78,
+    "documentStamp": "SECRETO · 1939",
+    "documentTitle": "Nota soviética sobre o incidente de Mainila",
+    "documentExcerpt": "Moscou acusa a artilharia finlandesa de matar soldados soviéticos em Mainila e exige que as tropas da Finlândia recuem de 20 a 25 km da fronteira no istmo da Carélia.",
+    "documentMeta": "Moscou · Nota diplomática · 26.XI.1939"
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 19.8,
+      "yearAppearAt": 1.5,
+      "atlasHeader": "ATLAS DO NORTE · ISTMO DA CARÉLIA",
+      "regionLabel": "ISTMO DA CARÉLIA",
+      "coordinates": "60°08′N · 29°57′E",
+      "bigYear": "1939",
+      "caption": "Mainila, 26 de novembro de 1939",
+      "callouts": [
+        {
+          "start": 8.93,
+          "end": 19.38,
+          "style": "note",
+          "kicker": "O PRETEXTO",
+          "headline": "TIROS EM MAINILA",
+          "sub": "Moscou acusa a Finlândia",
+          "x": 540,
+          "y": 385,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "start": 19.8,
+      "end": 43.3,
+      "transformAt": 41.43,
+      "highlightAt": 41.93,
+      "initialTag": "O PLANO DE STALIN",
+      "initialName": "PASSEIO DE DUAS SEMANAS",
+      "finalName": "GUERRA DE INVERNO",
+      "roleTag": "MARECHAL MANNERHEIM · COMANDANTE FINLANDÊS"
+    },
+    "act3": {
+      "start": 43.3,
+      "end": 156.29,
+      "endCardAt": 148.92,
+      "holdSeconds": 2.6,
+      "mapHeader": "FINLÂNDIA × URSS · 1939–1940",
+      "mapTitle": "A GUERRA DE INVERNO",
+      "legendAttacker": "URSS",
+      "legendTerritory": "Finlândia / Carélia",
+      "legendRoutes": "Ofensivas soviéticas",
+      "legendDashed": "Ataque aéreo a Helsinque",
+      "finalTitle": "105 DIAS NO GELO",
+      "finalSubtitle": "A Finlândia perdeu terra, mas não a independência",
+      "endDocStamp": "TRATADO",
+      "endDocTitle": "Paz de Moscou",
+      "endDocExcerpt": "A Finlândia cede o istmo da Carélia, Viipuri e as margens do lago Ladoga; o cessar-fogo entra em vigor às 11h de 13 de março de 1940.",
+      "endDocMeta": "Moscou · 12.III.1940",
+      "yearStart": 1939,
+      "yearEnd": 1940,
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "DEFESA NO ISTMO",
+          "headline": "LINHA MANNERHEIM",
+          "sub": "Bunkers e trincheiras do golfo ao Ladoga",
+          "at": "cap3_invasao",
+          "phase": [
+            0.6,
+            0.98
+          ],
+          "x": 480,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "style": "note",
+          "kicker": "−40 °C NAS FLORESTAS",
+          "headline": "TÁTICA MOTTI",
+          "sub": "Colunas cortadas e cercadas em bolsões",
+          "at": "cap4_florestas",
+          "phase": [
+            0.62,
+            0.98
+          ],
+          "x": 480,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "style": "note",
+          "kicker": "FEVEREIRO DE 1940",
+          "headline": "LINHA ROMPIDA",
+          "sub": "Timoshenko assume a ofensiva final",
+          "at": "cap5_ruptura",
+          "phase": [
+            0.3,
+            0.72
+          ],
+          "x": 480,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "style": "stat",
+          "kicker": "PAZ DE MOSCOU",
+          "headline": "~11% DO TERRITÓRIO",
+          "sub": "Mais de 400 mil carelianos deslocados",
+          "at": "cap6_impacto",
+          "phase": [
+            0.28,
+            0.6
+          ],
+          "x": 540,
+          "y": 1310,
+          "rot": -0.008
+        },
+        {
+          "style": "stat",
+          "kicker": "O PREÇO SOVIÉTICO",
+          "headline": "~126 MIL MORTOS",
+          "sub": "Contra cerca de 25 mil finlandeses",
+          "at": "cap6_impacto",
+          "phase": [
+            0.64,
+            1.0
+          ],
+          "x": 540,
+          "y": 1310,
+          "rot": -0.008
+        }
+      ]
+    }
+  },
+  "map": {
+    "focusCountry": "Finland",
+    "projection": {
+      "minLon": 18,
+      "maxLon": 38,
+      "minLat": 57,
+      "maxLat": 71
+    },
+    "focusPoint": {
+      "lon": 29.95,
+      "lat": 60.13
+    },
+    "camera": {
+      "startLon": 29.95,
+      "startLat": 60.13,
+      "startZoom": 4.2,
+      "focusZoom": 2.4,
+      "act3StartLon": 28.4,
+      "act3StartLat": 60.2,
+      "act3StartZoom": 1.25,
+      "endLon": 27.0,
+      "endLat": 63.0,
+      "endZoom": 0.6
+    },
+    "geoJourney": [
+      "Mainila",
+      "Leningrado",
+      "Helsinque",
+      "Istmo da Carélia",
+      "Linha Mannerheim",
+      "Norte do Ladoga",
+      "Suomussalmi",
+      "Estrada de Raate",
+      "Summa",
+      "Viipuri",
+      "Finlândia inteira"
+    ],
+    "mountainBelts": [
+      {
+        "lon": 19.2,
+        "lat": 67.6,
+        "rx": 40,
+        "ry": 110,
+        "rot": -0.5,
+        "label": "Montes Escandinavos"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "Golfo da Finlândia",
+        "lon": 26.4,
+        "lat": 59.75,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "Lago Ladoga",
+        "lon": 31.6,
+        "lat": 60.95,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "Golfo de Bótnia",
+        "lon": 21.2,
+        "lat": 63.2,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "Mar Báltico",
+        "lon": 19.6,
+        "lat": 58.4,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "Lago Onega",
+        "lon": 35.4,
+        "lat": 61.7,
+        "size": 13,
+        "italic": true
+      },
+      {
+        "text": "Mar Branco",
+        "lon": 36.4,
+        "lat": 65.6,
+        "size": 14,
+        "italic": true
+      },
+      {
+        "text": "Istmo da Carélia",
+        "lon": 29.9,
+        "lat": 60.35,
+        "size": 12,
+        "italic": false
+      }
+    ],
+    "territories": [
+      {
+        "id": "t_urss",
+        "label": "União Soviética",
+        "year": "1939",
+        "role": "attacker",
+        "revealDir": "fade",
+        "countries": [
+          "Russia"
+        ],
+        "at": "cap3_invasao",
+        "phase": [
+          0.0,
+          0.22
+        ]
+      },
+      {
+        "id": "t_finlandia",
+        "label": "Finlândia invadida",
+        "year": "1939",
+        "role": "attacked",
+        "revealDir": "west",
+        "countries": [
+          "Finland"
+        ],
+        "at": "cap3_invasao",
+        "phase": [
+          0.45,
+          0.85
+        ]
+      },
+      {
+        "id": "t_carelia_cedida",
+        "label": "Carélia cedida",
+        "year": "1940",
+        "role": "attacked",
+        "revealDir": "east",
+        "at": "cap6_impacto",
+        "phase": [
+          0.2,
+          0.55
+        ],
+        "polygon": [
+          [
+            27.75,
+            60.52
+          ],
+          [
+            28.55,
+            60.35
+          ],
+          [
+            29.35,
+            60.15
+          ],
+          [
+            30.05,
+            60.12
+          ],
+          [
+            30.75,
+            60.38
+          ],
+          [
+            31.05,
+            60.65
+          ],
+          [
+            30.55,
+            61.1
+          ],
+          [
+            30.85,
+            61.55
+          ],
+          [
+            31.65,
+            61.48
+          ],
+          [
+            32.1,
+            61.85
+          ],
+          [
+            31.45,
+            62.35
+          ],
+          [
+            30.65,
+            62.15
+          ],
+          [
+            29.85,
+            61.68
+          ],
+          [
+            28.95,
+            61.12
+          ],
+          [
+            28.15,
+            60.78
+          ]
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "r_helsinque",
+        "label": "Bombardeio de Helsinque",
+        "style": "dashed",
+        "points": [
+          [
+            30.2,
+            59.95
+          ],
+          [
+            29.2,
+            59.92
+          ],
+          [
+            28.2,
+            59.9
+          ],
+          [
+            27.2,
+            59.98
+          ],
+          [
+            26.1,
+            60.08
+          ],
+          [
+            24.95,
+            60.17
+          ]
+        ],
+        "at": "cap3_invasao",
+        "phase": [
+          0.06,
+          0.3
+        ]
+      },
+      {
+        "id": "r_istmo",
+        "label": "Invasão do istmo",
+        "style": "solid",
+        "points": [
+          [
+            30.32,
+            59.94
+          ],
+          [
+            30.15,
+            60.06
+          ],
+          [
+            29.95,
+            60.18
+          ],
+          [
+            29.7,
+            60.3
+          ],
+          [
+            29.4,
+            60.42
+          ],
+          [
+            29.15,
+            60.5
+          ]
+        ],
+        "at": "cap3_invasao",
+        "phase": [
+          0.35,
+          0.68
+        ]
+      },
+      {
+        "id": "r_ladoga",
+        "label": "Ofensiva ao norte do Ladoga",
+        "style": "solid",
+        "points": [
+          [
+            33.3,
+            61.7
+          ],
+          [
+            32.8,
+            61.85
+          ],
+          [
+            32.3,
+            61.98
+          ],
+          [
+            31.8,
+            62.1
+          ],
+          [
+            31.4,
+            62.2
+          ]
+        ],
+        "at": "cap4_florestas",
+        "phase": [
+          0.04,
+          0.24
+        ]
+      },
+      {
+        "id": "r_raate",
+        "label": "Estrada de Raate",
+        "style": "solid",
+        "points": [
+          [
+            31.1,
+            65.05
+          ],
+          [
+            30.7,
+            65.0
+          ],
+          [
+            30.3,
+            64.92
+          ],
+          [
+            29.9,
+            64.85
+          ],
+          [
+            29.5,
+            64.84
+          ],
+          [
+            29.15,
+            64.87
+          ],
+          [
+            28.95,
+            64.88
+          ]
+        ],
+        "at": "cap4_florestas",
+        "phase": [
+          0.3,
+          0.6
+        ]
+      },
+      {
+        "id": "r_fevereiro",
+        "label": "Ofensiva de fevereiro",
+        "style": "solid",
+        "points": [
+          [
+            29.6,
+            60.4
+          ],
+          [
+            29.3,
+            60.48
+          ],
+          [
+            29.05,
+            60.56
+          ],
+          [
+            28.9,
+            60.63
+          ],
+          [
+            28.78,
+            60.69
+          ],
+          [
+            28.74,
+            60.71
+          ]
+        ],
+        "at": "cap5_ruptura",
+        "phase": [
+          0.52,
+          0.9
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "Leningrado",
+        "lon": 30.32,
+        "lat": 59.94,
+        "major": true,
+        "at": "cap3_invasao",
+        "phase": 0.04
+      },
+      {
+        "name": "Helsinque",
+        "lon": 24.94,
+        "lat": 60.17,
+        "major": true,
+        "at": "cap3_invasao",
+        "phase": 0.24
+      },
+      {
+        "name": "Suomussalmi",
+        "lon": 28.95,
+        "lat": 64.88,
+        "major": true,
+        "at": "cap4_florestas",
+        "phase": 0.2
+      },
+      {
+        "name": "Raate",
+        "lon": 29.95,
+        "lat": 64.82,
+        "major": false,
+        "at": "cap4_florestas",
+        "phase": 0.48
+      },
+      {
+        "name": "Summa",
+        "lon": 28.95,
+        "lat": 60.57,
+        "major": false,
+        "at": "cap5_ruptura",
+        "phase": 0.62
+      },
+      {
+        "name": "Viipuri",
+        "lon": 28.74,
+        "lat": 60.71,
+        "major": true,
+        "at": "cap5_ruptura",
+        "phase": 0.88
+      }
+    ],
+    "cameraWaypoints": [
+      {
+        "at": "cap3_invasao",
+        "phase": 0.0,
+        "lon": 28.4,
+        "lat": 60.2,
+        "zoom": 1.25
+      },
+      {
+        "followRoute": "r_istmo",
+        "zoom": 1.3
+      },
+      {
+        "at": "cap3_invasao",
+        "phase": 0.95,
+        "lon": 29.3,
+        "lat": 60.5,
+        "zoom": 1.3
+      },
+      {
+        "at": "cap4_florestas",
+        "phase": 0.14,
+        "lon": 31.0,
+        "lat": 62.2,
+        "zoom": 1.05
+      },
+      {
+        "followRoute": "r_raate",
+        "zoom": 1.0
+      },
+      {
+        "at": "cap4_florestas",
+        "phase": 0.95,
+        "lon": 29.6,
+        "lat": 64.6,
+        "zoom": 0.95
+      },
+      {
+        "at": "cap5_ruptura",
+        "phase": 0.15,
+        "lon": 29.6,
+        "lat": 62.0,
+        "zoom": 0.85
+      },
+      {
+        "followRoute": "r_fevereiro",
+        "zoom": 1.05
+      },
+      {
+        "at": "cap6_impacto",
+        "phase": 0.4,
+        "lon": 27.5,
+        "lat": 63.0,
+        "zoom": 0.62
+      },
+      {
+        "at": "cap7_conclusao",
+        "phase": 0.3,
+        "lon": 27.0,
+        "lat": 63.0,
+        "zoom": 0.6
+      }
+    ],
+    "dataFile": "maps_world.js",
+    "homelandPolygon": [
+      [
+        20.5,
+        59.8
+      ],
+      [
+        31.5,
+        59.8
+      ],
+      [
+        31.5,
+        70.1
+      ],
+      [
+        20.5,
+        70.1
+      ]
+    ]
+  },
+  "sfxCues": [
+    {
+      "time": 0.55,
+      "type": "paper_slide",
+      "gain": 0.45
+    },
+    {
+      "time": 1.5,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 8.93,
+      "type": "pen_scratch",
+      "gain": 0.45
+    },
+    {
+      "time": 19.8,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 41.93,
+      "type": "highlighter_swipe",
+      "gain": 0.62
+    },
+    {
+      "time": 43.3,
+      "type": "camera_whoosh",
+      "gain": 0.52
+    },
+    {
+      "time": 61.8,
+      "type": "stamp_tick",
+      "gain": 0.48
+    },
+    {
+      "time": 87.42,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 106.37,
+      "type": "highlighter_swipe",
+      "gain": 0.52
+    },
+    {
+      "time": 148.92,
+      "type": "paper_slide",
+      "gain": 0.55
+    }
+  ]
+}

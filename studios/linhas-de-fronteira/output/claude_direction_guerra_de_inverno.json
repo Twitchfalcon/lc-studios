@@ -1,0 +1,606 @@
+{
+  "id": "guerra_de_inverno",
+  "youtubeTitle": "Guerra de Inverno (1939-1940)",
+  "playlist": "Grandes Guerras",
+  "portrait": {
+    "filename": "mannerheim_cutout.png",
+    "prompt": "Bust portrait of Marshal Carl Gustaf Emil Mannerheim, commander-in-chief of the Finnish army, circa 1939-1940, about 72 years old. Lean aristocratic face, high cheekbones, thin grey hair combed back, neatly trimmed grey moustache, calm stern gaze, three-quarter view. He wears a grey Finnish field marshal's uniform with a high collar and discreet gold collar insignia, under a heavy grey winter greatcoat. 20th-century documentary style: retouched editorial press photograph with sepia halftone, soft archival grain and gentle tonal contrast. Isolated on a solid pure white background (#FFFFFF) with clean wide margins all around. No text, no border, no frame, no vignette, no shadow on the background."
+  },
+  "thumbnail": {
+    "badge": "1939–1940",
+    "line1": "GUERRA",
+    "line2": "DE INVERNO",
+    "subline": "A pequena Finlândia contra a URSS"
+  },
+  "narrationSegments": [
+    {
+      "id": "cap1_estopim",
+      "start": 0.65,
+      "rate": "+0%",
+      "text": "Novembro de 1939. Na fronteira entre a União Soviética e a Finlândia, a poucos quilômetros de Leningrado, tiros de artilharia atingem a vila soviética de Mainila. Moscou culpa os finlandeses. Mas tudo indica que os disparos partiram do próprio lado soviético."
+    },
+    {
+      "id": "cap2_virada",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "Era o pretexto que Stalin queria. Ele exigia o istmo da Carélia, a faixa de terra entre o golfo da Finlândia e o lago Ladoga, e esperava engolir o país inteiro em poucas semanas. Do outro lado, o velho marechal Mannerheim reuniu um exército pequeno e mal armado, mas que conhecia cada palmo de floresta. O passeio de duas semanas viraria a Guerra de Inverno."
+    },
+    {
+      "id": "cap3_invasao",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "Em 30 de novembro, sem declaração de guerra, aviões soviéticos bombardearam Helsinque, e o Exército Vermelho cruzou a fronteira no istmo da Carélia. Avançou até esbarrar na Linha Mannerheim: bunkers, trincheiras e rochas de ponta a ponta do istmo. E ali, parou."
+    },
+    {
+      "id": "cap4_florestas",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "Seguindo a fronteira para o norte, pelas florestas do Ladoga até Suomussalmi, a guerra mudou de cara. A quarenta graus negativos, divisões soviéticas inteiras avançaram por estradas estreitas, como a de Raate. Esquiadores finlandeses vestidos de branco surgiam da neve, cortavam as colunas em pedaços e cercavam cada um deles. Os finlandeses chamavam esses bolsões de motti."
+    },
+    {
+      "id": "cap5_ruptura",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "Enquanto o norte resistia, de volta ao sul, no istmo, Stalin trocou os generais. Em fevereiro de 1940, uma artilharia gigantesca martelou a Linha Mannerheim dia e noite. Em Summa, a linha finalmente cedeu, e os soviéticos avançaram até as portas de Viipuri."
+    },
+    {
+      "id": "cap6_impacto",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "A Finlândia, exausta, aceitou a paz. Pelo Tratado de Moscou, em março de 1940, entregou cerca de um décimo do território, com a Carélia e Viipuri, e mais de quatrocentos mil carelianos deixaram suas casas. Mas o preço soviético foi brutal: mais de cento e vinte mil mortos, contra cerca de vinte e cinco mil finlandeses."
+    },
+    {
+      "id": "cap7_conclusao",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "Assim terminou a Guerra de Inverno, depois de cento e cinco dias. A Finlândia perdeu a Carélia, mas não perdeu a independência. E, de longe, Hitler tirou sua conclusão: o Exército Vermelho parecia fraco. Em 1941, ele apostaria nisso. Num único inverno, um pequeno país mudou os cálculos de toda a guerra."
+    }
+  ],
+  "assets": {
+    "documentStamp": "SECRETO · 1939",
+    "documentTitle": "Nota soviética sobre o incidente de Mainila",
+    "documentExcerpt": "Moscou acusa a artilharia finlandesa de matar soldados soviéticos em Mainila e exige que as tropas da Finlândia recuem de 20 a 25 km da fronteira no istmo da Carélia.",
+    "documentMeta": "Moscou · Nota diplomática · 26.XI.1939"
+  },
+  "acts": {
+    "act1": {
+      "atlasHeader": "ATLAS DO NORTE · ISTMO DA CARÉLIA",
+      "regionLabel": "FRONTEIRA SOVIÉTICO-FINLANDESA",
+      "coordinates": "60°08′N · 29°57′E",
+      "bigYear": "1939",
+      "caption": "Mainila, 26 de novembro de 1939",
+      "callout": {
+        "kicker": "O PRETEXTO",
+        "headline": "TIROS EM MAINILA",
+        "sub": "Moscou acusa a Finlândia"
+      }
+    },
+    "act2": {
+      "initialTag": "O PLANO DE STALIN",
+      "initialName": "PASSEIO DE DUAS SEMANAS",
+      "finalName": "GUERRA DE INVERNO",
+      "roleTag": "MARECHAL MANNERHEIM · COMANDANTE FINLANDÊS"
+    },
+    "act3": {
+      "mapHeader": "FINLÂNDIA × URSS · 1939–1940",
+      "mapTitle": "A GUERRA DE INVERNO",
+      "legendAttacker": "União Soviética",
+      "legendTerritory": "Finlândia invadida / Carélia cedida",
+      "legendRoutes": "Ofensivas do Exército Vermelho",
+      "legendDashed": "Bombardeio de Helsinque",
+      "finalTitle": "105 DIAS NO GELO",
+      "finalSubtitle": "A Finlândia perdeu terra, mas não a independência",
+      "endDocStamp": "TRATADO",
+      "endDocTitle": "Paz de Moscou",
+      "endDocExcerpt": "A Finlândia cede o istmo da Carélia, Viipuri e as margens do lago Ladoga; o cessar-fogo entra em vigor às 11h de 13 de março de 1940.",
+      "endDocMeta": "Moscou · 12.III.1940",
+      "yearStart": 1939,
+      "yearEnd": 1940,
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "DEFESA NO ISTMO",
+          "headline": "LINHA MANNERHEIM",
+          "sub": "Bunkers e trincheiras do golfo ao Ladoga",
+          "at": "cap3_invasao",
+          "phase": [
+            0.6,
+            0.98
+          ]
+        },
+        {
+          "style": "note",
+          "kicker": "−40 °C NAS FLORESTAS",
+          "headline": "TÁTICA MOTTI",
+          "sub": "Colunas cortadas e cercadas em bolsões",
+          "at": "cap4_florestas",
+          "phase": [
+            0.62,
+            0.98
+          ]
+        },
+        {
+          "style": "note",
+          "kicker": "FEVEREIRO DE 1940",
+          "headline": "LINHA ROMPIDA",
+          "sub": "Timoshenko assume a ofensiva final",
+          "at": "cap5_ruptura",
+          "phase": [
+            0.3,
+            0.72
+          ]
+        },
+        {
+          "style": "stat",
+          "kicker": "PAZ DE MOSCOU",
+          "headline": "~11% DO TERRITÓRIO",
+          "sub": "Mais de 400 mil carelianos deslocados",
+          "at": "cap6_impacto",
+          "phase": [
+            0.28,
+            0.6
+          ]
+        },
+        {
+          "style": "stat",
+          "kicker": "O PREÇO SOVIÉTICO",
+          "headline": "~126 MIL MORTOS",
+          "sub": "Contra cerca de 25 mil finlandeses",
+          "at": "cap6_impacto",
+          "phase": [
+            0.64,
+            1.0
+          ]
+        }
+      ]
+    }
+  },
+  "map": {
+    "focusCountry": "Finland",
+    "projection": {
+      "minLon": 18,
+      "maxLon": 38,
+      "minLat": 57,
+      "maxLat": 71
+    },
+    "focusPoint": {
+      "lon": 29.95,
+      "lat": 60.13
+    },
+    "camera": {
+      "startLon": 29.95,
+      "startLat": 60.13,
+      "startZoom": 4.2,
+      "focusZoom": 2.4,
+      "act3StartLon": 28.4,
+      "act3StartLat": 60.2,
+      "act3StartZoom": 1.25,
+      "endLon": 27.0,
+      "endLat": 63.0,
+      "endZoom": 0.6
+    },
+    "geoJourney": [
+      "Mainila",
+      "Leningrado",
+      "Helsinque",
+      "Istmo da Carélia",
+      "Linha Mannerheim",
+      "Norte do Ladoga",
+      "Suomussalmi",
+      "Estrada de Raate",
+      "Summa",
+      "Viipuri",
+      "Finlândia inteira"
+    ],
+    "mountainBelts": [
+      {
+        "lon": 19.2,
+        "lat": 67.6,
+        "rx": 40,
+        "ry": 110,
+        "rot": -0.5,
+        "label": "Montes Escandinavos"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "Golfo da Finlândia",
+        "lon": 26.4,
+        "lat": 59.75,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "Lago Ladoga",
+        "lon": 31.6,
+        "lat": 60.95,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "Golfo de Bótnia",
+        "lon": 21.2,
+        "lat": 63.2,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "Mar Báltico",
+        "lon": 19.6,
+        "lat": 58.4,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "Lago Onega",
+        "lon": 35.4,
+        "lat": 61.7,
+        "size": 13,
+        "italic": true
+      },
+      {
+        "text": "Mar Branco",
+        "lon": 36.4,
+        "lat": 65.6,
+        "size": 14,
+        "italic": true
+      },
+      {
+        "text": "Istmo da Carélia",
+        "lon": 29.9,
+        "lat": 60.35,
+        "size": 12,
+        "italic": false
+      }
+    ],
+    "territories": [
+      {
+        "id": "t_urss",
+        "label": "União Soviética",
+        "year": "1939",
+        "role": "attacker",
+        "revealDir": "fade",
+        "countries": [
+          "Russia"
+        ],
+        "at": "cap3_invasao",
+        "phase": [
+          0.0,
+          0.22
+        ]
+      },
+      {
+        "id": "t_finlandia",
+        "label": "Finlândia invadida",
+        "year": "1939",
+        "role": "attacked",
+        "revealDir": "west",
+        "countries": [
+          "Finland"
+        ],
+        "at": "cap3_invasao",
+        "phase": [
+          0.45,
+          0.85
+        ]
+      },
+      {
+        "id": "t_carelia_cedida",
+        "label": "Carélia cedida",
+        "year": "1940",
+        "role": "attacked",
+        "revealDir": "east",
+        "countries": [
+          "Russia"
+        ],
+        "clipBounds": {
+          "minLon": 27.7,
+          "maxLon": 32.9,
+          "minLat": 60.3,
+          "maxLat": 62.9
+        },
+        "at": "cap6_impacto",
+        "phase": [
+          0.2,
+          0.55
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "r_helsinque",
+        "label": "Bombardeio de Helsinque",
+        "style": "dashed",
+        "points": [
+          [
+            30.2,
+            59.95
+          ],
+          [
+            29.2,
+            59.92
+          ],
+          [
+            28.2,
+            59.9
+          ],
+          [
+            27.2,
+            59.98
+          ],
+          [
+            26.1,
+            60.08
+          ],
+          [
+            24.95,
+            60.17
+          ]
+        ],
+        "at": "cap3_invasao",
+        "phase": [
+          0.06,
+          0.3
+        ]
+      },
+      {
+        "id": "r_istmo",
+        "label": "Invasão do istmo",
+        "style": "solid",
+        "points": [
+          [
+            30.32,
+            59.94
+          ],
+          [
+            30.15,
+            60.06
+          ],
+          [
+            29.95,
+            60.18
+          ],
+          [
+            29.7,
+            60.3
+          ],
+          [
+            29.4,
+            60.42
+          ],
+          [
+            29.15,
+            60.5
+          ]
+        ],
+        "at": "cap3_invasao",
+        "phase": [
+          0.35,
+          0.68
+        ]
+      },
+      {
+        "id": "r_ladoga",
+        "label": "Ofensiva ao norte do Ladoga",
+        "style": "solid",
+        "points": [
+          [
+            33.3,
+            61.7
+          ],
+          [
+            32.8,
+            61.85
+          ],
+          [
+            32.3,
+            61.98
+          ],
+          [
+            31.8,
+            62.1
+          ],
+          [
+            31.4,
+            62.2
+          ]
+        ],
+        "at": "cap4_florestas",
+        "phase": [
+          0.04,
+          0.24
+        ]
+      },
+      {
+        "id": "r_raate",
+        "label": "Estrada de Raate",
+        "style": "solid",
+        "points": [
+          [
+            31.1,
+            65.05
+          ],
+          [
+            30.7,
+            65.0
+          ],
+          [
+            30.3,
+            64.92
+          ],
+          [
+            29.9,
+            64.85
+          ],
+          [
+            29.5,
+            64.84
+          ],
+          [
+            29.15,
+            64.87
+          ],
+          [
+            28.95,
+            64.88
+          ]
+        ],
+        "at": "cap4_florestas",
+        "phase": [
+          0.3,
+          0.6
+        ]
+      },
+      {
+        "id": "r_fevereiro",
+        "label": "Ofensiva de fevereiro",
+        "style": "solid",
+        "points": [
+          [
+            29.6,
+            60.4
+          ],
+          [
+            29.3,
+            60.48
+          ],
+          [
+            29.05,
+            60.56
+          ],
+          [
+            28.9,
+            60.63
+          ],
+          [
+            28.78,
+            60.69
+          ],
+          [
+            28.74,
+            60.71
+          ]
+        ],
+        "at": "cap5_ruptura",
+        "phase": [
+          0.52,
+          0.9
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "Leningrado",
+        "lon": 30.32,
+        "lat": 59.94,
+        "major": true,
+        "at": "cap3_invasao",
+        "phase": 0.04
+      },
+      {
+        "name": "Helsinque",
+        "lon": 24.94,
+        "lat": 60.17,
+        "major": true,
+        "at": "cap3_invasao",
+        "phase": 0.24
+      },
+      {
+        "name": "Suomussalmi",
+        "lon": 28.95,
+        "lat": 64.88,
+        "major": true,
+        "at": "cap4_florestas",
+        "phase": 0.2
+      },
+      {
+        "name": "Raate",
+        "lon": 29.95,
+        "lat": 64.82,
+        "major": false,
+        "at": "cap4_florestas",
+        "phase": 0.48
+      },
+      {
+        "name": "Summa",
+        "lon": 28.95,
+        "lat": 60.57,
+        "major": false,
+        "at": "cap5_ruptura",
+        "phase": 0.62
+      },
+      {
+        "name": "Viipuri",
+        "lon": 28.74,
+        "lat": 60.71,
+        "major": true,
+        "at": "cap5_ruptura",
+        "phase": 0.88
+      }
+    ],
+    "cameraWaypoints": [
+      {
+        "at": "cap3_invasao",
+        "phase": 0.0,
+        "lon": 28.4,
+        "lat": 60.2,
+        "zoom": 1.25
+      },
+      {
+        "followRoute": "r_istmo",
+        "zoom": 1.3
+      },
+      {
+        "at": "cap3_invasao",
+        "phase": 0.95,
+        "lon": 29.3,
+        "lat": 60.5,
+        "zoom": 1.3
+      },
+      {
+        "at": "cap4_florestas",
+        "phase": 0.14,
+        "lon": 31.0,
+        "lat": 62.2,
+        "zoom": 1.05
+      },
+      {
+        "followRoute": "r_raate",
+        "zoom": 1.0
+      },
+      {
+        "at": "cap4_florestas",
+        "phase": 0.95,
+        "lon": 29.6,
+        "lat": 64.6,
+        "zoom": 0.95
+      },
+      {
+        "at": "cap5_ruptura",
+        "phase": 0.15,
+        "lon": 29.6,
+        "lat": 62.0,
+        "zoom": 0.85
+      },
+      {
+        "followRoute": "r_fevereiro",
+        "zoom": 1.05
+      },
+      {
+        "at": "cap6_impacto",
+        "phase": 0.4,
+        "lon": 27.5,
+        "lat": 63.0,
+        "zoom": 0.62
+      },
+      {
+        "at": "cap7_conclusao",
+        "phase": 0.3,
+        "lon": 27.0,
+        "lat": 63.0,
+        "zoom": 0.6
+      }
+    ]
+  },
+  "youtubeDescription": "TÍTULOS SUGERIDOS:\n1. Guerra de Inverno (1939-1940)\n2. Como a pequena Finlândia segurou a União Soviética no gelo\n3. 105 dias a −40 °C: a Guerra de Inverno explicada no mapa\n\n====================================================================\nDESCRIÇÃO BASE:\n====================================================================\n\nEm novembro de 1939, Stalin esperava conquistar a Finlândia em poucas semanas. O que veio foram 105 dias de guerra a quarenta graus negativos, que humilharam o Exército Vermelho diante do mundo.\n\nNeste episódio do Linhas de Fronteira, acompanhamos a Guerra de Inverno no mapa real:\n\n• O incidente de Mainila, os tiros perto de Leningrado que serviram de pretexto para a invasão\n• O bombardeio de Helsinque e o ataque ao istmo da Carélia, barrado na Linha Mannerheim\n• Suomussalmi e a estrada de Raate, onde esquiadores finlandeses cercaram divisões soviéticas inteiras nos bolsões chamados motti\n• A ofensiva de fevereiro de 1940, que rompeu a linha em Summa e chegou às portas de Viipuri\n• A Paz de Moscou: cerca de 11% do território cedido e mais de 400 mil carelianos deslocados\n• O saldo: cerca de 126 mil soldados soviéticos mortos, contra cerca de 25 mil finlandeses\n• Por que a guerra fez Hitler acreditar que o Exército Vermelho era fraco\n\nA Finlândia perdeu a Carélia, mas manteve a independência. E um único inverno mudou os cálculos de toda a Segunda Guerra Mundial.\n\n📍 Linhas de Fronteira: guerras, impérios e geopolítica explicados em mapas.\n👉 Inscreva-se no canal e ative o sininho para não perder os próximos episódios da playlist Grandes Guerras.\n💬 Conta aqui nos comentários: qual guerra você quer ver no mapa?\n\n#GuerraDeInverno #Finlândia #UniãoSoviética #SegundaGuerraMundial #Mannerheim #Stalin #História #Geopolítica #Mapas #LinhasDeFronteira #Shorts"
+}
