@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-14T16:50:14",
-  "updatedAtLabel": "14/12/2026 às 16:50",
+  "updatedAt": "2026-12-14T17:20:00",
+  "updatedAtLabel": "14/12/2026 às 17:20",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-14T17:19:19",
-    "nextSyncLabel": "17:19",
+    "nextSyncAt": "2026-12-14T17:49:49",
+    "nextSyncLabel": "17:49",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 29829,
-    "followers": 114,
-    "likes": 1280,
+    "views": 29921,
+    "followers": 115,
+    "likes": 1282,
     "comments": 14,
     "onlineApis": 9
   },
@@ -39,11 +39,11 @@
       "queueLabel": "29/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "14/12/2026 às 16:49",
+        "collectedAt": "14/12/2026 às 17:19",
         "totals": {
-          "followers": 85,
-          "views": 17151,
-          "likes": 849,
+          "followers": 86,
+          "views": 17203,
+          "likes": 850,
           "comments": 7,
           "posts": 50,
           "onlineCount": 3,
@@ -56,8 +56,8 @@
             "statusLabel": "API Online",
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
-            "followers": 20,
-            "views": 6152,
+            "followers": 21,
+            "views": 6153,
             "likes": 234,
             "comments": 0,
             "posts": 29,
@@ -66,7 +66,7 @@
                 "id": "UKFdnnggwxI",
                 "title": "Como surgiu o Império Português",
                 "publishedAt": "2026-12-11",
-                "views": 1008,
+                "views": 1009,
                 "likes": 12,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=UKFdnnggwxI"
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "14/12/2026 16:49",
-            "apiOkAt": "2026-12-14T16:49:51"
+            "syncedAt": "14/12/2026 17:19",
+            "apiOkAt": "2026-12-14T17:19:36"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,8 +127,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 50,
-            "views": 9385,
-            "likes": 473,
+            "views": 9434,
+            "likes": 474,
             "comments": 1,
             "posts": 12,
             "topContent": [
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "14/12/2026 16:49",
-            "apiOkAt": "2026-12-14T16:49:51",
+            "syncedAt": "14/12/2026 17:19",
+            "apiOkAt": "2026-12-14T17:19:36",
             "publicCheck": {
               "followers": 49,
               "likes": null,
               "posts": 12,
               "views": null,
-              "checkedAt": "14/12/2026 16:50"
+              "checkedAt": "14/12/2026 17:20"
             }
           },
           "tiktok": {
@@ -205,7 +205,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 15,
-            "views": 1614,
+            "views": 1616,
             "likes": 142,
             "comments": 6,
             "shares": 1,
@@ -245,7 +245,7 @@
                 "id": "7715652061295119624",
                 "title": "🗺️ No início do século XIII, as estepes da Mongólia eram fragmentadas por tribos nômades e",
                 "publishedAt": "2026-12-05",
-                "views": 156,
+                "views": 158,
                 "likes": 8,
                 "comments": 1,
                 "shares": 0,
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "14/12/2026 16:49",
-            "apiOkAt": "2026-12-14T16:49:51",
+            "syncedAt": "14/12/2026 17:19",
+            "apiOkAt": "2026-12-14T17:19:36",
             "publicCheck": {
               "followers": 15,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "14/12/2026 16:50"
+              "checkedAt": "14/12/2026 17:20"
             }
           }
         }
@@ -332,7 +332,7 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "14/12/2026 às 16:49",
+        "collectedAt": "14/12/2026 às 17:19",
         "totals": {
           "followers": 23,
           "views": 11834,
@@ -401,8 +401,8 @@
                 "url": "https://www.youtube.com/watch?v=2cH6pfMoHzI"
               }
             ],
-            "syncedAt": "14/12/2026 16:49",
-            "apiOkAt": "2026-12-14T16:49:51"
+            "syncedAt": "14/12/2026 17:19",
+            "apiOkAt": "2026-12-14T17:19:36"
           },
           "instagram": {
             "platform": "instagram",
@@ -463,14 +463,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "14/12/2026 16:49",
-            "apiOkAt": "2026-12-14T16:49:51",
+            "syncedAt": "14/12/2026 17:19",
+            "apiOkAt": "2026-12-14T17:19:36",
             "publicCheck": {
               "followers": 4,
               "likes": null,
               "posts": 5,
               "views": null,
-              "checkedAt": "14/12/2026 16:50"
+              "checkedAt": "14/12/2026 17:20"
             }
           },
           "tiktok": {
@@ -517,14 +517,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "14/12/2026 16:49",
-            "apiOkAt": "2026-12-14T16:49:51",
+            "syncedAt": "14/12/2026 17:19",
+            "apiOkAt": "2026-12-14T17:19:36",
             "publicCheck": {
               "followers": 2,
               "likes": 40,
               "posts": 3,
               "views": null,
-              "checkedAt": "14/12/2026 16:50"
+              "checkedAt": "14/12/2026 17:20"
             }
           }
         }
@@ -582,11 +582,11 @@
       "queueTotal": 20,
       "queueLabel": "3/20 dez (1/dia)",
       "social": {
-        "collectedAt": "14/12/2026 às 16:49",
+        "collectedAt": "14/12/2026 às 17:19",
         "totals": {
           "followers": 6,
-          "views": 844,
-          "likes": 49,
+          "views": 884,
+          "likes": 50,
           "comments": 1,
           "posts": 5,
           "onlineCount": 3,
@@ -600,8 +600,8 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 2,
-            "views": 545,
-            "likes": 26,
+            "views": 583,
+            "likes": 27,
             "comments": 1,
             "posts": 2,
             "topContent": [
@@ -609,8 +609,8 @@
                 "id": "cd-A0jyPSbs",
                 "title": "Por que você esquece quase tudo em 24 horas? (Curva de Ebbinghaus) #shorts",
                 "publishedAt": "2026-12-14",
-                "views": 542,
-                "likes": 24,
+                "views": 580,
+                "likes": 25,
                 "comments": 1,
                 "url": "https://www.youtube.com/watch?v=cd-A0jyPSbs"
               },
@@ -624,8 +624,8 @@
                 "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
               }
             ],
-            "syncedAt": "14/12/2026 16:49",
-            "apiOkAt": "2026-12-14T16:49:51"
+            "syncedAt": "14/12/2026 17:19",
+            "apiOkAt": "2026-12-14T17:19:36"
           },
           "instagram": {
             "platform": "instagram",
@@ -634,7 +634,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 3,
-            "views": 296,
+            "views": 298,
             "likes": 20,
             "comments": 0,
             "posts": 2,
@@ -643,7 +643,7 @@
                 "id": "17919209628515243",
                 "title": "📍 Já reparou que, quando você era criança, um ano parecia durar uma eternidade — e hoje de",
                 "publishedAt": "2026-12-13",
-                "views": 164,
+                "views": 165,
                 "likes": 12,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dg5HnhqhQed/"
@@ -652,15 +652,15 @@
                 "id": "18114838232250834",
                 "title": "🖍️ POR QUE VOCÊ ESQUECE QUASE TUDO EM 24 HORAS? (Curva de Ebbinghaus na Lousa)",
                 "publishedAt": "2026-12-14",
-                "views": 132,
+                "views": 133,
                 "likes": 8,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dg7m3CvKq5U/"
               }
             ],
             "note": "",
-            "syncedAt": "14/12/2026 16:49",
-            "apiOkAt": "2026-12-14T16:49:51"
+            "syncedAt": "14/12/2026 17:19",
+            "apiOkAt": "2026-12-14T17:19:36"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -686,8 +686,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "14/12/2026 16:49",
-            "apiOkAt": "2026-12-14T16:49:51"
+            "syncedAt": "14/12/2026 17:19",
+            "apiOkAt": "2026-12-14T17:19:36"
           }
         }
       },
