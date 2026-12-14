@@ -1,23 +1,25 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-14T08:57:31",
-  "updatedAtLabel": "14/12/2026 às 08:57",
+  "updatedAt": "2026-12-14T09:19:59",
+  "updatedAtLabel": "14/12/2026 às 09:19",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-14T09:27:31",
-    "nextSyncLabel": "09:27"
+    "nextSyncAt": "2026-12-14T09:49:49",
+    "nextSyncLabel": "09:49",
+    "lastTrigger": "agendado",
+    "onDemand": true
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 27659,
+    "views": 27661,
     "followers": 106,
-    "likes": 1185,
+    "likes": 1184,
     "comments": 13,
     "onlineApis": 9
   },
@@ -37,13 +39,13 @@
       "queueLabel": "29/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "14/12/2026 às 08:57",
+        "collectedAt": "14/12/2026 às 09:19",
         "totals": {
           "followers": 83,
-          "views": 16835,
+          "views": 16837,
           "likes": 822,
           "comments": 7,
-          "posts": 47,
+          "posts": 48,
           "onlineCount": 3,
           "publicCount": 0
         },
@@ -55,10 +57,10 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 19,
-            "views": 6045,
+            "views": 6047,
             "likes": 221,
             "comments": 0,
-            "posts": 28,
+            "posts": 29,
             "topContent": [
               {
                 "id": "UKFdnnggwxI",
@@ -115,7 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "14/12/2026 08:57"
+            "syncedAt": "14/12/2026 09:19",
+            "apiOkAt": "2026-12-14T09:19:35"
           },
           "instagram": {
             "platform": "instagram",
@@ -185,7 +188,15 @@
               }
             ],
             "note": "",
-            "syncedAt": "14/12/2026 08:57"
+            "syncedAt": "14/12/2026 09:19",
+            "apiOkAt": "2026-12-14T09:19:35",
+            "publicCheck": {
+              "followers": 49,
+              "likes": null,
+              "posts": 10,
+              "views": null,
+              "checkedAt": "14/12/2026 09:19"
+            }
           },
           "tiktok": {
             "platform": "tiktok",
@@ -261,7 +272,15 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "14/12/2026 08:57"
+            "syncedAt": "14/12/2026 09:19",
+            "apiOkAt": "2026-12-14T09:19:35",
+            "publicCheck": {
+              "followers": 15,
+              "likes": 142,
+              "posts": 9,
+              "views": null,
+              "checkedAt": "14/12/2026 09:19"
+            }
           }
         }
       },
@@ -313,11 +332,11 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "14/12/2026 às 08:57",
+        "collectedAt": "14/12/2026 às 09:19",
         "totals": {
           "followers": 19,
           "views": 10655,
-          "likes": 347,
+          "likes": 346,
           "comments": 6,
           "posts": 11,
           "onlineCount": 3,
@@ -332,7 +351,7 @@
             "handle": "@fatosempapell",
             "followers": 13,
             "views": 6698,
-            "likes": 160,
+            "likes": 159,
             "comments": 2,
             "posts": 4,
             "topContent": [
@@ -359,7 +378,7 @@
                 "title": "Para que serve o furo da tampa da caneta?",
                 "publishedAt": "2026-12-13",
                 "views": 1293,
-                "likes": 33,
+                "likes": 32,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
               },
@@ -373,7 +392,8 @@
                 "url": "https://www.youtube.com/watch?v=YgV527E-ORI"
               }
             ],
-            "syncedAt": "14/12/2026 08:57"
+            "syncedAt": "14/12/2026 09:19",
+            "apiOkAt": "2026-12-14T09:19:35"
           },
           "instagram": {
             "platform": "instagram",
@@ -425,7 +445,15 @@
               }
             ],
             "note": "",
-            "syncedAt": "14/12/2026 08:57"
+            "syncedAt": "14/12/2026 09:19",
+            "apiOkAt": "2026-12-14T09:19:35",
+            "publicCheck": {
+              "followers": 3,
+              "likes": null,
+              "posts": 4,
+              "views": null,
+              "checkedAt": "14/12/2026 09:19"
+            }
           },
           "tiktok": {
             "platform": "tiktok",
@@ -471,7 +499,15 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "14/12/2026 08:57"
+            "syncedAt": "14/12/2026 09:19",
+            "apiOkAt": "2026-12-14T09:19:35",
+            "publicCheck": {
+              "followers": 2,
+              "likes": 41,
+              "posts": 3,
+              "views": null,
+              "checkedAt": "14/12/2026 09:19"
+            }
           }
         }
       },
@@ -521,7 +557,7 @@
       "queueTotal": 20,
       "queueLabel": "2/20 dez (1/dia)",
       "social": {
-        "collectedAt": "14/12/2026 às 08:57",
+        "collectedAt": "14/12/2026 às 09:19",
         "totals": {
           "followers": 4,
           "views": 169,
@@ -554,7 +590,8 @@
                 "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
               }
             ],
-            "syncedAt": "14/12/2026 08:57"
+            "syncedAt": "14/12/2026 09:19",
+            "apiOkAt": "2026-12-14T09:19:35"
           },
           "instagram": {
             "platform": "instagram",
@@ -579,7 +616,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "14/12/2026 08:57"
+            "syncedAt": "14/12/2026 09:19",
+            "apiOkAt": "2026-12-14T09:19:35"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -605,7 +643,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "14/12/2026 08:57"
+            "syncedAt": "14/12/2026 09:19",
+            "apiOkAt": "2026-12-14T09:19:35"
           }
         }
       },
