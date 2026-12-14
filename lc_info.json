@@ -1,23 +1,25 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-14T10:56:01",
-  "updatedAtLabel": "14/12/2026 às 10:56",
+  "updatedAt": "2026-12-14T11:20:04",
+  "updatedAtLabel": "14/12/2026 às 11:20",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-14T11:26:01",
-    "nextSyncLabel": "11:26"
+    "nextSyncAt": "2026-12-14T11:49:49",
+    "nextSyncLabel": "11:49",
+    "lastTrigger": "agendado",
+    "onDemand": true
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 27747,
-    "followers": 108,
-    "likes": 1196,
+    "views": 28064,
+    "followers": 110,
+    "likes": 1218,
     "comments": 13,
     "onlineApis": 9
   },
@@ -37,13 +39,13 @@
       "queueLabel": "29/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "14/12/2026 às 10:55",
+        "collectedAt": "14/12/2026 às 11:19",
         "totals": {
           "followers": 84,
           "views": 16922,
           "likes": 834,
           "comments": 7,
-          "posts": 48,
+          "posts": 50,
           "onlineCount": 3,
           "publicCount": 0
         },
@@ -115,7 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "14/12/2026 10:55"
+            "syncedAt": "14/12/2026 11:19",
+            "apiOkAt": "2026-12-14T11:19:40"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,7 +130,7 @@
             "views": 9181,
             "likes": 459,
             "comments": 1,
-            "posts": 10,
+            "posts": 12,
             "topContent": [
               {
                 "id": "18197380183395122",
@@ -185,7 +188,15 @@
               }
             ],
             "note": "",
-            "syncedAt": "14/12/2026 10:55"
+            "syncedAt": "14/12/2026 11:19",
+            "apiOkAt": "2026-12-14T11:19:40",
+            "publicCheck": {
+              "followers": 49,
+              "likes": null,
+              "posts": 12,
+              "views": null,
+              "checkedAt": "14/12/2026 11:20"
+            }
           },
           "tiktok": {
             "platform": "tiktok",
@@ -261,7 +272,15 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "14/12/2026 10:55"
+            "syncedAt": "14/12/2026 11:19",
+            "apiOkAt": "2026-12-14T11:19:40",
+            "publicCheck": {
+              "followers": 15,
+              "likes": 142,
+              "posts": 9,
+              "views": null,
+              "checkedAt": "14/12/2026 11:20"
+            }
           }
         }
       },
@@ -313,11 +332,11 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "14/12/2026 às 10:55",
+        "collectedAt": "14/12/2026 às 11:19",
         "totals": {
-          "followers": 19,
-          "views": 10656,
-          "likes": 346,
+          "followers": 21,
+          "views": 10868,
+          "likes": 357,
           "comments": 6,
           "posts": 13,
           "onlineCount": 3,
@@ -330,9 +349,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
-            "followers": 13,
-            "views": 6698,
-            "likes": 159,
+            "followers": 15,
+            "views": 6894,
+            "likes": 166,
             "comments": 2,
             "posts": 5,
             "topContent": [
@@ -376,13 +395,14 @@
                 "id": "2cH6pfMoHzI",
                 "title": "Por que o polvo tem 3 corações (e um deles para quando ele nada)? #shorts",
                 "publishedAt": "2026-12-14",
-                "views": 0,
-                "likes": 0,
+                "views": 196,
+                "likes": 7,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=2cH6pfMoHzI"
               }
             ],
-            "syncedAt": "14/12/2026 10:55"
+            "syncedAt": "14/12/2026 11:19",
+            "apiOkAt": "2026-12-14T11:19:40"
           },
           "instagram": {
             "platform": "instagram",
@@ -391,8 +411,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 4,
-            "views": 3051,
-            "likes": 146,
+            "views": 3067,
+            "likes": 150,
             "comments": 1,
             "posts": 5,
             "topContent": [
@@ -400,7 +420,7 @@
                 "id": "18100556888134496",
                 "title": "📌 O furo da tampa da caneta não tem nada a ver com a tinta.",
                 "publishedAt": "2026-12-13",
-                "views": 1533,
+                "views": 1535,
                 "likes": 62,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/Dg43u1Ho47h/"
@@ -424,6 +444,15 @@
                 "url": "https://www.instagram.com/reel/DgtYkQ2oPhI/"
               },
               {
+                "id": "18108719138456213",
+                "title": "📄 POR QUE O POLVO TEM 3 CORAÇÕES (E UM DELES PARA QUANDO ELE NADA)?",
+                "publishedAt": "2026-12-14",
+                "views": 14,
+                "likes": 4,
+                "comments": 0,
+                "url": "https://www.instagram.com/reel/Dg7msnoAOyR/"
+              },
+              {
                 "id": "18168627496537435",
                 "title": "📌 Você nunca ouviu a sua própria voz do jeito que o resto do mundo escuta.",
                 "publishedAt": "2026-12-11",
@@ -431,19 +460,18 @@
                 "likes": 3,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dg0LStcIBeB/"
-              },
-              {
-                "id": "18108719138456213",
-                "title": "📄 POR QUE O POLVO TEM 3 CORAÇÕES (E UM DELES PARA QUANDO ELE NADA)?",
-                "publishedAt": "2026-12-14",
-                "views": 0,
-                "likes": 0,
-                "comments": 0,
-                "url": "https://www.instagram.com/reel/Dg7msnoAOyR/"
               }
             ],
             "note": "",
-            "syncedAt": "14/12/2026 10:55"
+            "syncedAt": "14/12/2026 11:19",
+            "apiOkAt": "2026-12-14T11:19:40",
+            "publicCheck": {
+              "followers": 3,
+              "likes": null,
+              "posts": 5,
+              "views": null,
+              "checkedAt": "14/12/2026 11:20"
+            }
           },
           "tiktok": {
             "platform": "tiktok",
@@ -489,7 +517,15 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "14/12/2026 10:55"
+            "syncedAt": "14/12/2026 11:19",
+            "apiOkAt": "2026-12-14T11:19:40",
+            "publicCheck": {
+              "followers": 2,
+              "likes": 41,
+              "posts": 3,
+              "views": null,
+              "checkedAt": "14/12/2026 11:20"
+            }
           }
         }
       },
@@ -546,11 +582,11 @@
       "queueTotal": 20,
       "queueLabel": "3/20 dez (1/dia)",
       "social": {
-        "collectedAt": "14/12/2026 às 10:56",
+        "collectedAt": "14/12/2026 às 11:19",
         "totals": {
           "followers": 5,
-          "views": 169,
-          "likes": 16,
+          "views": 274,
+          "likes": 27,
           "comments": 0,
           "posts": 5,
           "onlineCount": 3,
@@ -564,11 +600,20 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 1,
-            "views": 4,
-            "likes": 2,
+            "views": 100,
+            "likes": 9,
             "comments": 0,
             "posts": 2,
             "topContent": [
+              {
+                "id": "cd-A0jyPSbs",
+                "title": "Por que você esquece quase tudo em 24 horas? (Curva de Ebbinghaus) #shorts",
+                "publishedAt": "2026-12-14",
+                "views": 96,
+                "likes": 7,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=cd-A0jyPSbs"
+              },
               {
                 "id": "M7Qgie4Wf5A",
                 "title": "Por que o tempo passa mais rápido quando você envelhece? #shorts",
@@ -577,18 +622,10 @@
                 "likes": 2,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
-              },
-              {
-                "id": "cd-A0jyPSbs",
-                "title": "Por que você esquece quase tudo em 24 horas? (Curva de Ebbinghaus) #shorts",
-                "publishedAt": "2026-12-14",
-                "views": 0,
-                "likes": 0,
-                "comments": 0,
-                "url": "https://www.youtube.com/watch?v=cd-A0jyPSbs"
               }
             ],
-            "syncedAt": "14/12/2026 10:55"
+            "syncedAt": "14/12/2026 11:19",
+            "apiOkAt": "2026-12-14T11:19:40"
           },
           "instagram": {
             "platform": "instagram",
@@ -597,8 +634,8 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 3,
-            "views": 164,
-            "likes": 12,
+            "views": 173,
+            "likes": 16,
             "comments": 0,
             "posts": 2,
             "topContent": [
@@ -615,14 +652,15 @@
                 "id": "18114838232250834",
                 "title": "🖍️ POR QUE VOCÊ ESQUECE QUASE TUDO EM 24 HORAS? (Curva de Ebbinghaus na Lousa)",
                 "publishedAt": "2026-12-14",
-                "views": 0,
-                "likes": 0,
+                "views": 9,
+                "likes": 4,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dg7m3CvKq5U/"
               }
             ],
             "note": "",
-            "syncedAt": "14/12/2026 10:56"
+            "syncedAt": "14/12/2026 11:19",
+            "apiOkAt": "2026-12-14T11:19:40"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -648,7 +686,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "14/12/2026 10:56"
+            "syncedAt": "14/12/2026 11:19",
+            "apiOkAt": "2026-12-14T11:19:40"
           }
         }
       },
