@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-14T16:20:05",
-  "updatedAtLabel": "14/12/2026 às 16:20",
+  "updatedAt": "2026-12-14T16:50:14",
+  "updatedAtLabel": "14/12/2026 às 16:50",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-14T16:49:49",
-    "nextSyncLabel": "16:49",
+    "nextSyncAt": "2026-12-14T17:19:19",
+    "nextSyncLabel": "17:19",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 29645,
+    "views": 29829,
     "followers": 114,
-    "likes": 1276,
+    "likes": 1280,
     "comments": 14,
     "onlineApis": 9
   },
@@ -39,11 +39,11 @@
       "queueLabel": "29/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "14/12/2026 às 16:19",
+        "collectedAt": "14/12/2026 às 16:49",
         "totals": {
           "followers": 85,
-          "views": 17131,
-          "likes": 847,
+          "views": 17151,
+          "likes": 849,
           "comments": 7,
           "posts": 50,
           "onlineCount": 3,
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "14/12/2026 16:19",
-            "apiOkAt": "2026-12-14T16:19:40"
+            "syncedAt": "14/12/2026 16:49",
+            "apiOkAt": "2026-12-14T16:49:51"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,8 +127,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 50,
-            "views": 9365,
-            "likes": 471,
+            "views": 9385,
+            "likes": 473,
             "comments": 1,
             "posts": 12,
             "topContent": [
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "14/12/2026 16:19",
-            "apiOkAt": "2026-12-14T16:19:40",
+            "syncedAt": "14/12/2026 16:49",
+            "apiOkAt": "2026-12-14T16:49:51",
             "publicCheck": {
               "followers": 49,
               "likes": null,
               "posts": 12,
               "views": null,
-              "checkedAt": "14/12/2026 16:20"
+              "checkedAt": "14/12/2026 16:50"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "14/12/2026 16:19",
-            "apiOkAt": "2026-12-14T16:19:40",
+            "syncedAt": "14/12/2026 16:49",
+            "apiOkAt": "2026-12-14T16:49:51",
             "publicCheck": {
               "followers": 15,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "14/12/2026 16:20"
+              "checkedAt": "14/12/2026 16:50"
             }
           }
         }
@@ -332,10 +332,10 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "14/12/2026 às 16:19",
+        "collectedAt": "14/12/2026 às 16:49",
         "totals": {
           "followers": 23,
-          "views": 11726,
+          "views": 11834,
           "likes": 382,
           "comments": 6,
           "posts": 13,
@@ -350,7 +350,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 17,
-            "views": 7746,
+            "views": 7854,
             "likes": 191,
             "comments": 2,
             "posts": 5,
@@ -368,7 +368,7 @@
                 "id": "o7acUerslng",
                 "title": "Por que o dedo enruga na água?",
                 "publishedAt": "2026-12-12",
-                "views": 1319,
+                "views": 1320,
                 "likes": 43,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=o7acUerslng"
@@ -386,7 +386,7 @@
                 "id": "YgV527E-ORI",
                 "title": "Por que a sua voz muda quando você ouve gravada?",
                 "publishedAt": "2026-12-09",
-                "views": 1179,
+                "views": 1180,
                 "likes": 28,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=YgV527E-ORI"
@@ -395,14 +395,14 @@
                 "id": "2cH6pfMoHzI",
                 "title": "Por que o polvo tem 3 corações (e um deles para quando ele nada)? #shorts",
                 "publishedAt": "2026-12-14",
-                "views": 1022,
+                "views": 1128,
                 "likes": 32,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=2cH6pfMoHzI"
               }
             ],
-            "syncedAt": "14/12/2026 16:19",
-            "apiOkAt": "2026-12-14T16:19:40"
+            "syncedAt": "14/12/2026 16:49",
+            "apiOkAt": "2026-12-14T16:49:51"
           },
           "instagram": {
             "platform": "instagram",
@@ -463,14 +463,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "14/12/2026 16:19",
-            "apiOkAt": "2026-12-14T16:19:40",
+            "syncedAt": "14/12/2026 16:49",
+            "apiOkAt": "2026-12-14T16:49:51",
             "publicCheck": {
               "followers": 4,
               "likes": null,
               "posts": 5,
               "views": null,
-              "checkedAt": "14/12/2026 16:20"
+              "checkedAt": "14/12/2026 16:50"
             }
           },
           "tiktok": {
@@ -517,14 +517,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "14/12/2026 16:19",
-            "apiOkAt": "2026-12-14T16:19:40",
+            "syncedAt": "14/12/2026 16:49",
+            "apiOkAt": "2026-12-14T16:49:51",
             "publicCheck": {
               "followers": 2,
               "likes": 40,
               "posts": 3,
               "views": null,
-              "checkedAt": "14/12/2026 16:20"
+              "checkedAt": "14/12/2026 16:50"
             }
           }
         }
@@ -582,11 +582,11 @@
       "queueTotal": 20,
       "queueLabel": "3/20 dez (1/dia)",
       "social": {
-        "collectedAt": "14/12/2026 às 16:19",
+        "collectedAt": "14/12/2026 às 16:49",
         "totals": {
           "followers": 6,
-          "views": 788,
-          "likes": 47,
+          "views": 844,
+          "likes": 49,
           "comments": 1,
           "posts": 5,
           "onlineCount": 3,
@@ -600,8 +600,8 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 2,
-            "views": 503,
-            "likes": 24,
+            "views": 545,
+            "likes": 26,
             "comments": 1,
             "posts": 2,
             "topContent": [
@@ -609,8 +609,8 @@
                 "id": "cd-A0jyPSbs",
                 "title": "Por que você esquece quase tudo em 24 horas? (Curva de Ebbinghaus) #shorts",
                 "publishedAt": "2026-12-14",
-                "views": 500,
-                "likes": 22,
+                "views": 542,
+                "likes": 24,
                 "comments": 1,
                 "url": "https://www.youtube.com/watch?v=cd-A0jyPSbs"
               },
@@ -624,8 +624,8 @@
                 "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
               }
             ],
-            "syncedAt": "14/12/2026 16:19",
-            "apiOkAt": "2026-12-14T16:19:40"
+            "syncedAt": "14/12/2026 16:49",
+            "apiOkAt": "2026-12-14T16:49:51"
           },
           "instagram": {
             "platform": "instagram",
@@ -634,7 +634,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 3,
-            "views": 282,
+            "views": 296,
             "likes": 20,
             "comments": 0,
             "posts": 2,
@@ -652,15 +652,15 @@
                 "id": "18114838232250834",
                 "title": "🖍️ POR QUE VOCÊ ESQUECE QUASE TUDO EM 24 HORAS? (Curva de Ebbinghaus na Lousa)",
                 "publishedAt": "2026-12-14",
-                "views": 118,
+                "views": 132,
                 "likes": 8,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dg7m3CvKq5U/"
               }
             ],
             "note": "",
-            "syncedAt": "14/12/2026 16:19",
-            "apiOkAt": "2026-12-14T16:19:40"
+            "syncedAt": "14/12/2026 16:49",
+            "apiOkAt": "2026-12-14T16:49:51"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -686,8 +686,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "14/12/2026 16:19",
-            "apiOkAt": "2026-12-14T16:19:40"
+            "syncedAt": "14/12/2026 16:49",
+            "apiOkAt": "2026-12-14T16:49:51"
           }
         }
       },
