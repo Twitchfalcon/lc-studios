@@ -1,25 +1,23 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-14T10:50:04",
-  "updatedAtLabel": "14/12/2026 às 10:50",
+  "updatedAt": "2026-12-14T10:56:01",
+  "updatedAtLabel": "14/12/2026 às 10:56",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-14T11:19:19",
-    "nextSyncLabel": "11:19",
-    "lastTrigger": "agendado",
-    "onDemand": true
+    "nextSyncAt": "2026-12-14T11:26:01",
+    "nextSyncLabel": "11:26"
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 27737,
-    "followers": 107,
-    "likes": 1186,
+    "views": 27747,
+    "followers": 108,
+    "likes": 1196,
     "comments": 13,
     "onlineApis": 9
   },
@@ -39,11 +37,11 @@
       "queueLabel": "29/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "14/12/2026 às 10:49",
+        "collectedAt": "14/12/2026 às 10:55",
         "totals": {
           "followers": 84,
-          "views": 16912,
-          "likes": 824,
+          "views": 16922,
+          "likes": 834,
           "comments": 7,
           "posts": 48,
           "onlineCount": 3,
@@ -57,8 +55,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 20,
-            "views": 6121,
-            "likes": 223,
+            "views": 6131,
+            "likes": 233,
             "comments": 0,
             "posts": 29,
             "topContent": [
@@ -117,8 +115,7 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "14/12/2026 10:49",
-            "apiOkAt": "2026-12-14T10:49:40"
+            "syncedAt": "14/12/2026 10:55"
           },
           "instagram": {
             "platform": "instagram",
@@ -188,15 +185,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "14/12/2026 10:49",
-            "apiOkAt": "2026-12-14T10:49:40",
-            "publicCheck": {
-              "followers": 49,
-              "likes": null,
-              "posts": 10,
-              "views": null,
-              "checkedAt": "14/12/2026 10:50"
-            }
+            "syncedAt": "14/12/2026 10:55"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -272,15 +261,7 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "14/12/2026 10:49",
-            "apiOkAt": "2026-12-14T10:49:40",
-            "publicCheck": {
-              "followers": 15,
-              "likes": 142,
-              "posts": 9,
-              "views": null,
-              "checkedAt": "14/12/2026 10:50"
-            }
+            "syncedAt": "14/12/2026 10:55"
           }
         }
       },
@@ -332,13 +313,13 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "14/12/2026 às 10:49",
+        "collectedAt": "14/12/2026 às 10:55",
         "totals": {
           "followers": 19,
           "views": 10656,
           "likes": 346,
           "comments": 6,
-          "posts": 11,
+          "posts": 13,
           "onlineCount": 3,
           "publicCount": 0
         },
@@ -353,7 +334,7 @@
             "views": 6698,
             "likes": 159,
             "comments": 2,
-            "posts": 4,
+            "posts": 5,
             "topContent": [
               {
                 "id": "s8Upoo8gkQw",
@@ -390,10 +371,18 @@
                 "likes": 28,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=YgV527E-ORI"
+              },
+              {
+                "id": "2cH6pfMoHzI",
+                "title": "Por que o polvo tem 3 corações (e um deles para quando ele nada)? #shorts",
+                "publishedAt": "2026-12-14",
+                "views": 0,
+                "likes": 0,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=2cH6pfMoHzI"
               }
             ],
-            "syncedAt": "14/12/2026 10:49",
-            "apiOkAt": "2026-12-14T10:49:40"
+            "syncedAt": "14/12/2026 10:55"
           },
           "instagram": {
             "platform": "instagram",
@@ -405,7 +394,7 @@
             "views": 3051,
             "likes": 146,
             "comments": 1,
-            "posts": 4,
+            "posts": 5,
             "topContent": [
               {
                 "id": "18100556888134496",
@@ -442,18 +431,19 @@
                 "likes": 3,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dg0LStcIBeB/"
+              },
+              {
+                "id": "18108719138456213",
+                "title": "📄 POR QUE O POLVO TEM 3 CORAÇÕES (E UM DELES PARA QUANDO ELE NADA)?",
+                "publishedAt": "2026-12-14",
+                "views": 0,
+                "likes": 0,
+                "comments": 0,
+                "url": "https://www.instagram.com/reel/Dg7msnoAOyR/"
               }
             ],
             "note": "",
-            "syncedAt": "14/12/2026 10:49",
-            "apiOkAt": "2026-12-14T10:49:40",
-            "publicCheck": {
-              "followers": 3,
-              "likes": null,
-              "posts": 4,
-              "views": null,
-              "checkedAt": "14/12/2026 10:50"
-            }
+            "syncedAt": "14/12/2026 10:55"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -499,15 +489,7 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "14/12/2026 10:49",
-            "apiOkAt": "2026-12-14T10:49:40",
-            "publicCheck": {
-              "followers": 2,
-              "likes": 41,
-              "posts": 3,
-              "views": null,
-              "checkedAt": "14/12/2026 10:50"
-            }
+            "syncedAt": "14/12/2026 10:55"
           }
         }
       },
@@ -564,13 +546,13 @@
       "queueTotal": 20,
       "queueLabel": "3/20 dez (1/dia)",
       "social": {
-        "collectedAt": "14/12/2026 às 10:49",
+        "collectedAt": "14/12/2026 às 10:56",
         "totals": {
-          "followers": 4,
+          "followers": 5,
           "views": 169,
           "likes": 16,
           "comments": 0,
-          "posts": 3,
+          "posts": 5,
           "onlineCount": 3,
           "publicCount": 0
         },
@@ -581,11 +563,11 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 0,
+            "followers": 1,
             "views": 4,
             "likes": 2,
             "comments": 0,
-            "posts": 1,
+            "posts": 2,
             "topContent": [
               {
                 "id": "M7Qgie4Wf5A",
@@ -595,10 +577,18 @@
                 "likes": 2,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
+              },
+              {
+                "id": "cd-A0jyPSbs",
+                "title": "Por que você esquece quase tudo em 24 horas? (Curva de Ebbinghaus) #shorts",
+                "publishedAt": "2026-12-14",
+                "views": 0,
+                "likes": 0,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=cd-A0jyPSbs"
               }
             ],
-            "syncedAt": "14/12/2026 10:49",
-            "apiOkAt": "2026-12-14T10:49:40"
+            "syncedAt": "14/12/2026 10:55"
           },
           "instagram": {
             "platform": "instagram",
@@ -610,7 +600,7 @@
             "views": 164,
             "likes": 12,
             "comments": 0,
-            "posts": 1,
+            "posts": 2,
             "topContent": [
               {
                 "id": "17919209628515243",
@@ -620,11 +610,19 @@
                 "likes": 12,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dg5HnhqhQed/"
+              },
+              {
+                "id": "18114838232250834",
+                "title": "🖍️ POR QUE VOCÊ ESQUECE QUASE TUDO EM 24 HORAS? (Curva de Ebbinghaus na Lousa)",
+                "publishedAt": "2026-12-14",
+                "views": 0,
+                "likes": 0,
+                "comments": 0,
+                "url": "https://www.instagram.com/reel/Dg7m3CvKq5U/"
               }
             ],
             "note": "",
-            "syncedAt": "14/12/2026 10:49",
-            "apiOkAt": "2026-12-14T10:49:40"
+            "syncedAt": "14/12/2026 10:56"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -650,8 +648,7 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "14/12/2026 10:49",
-            "apiOkAt": "2026-12-14T10:49:40"
+            "syncedAt": "14/12/2026 10:56"
           }
         }
       },
