@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-14T18:20:02",
-  "updatedAtLabel": "14/12/2026 às 18:20",
+  "updatedAt": "2026-12-14T18:50:11",
+  "updatedAtLabel": "14/12/2026 às 18:50",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-14T18:49:49",
-    "nextSyncLabel": "18:49",
+    "nextSyncAt": "2026-12-14T19:19:19",
+    "nextSyncLabel": "19:19",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,7 +17,7 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 30066,
+    "views": 30110,
     "followers": 114,
     "likes": 1286,
     "comments": 14,
@@ -39,10 +39,10 @@
       "queueLabel": "29/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "14/12/2026 às 18:19",
+        "collectedAt": "14/12/2026 às 18:49",
         "totals": {
           "followers": 85,
-          "views": 17225,
+          "views": 17232,
           "likes": 852,
           "comments": 7,
           "posts": 50,
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "14/12/2026 18:19",
-            "apiOkAt": "2026-12-14T18:19:39"
+            "syncedAt": "14/12/2026 18:49",
+            "apiOkAt": "2026-12-14T18:49:47"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,7 +127,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 50,
-            "views": 9454,
+            "views": 9461,
             "likes": 476,
             "comments": 1,
             "posts": 12,
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "14/12/2026 18:19",
-            "apiOkAt": "2026-12-14T18:19:39",
+            "syncedAt": "14/12/2026 18:49",
+            "apiOkAt": "2026-12-14T18:49:47",
             "publicCheck": {
               "followers": 49,
               "likes": null,
               "posts": 12,
               "views": null,
-              "checkedAt": "14/12/2026 18:20"
+              "checkedAt": "14/12/2026 18:50"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "14/12/2026 18:19",
-            "apiOkAt": "2026-12-14T18:19:39",
+            "syncedAt": "14/12/2026 18:49",
+            "apiOkAt": "2026-12-14T18:49:47",
             "publicCheck": {
               "followers": 15,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "14/12/2026 18:20"
+              "checkedAt": "14/12/2026 18:50"
             }
           }
         }
@@ -332,10 +332,10 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "14/12/2026 às 18:19",
+        "collectedAt": "14/12/2026 às 18:49",
         "totals": {
           "followers": 23,
-          "views": 11854,
+          "views": 11856,
           "likes": 382,
           "comments": 6,
           "posts": 13,
@@ -350,7 +350,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 17,
-            "views": 7874,
+            "views": 7876,
             "likes": 191,
             "comments": 2,
             "posts": 5,
@@ -377,7 +377,7 @@
                 "id": "BSIHeAtjvBU",
                 "title": "Para que serve o furo da tampa da caneta?",
                 "publishedAt": "2026-12-13",
-                "views": 1290,
+                "views": 1292,
                 "likes": 32,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
@@ -401,8 +401,8 @@
                 "url": "https://www.youtube.com/watch?v=2cH6pfMoHzI"
               }
             ],
-            "syncedAt": "14/12/2026 18:19",
-            "apiOkAt": "2026-12-14T18:19:39"
+            "syncedAt": "14/12/2026 18:49",
+            "apiOkAt": "2026-12-14T18:49:47"
           },
           "instagram": {
             "platform": "instagram",
@@ -463,14 +463,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "14/12/2026 18:19",
-            "apiOkAt": "2026-12-14T18:19:39",
+            "syncedAt": "14/12/2026 18:49",
+            "apiOkAt": "2026-12-14T18:49:47",
             "publicCheck": {
               "followers": 4,
               "likes": null,
               "posts": 5,
               "views": null,
-              "checkedAt": "14/12/2026 18:20"
+              "checkedAt": "14/12/2026 18:50"
             }
           },
           "tiktok": {
@@ -517,14 +517,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "14/12/2026 18:19",
-            "apiOkAt": "2026-12-14T18:19:39",
+            "syncedAt": "14/12/2026 18:49",
+            "apiOkAt": "2026-12-14T18:49:47",
             "publicCheck": {
               "followers": 2,
               "likes": 40,
               "posts": 3,
               "views": null,
-              "checkedAt": "14/12/2026 18:20"
+              "checkedAt": "14/12/2026 18:50"
             }
           }
         }
@@ -582,10 +582,10 @@
       "queueTotal": 20,
       "queueLabel": "3/20 dez (1/dia)",
       "social": {
-        "collectedAt": "14/12/2026 às 18:19",
+        "collectedAt": "14/12/2026 às 18:49",
         "totals": {
           "followers": 6,
-          "views": 987,
+          "views": 1022,
           "likes": 52,
           "comments": 1,
           "posts": 5,
@@ -600,7 +600,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 2,
-            "views": 686,
+            "views": 720,
             "likes": 29,
             "comments": 1,
             "posts": 2,
@@ -609,7 +609,7 @@
                 "id": "cd-A0jyPSbs",
                 "title": "Por que você esquece quase tudo em 24 horas? (Curva de Ebbinghaus) #shorts",
                 "publishedAt": "2026-12-14",
-                "views": 682,
+                "views": 716,
                 "likes": 27,
                 "comments": 1,
                 "url": "https://www.youtube.com/watch?v=cd-A0jyPSbs"
@@ -624,8 +624,8 @@
                 "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
               }
             ],
-            "syncedAt": "14/12/2026 18:19",
-            "apiOkAt": "2026-12-14T18:19:39"
+            "syncedAt": "14/12/2026 18:49",
+            "apiOkAt": "2026-12-14T18:49:47"
           },
           "instagram": {
             "platform": "instagram",
@@ -634,7 +634,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 3,
-            "views": 298,
+            "views": 299,
             "likes": 20,
             "comments": 0,
             "posts": 2,
@@ -652,15 +652,15 @@
                 "id": "18114838232250834",
                 "title": "🖍️ POR QUE VOCÊ ESQUECE QUASE TUDO EM 24 HORAS? (Curva de Ebbinghaus na Lousa)",
                 "publishedAt": "2026-12-14",
-                "views": 133,
+                "views": 134,
                 "likes": 8,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dg7m3CvKq5U/"
               }
             ],
             "note": "",
-            "syncedAt": "14/12/2026 18:19",
-            "apiOkAt": "2026-12-14T18:19:39"
+            "syncedAt": "14/12/2026 18:49",
+            "apiOkAt": "2026-12-14T18:49:47"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -686,8 +686,9 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "14/12/2026 18:19",
-            "apiOkAt": "2026-12-14T18:19:39"
+            "syncedAt": "14/12/2026 18:49",
+            "retryNote": "1ª tentativa falhou: <urlopen error [WinError 10054] Foi forçado o cancelamento de uma conexão existente pelo host remoto>",
+            "apiOkAt": "2026-12-14T18:49:47"
           }
         }
       },
