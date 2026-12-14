@@ -1,15 +1,15 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-13T23:20:08",
-  "updatedAtLabel": "13/12/2026 às 23:20",
+  "updatedAt": "2026-12-14T07:49:30",
+  "updatedAtLabel": "14/12/2026 às 07:49",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-13T23:49:49",
-    "nextSyncLabel": "23:49",
-    "lastTrigger": "agendado",
+    "nextSyncAt": "2026-12-14T08:19:19",
+    "nextSyncLabel": "08:19",
+    "lastTrigger": "botao",
     "onDemand": true
   },
   "infra": {
@@ -17,9 +17,9 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 27518,
+    "views": 27656,
     "followers": 107,
-    "likes": 1184,
+    "likes": 1185,
     "comments": 13,
     "onlineApis": 9
   },
@@ -39,10 +39,10 @@
       "queueLabel": "26/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "13/12/2026 às 23:19",
+        "collectedAt": "14/12/2026 às 07:48",
         "totals": {
           "followers": 83,
-          "views": 16774,
+          "views": 16835,
           "likes": 822,
           "comments": 7,
           "posts": 47,
@@ -57,7 +57,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 19,
-            "views": 5987,
+            "views": 6045,
             "likes": 221,
             "comments": 0,
             "posts": 28,
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "13/12/2026 23:19",
-            "apiOkAt": "2026-12-13T23:19:44"
+            "syncedAt": "14/12/2026 07:48",
+            "apiOkAt": "2026-12-14T07:49:05"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,7 +127,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 49,
-            "views": 9178,
+            "views": 9181,
             "likes": 459,
             "comments": 1,
             "posts": 10,
@@ -163,7 +163,7 @@
                 "id": "18384552667214311",
                 "title": "Em 334 a.C., um jovem rei macedônio de apenas 22 anos cruzou o Estreito de Dardanelos à fr",
                 "publishedAt": "2026-12-06",
-                "views": 1199,
+                "views": 1200,
                 "likes": 69,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DgnJEvmADnO/"
@@ -172,7 +172,7 @@
                 "id": "18142975192647082",
                 "title": "Em 1954, o Vietnã foi dividido no Paralelo 17 entre um Norte comunista liderado por Ho Chi",
                 "publishedAt": "2026-12-08",
-                "views": 1181,
+                "views": 1182,
                 "likes": 50,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dgr_MyLBSu7/"
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 23:19",
-            "apiOkAt": "2026-12-13T23:19:44",
+            "syncedAt": "14/12/2026 07:48",
+            "apiOkAt": "2026-12-14T07:49:05",
             "publicCheck": {
               "followers": 49,
               "likes": null,
               "posts": 10,
               "views": null,
-              "checkedAt": "13/12/2026 23:20"
+              "checkedAt": "14/12/2026 07:49"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "13/12/2026 23:19",
-            "apiOkAt": "2026-12-13T23:19:44",
+            "syncedAt": "14/12/2026 07:48",
+            "apiOkAt": "2026-12-14T07:49:05",
             "publicCheck": {
               "followers": 15,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "13/12/2026 23:20"
+              "checkedAt": "14/12/2026 07:49"
             }
           }
         }
@@ -332,11 +332,11 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "13/12/2026 às 23:19",
+        "collectedAt": "14/12/2026 às 07:49",
         "totals": {
           "followers": 19,
-          "views": 10575,
-          "likes": 346,
+          "views": 10652,
+          "likes": 347,
           "comments": 6,
           "posts": 11,
           "onlineCount": 3,
@@ -350,7 +350,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 13,
-            "views": 6623,
+            "views": 6696,
             "likes": 160,
             "comments": 2,
             "posts": 4,
@@ -359,7 +359,7 @@
                 "id": "s8Upoo8gkQw",
                 "title": "Por que o flamingo nasce cinza?",
                 "publishedAt": "2026-12-11",
-                "views": 2858,
+                "views": 2905,
                 "likes": 56,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=s8Upoo8gkQw"
@@ -368,7 +368,7 @@
                 "id": "o7acUerslng",
                 "title": "Por que o dedo enruga na água?",
                 "publishedAt": "2026-12-12",
-                "views": 1318,
+                "views": 1319,
                 "likes": 43,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=o7acUerslng"
@@ -377,7 +377,7 @@
                 "id": "BSIHeAtjvBU",
                 "title": "Para que serve o furo da tampa da caneta?",
                 "publishedAt": "2026-12-13",
-                "views": 1268,
+                "views": 1293,
                 "likes": 33,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
@@ -392,8 +392,8 @@
                 "url": "https://www.youtube.com/watch?v=YgV527E-ORI"
               }
             ],
-            "syncedAt": "13/12/2026 23:19",
-            "apiOkAt": "2026-12-13T23:19:44"
+            "syncedAt": "14/12/2026 07:48",
+            "apiOkAt": "2026-12-14T07:49:05"
           },
           "instagram": {
             "platform": "instagram",
@@ -402,8 +402,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 4,
-            "views": 3046,
-            "likes": 145,
+            "views": 3049,
+            "likes": 146,
             "comments": 1,
             "posts": 4,
             "topContent": [
@@ -411,8 +411,8 @@
                 "id": "18100556888134496",
                 "title": "📌 O furo da tampa da caneta não tem nada a ver com a tinta.",
                 "publishedAt": "2026-12-13",
-                "views": 1529,
-                "likes": 61,
+                "views": 1531,
+                "likes": 62,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/Dg43u1Ho47h/"
               },
@@ -420,7 +420,7 @@
                 "id": "18195226501408027",
                 "title": "📌 A explicação da esponja para o dedo enrugado está errada.",
                 "publishedAt": "2026-12-12",
-                "views": 1364,
+                "views": 1365,
                 "likes": 74,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dg2ZC_so7qb/"
@@ -445,14 +445,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 23:19",
-            "apiOkAt": "2026-12-13T23:19:44",
+            "syncedAt": "14/12/2026 07:48",
+            "apiOkAt": "2026-12-14T07:49:05",
             "publicCheck": {
               "followers": 3,
               "likes": null,
               "posts": 4,
               "views": null,
-              "checkedAt": "13/12/2026 23:20"
+              "checkedAt": "14/12/2026 07:49"
             }
           },
           "tiktok": {
@@ -462,7 +462,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 2,
-            "views": 906,
+            "views": 907,
             "likes": 41,
             "comments": 3,
             "shares": 1,
@@ -472,7 +472,7 @@
                 "id": "7718087999182900481",
                 "title": "✂️ Todo flamingo nasce cinza. O rosa ele ainda vai ter que comer. A cor vem dos carotenoid",
                 "publishedAt": "2026-12-11",
-                "views": 554,
+                "views": 555,
                 "likes": 20,
                 "comments": 2,
                 "shares": 0,
@@ -499,14 +499,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "13/12/2026 23:19",
-            "apiOkAt": "2026-12-13T23:19:44",
+            "syncedAt": "14/12/2026 07:49",
+            "apiOkAt": "2026-12-14T07:49:05",
             "publicCheck": {
               "followers": 2,
               "likes": 41,
               "posts": 3,
               "views": null,
-              "checkedAt": "13/12/2026 23:20"
+              "checkedAt": "14/12/2026 07:49"
             }
           }
         }
@@ -557,7 +557,7 @@
       "queueTotal": 20,
       "queueLabel": "2/20 dez (1/dia)",
       "social": {
-        "collectedAt": "13/12/2026 às 23:19",
+        "collectedAt": "14/12/2026 às 07:49",
         "totals": {
           "followers": 5,
           "views": 169,
@@ -590,8 +590,8 @@
                 "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
               }
             ],
-            "syncedAt": "13/12/2026 23:19",
-            "apiOkAt": "2026-12-13T23:19:44"
+            "syncedAt": "14/12/2026 07:49",
+            "apiOkAt": "2026-12-14T07:49:05"
           },
           "instagram": {
             "platform": "instagram",
@@ -616,8 +616,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "13/12/2026 23:19",
-            "apiOkAt": "2026-12-13T23:19:44"
+            "syncedAt": "14/12/2026 07:49",
+            "apiOkAt": "2026-12-14T07:49:05"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -643,8 +643,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "13/12/2026 23:19",
-            "apiOkAt": "2026-12-13T23:19:44"
+            "syncedAt": "14/12/2026 07:49",
+            "apiOkAt": "2026-12-14T07:49:05"
           }
         }
       },
