@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-14T11:50:03",
-  "updatedAtLabel": "14/12/2026 às 11:50",
+  "updatedAt": "2026-12-14T12:20:02",
+  "updatedAtLabel": "14/12/2026 às 12:20",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-14T12:19:19",
-    "nextSyncLabel": "12:19",
+    "nextSyncAt": "2026-12-14T12:49:49",
+    "nextSyncLabel": "12:49",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 28137,
+    "views": 28373,
     "followers": 110,
-    "likes": 1222,
+    "likes": 1233,
     "comments": 13,
     "onlineApis": 9
   },
@@ -39,10 +39,10 @@
       "queueLabel": "29/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "14/12/2026 às 11:49",
+        "collectedAt": "14/12/2026 às 12:19",
         "totals": {
           "followers": 84,
-          "views": 16933,
+          "views": 16939,
           "likes": 839,
           "comments": 7,
           "posts": 50,
@@ -66,7 +66,7 @@
                 "id": "UKFdnnggwxI",
                 "title": "Como surgiu o Império Português",
                 "publishedAt": "2026-12-11",
-                "views": 1007,
+                "views": 1008,
                 "likes": 12,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=UKFdnnggwxI"
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "14/12/2026 11:49",
-            "apiOkAt": "2026-12-14T11:49:39"
+            "syncedAt": "14/12/2026 12:19",
+            "apiOkAt": "2026-12-14T12:19:38"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,7 +127,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 49,
-            "views": 9191,
+            "views": 9197,
             "likes": 464,
             "comments": 1,
             "posts": 12,
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "14/12/2026 11:49",
-            "apiOkAt": "2026-12-14T11:49:39",
+            "syncedAt": "14/12/2026 12:19",
+            "apiOkAt": "2026-12-14T12:19:38",
             "publicCheck": {
               "followers": 49,
               "likes": null,
               "posts": 12,
               "views": null,
-              "checkedAt": "14/12/2026 11:50"
+              "checkedAt": "14/12/2026 12:20"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "14/12/2026 11:49",
-            "apiOkAt": "2026-12-14T11:49:39",
+            "syncedAt": "14/12/2026 12:19",
+            "apiOkAt": "2026-12-14T12:19:38",
             "publicCheck": {
               "followers": 15,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "14/12/2026 11:50"
+              "checkedAt": "14/12/2026 12:20"
             }
           }
         }
@@ -332,11 +332,11 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "14/12/2026 às 11:49",
+        "collectedAt": "14/12/2026 às 12:19",
         "totals": {
           "followers": 21,
-          "views": 10910,
-          "likes": 356,
+          "views": 11110,
+          "likes": 365,
           "comments": 6,
           "posts": 13,
           "onlineCount": 3,
@@ -350,8 +350,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 15,
-            "views": 6934,
-            "likes": 166,
+            "views": 7133,
+            "likes": 175,
             "comments": 2,
             "posts": 5,
             "topContent": [
@@ -359,7 +359,7 @@
                 "id": "s8Upoo8gkQw",
                 "title": "Por que o flamingo nasce cinza?",
                 "publishedAt": "2026-12-11",
-                "views": 2907,
+                "views": 2923,
                 "likes": 56,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=s8Upoo8gkQw"
@@ -377,7 +377,7 @@
                 "id": "BSIHeAtjvBU",
                 "title": "Para que serve o furo da tampa da caneta?",
                 "publishedAt": "2026-12-13",
-                "views": 1293,
+                "views": 1290,
                 "likes": 32,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
@@ -395,14 +395,14 @@
                 "id": "2cH6pfMoHzI",
                 "title": "Por que o polvo tem 3 corações (e um deles para quando ele nada)? #shorts",
                 "publishedAt": "2026-12-14",
-                "views": 236,
-                "likes": 7,
+                "views": 422,
+                "likes": 16,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=2cH6pfMoHzI"
               }
             ],
-            "syncedAt": "14/12/2026 11:49",
-            "apiOkAt": "2026-12-14T11:49:39"
+            "syncedAt": "14/12/2026 12:19",
+            "apiOkAt": "2026-12-14T12:19:38"
           },
           "instagram": {
             "platform": "instagram",
@@ -463,14 +463,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "14/12/2026 11:49",
-            "apiOkAt": "2026-12-14T11:49:39",
+            "syncedAt": "14/12/2026 12:19",
+            "apiOkAt": "2026-12-14T12:19:38",
             "publicCheck": {
               "followers": 3,
               "likes": null,
               "posts": 5,
               "views": null,
-              "checkedAt": "14/12/2026 11:50"
+              "checkedAt": "14/12/2026 12:20"
             }
           },
           "tiktok": {
@@ -480,7 +480,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 2,
-            "views": 909,
+            "views": 910,
             "likes": 40,
             "comments": 3,
             "shares": 1,
@@ -490,7 +490,7 @@
                 "id": "7718087999182900481",
                 "title": "✂️ Todo flamingo nasce cinza. O rosa ele ainda vai ter que comer. A cor vem dos carotenoid",
                 "publishedAt": "2026-12-11",
-                "views": 557,
+                "views": 558,
                 "likes": 19,
                 "comments": 2,
                 "shares": 0,
@@ -517,14 +517,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "14/12/2026 11:49",
-            "apiOkAt": "2026-12-14T11:49:39",
+            "syncedAt": "14/12/2026 12:19",
+            "apiOkAt": "2026-12-14T12:19:38",
             "publicCheck": {
               "followers": 2,
               "likes": 40,
               "posts": 3,
               "views": null,
-              "checkedAt": "14/12/2026 11:50"
+              "checkedAt": "14/12/2026 12:20"
             }
           }
         }
@@ -582,11 +582,11 @@
       "queueTotal": 20,
       "queueLabel": "3/20 dez (1/dia)",
       "social": {
-        "collectedAt": "14/12/2026 às 11:49",
+        "collectedAt": "14/12/2026 às 12:19",
         "totals": {
           "followers": 5,
-          "views": 294,
-          "likes": 27,
+          "views": 324,
+          "likes": 29,
           "comments": 0,
           "posts": 5,
           "onlineCount": 3,
@@ -600,8 +600,8 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 1,
-            "views": 119,
-            "likes": 9,
+            "views": 146,
+            "likes": 10,
             "comments": 0,
             "posts": 2,
             "topContent": [
@@ -609,8 +609,8 @@
                 "id": "cd-A0jyPSbs",
                 "title": "Por que você esquece quase tudo em 24 horas? (Curva de Ebbinghaus) #shorts",
                 "publishedAt": "2026-12-14",
-                "views": 115,
-                "likes": 7,
+                "views": 142,
+                "likes": 8,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=cd-A0jyPSbs"
               },
@@ -624,8 +624,8 @@
                 "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
               }
             ],
-            "syncedAt": "14/12/2026 11:49",
-            "apiOkAt": "2026-12-14T11:49:39"
+            "syncedAt": "14/12/2026 12:19",
+            "apiOkAt": "2026-12-14T12:19:38"
           },
           "instagram": {
             "platform": "instagram",
@@ -634,7 +634,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 3,
-            "views": 174,
+            "views": 175,
             "likes": 16,
             "comments": 0,
             "posts": 2,
@@ -652,15 +652,15 @@
                 "id": "18114838232250834",
                 "title": "🖍️ POR QUE VOCÊ ESQUECE QUASE TUDO EM 24 HORAS? (Curva de Ebbinghaus na Lousa)",
                 "publishedAt": "2026-12-14",
-                "views": 10,
+                "views": 11,
                 "likes": 4,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dg7m3CvKq5U/"
               }
             ],
             "note": "",
-            "syncedAt": "14/12/2026 11:49",
-            "apiOkAt": "2026-12-14T11:49:39"
+            "syncedAt": "14/12/2026 12:19",
+            "apiOkAt": "2026-12-14T12:19:38"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -669,8 +669,8 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 1,
-            "views": 1,
-            "likes": 2,
+            "views": 3,
+            "likes": 3,
             "comments": 0,
             "shares": 0,
             "posts": 1,
@@ -679,15 +679,15 @@
                 "id": "7718872302523256071",
                 "title": "✏️ Já reparou que, quando você era criança, um ano parecia durar uma eternidade — e hoje d",
                 "publishedAt": "2026-12-13",
-                "views": 1,
-                "likes": 2,
+                "views": 3,
+                "likes": 3,
                 "comments": 0,
                 "shares": 0,
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "14/12/2026 11:49",
-            "apiOkAt": "2026-12-14T11:49:39"
+            "syncedAt": "14/12/2026 12:19",
+            "apiOkAt": "2026-12-14T12:19:38"
           }
         }
       },
