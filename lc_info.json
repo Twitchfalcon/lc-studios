@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-14T14:20:08",
-  "updatedAtLabel": "14/12/2026 às 14:20",
+  "updatedAt": "2026-12-14T14:50:04",
+  "updatedAtLabel": "14/12/2026 às 14:50",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-14T14:49:49",
-    "nextSyncLabel": "14:49",
+    "nextSyncAt": "2026-12-14T15:19:19",
+    "nextSyncLabel": "15:19",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 28974,
-    "followers": 112,
-    "likes": 1261,
+    "views": 29146,
+    "followers": 113,
+    "likes": 1271,
     "comments": 14,
     "onlineApis": 9
   },
@@ -39,11 +39,11 @@
       "queueLabel": "29/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "14/12/2026 às 14:19",
+        "collectedAt": "14/12/2026 às 14:49",
         "totals": {
           "followers": 84,
-          "views": 17031,
-          "likes": 843,
+          "views": 17065,
+          "likes": 845,
           "comments": 7,
           "posts": 50,
           "onlineCount": 3,
@@ -57,7 +57,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 20,
-            "views": 6144,
+            "views": 6148,
             "likes": 234,
             "comments": 0,
             "posts": 29,
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "14/12/2026 14:19",
-            "apiOkAt": "2026-12-14T14:19:43"
+            "syncedAt": "14/12/2026 14:49",
+            "apiOkAt": "2026-12-14T14:49:41"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,8 +127,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 49,
-            "views": 9273,
-            "likes": 467,
+            "views": 9303,
+            "likes": 469,
             "comments": 1,
             "posts": 12,
             "topContent": [
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "14/12/2026 14:19",
-            "apiOkAt": "2026-12-14T14:19:43",
+            "syncedAt": "14/12/2026 14:49",
+            "apiOkAt": "2026-12-14T14:49:41",
             "publicCheck": {
               "followers": 49,
               "likes": null,
               "posts": 12,
               "views": null,
-              "checkedAt": "14/12/2026 14:20"
+              "checkedAt": "14/12/2026 14:50"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "14/12/2026 14:19",
-            "apiOkAt": "2026-12-14T14:19:43",
+            "syncedAt": "14/12/2026 14:49",
+            "apiOkAt": "2026-12-14T14:49:41",
             "publicCheck": {
               "followers": 15,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "14/12/2026 14:20"
+              "checkedAt": "14/12/2026 14:50"
             }
           }
         }
@@ -332,11 +332,11 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "14/12/2026 às 14:19",
+        "collectedAt": "14/12/2026 às 14:49",
         "totals": {
           "followers": 23,
-          "views": 11422,
-          "likes": 381,
+          "views": 11508,
+          "likes": 384,
           "comments": 6,
           "posts": 13,
           "onlineCount": 3,
@@ -350,8 +350,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 17,
-            "views": 7444,
-            "likes": 191,
+            "views": 7528,
+            "likes": 193,
             "comments": 2,
             "posts": 5,
             "topContent": [
@@ -359,7 +359,7 @@
                 "id": "s8Upoo8gkQw",
                 "title": "Por que o flamingo nasce cinza?",
                 "publishedAt": "2026-12-11",
-                "views": 2923,
+                "views": 2936,
                 "likes": 56,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=s8Upoo8gkQw"
@@ -395,14 +395,14 @@
                 "id": "2cH6pfMoHzI",
                 "title": "Por que o polvo tem 3 corações (e um deles para quando ele nada)? #shorts",
                 "publishedAt": "2026-12-14",
-                "views": 733,
-                "likes": 32,
+                "views": 804,
+                "likes": 34,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=2cH6pfMoHzI"
               }
             ],
-            "syncedAt": "14/12/2026 14:19",
-            "apiOkAt": "2026-12-14T14:19:43"
+            "syncedAt": "14/12/2026 14:49",
+            "apiOkAt": "2026-12-14T14:49:41"
           },
           "instagram": {
             "platform": "instagram",
@@ -411,8 +411,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 4,
-            "views": 3068,
-            "likes": 150,
+            "views": 3070,
+            "likes": 151,
             "comments": 1,
             "posts": 5,
             "topContent": [
@@ -420,8 +420,8 @@
                 "id": "18100556888134496",
                 "title": "📌 O furo da tampa da caneta não tem nada a ver com a tinta.",
                 "publishedAt": "2026-12-13",
-                "views": 1536,
-                "likes": 62,
+                "views": 1538,
+                "likes": 63,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/Dg43u1Ho47h/"
               },
@@ -463,14 +463,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "14/12/2026 14:19",
-            "apiOkAt": "2026-12-14T14:19:43",
+            "syncedAt": "14/12/2026 14:49",
+            "apiOkAt": "2026-12-14T14:49:41",
             "publicCheck": {
               "followers": 4,
               "likes": null,
               "posts": 5,
               "views": null,
-              "checkedAt": "14/12/2026 14:20"
+              "checkedAt": "14/12/2026 14:50"
             }
           },
           "tiktok": {
@@ -517,14 +517,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "14/12/2026 14:19",
-            "apiOkAt": "2026-12-14T14:19:43",
+            "syncedAt": "14/12/2026 14:49",
+            "apiOkAt": "2026-12-14T14:49:41",
             "publicCheck": {
               "followers": 2,
               "likes": 40,
               "posts": 3,
               "views": null,
-              "checkedAt": "14/12/2026 14:20"
+              "checkedAt": "14/12/2026 14:50"
             }
           }
         }
@@ -582,11 +582,11 @@
       "queueTotal": 20,
       "queueLabel": "3/20 dez (1/dia)",
       "social": {
-        "collectedAt": "14/12/2026 às 14:19",
+        "collectedAt": "14/12/2026 às 14:49",
         "totals": {
-          "followers": 5,
-          "views": 521,
-          "likes": 37,
+          "followers": 6,
+          "views": 573,
+          "likes": 42,
           "comments": 1,
           "posts": 5,
           "onlineCount": 3,
@@ -599,9 +599,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 1,
-            "views": 330,
-            "likes": 18,
+            "followers": 2,
+            "views": 380,
+            "likes": 23,
             "comments": 1,
             "posts": 2,
             "topContent": [
@@ -609,8 +609,8 @@
                 "id": "cd-A0jyPSbs",
                 "title": "Por que você esquece quase tudo em 24 horas? (Curva de Ebbinghaus) #shorts",
                 "publishedAt": "2026-12-14",
-                "views": 326,
-                "likes": 16,
+                "views": 376,
+                "likes": 21,
                 "comments": 1,
                 "url": "https://www.youtube.com/watch?v=cd-A0jyPSbs"
               },
@@ -624,8 +624,8 @@
                 "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
               }
             ],
-            "syncedAt": "14/12/2026 14:19",
-            "apiOkAt": "2026-12-14T14:19:43"
+            "syncedAt": "14/12/2026 14:49",
+            "apiOkAt": "2026-12-14T14:49:41"
           },
           "instagram": {
             "platform": "instagram",
@@ -634,7 +634,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 3,
-            "views": 188,
+            "views": 190,
             "likes": 16,
             "comments": 0,
             "posts": 2,
@@ -652,15 +652,15 @@
                 "id": "18114838232250834",
                 "title": "🖍️ POR QUE VOCÊ ESQUECE QUASE TUDO EM 24 HORAS? (Curva de Ebbinghaus na Lousa)",
                 "publishedAt": "2026-12-14",
-                "views": 24,
+                "views": 26,
                 "likes": 4,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dg7m3CvKq5U/"
               }
             ],
             "note": "",
-            "syncedAt": "14/12/2026 14:19",
-            "apiOkAt": "2026-12-14T14:19:43"
+            "syncedAt": "14/12/2026 14:49",
+            "apiOkAt": "2026-12-14T14:49:41"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -686,8 +686,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "14/12/2026 14:19",
-            "apiOkAt": "2026-12-14T14:19:43"
+            "syncedAt": "14/12/2026 14:49",
+            "apiOkAt": "2026-12-14T14:49:41"
           }
         }
       },
