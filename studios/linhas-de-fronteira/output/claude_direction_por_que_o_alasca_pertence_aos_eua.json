@@ -1,0 +1,482 @@
+{
+  "id": "por_que_o_alasca_pertence_aos_eua",
+  "youtubeTitle": "Por que o Alasca pertence aos EUA?",
+  "playlist": "Curiosidades Geopolíticas",
+  "portrait": {
+    "filename": "seward_cutout.png",
+    "prompt": "19th-century lithograph portrait of William H. Seward on pure white background #FFFFFF"
+  },
+  "thumbnail": {
+    "badge": "RÚSSIA → EUA",
+    "line1": "POR QUE O ALASCA",
+    "line2": "É DOS EUA?",
+    "subline": "A venda de 1867 por US$ 7,2 milhões em ouro"
+  },
+  "narrationSegments": [
+    {
+      "id": "cap1_descoberta",
+      "start": 0.65,
+      "rate": "+0%",
+      "text": "Em 1741, o navegador Vitus Bering cruza as águas geladas do estreito que hoje leva seu nome e planta a bandeira do Império Russo na costa da América. Nas décadas seguintes, caçadores de peles descem pelo arco das Aleutas e fundam o posto de Novo Arcanjo, atual Sitka. Mas o território era remoto demais para sustentar."
+    },
+    {
+      "id": "cap2_virada",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "A dez mil quilômetros dali, em São Petersburgo, a derrota na Guerra da Crimeia esvaziou os cofres do czar Alexandre Segundo. Ele temia perder a colônia de graça para os britânicos do Canadá vizinho. Em 1867, o secretário de Estado americano William Seward viu a chance de transformar uma terra chamada de caixa de gelo na maior pechincha da história."
+    },
+    {
+      "id": "cap3_colonia",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "De volta ao sudeste do Alasca, em Sitka, menos de oitocentos colonos russos administravam um território gigantesco e deficitário. Sem força naval para protegê-lo do Canadá britânico logo ao lado, Moscou decidiu vender antes de perder tudo."
+    },
+    {
+      "id": "cap4_tratado",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "Em trinta de março de 1867, Estados Unidos e Rússia assinaram o tratado de venda por sete milhões e duzentos mil dólares em ouro, cerca de dois centavos por acre. Em outubro, em Sitka, a bandeira russa desceu e a americana subiu, incorporando mais de um milhão e meio de quilômetros quadrados."
+    },
+    {
+      "id": "cap5_ouro",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "Por quase trinta anos, críticos chamaram a compra de loucura de Seward. Mas seguindo os rios para o norte e para o oeste, em 1896 explodiu a corrida do ouro no Klondike, logo seguida pelas praias douradas de Nome. De repente, a terra gelada pagou seu preço centenas de vezes."
+    },
+    {
+      "id": "cap6_impacto",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "No século vinte, subindo até o ártico de Prudhoe Bay, descobriu-se petróleo em escala monumental. E na Guerra Fria, a apenas oitenta e cinco quilômetros da Sibéria, o Alasca virou a sentinela aérea mais estratégica da América, tornando-se em 1959 o quadragésimo nono estado americano."
+    },
+    {
+      "id": "cap7_conclusao",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "Assim, o medo russo de perder uma colônia para Londres deu aos Estados Unidos sua fronteira no Ártico. A chamada loucura de Seward rendeu ouro, petróleo e posição militar no Pacífico Norte. Um cheque de sete milhões que redesenhou o mapa da América do Norte para sempre."
+    }
+  ],
+  "assets": {
+    "documentStamp": "TRATADO · 1867",
+    "documentTitle": "Tratado de Cessão do Alasca",
+    "documentExcerpt": "Sua Majestade o Imperador de Todas as Rússias concorda em ceder aos Estados Unidos todo o território e domínio sobre o continente americano por 7,2 milhões de dólares em ouro.",
+    "documentMeta": "Washington · 30.III.1867 (síntese editorial)"
+  },
+  "acts": {
+    "act1": {
+      "atlasHeader": "ATLAS DO PACÍFICO NORTE · 1741–1867",
+      "regionLabel": "ESTREITO DE BERING",
+      "coordinates": "65°41′N · 168°22′W",
+      "bigYear": "1867",
+      "caption": "Da colônia russa à compra pelos EUA",
+      "callouts": [
+        {
+          "start": 8.0,
+          "end": 22.0,
+          "style": "note",
+          "kicker": "EXPEDIÇÃO DE 1741",
+          "headline": "AMÉRICA RUSSA",
+          "sub": "Postos de peles até Novo Arcanjo (Sitka)",
+          "x": 540,
+          "y": 385,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "initialTag": "CRÍTICOS EM 1867",
+      "initialName": "LOUCURA DE SEWARD",
+      "finalName": "PECHINCHA HISTÓRICA",
+      "roleTag": "WILLIAM H. SEWARD · SECRETÁRIO DE ESTADO DOS EUA"
+    },
+    "act3": {
+      "mapHeader": "ALASCA · RÚSSIA → EUA · 1867",
+      "mapTitle": "A COMPRA DO ALASCA",
+      "legendAttacker": "Império Russo",
+      "legendTerritory": "Alasca (EUA) / Canadá",
+      "legendRoutes": "Rotas russas e ouro",
+      "legendDashed": "Eixo ártico e petróleo",
+      "finalTitle": "US$ 7,2 MILHÕES",
+      "finalSubtitle": "O negócio que redesenhou a América do Norte",
+      "endDocStamp": "49º ESTADO",
+      "endDocTitle": "Estado do Alasca — 1959",
+      "endDocExcerpt": "Após ouro no Klondike, petróleo em Prudhoe Bay e defesa estratégica na Guerra Fria, o Alasca torna-se o maior estado dos Estados Unidos em área.",
+      "endDocMeta": "Washington · 3.I.1959",
+      "yearStart": 1867,
+      "yearEnd": 1959,
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "30 DE MARÇO DE 1867",
+          "headline": "2 CENTAVOS POR ACRE",
+          "sub": "1,5 milhão de km² por US$ 7,2 milhões",
+          "at": "cap4_tratado",
+          "phase": [
+            0.18,
+            0.85
+          ],
+          "x": 520,
+          "y": 385,
+          "rot": -0.012
+        },
+        {
+          "style": "note",
+          "kicker": "1896–1899",
+          "headline": "CORRIDA DO OURO",
+          "sub": "Klondike e Nome multiplicam o valor",
+          "at": "cap5_ouro",
+          "phase": [
+            0.35,
+            0.95
+          ],
+          "x": 500,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "style": "stat",
+          "kicker": "PRUDHOE BAY & GUERRA FRIA",
+          "headline": "85 KM DA RÚSSIA",
+          "sub": "Petróleo ártico e o 49º estado dos EUA (1959)",
+          "at": "cap6_impacto",
+          "phase": [
+            0.3,
+            0.95
+          ],
+          "x": 540,
+          "y": 1310,
+          "rot": -0.008
+        }
+      ]
+    }
+  },
+  "map": {
+    "dataFile": "maps_world.js",
+    "focusCountry": "United States of America",
+    "projection": {
+      "minLon": -179.5,
+      "maxLon": -120.0,
+      "minLat": 48.0,
+      "maxLat": 72.5
+    },
+    "focusPoint": {
+      "lon": -168.5,
+      "lat": 65.6
+    },
+    "camera": {
+      "startLon": -168.5,
+      "startLat": 65.6,
+      "startZoom": 2.8,
+      "focusZoom": 1.85,
+      "act3StartLon": -136.5,
+      "act3StartLat": 57.5,
+      "act3StartZoom": 1.45,
+      "endLon": -152.0,
+      "endLat": 62.5,
+      "endZoom": 0.78
+    },
+    "homelandPolygon": [
+      [
+        -170.0,
+        52.0
+      ],
+      [
+        -130.0,
+        52.0
+      ],
+      [
+        -130.0,
+        71.5
+      ],
+      [
+        -170.0,
+        71.5
+      ]
+    ],
+    "geoJourney": [
+      "Estreito de Bering",
+      "Ilhas Aleutas",
+      "Sitka (Novo Arcanjo)",
+      "Tratado de 1867",
+      "Klondike",
+      "Nome",
+      "Prudhoe Bay",
+      "Alasca completo"
+    ],
+    "mountainBelts": [
+      {
+        "lon": -151.0,
+        "lat": 63.1,
+        "rx": 120,
+        "ry": 35,
+        "rot": -0.25,
+        "label": "Cordilheira do Alasca"
+      },
+      {
+        "lon": -153.0,
+        "lat": 68.2,
+        "rx": 130,
+        "ry": 30,
+        "rot": 0.05,
+        "label": "Montes Brooks"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "Estreito de Bering",
+        "lon": -168.6,
+        "lat": 65.2,
+        "size": 14,
+        "italic": true
+      },
+      {
+        "text": "Mar de Bering",
+        "lon": -170.5,
+        "lat": 58.0,
+        "size": 16,
+        "italic": true
+      },
+      {
+        "text": "Golfo do Alasca",
+        "lon": -146.0,
+        "lat": 57.5,
+        "size": 16,
+        "italic": true
+      },
+      {
+        "text": "Oceano Ártico",
+        "lon": -156.0,
+        "lat": 71.5,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "Rio Yukon",
+        "lon": -154.0,
+        "lat": 64.9,
+        "size": 13,
+        "italic": true
+      }
+    ],
+    "territories": [
+      {
+        "id": "t_russia_chukotka",
+        "label": "Império Russo",
+        "year": "1867",
+        "role": "attacker",
+        "revealDir": "fade",
+        "countries": [
+          "Russia"
+        ],
+        "at": "cap3_colonia",
+        "phase": [
+          0.0,
+          0.25
+        ]
+      },
+      {
+        "id": "t_canada_brit",
+        "label": "Canadá Britânico",
+        "year": "1867",
+        "role": "allied",
+        "revealDir": "fade",
+        "countries": [
+          "Canada"
+        ],
+        "at": "cap3_colonia",
+        "phase": [
+          0.45,
+          0.85
+        ]
+      },
+      {
+        "id": "t_alasca_eua",
+        "label": "Alasca (EUA)",
+        "year": "1867",
+        "role": "attacked",
+        "revealDir": "east",
+        "countries": [
+          "United States of America"
+        ],
+        "clipBounds": {
+          "minLon": -179.9,
+          "maxLon": -129.0,
+          "minLat": 50.0,
+          "maxLat": 72.0
+        },
+        "at": "cap4_tratado",
+        "phase": [
+          0.45,
+          0.95
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "r_bering_sitka",
+        "label": "Expansão russa (1741–1804)",
+        "style": "solid",
+        "points": [
+          [
+            -169.0,
+            65.5
+          ],
+          [
+            -164.0,
+            56.0
+          ],
+          [
+            -152.5,
+            57.8
+          ],
+          [
+            -141.0,
+            59.5
+          ],
+          [
+            -135.33,
+            57.05
+          ]
+        ],
+        "at": "cap3_colonia",
+        "phase": [
+          0.05,
+          0.65
+        ]
+      },
+      {
+        "id": "r_ouro_yukon_nome",
+        "label": "Corrida do ouro (1896–1899)",
+        "style": "solid",
+        "points": [
+          [
+            -135.33,
+            57.05
+          ],
+          [
+            -135.3,
+            59.45
+          ],
+          [
+            -139.43,
+            64.06
+          ],
+          [
+            -147.72,
+            64.84
+          ],
+          [
+            -165.4,
+            64.5
+          ]
+        ],
+        "at": "cap5_ouro",
+        "phase": [
+          0.2,
+          0.88
+        ]
+      },
+      {
+        "id": "r_prudhoe_artico",
+        "label": "Eixo ártico e petróleo",
+        "style": "dashed",
+        "points": [
+          [
+            -165.4,
+            64.5
+          ],
+          [
+            -156.8,
+            68.5
+          ],
+          [
+            -148.4,
+            70.25
+          ]
+        ],
+        "at": "cap6_impacto",
+        "phase": [
+          0.1,
+          0.65
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "Sitka",
+        "lon": -135.33,
+        "lat": 57.05,
+        "major": true,
+        "at": "cap3_colonia",
+        "phase": 0.15
+      },
+      {
+        "name": "Anchorage",
+        "lon": -149.9,
+        "lat": 61.22,
+        "major": true,
+        "at": "cap4_tratado",
+        "phase": 0.65
+      },
+      {
+        "name": "Klondike",
+        "lon": -139.43,
+        "lat": 64.06,
+        "major": false,
+        "at": "cap5_ouro",
+        "phase": 0.42
+      },
+      {
+        "name": "Nome",
+        "lon": -165.4,
+        "lat": 64.5,
+        "major": false,
+        "at": "cap5_ouro",
+        "phase": 0.72
+      },
+      {
+        "name": "Prudhoe Bay",
+        "lon": -148.4,
+        "lat": 70.25,
+        "major": true,
+        "at": "cap6_impacto",
+        "phase": 0.25
+      }
+    ],
+    "cameraWaypoints": [
+      {
+        "at": "cap3_colonia",
+        "phase": 0.0,
+        "lon": -136.5,
+        "lat": 57.5,
+        "zoom": 1.45
+      },
+      {
+        "at": "cap4_tratado",
+        "phase": 0.35,
+        "lon": -145.0,
+        "lat": 60.5,
+        "zoom": 1.15
+      },
+      {
+        "followRoute": "r_ouro_yukon_nome",
+        "zoom": 1.0
+      },
+      {
+        "at": "cap6_impacto",
+        "phase": 0.3,
+        "lon": -152.0,
+        "lat": 66.5,
+        "zoom": 0.88
+      },
+      {
+        "at": "cap7_conclusao",
+        "phase": 0.3,
+        "lon": -152.0,
+        "lat": 62.5,
+        "zoom": 0.76
+      }
+    ]
+  },
+  "youtubeDescription": "TÍTULOS SUGERIDOS:\n1. Por que o Alasca pertence aos EUA?\n2. Como a Rússia vendeu o Alasca por US$ 7,2 milhões em ouro\n3. A \"Loucura de Seward\" que virou ouro, petróleo e fronteira na Guerra Fria\n\n====================================================================\nDESCRIÇÃO BASE:\n====================================================================\n\nEm 1867, a Rússia vendeu um território maior que duas vezes o Texas aos Estados Unidos por cerca de 2 centavos o acre. Na época, muita gente chamou o negócio de loucura.\n\nNeste episódio do Linhas de Fronteira, vemos no mapa por que o Alasca pertence aos EUA:\n\n• A chegada russa pelo Estreito de Bering com Vitus Bering (1741) e a colônia de Novo Arcanjo (atual Sitka)\n• Como a derrota na Guerra da Crimeia deixou o czar Alexandre II sem recursos para defender o Alasca do Canadá britânico\n• O Tratado de 30 de março de 1867: 1,5 milhão de km² por US$ 7,2 milhões em ouro\n• A virada com a corrida do ouro no Klondike e em Nome (1896–1899)\n• Petróleo em Prudhoe Bay, valor estratégico a 85 km da Sibéria na Guerra Fria e a entrada como 49º estado em 1959\n\nO medo de perder uma colônia distante para o Império Britânico acabou redesenhando para sempre o mapa da América do Norte.\n\n📍 Linhas de Fronteira: guerras, impérios e geopolítica explicados em mapas.\n👉 Inscreva-se no canal e ative o sininho para acompanhar os episódios diários de Curiosidades Geopolíticas.\n💬 Você achava que o Alasca sempre foi americano? Comente aqui!\n\n#Alasca #EstadosUnidos #Rússia #Geopolítica #História #Mapas #CuriosidadesGeopolíticas #LinhasDeFronteira #Shorts"
+}
