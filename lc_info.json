@@ -1,24 +1,22 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-14T08:50:00",
-  "updatedAtLabel": "14/12/2026 às 08:50",
+  "updatedAt": "2026-12-14T08:57:31",
+  "updatedAtLabel": "14/12/2026 às 08:57",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-14T09:19:19",
-    "nextSyncLabel": "09:19",
-    "lastTrigger": "agendado",
-    "onDemand": true
+    "nextSyncAt": "2026-12-14T09:27:31",
+    "nextSyncLabel": "09:27"
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 27657,
-    "followers": 107,
+    "views": 27659,
+    "followers": 106,
     "likes": 1185,
     "comments": 13,
     "onlineApis": 9
@@ -32,14 +30,14 @@
       "style": "Editorial Vox · Mapas Reais 2.5D",
       "format": "9:16 Full HD · 30fps",
       "voiceSystem": "PT-BR Neural (Antonio) + Trilha & SFX",
-      "videosReady": 32,
-      "totalDurationSec": 3294.4,
-      "queueDone": 28,
+      "videosReady": 33,
+      "totalDurationSec": 3424.8,
+      "queueDone": 29,
       "queueTotal": 92,
-      "queueLabel": "28/92 calendário",
+      "queueLabel": "29/92 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "14/12/2026 às 08:49",
+        "collectedAt": "14/12/2026 às 08:57",
         "totals": {
           "followers": 83,
           "views": 16835,
@@ -117,8 +115,7 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "14/12/2026 08:49",
-            "apiOkAt": "2026-12-14T08:49:37"
+            "syncedAt": "14/12/2026 08:57"
           },
           "instagram": {
             "platform": "instagram",
@@ -188,15 +185,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "14/12/2026 08:49",
-            "apiOkAt": "2026-12-14T08:49:37",
-            "publicCheck": {
-              "followers": 49,
-              "likes": null,
-              "posts": 10,
-              "views": null,
-              "checkedAt": "14/12/2026 08:50"
-            }
+            "syncedAt": "14/12/2026 08:57"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -272,19 +261,17 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "14/12/2026 08:49",
-            "apiOkAt": "2026-12-14T08:49:37",
-            "publicCheck": {
-              "followers": 15,
-              "likes": 142,
-              "posts": 9,
-              "views": null,
-              "checkedAt": "14/12/2026 08:50"
-            }
+            "syncedAt": "14/12/2026 08:57"
           }
         }
       },
       "recentEpisodes": [
+        {
+          "id": "imperio_japones",
+          "title": "Como surgiu o Império Japonês",
+          "duration": 130.42,
+          "sizeLabel": "159.02 MB"
+        },
         {
           "id": "por_que_o_alasca_pertence_aos_eua",
           "title": "Por que o Alasca pertence aos EUA?",
@@ -308,12 +295,6 @@
           "title": "Como foi a divisão da Coreia",
           "duration": 98.78,
           "sizeLabel": "117.45 MB"
-        },
-        {
-          "id": "guerra_dos_seis_dias",
-          "title": "Guerra dos Seis Dias (1967)",
-          "duration": 131.15,
-          "sizeLabel": "96.27 MB"
         }
       ]
     },
@@ -332,10 +313,10 @@
       "queueTotal": 20,
       "queueLabel": "20 ideias no backlog",
       "social": {
-        "collectedAt": "14/12/2026 às 08:49",
+        "collectedAt": "14/12/2026 às 08:57",
         "totals": {
           "followers": 19,
-          "views": 10653,
+          "views": 10655,
           "likes": 347,
           "comments": 6,
           "posts": 11,
@@ -350,7 +331,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 13,
-            "views": 6696,
+            "views": 6698,
             "likes": 160,
             "comments": 2,
             "posts": 4,
@@ -359,7 +340,7 @@
                 "id": "s8Upoo8gkQw",
                 "title": "Por que o flamingo nasce cinza?",
                 "publishedAt": "2026-12-11",
-                "views": 2905,
+                "views": 2907,
                 "likes": 56,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=s8Upoo8gkQw"
@@ -392,8 +373,7 @@
                 "url": "https://www.youtube.com/watch?v=YgV527E-ORI"
               }
             ],
-            "syncedAt": "14/12/2026 08:49",
-            "apiOkAt": "2026-12-14T08:49:37"
+            "syncedAt": "14/12/2026 08:57"
           },
           "instagram": {
             "platform": "instagram",
@@ -445,15 +425,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "14/12/2026 08:49",
-            "apiOkAt": "2026-12-14T08:49:37",
-            "publicCheck": {
-              "followers": 3,
-              "likes": null,
-              "posts": 4,
-              "views": null,
-              "checkedAt": "14/12/2026 08:50"
-            }
+            "syncedAt": "14/12/2026 08:57"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -499,15 +471,7 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "14/12/2026 08:49",
-            "apiOkAt": "2026-12-14T08:49:37",
-            "publicCheck": {
-              "followers": 2,
-              "likes": 41,
-              "posts": 3,
-              "views": null,
-              "checkedAt": "14/12/2026 08:50"
-            }
+            "syncedAt": "14/12/2026 08:57"
           }
         }
       },
@@ -557,9 +521,9 @@
       "queueTotal": 20,
       "queueLabel": "2/20 dez (1/dia)",
       "social": {
-        "collectedAt": "14/12/2026 às 08:49",
+        "collectedAt": "14/12/2026 às 08:57",
         "totals": {
-          "followers": 5,
+          "followers": 4,
           "views": 169,
           "likes": 16,
           "comments": 0,
@@ -574,7 +538,7 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 1,
+            "followers": 0,
             "views": 4,
             "likes": 2,
             "comments": 0,
@@ -590,8 +554,7 @@
                 "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
               }
             ],
-            "syncedAt": "14/12/2026 08:49",
-            "apiOkAt": "2026-12-14T08:49:37"
+            "syncedAt": "14/12/2026 08:57"
           },
           "instagram": {
             "platform": "instagram",
@@ -616,8 +579,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "14/12/2026 08:49",
-            "apiOkAt": "2026-12-14T08:49:37"
+            "syncedAt": "14/12/2026 08:57"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -643,8 +605,7 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "14/12/2026 08:49",
-            "apiOkAt": "2026-12-14T08:49:37"
+            "syncedAt": "14/12/2026 08:57"
           }
         }
       },

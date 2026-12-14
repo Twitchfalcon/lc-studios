@@ -1,0 +1,2223 @@
+{
+  "id": "imperio_japones",
+  "title": "Como surgiu o Império Japonês",
+  "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+  "duration": 130.42,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitles": {
+    "enabled": true
+  },
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#F5F0E4",
+    "land": "#E3DAC4",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "Em 1853, navios negros americanos entram na baía de Edo e obrigam o Japão fechado dos xoguns a abrir seus portos. Humilhada por tratados desiguais, uma geração de samurais derruba o xogunato em 1868 e devolve o poder ao jovem imperador Meiji. Em poucas décadas, o país troca espadas por ferrovias, fábricas e uma marinha moderna. Para não ser fatiado pelas potências ocidentais como a China vizinha, o Japão decidiu adotar o mesmo jogo imperial. O lema era país rico, exército forte. O arquipélago que vivia isolado do mundo preparava-se para se tornar o Império do Japão. Saindo de suas ilhas rumo ao continente, o Japão vence a China em 1895 e toma a ilha de Taiwan. Dez anos depois, choca o mundo ao derrotar a Rússia no mar e na Manchúria, anexando a península da Coreia em 1910. Seguindo da Coreia para o norte, em 1931 o exército japonês ocupa a Manchúria em busca de carvão e aço. Em 1937, avança para o sul sobre Pequim, Xangai e Nanquim, mergulhando toda a costa chinesa numa guerra brutal. Bloqueado pelo embargo americano de petróleo, o império olha para o sudeste asiático. Em dezembro de 1941, ataca Pearl Harbor e, em poucos meses, desce pelas Filipinas, Indochina, Malásia e Indonésia até as portas da Índia e da Austrália. No auge em 1942, Tóquio dominava mais de sete milhões de quilômetros quadrados e cerca de quatrocentos milhões de pessoas. Mas a guerra no Pacífico virou após Midway, e em agosto de 1945 as bombas atômicas em Hiroshima e Nagasaki forçaram a rendição. Assim terminou o Império do Japão. Reduzido de volta às suas ilhas originais e sob uma constituição pacifista, o país reconstruiu sua força pela indústria e pelo comércio, não mais pelas armas. Em menos de um século, foi do isolamento feudal ao apogeu e à queda de um império.",
+    "voice": "pt-BR-AntonioNeural",
+    "rate": "+0%",
+    "pitch": "-2Hz",
+    "leadIn": 0.65,
+    "autoDuration": true,
+    "segments": [
+      {
+        "id": "cap1_isolamento",
+        "start": 0.65,
+        "rate": "+0%",
+        "text": "Em 1853, navios negros americanos entram na baía de Edo e obrigam o Japão fechado dos xoguns a abrir seus portos. Humilhada por tratados desiguais, uma geração de samurais derruba o xogunato em 1868 e devolve o poder ao jovem imperador Meiji. Em poucas décadas, o país troca espadas por ferrovias, fábricas e uma marinha moderna."
+      },
+      {
+        "id": "cap2_virada",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Para não ser fatiado pelas potências ocidentais como a China vizinha, o Japão decidiu adotar o mesmo jogo imperial. O lema era país rico, exército forte. O arquipélago que vivia isolado do mundo preparava-se para se tornar o Império do Japão."
+      },
+      {
+        "id": "cap3_primeiras_guerras",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Saindo de suas ilhas rumo ao continente, o Japão vence a China em 1895 e toma a ilha de Taiwan. Dez anos depois, choca o mundo ao derrotar a Rússia no mar e na Manchúria, anexando a península da Coreia em 1910."
+      },
+      {
+        "id": "cap4_manchuria_china",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Seguindo da Coreia para o norte, em 1931 o exército japonês ocupa a Manchúria em busca de carvão e aço. Em 1937, avança para o sul sobre Pequim, Xangai e Nanquim, mergulhando toda a costa chinesa numa guerra brutal."
+      },
+      {
+        "id": "cap5_pacifico",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Bloqueado pelo embargo americano de petróleo, o império olha para o sudeste asiático. Em dezembro de 1941, ataca Pearl Harbor e, em poucos meses, desce pelas Filipinas, Indochina, Malásia e Indonésia até as portas da Índia e da Austrália."
+      },
+      {
+        "id": "cap6_impacto",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "No auge em 1942, Tóquio dominava mais de sete milhões de quilômetros quadrados e cerca de quatrocentos milhões de pessoas. Mas a guerra no Pacífico virou após Midway, e em agosto de 1945 as bombas atômicas em Hiroshima e Nagasaki forçaram a rendição."
+      },
+      {
+        "id": "cap7_conclusao",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Assim terminou o Império do Japão. Reduzido de volta às suas ilhas originais e sob uma constituição pacifista, o país reconstruiu sua força pela indústria e pelo comércio, não mais pelas armas. Em menos de um século, foi do isolamento feudal ao apogeu e à queda de um império."
+      }
+    ],
+    "audioFile": "assets/audio/imperio_japones_narration.mp3",
+    "mixAudioFile": "assets/audio/imperio_japones_mix.mp3",
+    "voiceEnd": 127.274,
+    "wordTimings": [
+      {
+        "word": "Em",
+        "start": 0.75,
+        "end": 1.375
+      },
+      {
+        "word": "1853",
+        "start": 1.375,
+        "end": 2.625
+      },
+      {
+        "word": "navios",
+        "start": 2.887,
+        "end": 3.35
+      },
+      {
+        "word": "negros",
+        "start": 3.362,
+        "end": 3.662
+      },
+      {
+        "word": "americanos",
+        "start": 3.675,
+        "end": 4.312
+      },
+      {
+        "word": "entram",
+        "start": 4.325,
+        "end": 4.663
+      },
+      {
+        "word": "na",
+        "start": 4.675,
+        "end": 4.763
+      },
+      {
+        "word": "baía",
+        "start": 4.775,
+        "end": 5.137
+      },
+      {
+        "word": "de",
+        "start": 5.15,
+        "end": 5.288
+      },
+      {
+        "word": "Edo",
+        "start": 5.3,
+        "end": 5.538
+      },
+      {
+        "word": "e",
+        "start": 5.55,
+        "end": 5.6
+      },
+      {
+        "word": "obrigam",
+        "start": 5.613,
+        "end": 6.075
+      },
+      {
+        "word": "o",
+        "start": 6.088,
+        "end": 6.137
+      },
+      {
+        "word": "Japão",
+        "start": 6.15,
+        "end": 6.538
+      },
+      {
+        "word": "fechado",
+        "start": 6.55,
+        "end": 7.038
+      },
+      {
+        "word": "dos",
+        "start": 7.05,
+        "end": 7.238
+      },
+      {
+        "word": "xoguns",
+        "start": 7.25,
+        "end": 7.588
+      },
+      {
+        "word": "a",
+        "start": 7.6,
+        "end": 7.688
+      },
+      {
+        "word": "abrir",
+        "start": 7.7,
+        "end": 7.975
+      },
+      {
+        "word": "seus",
+        "start": 7.988,
+        "end": 8.238
+      },
+      {
+        "word": "portos",
+        "start": 8.25,
+        "end": 8.812
+      },
+      {
+        "word": "Humilhada",
+        "start": 9.675,
+        "end": 10.212
+      },
+      {
+        "word": "por",
+        "start": 10.225,
+        "end": 10.35
+      },
+      {
+        "word": "tratados",
+        "start": 10.363,
+        "end": 10.85
+      },
+      {
+        "word": "desiguais",
+        "start": 10.863,
+        "end": 11.5
+      },
+      {
+        "word": "uma",
+        "start": 11.863,
+        "end": 12.013
+      },
+      {
+        "word": "geração",
+        "start": 12.025,
+        "end": 12.5
+      },
+      {
+        "word": "de",
+        "start": 12.513,
+        "end": 12.613
+      },
+      {
+        "word": "samurais",
+        "start": 12.625,
+        "end": 13.125
+      },
+      {
+        "word": "derruba",
+        "start": 13.138,
+        "end": 13.525
+      },
+      {
+        "word": "o",
+        "start": 13.537,
+        "end": 13.562
+      },
+      {
+        "word": "xogunato",
+        "start": 13.575,
+        "end": 14.138
+      },
+      {
+        "word": "em",
+        "start": 14.15,
+        "end": 14.708
+      },
+      {
+        "word": "1868",
+        "start": 14.708,
+        "end": 15.825
+      },
+      {
+        "word": "e",
+        "start": 15.838,
+        "end": 15.85
+      },
+      {
+        "word": "devolve",
+        "start": 15.863,
+        "end": 16.312
+      },
+      {
+        "word": "o",
+        "start": 16.325,
+        "end": 16.363
+      },
+      {
+        "word": "poder",
+        "start": 16.375,
+        "end": 16.675
+      },
+      {
+        "word": "ao",
+        "start": 16.688,
+        "end": 16.775
+      },
+      {
+        "word": "jovem",
+        "start": 16.787,
+        "end": 17.2
+      },
+      {
+        "word": "imperador",
+        "start": 17.212,
+        "end": 17.712
+      },
+      {
+        "word": "Meiji",
+        "start": 17.725,
+        "end": 18.162
+      },
+      {
+        "word": "Em",
+        "start": 19.025,
+        "end": 19.225
+      },
+      {
+        "word": "poucas",
+        "start": 19.237,
+        "end": 19.625
+      },
+      {
+        "word": "décadas",
+        "start": 19.638,
+        "end": 20.15
+      },
+      {
+        "word": "o",
+        "start": 20.388,
+        "end": 20.462
+      },
+      {
+        "word": "país",
+        "start": 20.475,
+        "end": 20.838
+      },
+      {
+        "word": "troca",
+        "start": 20.85,
+        "end": 21.138
+      },
+      {
+        "word": "espadas",
+        "start": 21.15,
+        "end": 21.6
+      },
+      {
+        "word": "por",
+        "start": 21.612,
+        "end": 21.762
+      },
+      {
+        "word": "ferrovias",
+        "start": 21.775,
+        "end": 22.537
+      },
+      {
+        "word": "fábricas",
+        "start": 22.8,
+        "end": 23.275
+      },
+      {
+        "word": "e",
+        "start": 23.287,
+        "end": 23.412
+      },
+      {
+        "word": "uma",
+        "start": 23.425,
+        "end": 23.575
+      },
+      {
+        "word": "marinha",
+        "start": 23.588,
+        "end": 23.95
+      },
+      {
+        "word": "moderna",
+        "start": 23.962,
+        "end": 24.525
+      },
+      {
+        "word": "Para",
+        "start": 25.334,
+        "end": 25.534
+      },
+      {
+        "word": "não",
+        "start": 25.546,
+        "end": 25.697
+      },
+      {
+        "word": "ser",
+        "start": 25.709,
+        "end": 25.896
+      },
+      {
+        "word": "fatiado",
+        "start": 25.909,
+        "end": 26.472
+      },
+      {
+        "word": "pelas",
+        "start": 26.484,
+        "end": 26.722
+      },
+      {
+        "word": "potências",
+        "start": 26.734,
+        "end": 27.196
+      },
+      {
+        "word": "ocidentais",
+        "start": 27.209,
+        "end": 27.959
+      },
+      {
+        "word": "como",
+        "start": 27.971,
+        "end": 28.159
+      },
+      {
+        "word": "a",
+        "start": 28.172,
+        "end": 28.209
+      },
+      {
+        "word": "China",
+        "start": 28.221,
+        "end": 28.559
+      },
+      {
+        "word": "vizinha",
+        "start": 28.571,
+        "end": 29.009
+      },
+      {
+        "word": "o",
+        "start": 29.346,
+        "end": 29.409
+      },
+      {
+        "word": "Japão",
+        "start": 29.422,
+        "end": 29.796
+      },
+      {
+        "word": "decidiu",
+        "start": 29.809,
+        "end": 30.234
+      },
+      {
+        "word": "adotar",
+        "start": 30.247,
+        "end": 30.647
+      },
+      {
+        "word": "o",
+        "start": 30.659,
+        "end": 30.709
+      },
+      {
+        "word": "mesmo",
+        "start": 30.721,
+        "end": 31.109
+      },
+      {
+        "word": "jogo",
+        "start": 31.122,
+        "end": 31.409
+      },
+      {
+        "word": "imperial",
+        "start": 31.422,
+        "end": 31.959
+      },
+      {
+        "word": "O",
+        "start": 32.822,
+        "end": 32.934
+      },
+      {
+        "word": "lema",
+        "start": 32.947,
+        "end": 33.259
+      },
+      {
+        "word": "era",
+        "start": 33.271,
+        "end": 33.434
+      },
+      {
+        "word": "país",
+        "start": 33.447,
+        "end": 33.759
+      },
+      {
+        "word": "rico",
+        "start": 33.771,
+        "end": 34.134
+      },
+      {
+        "word": "exército",
+        "start": 34.359,
+        "end": 34.972
+      },
+      {
+        "word": "forte",
+        "start": 34.984,
+        "end": 35.484
+      },
+      {
+        "word": "O",
+        "start": 36.347,
+        "end": 36.459
+      },
+      {
+        "word": "arquipélago",
+        "start": 36.472,
+        "end": 37.197
+      },
+      {
+        "word": "que",
+        "start": 37.209,
+        "end": 37.296
+      },
+      {
+        "word": "vivia",
+        "start": 37.309,
+        "end": 37.571
+      },
+      {
+        "word": "isolado",
+        "start": 37.584,
+        "end": 38.046
+      },
+      {
+        "word": "do",
+        "start": 38.059,
+        "end": 38.159
+      },
+      {
+        "word": "mundo",
+        "start": 38.172,
+        "end": 38.509
+      },
+      {
+        "word": "preparava-se",
+        "start": 38.521,
+        "end": 39.209
+      },
+      {
+        "word": "para",
+        "start": 39.222,
+        "end": 39.409
+      },
+      {
+        "word": "se",
+        "start": 39.422,
+        "end": 39.559
+      },
+      {
+        "word": "tornar",
+        "start": 39.572,
+        "end": 39.959
+      },
+      {
+        "word": "o",
+        "start": 39.972,
+        "end": 40.009
+      },
+      {
+        "word": "Império",
+        "start": 40.021,
+        "end": 40.434
+      },
+      {
+        "word": "do",
+        "start": 40.447,
+        "end": 40.534
+      },
+      {
+        "word": "Japão",
+        "start": 40.546,
+        "end": 40.984
+      },
+      {
+        "word": "Saindo",
+        "start": 41.775,
+        "end": 42.325
+      },
+      {
+        "word": "de",
+        "start": 42.337,
+        "end": 42.45
+      },
+      {
+        "word": "suas",
+        "start": 42.462,
+        "end": 42.7
+      },
+      {
+        "word": "ilhas",
+        "start": 42.713,
+        "end": 43.113
+      },
+      {
+        "word": "rumo",
+        "start": 43.125,
+        "end": 43.375
+      },
+      {
+        "word": "ao",
+        "start": 43.387,
+        "end": 43.475
+      },
+      {
+        "word": "continente",
+        "start": 43.487,
+        "end": 44.15
+      },
+      {
+        "word": "o",
+        "start": 44.487,
+        "end": 44.55
+      },
+      {
+        "word": "Japão",
+        "start": 44.563,
+        "end": 44.987
+      },
+      {
+        "word": "vence",
+        "start": 45.0,
+        "end": 45.3
+      },
+      {
+        "word": "a",
+        "start": 45.313,
+        "end": 45.35
+      },
+      {
+        "word": "China",
+        "start": 45.363,
+        "end": 45.637
+      },
+      {
+        "word": "em",
+        "start": 45.65,
+        "end": 46.196
+      },
+      {
+        "word": "1895",
+        "start": 46.196,
+        "end": 47.287
+      },
+      {
+        "word": "e",
+        "start": 47.3,
+        "end": 47.388
+      },
+      {
+        "word": "toma",
+        "start": 47.4,
+        "end": 47.613
+      },
+      {
+        "word": "a",
+        "start": 47.625,
+        "end": 47.675
+      },
+      {
+        "word": "ilha",
+        "start": 47.688,
+        "end": 47.9
+      },
+      {
+        "word": "de",
+        "start": 47.912,
+        "end": 48.025
+      },
+      {
+        "word": "Taiwan",
+        "start": 48.037,
+        "end": 48.475
+      },
+      {
+        "word": "Dez",
+        "start": 49.337,
+        "end": 49.575
+      },
+      {
+        "word": "anos",
+        "start": 49.587,
+        "end": 49.937
+      },
+      {
+        "word": "depois",
+        "start": 49.95,
+        "end": 50.462
+      },
+      {
+        "word": "choca",
+        "start": 50.725,
+        "end": 51.05
+      },
+      {
+        "word": "o",
+        "start": 51.062,
+        "end": 51.075
+      },
+      {
+        "word": "mundo",
+        "start": 51.087,
+        "end": 51.412
+      },
+      {
+        "word": "ao",
+        "start": 51.425,
+        "end": 51.525
+      },
+      {
+        "word": "derrotar",
+        "start": 51.538,
+        "end": 51.987
+      },
+      {
+        "word": "a",
+        "start": 52.0,
+        "end": 52.05
+      },
+      {
+        "word": "Rússia",
+        "start": 52.062,
+        "end": 52.4
+      },
+      {
+        "word": "no",
+        "start": 52.413,
+        "end": 52.513
+      },
+      {
+        "word": "mar",
+        "start": 52.525,
+        "end": 52.75
+      },
+      {
+        "word": "e",
+        "start": 52.763,
+        "end": 52.788
+      },
+      {
+        "word": "na",
+        "start": 52.8,
+        "end": 52.888
+      },
+      {
+        "word": "Manchúria",
+        "start": 52.9,
+        "end": 53.425
+      },
+      {
+        "word": "anexando",
+        "start": 53.788,
+        "end": 54.313
+      },
+      {
+        "word": "a",
+        "start": 54.325,
+        "end": 54.375
+      },
+      {
+        "word": "península",
+        "start": 54.388,
+        "end": 54.925
+      },
+      {
+        "word": "da",
+        "start": 54.937,
+        "end": 55.037
+      },
+      {
+        "word": "Coreia",
+        "start": 55.05,
+        "end": 55.413
+      },
+      {
+        "word": "em",
+        "start": 55.425,
+        "end": 55.9
+      },
+      {
+        "word": "1910",
+        "start": 55.9,
+        "end": 56.85
+      },
+      {
+        "word": "Seguindo",
+        "start": 57.636,
+        "end": 58.224
+      },
+      {
+        "word": "da",
+        "start": 58.236,
+        "end": 58.336
+      },
+      {
+        "word": "Coreia",
+        "start": 58.348,
+        "end": 58.711
+      },
+      {
+        "word": "para",
+        "start": 58.724,
+        "end": 58.873
+      },
+      {
+        "word": "o",
+        "start": 58.886,
+        "end": 58.911
+      },
+      {
+        "word": "norte",
+        "start": 58.923,
+        "end": 59.336
+      },
+      {
+        "word": "em",
+        "start": 59.574,
+        "end": 60.028
+      },
+      {
+        "word": "1931",
+        "start": 60.028,
+        "end": 60.936
+      },
+      {
+        "word": "o",
+        "start": 60.949,
+        "end": 61.011
+      },
+      {
+        "word": "exército",
+        "start": 61.023,
+        "end": 61.511
+      },
+      {
+        "word": "japonês",
+        "start": 61.523,
+        "end": 61.974
+      },
+      {
+        "word": "ocupa",
+        "start": 61.986,
+        "end": 62.386
+      },
+      {
+        "word": "a",
+        "start": 62.398,
+        "end": 62.424
+      },
+      {
+        "word": "Manchúria",
+        "start": 62.436,
+        "end": 62.911
+      },
+      {
+        "word": "em",
+        "start": 62.924,
+        "end": 63.036
+      },
+      {
+        "word": "busca",
+        "start": 63.049,
+        "end": 63.461
+      },
+      {
+        "word": "de",
+        "start": 63.474,
+        "end": 63.573
+      },
+      {
+        "word": "carvão",
+        "start": 63.586,
+        "end": 64.023
+      },
+      {
+        "word": "e",
+        "start": 64.036,
+        "end": 64.098
+      },
+      {
+        "word": "aço",
+        "start": 64.111,
+        "end": 64.486
+      },
+      {
+        "word": "Em",
+        "start": 65.348,
+        "end": 65.907
+      },
+      {
+        "word": "1937",
+        "start": 65.907,
+        "end": 67.024
+      },
+      {
+        "word": "avança",
+        "start": 67.274,
+        "end": 67.786
+      },
+      {
+        "word": "para",
+        "start": 67.798,
+        "end": 67.961
+      },
+      {
+        "word": "o",
+        "start": 67.974,
+        "end": 67.999
+      },
+      {
+        "word": "sul",
+        "start": 68.011,
+        "end": 68.236
+      },
+      {
+        "word": "sobre",
+        "start": 68.249,
+        "end": 68.511
+      },
+      {
+        "word": "Pequim",
+        "start": 68.524,
+        "end": 68.936
+      },
+      {
+        "word": "Xangai",
+        "start": 69.211,
+        "end": 69.686
+      },
+      {
+        "word": "e",
+        "start": 69.698,
+        "end": 69.724
+      },
+      {
+        "word": "Nanquim",
+        "start": 69.736,
+        "end": 70.173
+      },
+      {
+        "word": "mergulhando",
+        "start": 70.486,
+        "end": 71.086
+      },
+      {
+        "word": "toda",
+        "start": 71.098,
+        "end": 71.386
+      },
+      {
+        "word": "a",
+        "start": 71.399,
+        "end": 71.449
+      },
+      {
+        "word": "costa",
+        "start": 71.461,
+        "end": 71.799
+      },
+      {
+        "word": "chinesa",
+        "start": 71.811,
+        "end": 72.286
+      },
+      {
+        "word": "numa",
+        "start": 72.298,
+        "end": 72.511
+      },
+      {
+        "word": "guerra",
+        "start": 72.524,
+        "end": 72.799
+      },
+      {
+        "word": "brutal",
+        "start": 72.811,
+        "end": 73.249
+      },
+      {
+        "word": "Bloqueado",
+        "start": 74.024,
+        "end": 74.699
+      },
+      {
+        "word": "pelo",
+        "start": 74.711,
+        "end": 74.899
+      },
+      {
+        "word": "embargo",
+        "start": 74.912,
+        "end": 75.287
+      },
+      {
+        "word": "americano",
+        "start": 75.299,
+        "end": 75.824
+      },
+      {
+        "word": "de",
+        "start": 75.837,
+        "end": 75.937
+      },
+      {
+        "word": "petróleo",
+        "start": 75.949,
+        "end": 76.436
+      },
+      {
+        "word": "o",
+        "start": 76.712,
+        "end": 76.787
+      },
+      {
+        "word": "império",
+        "start": 76.799,
+        "end": 77.212
+      },
+      {
+        "word": "olha",
+        "start": 77.224,
+        "end": 77.499
+      },
+      {
+        "word": "para",
+        "start": 77.511,
+        "end": 77.661
+      },
+      {
+        "word": "o",
+        "start": 77.674,
+        "end": 77.699
+      },
+      {
+        "word": "sudeste",
+        "start": 77.712,
+        "end": 78.174
+      },
+      {
+        "word": "asiático",
+        "start": 78.187,
+        "end": 78.736
+      },
+      {
+        "word": "Em",
+        "start": 79.599,
+        "end": 79.711
+      },
+      {
+        "word": "dezembro",
+        "start": 79.724,
+        "end": 80.261
+      },
+      {
+        "word": "de",
+        "start": 80.274,
+        "end": 80.374
+      },
+      {
+        "word": "1941",
+        "start": 80.387,
+        "end": 81.724
+      },
+      {
+        "word": "ataca",
+        "start": 82.024,
+        "end": 82.424
+      },
+      {
+        "word": "Pearl",
+        "start": 82.436,
+        "end": 82.674
+      },
+      {
+        "word": "Harbor",
+        "start": 82.686,
+        "end": 83.124
+      },
+      {
+        "word": "e",
+        "start": 83.137,
+        "end": 83.187
+      },
+      {
+        "word": "em",
+        "start": 83.424,
+        "end": 83.574
+      },
+      {
+        "word": "poucos",
+        "start": 83.586,
+        "end": 83.999
+      },
+      {
+        "word": "meses",
+        "start": 84.012,
+        "end": 84.474
+      },
+      {
+        "word": "desce",
+        "start": 84.686,
+        "end": 85.011
+      },
+      {
+        "word": "pelas",
+        "start": 85.024,
+        "end": 85.274
+      },
+      {
+        "word": "Filipinas",
+        "start": 85.287,
+        "end": 85.924
+      },
+      {
+        "word": "Indochina",
+        "start": 86.186,
+        "end": 86.799
+      },
+      {
+        "word": "Malásia",
+        "start": 87.099,
+        "end": 87.649
+      },
+      {
+        "word": "e",
+        "start": 87.662,
+        "end": 87.687
+      },
+      {
+        "word": "Indonésia",
+        "start": 87.699,
+        "end": 88.211
+      },
+      {
+        "word": "até",
+        "start": 88.224,
+        "end": 88.399
+      },
+      {
+        "word": "as",
+        "start": 88.412,
+        "end": 88.537
+      },
+      {
+        "word": "portas",
+        "start": 88.549,
+        "end": 88.912
+      },
+      {
+        "word": "da",
+        "start": 88.924,
+        "end": 89.074
+      },
+      {
+        "word": "Índia",
+        "start": 89.086,
+        "end": 89.411
+      },
+      {
+        "word": "e",
+        "start": 89.424,
+        "end": 89.461
+      },
+      {
+        "word": "da",
+        "start": 89.474,
+        "end": 89.537
+      },
+      {
+        "word": "Austrália",
+        "start": 89.549,
+        "end": 90.149
+      },
+      {
+        "word": "No",
+        "start": 90.962,
+        "end": 91.137
+      },
+      {
+        "word": "auge",
+        "start": 91.149,
+        "end": 91.412
+      },
+      {
+        "word": "em",
+        "start": 91.424,
+        "end": 91.937
+      },
+      {
+        "word": "1942",
+        "start": 91.937,
+        "end": 92.962
+      },
+      {
+        "word": "Tóquio",
+        "start": 93.237,
+        "end": 93.599
+      },
+      {
+        "word": "dominava",
+        "start": 93.612,
+        "end": 94.099
+      },
+      {
+        "word": "mais",
+        "start": 94.112,
+        "end": 94.387
+      },
+      {
+        "word": "de",
+        "start": 94.4,
+        "end": 94.512
+      },
+      {
+        "word": "sete",
+        "start": 94.525,
+        "end": 94.912
+      },
+      {
+        "word": "milhões",
+        "start": 94.924,
+        "end": 95.349
+      },
+      {
+        "word": "de",
+        "start": 95.362,
+        "end": 95.45
+      },
+      {
+        "word": "quilômetros",
+        "start": 95.462,
+        "end": 96.05
+      },
+      {
+        "word": "quadrados",
+        "start": 96.062,
+        "end": 96.625
+      },
+      {
+        "word": "e",
+        "start": 96.637,
+        "end": 96.775
+      },
+      {
+        "word": "cerca",
+        "start": 96.787,
+        "end": 97.162
+      },
+      {
+        "word": "de",
+        "start": 97.174,
+        "end": 97.262
+      },
+      {
+        "word": "quatrocentos",
+        "start": 97.274,
+        "end": 98.037
+      },
+      {
+        "word": "milhões",
+        "start": 98.05,
+        "end": 98.487
+      },
+      {
+        "word": "de",
+        "start": 98.5,
+        "end": 98.587
+      },
+      {
+        "word": "pessoas",
+        "start": 98.599,
+        "end": 99.237
+      },
+      {
+        "word": "Mas",
+        "start": 100.1,
+        "end": 100.3
+      },
+      {
+        "word": "a",
+        "start": 100.312,
+        "end": 100.462
+      },
+      {
+        "word": "guerra",
+        "start": 100.475,
+        "end": 100.787
+      },
+      {
+        "word": "no",
+        "start": 100.8,
+        "end": 100.899
+      },
+      {
+        "word": "Pacífico",
+        "start": 100.912,
+        "end": 101.475
+      },
+      {
+        "word": "virou",
+        "start": 101.487,
+        "end": 101.725
+      },
+      {
+        "word": "após",
+        "start": 101.737,
+        "end": 102.1
+      },
+      {
+        "word": "Midway",
+        "start": 102.112,
+        "end": 102.524
+      },
+      {
+        "word": "e",
+        "start": 102.812,
+        "end": 102.899
+      },
+      {
+        "word": "em",
+        "start": 102.912,
+        "end": 103.025
+      },
+      {
+        "word": "agosto",
+        "start": 103.037,
+        "end": 103.537
+      },
+      {
+        "word": "de",
+        "start": 103.55,
+        "end": 103.662
+      },
+      {
+        "word": "1945",
+        "start": 103.674,
+        "end": 104.824
+      },
+      {
+        "word": "as",
+        "start": 104.824,
+        "end": 105.399
+      },
+      {
+        "word": "bombas",
+        "start": 105.412,
+        "end": 105.712
+      },
+      {
+        "word": "atômicas",
+        "start": 105.725,
+        "end": 106.325
+      },
+      {
+        "word": "em",
+        "start": 106.337,
+        "end": 106.487
+      },
+      {
+        "word": "Hiroshima",
+        "start": 106.499,
+        "end": 106.949
+      },
+      {
+        "word": "e",
+        "start": 106.962,
+        "end": 106.987
+      },
+      {
+        "word": "Nagasaki",
+        "start": 106.999,
+        "end": 107.587
+      },
+      {
+        "word": "forçaram",
+        "start": 107.6,
+        "end": 108.124
+      },
+      {
+        "word": "a",
+        "start": 108.137,
+        "end": 108.162
+      },
+      {
+        "word": "rendição",
+        "start": 108.174,
+        "end": 108.762
+      },
+      {
+        "word": "Assim",
+        "start": 109.574,
+        "end": 109.999
+      },
+      {
+        "word": "terminou",
+        "start": 110.011,
+        "end": 110.449
+      },
+      {
+        "word": "o",
+        "start": 110.462,
+        "end": 110.486
+      },
+      {
+        "word": "Império",
+        "start": 110.499,
+        "end": 110.924
+      },
+      {
+        "word": "do",
+        "start": 110.936,
+        "end": 111.011
+      },
+      {
+        "word": "Japão",
+        "start": 111.024,
+        "end": 111.487
+      },
+      {
+        "word": "Reduzido",
+        "start": 112.349,
+        "end": 112.936
+      },
+      {
+        "word": "de",
+        "start": 112.949,
+        "end": 113.049
+      },
+      {
+        "word": "volta",
+        "start": 113.061,
+        "end": 113.424
+      },
+      {
+        "word": "às",
+        "start": 113.436,
+        "end": 113.511
+      },
+      {
+        "word": "suas",
+        "start": 113.524,
+        "end": 113.711
+      },
+      {
+        "word": "ilhas",
+        "start": 113.724,
+        "end": 113.987
+      },
+      {
+        "word": "originais",
+        "start": 113.999,
+        "end": 114.599
+      },
+      {
+        "word": "e",
+        "start": 114.612,
+        "end": 114.724
+      },
+      {
+        "word": "sob",
+        "start": 114.737,
+        "end": 114.999
+      },
+      {
+        "word": "uma",
+        "start": 115.011,
+        "end": 115.149
+      },
+      {
+        "word": "constituição",
+        "start": 115.162,
+        "end": 115.849
+      },
+      {
+        "word": "pacifista",
+        "start": 115.862,
+        "end": 116.487
+      },
+      {
+        "word": "o",
+        "start": 116.761,
+        "end": 116.849
+      },
+      {
+        "word": "país",
+        "start": 116.862,
+        "end": 117.211
+      },
+      {
+        "word": "reconstruiu",
+        "start": 117.224,
+        "end": 117.812
+      },
+      {
+        "word": "sua",
+        "start": 117.824,
+        "end": 118.011
+      },
+      {
+        "word": "força",
+        "start": 118.024,
+        "end": 118.412
+      },
+      {
+        "word": "pela",
+        "start": 118.424,
+        "end": 118.574
+      },
+      {
+        "word": "indústria",
+        "start": 118.587,
+        "end": 119.099
+      },
+      {
+        "word": "e",
+        "start": 119.111,
+        "end": 119.162
+      },
+      {
+        "word": "pelo",
+        "start": 119.174,
+        "end": 119.399
+      },
+      {
+        "word": "comércio",
+        "start": 119.412,
+        "end": 119.974
+      },
+      {
+        "word": "não",
+        "start": 120.261,
+        "end": 120.486
+      },
+      {
+        "word": "mais",
+        "start": 120.499,
+        "end": 120.774
+      },
+      {
+        "word": "pelas",
+        "start": 120.786,
+        "end": 120.986
+      },
+      {
+        "word": "armas",
+        "start": 120.999,
+        "end": 121.587
+      },
+      {
+        "word": "Em",
+        "start": 122.449,
+        "end": 122.624
+      },
+      {
+        "word": "menos",
+        "start": 122.636,
+        "end": 122.949
+      },
+      {
+        "word": "de",
+        "start": 122.962,
+        "end": 123.036
+      },
+      {
+        "word": "um",
+        "start": 123.049,
+        "end": 123.136
+      },
+      {
+        "word": "século",
+        "start": 123.149,
+        "end": 123.599
+      },
+      {
+        "word": "foi",
+        "start": 123.874,
+        "end": 124.036
+      },
+      {
+        "word": "do",
+        "start": 124.049,
+        "end": 124.186
+      },
+      {
+        "word": "isolamento",
+        "start": 124.199,
+        "end": 124.824
+      },
+      {
+        "word": "feudal",
+        "start": 124.837,
+        "end": 125.286
+      },
+      {
+        "word": "ao",
+        "start": 125.299,
+        "end": 125.399
+      },
+      {
+        "word": "apogeu",
+        "start": 125.412,
+        "end": 125.899
+      },
+      {
+        "word": "e",
+        "start": 125.912,
+        "end": 125.936
+      },
+      {
+        "word": "à",
+        "start": 125.949,
+        "end": 126.036
+      },
+      {
+        "word": "queda",
+        "start": 126.049,
+        "end": 126.374
+      },
+      {
+        "word": "de",
+        "start": 126.387,
+        "end": 126.499
+      },
+      {
+        "word": "um",
+        "start": 126.512,
+        "end": 126.624
+      },
+      {
+        "word": "império",
+        "start": 126.637,
+        "end": 127.112
+      }
+    ],
+    "segmentBounds": [
+      {
+        "id": "cap1_isolamento",
+        "start": 0.65,
+        "speechStart": 0.75,
+        "speechEnd": 24.525,
+        "end": 24.684
+      },
+      {
+        "id": "cap2_virada",
+        "start": 25.234,
+        "speechStart": 25.334,
+        "speechEnd": 40.984,
+        "end": 41.125
+      },
+      {
+        "id": "cap3_primeiras_guerras",
+        "start": 41.675,
+        "speechStart": 41.775,
+        "speechEnd": 56.85,
+        "end": 56.986
+      },
+      {
+        "id": "cap4_manchuria_china",
+        "start": 57.536,
+        "speechStart": 57.636,
+        "speechEnd": 73.249,
+        "end": 73.374
+      },
+      {
+        "id": "cap5_pacifico",
+        "start": 73.924,
+        "speechStart": 74.024,
+        "speechEnd": 90.149,
+        "end": 90.312
+      },
+      {
+        "id": "cap6_impacto",
+        "start": 90.862,
+        "speechStart": 90.962,
+        "speechEnd": 108.762,
+        "end": 108.924
+      },
+      {
+        "id": "cap7_conclusao",
+        "start": 109.474,
+        "speechStart": 109.574,
+        "speechEnd": 127.112,
+        "end": 127.274
+      }
+    ]
+  },
+  "assets": {
+    "portraitCutout": "assets/meiji_cutout.png",
+    "portraitScale": 0.78,
+    "documentStamp": "MEIJI · 1868",
+    "documentTitle": "Carta do Juramento Imperial",
+    "documentExcerpt": "O conhecimento será buscado por todo o mundo para fortalecer os alicerces do governo imperial, rompendo antigos costumes e modernizando o país.",
+    "documentMeta": "Quioto / Tóquio · Abril de 1868 (síntese editorial)"
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 24.95,
+      "yearAppearAt": 1.38,
+      "atlasHeader": "ATLAS DO PACÍFICO · 1853–1868",
+      "regionLabel": "BAÍA DE TÓQUIO (EDO)",
+      "coordinates": "35°41′N · 139°46′E",
+      "bigYear": "1868",
+      "caption": "Da abertura forçada à Restauração Meiji",
+      "callouts": [
+        {
+          "start": 11.86,
+          "end": 24.52,
+          "style": "note",
+          "kicker": "RESTAURAÇÃO MEIJI",
+          "headline": "FIM DO XOGUNATO",
+          "sub": "Industrialização em tempo recorde",
+          "x": 540,
+          "y": 385,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "start": 24.95,
+      "end": 41.4,
+      "transformAt": 39.57,
+      "highlightAt": 40.02,
+      "initialTag": "ATÉ 1853",
+      "initialName": "JAPÃO FEUDAL ISOLADO",
+      "finalName": "IMPÉRIO DO JAPÃO",
+      "roleTag": "IMPERADOR MEIJI · RESTAURAÇÃO DE 1868"
+    },
+    "act3": {
+      "start": 41.4,
+      "end": 130.42,
+      "endCardAt": 122.45,
+      "holdSeconds": 2.6,
+      "mapHeader": "ÁSIA & PACÍFICO · 1895–1945",
+      "mapTitle": "ASCENSÃO E QUEDA DO IMPÉRIO",
+      "legendAttacker": "Japão (1868)",
+      "legendTerritory": "Territórios ocupados",
+      "legendRoutes": "Expansão continental e sul",
+      "legendDashed": "Ofensiva no Pacífico",
+      "finalTitle": "DE VOLTA ÀS ILHAS",
+      "finalSubtitle": "O império caiu em 1945 e renasceu pela economia",
+      "endDocStamp": "1945",
+      "endDocTitle": "Rendição Incondicional",
+      "endDocExcerpt": "A soberania japonesa é limitada às quatro ilhas principais e ilhas menores determinadas pelos Aliados; o Japão adota constituição pacifista.",
+      "endDocMeta": "Baía de Tóquio · USS Missouri · 2.IX.1945",
+      "yearStart": 1868,
+      "yearEnd": 1945,
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "1895 · 1905 · 1910",
+          "headline": "PRIMEIRA EXPANSÃO",
+          "sub": "Vitórias sobre China e Rússia; Coreia anexada",
+          "at": "cap3_primeiras_guerras",
+          "phase": [
+            0.22,
+            0.9
+          ],
+          "x": 500,
+          "y": 385,
+          "rot": -0.012
+        },
+        {
+          "style": "note",
+          "kicker": "1931–1937",
+          "headline": "MANCHÚRIA E CHINA",
+          "sub": "Pequim, Xangai e Nanquim ocupadas",
+          "at": "cap4_manchuria_china",
+          "phase": [
+            0.25,
+            0.92
+          ],
+          "x": 510,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "style": "stat",
+          "kicker": "AUGE EM 1942",
+          "headline": "7 MILHÕES DE KM²",
+          "sub": "~400 milhões de habitantes sob domínio japonês",
+          "at": "cap6_impacto",
+          "phase": [
+            0.15,
+            0.65
+          ],
+          "x": 540,
+          "y": 1310,
+          "rot": -0.008
+        }
+      ]
+    }
+  },
+  "map": {
+    "dataFile": "maps_world.js",
+    "focusCountry": "Japan",
+    "projection": {
+      "minLon": 90.0,
+      "maxLon": 156.0,
+      "minLat": -12.0,
+      "maxLat": 54.0
+    },
+    "focusPoint": {
+      "lon": 139.77,
+      "lat": 35.68
+    },
+    "camera": {
+      "startLon": 139.77,
+      "startLat": 35.68,
+      "startZoom": 3.4,
+      "focusZoom": 2.0,
+      "act3StartLon": 132.0,
+      "act3StartLat": 33.0,
+      "act3StartZoom": 1.3,
+      "endLon": 122.0,
+      "endLat": 21.0,
+      "endZoom": 0.62
+    },
+    "homelandPolygon": [
+      [
+        129.0,
+        31.0
+      ],
+      [
+        146.0,
+        31.0
+      ],
+      [
+        146.0,
+        45.5
+      ],
+      [
+        129.0,
+        45.5
+      ]
+    ],
+    "geoJourney": [
+      "Baía de Tóquio",
+      "Taiwan",
+      "Coreia",
+      "Manchúria",
+      "Pequim e Nanquim",
+      "Filipinas e Indochina",
+      "Malásia e Indonésia",
+      "Pacífico completo"
+    ],
+    "mountainBelts": [
+      {
+        "lon": 138.0,
+        "lat": 36.2,
+        "rx": 45,
+        "ry": 75,
+        "rot": 0.45,
+        "label": "Alpes Japoneses"
+      },
+      {
+        "lon": 100.5,
+        "lat": 34.0,
+        "rx": 140,
+        "ry": 65,
+        "rot": 0.1,
+        "label": "Planalto do Tibete"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "Mar do Japão",
+        "lon": 134.5,
+        "lat": 39.8,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "Mar da China Oriental",
+        "lon": 125.0,
+        "lat": 28.5,
+        "size": 14,
+        "italic": true
+      },
+      {
+        "text": "Mar da China Meridional",
+        "lon": 114.5,
+        "lat": 14.5,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "Oceano Pacífico",
+        "lon": 147.0,
+        "lat": 20.0,
+        "size": 17,
+        "italic": true
+      },
+      {
+        "text": "Mar de Java",
+        "lon": 112.0,
+        "lat": -5.0,
+        "size": 13,
+        "italic": true
+      }
+    ],
+    "territories": [
+      {
+        "id": "t_japao",
+        "label": "Japão",
+        "year": "1868",
+        "role": "attacker",
+        "revealDir": "fade",
+        "countries": [
+          "Japan"
+        ],
+        "at": "cap3_primeiras_guerras",
+        "phase": [
+          0.0,
+          0.22
+        ]
+      },
+      {
+        "id": "t_taiwan_coreia",
+        "label": "Taiwan e Coreia",
+        "year": "1895–1910",
+        "role": "attacked",
+        "revealDir": "west",
+        "countries": [
+          "Taiwan",
+          "North Korea",
+          "South Korea"
+        ],
+        "at": "cap3_primeiras_guerras",
+        "phase": [
+          0.38,
+          0.9
+        ]
+      },
+      {
+        "id": "t_manchuria_leste_china",
+        "label": "Manchúria e costa chinesa",
+        "year": "1931–1937",
+        "role": "attacked",
+        "revealDir": "south",
+        "at": "cap4_manchuria_china",
+        "phase": [
+          0.22,
+          0.88
+        ],
+        "countries": [
+          "China"
+        ],
+        "clipBounds": {
+          "minLon": 109.5,
+          "maxLon": 135.5,
+          "minLat": 18.0,
+          "maxLat": 54.0
+        }
+      },
+      {
+        "id": "t_sudeste_asiatico",
+        "label": "Sudeste Asiático e Ilhas",
+        "year": "1941–1942",
+        "role": "attacked",
+        "revealDir": "south",
+        "countries": [
+          "Philippines",
+          "Vietnam",
+          "Malaysia",
+          "Indonesia",
+          "Myanmar",
+          "Thailand"
+        ],
+        "at": "cap5_pacifico",
+        "phase": [
+          0.42,
+          0.96
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "r_taiwan_coreia",
+        "label": "Taiwan e Coreia (1895–1910)",
+        "style": "solid",
+        "points": [
+          [
+            130.4,
+            33.6
+          ],
+          [
+            126.5,
+            30.0
+          ],
+          [
+            121.5,
+            25.0
+          ],
+          [
+            126.9,
+            37.5
+          ]
+        ],
+        "at": "cap3_primeiras_guerras",
+        "phase": [
+          0.15,
+          0.78
+        ]
+      },
+      {
+        "id": "r_manchuria_china",
+        "label": "Manchúria e China (1931–1937)",
+        "style": "solid",
+        "points": [
+          [
+            126.9,
+            37.5
+          ],
+          [
+            125.3,
+            43.9
+          ],
+          [
+            123.4,
+            41.8
+          ],
+          [
+            116.4,
+            39.9
+          ],
+          [
+            121.4,
+            31.2
+          ],
+          [
+            118.8,
+            32.0
+          ]
+        ],
+        "at": "cap4_manchuria_china",
+        "phase": [
+          0.1,
+          0.8
+        ]
+      },
+      {
+        "id": "r_sul_pacifico",
+        "label": "Ofensiva no Pacífico (1941–1942)",
+        "style": "dashed",
+        "points": [
+          [
+            121.5,
+            25.0
+          ],
+          [
+            121.0,
+            14.6
+          ],
+          [
+            106.7,
+            10.8
+          ],
+          [
+            103.8,
+            1.3
+          ],
+          [
+            106.8,
+            -6.2
+          ]
+        ],
+        "at": "cap5_pacifico",
+        "phase": [
+          0.25,
+          0.9
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "Tóquio",
+        "lon": 139.77,
+        "lat": 35.68,
+        "major": true,
+        "at": "cap3_primeiras_guerras",
+        "phase": 0.08
+      },
+      {
+        "name": "Taipei",
+        "lon": 121.56,
+        "lat": 25.03,
+        "major": false,
+        "at": "cap3_primeiras_guerras",
+        "phase": 0.45
+      },
+      {
+        "name": "Seul",
+        "lon": 126.98,
+        "lat": 37.57,
+        "major": true,
+        "at": "cap3_primeiras_guerras",
+        "phase": 0.78
+      },
+      {
+        "name": "Pequim",
+        "lon": 116.4,
+        "lat": 39.9,
+        "major": true,
+        "at": "cap4_manchuria_china",
+        "phase": 0.5
+      },
+      {
+        "name": "Nanquim",
+        "lon": 118.8,
+        "lat": 32.06,
+        "major": false,
+        "at": "cap4_manchuria_china",
+        "phase": 0.75
+      },
+      {
+        "name": "Manila",
+        "lon": 120.98,
+        "lat": 14.6,
+        "major": true,
+        "at": "cap5_pacifico",
+        "phase": 0.48
+      },
+      {
+        "name": "Singapura",
+        "lon": 103.82,
+        "lat": 1.35,
+        "major": true,
+        "at": "cap5_pacifico",
+        "phase": 0.72
+      },
+      {
+        "name": "Hiroshima",
+        "lon": 132.45,
+        "lat": 34.39,
+        "major": true,
+        "at": "cap6_impacto",
+        "phase": 0.75
+      }
+    ],
+    "cameraWaypoints": [
+      {
+        "at": "cap3_primeiras_guerras",
+        "phase": 0.0,
+        "lon": 132.0,
+        "lat": 33.0,
+        "zoom": 1.3
+      },
+      {
+        "at": "cap4_manchuria_china",
+        "phase": 0.15,
+        "lon": 124.5,
+        "lat": 41.0,
+        "zoom": 1.05
+      },
+      {
+        "followRoute": "r_manchuria_china",
+        "zoom": 1.0
+      },
+      {
+        "followRoute": "r_sul_pacifico",
+        "zoom": 0.78
+      },
+      {
+        "at": "cap6_impacto",
+        "phase": 0.35,
+        "lon": 122.0,
+        "lat": 21.0,
+        "zoom": 0.62
+      },
+      {
+        "at": "cap7_conclusao",
+        "phase": 0.3,
+        "lon": 124.0,
+        "lat": 22.0,
+        "zoom": 0.6
+      }
+    ]
+  },
+  "sfxCues": [
+    {
+      "time": 0.55,
+      "type": "paper_slide",
+      "gain": 0.45
+    },
+    {
+      "time": 1.38,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 11.86,
+      "type": "pen_scratch",
+      "gain": 0.45
+    },
+    {
+      "time": 24.95,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 40.02,
+      "type": "highlighter_swipe",
+      "gain": 0.62
+    },
+    {
+      "time": 41.4,
+      "type": "camera_whoosh",
+      "gain": 0.52
+    },
+    {
+      "time": 57.64,
+      "type": "stamp_tick",
+      "gain": 0.48
+    },
+    {
+      "time": 74.02,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 90.96,
+      "type": "highlighter_swipe",
+      "gain": 0.52
+    },
+    {
+      "time": 122.45,
+      "type": "paper_slide",
+      "gain": 0.55
+    }
+  ]
+}
