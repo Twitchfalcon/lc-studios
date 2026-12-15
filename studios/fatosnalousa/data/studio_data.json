@@ -141,6 +141,90 @@
   },
   "episodes": [
     {
+      "id": "ep04-regra-dos-72",
+      "number": 4,
+      "slug": "regra-dos-72",
+      "title": "A conta de 2 segundos dos juros compostos (Regra dos 72)",
+      "date": "2026-12-15",
+      "status": "publicado",
+      "format": "pizarra-blanca",
+      "duration_s": 123.73,
+      "words": 342,
+      "resolution": "1080x1920 @ 30fps",
+      "size_mb": 38.3,
+      "video_url": null,
+      "video_url_local": null,
+      "audioMix": {
+        "url": "/assets/audio/ep04_regra_dos_72_vo.mp3",
+        "name": "ep04_regra_dos_72_vo.mp3",
+        "sizeLabel": "2869 KB"
+      },
+      "thumb16x9": {
+        "url": "/assets/thumbs/ep04_regra_dos_72_thumb_16x9.png",
+        "name": "ep04_regra_dos_72_thumb_16x9.png",
+        "sizeLabel": "336 KB"
+      },
+      "thumb9x16": {
+        "url": "/assets/thumbs/ep04_regra_dos_72_thumb_9x16.png",
+        "name": "ep04_regra_dos_72_thumb_9x16.png",
+        "sizeLabel": "791 KB"
+      },
+      "qaSheet": {
+        "url": "/assets/thumbs/ep04_regra_dos_72_qa_sheet.jpg",
+        "name": "ep04_regra_dos_72_qa_sheet.jpg",
+        "sizeLabel": "108 KB"
+      },
+      "defaultThumb": {
+        "line1": "A CONTA DE 2 SEGUNDOS",
+        "line2": "REGRA DOS 72",
+        "tag": "Fatos na Lousa",
+        "accent": "red"
+      },
+      "frames": [
+        {
+          "t": "0:11",
+          "label": "01 · Gancho 8% → 2x",
+          "src": "/assets/frames/ep04_01_gancho.jpg"
+        },
+        {
+          "t": "0:31",
+          "label": "02 · Fórmula 72 ÷ Taxa",
+          "src": "/assets/frames/ep04_02_formula.jpg"
+        },
+        {
+          "t": "0:55",
+          "label": "03 · 6%, 8% e 12% vs Exato",
+          "src": "/assets/frames/ep04_03_exemplos.jpg"
+        },
+        {
+          "t": "1:24",
+          "label": "04 · Por que 72? (Divisores)",
+          "src": "/assets/frames/ep04_04_porque72.jpg"
+        },
+        {
+          "t": "1:42",
+          "label": "05 · Inflação e Dívida",
+          "src": "/assets/frames/ep04_05_inverso.jpg"
+        },
+        {
+          "t": "2:01",
+          "label": "06 · Régua de Precisão",
+          "src": "/assets/frames/ep04_06_limite.jpg"
+        }
+      ],
+      "script": "Alguém te fala de um rendimento de 8 por cento ao ano e pergunta em quanto tempo o dinheiro dobra. A maioria trava ou abre a calculadora.\n\nMas existe uma conta de 2 segundos, usada desde 1494, que responde isso de cabeça.\n\nEla se chama Regra dos 72. A primeira versão impressa apareceu em 1494, no livro de matemática do italiano Luca Pacioli.\n\nA fórmula inteira cabe num post-it: você pega o número 72 e divide pela taxa de juros. O resultado é o tempo aproximado para o valor dobrar.\n\nOlha na lousa como funciona rápido. A 6 por cento ao ano: 72 dividido por 6 dá 12 anos. A 8 por cento ao ano: 72 dividido por 8 dá 9 anos. E a 12 por cento ao ano: 72 dividido por 12 dá 6 anos.\n\nO valor real da fórmula exata dá 11,9, 9,01 e 6,12 anos. Quase igual, sem precisar de calculadora.\n\nMas por que 72 e não outro número? Na matemática dos juros compostos contínuos, o número exato é o logaritmo natural de 2, que dá 69,3.\n\nSó que quase ninguém consegue dividir 69,3 de cabeça. Além disso, para taxas entre 6 e 10 por cento ao ano, os juros anuais empurram a conta para perto de 72, um número que divide certinho por 2, 3, 4, 6, 8, 9 e 12.\n\nE o mais surpreendente é que a mesma conta funciona ao contrário. Com inflação de 6 por cento ao ano, 72 dividido por 6 dá 12 anos: é o tempo para o poder de compra do dinheiro cair pela metade.\n\nJá numa dívida com juros de 12 por cento ao mês, 72 dividido por 12 dá apenas 6 meses para o valor dobrar.\n\nA regra tem um limite simples: ela é mais precisa entre 6 e 10 por cento. Em taxas bem baixas, 70 chega ainda mais perto; em taxas muito altas, serve como estimativa rápida.\n\nNo fim, dividir 72 pela taxa transforma qualquer porcentagem de juros ou inflação em tempo real na hora, direto de cabeça.",
+      "caption": "Alguém te fala de um rendimento de 8% ao ano e pergunta em quanto tempo o dinheiro dobra — e quase todo mundo trava ou abre a calculadora.\n\nNeste vídeo do Fatos na Lousa, desenhamos ao vivo a famosa Regra dos 72, publicada pela primeira vez em 1494 pelo matemático italiano Luca Pacioli, que resolve essa conta de cabeça em 2 segundos:\n\n• A fórmula: 72 ÷ taxa (%) = tempo aproximado para o valor dobrar\n• A 6% ao ano: 72 ÷ 6 = 12 anos (fórmula exata: 11,9 anos)\n• A 8% ao ano: 72 ÷ 8 = 9 anos (fórmula exata: 9,01 anos)\n• A 12% ao ano: 72 ÷ 12 = 6 anos (fórmula exata: 6,12 anos)\n\nE ela também funciona ao contrário:\n• Inflação de 6% ao ano → 72 ÷ 6 = 12 anos para o poder de compra cair pela metade\n• Dívida a 12% ao mês → 72 ÷ 12 = 6 meses para o valor dobrar\n\nNa matemática contínua o valor exato vem do logaritmo natural de 2 (69,3), mas os juros anuais (entre 6% e 10%) empurram o número para perto de 72 — que divide certinho por 2, 3, 4, 6, 8, 9 e 12!\n\nFontes consultadas:\n• Luca Pacioli (1494) — \"Summa de arithmetica, geometria, proportioni et proportionalita\" (Veneza, 1494).\n• Fórmula exata de juros compostos discretos: t = ln(2) / ln(1 + r) e capitalização contínua: t = ln(2) / r ≈ 69,3 / R%.\n• Encyclopaedia Britannica / Corporate Finance Institute — precisão da Regra dos 72 entre 6% e 10% ao ano.\n\nVocê já conhecia esse atalho ou sempre ia direto para a calculadora? Conta nos comentários!\n\n#fatosnalousa #regrado72 #juroscompostos #matematica #financas #curiosidades #shorts",
+      "youtube": {
+        "id": "j4to2DNpOHg",
+        "url": "https://www.youtube.com/watch?v=j4to2DNpOHg",
+        "embed": "https://www.youtube-nocookie.com/embed/j4to2DNpOHg"
+      },
+      "instagram": {
+        "media_id": "18237743107325979",
+        "url": "https://www.instagram.com/reel/Dg-3QMltzFr/"
+      }
+    },
+    {
       "id": "ep03-curva-do-esquecimento",
       "number": 3,
       "slug": "curva-do-esquecimento",
@@ -419,7 +503,7 @@
       "topic": "A Regra dos 72: como calcular em segundos quando um valor dobra",
       "ytTitle": "A conta de 2 segundos dos juros compostos",
       "diagram": "Fórmula 72 ÷ taxa = anos em caixa vermelha + 3 barras dobrando",
-      "status": "PENDENTE"
+      "status": "POSTADO"
     },
     {
       "id": "fnl-04",

@@ -1,23 +1,21 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-15T16:50:09",
-  "updatedAtLabel": "15/12/2026 às 16:50",
+  "updatedAt": "2026-12-15T17:18:31",
+  "updatedAtLabel": "15/12/2026 às 17:18",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-15T17:19:19",
-    "nextSyncLabel": "17:19",
-    "lastTrigger": "agendado",
-    "onDemand": true
+    "nextSyncAt": "2026-12-15T17:48:31",
+    "nextSyncLabel": "17:48"
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 32761,
+    "views": 32774,
     "followers": 124,
     "likes": 1401,
     "comments": 16,
@@ -39,10 +37,10 @@
       "queueLabel": "30/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "15/12/2026 às 16:49",
+        "collectedAt": "15/12/2026 às 17:18",
         "totals": {
           "followers": 88,
-          "views": 17886,
+          "views": 17894,
           "likes": 883,
           "comments": 7,
           "posts": 52,
@@ -57,7 +55,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 20,
-            "views": 6251,
+            "views": 6254,
             "likes": 236,
             "comments": 0,
             "posts": 30,
@@ -117,8 +115,7 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "15/12/2026 16:49",
-            "apiOkAt": "2026-12-15T16:49:45"
+            "syncedAt": "15/12/2026 17:18"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,7 +124,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 52,
-            "views": 10007,
+            "views": 10012,
             "likes": 505,
             "comments": 1,
             "posts": 13,
@@ -188,15 +185,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "15/12/2026 16:49",
-            "apiOkAt": "2026-12-15T16:49:45",
-            "publicCheck": {
-              "followers": 51,
-              "likes": null,
-              "posts": 13,
-              "views": null,
-              "checkedAt": "15/12/2026 16:50"
-            }
+            "syncedAt": "15/12/2026 17:18"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -272,15 +261,7 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716196485116742920"
               }
             ],
-            "syncedAt": "15/12/2026 16:49",
-            "apiOkAt": "2026-12-15T16:49:45",
-            "publicCheck": {
-              "followers": 16,
-              "likes": 142,
-              "posts": 9,
-              "views": null,
-              "checkedAt": "15/12/2026 16:50"
-            }
+            "syncedAt": "15/12/2026 17:18"
           }
         }
       },
@@ -332,10 +313,10 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "15/12/2026 às 16:49",
+        "collectedAt": "15/12/2026 às 17:18",
         "totals": {
           "followers": 28,
-          "views": 13418,
+          "views": 13421,
           "likes": 453,
           "comments": 8,
           "posts": 15,
@@ -410,8 +391,7 @@
                 "url": "https://www.youtube.com/watch?v=2cH6pfMoHzI"
               }
             ],
-            "syncedAt": "15/12/2026 16:49",
-            "apiOkAt": "2026-12-15T16:49:45"
+            "syncedAt": "15/12/2026 17:18"
           },
           "instagram": {
             "platform": "instagram",
@@ -420,7 +400,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 4,
-            "views": 3224,
+            "views": 3227,
             "likes": 156,
             "comments": 1,
             "posts": 6,
@@ -447,7 +427,7 @@
                 "id": "17914071456598736",
                 "title": "📄 Por que o bocejo contagia?",
                 "publishedAt": "2026-12-15",
-                "views": 147,
+                "views": 149,
                 "likes": 5,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dg-DDXSTVM5/"
@@ -465,7 +445,7 @@
                 "id": "18108719138456213",
                 "title": "📄 POR QUE O POLVO TEM 3 CORAÇÕES (E UM DELES PARA QUANDO ELE NADA)?",
                 "publishedAt": "2026-12-14",
-                "views": 17,
+                "views": 18,
                 "likes": 4,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dg7msnoAOyR/"
@@ -481,15 +461,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "15/12/2026 16:49",
-            "apiOkAt": "2026-12-15T16:49:45",
-            "publicCheck": {
-              "followers": 4,
-              "likes": null,
-              "posts": 6,
-              "views": null,
-              "checkedAt": "15/12/2026 16:50"
-            }
+            "syncedAt": "15/12/2026 17:18"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -535,15 +507,7 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "15/12/2026 16:49",
-            "apiOkAt": "2026-12-15T16:49:45",
-            "publicCheck": {
-              "followers": 2,
-              "likes": 40,
-              "posts": 3,
-              "views": null,
-              "checkedAt": "15/12/2026 16:50"
-            }
+            "syncedAt": "15/12/2026 17:18"
           }
         }
       },
@@ -594,19 +558,19 @@
       "format": "9:16 Full HD · 30fps",
       "voiceSystem": "ElevenLabs · Muhammad (PT-BR · x1.08)",
       "voiceShort": "Muhammad",
-      "videosReady": 3,
-      "totalDurationSec": 246.0,
-      "queueDone": 3,
+      "videosReady": 4,
+      "totalDurationSec": 369.7,
+      "queueDone": 4,
       "queueTotal": 20,
-      "queueLabel": "3/20 dez (1/dia)",
+      "queueLabel": "4/20 dez (1/dia)",
       "social": {
-        "collectedAt": "15/12/2026 às 16:49",
+        "collectedAt": "15/12/2026 às 17:18",
         "totals": {
           "followers": 8,
-          "views": 1457,
+          "views": 1459,
           "likes": 65,
           "comments": 1,
-          "posts": 6,
+          "posts": 7,
           "onlineCount": 3,
           "publicCount": 0
         },
@@ -651,8 +615,7 @@
                 "url": "https://www.youtube.com/watch?v=j4to2DNpOHg"
               }
             ],
-            "syncedAt": "15/12/2026 16:49",
-            "apiOkAt": "2026-12-15T16:49:45"
+            "syncedAt": "15/12/2026 17:18"
           },
           "instagram": {
             "platform": "instagram",
@@ -661,16 +624,16 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 3,
-            "views": 302,
+            "views": 304,
             "likes": 20,
             "comments": 0,
-            "posts": 2,
+            "posts": 3,
             "topContent": [
               {
                 "id": "17919209628515243",
                 "title": "📍 Já reparou que, quando você era criança, um ano parecia durar uma eternidade — e hoje de",
                 "publishedAt": "2026-12-13",
-                "views": 167,
+                "views": 168,
                 "likes": 12,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dg5HnhqhQed/"
@@ -679,15 +642,23 @@
                 "id": "18114838232250834",
                 "title": "🖍️ POR QUE VOCÊ ESQUECE QUASE TUDO EM 24 HORAS? (Curva de Ebbinghaus na Lousa)",
                 "publishedAt": "2026-12-14",
-                "views": 135,
+                "views": 136,
                 "likes": 8,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dg7m3CvKq5U/"
+              },
+              {
+                "id": "18237743107325979",
+                "title": "🖍️ A conta de 2 segundos dos juros compostos",
+                "publishedAt": "2026-12-15",
+                "views": 0,
+                "likes": 0,
+                "comments": 0,
+                "url": "https://www.instagram.com/reel/Dg-3QMltzFr/"
               }
             ],
             "note": "",
-            "syncedAt": "15/12/2026 16:49",
-            "apiOkAt": "2026-12-15T16:49:45"
+            "syncedAt": "15/12/2026 17:18"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -713,12 +684,18 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "15/12/2026 16:49",
-            "apiOkAt": "2026-12-15T16:49:45"
+            "syncedAt": "15/12/2026 17:18"
           }
         }
       },
       "recentEpisodes": [
+        {
+          "id": "ep04-regra-dos-72",
+          "title": "A conta de 2 segundos dos juros compostos (Regra dos 72)",
+          "duration": 123.73,
+          "sizeLabel": "38.3 MB",
+          "qualityBadge": "Piloto Lousa PASS"
+        },
         {
           "id": "ep03-curva-do-esquecimento",
           "title": "Por que você esquece quase tudo em 24 horas? (Curva de Ebbinghaus)",
