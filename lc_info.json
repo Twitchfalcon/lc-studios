@@ -1,23 +1,21 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-15T08:50:01",
-  "updatedAtLabel": "15/12/2026 às 08:50",
+  "updatedAt": "2026-12-15T09:03:34",
+  "updatedAtLabel": "15/12/2026 às 09:03",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-15T09:19:19",
-    "nextSyncLabel": "09:19",
-    "lastTrigger": "agendado",
-    "onDemand": true
+    "nextSyncAt": "2026-12-15T09:33:34",
+    "nextSyncLabel": "09:33"
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 30974,
+    "views": 30987,
     "followers": 119,
     "likes": 1322,
     "comments": 14,
@@ -39,13 +37,13 @@
       "queueLabel": "30/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "15/12/2026 às 08:49",
+        "collectedAt": "15/12/2026 às 09:03",
         "totals": {
           "followers": 88,
-          "views": 17613,
+          "views": 17626,
           "likes": 872,
           "comments": 7,
-          "posts": 50,
+          "posts": 52,
           "onlineCount": 3,
           "publicCount": 0
         },
@@ -60,7 +58,7 @@
             "views": 6192,
             "likes": 234,
             "comments": 0,
-            "posts": 29,
+            "posts": 30,
             "topContent": [
               {
                 "id": "UKFdnnggwxI",
@@ -117,8 +115,7 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "15/12/2026 08:49",
-            "apiOkAt": "2026-12-15T08:49:37"
+            "syncedAt": "15/12/2026 09:03"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,10 +124,10 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 52,
-            "views": 9793,
+            "views": 9806,
             "likes": 496,
             "comments": 1,
-            "posts": 12,
+            "posts": 13,
             "topContent": [
               {
                 "id": "18197380183395122",
@@ -188,15 +185,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "15/12/2026 08:49",
-            "apiOkAt": "2026-12-15T08:49:37",
-            "publicCheck": {
-              "followers": 49,
-              "likes": null,
-              "posts": 12,
-              "views": null,
-              "checkedAt": "15/12/2026 08:50"
-            }
+            "syncedAt": "15/12/2026 09:03"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -272,15 +261,7 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716196485116742920"
               }
             ],
-            "syncedAt": "15/12/2026 08:49",
-            "apiOkAt": "2026-12-15T08:49:37",
-            "publicCheck": {
-              "followers": 16,
-              "likes": 142,
-              "posts": 9,
-              "views": null,
-              "checkedAt": "15/12/2026 08:50"
-            }
+            "syncedAt": "15/12/2026 09:03"
           }
         }
       },
@@ -326,19 +307,19 @@
       "format": "9:16 Full HD · 30fps",
       "voiceSystem": "Voz Mestre (173 WPM · -14.0 LUFS)",
       "voiceShort": "173 WPM",
-      "videosReady": 5,
-      "totalDurationSec": 434.8,
-      "queueDone": 5,
+      "videosReady": 6,
+      "totalDurationSec": 574.8,
+      "queueDone": 6,
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "15/12/2026 às 08:49",
+        "collectedAt": "15/12/2026 às 09:03",
         "totals": {
           "followers": 23,
           "views": 11911,
           "likes": 385,
           "comments": 6,
-          "posts": 13,
+          "posts": 14,
           "onlineCount": 3,
           "publicCount": 0
         },
@@ -353,7 +334,7 @@
             "views": 7924,
             "likes": 194,
             "comments": 2,
-            "posts": 5,
+            "posts": 6,
             "topContent": [
               {
                 "id": "s8Upoo8gkQw",
@@ -399,10 +380,18 @@
                 "likes": 33,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=2cH6pfMoHzI"
+              },
+              {
+                "id": "fR3rpkUxeeY",
+                "title": "Por que o bocejo contagia?",
+                "publishedAt": "2026-12-15",
+                "views": 0,
+                "likes": 0,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=fR3rpkUxeeY"
               }
             ],
-            "syncedAt": "15/12/2026 08:49",
-            "apiOkAt": "2026-12-15T08:49:37"
+            "syncedAt": "15/12/2026 09:03"
           },
           "instagram": {
             "platform": "instagram",
@@ -463,15 +452,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "15/12/2026 08:49",
-            "apiOkAt": "2026-12-15T08:49:37",
-            "publicCheck": {
-              "followers": 4,
-              "likes": null,
-              "posts": 5,
-              "views": null,
-              "checkedAt": "15/12/2026 08:50"
-            }
+            "syncedAt": "15/12/2026 09:03"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -517,15 +498,7 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "15/12/2026 08:49",
-            "apiOkAt": "2026-12-15T08:49:37",
-            "publicCheck": {
-              "followers": 2,
-              "likes": 40,
-              "posts": 3,
-              "views": null,
-              "checkedAt": "15/12/2026 08:50"
-            }
+            "syncedAt": "15/12/2026 09:03"
           }
         }
       },
@@ -582,7 +555,7 @@
       "queueTotal": 20,
       "queueLabel": "3/20 dez (1/dia)",
       "social": {
-        "collectedAt": "15/12/2026 às 08:49",
+        "collectedAt": "15/12/2026 às 09:03",
         "totals": {
           "followers": 8,
           "views": 1450,
@@ -624,8 +597,7 @@
                 "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
               }
             ],
-            "syncedAt": "15/12/2026 08:49",
-            "apiOkAt": "2026-12-15T08:49:37"
+            "syncedAt": "15/12/2026 09:03"
           },
           "instagram": {
             "platform": "instagram",
@@ -659,8 +631,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "15/12/2026 08:49",
-            "apiOkAt": "2026-12-15T08:49:37"
+            "syncedAt": "15/12/2026 09:03"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -686,8 +657,7 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "15/12/2026 08:49",
-            "apiOkAt": "2026-12-15T08:49:37"
+            "syncedAt": "15/12/2026 09:03"
           }
         }
       },
