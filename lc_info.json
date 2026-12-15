@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-15T12:20:07",
-  "updatedAtLabel": "15/12/2026 às 12:20",
+  "updatedAt": "2026-12-15T14:42:08",
+  "updatedAtLabel": "15/12/2026 às 14:42",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-15T12:49:49",
-    "nextSyncLabel": "12:49",
+    "nextSyncAt": "2026-12-15T14:49:49",
+    "nextSyncLabel": "14:49",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 32344,
+    "views": 32717,
     "followers": 123,
-    "likes": 1392,
+    "likes": 1396,
     "comments": 16,
     "onlineApis": 9
   },
@@ -39,11 +39,11 @@
       "queueLabel": "30/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "15/12/2026 às 12:19",
+        "collectedAt": "15/12/2026 às 14:41",
         "totals": {
           "followers": 88,
-          "views": 17838,
-          "likes": 881,
+          "views": 17879,
+          "likes": 883,
           "comments": 7,
           "posts": 52,
           "onlineCount": 3,
@@ -57,7 +57,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 20,
-            "views": 6231,
+            "views": 6247,
             "likes": 236,
             "comments": 0,
             "posts": 30,
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "15/12/2026 12:19",
-            "apiOkAt": "2026-12-15T12:19:42"
+            "syncedAt": "15/12/2026 14:41",
+            "apiOkAt": "2026-12-15T14:41:41"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,8 +127,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 52,
-            "views": 9979,
-            "likes": 503,
+            "views": 10004,
+            "likes": 505,
             "comments": 1,
             "posts": 13,
             "topContent": [
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "15/12/2026 12:19",
-            "apiOkAt": "2026-12-15T12:19:42",
+            "syncedAt": "15/12/2026 14:41",
+            "apiOkAt": "2026-12-15T14:41:41",
             "publicCheck": {
               "followers": 51,
               "likes": null,
               "posts": 13,
               "views": null,
-              "checkedAt": "15/12/2026 12:20"
+              "checkedAt": "15/12/2026 14:42"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716196485116742920"
               }
             ],
-            "syncedAt": "15/12/2026 12:19",
-            "apiOkAt": "2026-12-15T12:19:42",
+            "syncedAt": "15/12/2026 14:41",
+            "apiOkAt": "2026-12-15T14:41:41",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "15/12/2026 12:20"
+              "checkedAt": "15/12/2026 14:42"
             }
           }
         }
@@ -332,11 +332,11 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "15/12/2026 às 12:19",
+        "collectedAt": "15/12/2026 às 14:41",
         "totals": {
           "followers": 27,
-          "views": 13053,
-          "likes": 446,
+          "views": 13382,
+          "likes": 448,
           "comments": 8,
           "posts": 15,
           "onlineCount": 3,
@@ -350,8 +350,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 21,
-            "views": 8919,
-            "likes": 251,
+            "views": 9247,
+            "likes": 252,
             "comments": 4,
             "posts": 6,
             "topContent": [
@@ -359,10 +359,19 @@
                 "id": "s8Upoo8gkQw",
                 "title": "Por que o flamingo nasce cinza?",
                 "publishedAt": "2026-12-11",
-                "views": 2959,
+                "views": 2960,
                 "likes": 58,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=s8Upoo8gkQw"
+              },
+              {
+                "id": "fR3rpkUxeeY",
+                "title": "Por que o bocejo contagia?",
+                "publishedAt": "2026-12-15",
+                "views": 1321,
+                "likes": 58,
+                "comments": 2,
+                "url": "https://www.youtube.com/watch?v=fR3rpkUxeeY"
               },
               {
                 "id": "o7acUerslng",
@@ -395,23 +404,14 @@
                 "id": "2cH6pfMoHzI",
                 "title": "Por que o polvo tem 3 corações (e um deles para quando ele nada)? #shorts",
                 "publishedAt": "2026-12-14",
-                "views": 1171,
+                "views": 1170,
                 "likes": 33,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=2cH6pfMoHzI"
-              },
-              {
-                "id": "fR3rpkUxeeY",
-                "title": "Por que o bocejo contagia?",
-                "publishedAt": "2026-12-15",
-                "views": 993,
-                "likes": 57,
-                "comments": 2,
-                "url": "https://www.youtube.com/watch?v=fR3rpkUxeeY"
               }
             ],
-            "syncedAt": "15/12/2026 12:19",
-            "apiOkAt": "2026-12-15T12:19:42"
+            "syncedAt": "15/12/2026 14:41",
+            "apiOkAt": "2026-12-15T14:41:41"
           },
           "instagram": {
             "platform": "instagram",
@@ -420,8 +420,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 4,
-            "views": 3222,
-            "likes": 155,
+            "views": 3223,
+            "likes": 156,
             "comments": 1,
             "posts": 6,
             "topContent": [
@@ -444,6 +444,15 @@
                 "url": "https://www.instagram.com/reel/Dg2ZC_so7qb/"
               },
               {
+                "id": "17914071456598736",
+                "title": "📄 Por que o bocejo contagia?",
+                "publishedAt": "2026-12-15",
+                "views": 146,
+                "likes": 5,
+                "comments": 0,
+                "url": "https://www.instagram.com/reel/Dg-DDXSTVM5/"
+              },
+              {
                 "id": "18137862064818522",
                 "title": "📌 Você nunca ouviu a sua própria voz do jeito que o resto do mundo escuta.",
                 "publishedAt": "2026-12-09",
@@ -451,15 +460,6 @@
                 "likes": 7,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DgtYkQ2oPhI/"
-              },
-              {
-                "id": "17914071456598736",
-                "title": "📄 Por que o bocejo contagia?",
-                "publishedAt": "2026-12-15",
-                "views": 145,
-                "likes": 4,
-                "comments": 0,
-                "url": "https://www.instagram.com/reel/Dg-DDXSTVM5/"
               },
               {
                 "id": "18108719138456213",
@@ -481,14 +481,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "15/12/2026 12:19",
-            "apiOkAt": "2026-12-15T12:19:42",
+            "syncedAt": "15/12/2026 14:41",
+            "apiOkAt": "2026-12-15T14:41:41",
             "publicCheck": {
               "followers": 4,
               "likes": null,
               "posts": 6,
               "views": null,
-              "checkedAt": "15/12/2026 12:20"
+              "checkedAt": "15/12/2026 14:42"
             }
           },
           "tiktok": {
@@ -535,14 +535,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "15/12/2026 12:19",
-            "apiOkAt": "2026-12-15T12:19:42",
+            "syncedAt": "15/12/2026 14:41",
+            "apiOkAt": "2026-12-15T14:41:41",
             "publicCheck": {
               "followers": 2,
               "likes": 40,
               "posts": 3,
               "views": null,
-              "checkedAt": "15/12/2026 12:20"
+              "checkedAt": "15/12/2026 14:42"
             }
           }
         }
@@ -600,13 +600,13 @@
       "queueTotal": 20,
       "queueLabel": "3/20 dez (1/dia)",
       "social": {
-        "collectedAt": "15/12/2026 às 12:19",
+        "collectedAt": "15/12/2026 às 14:41",
         "totals": {
           "followers": 8,
-          "views": 1453,
+          "views": 1456,
           "likes": 65,
           "comments": 1,
-          "posts": 5,
+          "posts": 6,
           "onlineCount": 3,
           "publicCount": 0
         },
@@ -618,16 +618,16 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 4,
-            "views": 1148,
+            "views": 1151,
             "likes": 42,
             "comments": 1,
-            "posts": 2,
+            "posts": 3,
             "topContent": [
               {
                 "id": "cd-A0jyPSbs",
                 "title": "Por que você esquece quase tudo em 24 horas? (Curva de Ebbinghaus) #shorts",
                 "publishedAt": "2026-12-14",
-                "views": 1141,
+                "views": 1144,
                 "likes": 40,
                 "comments": 1,
                 "url": "https://www.youtube.com/watch?v=cd-A0jyPSbs"
@@ -640,10 +640,19 @@
                 "likes": 2,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
+              },
+              {
+                "id": "j4to2DNpOHg",
+                "title": "A conta de 2 segundos dos juros compostos #shorts",
+                "publishedAt": "2026-12-15",
+                "views": 0,
+                "likes": 0,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=j4to2DNpOHg"
               }
             ],
-            "syncedAt": "15/12/2026 12:19",
-            "apiOkAt": "2026-12-15T12:19:42"
+            "syncedAt": "15/12/2026 14:41",
+            "apiOkAt": "2026-12-15T14:41:41"
           },
           "instagram": {
             "platform": "instagram",
@@ -677,8 +686,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "15/12/2026 12:19",
-            "apiOkAt": "2026-12-15T12:19:42"
+            "syncedAt": "15/12/2026 14:41",
+            "apiOkAt": "2026-12-15T14:41:41"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -704,8 +713,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "15/12/2026 12:19",
-            "apiOkAt": "2026-12-15T12:19:42"
+            "syncedAt": "15/12/2026 14:41",
+            "apiOkAt": "2026-12-15T14:41:41"
           }
         }
       },
