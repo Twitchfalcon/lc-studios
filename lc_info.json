@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-15T18:50:16",
-  "updatedAtLabel": "15/12/2026 às 18:50",
+  "updatedAt": "2026-12-15T19:20:09",
+  "updatedAtLabel": "15/12/2026 às 19:20",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-15T19:19:19",
-    "nextSyncLabel": "19:19",
+    "nextSyncAt": "2026-12-15T19:49:49",
+    "nextSyncLabel": "19:49",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,7 +17,7 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 32884,
+    "views": 32912,
     "followers": 124,
     "likes": 1407,
     "comments": 16,
@@ -39,10 +39,10 @@
       "queueLabel": "30/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "15/12/2026 às 18:49",
+        "collectedAt": "15/12/2026 às 19:19",
         "totals": {
           "followers": 88,
-          "views": 17905,
+          "views": 17908,
           "likes": 883,
           "comments": 7,
           "posts": 52,
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "15/12/2026 18:49",
-            "apiOkAt": "2026-12-15T18:49:51"
+            "syncedAt": "15/12/2026 19:19",
+            "apiOkAt": "2026-12-15T19:19:40"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,7 +127,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 52,
-            "views": 10017,
+            "views": 10020,
             "likes": 505,
             "comments": 1,
             "posts": 13,
@@ -172,7 +172,7 @@
                 "id": "18142975192647082",
                 "title": "Em 1954, o Vietnã foi dividido no Paralelo 17 entre um Norte comunista liderado por Ho Chi",
                 "publishedAt": "2026-12-08",
-                "views": 1183,
+                "views": 1185,
                 "likes": 50,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dgr_MyLBSu7/"
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "15/12/2026 18:49",
-            "apiOkAt": "2026-12-15T18:49:51",
+            "syncedAt": "15/12/2026 19:19",
+            "apiOkAt": "2026-12-15T19:19:40",
             "publicCheck": {
               "followers": 51,
               "likes": null,
               "posts": 13,
               "views": null,
-              "checkedAt": "15/12/2026 18:50"
+              "checkedAt": "15/12/2026 19:20"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716196485116742920"
               }
             ],
-            "syncedAt": "15/12/2026 18:49",
-            "apiOkAt": "2026-12-15T18:49:51",
+            "syncedAt": "15/12/2026 19:19",
+            "apiOkAt": "2026-12-15T19:19:40",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "15/12/2026 18:50"
+              "checkedAt": "15/12/2026 19:20"
             }
           }
         }
@@ -332,7 +332,7 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "15/12/2026 às 18:49",
+        "collectedAt": "15/12/2026 às 19:19",
         "totals": {
           "followers": 28,
           "views": 13422,
@@ -410,8 +410,8 @@
                 "url": "https://www.youtube.com/watch?v=2cH6pfMoHzI"
               }
             ],
-            "syncedAt": "15/12/2026 18:49",
-            "apiOkAt": "2026-12-15T18:49:51"
+            "syncedAt": "15/12/2026 19:19",
+            "apiOkAt": "2026-12-15T19:19:40"
           },
           "instagram": {
             "platform": "instagram",
@@ -481,14 +481,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "15/12/2026 18:49",
-            "apiOkAt": "2026-12-15T18:49:51",
+            "syncedAt": "15/12/2026 19:19",
+            "apiOkAt": "2026-12-15T19:19:40",
             "publicCheck": {
               "followers": 4,
               "likes": null,
               "posts": 6,
               "views": null,
-              "checkedAt": "15/12/2026 18:50"
+              "checkedAt": "15/12/2026 19:20"
             }
           },
           "tiktok": {
@@ -535,14 +535,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "15/12/2026 18:49",
-            "apiOkAt": "2026-12-15T18:49:51",
+            "syncedAt": "15/12/2026 19:19",
+            "apiOkAt": "2026-12-15T19:19:40",
             "publicCheck": {
               "followers": 2,
               "likes": 40,
               "posts": 3,
               "views": null,
-              "checkedAt": "15/12/2026 18:50"
+              "checkedAt": "15/12/2026 19:20"
             }
           }
         }
@@ -600,10 +600,10 @@
       "queueTotal": 20,
       "queueLabel": "4/20 dez (1/dia)",
       "social": {
-        "collectedAt": "15/12/2026 às 18:49",
+        "collectedAt": "15/12/2026 às 19:19",
         "totals": {
           "followers": 8,
-          "views": 1557,
+          "views": 1582,
           "likes": 71,
           "comments": 1,
           "posts": 7,
@@ -618,7 +618,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 4,
-            "views": 1152,
+            "views": 1157,
             "likes": 42,
             "comments": 1,
             "posts": 3,
@@ -627,7 +627,7 @@
                 "id": "cd-A0jyPSbs",
                 "title": "Por que você esquece quase tudo em 24 horas? (Curva de Ebbinghaus) #shorts",
                 "publishedAt": "2026-12-14",
-                "views": 1145,
+                "views": 1150,
                 "likes": 40,
                 "comments": 1,
                 "url": "https://www.youtube.com/watch?v=cd-A0jyPSbs"
@@ -651,8 +651,8 @@
                 "url": "https://www.youtube.com/watch?v=j4to2DNpOHg"
               }
             ],
-            "syncedAt": "15/12/2026 18:49",
-            "apiOkAt": "2026-12-15T18:49:51"
+            "syncedAt": "15/12/2026 19:19",
+            "apiOkAt": "2026-12-15T19:19:40"
           },
           "instagram": {
             "platform": "instagram",
@@ -661,7 +661,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 3,
-            "views": 402,
+            "views": 422,
             "likes": 26,
             "comments": 0,
             "posts": 3,
@@ -688,15 +688,15 @@
                 "id": "18237743107325979",
                 "title": "🖍️ A conta de 2 segundos dos juros compostos",
                 "publishedAt": "2026-12-15",
-                "views": 96,
+                "views": 116,
                 "likes": 6,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dg-3QMltzFr/"
               }
             ],
             "note": "",
-            "syncedAt": "15/12/2026 18:49",
-            "apiOkAt": "2026-12-15T18:49:51"
+            "syncedAt": "15/12/2026 19:19",
+            "apiOkAt": "2026-12-15T19:19:40"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -722,8 +722,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "15/12/2026 18:49",
-            "apiOkAt": "2026-12-15T18:49:51"
+            "syncedAt": "15/12/2026 19:19",
+            "apiOkAt": "2026-12-15T19:19:40"
           }
         }
       },
