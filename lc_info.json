@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-15T10:50:07",
-  "updatedAtLabel": "15/12/2026 às 10:50",
+  "updatedAt": "2026-12-15T11:20:18",
+  "updatedAtLabel": "15/12/2026 às 11:20",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-15T11:19:19",
-    "nextSyncLabel": "11:19",
+    "nextSyncAt": "2026-12-15T11:49:49",
+    "nextSyncLabel": "11:49",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 32100,
-    "followers": 124,
-    "likes": 1388,
+    "views": 32203,
+    "followers": 123,
+    "likes": 1391,
     "comments": 16,
     "onlineApis": 9
   },
@@ -39,10 +39,10 @@
       "queueLabel": "30/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "15/12/2026 às 10:49",
+        "collectedAt": "15/12/2026 às 11:19",
         "totals": {
           "followers": 88,
-          "views": 17775,
+          "views": 17802,
           "likes": 880,
           "comments": 7,
           "posts": 52,
@@ -57,7 +57,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 20,
-            "views": 6222,
+            "views": 6228,
             "likes": 235,
             "comments": 0,
             "posts": 30,
@@ -66,7 +66,7 @@
                 "id": "UKFdnnggwxI",
                 "title": "Como surgiu o Império Português",
                 "publishedAt": "2026-12-11",
-                "views": 1009,
+                "views": 1010,
                 "likes": 12,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=UKFdnnggwxI"
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "15/12/2026 10:49",
-            "apiOkAt": "2026-12-15T10:49:43"
+            "syncedAt": "15/12/2026 11:19",
+            "apiOkAt": "2026-12-15T11:19:54"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,7 +127,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 52,
-            "views": 9925,
+            "views": 9946,
             "likes": 503,
             "comments": 1,
             "posts": 13,
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "15/12/2026 10:49",
-            "apiOkAt": "2026-12-15T10:49:43",
+            "syncedAt": "15/12/2026 11:19",
+            "apiOkAt": "2026-12-15T11:19:54",
             "publicCheck": {
-              "followers": 49,
+              "followers": 51,
               "likes": null,
               "posts": 13,
               "views": null,
-              "checkedAt": "15/12/2026 10:50"
+              "checkedAt": "15/12/2026 11:20"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716196485116742920"
               }
             ],
-            "syncedAt": "15/12/2026 10:49",
-            "apiOkAt": "2026-12-15T10:49:43",
+            "syncedAt": "15/12/2026 11:19",
+            "apiOkAt": "2026-12-15T11:19:54",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "15/12/2026 10:50"
+              "checkedAt": "15/12/2026 11:20"
             }
           }
         }
@@ -332,11 +332,11 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "15/12/2026 às 10:49",
+        "collectedAt": "15/12/2026 às 11:19",
         "totals": {
-          "followers": 28,
-          "views": 12872,
-          "likes": 443,
+          "followers": 27,
+          "views": 12948,
+          "likes": 446,
           "comments": 8,
           "posts": 15,
           "onlineCount": 3,
@@ -349,9 +349,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
-            "followers": 22,
-            "views": 8751,
-            "likes": 249,
+            "followers": 21,
+            "views": 8814,
+            "likes": 251,
             "comments": 4,
             "posts": 6,
             "topContent": [
@@ -395,7 +395,7 @@
                 "id": "2cH6pfMoHzI",
                 "title": "Por que o polvo tem 3 corações (e um deles para quando ele nada)? #shorts",
                 "publishedAt": "2026-12-14",
-                "views": 1170,
+                "views": 1171,
                 "likes": 33,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=2cH6pfMoHzI"
@@ -404,14 +404,14 @@
                 "id": "fR3rpkUxeeY",
                 "title": "Por que o bocejo contagia?",
                 "publishedAt": "2026-12-15",
-                "views": 827,
-                "likes": 55,
+                "views": 889,
+                "likes": 57,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=fR3rpkUxeeY"
               }
             ],
-            "syncedAt": "15/12/2026 10:49",
-            "apiOkAt": "2026-12-15T10:49:43"
+            "syncedAt": "15/12/2026 11:19",
+            "apiOkAt": "2026-12-15T11:19:54"
           },
           "instagram": {
             "platform": "instagram",
@@ -420,8 +420,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 4,
-            "views": 3210,
-            "likes": 154,
+            "views": 3222,
+            "likes": 155,
             "comments": 1,
             "posts": 6,
             "topContent": [
@@ -456,8 +456,8 @@
                 "id": "17914071456598736",
                 "title": "📄 Por que o bocejo contagia?",
                 "publishedAt": "2026-12-15",
-                "views": 133,
-                "likes": 3,
+                "views": 145,
+                "likes": 4,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dg-DDXSTVM5/"
               },
@@ -481,14 +481,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "15/12/2026 10:49",
-            "apiOkAt": "2026-12-15T10:49:43",
+            "syncedAt": "15/12/2026 11:19",
+            "apiOkAt": "2026-12-15T11:19:54",
             "publicCheck": {
               "followers": 4,
               "likes": null,
               "posts": 6,
               "views": null,
-              "checkedAt": "15/12/2026 10:50"
+              "checkedAt": "15/12/2026 11:20"
             }
           },
           "tiktok": {
@@ -498,7 +498,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 2,
-            "views": 911,
+            "views": 912,
             "likes": 40,
             "comments": 3,
             "shares": 1,
@@ -508,7 +508,7 @@
                 "id": "7718087999182900481",
                 "title": "✂️ Todo flamingo nasce cinza. O rosa ele ainda vai ter que comer. A cor vem dos carotenoid",
                 "publishedAt": "2026-12-11",
-                "views": 559,
+                "views": 560,
                 "likes": 19,
                 "comments": 2,
                 "shares": 0,
@@ -535,14 +535,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "15/12/2026 10:49",
-            "apiOkAt": "2026-12-15T10:49:43",
+            "syncedAt": "15/12/2026 11:19",
+            "apiOkAt": "2026-12-15T11:19:54",
             "publicCheck": {
               "followers": 2,
               "likes": 40,
               "posts": 3,
               "views": null,
-              "checkedAt": "15/12/2026 10:50"
+              "checkedAt": "15/12/2026 11:20"
             }
           }
         }
@@ -600,7 +600,7 @@
       "queueTotal": 20,
       "queueLabel": "3/20 dez (1/dia)",
       "social": {
-        "collectedAt": "15/12/2026 às 10:49",
+        "collectedAt": "15/12/2026 às 11:19",
         "totals": {
           "followers": 8,
           "views": 1453,
@@ -642,8 +642,8 @@
                 "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
               }
             ],
-            "syncedAt": "15/12/2026 10:49",
-            "apiOkAt": "2026-12-15T10:49:43"
+            "syncedAt": "15/12/2026 11:19",
+            "apiOkAt": "2026-12-15T11:19:54"
           },
           "instagram": {
             "platform": "instagram",
@@ -677,8 +677,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "15/12/2026 10:49",
-            "apiOkAt": "2026-12-15T10:49:43"
+            "syncedAt": "15/12/2026 11:19",
+            "apiOkAt": "2026-12-15T11:19:54"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -704,8 +704,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "15/12/2026 10:49",
-            "apiOkAt": "2026-12-15T10:49:43"
+            "syncedAt": "15/12/2026 11:19",
+            "apiOkAt": "2026-12-15T11:19:54"
           }
         }
       },
