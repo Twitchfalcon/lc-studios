@@ -1,0 +1,754 @@
+{
+  "id": "guerra_das_malvinas",
+  "youtubeTitle": "Guerra das Malvinas (1982)",
+  "playlist": "Grandes Guerras",
+  "portrait": {
+    "filename": "galtieri_cutout.png",
+    "prompt": "Historically accurate head-and-shoulders portrait of Argentine general Leopoldo Fortunato Galtieri, president of the Argentine military junta, circa 1982, aged about 55: heavy-set face, slicked dark hair with grey at the temples, firm serious expression, looking slightly off-camera. He wears an Argentine Army general's service uniform in olive-khaki with a peaked officer's cap bearing the gold Argentine army cap badge and gold oak-leaf embroidery on the visor, gold general's insignia on the shoulder boards, white shirt and dark tie. Style: 20th-century editorial press photograph retouched as a sepia documentary halftone with fine archival grain and subtle hand-tinted warmth. Isolated on a pure solid white background (#FFFFFF) with clean wide margins around the figure, no text, no border, no frame, no shadow on the background, no props."
+  },
+  "thumbnail": {
+    "badge": "1982",
+    "line1": "GUERRA DAS",
+    "line2": "MALVINAS",
+    "subline": "Argentina × Reino Unido: 74 dias no Atlântico Sul"
+  },
+  "narrationSegments": [
+    {
+      "id": "cap1_estopim",
+      "start": 0.65,
+      "rate": "+0%",
+      "text": "Buenos Aires, 1982. A junta militar do general Galtieri enfrenta inflação, greves e protestos nas ruas. Então olha para o sul. Em 2 de abril, tropas argentinas cruzam o mar e tomam Port Stanley, nas Malvinas, em poucas horas."
+    },
+    {
+      "id": "cap2_virada",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "Nas ilhas, a bandeira britânica desce depois de 149 anos. Galtieri aposta que Londres não lutaria por um arquipélago tão distante. Parecia só uma distração política. Mas, a quase treze mil quilômetros dali, Londres decidiu reagir."
+    },
+    {
+      "id": "cap3_forca_tarefa",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "Em Londres, Margaret Thatcher monta uma força-tarefa. Porta-aviões zarpam de Portsmouth, descem todo o Atlântico e param na Ilha de Ascensão, no meio do oceano. Dali, a frota segue para o sul."
+    },
+    {
+      "id": "cap4_mar_do_sul",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "Mais ao sul, em 25 de abril, os britânicos retomam a Geórgia do Sul. Em 2 de maio, o submarino Conqueror afunda o cruzador General Belgrano: 323 argentinos morrem. Dois dias depois, um míssil Exocet atinge o destróier Sheffield."
+    },
+    {
+      "id": "cap5_desembarque",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "Contornando as ilhas pelo norte, em 21 de maio, tropas britânicas desembarcam em San Carlos. Descem até Goose Green e depois cruzam a pé toda a ilha, rumo a Port Stanley."
+    },
+    {
+      "id": "cap6_impacto",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "Em 14 de junho, cercado nos montes ao redor de Stanley, o general Menéndez se rende. Em 74 dias, morreram 649 argentinos, 255 britânicos e 3 moradores das ilhas."
+    },
+    {
+      "id": "cap7_conclusao",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "Do outro lado do mar, em Buenos Aires, a derrota derrubou Galtieri e abriu caminho para a democracia em 1983. As ilhas continuam britânicas, e a Argentina ainda as reivindica. Assim terminou a guerra curta que mudou dois países."
+    }
+  ],
+  "assets": {
+    "documentStamp": "SECRETO",
+    "documentTitle": "Operación Rosario",
+    "documentExcerpt": "Desembarcar nas Ilhas Malvinas, ocupar Puerto Argentino e restabelecer a soberania argentina sobre o arquipélago.",
+    "documentMeta": "Junta Militar · Buenos Aires · março de 1982"
+  },
+  "acts": {
+    "act1": {
+      "atlasHeader": "ATLAS DO ATLÂNTICO SUL",
+      "regionLabel": "ILHAS MALVINAS / FALKLANDS",
+      "coordinates": "51°41′S · 57°51′W",
+      "bigYear": "1982",
+      "caption": "Uma junta em crise olha para o sul",
+      "callout": {
+        "kicker": "2 DE ABRIL DE 1982",
+        "headline": "Argentina invade as Malvinas",
+        "sub": "Operação Rosário toma Port Stanley em poucas horas"
+      }
+    },
+    "act2": {
+      "initialTag": "A APOSTA DE GALTIERI",
+      "initialName": "DISTRAÇÃO POLÍTICA",
+      "finalName": "GUERRA NO ATLÂNTICO",
+      "roleTag": "PRESIDENTE DA JUNTA MILITAR ARGENTINA"
+    },
+    "act3": {
+      "mapHeader": "ATLÂNTICO · ABRIL–JUNHO DE 1982",
+      "mapTitle": "A guerra pelas Malvinas",
+      "legendAttacker": "Argentina (junta militar)",
+      "legendTerritory": "Ilhas em disputa",
+      "legendRoutes": "Ofensivas e força-tarefa",
+      "legendDashed": "Ataques navais e aéreos",
+      "finalTitle": "74 DIAS QUE MUDARAM DOIS PAÍSES",
+      "finalSubtitle": "Ilhas britânicas, reivindicação argentina",
+      "endDocStamp": "RENDIÇÃO",
+      "endDocTitle": "Instrumento de Rendição",
+      "endDocExcerpt": "O comandante das forças argentinas nas Ilhas Falkland se rende ao major-general J. J. Moore, representante do governo britânico.",
+      "endDocMeta": "Port Stanley · 14 de junho de 1982",
+      "yearStart": 1982,
+      "yearEnd": 1982,
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "ABRIL DE 1982",
+          "headline": "13 mil km de mar",
+          "sub": "A frota britânica desce o Atlântico inteiro até as ilhas",
+          "at": "cap3_forca_tarefa",
+          "phase": [
+            0.3,
+            0.85
+          ]
+        },
+        {
+          "style": "note",
+          "kicker": "2 DE MAIO",
+          "headline": "ARA General Belgrano",
+          "sub": "Afundado pelo HMS Conqueror: 323 mortos",
+          "at": "cap4_mar_do_sul",
+          "phase": [
+            0.4,
+            0.78
+          ]
+        },
+        {
+          "style": "note",
+          "kicker": "21 DE MAIO",
+          "headline": "Desembarque em San Carlos",
+          "sub": "Tropas britânicas pisam nas Malvinas",
+          "at": "cap5_desembarque",
+          "phase": [
+            0.12,
+            0.5
+          ]
+        },
+        {
+          "style": "stat",
+          "kicker": "74 DIAS DE GUERRA",
+          "headline": "907 MORTOS",
+          "sub": "649 argentinos · 255 britânicos · 3 civis das ilhas",
+          "at": "cap6_impacto",
+          "phase": [
+            0.38,
+            0.98
+          ]
+        },
+        {
+          "style": "note",
+          "kicker": "1983",
+          "headline": "Argentina volta à democracia",
+          "sub": "A derrota derruba a junta; Alfonsín é eleito",
+          "at": "cap7_conclusao",
+          "phase": [
+            0.08,
+            0.45
+          ]
+        }
+      ]
+    }
+  },
+  "map": {
+    "focusCountry": "Falkland Islands",
+    "projection": {
+      "minLon": -78,
+      "maxLon": 8,
+      "minLat": -60,
+      "maxLat": 58
+    },
+    "focusPoint": {
+      "lon": -59.5,
+      "lat": -51.7
+    },
+    "camera": {
+      "startLon": -59.5,
+      "startLat": -51.7,
+      "startZoom": 4.2,
+      "focusZoom": 2.4,
+      "act3StartLon": -1.1,
+      "act3StartLat": 50.8,
+      "act3StartZoom": 1.5,
+      "endLon": -32,
+      "endLat": -2,
+      "endZoom": 0.58
+    },
+    "geoJourney": [
+      "Buenos Aires",
+      "Port Stanley (Ilhas Malvinas)",
+      "Londres / Portsmouth",
+      "Ilha de Ascensão",
+      "Geórgia do Sul",
+      "Mar ao sul das Malvinas (Belgrano e Sheffield)",
+      "Baía de San Carlos",
+      "Goose Green",
+      "Port Stanley",
+      "Visão do Atlântico inteiro"
+    ],
+    "mountainBelts": [
+      {
+        "lon": -70,
+        "lat": -38,
+        "rx": 28,
+        "ry": 170,
+        "rot": 0.05,
+        "label": "ANDES"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "OCEANO ATLÂNTICO",
+        "lon": -32,
+        "lat": 18,
+        "size": 22,
+        "italic": true
+      },
+      {
+        "text": "ATLÂNTICO SUL",
+        "lon": -38,
+        "lat": -30,
+        "size": 18,
+        "italic": true
+      },
+      {
+        "text": "MAR ARGENTINO",
+        "lon": -62,
+        "lat": -46,
+        "size": 13,
+        "italic": true
+      },
+      {
+        "text": "RIO DA PRATA",
+        "lon": -56.5,
+        "lat": -35.4,
+        "size": 11,
+        "italic": true
+      },
+      {
+        "text": "ILHA DE ASCENSÃO",
+        "lon": -14.4,
+        "lat": -9.6,
+        "size": 11,
+        "italic": false
+      },
+      {
+        "text": "GEÓRGIA DO SUL",
+        "lon": -36.5,
+        "lat": -55.8,
+        "size": 12,
+        "italic": false
+      },
+      {
+        "text": "ESTREITO DE SAN CARLOS",
+        "lon": -59.4,
+        "lat": -51.75,
+        "size": 9,
+        "italic": true
+      },
+      {
+        "text": "PASSAGEM DE DRAKE",
+        "lon": -63,
+        "lat": -58,
+        "size": 11,
+        "italic": true
+      }
+    ],
+    "territories": [
+      {
+        "id": "t_argentina",
+        "label": "Junta militar argentina",
+        "year": "1982",
+        "role": "attacker",
+        "revealDir": "fade",
+        "countries": [
+          "Argentina"
+        ],
+        "at": "cap1_estopim",
+        "phase": [
+          0.05,
+          0.4
+        ]
+      },
+      {
+        "id": "t_malvinas_ocupadas",
+        "label": "Malvinas ocupadas",
+        "year": "2 abr 1982",
+        "role": "attacked",
+        "revealDir": "south",
+        "countries": [
+          "Falkland Islands"
+        ],
+        "at": "cap1_estopim",
+        "phase": [
+          0.72,
+          1.0
+        ]
+      },
+      {
+        "id": "t_reino_unido",
+        "label": "Reino Unido",
+        "year": "1982",
+        "role": "allied",
+        "revealDir": "fade",
+        "countries": [
+          "United Kingdom"
+        ],
+        "at": "cap3_forca_tarefa",
+        "phase": [
+          0.0,
+          0.3
+        ]
+      },
+      {
+        "id": "t_georgia_do_sul",
+        "label": "Geórgia do Sul retomada",
+        "year": "25 abr 1982",
+        "role": "allied",
+        "revealDir": "south",
+        "countries": [
+          "South Georgia and the Islands"
+        ],
+        "at": "cap4_mar_do_sul",
+        "phase": [
+          0.18,
+          0.42
+        ]
+      },
+      {
+        "id": "t_malvinas_retomadas",
+        "label": "Malvinas retomadas",
+        "year": "14 jun 1982",
+        "role": "allied",
+        "revealDir": "east",
+        "countries": [
+          "Falkland Islands"
+        ],
+        "at": "cap6_impacto",
+        "phase": [
+          0.05,
+          0.38
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "r_invasao",
+        "label": "Operação Rosário",
+        "style": "solid",
+        "points": [
+          [
+            -62.1,
+            -38.9
+          ],
+          [
+            -61.2,
+            -42.5
+          ],
+          [
+            -60.0,
+            -46.5
+          ],
+          [
+            -58.8,
+            -49.8
+          ],
+          [
+            -58.1,
+            -51.2
+          ],
+          [
+            -57.85,
+            -51.69
+          ]
+        ],
+        "at": "cap1_estopim",
+        "phase": [
+          0.55,
+          0.85
+        ]
+      },
+      {
+        "id": "r_forca_tarefa",
+        "label": "Força-tarefa britânica",
+        "style": "solid",
+        "points": [
+          [
+            -1.1,
+            50.8
+          ],
+          [
+            -5.5,
+            48.0
+          ],
+          [
+            -10.5,
+            43.0
+          ],
+          [
+            -14.5,
+            36.0
+          ],
+          [
+            -18.5,
+            28.0
+          ],
+          [
+            -21.0,
+            18.0
+          ],
+          [
+            -19.5,
+            8.0
+          ],
+          [
+            -14.4,
+            -7.95
+          ]
+        ],
+        "at": "cap3_forca_tarefa",
+        "phase": [
+          0.25,
+          0.8
+        ]
+      },
+      {
+        "id": "r_rumo_sul",
+        "label": "Rumo à Geórgia do Sul",
+        "style": "solid",
+        "points": [
+          [
+            -14.4,
+            -7.95
+          ],
+          [
+            -20.0,
+            -20.0
+          ],
+          [
+            -27.0,
+            -32.0
+          ],
+          [
+            -33.0,
+            -43.0
+          ],
+          [
+            -36.0,
+            -51.0
+          ],
+          [
+            -36.5,
+            -54.28
+          ]
+        ],
+        "at": "cap4_mar_do_sul",
+        "phase": [
+          0.0,
+          0.3
+        ]
+      },
+      {
+        "id": "r_conqueror",
+        "label": "HMS Conqueror",
+        "style": "dashed",
+        "points": [
+          [
+            -36.5,
+            -54.28
+          ],
+          [
+            -44.0,
+            -55.4
+          ],
+          [
+            -52.0,
+            -56.0
+          ],
+          [
+            -58.0,
+            -55.8
+          ],
+          [
+            -61.4,
+            -55.4
+          ]
+        ],
+        "at": "cap4_mar_do_sul",
+        "phase": [
+          0.32,
+          0.58
+        ]
+      },
+      {
+        "id": "r_exocet",
+        "label": "Exocet contra o Sheffield",
+        "style": "dashed",
+        "points": [
+          [
+            -67.7,
+            -53.8
+          ],
+          [
+            -64.5,
+            -53.6
+          ],
+          [
+            -61.0,
+            -53.3
+          ],
+          [
+            -57.7,
+            -53.07
+          ]
+        ],
+        "at": "cap4_mar_do_sul",
+        "phase": [
+          0.78,
+          0.98
+        ]
+      },
+      {
+        "id": "r_desembarque",
+        "label": "Desembarque em San Carlos",
+        "style": "solid",
+        "points": [
+          [
+            -57.2,
+            -52.6
+          ],
+          [
+            -56.6,
+            -51.6
+          ],
+          [
+            -57.4,
+            -50.95
+          ],
+          [
+            -58.6,
+            -51.05
+          ],
+          [
+            -59.15,
+            -51.3
+          ],
+          [
+            -59.05,
+            -51.55
+          ]
+        ],
+        "at": "cap5_desembarque",
+        "phase": [
+          0.05,
+          0.35
+        ]
+      },
+      {
+        "id": "r_goose_green",
+        "label": "Ataque a Goose Green",
+        "style": "solid",
+        "points": [
+          [
+            -59.05,
+            -51.56
+          ],
+          [
+            -59.02,
+            -51.66
+          ],
+          [
+            -59.0,
+            -51.75
+          ],
+          [
+            -58.97,
+            -51.83
+          ]
+        ],
+        "at": "cap5_desembarque",
+        "phase": [
+          0.4,
+          0.6
+        ]
+      },
+      {
+        "id": "r_marcha_stanley",
+        "label": "Marcha até Stanley",
+        "style": "solid",
+        "points": [
+          [
+            -59.0,
+            -51.5
+          ],
+          [
+            -58.7,
+            -51.5
+          ],
+          [
+            -58.4,
+            -51.55
+          ],
+          [
+            -58.12,
+            -51.65
+          ],
+          [
+            -57.95,
+            -51.69
+          ],
+          [
+            -57.85,
+            -51.69
+          ]
+        ],
+        "at": "cap5_desembarque",
+        "phase": [
+          0.62,
+          0.98
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "Buenos Aires",
+        "lon": -58.38,
+        "lat": -34.6,
+        "major": true,
+        "at": "cap1_estopim",
+        "phase": 0.05
+      },
+      {
+        "name": "Port Stanley",
+        "lon": -57.85,
+        "lat": -51.69,
+        "major": true,
+        "at": "cap1_estopim",
+        "phase": 0.8
+      },
+      {
+        "name": "Londres",
+        "lon": -0.13,
+        "lat": 51.5,
+        "major": true,
+        "at": "cap3_forca_tarefa",
+        "phase": 0.05
+      },
+      {
+        "name": "Portsmouth",
+        "lon": -1.09,
+        "lat": 50.8,
+        "major": false,
+        "at": "cap3_forca_tarefa",
+        "phase": 0.3
+      },
+      {
+        "name": "Ilha de Ascensão",
+        "lon": -14.4,
+        "lat": -7.95,
+        "major": true,
+        "at": "cap3_forca_tarefa",
+        "phase": 0.72
+      },
+      {
+        "name": "Grytviken",
+        "lon": -36.5,
+        "lat": -54.28,
+        "major": false,
+        "at": "cap4_mar_do_sul",
+        "phase": 0.2
+      },
+      {
+        "name": "Belgrano afundado",
+        "lon": -61.4,
+        "lat": -55.4,
+        "major": false,
+        "at": "cap4_mar_do_sul",
+        "phase": 0.55
+      },
+      {
+        "name": "Río Grande",
+        "lon": -67.7,
+        "lat": -53.8,
+        "major": false,
+        "at": "cap4_mar_do_sul",
+        "phase": 0.8
+      },
+      {
+        "name": "San Carlos",
+        "lon": -59.05,
+        "lat": -51.55,
+        "major": true,
+        "at": "cap5_desembarque",
+        "phase": 0.25
+      },
+      {
+        "name": "Goose Green",
+        "lon": -58.97,
+        "lat": -51.83,
+        "major": false,
+        "at": "cap5_desembarque",
+        "phase": 0.55
+      }
+    ],
+    "cameraWaypoints": [
+      {
+        "at": "cap3_forca_tarefa",
+        "phase": 0.05,
+        "lon": -1.1,
+        "lat": 50.8,
+        "zoom": 1.5
+      },
+      {
+        "followRoute": "r_forca_tarefa",
+        "zoom": 1.0
+      },
+      {
+        "followRoute": "r_rumo_sul",
+        "zoom": 1.15
+      },
+      {
+        "at": "cap4_mar_do_sul",
+        "phase": 0.6,
+        "lon": -60.0,
+        "lat": -54.2,
+        "zoom": 1.6
+      },
+      {
+        "followRoute": "r_desembarque",
+        "zoom": 2.2
+      },
+      {
+        "followRoute": "r_marcha_stanley",
+        "zoom": 2.4
+      },
+      {
+        "at": "cap6_impacto",
+        "phase": 0.1,
+        "lon": -58.4,
+        "lat": -51.7,
+        "zoom": 2.2
+      },
+      {
+        "at": "cap6_impacto",
+        "phase": 0.8,
+        "lon": -32.0,
+        "lat": -2.0,
+        "zoom": 0.62
+      },
+      {
+        "at": "cap7_conclusao",
+        "phase": 0.4,
+        "lon": -32.0,
+        "lat": -2.0,
+        "zoom": 0.58
+      }
+    ]
+  },
+  "youtubeDescription": "TÍTULOS SUGERIDOS:\n1. Guerra das Malvinas (1982)\n2. Por que a Argentina invadiu as Malvinas em 1982?\n3. 74 dias no Atlântico Sul: a Guerra das Malvinas no mapa\n\n====================================================================\nDESCRIÇÃO BASE:\n====================================================================\n\nEm abril de 1982, uma junta militar em crise apostou que o Reino Unido não lutaria por um arquipélago a quase 13 mil quilômetros de Londres. Errou. Em 74 dias, a Guerra das Malvinas derrubou um ditador, fortaleceu outro governo e deixou uma disputa que continua até hoje.\n\nNeste vídeo, você acompanha no mapa:\n• A crise da junta do general Galtieri e a Operação Rosário, que tomou Port Stanley em 2 de abril\n• A resposta de Margaret Thatcher: a força-tarefa que desceu o Atlântico de Portsmouth até a Ilha de Ascensão\n• A retomada da Geórgia do Sul, o afundamento do cruzador General Belgrano e o ataque com Exocet ao HMS Sheffield\n• O desembarque em San Carlos, a batalha de Goose Green e a marcha a pé até Stanley\n• A rendição de 14 de junho de 1982 e os 907 mortos da guerra\n• A queda da junta, a volta da democracia na Argentina em 1983 e a disputa que segue aberta\n\nInscreva-se no Linhas de Fronteira, o canal de guerras, impérios e geopolítica em mapas. Ative o sininho e diga nos comentários qual guerra você quer ver no próximo vídeo.\n\n#GuerraDasMalvinas #Malvinas #Falklands #Argentina #ReinoUnido #Thatcher #Galtieri #HistóriaMilitar #Geopolítica #LinhasDeFronteira #Shorts"
+}

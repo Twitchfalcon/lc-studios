@@ -1,0 +1,2149 @@
+{
+  "id": "guerra_das_malvinas",
+  "title": "Guerra das Malvinas (1982)",
+  "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+  "duration": 116.47,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitles": {
+    "enabled": true
+  },
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#F5F0E4",
+    "land": "#E3DAC4",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "Buenos Aires, 1982. A junta militar do general Galtieri enfrenta inflação, greves e protestos nas ruas. Então olha para o sul. Em 2 de abril, tropas argentinas cruzam o mar e tomam Port Stanley, nas Malvinas, em poucas horas. Nas ilhas, a bandeira britânica desce depois de 149 anos. Galtieri aposta que Londres não lutaria por um arquipélago tão distante. Parecia só uma distração política. Mas, a quase treze mil quilômetros dali, Londres decidiu reagir. Em Londres, Margaret Thatcher monta uma força-tarefa. Porta-aviões zarpam de Portsmouth, descem todo o Atlântico e param na Ilha de Ascensão, no meio do oceano. Dali, a frota segue para o sul. Mais ao sul, em 25 de abril, os britânicos retomam a Geórgia do Sul. Em 2 de maio, o submarino Conqueror afunda o cruzador General Belgrano: 323 argentinos morrem. Dois dias depois, um míssil Exocet atinge o destróier Sheffield. Contornando as ilhas pelo norte, em 21 de maio, tropas britânicas desembarcam em San Carlos. Descem até Goose Green e depois cruzam a pé toda a ilha, rumo a Port Stanley. Em 14 de junho, cercado nos montes ao redor de Stanley, o general Menéndez se rende. Em 74 dias, morreram 649 argentinos, 255 britânicos e 3 moradores das ilhas. Do outro lado do mar, em Buenos Aires, a derrota derrubou Galtieri e abriu caminho para a democracia em 1983. As ilhas continuam britânicas, e a Argentina ainda as reivindica. Assim terminou a guerra curta que mudou dois países.",
+    "voice": "pt-BR-AntonioNeural",
+    "rate": "+0%",
+    "pitch": "-2Hz",
+    "leadIn": 0.65,
+    "autoDuration": true,
+    "segments": [
+      {
+        "id": "cap1_estopim",
+        "start": 0.65,
+        "rate": "+0%",
+        "text": "Buenos Aires, 1982. A junta militar do general Galtieri enfrenta inflação, greves e protestos nas ruas. Então olha para o sul. Em 2 de abril, tropas argentinas cruzam o mar e tomam Port Stanley, nas Malvinas, em poucas horas."
+      },
+      {
+        "id": "cap2_virada",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Nas ilhas, a bandeira britânica desce depois de 149 anos. Galtieri aposta que Londres não lutaria por um arquipélago tão distante. Parecia só uma distração política. Mas, a quase treze mil quilômetros dali, Londres decidiu reagir."
+      },
+      {
+        "id": "cap3_forca_tarefa",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Em Londres, Margaret Thatcher monta uma força-tarefa. Porta-aviões zarpam de Portsmouth, descem todo o Atlântico e param na Ilha de Ascensão, no meio do oceano. Dali, a frota segue para o sul."
+      },
+      {
+        "id": "cap4_mar_do_sul",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Mais ao sul, em 25 de abril, os britânicos retomam a Geórgia do Sul. Em 2 de maio, o submarino Conqueror afunda o cruzador General Belgrano: 323 argentinos morrem. Dois dias depois, um míssil Exocet atinge o destróier Sheffield."
+      },
+      {
+        "id": "cap5_desembarque",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Contornando as ilhas pelo norte, em 21 de maio, tropas britânicas desembarcam em San Carlos. Descem até Goose Green e depois cruzam a pé toda a ilha, rumo a Port Stanley."
+      },
+      {
+        "id": "cap6_impacto",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Em 14 de junho, cercado nos montes ao redor de Stanley, o general Menéndez se rende. Em 74 dias, morreram 649 argentinos, 255 britânicos e 3 moradores das ilhas."
+      },
+      {
+        "id": "cap7_conclusao",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Do outro lado do mar, em Buenos Aires, a derrota derrubou Galtieri e abriu caminho para a democracia em 1983. As ilhas continuam britânicas, e a Argentina ainda as reivindica. Assim terminou a guerra curta que mudou dois países."
+      }
+    ],
+    "audioFile": "assets/audio/guerra_das_malvinas_narration.mp3",
+    "mixAudioFile": "assets/audio/guerra_das_malvinas_mix.mp3",
+    "voiceEnd": 113.318,
+    "wordTimings": [
+      {
+        "word": "Buenos",
+        "start": 0.75,
+        "end": 1.125
+      },
+      {
+        "word": "Aires",
+        "start": 1.137,
+        "end": 1.662
+      },
+      {
+        "word": "1982",
+        "start": 1.875,
+        "end": 3.55
+      },
+      {
+        "word": "A",
+        "start": 4.413,
+        "end": 4.563
+      },
+      {
+        "word": "junta",
+        "start": 4.575,
+        "end": 4.937
+      },
+      {
+        "word": "militar",
+        "start": 4.95,
+        "end": 5.45
+      },
+      {
+        "word": "do",
+        "start": 5.462,
+        "end": 5.562
+      },
+      {
+        "word": "general",
+        "start": 5.575,
+        "end": 6.0
+      },
+      {
+        "word": "Galtieri",
+        "start": 6.012,
+        "end": 6.487
+      },
+      {
+        "word": "enfrenta",
+        "start": 6.5,
+        "end": 6.912
+      },
+      {
+        "word": "inflação",
+        "start": 6.925,
+        "end": 7.5
+      },
+      {
+        "word": "greves",
+        "start": 7.775,
+        "end": 8.088
+      },
+      {
+        "word": "e",
+        "start": 8.1,
+        "end": 8.2
+      },
+      {
+        "word": "protestos",
+        "start": 8.212,
+        "end": 8.825
+      },
+      {
+        "word": "nas",
+        "start": 8.838,
+        "end": 9.0
+      },
+      {
+        "word": "ruas",
+        "start": 9.013,
+        "end": 9.488
+      },
+      {
+        "word": "Então",
+        "start": 10.35,
+        "end": 10.85
+      },
+      {
+        "word": "olha",
+        "start": 10.863,
+        "end": 11.187
+      },
+      {
+        "word": "para",
+        "start": 11.2,
+        "end": 11.375
+      },
+      {
+        "word": "o",
+        "start": 11.388,
+        "end": 11.425
+      },
+      {
+        "word": "sul.",
+        "start": 11.437,
+        "end": 11.75
+      },
+      {
+        "word": "Em",
+        "start": 12.613,
+        "end": 12.8
+      },
+      {
+        "word": "2",
+        "start": 12.812,
+        "end": 12.984
+      },
+      {
+        "word": "de",
+        "start": 12.984,
+        "end": 13.157
+      },
+      {
+        "word": "abril",
+        "start": 13.157,
+        "end": 13.588
+      },
+      {
+        "word": "tropas",
+        "start": 13.838,
+        "end": 14.162
+      },
+      {
+        "word": "argentinas",
+        "start": 14.175,
+        "end": 14.9
+      },
+      {
+        "word": "cruzam",
+        "start": 14.912,
+        "end": 15.287
+      },
+      {
+        "word": "o",
+        "start": 15.3,
+        "end": 15.325
+      },
+      {
+        "word": "mar",
+        "start": 15.338,
+        "end": 15.562
+      },
+      {
+        "word": "e",
+        "start": 15.575,
+        "end": 15.65
+      },
+      {
+        "word": "tomam",
+        "start": 15.662,
+        "end": 15.95
+      },
+      {
+        "word": "Port",
+        "start": 15.962,
+        "end": 16.3
+      },
+      {
+        "word": "Stanley",
+        "start": 16.312,
+        "end": 16.775
+      },
+      {
+        "word": "nas",
+        "start": 16.987,
+        "end": 17.175
+      },
+      {
+        "word": "Malvinas",
+        "start": 17.188,
+        "end": 17.8
+      },
+      {
+        "word": "em",
+        "start": 17.987,
+        "end": 18.112
+      },
+      {
+        "word": "poucas",
+        "start": 18.125,
+        "end": 18.513
+      },
+      {
+        "word": "horas",
+        "start": 18.525,
+        "end": 19.037
+      },
+      {
+        "word": "Nas",
+        "start": 19.828,
+        "end": 20.04
+      },
+      {
+        "word": "ilhas",
+        "start": 20.053,
+        "end": 20.54
+      },
+      {
+        "word": "a",
+        "start": 20.74,
+        "end": 20.803
+      },
+      {
+        "word": "bandeira",
+        "start": 20.815,
+        "end": 21.215
+      },
+      {
+        "word": "britânica",
+        "start": 21.228,
+        "end": 21.753
+      },
+      {
+        "word": "desce",
+        "start": 21.766,
+        "end": 22.003
+      },
+      {
+        "word": "depois",
+        "start": 22.016,
+        "end": 22.403
+      },
+      {
+        "word": "de",
+        "start": 22.416,
+        "end": 22.516
+      },
+      {
+        "word": "149",
+        "start": 22.528,
+        "end": 23.144
+      },
+      {
+        "word": "anos",
+        "start": 23.144,
+        "end": 23.965
+      },
+      {
+        "word": "Galtieri",
+        "start": 24.828,
+        "end": 25.39
+      },
+      {
+        "word": "aposta",
+        "start": 25.403,
+        "end": 25.866
+      },
+      {
+        "word": "que",
+        "start": 25.878,
+        "end": 25.978
+      },
+      {
+        "word": "Londres",
+        "start": 25.991,
+        "end": 26.378
+      },
+      {
+        "word": "não",
+        "start": 26.39,
+        "end": 26.54
+      },
+      {
+        "word": "lutaria",
+        "start": 26.553,
+        "end": 27.04
+      },
+      {
+        "word": "por",
+        "start": 27.053,
+        "end": 27.191
+      },
+      {
+        "word": "um",
+        "start": 27.203,
+        "end": 27.29
+      },
+      {
+        "word": "arquipélago",
+        "start": 27.303,
+        "end": 27.903
+      },
+      {
+        "word": "tão",
+        "start": 27.916,
+        "end": 28.128
+      },
+      {
+        "word": "distante",
+        "start": 28.14,
+        "end": 28.765
+      },
+      {
+        "word": "Parecia",
+        "start": 29.628,
+        "end": 30.166
+      },
+      {
+        "word": "só",
+        "start": 30.178,
+        "end": 30.39
+      },
+      {
+        "word": "uma",
+        "start": 30.403,
+        "end": 30.578
+      },
+      {
+        "word": "distração",
+        "start": 30.591,
+        "end": 31.116
+      },
+      {
+        "word": "política",
+        "start": 31.128,
+        "end": 31.628
+      },
+      {
+        "word": "Mas",
+        "start": 32.49,
+        "end": 32.978
+      },
+      {
+        "word": "a",
+        "start": 33.216,
+        "end": 33.29
+      },
+      {
+        "word": "quase",
+        "start": 33.303,
+        "end": 33.715
+      },
+      {
+        "word": "treze",
+        "start": 33.728,
+        "end": 34.066
+      },
+      {
+        "word": "mil",
+        "start": 34.078,
+        "end": 34.253
+      },
+      {
+        "word": "quilômetros",
+        "start": 34.265,
+        "end": 34.816
+      },
+      {
+        "word": "dali",
+        "start": 34.828,
+        "end": 35.153
+      },
+      {
+        "word": "Londres",
+        "start": 35.416,
+        "end": 35.828
+      },
+      {
+        "word": "decidiu",
+        "start": 35.841,
+        "end": 36.253
+      },
+      {
+        "word": "reagir",
+        "start": 36.266,
+        "end": 36.753
+      },
+      {
+        "word": "Em",
+        "start": 37.609,
+        "end": 37.759
+      },
+      {
+        "word": "Londres",
+        "start": 37.772,
+        "end": 38.271
+      },
+      {
+        "word": "Margaret",
+        "start": 38.484,
+        "end": 39.059
+      },
+      {
+        "word": "Thatcher",
+        "start": 39.071,
+        "end": 39.396
+      },
+      {
+        "word": "monta",
+        "start": 39.409,
+        "end": 39.771
+      },
+      {
+        "word": "uma",
+        "start": 39.784,
+        "end": 39.947
+      },
+      {
+        "word": "força-tarefa",
+        "start": 39.959,
+        "end": 40.872
+      },
+      {
+        "word": "Porta-aviões",
+        "start": 41.734,
+        "end": 42.409
+      },
+      {
+        "word": "zarpam",
+        "start": 42.421,
+        "end": 42.759
+      },
+      {
+        "word": "de",
+        "start": 42.772,
+        "end": 42.859
+      },
+      {
+        "word": "Portsmouth",
+        "start": 42.871,
+        "end": 43.496
+      },
+      {
+        "word": "descem",
+        "start": 43.709,
+        "end": 44.109
+      },
+      {
+        "word": "todo",
+        "start": 44.121,
+        "end": 44.434
+      },
+      {
+        "word": "o",
+        "start": 44.447,
+        "end": 44.484
+      },
+      {
+        "word": "Atlântico",
+        "start": 44.496,
+        "end": 45.096
+      },
+      {
+        "word": "e",
+        "start": 45.109,
+        "end": 45.159
+      },
+      {
+        "word": "param",
+        "start": 45.171,
+        "end": 45.396
+      },
+      {
+        "word": "na",
+        "start": 45.409,
+        "end": 45.559
+      },
+      {
+        "word": "Ilha",
+        "start": 45.571,
+        "end": 45.771
+      },
+      {
+        "word": "de",
+        "start": 45.784,
+        "end": 45.859
+      },
+      {
+        "word": "Ascensão",
+        "start": 45.872,
+        "end": 46.434
+      },
+      {
+        "word": "no",
+        "start": 46.734,
+        "end": 46.834
+      },
+      {
+        "word": "meio",
+        "start": 46.847,
+        "end": 47.147
+      },
+      {
+        "word": "do",
+        "start": 47.159,
+        "end": 47.272
+      },
+      {
+        "word": "oceano",
+        "start": 47.284,
+        "end": 47.821
+      },
+      {
+        "word": "Dali",
+        "start": 48.684,
+        "end": 49.159
+      },
+      {
+        "word": "a",
+        "start": 49.434,
+        "end": 49.547
+      },
+      {
+        "word": "frota",
+        "start": 49.559,
+        "end": 49.984
+      },
+      {
+        "word": "segue",
+        "start": 49.997,
+        "end": 50.347
+      },
+      {
+        "word": "para",
+        "start": 50.359,
+        "end": 50.546
+      },
+      {
+        "word": "o",
+        "start": 50.559,
+        "end": 50.597
+      },
+      {
+        "word": "sul.",
+        "start": 50.609,
+        "end": 50.909
+      },
+      {
+        "word": "Mais",
+        "start": 51.714,
+        "end": 52.001
+      },
+      {
+        "word": "ao",
+        "start": 52.014,
+        "end": 52.227
+      },
+      {
+        "word": "sul",
+        "start": 52.239,
+        "end": 52.564
+      },
+      {
+        "word": "em",
+        "start": 52.802,
+        "end": 52.939
+      },
+      {
+        "word": "25",
+        "start": 52.951,
+        "end": 53.182
+      },
+      {
+        "word": "de",
+        "start": 53.182,
+        "end": 53.412
+      },
+      {
+        "word": "abril",
+        "start": 53.412,
+        "end": 53.989
+      },
+      {
+        "word": "os",
+        "start": 54.326,
+        "end": 54.439
+      },
+      {
+        "word": "britânicos",
+        "start": 54.451,
+        "end": 55.026
+      },
+      {
+        "word": "retomam",
+        "start": 55.039,
+        "end": 55.539
+      },
+      {
+        "word": "a",
+        "start": 55.552,
+        "end": 55.589
+      },
+      {
+        "word": "Geórgia",
+        "start": 55.601,
+        "end": 56.089
+      },
+      {
+        "word": "do",
+        "start": 56.101,
+        "end": 56.201
+      },
+      {
+        "word": "Sul",
+        "start": 56.214,
+        "end": 56.514
+      },
+      {
+        "word": "Em",
+        "start": 57.377,
+        "end": 57.527
+      },
+      {
+        "word": "2",
+        "start": 57.539,
+        "end": 57.733
+      },
+      {
+        "word": "de",
+        "start": 57.733,
+        "end": 57.926
+      },
+      {
+        "word": "maio",
+        "start": 57.926,
+        "end": 58.314
+      },
+      {
+        "word": "o",
+        "start": 58.564,
+        "end": 58.627
+      },
+      {
+        "word": "submarino",
+        "start": 58.639,
+        "end": 59.314
+      },
+      {
+        "word": "Conqueror",
+        "start": 59.327,
+        "end": 59.789
+      },
+      {
+        "word": "afunda",
+        "start": 59.802,
+        "end": 60.214
+      },
+      {
+        "word": "o",
+        "start": 60.227,
+        "end": 60.264
+      },
+      {
+        "word": "cruzador",
+        "start": 60.276,
+        "end": 60.776
+      },
+      {
+        "word": "General",
+        "start": 60.789,
+        "end": 61.164
+      },
+      {
+        "word": "Belgrano",
+        "start": 61.176,
+        "end": 61.689
+      },
+      {
+        "word": "323",
+        "start": 61.939,
+        "end": 62.38
+      },
+      {
+        "word": "argentinos",
+        "start": 62.38,
+        "end": 63.851
+      },
+      {
+        "word": "morrem",
+        "start": 63.864,
+        "end": 64.276
+      },
+      {
+        "word": "Dois",
+        "start": 65.139,
+        "end": 65.464
+      },
+      {
+        "word": "dias",
+        "start": 65.477,
+        "end": 65.752
+      },
+      {
+        "word": "depois",
+        "start": 65.764,
+        "end": 66.227
+      },
+      {
+        "word": "um",
+        "start": 66.589,
+        "end": 66.739
+      },
+      {
+        "word": "míssil",
+        "start": 66.751,
+        "end": 67.101
+      },
+      {
+        "word": "Exocet",
+        "start": 67.114,
+        "end": 67.552
+      },
+      {
+        "word": "atinge",
+        "start": 67.564,
+        "end": 67.939
+      },
+      {
+        "word": "o",
+        "start": 67.951,
+        "end": 67.989
+      },
+      {
+        "word": "destróier",
+        "start": 68.001,
+        "end": 68.501
+      },
+      {
+        "word": "Sheffield",
+        "start": 68.514,
+        "end": 69.126
+      },
+      {
+        "word": "Contornando",
+        "start": 69.913,
+        "end": 70.513
+      },
+      {
+        "word": "as",
+        "start": 70.526,
+        "end": 70.588
+      },
+      {
+        "word": "ilhas",
+        "start": 70.6,
+        "end": 70.963
+      },
+      {
+        "word": "pelo",
+        "start": 70.976,
+        "end": 71.176
+      },
+      {
+        "word": "norte",
+        "start": 71.188,
+        "end": 71.65
+      },
+      {
+        "word": "em",
+        "start": 71.875,
+        "end": 72.05
+      },
+      {
+        "word": "21",
+        "start": 72.063,
+        "end": 72.272
+      },
+      {
+        "word": "de",
+        "start": 72.272,
+        "end": 72.481
+      },
+      {
+        "word": "maio",
+        "start": 72.481,
+        "end": 72.9
+      },
+      {
+        "word": "tropas",
+        "start": 73.101,
+        "end": 73.488
+      },
+      {
+        "word": "britânicas",
+        "start": 73.501,
+        "end": 74.076
+      },
+      {
+        "word": "desembarcam",
+        "start": 74.088,
+        "end": 74.801
+      },
+      {
+        "word": "em",
+        "start": 74.813,
+        "end": 74.888
+      },
+      {
+        "word": "San",
+        "start": 74.901,
+        "end": 75.138
+      },
+      {
+        "word": "Carlos",
+        "start": 75.151,
+        "end": 75.701
+      },
+      {
+        "word": "Descem",
+        "start": 76.563,
+        "end": 77.001
+      },
+      {
+        "word": "até",
+        "start": 77.013,
+        "end": 77.263
+      },
+      {
+        "word": "Goose",
+        "start": 77.276,
+        "end": 77.588
+      },
+      {
+        "word": "Green",
+        "start": 77.6,
+        "end": 77.925
+      },
+      {
+        "word": "e",
+        "start": 77.938,
+        "end": 77.975
+      },
+      {
+        "word": "depois",
+        "start": 77.988,
+        "end": 78.388
+      },
+      {
+        "word": "cruzam",
+        "start": 78.401,
+        "end": 78.788
+      },
+      {
+        "word": "a",
+        "start": 78.801,
+        "end": 78.851
+      },
+      {
+        "word": "pé",
+        "start": 78.863,
+        "end": 79.013
+      },
+      {
+        "word": "toda",
+        "start": 79.026,
+        "end": 79.326
+      },
+      {
+        "word": "a",
+        "start": 79.338,
+        "end": 79.413
+      },
+      {
+        "word": "ilha",
+        "start": 79.426,
+        "end": 79.676
+      },
+      {
+        "word": "rumo",
+        "start": 79.963,
+        "end": 80.276
+      },
+      {
+        "word": "a",
+        "start": 80.288,
+        "end": 80.35
+      },
+      {
+        "word": "Port",
+        "start": 80.363,
+        "end": 80.713
+      },
+      {
+        "word": "Stanley",
+        "start": 80.725,
+        "end": 81.188
+      },
+      {
+        "word": "Em",
+        "start": 81.961,
+        "end": 82.099
+      },
+      {
+        "word": "14",
+        "start": 82.111,
+        "end": 82.344
+      },
+      {
+        "word": "de",
+        "start": 82.344,
+        "end": 82.578
+      },
+      {
+        "word": "junho",
+        "start": 82.578,
+        "end": 83.161
+      },
+      {
+        "word": "cercado",
+        "start": 83.498,
+        "end": 84.049
+      },
+      {
+        "word": "nos",
+        "start": 84.061,
+        "end": 84.236
+      },
+      {
+        "word": "montes",
+        "start": 84.249,
+        "end": 84.624
+      },
+      {
+        "word": "ao",
+        "start": 84.636,
+        "end": 84.774
+      },
+      {
+        "word": "redor",
+        "start": 84.786,
+        "end": 85.123
+      },
+      {
+        "word": "de",
+        "start": 85.136,
+        "end": 85.211
+      },
+      {
+        "word": "Stanley",
+        "start": 85.223,
+        "end": 85.686
+      },
+      {
+        "word": "o",
+        "start": 85.973,
+        "end": 86.049
+      },
+      {
+        "word": "general",
+        "start": 86.061,
+        "end": 86.499
+      },
+      {
+        "word": "Menéndez",
+        "start": 86.511,
+        "end": 87.036
+      },
+      {
+        "word": "se",
+        "start": 87.049,
+        "end": 87.161
+      },
+      {
+        "word": "rende",
+        "start": 87.173,
+        "end": 87.598
+      },
+      {
+        "word": "Em",
+        "start": 88.461,
+        "end": 88.611
+      },
+      {
+        "word": "74",
+        "start": 88.624,
+        "end": 89.016
+      },
+      {
+        "word": "dias",
+        "start": 89.016,
+        "end": 89.799
+      },
+      {
+        "word": "morreram",
+        "start": 90.036,
+        "end": 90.486
+      },
+      {
+        "word": "649",
+        "start": 90.498,
+        "end": 90.968
+      },
+      {
+        "word": "argentinos",
+        "start": 90.968,
+        "end": 92.536
+      },
+      {
+        "word": "255",
+        "start": 92.761,
+        "end": 93.211
+      },
+      {
+        "word": "britânicos",
+        "start": 93.211,
+        "end": 94.711
+      },
+      {
+        "word": "e",
+        "start": 94.724,
+        "end": 94.861
+      },
+      {
+        "word": "3",
+        "start": 94.873,
+        "end": 95.021
+      },
+      {
+        "word": "moradores",
+        "start": 95.021,
+        "end": 95.686
+      },
+      {
+        "word": "das",
+        "start": 95.699,
+        "end": 95.836
+      },
+      {
+        "word": "ilhas",
+        "start": 95.849,
+        "end": 96.374
+      },
+      {
+        "word": "Do",
+        "start": 97.171,
+        "end": 97.409
+      },
+      {
+        "word": "outro",
+        "start": 97.421,
+        "end": 97.721
+      },
+      {
+        "word": "lado",
+        "start": 97.733,
+        "end": 98.033
+      },
+      {
+        "word": "do",
+        "start": 98.046,
+        "end": 98.158
+      },
+      {
+        "word": "mar",
+        "start": 98.171,
+        "end": 98.409
+      },
+      {
+        "word": "em",
+        "start": 98.633,
+        "end": 98.721
+      },
+      {
+        "word": "Buenos",
+        "start": 98.734,
+        "end": 99.034
+      },
+      {
+        "word": "Aires",
+        "start": 99.046,
+        "end": 99.484
+      },
+      {
+        "word": "a",
+        "start": 99.696,
+        "end": 99.771
+      },
+      {
+        "word": "derrota",
+        "start": 99.783,
+        "end": 100.221
+      },
+      {
+        "word": "derrubou",
+        "start": 100.234,
+        "end": 100.633
+      },
+      {
+        "word": "Galtieri",
+        "start": 100.646,
+        "end": 101.196
+      },
+      {
+        "word": "e",
+        "start": 101.209,
+        "end": 101.234
+      },
+      {
+        "word": "abriu",
+        "start": 101.246,
+        "end": 101.571
+      },
+      {
+        "word": "caminho",
+        "start": 101.584,
+        "end": 102.034
+      },
+      {
+        "word": "para",
+        "start": 102.046,
+        "end": 102.183
+      },
+      {
+        "word": "a",
+        "start": 102.196,
+        "end": 102.209
+      },
+      {
+        "word": "democracia",
+        "start": 102.221,
+        "end": 102.859
+      },
+      {
+        "word": "em",
+        "start": 102.871,
+        "end": 103.454
+      },
+      {
+        "word": "1983",
+        "start": 103.454,
+        "end": 104.621
+      },
+      {
+        "word": "As",
+        "start": 105.483,
+        "end": 105.621
+      },
+      {
+        "word": "ilhas",
+        "start": 105.633,
+        "end": 106.046
+      },
+      {
+        "word": "continuam",
+        "start": 106.059,
+        "end": 106.521
+      },
+      {
+        "word": "britânicas",
+        "start": 106.534,
+        "end": 107.196
+      },
+      {
+        "word": "e",
+        "start": 107.458,
+        "end": 107.521
+      },
+      {
+        "word": "a",
+        "start": 107.534,
+        "end": 107.559
+      },
+      {
+        "word": "Argentina",
+        "start": 107.571,
+        "end": 108.133
+      },
+      {
+        "word": "ainda",
+        "start": 108.146,
+        "end": 108.433
+      },
+      {
+        "word": "as",
+        "start": 108.446,
+        "end": 108.534
+      },
+      {
+        "word": "reivindica",
+        "start": 108.546,
+        "end": 109.271
+      },
+      {
+        "word": "Assim",
+        "start": 110.133,
+        "end": 110.559
+      },
+      {
+        "word": "terminou",
+        "start": 110.571,
+        "end": 110.958
+      },
+      {
+        "word": "a",
+        "start": 110.971,
+        "end": 111.034
+      },
+      {
+        "word": "guerra",
+        "start": 111.046,
+        "end": 111.296
+      },
+      {
+        "word": "curta",
+        "start": 111.309,
+        "end": 111.696
+      },
+      {
+        "word": "que",
+        "start": 111.708,
+        "end": 111.821
+      },
+      {
+        "word": "mudou",
+        "start": 111.833,
+        "end": 112.183
+      },
+      {
+        "word": "dois",
+        "start": 112.196,
+        "end": 112.546
+      },
+      {
+        "word": "países",
+        "start": 112.559,
+        "end": 113.171
+      }
+    ],
+    "segmentBounds": [
+      {
+        "id": "cap1_estopim",
+        "start": 0.65,
+        "speechStart": 0.75,
+        "speechEnd": 19.037,
+        "end": 19.178
+      },
+      {
+        "id": "cap2_virada",
+        "start": 19.728,
+        "speechStart": 19.828,
+        "speechEnd": 36.753,
+        "end": 36.959
+      },
+      {
+        "id": "cap3_forca_tarefa",
+        "start": 37.509,
+        "speechStart": 37.609,
+        "speechEnd": 50.909,
+        "end": 51.064
+      },
+      {
+        "id": "cap4_mar_do_sul",
+        "start": 51.614,
+        "speechStart": 51.714,
+        "speechEnd": 69.126,
+        "end": 69.263
+      },
+      {
+        "id": "cap5_desembarque",
+        "start": 69.813,
+        "speechStart": 69.913,
+        "speechEnd": 81.188,
+        "end": 81.311
+      },
+      {
+        "id": "cap6_impacto",
+        "start": 81.861,
+        "speechStart": 81.961,
+        "speechEnd": 96.374,
+        "end": 96.521
+      },
+      {
+        "id": "cap7_conclusao",
+        "start": 97.071,
+        "speechStart": 97.171,
+        "speechEnd": 113.171,
+        "end": 113.318
+      }
+    ]
+  },
+  "assets": {
+    "portraitCutout": "assets/galtieri_cutout.png",
+    "portraitScale": 0.66,
+    "documentStamp": "SECRETO · 1982",
+    "documentTitle": "Operación Rosario",
+    "documentExcerpt": "Desembarcar nas Ilhas Malvinas, ocupar Puerto Argentino e restabelecer a soberania argentina sobre o arquipélago.",
+    "documentMeta": "Junta Militar · Buenos Aires · março de 1982"
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 19.45,
+      "yearAppearAt": 1.88,
+      "atlasHeader": "ATLAS DO ATLÂNTICO SUL",
+      "regionLabel": "ILHAS MALVINAS",
+      "coordinates": "51°41′S · 57°51′W",
+      "bigYear": "1982",
+      "caption": "Uma junta em crise olha para o sul",
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "2 DE ABRIL DE 1982",
+          "headline": "Argentina invade as Malvinas",
+          "sub": "Operação Rosário toma Port Stanley",
+          "start": 12.61,
+          "end": 19.15,
+          "x": 540,
+          "y": 385,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "start": 19.45,
+      "end": 37.25,
+      "transformAt": 35.2,
+      "highlightAt": 35.75,
+      "initialTag": "A APOSTA DE GALTIERI",
+      "initialName": "DISTRAÇÃO POLÍTICA",
+      "finalName": "GUERRA NO ATLÂNTICO",
+      "roleTag": "PRESIDENTE DA JUNTA MILITAR ARGENTINA"
+    },
+    "act3": {
+      "start": 37.25,
+      "end": 116.47,
+      "endCardAt": 110.13,
+      "holdSeconds": 2.6,
+      "mapHeader": "ATLÂNTICO · ABRIL–JUNHO DE 1982",
+      "mapTitle": "GUERRA DAS MALVINAS",
+      "legendAttacker": "Argentina",
+      "legendTerritory": "Ilhas em disputa",
+      "legendRoutes": "Ofensivas",
+      "legendDashed": "Ataques navais e aéreos",
+      "finalTitle": "74 DIAS NO ATLÂNTICO SUL",
+      "finalSubtitle": "Ilhas britânicas, reivindicação argentina",
+      "endDocStamp": "RENDIÇÃO",
+      "endDocTitle": "Instrumento de Rendição",
+      "endDocExcerpt": "O comandante das forças argentinas nas Ilhas Falkland se rende ao major-general J. J. Moore, representante do governo britânico.",
+      "endDocMeta": "Port Stanley · 14 de junho de 1982",
+      "yearStart": 1982,
+      "yearEnd": 1982,
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "ABRIL DE 1982",
+          "headline": "13 MIL KM DE MAR",
+          "sub": "A frota britânica desce todo o Atlântico",
+          "at": "cap3_forca_tarefa",
+          "phase": [
+            0.3,
+            0.85
+          ],
+          "x": 480,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "style": "note",
+          "kicker": "2 DE MAIO",
+          "headline": "ARA GENERAL BELGRANO",
+          "sub": "Afundado pelo HMS Conqueror: 323 mortos",
+          "at": "cap4_mar_do_sul",
+          "phase": [
+            0.4,
+            0.78
+          ],
+          "x": 480,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "style": "note",
+          "kicker": "21 DE MAIO",
+          "headline": "DESEMBARQUE EM SAN CARLOS",
+          "sub": "Tropas britânicas pisam nas Malvinas",
+          "at": "cap5_desembarque",
+          "phase": [
+            0.12,
+            0.55
+          ],
+          "x": 480,
+          "y": 385,
+          "rot": -0.014
+        },
+        {
+          "style": "stat",
+          "kicker": "74 DIAS DE GUERRA",
+          "headline": "907 MORTOS",
+          "sub": "649 argentinos · 255 britânicos · 3 civis",
+          "at": "cap6_impacto",
+          "phase": [
+            0.38,
+            0.98
+          ],
+          "x": 540,
+          "y": 1310,
+          "rot": -0.008
+        },
+        {
+          "style": "note",
+          "kicker": "1983",
+          "headline": "ARGENTINA VOLTA À DEMOCRACIA",
+          "sub": "A derrota derruba a junta militar",
+          "at": "cap7_conclusao",
+          "phase": [
+            0.08,
+            0.45
+          ],
+          "x": 480,
+          "y": 385,
+          "rot": -0.014
+        }
+      ]
+    }
+  },
+  "map": {
+    "dataFile": "maps_world.js",
+    "focusCountry": "Falkland Is.",
+    "projection": {
+      "minLon": -95,
+      "maxLon": 30,
+      "minLat": -60,
+      "maxLat": 58
+    },
+    "focusPoint": {
+      "lon": -59.1,
+      "lat": -51.7
+    },
+    "homelandPolygon": [
+      [
+        -61.5,
+        -52.5
+      ],
+      [
+        -57.5,
+        -52.5
+      ],
+      [
+        -57.5,
+        -51.0
+      ],
+      [
+        -61.5,
+        -51.0
+      ]
+    ],
+    "camera": {
+      "startLon": -59.1,
+      "startLat": -51.7,
+      "startZoom": 9.5,
+      "focusZoom": 6.5,
+      "act3StartLon": -28.0,
+      "act3StartLat": 10.0,
+      "act3StartZoom": 0.65,
+      "endLon": -32.0,
+      "endLat": -2.0,
+      "endZoom": 0.6
+    },
+    "geoJourney": [
+      "Buenos Aires",
+      "Port Stanley (Ilhas Malvinas)",
+      "Londres / Portsmouth",
+      "Ilha de Ascensão",
+      "Geórgia do Sul",
+      "Mar ao sul das Malvinas (Belgrano e Sheffield)",
+      "Baía de San Carlos",
+      "Goose Green",
+      "Port Stanley",
+      "Visão do Atlântico inteiro"
+    ],
+    "mountainBelts": [
+      {
+        "lon": -70,
+        "lat": -38,
+        "rx": 28,
+        "ry": 170,
+        "rot": 0.05,
+        "label": "ANDES"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "OCEANO ATLÂNTICO",
+        "lon": -32,
+        "lat": 18,
+        "size": 22,
+        "italic": true
+      },
+      {
+        "text": "ATLÂNTICO SUL",
+        "lon": -38,
+        "lat": -30,
+        "size": 18,
+        "italic": true
+      },
+      {
+        "text": "MAR ARGENTINO",
+        "lon": -62,
+        "lat": -46,
+        "size": 13,
+        "italic": true
+      },
+      {
+        "text": "RIO DA PRATA",
+        "lon": -56.5,
+        "lat": -35.4,
+        "size": 11,
+        "italic": true
+      },
+      {
+        "text": "ILHA DE ASCENSÃO",
+        "lon": -14.4,
+        "lat": -9.6,
+        "size": 11,
+        "italic": false
+      },
+      {
+        "text": "GEÓRGIA DO SUL",
+        "lon": -36.5,
+        "lat": -55.8,
+        "size": 12,
+        "italic": false
+      },
+      {
+        "text": "PASSAGEM DE DRAKE",
+        "lon": -63,
+        "lat": -58,
+        "size": 11,
+        "italic": true
+      }
+    ],
+    "territories": [
+      {
+        "id": "t_argentina",
+        "label": "Junta militar argentina",
+        "year": "1982",
+        "role": "attacker",
+        "revealDir": "fade",
+        "countries": [
+          "Argentina"
+        ],
+        "at": "cap1_estopim",
+        "phase": [
+          0.05,
+          0.4
+        ]
+      },
+      {
+        "id": "t_malvinas_ocupadas",
+        "label": "Malvinas ocupadas",
+        "year": "2 abr 1982",
+        "role": "attacked",
+        "revealDir": "south",
+        "countries": [
+          "Falkland Is."
+        ],
+        "at": "cap1_estopim",
+        "phase": [
+          0.72,
+          1.0
+        ]
+      },
+      {
+        "id": "t_reino_unido",
+        "label": "Reino Unido",
+        "year": "1982",
+        "role": "allied",
+        "revealDir": "fade",
+        "countries": [
+          "United Kingdom"
+        ],
+        "at": "cap3_forca_tarefa",
+        "phase": [
+          0.0,
+          0.3
+        ]
+      },
+      {
+        "id": "t_georgia_do_sul",
+        "label": "Geórgia do Sul retomada",
+        "year": "25 abr 1982",
+        "role": "allied",
+        "revealDir": "south",
+        "countries": [
+          "S. Geo. and the Is."
+        ],
+        "at": "cap4_mar_do_sul",
+        "phase": [
+          0.18,
+          0.42
+        ]
+      },
+      {
+        "id": "t_malvinas_retomadas",
+        "label": "Malvinas retomadas",
+        "year": "14 jun 1982",
+        "role": "allied",
+        "revealDir": "east",
+        "countries": [
+          "Falkland Is."
+        ],
+        "at": "cap6_impacto",
+        "phase": [
+          0.05,
+          0.38
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "r_invasao",
+        "label": "Operação Rosário",
+        "style": "solid",
+        "points": [
+          [
+            -62.1,
+            -38.9
+          ],
+          [
+            -61.2,
+            -42.5
+          ],
+          [
+            -60.0,
+            -46.5
+          ],
+          [
+            -58.8,
+            -49.8
+          ],
+          [
+            -58.1,
+            -51.2
+          ],
+          [
+            -57.85,
+            -51.69
+          ]
+        ],
+        "at": "cap1_estopim",
+        "phase": [
+          0.55,
+          0.85
+        ]
+      },
+      {
+        "id": "r_forca_tarefa",
+        "label": "Força-tarefa britânica",
+        "style": "solid",
+        "points": [
+          [
+            -1.1,
+            50.8
+          ],
+          [
+            -5.5,
+            48.0
+          ],
+          [
+            -10.5,
+            43.0
+          ],
+          [
+            -14.5,
+            36.0
+          ],
+          [
+            -18.5,
+            28.0
+          ],
+          [
+            -21.0,
+            18.0
+          ],
+          [
+            -19.5,
+            8.0
+          ],
+          [
+            -14.4,
+            -7.95
+          ]
+        ],
+        "at": "cap3_forca_tarefa",
+        "phase": [
+          0.28,
+          0.85
+        ]
+      },
+      {
+        "id": "r_rumo_sul",
+        "label": "Rumo à Geórgia do Sul",
+        "style": "solid",
+        "points": [
+          [
+            -14.4,
+            -7.95
+          ],
+          [
+            -20.0,
+            -20.0
+          ],
+          [
+            -27.0,
+            -32.0
+          ],
+          [
+            -33.0,
+            -43.0
+          ],
+          [
+            -36.0,
+            -51.0
+          ],
+          [
+            -36.5,
+            -54.28
+          ]
+        ],
+        "at": "cap4_mar_do_sul",
+        "phase": [
+          0.0,
+          0.3
+        ]
+      },
+      {
+        "id": "r_conqueror",
+        "label": "HMS Conqueror",
+        "style": "dashed",
+        "points": [
+          [
+            -36.5,
+            -54.28
+          ],
+          [
+            -44.0,
+            -55.4
+          ],
+          [
+            -52.0,
+            -56.0
+          ],
+          [
+            -58.0,
+            -55.8
+          ],
+          [
+            -61.4,
+            -55.4
+          ]
+        ],
+        "at": "cap4_mar_do_sul",
+        "phase": [
+          0.32,
+          0.58
+        ]
+      },
+      {
+        "id": "r_exocet",
+        "label": "Exocet contra o Sheffield",
+        "style": "dashed",
+        "points": [
+          [
+            -67.7,
+            -53.8
+          ],
+          [
+            -64.5,
+            -53.6
+          ],
+          [
+            -61.0,
+            -53.3
+          ],
+          [
+            -57.7,
+            -53.07
+          ]
+        ],
+        "at": "cap4_mar_do_sul",
+        "phase": [
+          0.78,
+          0.98
+        ]
+      },
+      {
+        "id": "r_desembarque",
+        "label": "Desembarque em San Carlos",
+        "style": "solid",
+        "points": [
+          [
+            -57.2,
+            -52.6
+          ],
+          [
+            -56.6,
+            -51.6
+          ],
+          [
+            -57.4,
+            -50.95
+          ],
+          [
+            -58.6,
+            -51.05
+          ],
+          [
+            -59.25,
+            -51.25
+          ],
+          [
+            -59.28,
+            -51.38
+          ]
+        ],
+        "at": "cap5_desembarque",
+        "phase": [
+          0.05,
+          0.35
+        ]
+      },
+      {
+        "id": "r_goose_green",
+        "label": "Ataque a Goose Green",
+        "style": "solid",
+        "points": [
+          [
+            -59.25,
+            -51.45
+          ],
+          [
+            -59.12,
+            -51.62
+          ],
+          [
+            -59.03,
+            -51.75
+          ],
+          [
+            -58.97,
+            -51.88
+          ]
+        ],
+        "at": "cap5_desembarque",
+        "phase": [
+          0.4,
+          0.6
+        ]
+      },
+      {
+        "id": "r_marcha_stanley",
+        "label": "Marcha até Stanley",
+        "style": "solid",
+        "points": [
+          [
+            -59.22,
+            -51.4
+          ],
+          [
+            -58.85,
+            -51.45
+          ],
+          [
+            -58.45,
+            -51.52
+          ],
+          [
+            -58.12,
+            -51.62
+          ],
+          [
+            -57.92,
+            -51.68
+          ],
+          [
+            -57.79,
+            -51.69
+          ]
+        ],
+        "at": "cap5_desembarque",
+        "phase": [
+          0.62,
+          0.98
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "Buenos Aires",
+        "lon": -58.38,
+        "lat": -34.6,
+        "major": true,
+        "at": "cap1_estopim",
+        "phase": 0.05
+      },
+      {
+        "name": "Stanley",
+        "lon": -57.79,
+        "lat": -51.69,
+        "major": true,
+        "at": "cap1_estopim",
+        "phase": 0.8
+      },
+      {
+        "name": "Portsmouth",
+        "lon": -1.09,
+        "lat": 50.8,
+        "major": true,
+        "at": "cap3_forca_tarefa",
+        "phase": 0.2
+      },
+      {
+        "name": "Ilha de Ascensão",
+        "lon": -14.4,
+        "lat": -7.95,
+        "major": true,
+        "at": "cap3_forca_tarefa",
+        "phase": 0.72
+      },
+      {
+        "name": "Grytviken",
+        "lon": -36.5,
+        "lat": -54.28,
+        "major": false,
+        "at": "cap4_mar_do_sul",
+        "phase": 0.2
+      },
+      {
+        "name": "Belgrano",
+        "lon": -61.4,
+        "lat": -55.4,
+        "major": false,
+        "at": "cap4_mar_do_sul",
+        "phase": 0.55
+      },
+      {
+        "name": "Río Grande",
+        "lon": -67.7,
+        "lat": -53.8,
+        "major": false,
+        "at": "cap4_mar_do_sul",
+        "phase": 0.8
+      },
+      {
+        "name": "San Carlos",
+        "lon": -59.28,
+        "lat": -51.38,
+        "major": true,
+        "at": "cap5_desembarque",
+        "phase": 0.25
+      },
+      {
+        "name": "Goose Green",
+        "lon": -58.97,
+        "lat": -51.88,
+        "major": false,
+        "at": "cap5_desembarque",
+        "phase": 0.55
+      }
+    ],
+    "cameraWaypoints": [
+      {
+        "at": "cap3_forca_tarefa",
+        "phase": 0.22,
+        "lon": -1.5,
+        "lat": 50.2,
+        "zoom": 1.3
+      },
+      {
+        "followRoute": "r_forca_tarefa",
+        "zoom": 0.95
+      },
+      {
+        "followRoute": "r_rumo_sul",
+        "zoom": 1.15
+      },
+      {
+        "at": "cap4_mar_do_sul",
+        "phase": 0.6,
+        "lon": -60.0,
+        "lat": -54.2,
+        "zoom": 2.4
+      },
+      {
+        "followRoute": "r_desembarque",
+        "zoom": 11.5
+      },
+      {
+        "followRoute": "r_marcha_stanley",
+        "zoom": 12.5
+      },
+      {
+        "at": "cap6_impacto",
+        "phase": 0.1,
+        "lon": -58.5,
+        "lat": -51.7,
+        "zoom": 10.5
+      },
+      {
+        "at": "cap6_impacto",
+        "phase": 0.8,
+        "lon": -32.0,
+        "lat": -2.0,
+        "zoom": 0.62
+      },
+      {
+        "at": "cap7_conclusao",
+        "phase": 0.4,
+        "lon": -32.0,
+        "lat": -2.0,
+        "zoom": 0.58
+      }
+    ]
+  },
+  "sfxCues": [
+    {
+      "time": 0.55,
+      "type": "paper_slide",
+      "gain": 0.45
+    },
+    {
+      "time": 1.88,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 12.61,
+      "type": "pen_scratch",
+      "gain": 0.45
+    },
+    {
+      "time": 19.45,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 35.75,
+      "type": "highlighter_swipe",
+      "gain": 0.62
+    },
+    {
+      "time": 37.25,
+      "type": "camera_whoosh",
+      "gain": 0.52
+    },
+    {
+      "time": 41.73,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 58.64,
+      "type": "stamp_tick",
+      "gain": 0.48
+    },
+    {
+      "time": 74.09,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 88.46,
+      "type": "highlighter_swipe",
+      "gain": 0.52
+    },
+    {
+      "time": 110.13,
+      "type": "paper_slide",
+      "gain": 0.55
+    }
+  ]
+}
