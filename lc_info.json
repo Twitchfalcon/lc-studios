@@ -1,23 +1,25 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-15T09:03:34",
-  "updatedAtLabel": "15/12/2026 às 09:03",
+  "updatedAt": "2026-12-15T09:20:02",
+  "updatedAtLabel": "15/12/2026 às 09:20",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-15T09:33:34",
-    "nextSyncLabel": "09:33"
+    "nextSyncAt": "2026-12-15T09:49:49",
+    "nextSyncLabel": "09:49",
+    "lastTrigger": "agendado",
+    "onDemand": true
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 30987,
-    "followers": 119,
-    "likes": 1322,
+    "views": 31076,
+    "followers": 120,
+    "likes": 1328,
     "comments": 14,
     "onlineApis": 9
   },
@@ -37,11 +39,11 @@
       "queueLabel": "30/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "15/12/2026 às 09:03",
+        "collectedAt": "15/12/2026 às 09:19",
         "totals": {
           "followers": 88,
-          "views": 17626,
-          "likes": 872,
+          "views": 17650,
+          "likes": 874,
           "comments": 7,
           "posts": 52,
           "onlineCount": 3,
@@ -55,7 +57,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 20,
-            "views": 6192,
+            "views": 6200,
             "likes": 234,
             "comments": 0,
             "posts": 30,
@@ -115,7 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "15/12/2026 09:03"
+            "syncedAt": "15/12/2026 09:19",
+            "apiOkAt": "2026-12-15T09:19:37"
           },
           "instagram": {
             "platform": "instagram",
@@ -124,8 +127,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 52,
-            "views": 9806,
-            "likes": 496,
+            "views": 9822,
+            "likes": 498,
             "comments": 1,
             "posts": 13,
             "topContent": [
@@ -169,7 +172,7 @@
                 "id": "18142975192647082",
                 "title": "Em 1954, o Vietnã foi dividido no Paralelo 17 entre um Norte comunista liderado por Ho Chi",
                 "publishedAt": "2026-12-08",
-                "views": 1182,
+                "views": 1183,
                 "likes": 50,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dgr_MyLBSu7/"
@@ -185,7 +188,15 @@
               }
             ],
             "note": "",
-            "syncedAt": "15/12/2026 09:03"
+            "syncedAt": "15/12/2026 09:19",
+            "apiOkAt": "2026-12-15T09:19:37",
+            "publicCheck": {
+              "followers": 49,
+              "likes": null,
+              "posts": 13,
+              "views": null,
+              "checkedAt": "15/12/2026 09:20"
+            }
           },
           "tiktok": {
             "platform": "tiktok",
@@ -261,7 +272,15 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716196485116742920"
               }
             ],
-            "syncedAt": "15/12/2026 09:03"
+            "syncedAt": "15/12/2026 09:19",
+            "apiOkAt": "2026-12-15T09:19:37",
+            "publicCheck": {
+              "followers": 16,
+              "likes": 142,
+              "posts": 9,
+              "views": null,
+              "checkedAt": "15/12/2026 09:20"
+            }
           }
         }
       },
@@ -313,11 +332,11 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "15/12/2026 às 09:03",
+        "collectedAt": "15/12/2026 às 09:19",
         "totals": {
-          "followers": 23,
-          "views": 11911,
-          "likes": 385,
+          "followers": 24,
+          "views": 11976,
+          "likes": 389,
           "comments": 6,
           "posts": 14,
           "onlineCount": 3,
@@ -330,9 +349,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
-            "followers": 17,
-            "views": 7924,
-            "likes": 194,
+            "followers": 18,
+            "views": 7989,
+            "likes": 198,
             "comments": 2,
             "posts": 6,
             "topContent": [
@@ -385,13 +404,14 @@
                 "id": "fR3rpkUxeeY",
                 "title": "Por que o bocejo contagia?",
                 "publishedAt": "2026-12-15",
-                "views": 0,
-                "likes": 0,
+                "views": 65,
+                "likes": 4,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=fR3rpkUxeeY"
               }
             ],
-            "syncedAt": "15/12/2026 09:03"
+            "syncedAt": "15/12/2026 09:19",
+            "apiOkAt": "2026-12-15T09:19:37"
           },
           "instagram": {
             "platform": "instagram",
@@ -452,7 +472,15 @@
               }
             ],
             "note": "",
-            "syncedAt": "15/12/2026 09:03"
+            "syncedAt": "15/12/2026 09:19",
+            "apiOkAt": "2026-12-15T09:19:37",
+            "publicCheck": {
+              "followers": 4,
+              "likes": null,
+              "posts": 5,
+              "views": null,
+              "checkedAt": "15/12/2026 09:20"
+            }
           },
           "tiktok": {
             "platform": "tiktok",
@@ -498,7 +526,15 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "15/12/2026 09:03"
+            "syncedAt": "15/12/2026 09:19",
+            "apiOkAt": "2026-12-15T09:19:37",
+            "publicCheck": {
+              "followers": 2,
+              "likes": 40,
+              "posts": 3,
+              "views": null,
+              "checkedAt": "15/12/2026 09:20"
+            }
           }
         }
       },
@@ -555,7 +591,7 @@
       "queueTotal": 20,
       "queueLabel": "3/20 dez (1/dia)",
       "social": {
-        "collectedAt": "15/12/2026 às 09:03",
+        "collectedAt": "15/12/2026 às 09:19",
         "totals": {
           "followers": 8,
           "views": 1450,
@@ -597,7 +633,8 @@
                 "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
               }
             ],
-            "syncedAt": "15/12/2026 09:03"
+            "syncedAt": "15/12/2026 09:19",
+            "apiOkAt": "2026-12-15T09:19:37"
           },
           "instagram": {
             "platform": "instagram",
@@ -631,7 +668,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "15/12/2026 09:03"
+            "syncedAt": "15/12/2026 09:19",
+            "apiOkAt": "2026-12-15T09:19:37"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -657,7 +695,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "15/12/2026 09:03"
+            "syncedAt": "15/12/2026 09:19",
+            "apiOkAt": "2026-12-15T09:19:37"
           }
         }
       },
