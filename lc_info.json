@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-15T09:50:08",
-  "updatedAtLabel": "15/12/2026 às 09:50",
+  "updatedAt": "2026-12-15T10:20:10",
+  "updatedAtLabel": "15/12/2026 às 10:20",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-15T10:19:19",
-    "nextSyncLabel": "10:19",
+    "nextSyncAt": "2026-12-15T10:49:49",
+    "nextSyncLabel": "10:49",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,10 +17,10 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 31469,
-    "followers": 121,
-    "likes": 1350,
-    "comments": 15,
+    "views": 31811,
+    "followers": 124,
+    "likes": 1372,
+    "comments": 16,
     "onlineApis": 9
   },
   "channels": [
@@ -39,11 +39,11 @@
       "queueLabel": "30/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "15/12/2026 às 09:49",
+        "collectedAt": "15/12/2026 às 10:19",
         "totals": {
           "followers": 88,
-          "views": 17723,
-          "likes": 878,
+          "views": 17760,
+          "likes": 880,
           "comments": 7,
           "posts": 52,
           "onlineCount": 3,
@@ -57,7 +57,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 20,
-            "views": 6221,
+            "views": 6222,
             "likes": 235,
             "comments": 0,
             "posts": 30,
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "15/12/2026 09:49",
-            "apiOkAt": "2026-12-15T09:49:43"
+            "syncedAt": "15/12/2026 10:19",
+            "apiOkAt": "2026-12-15T10:19:45"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,8 +127,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 52,
-            "views": 9874,
-            "likes": 501,
+            "views": 9910,
+            "likes": 503,
             "comments": 1,
             "posts": 13,
             "topContent": [
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "15/12/2026 09:49",
-            "apiOkAt": "2026-12-15T09:49:43",
+            "syncedAt": "15/12/2026 10:19",
+            "apiOkAt": "2026-12-15T10:19:45",
             "publicCheck": {
               "followers": 49,
               "likes": null,
               "posts": 13,
               "views": null,
-              "checkedAt": "15/12/2026 09:50"
+              "checkedAt": "15/12/2026 10:20"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716196485116742920"
               }
             ],
-            "syncedAt": "15/12/2026 09:49",
-            "apiOkAt": "2026-12-15T09:49:43",
+            "syncedAt": "15/12/2026 10:19",
+            "apiOkAt": "2026-12-15T10:19:45",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "15/12/2026 09:50"
+              "checkedAt": "15/12/2026 10:20"
             }
           }
         }
@@ -332,12 +332,12 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "15/12/2026 às 09:49",
+        "collectedAt": "15/12/2026 às 10:19",
         "totals": {
-          "followers": 25,
-          "views": 12293,
-          "likes": 407,
-          "comments": 7,
+          "followers": 28,
+          "views": 12598,
+          "likes": 427,
+          "comments": 8,
           "posts": 15,
           "onlineCount": 3,
           "publicCount": 0
@@ -349,10 +349,10 @@
             "statusLabel": "API Online",
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
-            "followers": 19,
-            "views": 8305,
-            "likes": 215,
-            "comments": 3,
+            "followers": 22,
+            "views": 8531,
+            "likes": 233,
+            "comments": 4,
             "posts": 6,
             "topContent": [
               {
@@ -404,14 +404,14 @@
                 "id": "fR3rpkUxeeY",
                 "title": "Por que o bocejo contagia?",
                 "publishedAt": "2026-12-15",
-                "views": 381,
-                "likes": 21,
-                "comments": 1,
+                "views": 607,
+                "likes": 39,
+                "comments": 2,
                 "url": "https://www.youtube.com/watch?v=fR3rpkUxeeY"
               }
             ],
-            "syncedAt": "15/12/2026 09:49",
-            "apiOkAt": "2026-12-15T09:49:43"
+            "syncedAt": "15/12/2026 10:19",
+            "apiOkAt": "2026-12-15T10:19:45"
           },
           "instagram": {
             "platform": "instagram",
@@ -420,8 +420,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 4,
-            "views": 3077,
-            "likes": 152,
+            "views": 3156,
+            "likes": 154,
             "comments": 1,
             "posts": 6,
             "topContent": [
@@ -438,7 +438,7 @@
                 "id": "18195226501408027",
                 "title": "📌 A explicação da esponja para o dedo enrugado está errada.",
                 "publishedAt": "2026-12-12",
-                "views": 1365,
+                "views": 1366,
                 "likes": 74,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dg2ZC_so7qb/"
@@ -451,6 +451,15 @@
                 "likes": 7,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DgtYkQ2oPhI/"
+              },
+              {
+                "id": "17914071456598736",
+                "title": "📄 Por que o bocejo contagia?",
+                "publishedAt": "2026-12-15",
+                "views": 79,
+                "likes": 3,
+                "comments": 0,
+                "url": "https://www.instagram.com/reel/Dg-DDXSTVM5/"
               },
               {
                 "id": "18108719138456213",
@@ -469,26 +478,17 @@
                 "likes": 3,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dg0LStcIBeB/"
-              },
-              {
-                "id": "17914071456598736",
-                "title": "📄 Por que o bocejo contagia?",
-                "publishedAt": "2026-12-15",
-                "views": 1,
-                "likes": 1,
-                "comments": 0,
-                "url": "https://www.instagram.com/reel/Dg-DDXSTVM5/"
               }
             ],
             "note": "",
-            "syncedAt": "15/12/2026 09:49",
-            "apiOkAt": "2026-12-15T09:49:43",
+            "syncedAt": "15/12/2026 10:19",
+            "apiOkAt": "2026-12-15T10:19:45",
             "publicCheck": {
               "followers": 4,
               "likes": null,
               "posts": 6,
               "views": null,
-              "checkedAt": "15/12/2026 09:50"
+              "checkedAt": "15/12/2026 10:20"
             }
           },
           "tiktok": {
@@ -535,14 +535,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "15/12/2026 09:49",
-            "apiOkAt": "2026-12-15T09:49:43",
+            "syncedAt": "15/12/2026 10:19",
+            "apiOkAt": "2026-12-15T10:19:45",
             "publicCheck": {
               "followers": 2,
               "likes": 40,
               "posts": 3,
               "views": null,
-              "checkedAt": "15/12/2026 09:50"
+              "checkedAt": "15/12/2026 10:20"
             }
           }
         }
@@ -600,7 +600,7 @@
       "queueTotal": 20,
       "queueLabel": "3/20 dez (1/dia)",
       "social": {
-        "collectedAt": "15/12/2026 às 09:49",
+        "collectedAt": "15/12/2026 às 10:19",
         "totals": {
           "followers": 8,
           "views": 1453,
@@ -642,8 +642,8 @@
                 "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
               }
             ],
-            "syncedAt": "15/12/2026 09:49",
-            "apiOkAt": "2026-12-15T09:49:43"
+            "syncedAt": "15/12/2026 10:19",
+            "apiOkAt": "2026-12-15T10:19:45"
           },
           "instagram": {
             "platform": "instagram",
@@ -677,8 +677,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "15/12/2026 09:49",
-            "apiOkAt": "2026-12-15T09:49:43"
+            "syncedAt": "15/12/2026 10:19",
+            "apiOkAt": "2026-12-15T10:19:45"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -704,8 +704,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "15/12/2026 09:49",
-            "apiOkAt": "2026-12-15T09:49:43"
+            "syncedAt": "15/12/2026 10:19",
+            "apiOkAt": "2026-12-15T10:19:45"
           }
         }
       },
