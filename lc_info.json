@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-14T23:20:16",
-  "updatedAtLabel": "14/12/2026 às 23:20",
+  "updatedAt": "2026-12-14T23:50:14",
+  "updatedAtLabel": "14/12/2026 às 23:50",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-14T23:49:49",
-    "nextSyncLabel": "23:49",
+    "nextSyncAt": "2026-12-15T00:19:19",
+    "nextSyncLabel": "00:19",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 30626,
+    "views": 30641,
     "followers": 117,
-    "likes": 1305,
+    "likes": 1306,
     "comments": 14,
     "onlineApis": 9
   },
@@ -39,10 +39,10 @@
       "queueLabel": "29/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "14/12/2026 às 23:19",
+        "collectedAt": "14/12/2026 às 23:49",
         "totals": {
           "followers": 86,
-          "views": 17326,
+          "views": 17335,
           "likes": 856,
           "comments": 7,
           "posts": 50,
@@ -57,7 +57,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 20,
-            "views": 6169,
+            "views": 6170,
             "likes": 234,
             "comments": 0,
             "posts": 29,
@@ -93,7 +93,7 @@
                 "id": "x8ZeIDHo1g0",
                 "title": "Por que Portugal não faz parte da Espanha?",
                 "publishedAt": "2026-12-10",
-                "views": 345,
+                "views": 346,
                 "likes": 13,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=x8ZeIDHo1g0"
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "14/12/2026 23:19",
-            "apiOkAt": "2026-12-14T23:19:49"
+            "syncedAt": "14/12/2026 23:49",
+            "apiOkAt": "2026-12-14T23:49:48"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,7 +127,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 50,
-            "views": 9529,
+            "views": 9537,
             "likes": 480,
             "comments": 1,
             "posts": 12,
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "14/12/2026 23:19",
-            "apiOkAt": "2026-12-14T23:19:49",
+            "syncedAt": "14/12/2026 23:49",
+            "apiOkAt": "2026-12-14T23:49:48",
             "publicCheck": {
               "followers": 49,
               "likes": null,
               "posts": 12,
               "views": null,
-              "checkedAt": "14/12/2026 23:20"
+              "checkedAt": "14/12/2026 23:50"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716196485116742920"
               }
             ],
-            "syncedAt": "14/12/2026 23:19",
-            "apiOkAt": "2026-12-14T23:19:49",
+            "syncedAt": "14/12/2026 23:49",
+            "apiOkAt": "2026-12-14T23:49:48",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "14/12/2026 23:20"
+              "checkedAt": "14/12/2026 23:50"
             }
           }
         }
@@ -332,7 +332,7 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "14/12/2026 às 23:19",
+        "collectedAt": "14/12/2026 às 23:49",
         "totals": {
           "followers": 23,
           "views": 11891,
@@ -401,8 +401,8 @@
                 "url": "https://www.youtube.com/watch?v=2cH6pfMoHzI"
               }
             ],
-            "syncedAt": "14/12/2026 23:19",
-            "apiOkAt": "2026-12-14T23:19:49"
+            "syncedAt": "14/12/2026 23:49",
+            "apiOkAt": "2026-12-14T23:49:48"
           },
           "instagram": {
             "platform": "instagram",
@@ -463,14 +463,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "14/12/2026 23:19",
-            "apiOkAt": "2026-12-14T23:19:49",
+            "syncedAt": "14/12/2026 23:49",
+            "apiOkAt": "2026-12-14T23:49:48",
             "publicCheck": {
               "followers": 4,
               "likes": null,
               "posts": 5,
               "views": null,
-              "checkedAt": "14/12/2026 23:20"
+              "checkedAt": "14/12/2026 23:50"
             }
           },
           "tiktok": {
@@ -517,14 +517,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "14/12/2026 23:19",
-            "apiOkAt": "2026-12-14T23:19:49",
+            "syncedAt": "14/12/2026 23:49",
+            "apiOkAt": "2026-12-14T23:49:48",
             "publicCheck": {
               "followers": 2,
               "likes": 40,
               "posts": 3,
               "views": null,
-              "checkedAt": "14/12/2026 23:20"
+              "checkedAt": "14/12/2026 23:50"
             }
           }
         }
@@ -582,11 +582,11 @@
       "queueTotal": 20,
       "queueLabel": "3/20 dez (1/dia)",
       "social": {
-        "collectedAt": "14/12/2026 às 23:19",
+        "collectedAt": "14/12/2026 às 23:49",
         "totals": {
           "followers": 8,
-          "views": 1409,
-          "likes": 64,
+          "views": 1415,
+          "likes": 65,
           "comments": 1,
           "posts": 5,
           "onlineCount": 3,
@@ -600,8 +600,8 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 4,
-            "views": 1107,
-            "likes": 41,
+            "views": 1113,
+            "likes": 42,
             "comments": 1,
             "posts": 2,
             "topContent": [
@@ -609,8 +609,8 @@
                 "id": "cd-A0jyPSbs",
                 "title": "Por que você esquece quase tudo em 24 horas? (Curva de Ebbinghaus) #shorts",
                 "publishedAt": "2026-12-14",
-                "views": 1100,
-                "likes": 39,
+                "views": 1106,
+                "likes": 40,
                 "comments": 1,
                 "url": "https://www.youtube.com/watch?v=cd-A0jyPSbs"
               },
@@ -624,8 +624,8 @@
                 "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
               }
             ],
-            "syncedAt": "14/12/2026 23:19",
-            "apiOkAt": "2026-12-14T23:19:49"
+            "syncedAt": "14/12/2026 23:49",
+            "apiOkAt": "2026-12-14T23:49:48"
           },
           "instagram": {
             "platform": "instagram",
@@ -659,8 +659,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "14/12/2026 23:19",
-            "apiOkAt": "2026-12-14T23:19:49"
+            "syncedAt": "14/12/2026 23:49",
+            "apiOkAt": "2026-12-14T23:49:48"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -686,8 +686,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "14/12/2026 23:19",
-            "apiOkAt": "2026-12-14T23:19:49"
+            "syncedAt": "14/12/2026 23:49",
+            "apiOkAt": "2026-12-14T23:49:48"
           }
         }
       },
