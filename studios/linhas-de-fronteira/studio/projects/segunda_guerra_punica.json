@@ -1,0 +1,2669 @@
+{
+  "id": "segunda_guerra_punica",
+  "title": "Segunda Guerra Púnica (218-201 a.C.)",
+  "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+  "duration": 153.54,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitles": {
+    "enabled": true
+  },
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#F5F0E4",
+    "land": "#E3DAC4",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "Em 219 antes de Cristo, na costa leste da Hispânia, a cidade de Sagunto caiu sob o cerco de Cartago. Sagunto era aliada de Roma. E Cartago, a potência que dominava o mar a partir da África, sabia exatamente o que estava provocando. Por trás do cerco estava um general de vinte e oito anos: Aníbal Barca. Para Roma, era só mais um comandante cartaginês. Na verdade, era o homem que jurou, ainda menino, ódio eterno a Roma. E de sua base em Cartago Nova, ele decidiu atacar por onde ninguém esperava: por terra. Dali, em 218, Aníbal marchou para o norte com cerca de cinquenta mil homens e trinta e sete elefantes. Cruzou o rio Ebro, atravessou os Pirineus, venceu a correnteza do Ródano e subiu os Alpes no começo do inverno. Neve, avalanches, emboscadas. Quando desceu na planície do Pó, tinha perdido quase metade do exército. Do norte da Itália, ele desceu a península como uma tempestade. Venceu às margens do rio Trébia, emboscou um exército inteiro junto ao lago Trasimeno e seguiu para o sul, até Canas, na Apúlia. Ali, em 216, cercou as legiões por todos os lados. Em um único dia, cerca de cinquenta mil romanos morreram. Roma tremeu, mas não se rendeu. Aníbal passou quinze anos no sul da Itália sem nunca tomar a cidade. Enquanto isso, lá a oeste, o jovem Cipião avançou pela Hispânia e tomou Cartago Nova, cortando a prata e os soldados de Cartago. Depois, a partir da Sicília, cruzou o mar e desembarcou na África, a poucos dias de Cartago. Desesperada, Cartago chamou Aníbal de volta. Ele cruzou o mar e enfrentou Cipião em Zama, em 202. Desta vez, os elefantes debandaram, a cavalaria romana fechou o cerco, e Aníbal perdeu. Foram dezessete anos de guerra, dos Alpes ao deserto africano. Em 201, Cartago assinou a paz: entregou a Hispânia, ficou com apenas dez navios e pagou dez mil talentos de prata. Roma, que quase caiu em Canas, saiu da guerra como senhora do Mediterrâneo ocidental. Meio século depois, Cartago seria destruída. Aníbal perdeu a guerra, mas nunca deixou de ser o pesadelo de Roma.",
+    "voice": "pt-BR-AntonioNeural",
+    "rate": "+0%",
+    "pitch": "-2Hz",
+    "leadIn": 0.65,
+    "autoDuration": true,
+    "segments": [
+      {
+        "id": "cap1_estopim",
+        "start": 0.65,
+        "rate": "+0%",
+        "text": "Em 219 antes de Cristo, na costa leste da Hispânia, a cidade de Sagunto caiu sob o cerco de Cartago. Sagunto era aliada de Roma. E Cartago, a potência que dominava o mar a partir da África, sabia exatamente o que estava provocando."
+      },
+      {
+        "id": "cap2_virada",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Por trás do cerco estava um general de vinte e oito anos: Aníbal Barca. Para Roma, era só mais um comandante cartaginês. Na verdade, era o homem que jurou, ainda menino, ódio eterno a Roma. E de sua base em Cartago Nova, ele decidiu atacar por onde ninguém esperava: por terra."
+      },
+      {
+        "id": "cap3_travessia",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Dali, em 218, Aníbal marchou para o norte com cerca de cinquenta mil homens e trinta e sete elefantes. Cruzou o rio Ebro, atravessou os Pirineus, venceu a correnteza do Ródano e subiu os Alpes no começo do inverno. Neve, avalanches, emboscadas. Quando desceu na planície do Pó, tinha perdido quase metade do exército."
+      },
+      {
+        "id": "cap4_canas",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Do norte da Itália, ele desceu a península como uma tempestade. Venceu às margens do rio Trébia, emboscou um exército inteiro junto ao lago Trasimeno e seguiu para o sul, até Canas, na Apúlia. Ali, em 216, cercou as legiões por todos os lados. Em um único dia, cerca de cinquenta mil romanos morreram."
+      },
+      {
+        "id": "cap5_contragolpe",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Roma tremeu, mas não se rendeu. Aníbal passou quinze anos no sul da Itália sem nunca tomar a cidade. Enquanto isso, lá a oeste, o jovem Cipião avançou pela Hispânia e tomou Cartago Nova, cortando a prata e os soldados de Cartago. Depois, a partir da Sicília, cruzou o mar e desembarcou na África, a poucos dias de Cartago."
+      },
+      {
+        "id": "cap6_impacto",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Desesperada, Cartago chamou Aníbal de volta. Ele cruzou o mar e enfrentou Cipião em Zama, em 202. Desta vez, os elefantes debandaram, a cavalaria romana fechou o cerco, e Aníbal perdeu. Foram dezessete anos de guerra, dos Alpes ao deserto africano."
+      },
+      {
+        "id": "cap7_conclusao",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Em 201, Cartago assinou a paz: entregou a Hispânia, ficou com apenas dez navios e pagou dez mil talentos de prata. Roma, que quase caiu em Canas, saiu da guerra como senhora do Mediterrâneo ocidental. Meio século depois, Cartago seria destruída. Aníbal perdeu a guerra, mas nunca deixou de ser o pesadelo de Roma."
+      }
+    ],
+    "audioFile": "assets/audio/segunda_guerra_punica_narration.mp3",
+    "mixAudioFile": "assets/audio/segunda_guerra_punica_mix.mp3",
+    "voiceEnd": 150.391,
+    "wordTimings": [
+      {
+        "word": "Em",
+        "start": 0.75,
+        "end": 0.863
+      },
+      {
+        "word": "219",
+        "start": 0.875,
+        "end": 1.437
+      },
+      {
+        "word": "antes",
+        "start": 1.437,
+        "end": 2.375
+      },
+      {
+        "word": "de",
+        "start": 2.388,
+        "end": 2.5
+      },
+      {
+        "word": "Cristo",
+        "start": 2.513,
+        "end": 2.938
+      },
+      {
+        "word": "na",
+        "start": 3.2,
+        "end": 3.325
+      },
+      {
+        "word": "costa",
+        "start": 3.338,
+        "end": 3.7
+      },
+      {
+        "word": "leste",
+        "start": 3.712,
+        "end": 4.1
+      },
+      {
+        "word": "da",
+        "start": 4.112,
+        "end": 4.188
+      },
+      {
+        "word": "Hispânia",
+        "start": 4.2,
+        "end": 4.7
+      },
+      {
+        "word": "a",
+        "start": 4.975,
+        "end": 5.025
+      },
+      {
+        "word": "cidade",
+        "start": 5.038,
+        "end": 5.5
+      },
+      {
+        "word": "de",
+        "start": 5.512,
+        "end": 5.612
+      },
+      {
+        "word": "Sagunto",
+        "start": 5.625,
+        "end": 6.037
+      },
+      {
+        "word": "caiu",
+        "start": 6.05,
+        "end": 6.375
+      },
+      {
+        "word": "sob",
+        "start": 6.387,
+        "end": 6.612
+      },
+      {
+        "word": "o",
+        "start": 6.625,
+        "end": 6.662
+      },
+      {
+        "word": "cerco",
+        "start": 6.675,
+        "end": 7.063
+      },
+      {
+        "word": "de",
+        "start": 7.075,
+        "end": 7.15
+      },
+      {
+        "word": "Cartago",
+        "start": 7.163,
+        "end": 7.712
+      },
+      {
+        "word": "Sagunto",
+        "start": 8.575,
+        "end": 9.212
+      },
+      {
+        "word": "era",
+        "start": 9.225,
+        "end": 9.35
+      },
+      {
+        "word": "aliada",
+        "start": 9.363,
+        "end": 9.8
+      },
+      {
+        "word": "de",
+        "start": 9.812,
+        "end": 9.912
+      },
+      {
+        "word": "Roma",
+        "start": 9.925,
+        "end": 10.325
+      },
+      {
+        "word": "E",
+        "start": 11.187,
+        "end": 11.287
+      },
+      {
+        "word": "Cartago",
+        "start": 11.3,
+        "end": 11.937
+      },
+      {
+        "word": "a",
+        "start": 12.075,
+        "end": 12.163
+      },
+      {
+        "word": "potência",
+        "start": 12.175,
+        "end": 12.725
+      },
+      {
+        "word": "que",
+        "start": 12.738,
+        "end": 12.838
+      },
+      {
+        "word": "dominava",
+        "start": 12.85,
+        "end": 13.325
+      },
+      {
+        "word": "o",
+        "start": 13.338,
+        "end": 13.363
+      },
+      {
+        "word": "mar",
+        "start": 13.375,
+        "end": 13.575
+      },
+      {
+        "word": "a",
+        "start": 13.588,
+        "end": 13.65
+      },
+      {
+        "word": "partir",
+        "start": 13.662,
+        "end": 14.05
+      },
+      {
+        "word": "da",
+        "start": 14.062,
+        "end": 14.175
+      },
+      {
+        "word": "África",
+        "start": 14.187,
+        "end": 14.65
+      },
+      {
+        "word": "sabia",
+        "start": 14.937,
+        "end": 15.287
+      },
+      {
+        "word": "exatamente",
+        "start": 15.3,
+        "end": 15.937
+      },
+      {
+        "word": "o",
+        "start": 15.95,
+        "end": 15.975
+      },
+      {
+        "word": "que",
+        "start": 15.988,
+        "end": 16.075
+      },
+      {
+        "word": "estava",
+        "start": 16.088,
+        "end": 16.437
+      },
+      {
+        "word": "provocando",
+        "start": 16.45,
+        "end": 17.1
+      },
+      {
+        "word": "Por",
+        "start": 17.906,
+        "end": 18.081
+      },
+      {
+        "word": "trás",
+        "start": 18.093,
+        "end": 18.406
+      },
+      {
+        "word": "do",
+        "start": 18.419,
+        "end": 18.531
+      },
+      {
+        "word": "cerco",
+        "start": 18.544,
+        "end": 18.881
+      },
+      {
+        "word": "estava",
+        "start": 18.893,
+        "end": 19.168
+      },
+      {
+        "word": "um",
+        "start": 19.181,
+        "end": 19.231
+      },
+      {
+        "word": "general",
+        "start": 19.244,
+        "end": 19.669
+      },
+      {
+        "word": "de",
+        "start": 19.681,
+        "end": 19.794
+      },
+      {
+        "word": "vinte",
+        "start": 19.806,
+        "end": 20.094
+      },
+      {
+        "word": "e",
+        "start": 20.106,
+        "end": 20.118
+      },
+      {
+        "word": "oito",
+        "start": 20.131,
+        "end": 20.406
+      },
+      {
+        "word": "anos",
+        "start": 20.418,
+        "end": 20.806
+      },
+      {
+        "word": "Aníbal",
+        "start": 20.994,
+        "end": 21.393
+      },
+      {
+        "word": "Barca",
+        "start": 21.406,
+        "end": 21.831
+      },
+      {
+        "word": "Para",
+        "start": 22.694,
+        "end": 22.918
+      },
+      {
+        "word": "Roma",
+        "start": 22.931,
+        "end": 23.281
+      },
+      {
+        "word": "era",
+        "start": 23.506,
+        "end": 23.706
+      },
+      {
+        "word": "só",
+        "start": 23.718,
+        "end": 23.881
+      },
+      {
+        "word": "mais",
+        "start": 23.894,
+        "end": 24.094
+      },
+      {
+        "word": "um",
+        "start": 24.106,
+        "end": 24.256
+      },
+      {
+        "word": "comandante",
+        "start": 24.269,
+        "end": 24.894
+      },
+      {
+        "word": "cartaginês",
+        "start": 24.906,
+        "end": 25.718
+      },
+      {
+        "word": "Na",
+        "start": 26.581,
+        "end": 26.744
+      },
+      {
+        "word": "verdade",
+        "start": 26.756,
+        "end": 27.343
+      },
+      {
+        "word": "era",
+        "start": 27.519,
+        "end": 27.731
+      },
+      {
+        "word": "o",
+        "start": 27.744,
+        "end": 27.781
+      },
+      {
+        "word": "homem",
+        "start": 27.794,
+        "end": 28.094
+      },
+      {
+        "word": "que",
+        "start": 28.106,
+        "end": 28.206
+      },
+      {
+        "word": "jurou",
+        "start": 28.218,
+        "end": 28.631
+      },
+      {
+        "word": "ainda",
+        "start": 28.794,
+        "end": 29.106
+      },
+      {
+        "word": "menino",
+        "start": 29.118,
+        "end": 29.506
+      },
+      {
+        "word": "ódio",
+        "start": 29.744,
+        "end": 29.994
+      },
+      {
+        "word": "eterno",
+        "start": 30.006,
+        "end": 30.406
+      },
+      {
+        "word": "a",
+        "start": 30.419,
+        "end": 30.456
+      },
+      {
+        "word": "Roma",
+        "start": 30.468,
+        "end": 30.856
+      },
+      {
+        "word": "E",
+        "start": 31.718,
+        "end": 31.818
+      },
+      {
+        "word": "de",
+        "start": 31.831,
+        "end": 31.944
+      },
+      {
+        "word": "sua",
+        "start": 31.956,
+        "end": 32.194
+      },
+      {
+        "word": "base",
+        "start": 32.206,
+        "end": 32.531
+      },
+      {
+        "word": "em",
+        "start": 32.544,
+        "end": 32.594
+      },
+      {
+        "word": "Cartago",
+        "start": 32.606,
+        "end": 33.106
+      },
+      {
+        "word": "Nova",
+        "start": 33.118,
+        "end": 33.481
+      },
+      {
+        "word": "ele",
+        "start": 33.756,
+        "end": 33.906
+      },
+      {
+        "word": "decidiu",
+        "start": 33.919,
+        "end": 34.331
+      },
+      {
+        "word": "atacar",
+        "start": 34.344,
+        "end": 34.806
+      },
+      {
+        "word": "por",
+        "start": 34.818,
+        "end": 34.994
+      },
+      {
+        "word": "onde",
+        "start": 35.006,
+        "end": 35.244
+      },
+      {
+        "word": "ninguém",
+        "start": 35.256,
+        "end": 35.606
+      },
+      {
+        "word": "esperava",
+        "start": 35.618,
+        "end": 36.193
+      },
+      {
+        "word": "por",
+        "start": 36.456,
+        "end": 36.643
+      },
+      {
+        "word": "terra",
+        "start": 36.656,
+        "end": 37.069
+      },
+      {
+        "word": "Dali",
+        "start": 37.795,
+        "end": 38.283
+      },
+      {
+        "word": "em",
+        "start": 38.52,
+        "end": 38.633
+      },
+      {
+        "word": "218",
+        "start": 38.645,
+        "end": 39.807
+      },
+      {
+        "word": "Aníbal",
+        "start": 40.045,
+        "end": 40.407
+      },
+      {
+        "word": "marchou",
+        "start": 40.42,
+        "end": 40.782
+      },
+      {
+        "word": "para",
+        "start": 40.795,
+        "end": 40.97
+      },
+      {
+        "word": "o",
+        "start": 40.983,
+        "end": 41.007
+      },
+      {
+        "word": "norte",
+        "start": 41.02,
+        "end": 41.383
+      },
+      {
+        "word": "com",
+        "start": 41.395,
+        "end": 41.57
+      },
+      {
+        "word": "cerca",
+        "start": 41.583,
+        "end": 41.945
+      },
+      {
+        "word": "de",
+        "start": 41.958,
+        "end": 42.07
+      },
+      {
+        "word": "cinquenta",
+        "start": 42.083,
+        "end": 42.645
+      },
+      {
+        "word": "mil",
+        "start": 42.658,
+        "end": 42.87
+      },
+      {
+        "word": "homens",
+        "start": 42.883,
+        "end": 43.17
+      },
+      {
+        "word": "e",
+        "start": 43.182,
+        "end": 43.333
+      },
+      {
+        "word": "trinta",
+        "start": 43.345,
+        "end": 43.595
+      },
+      {
+        "word": "e",
+        "start": 43.607,
+        "end": 43.633
+      },
+      {
+        "word": "sete",
+        "start": 43.645,
+        "end": 43.932
+      },
+      {
+        "word": "elefantes",
+        "start": 43.945,
+        "end": 44.67
+      },
+      {
+        "word": "Cruzou",
+        "start": 45.533,
+        "end": 46.007
+      },
+      {
+        "word": "o",
+        "start": 46.02,
+        "end": 46.057
+      },
+      {
+        "word": "rio",
+        "start": 46.07,
+        "end": 46.383
+      },
+      {
+        "word": "Ebro",
+        "start": 46.395,
+        "end": 46.695
+      },
+      {
+        "word": "atravessou",
+        "start": 46.895,
+        "end": 47.495
+      },
+      {
+        "word": "os",
+        "start": 47.507,
+        "end": 47.633
+      },
+      {
+        "word": "Pirineus",
+        "start": 47.645,
+        "end": 48.207
+      },
+      {
+        "word": "venceu",
+        "start": 48.457,
+        "end": 48.957
+      },
+      {
+        "word": "a",
+        "start": 48.97,
+        "end": 49.033
+      },
+      {
+        "word": "correnteza",
+        "start": 49.045,
+        "end": 49.645
+      },
+      {
+        "word": "do",
+        "start": 49.658,
+        "end": 49.757
+      },
+      {
+        "word": "Ródano",
+        "start": 49.77,
+        "end": 50.195
+      },
+      {
+        "word": "e",
+        "start": 50.207,
+        "end": 50.245
+      },
+      {
+        "word": "subiu",
+        "start": 50.257,
+        "end": 50.582
+      },
+      {
+        "word": "os",
+        "start": 50.595,
+        "end": 50.658
+      },
+      {
+        "word": "Alpes",
+        "start": 50.67,
+        "end": 51.057
+      },
+      {
+        "word": "no",
+        "start": 51.07,
+        "end": 51.158
+      },
+      {
+        "word": "começo",
+        "start": 51.17,
+        "end": 51.62
+      },
+      {
+        "word": "do",
+        "start": 51.633,
+        "end": 51.72
+      },
+      {
+        "word": "inverno",
+        "start": 51.732,
+        "end": 52.257
+      },
+      {
+        "word": "Neve",
+        "start": 53.12,
+        "end": 53.62
+      },
+      {
+        "word": "avalanches",
+        "start": 53.858,
+        "end": 54.633
+      },
+      {
+        "word": "emboscadas",
+        "start": 54.87,
+        "end": 55.683
+      },
+      {
+        "word": "Quando",
+        "start": 56.545,
+        "end": 56.845
+      },
+      {
+        "word": "desceu",
+        "start": 56.858,
+        "end": 57.233
+      },
+      {
+        "word": "na",
+        "start": 57.245,
+        "end": 57.358
+      },
+      {
+        "word": "planície",
+        "start": 57.37,
+        "end": 57.82
+      },
+      {
+        "word": "do",
+        "start": 57.832,
+        "end": 57.945
+      },
+      {
+        "word": "Pó",
+        "start": 57.957,
+        "end": 58.22
+      },
+      {
+        "word": "tinha",
+        "start": 58.495,
+        "end": 58.733
+      },
+      {
+        "word": "perdido",
+        "start": 58.745,
+        "end": 59.183
+      },
+      {
+        "word": "quase",
+        "start": 59.195,
+        "end": 59.558
+      },
+      {
+        "word": "metade",
+        "start": 59.57,
+        "end": 60.058
+      },
+      {
+        "word": "do",
+        "start": 60.07,
+        "end": 60.207
+      },
+      {
+        "word": "exército",
+        "start": 60.22,
+        "end": 60.883
+      },
+      {
+        "word": "Do",
+        "start": 61.627,
+        "end": 61.814
+      },
+      {
+        "word": "norte",
+        "start": 61.827,
+        "end": 62.215
+      },
+      {
+        "word": "da",
+        "start": 62.227,
+        "end": 62.327
+      },
+      {
+        "word": "Itália",
+        "start": 62.339,
+        "end": 62.765
+      },
+      {
+        "word": "ele",
+        "start": 63.065,
+        "end": 63.215
+      },
+      {
+        "word": "desceu",
+        "start": 63.227,
+        "end": 63.589
+      },
+      {
+        "word": "a",
+        "start": 63.602,
+        "end": 63.652
+      },
+      {
+        "word": "península",
+        "start": 63.665,
+        "end": 64.19
+      },
+      {
+        "word": "como",
+        "start": 64.202,
+        "end": 64.414
+      },
+      {
+        "word": "uma",
+        "start": 64.427,
+        "end": 64.627
+      },
+      {
+        "word": "tempestade",
+        "start": 64.639,
+        "end": 65.414
+      },
+      {
+        "word": "Venceu",
+        "start": 66.277,
+        "end": 66.852
+      },
+      {
+        "word": "às",
+        "start": 66.865,
+        "end": 67.027
+      },
+      {
+        "word": "margens",
+        "start": 67.04,
+        "end": 67.465
+      },
+      {
+        "word": "do",
+        "start": 67.477,
+        "end": 67.577
+      },
+      {
+        "word": "rio",
+        "start": 67.589,
+        "end": 67.79
+      },
+      {
+        "word": "Trébia",
+        "start": 67.802,
+        "end": 68.227
+      },
+      {
+        "word": "emboscou",
+        "start": 68.49,
+        "end": 68.952
+      },
+      {
+        "word": "um",
+        "start": 68.965,
+        "end": 69.077
+      },
+      {
+        "word": "exército",
+        "start": 69.089,
+        "end": 69.552
+      },
+      {
+        "word": "inteiro",
+        "start": 69.564,
+        "end": 69.952
+      },
+      {
+        "word": "junto",
+        "start": 69.965,
+        "end": 70.252
+      },
+      {
+        "word": "ao",
+        "start": 70.265,
+        "end": 70.339
+      },
+      {
+        "word": "lago",
+        "start": 70.352,
+        "end": 70.677
+      },
+      {
+        "word": "Trasimeno",
+        "start": 70.689,
+        "end": 71.227
+      },
+      {
+        "word": "e",
+        "start": 71.24,
+        "end": 71.277
+      },
+      {
+        "word": "seguiu",
+        "start": 71.289,
+        "end": 71.639
+      },
+      {
+        "word": "para",
+        "start": 71.652,
+        "end": 71.814
+      },
+      {
+        "word": "o",
+        "start": 71.827,
+        "end": 71.852
+      },
+      {
+        "word": "sul",
+        "start": 71.865,
+        "end": 72.152
+      },
+      {
+        "word": "até",
+        "start": 72.414,
+        "end": 72.702
+      },
+      {
+        "word": "Canas",
+        "start": 72.715,
+        "end": 73.265
+      },
+      {
+        "word": "na",
+        "start": 73.439,
+        "end": 73.615
+      },
+      {
+        "word": "Apúlia",
+        "start": 73.627,
+        "end": 74.115
+      },
+      {
+        "word": "Ali",
+        "start": 74.977,
+        "end": 75.377
+      },
+      {
+        "word": "em",
+        "start": 75.564,
+        "end": 75.664
+      },
+      {
+        "word": "216",
+        "start": 75.677,
+        "end": 77.052
+      },
+      {
+        "word": "cercou",
+        "start": 77.314,
+        "end": 77.752
+      },
+      {
+        "word": "as",
+        "start": 77.765,
+        "end": 77.877
+      },
+      {
+        "word": "legiões",
+        "start": 77.89,
+        "end": 78.39
+      },
+      {
+        "word": "por",
+        "start": 78.402,
+        "end": 78.589
+      },
+      {
+        "word": "todos",
+        "start": 78.602,
+        "end": 78.927
+      },
+      {
+        "word": "os",
+        "start": 78.94,
+        "end": 79.115
+      },
+      {
+        "word": "lados",
+        "start": 79.127,
+        "end": 79.64
+      },
+      {
+        "word": "Em",
+        "start": 80.502,
+        "end": 80.652
+      },
+      {
+        "word": "um",
+        "start": 80.664,
+        "end": 80.765
+      },
+      {
+        "word": "único",
+        "start": 80.777,
+        "end": 81.065
+      },
+      {
+        "word": "dia",
+        "start": 81.077,
+        "end": 81.377
+      },
+      {
+        "word": "cerca",
+        "start": 81.677,
+        "end": 82.027
+      },
+      {
+        "word": "de",
+        "start": 82.039,
+        "end": 82.152
+      },
+      {
+        "word": "cinquenta",
+        "start": 82.164,
+        "end": 82.715
+      },
+      {
+        "word": "mil",
+        "start": 82.727,
+        "end": 82.914
+      },
+      {
+        "word": "romanos",
+        "start": 82.927,
+        "end": 83.414
+      },
+      {
+        "word": "morreram",
+        "start": 83.427,
+        "end": 83.939
+      },
+      {
+        "word": "Roma",
+        "start": 84.687,
+        "end": 85.025
+      },
+      {
+        "word": "tremeu",
+        "start": 85.037,
+        "end": 85.45
+      },
+      {
+        "word": "mas",
+        "start": 85.737,
+        "end": 86.025
+      },
+      {
+        "word": "não",
+        "start": 86.037,
+        "end": 86.262
+      },
+      {
+        "word": "se",
+        "start": 86.275,
+        "end": 86.412
+      },
+      {
+        "word": "rendeu",
+        "start": 86.424,
+        "end": 86.899
+      },
+      {
+        "word": "Aníbal",
+        "start": 87.762,
+        "end": 88.199
+      },
+      {
+        "word": "passou",
+        "start": 88.212,
+        "end": 88.587
+      },
+      {
+        "word": "quinze",
+        "start": 88.6,
+        "end": 89.037
+      },
+      {
+        "word": "anos",
+        "start": 89.05,
+        "end": 89.375
+      },
+      {
+        "word": "no",
+        "start": 89.387,
+        "end": 89.499
+      },
+      {
+        "word": "sul",
+        "start": 89.512,
+        "end": 89.712
+      },
+      {
+        "word": "da",
+        "start": 89.725,
+        "end": 89.824
+      },
+      {
+        "word": "Itália",
+        "start": 89.837,
+        "end": 90.199
+      },
+      {
+        "word": "sem",
+        "start": 90.212,
+        "end": 90.425
+      },
+      {
+        "word": "nunca",
+        "start": 90.437,
+        "end": 90.787
+      },
+      {
+        "word": "tomar",
+        "start": 90.8,
+        "end": 91.087
+      },
+      {
+        "word": "a",
+        "start": 91.1,
+        "end": 91.137
+      },
+      {
+        "word": "cidade",
+        "start": 91.149,
+        "end": 91.675
+      },
+      {
+        "word": "Enquanto",
+        "start": 92.537,
+        "end": 93.05
+      },
+      {
+        "word": "isso",
+        "start": 93.062,
+        "end": 93.374
+      },
+      {
+        "word": "lá",
+        "start": 93.587,
+        "end": 93.724
+      },
+      {
+        "word": "a",
+        "start": 93.737,
+        "end": 93.837
+      },
+      {
+        "word": "oeste",
+        "start": 93.849,
+        "end": 94.299
+      },
+      {
+        "word": "o",
+        "start": 94.587,
+        "end": 94.649
+      },
+      {
+        "word": "jovem",
+        "start": 94.662,
+        "end": 95.087
+      },
+      {
+        "word": "Cipião",
+        "start": 95.099,
+        "end": 95.537
+      },
+      {
+        "word": "avançou",
+        "start": 95.55,
+        "end": 95.987
+      },
+      {
+        "word": "pela",
+        "start": 95.999,
+        "end": 96.149
+      },
+      {
+        "word": "Hispânia",
+        "start": 96.162,
+        "end": 96.624
+      },
+      {
+        "word": "e",
+        "start": 96.637,
+        "end": 96.687
+      },
+      {
+        "word": "tomou",
+        "start": 96.7,
+        "end": 96.975
+      },
+      {
+        "word": "Cartago",
+        "start": 96.987,
+        "end": 97.512
+      },
+      {
+        "word": "Nova",
+        "start": 97.525,
+        "end": 97.862
+      },
+      {
+        "word": "cortando",
+        "start": 98.112,
+        "end": 98.55
+      },
+      {
+        "word": "a",
+        "start": 98.562,
+        "end": 98.637
+      },
+      {
+        "word": "prata",
+        "start": 98.649,
+        "end": 99.012
+      },
+      {
+        "word": "e",
+        "start": 99.025,
+        "end": 99.062
+      },
+      {
+        "word": "os",
+        "start": 99.075,
+        "end": 99.149
+      },
+      {
+        "word": "soldados",
+        "start": 99.162,
+        "end": 99.687
+      },
+      {
+        "word": "de",
+        "start": 99.7,
+        "end": 99.787
+      },
+      {
+        "word": "Cartago",
+        "start": 99.8,
+        "end": 100.362
+      },
+      {
+        "word": "Depois",
+        "start": 101.224,
+        "end": 101.874
+      },
+      {
+        "word": "a",
+        "start": 102.099,
+        "end": 102.162
+      },
+      {
+        "word": "partir",
+        "start": 102.174,
+        "end": 102.574
+      },
+      {
+        "word": "da",
+        "start": 102.587,
+        "end": 102.687
+      },
+      {
+        "word": "Sicília",
+        "start": 102.7,
+        "end": 103.212
+      },
+      {
+        "word": "cruzou",
+        "start": 103.5,
+        "end": 103.925
+      },
+      {
+        "word": "o",
+        "start": 103.937,
+        "end": 103.962
+      },
+      {
+        "word": "mar",
+        "start": 103.974,
+        "end": 104.237
+      },
+      {
+        "word": "e",
+        "start": 104.25,
+        "end": 104.287
+      },
+      {
+        "word": "desembarcou",
+        "start": 104.299,
+        "end": 104.849
+      },
+      {
+        "word": "na",
+        "start": 104.862,
+        "end": 104.949
+      },
+      {
+        "word": "África",
+        "start": 104.962,
+        "end": 105.45
+      },
+      {
+        "word": "a",
+        "start": 105.625,
+        "end": 105.725
+      },
+      {
+        "word": "poucos",
+        "start": 105.737,
+        "end": 106.174
+      },
+      {
+        "word": "dias",
+        "start": 106.187,
+        "end": 106.462
+      },
+      {
+        "word": "de",
+        "start": 106.474,
+        "end": 106.562
+      },
+      {
+        "word": "Cartago",
+        "start": 106.575,
+        "end": 107.125
+      },
+      {
+        "word": "Desesperada",
+        "start": 107.875,
+        "end": 108.7
+      },
+      {
+        "word": "Cartago",
+        "start": 108.912,
+        "end": 109.475
+      },
+      {
+        "word": "chamou",
+        "start": 109.487,
+        "end": 109.862
+      },
+      {
+        "word": "Aníbal",
+        "start": 109.875,
+        "end": 110.237
+      },
+      {
+        "word": "de",
+        "start": 110.25,
+        "end": 110.362
+      },
+      {
+        "word": "volta",
+        "start": 110.375,
+        "end": 110.775
+      },
+      {
+        "word": "Ele",
+        "start": 111.637,
+        "end": 111.85
+      },
+      {
+        "word": "cruzou",
+        "start": 111.863,
+        "end": 112.288
+      },
+      {
+        "word": "o",
+        "start": 112.3,
+        "end": 112.325
+      },
+      {
+        "word": "mar",
+        "start": 112.337,
+        "end": 112.6
+      },
+      {
+        "word": "e",
+        "start": 112.613,
+        "end": 112.625
+      },
+      {
+        "word": "enfrentou",
+        "start": 112.637,
+        "end": 113.137
+      },
+      {
+        "word": "Cipião",
+        "start": 113.15,
+        "end": 113.625
+      },
+      {
+        "word": "em",
+        "start": 113.637,
+        "end": 113.713
+      },
+      {
+        "word": "Zama",
+        "start": 113.725,
+        "end": 114.075
+      },
+      {
+        "word": "em",
+        "start": 114.288,
+        "end": 114.375
+      },
+      {
+        "word": "202",
+        "start": 114.387,
+        "end": 115.463
+      },
+      {
+        "word": "Desta",
+        "start": 116.325,
+        "end": 116.738
+      },
+      {
+        "word": "vez",
+        "start": 116.75,
+        "end": 117.125
+      },
+      {
+        "word": "os",
+        "start": 117.4,
+        "end": 117.437
+      },
+      {
+        "word": "elefantes",
+        "start": 117.45,
+        "end": 118.087
+      },
+      {
+        "word": "debandaram",
+        "start": 118.1,
+        "end": 118.725
+      },
+      {
+        "word": "a",
+        "start": 119.0,
+        "end": 119.062
+      },
+      {
+        "word": "cavalaria",
+        "start": 119.075,
+        "end": 119.613
+      },
+      {
+        "word": "romana",
+        "start": 119.625,
+        "end": 120.05
+      },
+      {
+        "word": "fechou",
+        "start": 120.062,
+        "end": 120.387
+      },
+      {
+        "word": "o",
+        "start": 120.4,
+        "end": 120.45
+      },
+      {
+        "word": "cerco",
+        "start": 120.463,
+        "end": 120.925
+      },
+      {
+        "word": "e",
+        "start": 121.15,
+        "end": 121.25
+      },
+      {
+        "word": "Aníbal",
+        "start": 121.263,
+        "end": 121.663
+      },
+      {
+        "word": "perdeu",
+        "start": 121.675,
+        "end": 122.138
+      },
+      {
+        "word": "Foram",
+        "start": 123.0,
+        "end": 123.325
+      },
+      {
+        "word": "dezessete",
+        "start": 123.337,
+        "end": 124.0
+      },
+      {
+        "word": "anos",
+        "start": 124.013,
+        "end": 124.263
+      },
+      {
+        "word": "de",
+        "start": 124.275,
+        "end": 124.375
+      },
+      {
+        "word": "guerra",
+        "start": 124.388,
+        "end": 124.738
+      },
+      {
+        "word": "dos",
+        "start": 124.925,
+        "end": 125.112
+      },
+      {
+        "word": "Alpes",
+        "start": 125.125,
+        "end": 125.475
+      },
+      {
+        "word": "ao",
+        "start": 125.487,
+        "end": 125.637
+      },
+      {
+        "word": "deserto",
+        "start": 125.65,
+        "end": 126.112
+      },
+      {
+        "word": "africano",
+        "start": 126.125,
+        "end": 126.713
+      },
+      {
+        "word": "Em",
+        "start": 127.513,
+        "end": 127.651
+      },
+      {
+        "word": "201",
+        "start": 127.663,
+        "end": 128.513
+      },
+      {
+        "word": "Cartago",
+        "start": 128.776,
+        "end": 129.288
+      },
+      {
+        "word": "assinou",
+        "start": 129.3,
+        "end": 129.65
+      },
+      {
+        "word": "a",
+        "start": 129.663,
+        "end": 129.738
+      },
+      {
+        "word": "paz",
+        "start": 129.75,
+        "end": 130.175
+      },
+      {
+        "word": "entregou",
+        "start": 130.5,
+        "end": 130.975
+      },
+      {
+        "word": "a",
+        "start": 130.988,
+        "end": 131.026
+      },
+      {
+        "word": "Hispânia",
+        "start": 131.038,
+        "end": 131.538
+      },
+      {
+        "word": "ficou",
+        "start": 131.838,
+        "end": 132.15
+      },
+      {
+        "word": "com",
+        "start": 132.163,
+        "end": 132.325
+      },
+      {
+        "word": "apenas",
+        "start": 132.338,
+        "end": 132.713
+      },
+      {
+        "word": "dez",
+        "start": 132.725,
+        "end": 132.988
+      },
+      {
+        "word": "navios",
+        "start": 133.001,
+        "end": 133.401
+      },
+      {
+        "word": "e",
+        "start": 133.413,
+        "end": 133.525
+      },
+      {
+        "word": "pagou",
+        "start": 133.538,
+        "end": 133.876
+      },
+      {
+        "word": "dez",
+        "start": 133.888,
+        "end": 134.225
+      },
+      {
+        "word": "mil",
+        "start": 134.238,
+        "end": 134.438
+      },
+      {
+        "word": "talentos",
+        "start": 134.45,
+        "end": 134.938
+      },
+      {
+        "word": "de",
+        "start": 134.95,
+        "end": 135.063
+      },
+      {
+        "word": "prata",
+        "start": 135.075,
+        "end": 135.463
+      },
+      {
+        "word": "Roma",
+        "start": 136.325,
+        "end": 136.725
+      },
+      {
+        "word": "que",
+        "start": 136.938,
+        "end": 137.101
+      },
+      {
+        "word": "quase",
+        "start": 137.113,
+        "end": 137.488
+      },
+      {
+        "word": "caiu",
+        "start": 137.501,
+        "end": 137.801
+      },
+      {
+        "word": "em",
+        "start": 137.813,
+        "end": 137.888
+      },
+      {
+        "word": "Canas",
+        "start": 137.901,
+        "end": 138.388
+      },
+      {
+        "word": "saiu",
+        "start": 138.601,
+        "end": 138.938
+      },
+      {
+        "word": "da",
+        "start": 138.95,
+        "end": 139.075
+      },
+      {
+        "word": "guerra",
+        "start": 139.088,
+        "end": 139.376
+      },
+      {
+        "word": "como",
+        "start": 139.388,
+        "end": 139.613
+      },
+      {
+        "word": "senhora",
+        "start": 139.626,
+        "end": 140.075
+      },
+      {
+        "word": "do",
+        "start": 140.088,
+        "end": 140.163
+      },
+      {
+        "word": "Mediterrâneo",
+        "start": 140.175,
+        "end": 140.825
+      },
+      {
+        "word": "ocidental",
+        "start": 140.838,
+        "end": 141.513
+      },
+      {
+        "word": "Meio",
+        "start": 142.376,
+        "end": 142.688
+      },
+      {
+        "word": "século",
+        "start": 142.7,
+        "end": 143.15
+      },
+      {
+        "word": "depois",
+        "start": 143.163,
+        "end": 143.651
+      },
+      {
+        "word": "Cartago",
+        "start": 143.863,
+        "end": 144.413
+      },
+      {
+        "word": "seria",
+        "start": 144.425,
+        "end": 144.763
+      },
+      {
+        "word": "destruída",
+        "start": 144.776,
+        "end": 145.413
+      },
+      {
+        "word": "Aníbal",
+        "start": 146.276,
+        "end": 146.738
+      },
+      {
+        "word": "perdeu",
+        "start": 146.75,
+        "end": 147.125
+      },
+      {
+        "word": "a",
+        "start": 147.138,
+        "end": 147.213
+      },
+      {
+        "word": "guerra",
+        "start": 147.225,
+        "end": 147.563
+      },
+      {
+        "word": "mas",
+        "start": 147.838,
+        "end": 148.088
+      },
+      {
+        "word": "nunca",
+        "start": 148.101,
+        "end": 148.438
+      },
+      {
+        "word": "deixou",
+        "start": 148.451,
+        "end": 148.813
+      },
+      {
+        "word": "de",
+        "start": 148.826,
+        "end": 148.926
+      },
+      {
+        "word": "ser",
+        "start": 148.938,
+        "end": 149.125
+      },
+      {
+        "word": "o",
+        "start": 149.138,
+        "end": 149.188
+      },
+      {
+        "word": "pesadelo",
+        "start": 149.201,
+        "end": 149.713
+      },
+      {
+        "word": "de",
+        "start": 149.725,
+        "end": 149.826
+      },
+      {
+        "word": "Roma",
+        "start": 149.838,
+        "end": 150.225
+      }
+    ],
+    "segmentBounds": [
+      {
+        "id": "cap1_estopim",
+        "start": 0.65,
+        "speechStart": 0.75,
+        "speechEnd": 17.1,
+        "end": 17.256
+      },
+      {
+        "id": "cap2_virada",
+        "start": 17.806,
+        "speechStart": 17.906,
+        "speechEnd": 37.069,
+        "end": 37.195
+      },
+      {
+        "id": "cap3_travessia",
+        "start": 37.695,
+        "speechStart": 37.795,
+        "speechEnd": 60.883,
+        "end": 61.027
+      },
+      {
+        "id": "cap4_canas",
+        "start": 61.527,
+        "speechStart": 61.627,
+        "speechEnd": 83.939,
+        "end": 84.087
+      },
+      {
+        "id": "cap5_contragolpe",
+        "start": 84.587,
+        "speechStart": 84.687,
+        "speechEnd": 107.125,
+        "end": 107.275
+      },
+      {
+        "id": "cap6_impacto",
+        "start": 107.775,
+        "speechStart": 107.875,
+        "speechEnd": 126.713,
+        "end": 126.863
+      },
+      {
+        "id": "cap7_conclusao",
+        "start": 127.413,
+        "speechStart": 127.513,
+        "speechEnd": 150.225,
+        "end": 150.391
+      }
+    ]
+  },
+  "assets": {
+    "portraitCutout": "assets/anibal_barca_cutout.png",
+    "portraitScale": 0.78,
+    "documentStamp": "JURAMENTO",
+    "documentTitle": "O juramento de Aníbal",
+    "documentExcerpt": "Ainda menino, diante do altar e com a mão sobre a vítima do sacrifício, jurou que jamais seria amigo dos romanos.",
+    "documentMeta": "Políbio, Histórias, III.11 · séc. II a.C."
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 17.45,
+      "atlasHeader": "ATLAS DO MEDITERRÂNEO ANTIGO",
+      "regionLabel": "HISPÂNIA · COSTA LESTE",
+      "coordinates": "39°40′N · 0°16′O",
+      "bigYear": "219 a.C.",
+      "yearAppearAt": 1.45,
+      "caption": "Sagunto, aliada de Roma, é cercada por Cartago",
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "219 a.C.",
+          "headline": "O cerco de Sagunto",
+          "sub": "Aliada de Roma na costa da Hispânia",
+          "at": "cap1_estopim",
+          "phase": [
+            0.42,
+            0.96
+          ],
+          "x": 540,
+          "y": 385,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "start": 17.45,
+      "end": 37.45,
+      "initialTag": "COMANDANTE CARTAGINÊS",
+      "initialName": "ANÍBAL BARCA",
+      "finalName": "PESADELO DE ROMA",
+      "transformAt": 26.58,
+      "highlightAt": 27.1,
+      "roleTag": "GENERAL DE CARTAGO · 247–183 a.C."
+    },
+    "act3": {
+      "start": 37.45,
+      "end": 153.54,
+      "mapHeader": "SEGUNDA GUERRA PÚNICA",
+      "mapTitle": "De Sagunto a Zama",
+      "legendAttacker": "Cartago e Hispânia cartaginesa",
+      "legendTerritory": "Territórios invadidos",
+      "legendRoutes": "Campanhas principais",
+      "legendDashed": "Expedições e retorno por mar",
+      "endCardAt": 146.28,
+      "holdSeconds": 2.6,
+      "finalTitle": "ROMA, SENHORA DO MEDITERRÂNEO",
+      "finalSubtitle": "Segunda Guerra Púnica · 218–201 a.C.",
+      "endDocStamp": "TRATADO",
+      "endDocTitle": "A paz de 201 a.C.",
+      "endDocExcerpt": "Cartago entrega a Hispânia, reduz a frota a dez navios e paga 10 mil talentos de prata em cinquenta anos.",
+      "endDocMeta": "Tratado de paz · 201 a.C.",
+      "yearStart": -218,
+      "yearEnd": -201,
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "218 a.C. · OS ALPES",
+          "headline": "50 mil homens e 37 elefantes",
+          "sub": "Quase metade não chegou à Itália",
+          "at": "cap3_travessia",
+          "phase": [
+            0.3,
+            0.92
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        },
+        {
+          "style": "note",
+          "kicker": "CANAS · 216 a.C.",
+          "headline": "O cerco perfeito",
+          "sub": "~50 mil romanos mortos em um único dia",
+          "at": "cap4_canas",
+          "phase": [
+            0.62,
+            0.98
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": 0.012
+        },
+        {
+          "style": "note",
+          "kicker": "CIPIÃO, O AFRICANO",
+          "headline": "Roma muda o alvo",
+          "sub": "Hispânia (209 a.C.) → África (204 a.C.)",
+          "at": "cap5_contragolpe",
+          "phase": [
+            0.42,
+            0.95
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.01
+        },
+        {
+          "style": "stat",
+          "kicker": "218–201 a.C.",
+          "headline": "17 ANOS DE GUERRA",
+          "sub": "De Sagunto a Zama",
+          "at": "cap6_impacto",
+          "phase": [
+            0.62,
+            1.0
+          ],
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        }
+      ]
+    }
+  },
+  "map": {
+    "dataFile": "maps_world.js",
+    "focusCountry": "Spain",
+    "projection": {
+      "minLon": -10,
+      "maxLon": 22,
+      "minLat": 30,
+      "maxLat": 48
+    },
+    "focusPoint": {
+      "lon": -0.27,
+      "lat": 39.68
+    },
+    "camera": {
+      "startLon": -0.27,
+      "startLat": 39.68,
+      "startZoom": 4.2,
+      "focusZoom": 2.4,
+      "act3StartLon": -0.98,
+      "act3StartLat": 37.8,
+      "act3StartZoom": 1.3,
+      "endLon": 5.5,
+      "endLat": 39.5,
+      "endZoom": 0.58
+    },
+    "homelandPolygon": [
+      [
+        -1.8,
+        39.8
+      ],
+      [
+        0.2,
+        39.8
+      ],
+      [
+        0.2,
+        37.3
+      ],
+      [
+        -1.8,
+        37.3
+      ]
+    ],
+    "mountainBelts": [
+      {
+        "lon": 7.8,
+        "lat": 45.9,
+        "rx": 120,
+        "ry": 34,
+        "rot": -0.25,
+        "label": "ALPES"
+      },
+      {
+        "lon": 0.6,
+        "lat": 42.7,
+        "rx": 90,
+        "ry": 20,
+        "rot": -0.05,
+        "label": "PIRINEUS"
+      },
+      {
+        "lon": 13.6,
+        "lat": 42.4,
+        "rx": 130,
+        "ry": 22,
+        "rot": -0.75,
+        "label": "APENINOS"
+      },
+      {
+        "lon": 4.5,
+        "lat": 35.8,
+        "rx": 150,
+        "ry": 24,
+        "rot": 0.12,
+        "label": "ATLAS"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "MAR MEDITERRÂNEO",
+        "lon": 6.0,
+        "lat": 38.6,
+        "size": 17,
+        "italic": true
+      },
+      {
+        "text": "HISPÂNIA",
+        "lon": -4.0,
+        "lat": 40.2,
+        "size": 16,
+        "italic": false
+      },
+      {
+        "text": "ITÁLIA",
+        "lon": 12.5,
+        "lat": 43.6,
+        "size": 16,
+        "italic": false
+      },
+      {
+        "text": "ÁFRICA",
+        "lon": 8.0,
+        "lat": 33.5,
+        "size": 16,
+        "italic": false
+      },
+      {
+        "text": "GÁLIA",
+        "lon": 3.0,
+        "lat": 46.3,
+        "size": 15,
+        "italic": false
+      },
+      {
+        "text": "SICÍLIA",
+        "lon": 14.2,
+        "lat": 37.0,
+        "size": 13,
+        "italic": false
+      },
+      {
+        "text": "Rio Ebro",
+        "lon": -0.6,
+        "lat": 41.6,
+        "size": 12,
+        "italic": true
+      },
+      {
+        "text": "Rio Ródano",
+        "lon": 4.4,
+        "lat": 44.6,
+        "size": 12,
+        "italic": true
+      },
+      {
+        "text": "Rio Pó",
+        "lon": 10.6,
+        "lat": 45.3,
+        "size": 12,
+        "italic": true
+      },
+      {
+        "text": "Mar Tirreno",
+        "lon": 11.5,
+        "lat": 40.0,
+        "size": 13,
+        "italic": true
+      }
+    ],
+    "territories": [
+      {
+        "id": "t_hispania_cartaginesa",
+        "label": "Hispânia cartaginesa",
+        "year": "219 a.C.",
+        "role": "attacker",
+        "revealDir": "fade",
+        "countries": [
+          "Spain"
+        ],
+        "at": "cap1_estopim",
+        "phase": [
+          0.1,
+          0.4
+        ]
+      },
+      {
+        "id": "t_roma",
+        "label": "Roma",
+        "year": "219 a.C.",
+        "role": "allied",
+        "revealDir": "fade",
+        "countries": [
+          "Italy"
+        ],
+        "at": "cap1_estopim",
+        "phase": [
+          0.38,
+          0.62
+        ]
+      },
+      {
+        "id": "t_cartago",
+        "label": "Cartago",
+        "year": "219 a.C.",
+        "role": "attacker",
+        "revealDir": "fade",
+        "countries": [
+          "Tunisia"
+        ],
+        "at": "cap1_estopim",
+        "phase": [
+          0.58,
+          0.88
+        ]
+      },
+      {
+        "id": "t_italia_invadida",
+        "label": "Itália invadida",
+        "year": "218–216 a.C.",
+        "role": "attacked",
+        "revealDir": "south",
+        "countries": [
+          "Italy"
+        ],
+        "at": "cap4_canas",
+        "phase": [
+          0.15,
+          0.8
+        ]
+      },
+      {
+        "id": "t_hispania_romana",
+        "label": "Hispânia romana",
+        "year": "209–206 a.C.",
+        "role": "allied",
+        "revealDir": "south",
+        "countries": [
+          "Spain"
+        ],
+        "at": "cap5_contragolpe",
+        "phase": [
+          0.4,
+          0.66
+        ]
+      },
+      {
+        "id": "t_africa_invadida",
+        "label": "África invadida",
+        "year": "204–202 a.C.",
+        "role": "attacked",
+        "revealDir": "south",
+        "countries": [
+          "Tunisia"
+        ],
+        "at": "cap5_contragolpe",
+        "phase": [
+          0.8,
+          0.99
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "r_alpes",
+        "label": "Marcha de Aníbal (218 a.C.)",
+        "style": "solid",
+        "points": [
+          [
+            -0.98,
+            37.6
+          ],
+          [
+            -0.27,
+            39.68
+          ],
+          [
+            0.87,
+            40.72
+          ],
+          [
+            2.9,
+            42.4
+          ],
+          [
+            4.8,
+            43.9
+          ],
+          [
+            6.0,
+            44.9
+          ],
+          [
+            6.9,
+            45.2
+          ],
+          [
+            7.68,
+            45.07
+          ]
+        ],
+        "at": "cap3_travessia",
+        "phase": [
+          0.05,
+          0.85
+        ]
+      },
+      {
+        "id": "r_italia",
+        "label": "Aníbal na Itália (218–216 a.C.)",
+        "style": "solid",
+        "points": [
+          [
+            7.68,
+            45.07
+          ],
+          [
+            9.6,
+            45.05
+          ],
+          [
+            10.8,
+            44.0
+          ],
+          [
+            12.1,
+            43.15
+          ],
+          [
+            13.4,
+            42.6
+          ],
+          [
+            14.6,
+            41.9
+          ],
+          [
+            16.13,
+            41.3
+          ]
+        ],
+        "at": "cap4_canas",
+        "phase": [
+          0.05,
+          0.7
+        ]
+      },
+      {
+        "id": "r_cipiao_hispania",
+        "label": "Cipião na Hispânia (209 a.C.)",
+        "style": "dashed",
+        "points": [
+          [
+            1.25,
+            41.12
+          ],
+          [
+            0.3,
+            40.4
+          ],
+          [
+            -0.27,
+            39.68
+          ],
+          [
+            -0.6,
+            38.6
+          ],
+          [
+            -0.98,
+            37.6
+          ]
+        ],
+        "at": "cap5_contragolpe",
+        "phase": [
+          0.3,
+          0.56
+        ]
+      },
+      {
+        "id": "r_cipiao_africa",
+        "label": "Cipião cruza para a África (204 a.C.)",
+        "style": "solid",
+        "points": [
+          [
+            12.44,
+            37.8
+          ],
+          [
+            11.9,
+            37.75
+          ],
+          [
+            11.2,
+            37.55
+          ],
+          [
+            10.6,
+            37.3
+          ],
+          [
+            10.06,
+            37.06
+          ]
+        ],
+        "at": "cap5_contragolpe",
+        "phase": [
+          0.66,
+          0.92
+        ]
+      },
+      {
+        "id": "r_retorno_anibal",
+        "label": "Retorno de Aníbal (203 a.C.)",
+        "style": "dashed",
+        "points": [
+          [
+            17.12,
+            39.08
+          ],
+          [
+            16.4,
+            38.0
+          ],
+          [
+            15.2,
+            37.0
+          ],
+          [
+            13.5,
+            36.4
+          ],
+          [
+            11.8,
+            36.0
+          ],
+          [
+            10.64,
+            35.83
+          ]
+        ],
+        "at": "cap6_impacto",
+        "phase": [
+          0.04,
+          0.36
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "Sagunto",
+        "lon": -0.27,
+        "lat": 39.68,
+        "major": true,
+        "at": "cap1_estopim",
+        "phase": 0.22
+      },
+      {
+        "name": "Cartago",
+        "lon": 10.33,
+        "lat": 36.85,
+        "major": true,
+        "at": "cap1_estopim",
+        "phase": 0.6
+      },
+      {
+        "name": "Cartago Nova",
+        "lon": -0.98,
+        "lat": 37.6,
+        "major": true,
+        "at": "cap3_travessia",
+        "phase": 0.02
+      },
+      {
+        "name": "Trébia",
+        "lon": 9.6,
+        "lat": 45.05,
+        "major": false,
+        "at": "cap4_canas",
+        "phase": 0.22
+      },
+      {
+        "name": "Lago Trasimeno",
+        "lon": 12.1,
+        "lat": 43.15,
+        "major": false,
+        "at": "cap4_canas",
+        "phase": 0.38
+      },
+      {
+        "name": "Canas",
+        "lon": 16.13,
+        "lat": 41.3,
+        "major": true,
+        "at": "cap4_canas",
+        "phase": 0.6
+      },
+      {
+        "name": "Roma",
+        "lon": 12.5,
+        "lat": 41.9,
+        "major": true,
+        "at": "cap5_contragolpe",
+        "phase": 0.04
+      },
+      {
+        "name": "Útica",
+        "lon": 10.06,
+        "lat": 37.06,
+        "major": false,
+        "at": "cap5_contragolpe",
+        "phase": 0.9
+      },
+      {
+        "name": "Zama",
+        "lon": 9.4,
+        "lat": 36.3,
+        "major": true,
+        "at": "cap6_impacto",
+        "phase": 0.3
+      }
+    ],
+    "cameraWaypoints": [
+      {
+        "at": "cap3_travessia",
+        "phase": 0.0,
+        "lon": -0.98,
+        "lat": 37.8,
+        "zoom": 1.3
+      },
+      {
+        "followRoute": "r_alpes",
+        "zoom": 1.1
+      },
+      {
+        "followRoute": "r_italia",
+        "zoom": 1.0
+      },
+      {
+        "at": "cap4_canas",
+        "phase": 0.88,
+        "lon": 15.6,
+        "lat": 41.4,
+        "zoom": 1.0
+      },
+      {
+        "at": "cap5_contragolpe",
+        "phase": 0.12,
+        "lon": 13.6,
+        "lat": 41.3,
+        "zoom": 0.92
+      },
+      {
+        "at": "cap5_contragolpe",
+        "phase": 0.45,
+        "lon": 5.0,
+        "lat": 39.6,
+        "zoom": 0.72
+      },
+      {
+        "followRoute": "r_cipiao_africa",
+        "zoom": 0.85
+      },
+      {
+        "at": "cap6_impacto",
+        "phase": 0.2,
+        "lon": 12.0,
+        "lat": 37.0,
+        "zoom": 0.82
+      },
+      {
+        "at": "cap6_impacto",
+        "phase": 0.85,
+        "lon": 5.5,
+        "lat": 39.5,
+        "zoom": 0.6
+      },
+      {
+        "at": "cap7_conclusao",
+        "phase": 0.3,
+        "lon": 5.5,
+        "lat": 39.5,
+        "zoom": 0.58
+      }
+    ]
+  },
+  "sfxCues": [
+    {
+      "time": 0.55,
+      "type": "paper_slide",
+      "gain": 0.45
+    },
+    {
+      "time": 1.45,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 7.6,
+      "type": "pen_scratch",
+      "gain": 0.45
+    },
+    {
+      "time": 17.45,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 27.1,
+      "type": "highlighter_swipe",
+      "gain": 0.62
+    },
+    {
+      "time": 37.45,
+      "type": "camera_whoosh",
+      "gain": 0.52
+    },
+    {
+      "time": 39.0,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 62.8,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 80.5,
+      "type": "stamp_tick",
+      "gain": 0.52
+    },
+    {
+      "time": 94.5,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 109.5,
+      "type": "highlighter_swipe",
+      "gain": 0.48
+    },
+    {
+      "time": 120.0,
+      "type": "stamp_tick",
+      "gain": 0.58
+    },
+    {
+      "time": 146.28,
+      "type": "paper_slide",
+      "gain": 0.55
+    }
+  ]
+}
