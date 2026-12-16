@@ -1,23 +1,25 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-16T11:40:32",
-  "updatedAtLabel": "16/12/2026 às 11:40",
+  "updatedAt": "2026-12-16T11:50:09",
+  "updatedAtLabel": "16/12/2026 às 11:50",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-16T12:10:32",
-    "nextSyncLabel": "12:10"
+    "nextSyncAt": "2026-12-16T12:19:19",
+    "nextSyncLabel": "12:19",
+    "lastTrigger": "agendado",
+    "onDemand": true
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 34807,
+    "views": 34967,
     "followers": 129,
-    "likes": 1493,
+    "likes": 1505,
     "comments": 17,
     "onlineApis": 9
   },
@@ -37,11 +39,11 @@
       "queueLabel": "31/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "16/12/2026 às 11:40",
+        "collectedAt": "16/12/2026 às 11:49",
         "totals": {
           "followers": 88,
-          "views": 18012,
-          "likes": 890,
+          "views": 18024,
+          "likes": 891,
           "comments": 7,
           "posts": 54,
           "onlineCount": 3,
@@ -115,7 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "16/12/2026 11:40"
+            "syncedAt": "16/12/2026 11:49",
+            "apiOkAt": "2026-12-16T11:49:45"
           },
           "instagram": {
             "platform": "instagram",
@@ -124,8 +127,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 52,
-            "views": 10096,
-            "likes": 510,
+            "views": 10108,
+            "likes": 511,
             "comments": 1,
             "posts": 14,
             "topContent": [
@@ -142,8 +145,8 @@
                 "id": "17897978889436210",
                 "title": "📍 Em 1803, a Europa mergulhou em doze anos de conflitos que mudaram para sempre o mapa do ",
                 "publishedAt": "2026-12-05",
-                "views": 1328,
-                "likes": 71,
+                "views": 1329,
+                "likes": 72,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DgkmefOPZSJ/"
               },
@@ -185,7 +188,15 @@
               }
             ],
             "note": "",
-            "syncedAt": "16/12/2026 11:40"
+            "syncedAt": "16/12/2026 11:49",
+            "apiOkAt": "2026-12-16T11:49:45",
+            "publicCheck": {
+              "followers": 51,
+              "likes": null,
+              "posts": 14,
+              "views": null,
+              "checkedAt": "16/12/2026 11:50"
+            }
           },
           "tiktok": {
             "platform": "tiktok",
@@ -261,7 +272,15 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716196485116742920"
               }
             ],
-            "syncedAt": "16/12/2026 11:40"
+            "syncedAt": "16/12/2026 11:49",
+            "apiOkAt": "2026-12-16T11:49:45",
+            "publicCheck": {
+              "followers": 16,
+              "likes": 142,
+              "posts": 9,
+              "views": null,
+              "checkedAt": "16/12/2026 11:50"
+            }
           }
         }
       },
@@ -313,11 +332,11 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "16/12/2026 às 11:40",
+        "collectedAt": "16/12/2026 às 11:49",
         "totals": {
           "followers": 31,
-          "views": 15076,
-          "likes": 524,
+          "views": 15194,
+          "likes": 528,
           "comments": 9,
           "posts": 17,
           "onlineCount": 3,
@@ -331,7 +350,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 25,
-            "views": 10321,
+            "views": 10329,
             "likes": 292,
             "comments": 5,
             "posts": 7,
@@ -349,7 +368,7 @@
                 "id": "fR3rpkUxeeY",
                 "title": "Por que o bocejo contagia?",
                 "publishedAt": "2026-12-15",
-                "views": 1484,
+                "views": 1485,
                 "likes": 66,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=fR3rpkUxeeY"
@@ -391,7 +410,8 @@
                 "url": "https://www.youtube.com/watch?v=YgV527E-ORI"
               }
             ],
-            "syncedAt": "16/12/2026 11:40"
+            "syncedAt": "16/12/2026 11:49",
+            "apiOkAt": "2026-12-16T11:49:45"
           },
           "instagram": {
             "platform": "instagram",
@@ -400,8 +420,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 4,
-            "views": 3833,
-            "likes": 190,
+            "views": 3943,
+            "likes": 194,
             "comments": 1,
             "posts": 7,
             "topContent": [
@@ -418,8 +438,8 @@
                 "id": "18195226501408027",
                 "title": "📌 A explicação da esponja para o dedo enrugado está errada.",
                 "publishedAt": "2026-12-12",
-                "views": 1369,
-                "likes": 74,
+                "views": 1370,
+                "likes": 75,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dg2ZC_so7qb/"
               },
@@ -427,8 +447,8 @@
                 "id": "18134510926854712",
                 "title": "📄 Por que o pão endurece ainda mais rápido na geladeira?",
                 "publishedAt": "2026-12-16",
-                "views": 592,
-                "likes": 32,
+                "views": 701,
+                "likes": 35,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhAjl_9zDku/"
               },
@@ -461,7 +481,15 @@
               }
             ],
             "note": "",
-            "syncedAt": "16/12/2026 11:40"
+            "syncedAt": "16/12/2026 11:49",
+            "apiOkAt": "2026-12-16T11:49:45",
+            "publicCheck": {
+              "followers": 4,
+              "likes": null,
+              "posts": 7,
+              "views": null,
+              "checkedAt": "16/12/2026 11:50"
+            }
           },
           "tiktok": {
             "platform": "tiktok",
@@ -507,7 +535,15 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "16/12/2026 11:40"
+            "syncedAt": "16/12/2026 11:49",
+            "apiOkAt": "2026-12-16T11:49:45",
+            "publicCheck": {
+              "followers": 2,
+              "likes": 42,
+              "posts": 3,
+              "views": null,
+              "checkedAt": "16/12/2026 11:50"
+            }
           }
         }
       },
@@ -564,11 +600,11 @@
       "queueTotal": 20,
       "queueLabel": "5/20 dez (1/dia)",
       "social": {
-        "collectedAt": "16/12/2026 às 11:40",
+        "collectedAt": "16/12/2026 às 11:49",
         "totals": {
           "followers": 10,
-          "views": 1719,
-          "likes": 79,
+          "views": 1749,
+          "likes": 86,
           "comments": 1,
           "posts": 9,
           "onlineCount": 3,
@@ -582,8 +618,8 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 5,
-            "views": 1264,
-            "likes": 47,
+            "views": 1290,
+            "likes": 51,
             "comments": 1,
             "posts": 4,
             "topContent": [
@@ -600,10 +636,19 @@
                 "id": "keCyeFm1MlA",
                 "title": "A Regra dos 72 #ciencia #curvadoesquecimento #estudos",
                 "publishedAt": "2026-12-16",
-                "views": 36,
-                "likes": 3,
+                "views": 51,
+                "likes": 6,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=keCyeFm1MlA"
+              },
+              {
+                "id": "Zdqh2XzFW7Q",
+                "title": "Por que sua mente trava no que não terminou? #shorts #fatosnalousa #psicologia",
+                "publishedAt": "2026-12-16",
+                "views": 11,
+                "likes": 1,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=Zdqh2XzFW7Q"
               },
               {
                 "id": "M7Qgie4Wf5A",
@@ -613,18 +658,10 @@
                 "likes": 2,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
-              },
-              {
-                "id": "Zdqh2XzFW7Q",
-                "title": "Por que sua mente trava no que não terminou? #shorts #fatosnalousa #psicologia",
-                "publishedAt": "2026-12-16",
-                "views": 0,
-                "likes": 0,
-                "comments": 0,
-                "url": "https://www.youtube.com/watch?v=Zdqh2XzFW7Q"
               }
             ],
-            "syncedAt": "16/12/2026 11:40"
+            "syncedAt": "16/12/2026 11:49",
+            "apiOkAt": "2026-12-16T11:49:45"
           },
           "instagram": {
             "platform": "instagram",
@@ -633,8 +670,8 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 4,
-            "views": 452,
-            "likes": 29,
+            "views": 456,
+            "likes": 32,
             "comments": 0,
             "posts": 4,
             "topContent": [
@@ -669,14 +706,15 @@
                 "id": "18588676618078281",
                 "title": "🖍️ Por que sua mente trava no que não terminou? O Efeito Zeigarnik explicado na lousa",
                 "publishedAt": "2026-12-16",
-                "views": 0,
-                "likes": 0,
+                "views": 4,
+                "likes": 3,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhA1e80QeTN/"
               }
             ],
             "note": "",
-            "syncedAt": "16/12/2026 11:40"
+            "syncedAt": "16/12/2026 11:49",
+            "apiOkAt": "2026-12-16T11:49:45"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -702,7 +740,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "16/12/2026 11:40"
+            "syncedAt": "16/12/2026 11:49",
+            "apiOkAt": "2026-12-16T11:49:45"
           }
         }
       },
