@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-16T18:50:38",
-  "updatedAtLabel": "16/12/2026 às 18:50",
+  "updatedAt": "2026-12-16T19:20:15",
+  "updatedAtLabel": "16/12/2026 às 19:20",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-16T19:19:19",
-    "nextSyncLabel": "19:19",
+    "nextSyncAt": "2026-12-16T19:49:49",
+    "nextSyncLabel": "19:49",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 37052,
+    "views": 37130,
     "followers": 129,
-    "likes": 1589,
+    "likes": 1588,
     "comments": 18,
     "onlineApis": 9
   },
@@ -39,10 +39,10 @@
       "queueLabel": "31/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "16/12/2026 às 18:49",
+        "collectedAt": "16/12/2026 às 19:19",
         "totals": {
           "followers": 88,
-          "views": 18107,
+          "views": 18108,
           "likes": 892,
           "comments": 7,
           "posts": 54,
@@ -57,7 +57,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 20,
-            "views": 6299,
+            "views": 6300,
             "likes": 239,
             "comments": 0,
             "posts": 31,
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "16/12/2026 18:49",
-            "apiOkAt": "2026-12-16T18:50:11"
+            "syncedAt": "16/12/2026 19:19",
+            "apiOkAt": "2026-12-16T19:19:50"
           },
           "instagram": {
             "platform": "instagram",
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "16/12/2026 18:49",
-            "apiOkAt": "2026-12-16T18:50:11",
+            "syncedAt": "16/12/2026 19:19",
+            "apiOkAt": "2026-12-16T19:19:50",
             "publicCheck": {
               "followers": 52,
               "likes": null,
               "posts": 14,
               "views": null,
-              "checkedAt": "16/12/2026 18:50"
+              "checkedAt": "16/12/2026 19:20"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716196485116742920"
               }
             ],
-            "syncedAt": "16/12/2026 18:49",
-            "apiOkAt": "2026-12-16T18:50:11",
+            "syncedAt": "16/12/2026 19:19",
+            "apiOkAt": "2026-12-16T19:19:50",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "16/12/2026 18:50"
+              "checkedAt": "16/12/2026 19:20"
             }
           }
         }
@@ -332,10 +332,10 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "16/12/2026 às 18:50",
+        "collectedAt": "16/12/2026 às 19:19",
         "totals": {
           "followers": 31,
-          "views": 16334,
+          "views": 16336,
           "likes": 581,
           "comments": 10,
           "posts": 17,
@@ -410,8 +410,8 @@
                 "url": "https://www.youtube.com/watch?v=2cH6pfMoHzI"
               }
             ],
-            "syncedAt": "16/12/2026 18:49",
-            "apiOkAt": "2026-12-16T18:50:11"
+            "syncedAt": "16/12/2026 19:19",
+            "apiOkAt": "2026-12-16T19:19:50"
           },
           "instagram": {
             "platform": "instagram",
@@ -420,7 +420,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 4,
-            "views": 4629,
+            "views": 4631,
             "likes": 246,
             "comments": 1,
             "posts": 7,
@@ -438,7 +438,7 @@
                 "id": "18134510926854712",
                 "title": "📄 Por que o pão endurece ainda mais rápido na geladeira?",
                 "publishedAt": "2026-12-16",
-                "views": 1387,
+                "views": 1389,
                 "likes": 87,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhAjl_9zDku/"
@@ -481,14 +481,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "16/12/2026 18:50",
-            "apiOkAt": "2026-12-16T18:50:11",
+            "syncedAt": "16/12/2026 19:19",
+            "apiOkAt": "2026-12-16T19:19:50",
             "publicCheck": {
               "followers": 4,
               "likes": null,
               "posts": 7,
               "views": null,
-              "checkedAt": "16/12/2026 18:50"
+              "checkedAt": "16/12/2026 19:20"
             }
           },
           "tiktok": {
@@ -535,14 +535,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "16/12/2026 18:50",
-            "apiOkAt": "2026-12-16T18:50:11",
+            "syncedAt": "16/12/2026 19:19",
+            "apiOkAt": "2026-12-16T19:19:50",
             "publicCheck": {
               "followers": 2,
               "likes": 42,
               "posts": 3,
               "views": null,
-              "checkedAt": "16/12/2026 18:50"
+              "checkedAt": "16/12/2026 19:20"
             }
           }
         }
@@ -600,11 +600,11 @@
       "queueTotal": 20,
       "queueLabel": "5/20 dez (1/dia)",
       "social": {
-        "collectedAt": "16/12/2026 às 18:50",
+        "collectedAt": "16/12/2026 às 19:19",
         "totals": {
           "followers": 10,
-          "views": 2611,
-          "likes": 116,
+          "views": 2686,
+          "likes": 115,
           "comments": 1,
           "posts": 9,
           "onlineCount": 3,
@@ -618,8 +618,8 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 5,
-            "views": 2148,
-            "likes": 81,
+            "views": 2223,
+            "likes": 80,
             "comments": 1,
             "posts": 4,
             "topContent": [
@@ -636,7 +636,7 @@
                 "id": "keCyeFm1MlA",
                 "title": "A Regra dos 72 #ciencia #curvadoesquecimento #estudos",
                 "publishedAt": "2026-12-16",
-                "views": 530,
+                "views": 564,
                 "likes": 27,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=keCyeFm1MlA"
@@ -645,8 +645,8 @@
                 "id": "Zdqh2XzFW7Q",
                 "title": "Por que sua mente trava no que não terminou? #shorts #fatosnalousa #psicologia",
                 "publishedAt": "2026-12-16",
-                "views": 381,
-                "likes": 10,
+                "views": 422,
+                "likes": 9,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=Zdqh2XzFW7Q"
               },
@@ -660,8 +660,8 @@
                 "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
               }
             ],
-            "syncedAt": "16/12/2026 18:50",
-            "apiOkAt": "2026-12-16T18:50:11"
+            "syncedAt": "16/12/2026 19:19",
+            "apiOkAt": "2026-12-16T19:19:50"
           },
           "instagram": {
             "platform": "instagram",
@@ -713,8 +713,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "16/12/2026 18:50",
-            "apiOkAt": "2026-12-16T18:50:11"
+            "syncedAt": "16/12/2026 19:19",
+            "apiOkAt": "2026-12-16T19:19:50"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -740,8 +740,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "16/12/2026 18:50",
-            "apiOkAt": "2026-12-16T18:50:11"
+            "syncedAt": "16/12/2026 19:19",
+            "apiOkAt": "2026-12-16T19:19:50"
           }
         }
       },
