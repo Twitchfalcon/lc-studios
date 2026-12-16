@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-15T20:50:10",
-  "updatedAtLabel": "15/12/2026 às 20:50",
+  "updatedAt": "2026-12-15T21:20:02",
+  "updatedAtLabel": "15/12/2026 às 21:20",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-15T21:19:19",
-    "nextSyncLabel": "21:19",
+    "nextSyncAt": "2026-12-15T21:49:49",
+    "nextSyncLabel": "21:49",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 33062,
+    "views": 33084,
     "followers": 125,
-    "likes": 1408,
+    "likes": 1410,
     "comments": 16,
     "onlineApis": 9
   },
@@ -39,7 +39,7 @@
       "queueLabel": "30/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "15/12/2026 às 20:49",
+        "collectedAt": "15/12/2026 às 21:19",
         "totals": {
           "followers": 88,
           "views": 17922,
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "15/12/2026 20:49",
-            "apiOkAt": "2026-12-15T20:49:44"
+            "syncedAt": "15/12/2026 21:19",
+            "apiOkAt": "2026-12-15T21:19:38"
           },
           "instagram": {
             "platform": "instagram",
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "15/12/2026 20:49",
-            "apiOkAt": "2026-12-15T20:49:44",
+            "syncedAt": "15/12/2026 21:19",
+            "apiOkAt": "2026-12-15T21:19:38",
             "publicCheck": {
               "followers": 51,
               "likes": null,
               "posts": 13,
               "views": null,
-              "checkedAt": "15/12/2026 20:50"
+              "checkedAt": "15/12/2026 21:20"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716196485116742920"
               }
             ],
-            "syncedAt": "15/12/2026 20:49",
-            "apiOkAt": "2026-12-15T20:49:44",
+            "syncedAt": "15/12/2026 21:19",
+            "apiOkAt": "2026-12-15T21:19:38",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "15/12/2026 20:50"
+              "checkedAt": "15/12/2026 21:20"
             }
           }
         }
@@ -332,11 +332,11 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "15/12/2026 às 20:49",
+        "collectedAt": "15/12/2026 às 21:19",
         "totals": {
           "followers": 28,
-          "views": 13529,
-          "likes": 453,
+          "views": 13551,
+          "likes": 455,
           "comments": 8,
           "posts": 15,
           "onlineCount": 3,
@@ -350,8 +350,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 22,
-            "views": 9389,
-            "likes": 257,
+            "views": 9411,
+            "likes": 259,
             "comments": 4,
             "posts": 6,
             "topContent": [
@@ -368,8 +368,8 @@
                 "id": "fR3rpkUxeeY",
                 "title": "Por que o bocejo contagia?",
                 "publishedAt": "2026-12-15",
-                "views": 1438,
-                "likes": 62,
+                "views": 1459,
+                "likes": 64,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=fR3rpkUxeeY"
               },
@@ -404,14 +404,14 @@
                 "id": "2cH6pfMoHzI",
                 "title": "Por que o polvo tem 3 corações (e um deles para quando ele nada)? #shorts",
                 "publishedAt": "2026-12-14",
-                "views": 1171,
+                "views": 1172,
                 "likes": 33,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=2cH6pfMoHzI"
               }
             ],
-            "syncedAt": "15/12/2026 20:49",
-            "apiOkAt": "2026-12-15T20:49:44"
+            "syncedAt": "15/12/2026 21:19",
+            "apiOkAt": "2026-12-15T21:19:38"
           },
           "instagram": {
             "platform": "instagram",
@@ -481,14 +481,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "15/12/2026 20:49",
-            "apiOkAt": "2026-12-15T20:49:44",
+            "syncedAt": "15/12/2026 21:19",
+            "apiOkAt": "2026-12-15T21:19:38",
             "publicCheck": {
               "followers": 4,
               "likes": null,
               "posts": 6,
               "views": null,
-              "checkedAt": "15/12/2026 20:50"
+              "checkedAt": "15/12/2026 21:20"
             }
           },
           "tiktok": {
@@ -535,14 +535,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "15/12/2026 20:49",
-            "apiOkAt": "2026-12-15T20:49:44",
+            "syncedAt": "15/12/2026 21:19",
+            "apiOkAt": "2026-12-15T21:19:38",
             "publicCheck": {
               "followers": 2,
               "likes": 40,
               "posts": 3,
               "views": null,
-              "checkedAt": "15/12/2026 20:50"
+              "checkedAt": "15/12/2026 21:20"
             }
           }
         }
@@ -600,7 +600,7 @@
       "queueTotal": 20,
       "queueLabel": "4/20 dez (1/dia)",
       "social": {
-        "collectedAt": "15/12/2026 às 20:49",
+        "collectedAt": "15/12/2026 às 21:19",
         "totals": {
           "followers": 9,
           "views": 1611,
@@ -651,8 +651,8 @@
                 "url": "https://www.youtube.com/watch?v=j4to2DNpOHg"
               }
             ],
-            "syncedAt": "15/12/2026 20:49",
-            "apiOkAt": "2026-12-15T20:49:44"
+            "syncedAt": "15/12/2026 21:19",
+            "apiOkAt": "2026-12-15T21:19:38"
           },
           "instagram": {
             "platform": "instagram",
@@ -695,8 +695,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "15/12/2026 20:49",
-            "apiOkAt": "2026-12-15T20:49:44"
+            "syncedAt": "15/12/2026 21:19",
+            "apiOkAt": "2026-12-15T21:19:38"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -722,8 +722,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "15/12/2026 20:49",
-            "apiOkAt": "2026-12-15T20:49:44"
+            "syncedAt": "15/12/2026 21:19",
+            "apiOkAt": "2026-12-15T21:19:38"
           }
         }
       },
