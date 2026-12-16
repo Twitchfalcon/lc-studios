@@ -1,0 +1,13 @@
+TIKTOK_TOKEN_RENOVADO_OK
+Embutindo frame de capa 9:16 (segunda_guerra_punica_thumb_9x16.png) no início do vídeo...
+CRIADOR_TIKTOK: Linhas de Fronteira | privacidades=['PUBLIC_TO_EVERYONE', 'MUTUAL_FOLLOW_FRIENDS', 'SELF_ONLY']
+
+Traceback (most recent call last):
+  File "C:\Users\luizc\.gemini\antigravity\scratch\war-history-vox-studio\tiktok_upload.py", line 584, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "C:\Users\luizc\.gemini\antigravity\scratch\war-history-vox-studio\tiktok_upload.py", line 570, in main
+    upload_video(
+  File "C:\Users\luizc\.gemini\antigravity\scratch\war-history-vox-studio\tiktok_upload.py", line 447, in upload_video
+    raise RuntimeError(f"Erro ao inicializar upload no TikTok: {init_json}")
+RuntimeError: Erro ao inicializar upload no TikTok: {'error': {'code': 'unaudited_client_can_only_post_to_private_accounts', 'message': 'Please review our integration guidelines at https://developers.tiktok.com/doc/content-sharing-guidelines/', 'log_id': '202612162003373EF1EC55489E33097540'}}
