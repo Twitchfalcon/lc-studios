@@ -141,6 +141,90 @@
   },
   "episodes": [
     {
+      "id": "ep05-efeito-zeigarnik",
+      "number": 5,
+      "slug": "efeito-zeigarnik",
+      "title": "Por que sua mente trava no que não terminou? #shorts #fatosnalousa #psicologia",
+      "date": "2026-12-16",
+      "status": "publicado",
+      "format": "pizarra-blanca",
+      "duration_s": 76.84,
+      "words": 218,
+      "resolution": "1080x1920 @ 30fps",
+      "size_mb": 26.46,
+      "video_url": null,
+      "video_url_local": null,
+      "audioMix": {
+        "url": "/assets/audio/ep05_efeito_zeigarnik_vo.mp3",
+        "name": "ep05_efeito_zeigarnik_vo.mp3",
+        "sizeLabel": "1770 KB"
+      },
+      "thumb16x9": {
+        "url": "/assets/thumbs/ep05_efeito_zeigarnik_thumb_16x9.png",
+        "name": "ep05_efeito_zeigarnik_thumb_16x9.png",
+        "sizeLabel": "338 KB"
+      },
+      "thumb9x16": {
+        "url": "/assets/thumbs/ep05_efeito_zeigarnik_thumb_9x16.png",
+        "name": "ep05_efeito_zeigarnik_thumb_9x16.png",
+        "sizeLabel": "772 KB"
+      },
+      "qaSheet": {
+        "url": "/assets/thumbs/ep05_efeito_zeigarnik_qa_sheet.jpg",
+        "name": "ep05_efeito_zeigarnik_qa_sheet.jpg",
+        "sizeLabel": "98 KB"
+      },
+      "defaultThumb": {
+        "line1": "POR QUE A MENTE TRAVA?",
+        "line2": "EFEITO ZEIGARNIK",
+        "tag": "Fatos na Lousa",
+        "accent": "red"
+      },
+      "frames": [
+        {
+          "t": "0:07",
+          "label": "01 · 23h47 e o e-mail aberto",
+          "src": "/assets/frames/ep05_01_gancho.jpg"
+        },
+        {
+          "t": "0:28",
+          "label": "02 · Berlim 1927 (~2x mais)",
+          "src": "/assets/frames/ep05_02_garcom.jpg"
+        },
+        {
+          "t": "0:39",
+          "label": "03 · Aba aberta e tensão",
+          "src": "/assets/frames/ep05_03_mecanismo.jpg"
+        },
+        {
+          "t": "0:50",
+          "label": "04 · 20 abas = cabeça travada",
+          "src": "/assets/frames/ep05_04_sobrecarga.jpg"
+        },
+        {
+          "t": "1:05",
+          "label": "05 · Plano concreto (2011)",
+          "src": "/assets/frames/ep05_05_plano.jpg"
+        },
+        {
+          "t": "1:15",
+          "label": "06 · Tarefa com plano = aba fechada",
+          "src": "/assets/frames/ep05_06_fecho.jpg"
+        }
+      ],
+      "script": "Você deita, apaga a luz e, do nada, lembra daquele e-mail que ficou sem resposta. Por que o cérebro guarda justamente o que ficou pela metade?\n\nA história começa em Berlim, nos anos 1920. A psicóloga Bluma Zeigarnik e o professor Kurt Lewin repararam num garçom: ele lembrava de cada pedido ainda não pago, mas, assim que a conta fechava, esquecia tudo. Em 1927, ela levou isso para o laboratório: as tarefas interrompidas eram lembradas quase duas vezes mais do que as concluídas.\n\nA explicação é a seguinte: começar uma tarefa cria uma tensão mental. O cérebro deixa uma aba aberta na memória de trabalho e volta a checar essa aba de tempos em tempos, até a tarefa terminar.\n\nAgora imagina dez, vinte abas abertas ao mesmo tempo. Você nem está fazendo nada, mas a mente continua processando tudo em segundo plano. Daí vem aquela sensação de cansaço e de cabeça travada.\n\nA boa notícia veio em 2011. Os pesquisadores Masicampo e Baumeister mostraram que você não precisa terminar a tarefa agora. Basta anotar um plano concreto: o que fazer, quando e como. Só isso já reduziu os pensamentos que ficavam voltando.\n\nEntão, antes de dormir, pega um papel e escreve o próximo passo. Tarefa com plano é aba fechada. E cérebro com menos abas descansa de verdade.",
+      "caption": "Você deita pra dormir e, do nada, lembra daquela tarefa que ficou pela metade? Isso tem nome: Efeito Zeigarnik.\n\nNos anos 1920, em Berlim, a psicóloga Bluma Zeigarnik e o professor Kurt Lewin repararam que um garçom lembrava de todos os pedidos ainda não pagos, mas esquecia os que já tinham sido fechados. Em 1927, os experimentos dela mostraram que as tarefas interrompidas eram lembradas quase duas vezes mais do que as concluídas. A ideia é que começar algo cria uma tensão mental, uma espécie de aba aberta na memória de trabalho que o cérebro fica revisitando até a tarefa terminar. Com muitas abas abertas, aparece a sensação de cansaço e de mente travada.\n\nA virada veio em 2011: Masicampo e Baumeister mostraram que não é preciso terminar a tarefa na hora. Anotar um plano concreto (o que, quando e como) já reduziu os pensamentos intrusivos sobre ela.\n\nConteúdo educativo, não substitui orientação profissional.\n\nFontes: Zeigarnik (1927), Psychologische Forschung 9; Masicampo & Baumeister (2011), Journal of Personality and Social Psychology 101(4); APA Dictionary of Psychology, verbete Zeigarnik effect.\n\nGostou? Siga o Fatos na Lousa pra aprender uma ideia nova por dia, explicada no canetão. Comente qual aba está aberta na sua cabeça agora!",
+      "youtube": {
+        "id": "Zdqh2XzFW7Q",
+        "url": "https://www.youtube.com/watch?v=Zdqh2XzFW7Q",
+        "embed": "https://www.youtube-nocookie.com/embed/Zdqh2XzFW7Q"
+      },
+      "instagram": {
+        "media_id": "18588676618078281",
+        "url": "https://www.instagram.com/reel/DhA1e80QeTN/"
+      }
+    },
+    {
       "id": "ep04-regra-dos-72",
       "number": 4,
       "slug": "regra-dos-72",
@@ -512,7 +596,7 @@
       "topic": "Efeito Zeigarnik: por que o cérebro não larga tarefas inacabadas",
       "ytTitle": "Por que sua mente trava no que não terminou",
       "diagram": "Duas listas na lousa: tarefa riscada em verde apaga; inacabada dispara alarme vermelho",
-      "status": "PENDENTE"
+      "status": "POSTADO"
     },
     {
       "id": "fnl-05",
