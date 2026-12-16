@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-16T17:20:05",
-  "updatedAtLabel": "16/12/2026 às 17:20",
+  "updatedAt": "2026-12-16T17:50:06",
+  "updatedAtLabel": "16/12/2026 às 17:50",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-16T17:49:49",
-    "nextSyncLabel": "17:49",
+    "nextSyncAt": "2026-12-16T18:19:19",
+    "nextSyncLabel": "18:19",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 36895,
+    "views": 36973,
     "followers": 130,
-    "likes": 1579,
+    "likes": 1583,
     "comments": 18,
     "onlineApis": 9
   },
@@ -39,7 +39,7 @@
       "queueLabel": "31/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "16/12/2026 às 17:19",
+        "collectedAt": "16/12/2026 às 17:49",
         "totals": {
           "followers": 88,
           "views": 18107,
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "16/12/2026 17:19",
-            "apiOkAt": "2026-12-16T17:19:41"
+            "syncedAt": "16/12/2026 17:49",
+            "apiOkAt": "2026-12-16T17:49:42"
           },
           "instagram": {
             "platform": "instagram",
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "16/12/2026 17:19",
-            "apiOkAt": "2026-12-16T17:19:41",
+            "syncedAt": "16/12/2026 17:49",
+            "apiOkAt": "2026-12-16T17:49:42",
             "publicCheck": {
               "followers": 52,
               "likes": null,
               "posts": 14,
               "views": null,
-              "checkedAt": "16/12/2026 17:20"
+              "checkedAt": "16/12/2026 17:50"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716196485116742920"
               }
             ],
-            "syncedAt": "16/12/2026 17:19",
-            "apiOkAt": "2026-12-16T17:19:41",
+            "syncedAt": "16/12/2026 17:49",
+            "apiOkAt": "2026-12-16T17:49:42",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "16/12/2026 17:20"
+              "checkedAt": "16/12/2026 17:50"
             }
           }
         }
@@ -332,11 +332,11 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "16/12/2026 às 17:19",
+        "collectedAt": "16/12/2026 às 17:49",
         "totals": {
           "followers": 31,
-          "views": 16327,
-          "likes": 580,
+          "views": 16331,
+          "likes": 581,
           "comments": 10,
           "posts": 17,
           "onlineCount": 3,
@@ -350,7 +350,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 25,
-            "views": 10782,
+            "views": 10783,
             "likes": 293,
             "comments": 6,
             "posts": 7,
@@ -386,7 +386,7 @@
                 "id": "BSIHeAtjvBU",
                 "title": "Para que serve o furo da tampa da caneta?",
                 "publishedAt": "2026-12-13",
-                "views": 1302,
+                "views": 1303,
                 "likes": 33,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
@@ -410,8 +410,8 @@
                 "url": "https://www.youtube.com/watch?v=2cH6pfMoHzI"
               }
             ],
-            "syncedAt": "16/12/2026 17:19",
-            "apiOkAt": "2026-12-16T17:19:41"
+            "syncedAt": "16/12/2026 17:49",
+            "apiOkAt": "2026-12-16T17:49:42"
           },
           "instagram": {
             "platform": "instagram",
@@ -420,8 +420,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 4,
-            "views": 4623,
-            "likes": 245,
+            "views": 4626,
+            "likes": 246,
             "comments": 1,
             "posts": 7,
             "topContent": [
@@ -438,8 +438,8 @@
                 "id": "18134510926854712",
                 "title": "📄 Por que o pão endurece ainda mais rápido na geladeira?",
                 "publishedAt": "2026-12-16",
-                "views": 1381,
-                "likes": 86,
+                "views": 1384,
+                "likes": 87,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhAjl_9zDku/"
               },
@@ -481,14 +481,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "16/12/2026 17:19",
-            "apiOkAt": "2026-12-16T17:19:41",
+            "syncedAt": "16/12/2026 17:49",
+            "apiOkAt": "2026-12-16T17:49:42",
             "publicCheck": {
               "followers": 4,
               "likes": null,
               "posts": 7,
               "views": null,
-              "checkedAt": "16/12/2026 17:20"
+              "checkedAt": "16/12/2026 17:50"
             }
           },
           "tiktok": {
@@ -535,14 +535,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "16/12/2026 17:19",
-            "apiOkAt": "2026-12-16T17:19:41",
+            "syncedAt": "16/12/2026 17:49",
+            "apiOkAt": "2026-12-16T17:49:42",
             "publicCheck": {
               "followers": 2,
               "likes": 42,
               "posts": 3,
               "views": null,
-              "checkedAt": "16/12/2026 17:20"
+              "checkedAt": "16/12/2026 17:50"
             }
           }
         }
@@ -600,11 +600,11 @@
       "queueTotal": 20,
       "queueLabel": "5/20 dez (1/dia)",
       "social": {
-        "collectedAt": "16/12/2026 às 17:19",
+        "collectedAt": "16/12/2026 às 17:49",
         "totals": {
           "followers": 11,
-          "views": 2461,
-          "likes": 107,
+          "views": 2535,
+          "likes": 110,
           "comments": 1,
           "posts": 9,
           "onlineCount": 3,
@@ -618,8 +618,8 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 6,
-            "views": 1999,
-            "likes": 72,
+            "views": 2073,
+            "likes": 75,
             "comments": 1,
             "posts": 4,
             "topContent": [
@@ -636,8 +636,8 @@
                 "id": "keCyeFm1MlA",
                 "title": "A Regra dos 72 #ciencia #curvadoesquecimento #estudos",
                 "publishedAt": "2026-12-16",
-                "views": 445,
-                "likes": 20,
+                "views": 486,
+                "likes": 22,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=keCyeFm1MlA"
               },
@@ -645,8 +645,8 @@
                 "id": "Zdqh2XzFW7Q",
                 "title": "Por que sua mente trava no que não terminou? #shorts #fatosnalousa #psicologia",
                 "publishedAt": "2026-12-16",
-                "views": 317,
-                "likes": 8,
+                "views": 350,
+                "likes": 9,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=Zdqh2XzFW7Q"
               },
@@ -660,8 +660,8 @@
                 "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
               }
             ],
-            "syncedAt": "16/12/2026 17:19",
-            "apiOkAt": "2026-12-16T17:19:41"
+            "syncedAt": "16/12/2026 17:49",
+            "apiOkAt": "2026-12-16T17:49:42"
           },
           "instagram": {
             "platform": "instagram",
@@ -713,8 +713,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "16/12/2026 17:19",
-            "apiOkAt": "2026-12-16T17:19:41"
+            "syncedAt": "16/12/2026 17:49",
+            "apiOkAt": "2026-12-16T17:49:42"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -740,8 +740,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "16/12/2026 17:19",
-            "apiOkAt": "2026-12-16T17:19:41"
+            "syncedAt": "16/12/2026 17:49",
+            "apiOkAt": "2026-12-16T17:49:42"
           }
         }
       },
