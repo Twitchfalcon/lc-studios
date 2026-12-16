@@ -1,15 +1,15 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-15T23:36:10",
-  "updatedAtLabel": "15/12/2026 às 23:36",
+  "updatedAt": "2026-12-15T23:50:15",
+  "updatedAtLabel": "15/12/2026 às 23:50",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-15T23:49:49",
-    "nextSyncLabel": "23:49",
-    "lastTrigger": "botao",
+    "nextSyncAt": "2026-12-16T00:19:19",
+    "nextSyncLabel": "00:19",
+    "lastTrigger": "agendado",
     "onDemand": true
   },
   "infra": {
@@ -17,9 +17,9 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 33105,
+    "views": 33110,
     "followers": 125,
-    "likes": 1411,
+    "likes": 1413,
     "comments": 16,
     "onlineApis": 9
   },
@@ -39,10 +39,10 @@
       "queueLabel": "30/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "15/12/2026 às 23:35",
+        "collectedAt": "15/12/2026 às 23:49",
         "totals": {
           "followers": 88,
-          "views": 17926,
+          "views": 17927,
           "likes": 883,
           "comments": 7,
           "posts": 52,
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "15/12/2026 23:35",
-            "apiOkAt": "2026-12-15T23:35:45"
+            "syncedAt": "15/12/2026 23:49",
+            "apiOkAt": "2026-12-15T23:49:50"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,7 +127,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 52,
-            "views": 10024,
+            "views": 10025,
             "likes": 505,
             "comments": 1,
             "posts": 13,
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "15/12/2026 23:35",
-            "apiOkAt": "2026-12-15T23:35:45",
+            "syncedAt": "15/12/2026 23:49",
+            "apiOkAt": "2026-12-15T23:49:50",
             "publicCheck": {
               "followers": 51,
               "likes": null,
               "posts": 13,
               "views": null,
-              "checkedAt": "15/12/2026 23:36"
+              "checkedAt": "15/12/2026 23:50"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716196485116742920"
               }
             ],
-            "syncedAt": "15/12/2026 23:35",
-            "apiOkAt": "2026-12-15T23:35:45",
+            "syncedAt": "15/12/2026 23:49",
+            "apiOkAt": "2026-12-15T23:49:50",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "15/12/2026 23:36"
+              "checkedAt": "15/12/2026 23:50"
             }
           }
         }
@@ -332,11 +332,11 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "15/12/2026 às 23:35",
+        "collectedAt": "15/12/2026 às 23:49",
         "totals": {
           "followers": 28,
-          "views": 13562,
-          "likes": 455,
+          "views": 13564,
+          "likes": 456,
           "comments": 8,
           "posts": 15,
           "onlineCount": 3,
@@ -410,8 +410,8 @@
                 "url": "https://www.youtube.com/watch?v=2cH6pfMoHzI"
               }
             ],
-            "syncedAt": "15/12/2026 23:35",
-            "apiOkAt": "2026-12-15T23:35:45"
+            "syncedAt": "15/12/2026 23:49",
+            "apiOkAt": "2026-12-15T23:49:50"
           },
           "instagram": {
             "platform": "instagram",
@@ -420,8 +420,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 4,
-            "views": 3232,
-            "likes": 156,
+            "views": 3234,
+            "likes": 157,
             "comments": 1,
             "posts": 6,
             "topContent": [
@@ -438,7 +438,7 @@
                 "id": "18195226501408027",
                 "title": "📌 A explicação da esponja para o dedo enrugado está errada.",
                 "publishedAt": "2026-12-12",
-                "views": 1368,
+                "views": 1369,
                 "likes": 74,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dg2ZC_so7qb/"
@@ -447,8 +447,8 @@
                 "id": "17914071456598736",
                 "title": "📄 Por que o bocejo contagia?",
                 "publishedAt": "2026-12-15",
-                "views": 151,
-                "likes": 5,
+                "views": 152,
+                "likes": 6,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dg-DDXSTVM5/"
               },
@@ -481,14 +481,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "15/12/2026 23:35",
-            "apiOkAt": "2026-12-15T23:35:45",
+            "syncedAt": "15/12/2026 23:49",
+            "apiOkAt": "2026-12-15T23:49:50",
             "publicCheck": {
               "followers": 4,
               "likes": null,
               "posts": 6,
               "views": null,
-              "checkedAt": "15/12/2026 23:36"
+              "checkedAt": "15/12/2026 23:50"
             }
           },
           "tiktok": {
@@ -535,14 +535,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "15/12/2026 23:35",
-            "apiOkAt": "2026-12-15T23:35:45",
+            "syncedAt": "15/12/2026 23:49",
+            "apiOkAt": "2026-12-15T23:49:50",
             "publicCheck": {
               "followers": 2,
               "likes": 40,
               "posts": 3,
               "views": null,
-              "checkedAt": "15/12/2026 23:36"
+              "checkedAt": "15/12/2026 23:50"
             }
           }
         }
@@ -600,11 +600,11 @@
       "queueTotal": 20,
       "queueLabel": "4/20 dez (1/dia)",
       "social": {
-        "collectedAt": "15/12/2026 às 23:35",
+        "collectedAt": "15/12/2026 às 23:49",
         "totals": {
           "followers": 9,
-          "views": 1617,
-          "likes": 73,
+          "views": 1619,
+          "likes": 74,
           "comments": 1,
           "posts": 7,
           "onlineCount": 3,
@@ -651,8 +651,8 @@
                 "url": "https://www.youtube.com/watch?v=j4to2DNpOHg"
               }
             ],
-            "syncedAt": "15/12/2026 23:35",
-            "apiOkAt": "2026-12-15T23:35:45"
+            "syncedAt": "15/12/2026 23:49",
+            "apiOkAt": "2026-12-15T23:49:50"
           },
           "instagram": {
             "platform": "instagram",
@@ -661,8 +661,8 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 4,
-            "views": 449,
-            "likes": 27,
+            "views": 451,
+            "likes": 28,
             "comments": 0,
             "posts": 3,
             "topContent": [
@@ -679,8 +679,8 @@
                 "id": "18237743107325979",
                 "title": "🖍️ A conta de 2 segundos dos juros compostos",
                 "publishedAt": "2026-12-15",
-                "views": 143,
-                "likes": 7,
+                "views": 145,
+                "likes": 8,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dg-3QMltzFr/"
               },
@@ -695,8 +695,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "15/12/2026 23:35",
-            "apiOkAt": "2026-12-15T23:35:45"
+            "syncedAt": "15/12/2026 23:49",
+            "apiOkAt": "2026-12-15T23:49:50"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -722,8 +722,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "15/12/2026 23:35",
-            "apiOkAt": "2026-12-15T23:35:45"
+            "syncedAt": "15/12/2026 23:49",
+            "apiOkAt": "2026-12-15T23:49:50"
           }
         }
       },
