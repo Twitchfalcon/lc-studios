@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-16T00:20:10",
-  "updatedAtLabel": "16/12/2026 às 00:20",
+  "updatedAt": "2026-12-16T07:53:42",
+  "updatedAtLabel": "16/12/2026 às 07:53",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-16T00:49:49",
-    "nextSyncLabel": "00:49",
+    "nextSyncAt": "2026-12-16T08:19:19",
+    "nextSyncLabel": "08:19",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 33110,
+    "views": 33248,
     "followers": 125,
-    "likes": 1413,
+    "likes": 1419,
     "comments": 16,
     "onlineApis": 9
   },
@@ -39,11 +39,11 @@
       "queueLabel": "30/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "16/12/2026 às 00:19",
+        "collectedAt": "16/12/2026 às 07:53",
         "totals": {
           "followers": 88,
-          "views": 17927,
-          "likes": 883,
+          "views": 17938,
+          "likes": 885,
           "comments": 7,
           "posts": 52,
           "onlineCount": 3,
@@ -57,8 +57,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 20,
-            "views": 6271,
-            "likes": 236,
+            "views": 6278,
+            "likes": 238,
             "comments": 0,
             "posts": 30,
             "topContent": [
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "16/12/2026 00:19",
-            "apiOkAt": "2026-12-16T00:19:46"
+            "syncedAt": "16/12/2026 07:52",
+            "apiOkAt": "2026-12-16T07:53:16"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,7 +127,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 52,
-            "views": 10025,
+            "views": 10029,
             "likes": 505,
             "comments": 1,
             "posts": 13,
@@ -163,7 +163,7 @@
                 "id": "18384552667214311",
                 "title": "Em 334 a.C., um jovem rei macedônio de apenas 22 anos cruzou o Estreito de Dardanelos à fr",
                 "publishedAt": "2026-12-06",
-                "views": 1200,
+                "views": 1201,
                 "likes": 69,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DgnJEvmADnO/"
@@ -188,15 +188,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "16/12/2026 00:19",
-            "apiOkAt": "2026-12-16T00:19:46",
-            "publicCheck": {
-              "followers": 51,
-              "likes": null,
-              "posts": 13,
-              "views": null,
-              "checkedAt": "16/12/2026 00:20"
-            }
+            "syncedAt": "16/12/2026 07:52",
+            "apiOkAt": "2026-12-16T07:53:16"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -272,14 +265,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716196485116742920"
               }
             ],
-            "syncedAt": "16/12/2026 00:19",
-            "apiOkAt": "2026-12-16T00:19:46",
+            "syncedAt": "16/12/2026 07:53",
+            "apiOkAt": "2026-12-16T07:53:16",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "16/12/2026 00:20"
+              "checkedAt": "16/12/2026 07:53"
             }
           }
         }
@@ -332,11 +325,11 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "16/12/2026 às 00:19",
+        "collectedAt": "16/12/2026 às 07:53",
         "totals": {
           "followers": 28,
-          "views": 13564,
-          "likes": 456,
+          "views": 13628,
+          "likes": 460,
           "comments": 8,
           "posts": 15,
           "onlineCount": 3,
@@ -350,8 +343,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 22,
-            "views": 9417,
-            "likes": 259,
+            "views": 9475,
+            "likes": 262,
             "comments": 4,
             "posts": 6,
             "topContent": [
@@ -359,7 +352,7 @@
                 "id": "s8Upoo8gkQw",
                 "title": "Por que o flamingo nasce cinza?",
                 "publishedAt": "2026-12-11",
-                "views": 2981,
+                "views": 2982,
                 "likes": 58,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=s8Upoo8gkQw"
@@ -368,8 +361,8 @@
                 "id": "fR3rpkUxeeY",
                 "title": "Por que o bocejo contagia?",
                 "publishedAt": "2026-12-15",
-                "views": 1465,
-                "likes": 64,
+                "views": 1475,
+                "likes": 65,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=fR3rpkUxeeY"
               },
@@ -377,8 +370,8 @@
                 "id": "o7acUerslng",
                 "title": "Por que o dedo enruga na água?",
                 "publishedAt": "2026-12-12",
-                "views": 1321,
-                "likes": 43,
+                "views": 1322,
+                "likes": 44,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=o7acUerslng"
               },
@@ -386,10 +379,19 @@
                 "id": "BSIHeAtjvBU",
                 "title": "Para que serve o furo da tampa da caneta?",
                 "publishedAt": "2026-12-13",
-                "views": 1298,
+                "views": 1300,
                 "likes": 33,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
+              },
+              {
+                "id": "2cH6pfMoHzI",
+                "title": "Por que o polvo tem 3 corações (e um deles para quando ele nada)? #shorts",
+                "publishedAt": "2026-12-14",
+                "views": 1216,
+                "likes": 34,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=2cH6pfMoHzI"
               },
               {
                 "id": "YgV527E-ORI",
@@ -399,19 +401,10 @@
                 "likes": 28,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=YgV527E-ORI"
-              },
-              {
-                "id": "2cH6pfMoHzI",
-                "title": "Por que o polvo tem 3 corações (e um deles para quando ele nada)? #shorts",
-                "publishedAt": "2026-12-14",
-                "views": 1172,
-                "likes": 33,
-                "comments": 0,
-                "url": "https://www.youtube.com/watch?v=2cH6pfMoHzI"
               }
             ],
-            "syncedAt": "16/12/2026 00:19",
-            "apiOkAt": "2026-12-16T00:19:46"
+            "syncedAt": "16/12/2026 07:53",
+            "apiOkAt": "2026-12-16T07:53:16"
           },
           "instagram": {
             "platform": "instagram",
@@ -420,8 +413,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 4,
-            "views": 3234,
-            "likes": 157,
+            "views": 3240,
+            "likes": 158,
             "comments": 1,
             "posts": 6,
             "topContent": [
@@ -447,8 +440,8 @@
                 "id": "17914071456598736",
                 "title": "📄 Por que o bocejo contagia?",
                 "publishedAt": "2026-12-15",
-                "views": 152,
-                "likes": 6,
+                "views": 158,
+                "likes": 7,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dg-DDXSTVM5/"
               },
@@ -481,15 +474,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "16/12/2026 00:19",
-            "apiOkAt": "2026-12-16T00:19:46",
-            "publicCheck": {
-              "followers": 4,
-              "likes": null,
-              "posts": 6,
-              "views": null,
-              "checkedAt": "16/12/2026 00:20"
-            }
+            "syncedAt": "16/12/2026 07:53",
+            "apiOkAt": "2026-12-16T07:53:16"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -535,14 +521,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "16/12/2026 00:19",
-            "apiOkAt": "2026-12-16T00:19:46",
+            "syncedAt": "16/12/2026 07:53",
+            "apiOkAt": "2026-12-16T07:53:16",
             "publicCheck": {
               "followers": 2,
               "likes": 40,
               "posts": 3,
               "views": null,
-              "checkedAt": "16/12/2026 00:20"
+              "checkedAt": "16/12/2026 07:53"
             }
           }
         }
@@ -600,10 +586,10 @@
       "queueTotal": 20,
       "queueLabel": "4/20 dez (1/dia)",
       "social": {
-        "collectedAt": "16/12/2026 às 00:19",
+        "collectedAt": "16/12/2026 às 07:53",
         "totals": {
           "followers": 9,
-          "views": 1619,
+          "views": 1682,
           "likes": 74,
           "comments": 1,
           "posts": 7,
@@ -618,7 +604,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 4,
-            "views": 1165,
+            "views": 1228,
             "likes": 43,
             "comments": 1,
             "posts": 3,
@@ -627,7 +613,7 @@
                 "id": "cd-A0jyPSbs",
                 "title": "Por que você esquece quase tudo em 24 horas? (Curva de Ebbinghaus) #shorts",
                 "publishedAt": "2026-12-14",
-                "views": 1157,
+                "views": 1220,
                 "likes": 41,
                 "comments": 1,
                 "url": "https://www.youtube.com/watch?v=cd-A0jyPSbs"
@@ -651,8 +637,8 @@
                 "url": "https://www.youtube.com/watch?v=j4to2DNpOHg"
               }
             ],
-            "syncedAt": "16/12/2026 00:19",
-            "apiOkAt": "2026-12-16T00:19:46"
+            "syncedAt": "16/12/2026 07:53",
+            "apiOkAt": "2026-12-16T07:53:16"
           },
           "instagram": {
             "platform": "instagram",
@@ -695,8 +681,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "16/12/2026 00:19",
-            "apiOkAt": "2026-12-16T00:19:46"
+            "syncedAt": "16/12/2026 07:53",
+            "apiOkAt": "2026-12-16T07:53:16"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -722,8 +708,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "16/12/2026 00:19",
-            "apiOkAt": "2026-12-16T00:19:46"
+            "syncedAt": "16/12/2026 07:53",
+            "apiOkAt": "2026-12-16T07:53:16"
           }
         }
       },
