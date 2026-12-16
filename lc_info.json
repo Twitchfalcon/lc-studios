@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-16T10:50:09",
-  "updatedAtLabel": "16/12/2026 às 10:50",
+  "updatedAt": "2026-12-16T11:20:05",
+  "updatedAtLabel": "16/12/2026 às 11:20",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-16T11:19:19",
-    "nextSyncLabel": "11:19",
+    "nextSyncAt": "2026-12-16T11:49:49",
+    "nextSyncLabel": "11:49",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 34161,
-    "followers": 126,
-    "likes": 1456,
+    "views": 34454,
+    "followers": 127,
+    "likes": 1474,
     "comments": 17,
     "onlineApis": 9
   },
@@ -39,10 +39,10 @@
       "queueLabel": "31/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "16/12/2026 às 10:49",
+        "collectedAt": "16/12/2026 às 11:19",
         "totals": {
           "followers": 88,
-          "views": 17991,
+          "views": 18003,
           "likes": 890,
           "comments": 7,
           "posts": 54,
@@ -57,7 +57,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 20,
-            "views": 6280,
+            "views": 6284,
             "likes": 238,
             "comments": 0,
             "posts": 31,
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "16/12/2026 10:49",
-            "apiOkAt": "2026-12-16T10:49:45"
+            "syncedAt": "16/12/2026 11:19",
+            "apiOkAt": "2026-12-16T11:19:41"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,7 +127,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 52,
-            "views": 10080,
+            "views": 10088,
             "likes": 510,
             "comments": 1,
             "posts": 14,
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "16/12/2026 10:49",
-            "apiOkAt": "2026-12-16T10:49:45",
+            "syncedAt": "16/12/2026 11:19",
+            "apiOkAt": "2026-12-16T11:19:41",
             "publicCheck": {
               "followers": 52,
               "likes": null,
               "posts": 14,
               "views": null,
-              "checkedAt": "16/12/2026 10:50"
+              "checkedAt": "16/12/2026 11:20"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716196485116742920"
               }
             ],
-            "syncedAt": "16/12/2026 10:49",
-            "apiOkAt": "2026-12-16T10:49:45",
+            "syncedAt": "16/12/2026 11:19",
+            "apiOkAt": "2026-12-16T11:19:41",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "16/12/2026 10:50"
+              "checkedAt": "16/12/2026 11:20"
             }
           }
         }
@@ -332,11 +332,11 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "16/12/2026 às 10:49",
+        "collectedAt": "16/12/2026 às 11:19",
         "totals": {
-          "followers": 29,
-          "views": 14487,
-          "likes": 491,
+          "followers": 30,
+          "views": 14762,
+          "likes": 508,
           "comments": 9,
           "posts": 17,
           "onlineCount": 3,
@@ -349,9 +349,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
-            "followers": 23,
-            "views": 10054,
-            "likes": 279,
+            "followers": 24,
+            "views": 10211,
+            "likes": 285,
             "comments": 5,
             "posts": 7,
             "topContent": [
@@ -368,7 +368,7 @@
                 "id": "fR3rpkUxeeY",
                 "title": "Por que o bocejo contagia?",
                 "publishedAt": "2026-12-15",
-                "views": 1478,
+                "views": 1483,
                 "likes": 65,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=fR3rpkUxeeY"
@@ -410,8 +410,8 @@
                 "url": "https://www.youtube.com/watch?v=YgV527E-ORI"
               }
             ],
-            "syncedAt": "16/12/2026 10:49",
-            "apiOkAt": "2026-12-16T10:49:45"
+            "syncedAt": "16/12/2026 11:19",
+            "apiOkAt": "2026-12-16T11:19:41"
           },
           "instagram": {
             "platform": "instagram",
@@ -420,8 +420,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 4,
-            "views": 3520,
-            "likes": 172,
+            "views": 3638,
+            "likes": 183,
             "comments": 1,
             "posts": 7,
             "topContent": [
@@ -447,8 +447,8 @@
                 "id": "18134510926854712",
                 "title": "📄 Por que o pão endurece ainda mais rápido na geladeira?",
                 "publishedAt": "2026-12-16",
-                "views": 279,
-                "likes": 14,
+                "views": 397,
+                "likes": 25,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhAjl_9zDku/"
               },
@@ -481,14 +481,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "16/12/2026 10:49",
-            "apiOkAt": "2026-12-16T10:49:45",
+            "syncedAt": "16/12/2026 11:19",
+            "apiOkAt": "2026-12-16T11:19:41",
             "publicCheck": {
               "followers": 4,
               "likes": null,
               "posts": 7,
               "views": null,
-              "checkedAt": "16/12/2026 10:50"
+              "checkedAt": "16/12/2026 11:20"
             }
           },
           "tiktok": {
@@ -535,14 +535,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "16/12/2026 10:49",
-            "apiOkAt": "2026-12-16T10:49:45",
+            "syncedAt": "16/12/2026 11:19",
+            "apiOkAt": "2026-12-16T11:19:41",
             "publicCheck": {
               "followers": 2,
               "likes": 40,
               "posts": 3,
               "views": null,
-              "checkedAt": "16/12/2026 10:50"
+              "checkedAt": "16/12/2026 11:20"
             }
           }
         }
@@ -600,11 +600,11 @@
       "queueTotal": 20,
       "queueLabel": "4/20 dez (1/dia)",
       "social": {
-        "collectedAt": "16/12/2026 às 10:49",
+        "collectedAt": "16/12/2026 às 11:19",
         "totals": {
           "followers": 9,
-          "views": 1683,
-          "likes": 75,
+          "views": 1689,
+          "likes": 76,
           "comments": 1,
           "posts": 7,
           "onlineCount": 3,
@@ -618,8 +618,8 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 4,
-            "views": 1228,
-            "likes": 43,
+            "views": 1234,
+            "likes": 44,
             "comments": 1,
             "posts": 3,
             "topContent": [
@@ -628,7 +628,7 @@
                 "title": "Por que você esquece quase tudo em 24 horas? (Curva de Ebbinghaus) #shorts",
                 "publishedAt": "2026-12-14",
                 "views": 1220,
-                "likes": 41,
+                "likes": 42,
                 "comments": 1,
                 "url": "https://www.youtube.com/watch?v=cd-A0jyPSbs"
               },
@@ -642,17 +642,17 @@
                 "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
               },
               {
-                "id": "j4to2DNpOHg",
-                "title": "A conta de 2 segundos dos juros compostos #shorts",
-                "publishedAt": "2026-12-15",
-                "views": 0,
+                "id": "keCyeFm1MlA",
+                "title": "A Regra dos 72 #ciencia #curvadoesquecimento #estudos",
+                "publishedAt": "2026-12-16",
+                "views": 6,
                 "likes": 0,
                 "comments": 0,
-                "url": "https://www.youtube.com/watch?v=j4to2DNpOHg"
+                "url": "https://www.youtube.com/watch?v=keCyeFm1MlA"
               }
             ],
-            "syncedAt": "16/12/2026 10:49",
-            "apiOkAt": "2026-12-16T10:49:45"
+            "syncedAt": "16/12/2026 11:19",
+            "apiOkAt": "2026-12-16T11:19:41"
           },
           "instagram": {
             "platform": "instagram",
@@ -695,8 +695,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "16/12/2026 10:49",
-            "apiOkAt": "2026-12-16T10:49:45"
+            "syncedAt": "16/12/2026 11:19",
+            "apiOkAt": "2026-12-16T11:19:41"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -722,8 +722,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "16/12/2026 10:49",
-            "apiOkAt": "2026-12-16T10:49:45"
+            "syncedAt": "16/12/2026 11:19",
+            "apiOkAt": "2026-12-16T11:19:41"
           }
         }
       },
