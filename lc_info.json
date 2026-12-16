@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-16T16:50:05",
-  "updatedAtLabel": "16/12/2026 às 16:50",
+  "updatedAt": "2026-12-16T17:20:05",
+  "updatedAtLabel": "16/12/2026 às 17:20",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-16T17:19:19",
-    "nextSyncLabel": "17:19",
+    "nextSyncAt": "2026-12-16T17:49:49",
+    "nextSyncLabel": "17:49",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 36811,
+    "views": 36895,
     "followers": 130,
-    "likes": 1577,
+    "likes": 1579,
     "comments": 18,
     "onlineApis": 9
   },
@@ -39,11 +39,11 @@
       "queueLabel": "31/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "16/12/2026 às 16:49",
+        "collectedAt": "16/12/2026 às 17:19",
         "totals": {
           "followers": 88,
-          "views": 18103,
-          "likes": 891,
+          "views": 18107,
+          "likes": 892,
           "comments": 7,
           "posts": 54,
           "onlineCount": 3,
@@ -57,8 +57,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 20,
-            "views": 6297,
-            "likes": 238,
+            "views": 6300,
+            "likes": 239,
             "comments": 0,
             "posts": 31,
             "topContent": [
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "16/12/2026 16:49",
-            "apiOkAt": "2026-12-16T16:49:41"
+            "syncedAt": "16/12/2026 17:19",
+            "apiOkAt": "2026-12-16T17:19:41"
           },
           "instagram": {
             "platform": "instagram",
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "16/12/2026 16:49",
-            "apiOkAt": "2026-12-16T16:49:41",
+            "syncedAt": "16/12/2026 17:19",
+            "apiOkAt": "2026-12-16T17:19:41",
             "publicCheck": {
               "followers": 52,
               "likes": null,
               "posts": 14,
               "views": null,
-              "checkedAt": "16/12/2026 16:50"
+              "checkedAt": "16/12/2026 17:20"
             }
           },
           "tiktok": {
@@ -205,7 +205,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 16,
-            "views": 1631,
+            "views": 1632,
             "likes": 142,
             "comments": 6,
             "shares": 1,
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716196485116742920"
               }
             ],
-            "syncedAt": "16/12/2026 16:49",
-            "apiOkAt": "2026-12-16T16:49:41",
+            "syncedAt": "16/12/2026 17:19",
+            "apiOkAt": "2026-12-16T17:19:41",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "16/12/2026 16:50"
+              "checkedAt": "16/12/2026 17:20"
             }
           }
         }
@@ -332,10 +332,10 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "16/12/2026 às 16:49",
+        "collectedAt": "16/12/2026 às 17:19",
         "totals": {
           "followers": 31,
-          "views": 16325,
+          "views": 16327,
           "likes": 580,
           "comments": 10,
           "posts": 17,
@@ -350,7 +350,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 25,
-            "views": 10781,
+            "views": 10782,
             "likes": 293,
             "comments": 6,
             "posts": 7,
@@ -368,7 +368,7 @@
                 "id": "fR3rpkUxeeY",
                 "title": "Por que o bocejo contagia?",
                 "publishedAt": "2026-12-15",
-                "views": 1495,
+                "views": 1496,
                 "likes": 67,
                 "comments": 3,
                 "url": "https://www.youtube.com/watch?v=fR3rpkUxeeY"
@@ -410,8 +410,8 @@
                 "url": "https://www.youtube.com/watch?v=2cH6pfMoHzI"
               }
             ],
-            "syncedAt": "16/12/2026 16:49",
-            "apiOkAt": "2026-12-16T16:49:41"
+            "syncedAt": "16/12/2026 17:19",
+            "apiOkAt": "2026-12-16T17:19:41"
           },
           "instagram": {
             "platform": "instagram",
@@ -420,7 +420,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 4,
-            "views": 4622,
+            "views": 4623,
             "likes": 245,
             "comments": 1,
             "posts": 7,
@@ -438,7 +438,7 @@
                 "id": "18134510926854712",
                 "title": "📄 Por que o pão endurece ainda mais rápido na geladeira?",
                 "publishedAt": "2026-12-16",
-                "views": 1380,
+                "views": 1381,
                 "likes": 86,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhAjl_9zDku/"
@@ -481,14 +481,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "16/12/2026 16:49",
-            "apiOkAt": "2026-12-16T16:49:41",
+            "syncedAt": "16/12/2026 17:19",
+            "apiOkAt": "2026-12-16T17:19:41",
             "publicCheck": {
               "followers": 4,
               "likes": null,
               "posts": 7,
               "views": null,
-              "checkedAt": "16/12/2026 16:50"
+              "checkedAt": "16/12/2026 17:20"
             }
           },
           "tiktok": {
@@ -535,14 +535,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "16/12/2026 16:49",
-            "apiOkAt": "2026-12-16T16:49:41",
+            "syncedAt": "16/12/2026 17:19",
+            "apiOkAt": "2026-12-16T17:19:41",
             "publicCheck": {
               "followers": 2,
               "likes": 42,
               "posts": 3,
               "views": null,
-              "checkedAt": "16/12/2026 16:50"
+              "checkedAt": "16/12/2026 17:20"
             }
           }
         }
@@ -600,11 +600,11 @@
       "queueTotal": 20,
       "queueLabel": "5/20 dez (1/dia)",
       "social": {
-        "collectedAt": "16/12/2026 às 16:49",
+        "collectedAt": "16/12/2026 às 17:19",
         "totals": {
           "followers": 11,
-          "views": 2383,
-          "likes": 106,
+          "views": 2461,
+          "likes": 107,
           "comments": 1,
           "posts": 9,
           "onlineCount": 3,
@@ -618,8 +618,8 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 6,
-            "views": 1922,
-            "likes": 71,
+            "views": 1999,
+            "likes": 72,
             "comments": 1,
             "posts": 4,
             "topContent": [
@@ -636,8 +636,8 @@
                 "id": "keCyeFm1MlA",
                 "title": "A Regra dos 72 #ciencia #curvadoesquecimento #estudos",
                 "publishedAt": "2026-12-16",
-                "views": 406,
-                "likes": 19,
+                "views": 445,
+                "likes": 20,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=keCyeFm1MlA"
               },
@@ -645,7 +645,7 @@
                 "id": "Zdqh2XzFW7Q",
                 "title": "Por que sua mente trava no que não terminou? #shorts #fatosnalousa #psicologia",
                 "publishedAt": "2026-12-16",
-                "views": 279,
+                "views": 317,
                 "likes": 8,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=Zdqh2XzFW7Q"
@@ -660,8 +660,8 @@
                 "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
               }
             ],
-            "syncedAt": "16/12/2026 16:49",
-            "apiOkAt": "2026-12-16T16:49:41"
+            "syncedAt": "16/12/2026 17:19",
+            "apiOkAt": "2026-12-16T17:19:41"
           },
           "instagram": {
             "platform": "instagram",
@@ -670,7 +670,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 4,
-            "views": 458,
+            "views": 459,
             "likes": 32,
             "comments": 0,
             "posts": 4,
@@ -706,15 +706,15 @@
                 "id": "18588676618078281",
                 "title": "🖍️ Por que sua mente trava no que não terminou? O Efeito Zeigarnik explicado na lousa",
                 "publishedAt": "2026-12-16",
-                "views": 6,
+                "views": 7,
                 "likes": 3,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhA1e80QeTN/"
               }
             ],
             "note": "",
-            "syncedAt": "16/12/2026 16:49",
-            "apiOkAt": "2026-12-16T16:49:41"
+            "syncedAt": "16/12/2026 17:19",
+            "apiOkAt": "2026-12-16T17:19:41"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -740,8 +740,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "16/12/2026 16:49",
-            "apiOkAt": "2026-12-16T16:49:41"
+            "syncedAt": "16/12/2026 17:19",
+            "apiOkAt": "2026-12-16T17:19:41"
           }
         }
       },
