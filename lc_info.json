@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-15T22:20:06",
-  "updatedAtLabel": "15/12/2026 às 22:20",
+  "updatedAt": "2026-12-15T23:35:16",
+  "updatedAtLabel": "15/12/2026 às 23:35",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-15T22:49:49",
-    "nextSyncLabel": "22:49",
+    "nextSyncAt": "2026-12-15T23:49:49",
+    "nextSyncLabel": "23:49",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 33096,
+    "views": 33105,
     "followers": 125,
-    "likes": 1410,
+    "likes": 1411,
     "comments": 16,
     "onlineApis": 9
   },
@@ -39,10 +39,10 @@
       "queueLabel": "30/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "15/12/2026 às 22:19",
+        "collectedAt": "15/12/2026 às 23:34",
         "totals": {
           "followers": 88,
-          "views": 17924,
+          "views": 17926,
           "likes": 883,
           "comments": 7,
           "posts": 52,
@@ -57,7 +57,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 20,
-            "views": 6269,
+            "views": 6271,
             "likes": 236,
             "comments": 0,
             "posts": 30,
@@ -75,7 +75,7 @@
                 "id": "wwCfsng_zIo",
                 "title": "Como foi a dissolução da União Soviética",
                 "publishedAt": "2026-12-09",
-                "views": 481,
+                "views": 482,
                 "likes": 10,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=wwCfsng_zIo"
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "15/12/2026 22:19",
-            "apiOkAt": "2026-12-15T22:19:41"
+            "syncedAt": "15/12/2026 23:34",
+            "apiOkAt": "2026-12-15T23:34:44"
           },
           "instagram": {
             "platform": "instagram",
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "15/12/2026 22:19",
-            "apiOkAt": "2026-12-15T22:19:41",
+            "syncedAt": "15/12/2026 23:34",
+            "apiOkAt": "2026-12-15T23:34:44",
             "publicCheck": {
               "followers": 51,
               "likes": null,
               "posts": 13,
               "views": null,
-              "checkedAt": "15/12/2026 22:20"
+              "checkedAt": "15/12/2026 23:35"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716196485116742920"
               }
             ],
-            "syncedAt": "15/12/2026 22:19",
-            "apiOkAt": "2026-12-15T22:19:41",
+            "syncedAt": "15/12/2026 23:34",
+            "apiOkAt": "2026-12-15T23:34:44",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "15/12/2026 22:20"
+              "checkedAt": "15/12/2026 23:35"
             }
           }
         }
@@ -332,10 +332,10 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "15/12/2026 às 22:19",
+        "collectedAt": "15/12/2026 às 23:34",
         "totals": {
           "followers": 28,
-          "views": 13561,
+          "views": 13562,
           "likes": 455,
           "comments": 8,
           "posts": 15,
@@ -410,8 +410,8 @@
                 "url": "https://www.youtube.com/watch?v=2cH6pfMoHzI"
               }
             ],
-            "syncedAt": "15/12/2026 22:19",
-            "apiOkAt": "2026-12-15T22:19:41"
+            "syncedAt": "15/12/2026 23:34",
+            "apiOkAt": "2026-12-15T23:34:44"
           },
           "instagram": {
             "platform": "instagram",
@@ -481,14 +481,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "15/12/2026 22:19",
-            "apiOkAt": "2026-12-15T22:19:41",
+            "syncedAt": "15/12/2026 23:34",
+            "apiOkAt": "2026-12-15T23:34:44",
             "publicCheck": {
               "followers": 4,
               "likes": null,
               "posts": 6,
               "views": null,
-              "checkedAt": "15/12/2026 22:20"
+              "checkedAt": "15/12/2026 23:35"
             }
           },
           "tiktok": {
@@ -498,7 +498,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 2,
-            "views": 912,
+            "views": 913,
             "likes": 40,
             "comments": 3,
             "shares": 1,
@@ -508,7 +508,7 @@
                 "id": "7718087999182900481",
                 "title": "✂️ Todo flamingo nasce cinza. O rosa ele ainda vai ter que comer. A cor vem dos carotenoid",
                 "publishedAt": "2026-12-11",
-                "views": 560,
+                "views": 561,
                 "likes": 19,
                 "comments": 2,
                 "shares": 0,
@@ -535,14 +535,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "15/12/2026 22:19",
-            "apiOkAt": "2026-12-15T22:19:41",
+            "syncedAt": "15/12/2026 23:34",
+            "apiOkAt": "2026-12-15T23:34:44",
             "publicCheck": {
               "followers": 2,
               "likes": 40,
               "posts": 3,
               "views": null,
-              "checkedAt": "15/12/2026 22:20"
+              "checkedAt": "15/12/2026 23:35"
             }
           }
         }
@@ -600,11 +600,11 @@
       "queueTotal": 20,
       "queueLabel": "4/20 dez (1/dia)",
       "social": {
-        "collectedAt": "15/12/2026 às 22:19",
+        "collectedAt": "15/12/2026 às 23:34",
         "totals": {
           "followers": 9,
-          "views": 1611,
-          "likes": 72,
+          "views": 1617,
+          "likes": 73,
           "comments": 1,
           "posts": 7,
           "onlineCount": 3,
@@ -618,8 +618,8 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 4,
-            "views": 1159,
-            "likes": 42,
+            "views": 1165,
+            "likes": 43,
             "comments": 1,
             "posts": 3,
             "topContent": [
@@ -627,8 +627,8 @@
                 "id": "cd-A0jyPSbs",
                 "title": "Por que você esquece quase tudo em 24 horas? (Curva de Ebbinghaus) #shorts",
                 "publishedAt": "2026-12-14",
-                "views": 1151,
-                "likes": 40,
+                "views": 1157,
+                "likes": 41,
                 "comments": 1,
                 "url": "https://www.youtube.com/watch?v=cd-A0jyPSbs"
               },
@@ -651,8 +651,8 @@
                 "url": "https://www.youtube.com/watch?v=j4to2DNpOHg"
               }
             ],
-            "syncedAt": "15/12/2026 22:19",
-            "apiOkAt": "2026-12-15T22:19:41"
+            "syncedAt": "15/12/2026 23:34",
+            "apiOkAt": "2026-12-15T23:34:44"
           },
           "instagram": {
             "platform": "instagram",
@@ -695,8 +695,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "15/12/2026 22:19",
-            "apiOkAt": "2026-12-15T22:19:41"
+            "syncedAt": "15/12/2026 23:34",
+            "apiOkAt": "2026-12-15T23:34:44"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -722,8 +722,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "15/12/2026 22:19",
-            "apiOkAt": "2026-12-15T22:19:41"
+            "syncedAt": "15/12/2026 23:34",
+            "apiOkAt": "2026-12-15T23:34:44"
           }
         }
       },
