@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-16T09:20:05",
-  "updatedAtLabel": "16/12/2026 às 09:20",
+  "updatedAt": "2026-12-16T09:50:06",
+  "updatedAtLabel": "16/12/2026 às 09:50",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-16T09:49:49",
-    "nextSyncLabel": "09:49",
+    "nextSyncAt": "2026-12-16T10:19:19",
+    "nextSyncLabel": "10:19",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,10 +17,10 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 33312,
+    "views": 33609,
     "followers": 126,
-    "likes": 1431,
-    "comments": 16,
+    "likes": 1440,
+    "comments": 17,
     "onlineApis": 9
   },
   "channels": [
@@ -39,11 +39,11 @@
       "queueLabel": "31/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "16/12/2026 às 09:19",
+        "collectedAt": "16/12/2026 às 09:49",
         "totals": {
           "followers": 88,
-          "views": 17945,
-          "likes": 889,
+          "views": 17954,
+          "likes": 890,
           "comments": 7,
           "posts": 54,
           "onlineCount": 3,
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "16/12/2026 09:19",
-            "apiOkAt": "2026-12-16T09:19:41"
+            "syncedAt": "16/12/2026 09:49",
+            "apiOkAt": "2026-12-16T09:49:41"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,8 +127,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 52,
-            "views": 10035,
-            "likes": 509,
+            "views": 10044,
+            "likes": 510,
             "comments": 1,
             "posts": 14,
             "topContent": [
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "16/12/2026 09:19",
-            "apiOkAt": "2026-12-16T09:19:41",
+            "syncedAt": "16/12/2026 09:49",
+            "apiOkAt": "2026-12-16T09:49:41",
             "publicCheck": {
               "followers": 51,
               "likes": null,
               "posts": 14,
               "views": null,
-              "checkedAt": "16/12/2026 09:20"
+              "checkedAt": "16/12/2026 09:50"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716196485116742920"
               }
             ],
-            "syncedAt": "16/12/2026 09:19",
-            "apiOkAt": "2026-12-16T09:19:41",
+            "syncedAt": "16/12/2026 09:49",
+            "apiOkAt": "2026-12-16T09:49:41",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "16/12/2026 09:20"
+              "checkedAt": "16/12/2026 09:50"
             }
           }
         }
@@ -332,12 +332,12 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "16/12/2026 às 09:19",
+        "collectedAt": "16/12/2026 às 09:49",
         "totals": {
           "followers": 29,
-          "views": 13684,
-          "likes": 467,
-          "comments": 8,
+          "views": 13972,
+          "likes": 475,
+          "comments": 9,
           "posts": 17,
           "onlineCount": 3,
           "publicCount": 0
@@ -350,9 +350,9 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 23,
-            "views": 9524,
-            "likes": 265,
-            "comments": 4,
+            "views": 9688,
+            "likes": 267,
+            "comments": 5,
             "posts": 7,
             "topContent": [
               {
@@ -410,8 +410,8 @@
                 "url": "https://www.youtube.com/watch?v=YgV527E-ORI"
               }
             ],
-            "syncedAt": "16/12/2026 09:19",
-            "apiOkAt": "2026-12-16T09:19:41"
+            "syncedAt": "16/12/2026 09:49",
+            "apiOkAt": "2026-12-16T09:49:41"
           },
           "instagram": {
             "platform": "instagram",
@@ -420,8 +420,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 4,
-            "views": 3247,
-            "likes": 162,
+            "views": 3371,
+            "likes": 168,
             "comments": 1,
             "posts": 7,
             "topContent": [
@@ -462,6 +462,15 @@
                 "url": "https://www.instagram.com/reel/DgtYkQ2oPhI/"
               },
               {
+                "id": "18134510926854712",
+                "title": "📄 Por que o pão endurece ainda mais rápido na geladeira?",
+                "publishedAt": "2026-12-16",
+                "views": 130,
+                "likes": 10,
+                "comments": 0,
+                "url": "https://www.instagram.com/reel/DhAjl_9zDku/"
+              },
+              {
                 "id": "18108719138456213",
                 "title": "📄 POR QUE O POLVO TEM 3 CORAÇÕES (E UM DELES PARA QUANDO ELE NADA)?",
                 "publishedAt": "2026-12-14",
@@ -469,26 +478,17 @@
                 "likes": 4,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dg7msnoAOyR/"
-              },
-              {
-                "id": "18168627496537435",
-                "title": "📌 Você nunca ouviu a sua própria voz do jeito que o resto do mundo escuta.",
-                "publishedAt": "2026-12-11",
-                "views": 8,
-                "likes": 3,
-                "comments": 0,
-                "url": "https://www.instagram.com/reel/Dg0LStcIBeB/"
               }
             ],
             "note": "",
-            "syncedAt": "16/12/2026 09:19",
-            "apiOkAt": "2026-12-16T09:19:41",
+            "syncedAt": "16/12/2026 09:49",
+            "apiOkAt": "2026-12-16T09:49:41",
             "publicCheck": {
               "followers": 4,
               "likes": null,
               "posts": 7,
               "views": null,
-              "checkedAt": "16/12/2026 09:20"
+              "checkedAt": "16/12/2026 09:50"
             }
           },
           "tiktok": {
@@ -535,14 +535,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "16/12/2026 09:19",
-            "apiOkAt": "2026-12-16T09:19:41",
+            "syncedAt": "16/12/2026 09:49",
+            "apiOkAt": "2026-12-16T09:49:41",
             "publicCheck": {
               "followers": 2,
               "likes": 40,
               "posts": 3,
               "views": null,
-              "checkedAt": "16/12/2026 09:20"
+              "checkedAt": "16/12/2026 09:50"
             }
           }
         }
@@ -600,7 +600,7 @@
       "queueTotal": 20,
       "queueLabel": "4/20 dez (1/dia)",
       "social": {
-        "collectedAt": "16/12/2026 às 09:19",
+        "collectedAt": "16/12/2026 às 09:49",
         "totals": {
           "followers": 9,
           "views": 1683,
@@ -651,8 +651,8 @@
                 "url": "https://www.youtube.com/watch?v=j4to2DNpOHg"
               }
             ],
-            "syncedAt": "16/12/2026 09:19",
-            "apiOkAt": "2026-12-16T09:19:41"
+            "syncedAt": "16/12/2026 09:49",
+            "apiOkAt": "2026-12-16T09:49:41"
           },
           "instagram": {
             "platform": "instagram",
@@ -695,8 +695,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "16/12/2026 09:19",
-            "apiOkAt": "2026-12-16T09:19:41"
+            "syncedAt": "16/12/2026 09:49",
+            "apiOkAt": "2026-12-16T09:49:41"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -722,8 +722,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "16/12/2026 09:19",
-            "apiOkAt": "2026-12-16T09:19:41"
+            "syncedAt": "16/12/2026 09:49",
+            "apiOkAt": "2026-12-16T09:49:41"
           }
         }
       },
