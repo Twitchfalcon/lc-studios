@@ -1,16 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-17T08:20:15",
-  "updatedAtLabel": "17/12/2026 às 08:20",
+  "updatedAt": "2026-12-17T08:21:34",
+  "updatedAtLabel": "17/12/2026 às 08:21",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-17T08:49:49",
-    "nextSyncLabel": "08:49",
-    "lastTrigger": "agendado",
-    "onDemand": true
+    "nextSyncAt": "2026-12-17T08:51:34",
+    "nextSyncLabel": "08:51"
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
@@ -32,14 +30,14 @@
       "style": "Editorial Vox · Mapas Reais 2.5D",
       "format": "9:16 Full HD · 30fps",
       "voiceSystem": "PT-BR Neural (Antonio) + Trilha & SFX",
-      "videosReady": 35,
-      "totalDurationSec": 3694.8,
-      "queueDone": 31,
+      "videosReady": 36,
+      "totalDurationSec": 3830.4,
+      "queueDone": 32,
       "queueTotal": 50,
-      "queueLabel": "31/50 calendário",
+      "queueLabel": "32/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "17/12/2026 às 08:19",
+        "collectedAt": "17/12/2026 às 08:21",
         "totals": {
           "followers": 90,
           "views": 18248,
@@ -117,8 +115,7 @@
                 "url": "https://www.youtube.com/watch?v=rT9Ya3xyYBY"
               }
             ],
-            "syncedAt": "17/12/2026 08:19",
-            "apiOkAt": "2026-12-17T08:19:51"
+            "syncedAt": "17/12/2026 08:21"
           },
           "instagram": {
             "platform": "instagram",
@@ -188,15 +185,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "17/12/2026 08:19",
-            "apiOkAt": "2026-12-17T08:19:51",
-            "publicCheck": {
-              "followers": 52,
-              "likes": null,
-              "posts": 14,
-              "views": null,
-              "checkedAt": "17/12/2026 08:20"
-            }
+            "syncedAt": "17/12/2026 08:21"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -272,19 +261,17 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "17/12/2026 08:19",
-            "apiOkAt": "2026-12-17T08:19:51",
-            "publicCheck": {
-              "followers": 16,
-              "likes": 142,
-              "posts": 9,
-              "views": null,
-              "checkedAt": "17/12/2026 08:20"
-            }
+            "syncedAt": "17/12/2026 08:21"
           }
         }
       },
       "recentEpisodes": [
+        {
+          "id": "guerra_dos_sete_anos",
+          "title": "Guerra dos Sete Anos (1756-1763)",
+          "duration": 135.56,
+          "sizeLabel": "101.91 MB"
+        },
         {
           "id": "segunda_guerra_punica",
           "title": "Segunda Guerra Púnica (218-201 a.C.)",
@@ -308,12 +295,6 @@
           "title": "Por que o Alasca pertence aos EUA?",
           "duration": 138.79,
           "sizeLabel": "181.67 MB"
-        },
-        {
-          "id": "guerra_de_inverno",
-          "title": "Guerra de Inverno (1939-1940)",
-          "duration": 156.29,
-          "sizeLabel": "333.84 MB"
         }
       ]
     },
@@ -332,7 +313,7 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "17/12/2026 às 08:19",
+        "collectedAt": "17/12/2026 às 08:21",
         "totals": {
           "followers": 31,
           "views": 16368,
@@ -410,8 +391,7 @@
                 "url": "https://www.youtube.com/watch?v=2cH6pfMoHzI"
               }
             ],
-            "syncedAt": "17/12/2026 08:19",
-            "apiOkAt": "2026-12-17T08:19:51"
+            "syncedAt": "17/12/2026 08:21"
           },
           "instagram": {
             "platform": "instagram",
@@ -481,15 +461,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "17/12/2026 08:19",
-            "apiOkAt": "2026-12-17T08:19:51",
-            "publicCheck": {
-              "followers": 4,
-              "likes": null,
-              "posts": 7,
-              "views": null,
-              "checkedAt": "17/12/2026 08:20"
-            }
+            "syncedAt": "17/12/2026 08:21"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -535,15 +507,7 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "17/12/2026 08:19",
-            "apiOkAt": "2026-12-17T08:19:51",
-            "publicCheck": {
-              "followers": 2,
-              "likes": 42,
-              "posts": 3,
-              "views": null,
-              "checkedAt": "17/12/2026 08:20"
-            }
+            "syncedAt": "17/12/2026 08:21"
           }
         }
       },
@@ -600,7 +564,7 @@
       "queueTotal": 21,
       "queueLabel": "6/21 dez (1/dia)",
       "social": {
-        "collectedAt": "17/12/2026 às 08:19",
+        "collectedAt": "17/12/2026 às 08:21",
         "totals": {
           "followers": 11,
           "views": 3407,
@@ -660,8 +624,7 @@
                 "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
               }
             ],
-            "syncedAt": "17/12/2026 08:19",
-            "apiOkAt": "2026-12-17T08:19:51"
+            "syncedAt": "17/12/2026 08:21"
           },
           "instagram": {
             "platform": "instagram",
@@ -713,8 +676,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "17/12/2026 08:19",
-            "apiOkAt": "2026-12-17T08:19:51"
+            "syncedAt": "17/12/2026 08:21"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -740,8 +702,7 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "17/12/2026 08:19",
-            "apiOkAt": "2026-12-17T08:19:51"
+            "syncedAt": "17/12/2026 08:21"
           }
         }
       },
