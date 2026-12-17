@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-17T11:20:12",
-  "updatedAtLabel": "17/12/2026 às 11:20",
+  "updatedAt": "2026-12-17T11:50:14",
+  "updatedAtLabel": "17/12/2026 às 11:50",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-17T11:49:49",
-    "nextSyncLabel": "11:49",
+    "nextSyncAt": "2026-12-17T12:19:19",
+    "nextSyncLabel": "12:19",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 40060,
-    "followers": 138,
-    "likes": 1728,
+    "views": 40610,
+    "followers": 139,
+    "likes": 1771,
     "comments": 20,
     "onlineApis": 9
   },
@@ -39,11 +39,11 @@
       "queueLabel": "32/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "17/12/2026 às 11:19",
+        "collectedAt": "17/12/2026 às 11:49",
         "totals": {
           "followers": 90,
-          "views": 18340,
-          "likes": 918,
+          "views": 18365,
+          "likes": 920,
           "comments": 7,
           "posts": 56,
           "onlineCount": 3,
@@ -57,8 +57,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 21,
-            "views": 6378,
-            "likes": 245,
+            "views": 6382,
+            "likes": 246,
             "comments": 0,
             "posts": 32,
             "topContent": [
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=rT9Ya3xyYBY"
               }
             ],
-            "syncedAt": "17/12/2026 11:19",
-            "apiOkAt": "2026-12-17T11:19:47"
+            "syncedAt": "17/12/2026 11:49",
+            "apiOkAt": "2026-12-17T11:49:50"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,8 +127,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 53,
-            "views": 10327,
-            "likes": 531,
+            "views": 10348,
+            "likes": 532,
             "comments": 1,
             "posts": 15,
             "topContent": [
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "17/12/2026 11:19",
-            "apiOkAt": "2026-12-17T11:19:47",
+            "syncedAt": "17/12/2026 11:49",
+            "apiOkAt": "2026-12-17T11:49:50",
             "publicCheck": {
               "followers": 52,
               "likes": null,
               "posts": 15,
               "views": null,
-              "checkedAt": "17/12/2026 11:20"
+              "checkedAt": "17/12/2026 11:50"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "17/12/2026 11:19",
-            "apiOkAt": "2026-12-17T11:19:47",
+            "syncedAt": "17/12/2026 11:49",
+            "apiOkAt": "2026-12-17T11:49:50",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "17/12/2026 11:20"
+              "checkedAt": "17/12/2026 11:50"
             }
           }
         }
@@ -332,11 +332,11 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "17/12/2026 às 11:19",
+        "collectedAt": "17/12/2026 às 11:49",
         "totals": {
           "followers": 35,
-          "views": 17869,
-          "likes": 653,
+          "views": 18246,
+          "likes": 689,
           "comments": 12,
           "posts": 19,
           "onlineCount": 3,
@@ -350,7 +350,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 29,
-            "views": 11696,
+            "views": 11699,
             "likes": 324,
             "comments": 8,
             "posts": 8,
@@ -410,8 +410,8 @@
                 "url": "https://www.youtube.com/watch?v=2cH6pfMoHzI"
               }
             ],
-            "syncedAt": "17/12/2026 11:19",
-            "apiOkAt": "2026-12-17T11:19:47"
+            "syncedAt": "17/12/2026 11:49",
+            "apiOkAt": "2026-12-17T11:49:50"
           },
           "instagram": {
             "platform": "instagram",
@@ -420,8 +420,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 4,
-            "views": 5251,
-            "likes": 287,
+            "views": 5625,
+            "likes": 323,
             "comments": 1,
             "posts": 8,
             "topContent": [
@@ -456,8 +456,8 @@
                 "id": "18135850400498055",
                 "title": "📄 Como a girafa bebe água sem desmaiar?",
                 "publishedAt": "2026-12-17",
-                "views": 611,
-                "likes": 38,
+                "views": 995,
+                "likes": 74,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhDIV-7uSzo/"
               },
@@ -481,14 +481,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "17/12/2026 11:19",
-            "apiOkAt": "2026-12-17T11:19:47",
+            "syncedAt": "17/12/2026 11:49",
+            "apiOkAt": "2026-12-17T11:49:50",
             "publicCheck": {
               "followers": 4,
               "likes": null,
               "posts": 8,
               "views": null,
-              "checkedAt": "17/12/2026 11:20"
+              "checkedAt": "17/12/2026 11:50"
             }
           },
           "tiktok": {
@@ -535,14 +535,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "17/12/2026 11:19",
-            "apiOkAt": "2026-12-17T11:19:47",
+            "syncedAt": "17/12/2026 11:49",
+            "apiOkAt": "2026-12-17T11:49:50",
             "publicCheck": {
               "followers": 2,
               "likes": 42,
               "posts": 3,
               "views": null,
-              "checkedAt": "17/12/2026 11:20"
+              "checkedAt": "17/12/2026 11:50"
             }
           }
         }
@@ -600,11 +600,11 @@
       "queueTotal": 21,
       "queueLabel": "6/21 dez (1/dia)",
       "social": {
-        "collectedAt": "17/12/2026 às 11:19",
+        "collectedAt": "17/12/2026 às 11:49",
         "totals": {
-          "followers": 13,
-          "views": 3851,
-          "likes": 157,
+          "followers": 14,
+          "views": 3999,
+          "likes": 162,
           "comments": 1,
           "posts": 11,
           "onlineCount": 3,
@@ -617,9 +617,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 7,
-            "views": 3339,
-            "likes": 116,
+            "followers": 8,
+            "views": 3482,
+            "likes": 121,
             "comments": 1,
             "posts": 5,
             "topContent": [
@@ -654,8 +654,8 @@
                 "id": "zCBhk4SPGaQ",
                 "title": "Nova Escala 5x2: o que muda no trabalho e no salário? #shorts #escala5x2 #fatosnalousa",
                 "publishedAt": "2026-12-17",
-                "views": 379,
-                "likes": 16,
+                "views": 522,
+                "likes": 21,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=zCBhk4SPGaQ"
               },
@@ -669,8 +669,8 @@
                 "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
               }
             ],
-            "syncedAt": "17/12/2026 11:19",
-            "apiOkAt": "2026-12-17T11:19:47"
+            "syncedAt": "17/12/2026 11:49",
+            "apiOkAt": "2026-12-17T11:49:50"
           },
           "instagram": {
             "platform": "instagram",
@@ -679,7 +679,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 4,
-            "views": 508,
+            "views": 513,
             "likes": 38,
             "comments": 0,
             "posts": 5,
@@ -715,7 +715,7 @@
                 "id": "18588676618078281",
                 "title": "🖍️ Por que sua mente trava no que não terminou? O Efeito Zeigarnik explicado na lousa",
                 "publishedAt": "2026-12-16",
-                "views": 32,
+                "views": 33,
                 "likes": 5,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhA1e80QeTN/"
@@ -724,15 +724,15 @@
                 "id": "17983651026177381",
                 "title": "🖍️ Nova Escala 5x2: o que muda no trabalho e no salário?",
                 "publishedAt": "2026-12-17",
-                "views": 24,
+                "views": 28,
                 "likes": 4,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhDIWTRTLBv/"
               }
             ],
             "note": "",
-            "syncedAt": "17/12/2026 11:19",
-            "apiOkAt": "2026-12-17T11:19:47"
+            "syncedAt": "17/12/2026 11:49",
+            "apiOkAt": "2026-12-17T11:49:50"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -758,8 +758,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "17/12/2026 11:19",
-            "apiOkAt": "2026-12-17T11:19:47"
+            "syncedAt": "17/12/2026 11:49",
+            "apiOkAt": "2026-12-17T11:49:50"
           }
         }
       },
