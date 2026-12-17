@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-17T11:50:14",
-  "updatedAtLabel": "17/12/2026 às 11:50",
+  "updatedAt": "2026-12-17T12:20:09",
+  "updatedAtLabel": "17/12/2026 às 12:20",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-17T12:19:19",
-    "nextSyncLabel": "12:19",
+    "nextSyncAt": "2026-12-17T12:49:49",
+    "nextSyncLabel": "12:49",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 40610,
-    "followers": 139,
-    "likes": 1771,
+    "views": 41133,
+    "followers": 140,
+    "likes": 1789,
     "comments": 20,
     "onlineApis": 9
   },
@@ -39,10 +39,10 @@
       "queueLabel": "32/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "17/12/2026 às 11:49",
+        "collectedAt": "17/12/2026 às 12:19",
         "totals": {
           "followers": 90,
-          "views": 18365,
+          "views": 18368,
           "likes": 920,
           "comments": 7,
           "posts": 56,
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=rT9Ya3xyYBY"
               }
             ],
-            "syncedAt": "17/12/2026 11:49",
-            "apiOkAt": "2026-12-17T11:49:50"
+            "syncedAt": "17/12/2026 12:19",
+            "apiOkAt": "2026-12-17T12:19:44"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,7 +127,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 53,
-            "views": 10348,
+            "views": 10351,
             "likes": 532,
             "comments": 1,
             "posts": 15,
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "17/12/2026 11:49",
-            "apiOkAt": "2026-12-17T11:49:50",
+            "syncedAt": "17/12/2026 12:19",
+            "apiOkAt": "2026-12-17T12:19:44",
             "publicCheck": {
               "followers": 52,
               "likes": null,
               "posts": 15,
               "views": null,
-              "checkedAt": "17/12/2026 11:50"
+              "checkedAt": "17/12/2026 12:20"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "17/12/2026 11:49",
-            "apiOkAt": "2026-12-17T11:49:50",
+            "syncedAt": "17/12/2026 12:19",
+            "apiOkAt": "2026-12-17T12:19:44",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "17/12/2026 11:50"
+              "checkedAt": "17/12/2026 12:20"
             }
           }
         }
@@ -332,11 +332,11 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "17/12/2026 às 11:49",
+        "collectedAt": "17/12/2026 às 12:19",
         "totals": {
           "followers": 35,
-          "views": 18246,
-          "likes": 689,
+          "views": 18707,
+          "likes": 707,
           "comments": 12,
           "posts": 19,
           "onlineCount": 3,
@@ -350,7 +350,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 29,
-            "views": 11699,
+            "views": 11924,
             "likes": 324,
             "comments": 8,
             "posts": 8,
@@ -383,15 +383,6 @@
                 "url": "https://www.youtube.com/watch?v=o7acUerslng"
               },
               {
-                "id": "LM1KJs5HLVw",
-                "title": "Por que o pão endurece ainda mais rápido na geladeira?",
-                "publishedAt": "2026-12-16",
-                "views": 1308,
-                "likes": 29,
-                "comments": 1,
-                "url": "https://www.youtube.com/watch?v=LM1KJs5HLVw"
-              },
-              {
                 "id": "BSIHeAtjvBU",
                 "title": "Para que serve o furo da tampa da caneta?",
                 "publishedAt": "2026-12-13",
@@ -399,6 +390,15 @@
                 "likes": 33,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
+              },
+              {
+                "id": "LM1KJs5HLVw",
+                "title": "Por que o pão endurece ainda mais rápido na geladeira?",
+                "publishedAt": "2026-12-16",
+                "views": 1301,
+                "likes": 29,
+                "comments": 1,
+                "url": "https://www.youtube.com/watch?v=LM1KJs5HLVw"
               },
               {
                 "id": "2cH6pfMoHzI",
@@ -410,8 +410,8 @@
                 "url": "https://www.youtube.com/watch?v=2cH6pfMoHzI"
               }
             ],
-            "syncedAt": "17/12/2026 11:49",
-            "apiOkAt": "2026-12-17T11:49:50"
+            "syncedAt": "17/12/2026 12:19",
+            "apiOkAt": "2026-12-17T12:19:44"
           },
           "instagram": {
             "platform": "instagram",
@@ -420,8 +420,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 4,
-            "views": 5625,
-            "likes": 323,
+            "views": 5861,
+            "likes": 341,
             "comments": 1,
             "posts": 8,
             "topContent": [
@@ -456,8 +456,8 @@
                 "id": "18135850400498055",
                 "title": "📄 Como a girafa bebe água sem desmaiar?",
                 "publishedAt": "2026-12-17",
-                "views": 995,
-                "likes": 74,
+                "views": 1221,
+                "likes": 92,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhDIV-7uSzo/"
               },
@@ -481,14 +481,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "17/12/2026 11:49",
-            "apiOkAt": "2026-12-17T11:49:50",
+            "syncedAt": "17/12/2026 12:19",
+            "apiOkAt": "2026-12-17T12:19:44",
             "publicCheck": {
               "followers": 4,
               "likes": null,
               "posts": 8,
               "views": null,
-              "checkedAt": "17/12/2026 11:50"
+              "checkedAt": "17/12/2026 12:20"
             }
           },
           "tiktok": {
@@ -535,14 +535,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "17/12/2026 11:49",
-            "apiOkAt": "2026-12-17T11:49:50",
+            "syncedAt": "17/12/2026 12:19",
+            "apiOkAt": "2026-12-17T12:19:44",
             "publicCheck": {
               "followers": 2,
               "likes": 42,
               "posts": 3,
               "views": null,
-              "checkedAt": "17/12/2026 11:50"
+              "checkedAt": "17/12/2026 12:20"
             }
           }
         }
@@ -600,10 +600,10 @@
       "queueTotal": 21,
       "queueLabel": "6/21 dez (1/dia)",
       "social": {
-        "collectedAt": "17/12/2026 às 11:49",
+        "collectedAt": "17/12/2026 às 12:19",
         "totals": {
-          "followers": 14,
-          "views": 3999,
+          "followers": 15,
+          "views": 4058,
           "likes": 162,
           "comments": 1,
           "posts": 11,
@@ -617,8 +617,8 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 8,
-            "views": 3482,
+            "followers": 9,
+            "views": 3538,
             "likes": 121,
             "comments": 1,
             "posts": 5,
@@ -654,7 +654,7 @@
                 "id": "zCBhk4SPGaQ",
                 "title": "Nova Escala 5x2: o que muda no trabalho e no salário? #shorts #escala5x2 #fatosnalousa",
                 "publishedAt": "2026-12-17",
-                "views": 522,
+                "views": 578,
                 "likes": 21,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=zCBhk4SPGaQ"
@@ -669,8 +669,8 @@
                 "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
               }
             ],
-            "syncedAt": "17/12/2026 11:49",
-            "apiOkAt": "2026-12-17T11:49:50"
+            "syncedAt": "17/12/2026 12:19",
+            "apiOkAt": "2026-12-17T12:19:44"
           },
           "instagram": {
             "platform": "instagram",
@@ -679,7 +679,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 4,
-            "views": 513,
+            "views": 516,
             "likes": 38,
             "comments": 0,
             "posts": 5,
@@ -724,15 +724,15 @@
                 "id": "17983651026177381",
                 "title": "🖍️ Nova Escala 5x2: o que muda no trabalho e no salário?",
                 "publishedAt": "2026-12-17",
-                "views": 28,
+                "views": 31,
                 "likes": 4,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhDIWTRTLBv/"
               }
             ],
             "note": "",
-            "syncedAt": "17/12/2026 11:49",
-            "apiOkAt": "2026-12-17T11:49:50"
+            "syncedAt": "17/12/2026 12:19",
+            "apiOkAt": "2026-12-17T12:19:44"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -758,8 +758,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "17/12/2026 11:49",
-            "apiOkAt": "2026-12-17T11:49:50"
+            "syncedAt": "17/12/2026 12:19",
+            "apiOkAt": "2026-12-17T12:19:44"
           }
         }
       },
