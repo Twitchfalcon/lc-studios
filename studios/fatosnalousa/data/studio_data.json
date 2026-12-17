@@ -56,7 +56,8 @@
       "Troca de seção feita pelo apagador de feltro (PB.eraseAt) nos 0,6 s antes do corte, limpando abaixo das legendas.",
       "Legendas escritas em marcador preto no topo (y 200–420) palavra por palavra, com palavra-chave destacada em vermelho.",
       "Tempo livre guiado pela explicação completa: sem limite artificial de segundos — o vídeo dura o necessário para entregar o assunto por inteiro com começo, mecanismo visual e fechamento claro.",
-      "Final sem corte seco: segurar imagem final ~1,0 s com movimento leve e fade suave para a cor da lousa (#f4f6f6)."
+      "Final sem corte seco: segurar imagem final ~1,0 s com movimento leve e fade suave para a cor da lousa (#f4f6f6).",
+      "Chamada para seguir no final de todo vídeo: encerrar convidando o público a seguir o Fatos na Lousa para mais vídeos assim (frase natural, sem soar robótico)."
     ],
     "palette": [
       {
@@ -140,6 +141,86 @@
     ]
   },
   "episodes": [
+    {
+      "id": "ep06-escala-5x2",
+      "number": 6,
+      "slug": "escala-5x2",
+      "title": "Nova Escala 5x2: o que muda no trabalho e no salário? #shorts #escala5x2 #fatosnalousa",
+      "date": "2026-12-17",
+      "status": "produzido",
+      "format": "pizarra-blanca",
+      "duration_s": 152.83,
+      "words": 426,
+      "resolution": "1080x1920 @ 30fps",
+      "size_mb": 51.49,
+      "video_url": null,
+      "video_url_local": null,
+      "audioMix": {
+        "url": "/assets/audio/ep06_escala_5x2_vo.mp3",
+        "name": "ep06_escala_5x2_vo.mp3",
+        "sizeLabel": "3551 KB"
+      },
+      "thumb16x9": {
+        "url": "/assets/thumbs/ep06_escala_5x2_thumb_16x9.png",
+        "name": "ep06_escala_5x2_thumb_16x9.png",
+        "sizeLabel": "352 KB"
+      },
+      "thumb9x16": {
+        "url": "/assets/thumbs/ep06_escala_5x2_thumb_9x16.png",
+        "name": "ep06_escala_5x2_thumb_9x16.png",
+        "sizeLabel": "903 KB"
+      },
+      "qaSheet": {
+        "url": "/assets/thumbs/ep06_escala_5x2_qa_sheet.jpg",
+        "name": "ep06_escala_5x2_qa_sheet.jpg",
+        "sizeLabel": "185 KB"
+      },
+      "defaultThumb": {
+        "line1": "O QUE MUDA NO TRABALHO?",
+        "line2": "NOVA ESCALA 5×2",
+        "tag": "Fatos na Lousa",
+        "accent": "red"
+      },
+      "frames": [
+        {
+          "t": "0:08",
+          "label": "01 · Fim da 6x1 → Nova 5x2",
+          "src": "/assets/frames/ep06_01_gancho.jpg"
+        },
+        {
+          "t": "0:35",
+          "label": "02 · Escadinha 44h → 42h → 40h",
+          "src": "/assets/frames/ep06_02_escadinha.jpg"
+        },
+        {
+          "t": "1:03",
+          "label": "03 · 8h24 (STF) + 2 folgas",
+          "src": "/assets/frames/ep06_03_diadia.jpg"
+        },
+        {
+          "t": "1:28",
+          "label": "04 · Divisor 220 → 210 → 200",
+          "src": "/assets/frames/ep06_04_salario.jpg"
+        },
+        {
+          "t": "1:51",
+          "label": "05 · Hora extra +50% e +100%",
+          "src": "/assets/frames/ep06_05_horaextra.jpg"
+        },
+        {
+          "t": "2:18",
+          "label": "06 · 5 regras especiais",
+          "src": "/assets/frames/ep06_06_excecoes.jpg"
+        },
+        {
+          "t": "2:31",
+          "label": "07 · Resumo e siga o canal",
+          "src": "/assets/frames/ep06_07_fecho.jpg"
+        }
+      ],
+      "script": "A escala 6 por 1 deixou de ser a regra no Brasil. Mas o que muda de verdade na sua semana, nas suas horas e no seu salário com a nova escala 5 por 2?\n\nA Emenda Constitucional 141, promulgada em outubro de 2026, atinge cerca de 26,8 milhões de trabalhadores. Só que a redução da jornada acontece em dois degraus. Antes, o teto era de 44 horas por semana e 1 folga. Desde 16 de dezembro de 2026, caiu para 42 horas com 2 folgas. Em 16 de dezembro de 2027, entra a regra definitiva de 40 horas semanais e 2 folgas.\n\nSó que 42 horas divididas em 5 dias dão 8 horas e 24 minutos por dia. Por isso o Supremo Tribunal Federal autorizou a jornada de até 8 horas e 24 minutos nessa transição, sem hora extra automática pelos 24 minutos. Em dezembro de 2027, fecha a conta exata de 5 dias de 8 horas. As duas folgas têm 24 horas cada, uma de preferência no domingo, e podem ser seguidas ou separadas na mesma semana.\n\nE o salário mensal não pode cair. A Constituição proíbe qualquer corte no salário ou nos pisos. O que muda é o divisor mensal da sua hora: cai de 220 para 210 agora, e depois para 200. Num salário de R$ 2.200, a hora sai de R$ 10,00 para R$ 10,48, e chega a R$ 11,00. Mesmo salário no mês, com a sua hora valendo 10 por cento mais.\n\nIsso sobe a hora extra na hora. Nesse salário de R$ 2.200, a hora extra de 50 por cento vai de R$ 15,00 para R$ 15,71 agora e chega a R$ 16,50 em 2027. A de 100 por cento pula de R$ 20,00 para R$ 22,00. E quem ganha por hora ou por dia tem o valor ajustado para manter a renda mensal.\n\nPor fim, anote as regras especiais. Quem já faz 40 horas ou menos mantém a carga, mas ganha as duas folgas. No comércio, o descanso cai no domingo ao menos uma vez a cada três semanas. Rurais e domésticos também entram. Quem tem diploma superior e ganha 2,5 vezes o teto do INSS, acima de R$ 21 mil, fica fora do controle de jornada, mas mantém as duas folgas. E micro e pequenas empresas seguem a regra geral enquanto não há lei própria.\n\nNo resumo da lousa: duas folgas por semana, teto caindo de 44 para 42 e 40 horas, salário protegido e hora mais cara. Siga o Fatos na Lousa para mais vídeos assim.",
+      "caption": "A escala 6x1 deixou de ser a regra no Brasil com a Emenda Constitucional nº 141/2026 — e cerca de 26,8 milhões de trabalhadores são impactados diretamente.\n\nNeste vídeo do Fatos na Lousa, desenhamos passo a passo tudo o que muda na sua semana, nas suas horas e no seu salário:\n\n• Transição em dois degraus: de 44h (1 folga) para 42h + 2 folgas em 16/12/2026, e 40h + 2 folgas em 16/12/2027.\n• A conta das 8h24: durante o primeiro ano de transição (42h em 5 dias), o STF autorizou jornada diária de até 8h24 sem hora extra automática pelos 24 minutos. Em dezembro de 2027, fecha em 5 dias de 8h.\n• As 2 folgas: 24h cada, uma preferencialmente no domingo, podendo ser seguidas ou separadas na mesma semana.\n• Salário e valor da hora: a Constituição proíbe qualquer redução de salário ou pisos. O divisor mensal cai de 220 para 210 agora e 200 em 2027 — deixando a sua hora até 10% mais cara (num salário de R$ 2.200, vai de R$ 10,00 para R$ 10,48 e depois R$ 11,00).\n• Hora extra mais cara: no mesmo exemplo, a hora extra +50% sobe de R$ 15,00 para R$ 15,71 e chega a R$ 16,50; a de +100% pula de R$ 20,00 para R$ 22,00. Horistas e diaristas têm o valor unitário ajustado para manter a renda mensal.\n• Regras especiais: quem já trabalha 40h ou menos ganha as 2 folgas; comércio garante 1 domingo a cada 3 semanas; rurais e domésticos estão incluídos; alta renda com diploma superior (acima de 2,5x o teto do INSS, mais de R$ 21 mil) fica fora do controle de jornada mas mantém as 2 folgas; micro e pequenas empresas seguem a regra geral enquanto não há lei própria.\n\nConteúdo informativo, não substitui orientação jurídica ou sindical individual.\n\nFontes consultadas: Emenda Constitucional nº 141/2026 (Planalto, 16/10/2026); Senado Federal (16/10/2026); Portal do Fim da Escala 6x1 / Ministério do Trabalho e Emprego (Decreto 13.173/2026 e Portarias MTE 2.041 e 2.184/2026); decisão do plenário do STF nas ADIs 8041, 8042, 8051 e 8052 (15/12/2026).\n\nGostou? Siga o Fatos na Lousa para mais vídeos assim, explicados no canetão! Comente o que achou da nova escala 5x2."
+    },
     {
       "id": "ep05-efeito-zeigarnik",
       "number": 5,
@@ -599,13 +680,13 @@
       "status": "POSTADO"
     },
     {
-      "id": "fnl-05",
+      "id": "fnl-05-escala5x2",
       "date": "17/12/2026",
-      "pillar": "Métodos & Hábitos",
-      "topic": "Lei de Parkinson: por que o trabalho sempre estica até o prazo final",
-      "ytTitle": "Por que tudo sempre fica para a última hora",
-      "diagram": "Duas barras de tempo (7 dias vs 2 horas) com a mesma tarefa esticando",
-      "status": "PENDENTE"
+      "pillar": "Como Funciona",
+      "topic": "Nova Escala 5x2 (EC 141/2026): o que muda nas horas, nas folgas e no salário do trabalhador",
+      "ytTitle": "Nova Escala 5x2: o que muda no trabalho e no salário? #shorts #escala5x2 #fatosnalousa",
+      "diagram": "6x1 riscada → 5x2 + escadinha 44h/42h/40h + 8h24 (STF) + divisor 220/210/200 + hora extra",
+      "status": "PRODUZIDO"
     },
     {
       "id": "fnl-06",
@@ -732,6 +813,15 @@
       "ytTitle": "Por que metas de Ano Novo falham",
       "diagram": "Comparação: seta longa da meta distante que quebra vs escada de sistema diário",
       "status": "PENDENTE"
+    },
+    {
+      "id": "fnl-05",
+      "date": "01/01/2027",
+      "pillar": "Métodos & Hábitos",
+      "topic": "Lei de Parkinson: por que o trabalho sempre estica até o prazo final",
+      "ytTitle": "Por que tudo sempre fica para a última hora",
+      "diagram": "Duas barras de tempo (7 dias vs 2 horas) com a mesma tarefa esticando",
+      "status": "PENDENTE"
     }
   ],
   "backlog": [
@@ -809,6 +899,30 @@
     }
   ],
   "thumbnails": [
+    {
+      "file": "ep06_escala_5x2_qa_sheet.jpg",
+      "url": "/assets/thumbs/ep06_escala_5x2_qa_sheet.jpg",
+      "fmt": "qa",
+      "episodeId": "ep06-escala-5x2",
+      "label": "EP #06 · Prancha QA (12 Quadros)",
+      "sizeLabel": "185 KB"
+    },
+    {
+      "file": "ep06_escala_5x2_thumb_16x9.png",
+      "url": "/assets/thumbs/ep06_escala_5x2_thumb_16x9.png",
+      "fmt": "16x9",
+      "episodeId": "ep06-escala-5x2",
+      "label": "EP #06 · Thumbnail 16:9 (Escala 5x2)",
+      "sizeLabel": "352 KB"
+    },
+    {
+      "file": "ep06_escala_5x2_thumb_9x16.png",
+      "url": "/assets/thumbs/ep06_escala_5x2_thumb_9x16.png",
+      "fmt": "9x16",
+      "episodeId": "ep06-escala-5x2",
+      "label": "EP #06 · Capa 9:16 (Escala 5x2)",
+      "sizeLabel": "903 KB"
+    },
     {
       "file": "ep03_curva_do_esquecimento_qa_sheet.jpg",
       "url": "/assets/thumbs/ep03_curva_do_esquecimento_qa_sheet.jpg",
