@@ -1,23 +1,23 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-17T09:04:45",
-  "updatedAtLabel": "17/12/2026 às 09:04",
+  "updatedAt": "2026-12-17T09:07:20",
+  "updatedAtLabel": "17/12/2026 às 09:07",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-17T09:34:45",
-    "nextSyncLabel": "09:34"
+    "nextSyncAt": "2026-12-17T09:37:20",
+    "nextSyncLabel": "09:37"
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 38048,
+    "views": 38086,
     "followers": 132,
-    "likes": 1617,
+    "likes": 1638,
     "comments": 18,
     "onlineApis": 9
   },
@@ -37,11 +37,11 @@
       "queueLabel": "32/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "17/12/2026 às 09:04",
+        "collectedAt": "17/12/2026 às 09:07",
         "totals": {
           "followers": 90,
-          "views": 18257,
-          "likes": 900,
+          "views": 18270,
+          "likes": 914,
           "comments": 7,
           "posts": 56,
           "onlineCount": 3,
@@ -115,7 +115,7 @@
                 "url": "https://www.youtube.com/watch?v=rT9Ya3xyYBY"
               }
             ],
-            "syncedAt": "17/12/2026 09:04"
+            "syncedAt": "17/12/2026 09:06"
           },
           "instagram": {
             "platform": "instagram",
@@ -124,8 +124,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 53,
-            "views": 10284,
-            "likes": 517,
+            "views": 10297,
+            "likes": 531,
             "comments": 1,
             "posts": 15,
             "topContent": [
@@ -133,8 +133,8 @@
                 "id": "18197380183395122",
                 "title": "📍 No início do século XIII, as estepes da Mongólia eram fragmentadas por tribos nômades em",
                 "publishedAt": "2026-12-05",
-                "views": 1440,
-                "likes": 90,
+                "views": 1441,
+                "likes": 91,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DgjSPnuBRZR/"
               },
@@ -151,8 +151,8 @@
                 "id": "18020025089987513",
                 "title": "📍 A maior ilha do mundo fica na América do Norte, mas faz parte de um pequeno reino europe",
                 "publishedAt": "2026-12-12",
-                "views": 1284,
-                "likes": 57,
+                "views": 1285,
+                "likes": 58,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/Dg2o1bePidh/"
               },
@@ -160,8 +160,8 @@
                 "id": "18384552667214311",
                 "title": "Em 334 a.C., um jovem rei macedônio de apenas 22 anos cruzou o Estreito de Dardanelos à fr",
                 "publishedAt": "2026-12-06",
-                "views": 1201,
-                "likes": 69,
+                "views": 1202,
+                "likes": 70,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DgnJEvmADnO/"
               },
@@ -169,8 +169,8 @@
                 "id": "18142975192647082",
                 "title": "Em 1954, o Vietnã foi dividido no Paralelo 17 entre um Norte comunista liderado por Ho Chi",
                 "publishedAt": "2026-12-08",
-                "views": 1188,
-                "likes": 50,
+                "views": 1189,
+                "likes": 51,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dgr_MyLBSu7/"
               },
@@ -178,14 +178,14 @@
                 "id": "17915150988301602",
                 "title": "Em 1337, a disputa pela coroa francesa e por territórios estratégicos como a Aquitânia e F",
                 "publishedAt": "2026-12-07",
-                "views": 1155,
-                "likes": 37,
+                "views": 1156,
+                "likes": 38,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DgpZEBeTiHE/"
               }
             ],
             "note": "",
-            "syncedAt": "17/12/2026 09:04"
+            "syncedAt": "17/12/2026 09:07"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -261,7 +261,7 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "17/12/2026 09:04"
+            "syncedAt": "17/12/2026 09:07"
           }
         }
       },
@@ -307,17 +307,17 @@
       "format": "9:16 Full HD · 30fps",
       "voiceSystem": "Voz Mestre (173 WPM · -14.0 LUFS)",
       "voiceShort": "173 WPM",
-      "videosReady": 7,
-      "totalDurationSec": 688.6,
-      "queueDone": 7,
+      "videosReady": 8,
+      "totalDurationSec": 817.4,
+      "queueDone": 8,
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "17/12/2026 às 09:04",
+        "collectedAt": "17/12/2026 às 09:07",
         "totals": {
           "followers": 31,
-          "views": 16371,
-          "likes": 584,
+          "views": 16384,
+          "likes": 588,
           "comments": 10,
           "posts": 19,
           "onlineCount": 3,
@@ -331,7 +331,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 25,
-            "views": 10810,
+            "views": 10819,
             "likes": 293,
             "comments": 6,
             "posts": 8,
@@ -391,7 +391,7 @@
                 "url": "https://www.youtube.com/watch?v=2cH6pfMoHzI"
               }
             ],
-            "syncedAt": "17/12/2026 09:04"
+            "syncedAt": "17/12/2026 09:07"
           },
           "instagram": {
             "platform": "instagram",
@@ -400,8 +400,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 4,
-            "views": 4639,
-            "likes": 249,
+            "views": 4643,
+            "likes": 253,
             "comments": 1,
             "posts": 8,
             "topContent": [
@@ -445,8 +445,8 @@
                 "id": "18137862064818522",
                 "title": "📌 Você nunca ouviu a sua própria voz do jeito que o resto do mundo escuta.",
                 "publishedAt": "2026-12-09",
-                "views": 145,
-                "likes": 7,
+                "views": 146,
+                "likes": 8,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DgtYkQ2oPhI/"
               },
@@ -461,7 +461,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "17/12/2026 09:04"
+            "syncedAt": "17/12/2026 09:07"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -507,7 +507,7 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "17/12/2026 09:04"
+            "syncedAt": "17/12/2026 09:07"
           }
         }
       },
@@ -564,11 +564,11 @@
       "queueTotal": 21,
       "queueLabel": "6/21 dez (1/dia)",
       "social": {
-        "collectedAt": "17/12/2026 às 09:04",
+        "collectedAt": "17/12/2026 às 09:07",
         "totals": {
           "followers": 11,
-          "views": 3420,
-          "likes": 133,
+          "views": 3432,
+          "likes": 136,
           "comments": 1,
           "posts": 11,
           "onlineCount": 3,
@@ -582,8 +582,8 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 6,
-            "views": 2936,
-            "likes": 94,
+            "views": 2941,
+            "likes": 95,
             "comments": 1,
             "posts": 5,
             "topContent": [
@@ -627,13 +627,13 @@
                 "id": "zCBhk4SPGaQ",
                 "title": "Nova Escala 5x2: o que muda no trabalho e no salário? #shorts #escala5x2 #fatosnalousa",
                 "publishedAt": "2026-12-17",
-                "views": 1,
-                "likes": 0,
+                "views": 6,
+                "likes": 1,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=zCBhk4SPGaQ"
               }
             ],
-            "syncedAt": "17/12/2026 09:04"
+            "syncedAt": "17/12/2026 09:07"
           },
           "instagram": {
             "platform": "instagram",
@@ -642,8 +642,8 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 4,
-            "views": 481,
-            "likes": 36,
+            "views": 488,
+            "likes": 38,
             "comments": 0,
             "posts": 5,
             "topContent": [
@@ -687,14 +687,14 @@
                 "id": "17983651026177381",
                 "title": "🖍️ Nova Escala 5x2: o que muda no trabalho e no salário?",
                 "publishedAt": "2026-12-17",
-                "views": 0,
-                "likes": 2,
+                "views": 7,
+                "likes": 4,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhDIWTRTLBv/"
               }
             ],
             "note": "",
-            "syncedAt": "17/12/2026 09:04"
+            "syncedAt": "17/12/2026 09:07"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -720,7 +720,7 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "17/12/2026 09:04"
+            "syncedAt": "17/12/2026 09:07"
           }
         }
       },
