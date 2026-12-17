@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-17T09:20:07",
-  "updatedAtLabel": "17/12/2026 às 09:20",
+  "updatedAt": "2026-12-17T09:50:07",
+  "updatedAtLabel": "17/12/2026 às 09:50",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-17T09:49:49",
-    "nextSyncLabel": "09:49",
+    "nextSyncAt": "2026-12-17T10:19:19",
+    "nextSyncLabel": "10:19",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 38253,
-    "followers": 133,
-    "likes": 1646,
+    "views": 38773,
+    "followers": 136,
+    "likes": 1664,
     "comments": 18,
     "onlineApis": 9
   },
@@ -39,11 +39,11 @@
       "queueLabel": "32/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "17/12/2026 às 09:19",
+        "collectedAt": "17/12/2026 às 09:49",
         "totals": {
           "followers": 90,
-          "views": 18280,
-          "likes": 914,
+          "views": 18297,
+          "likes": 915,
           "comments": 7,
           "posts": 56,
           "onlineCount": 3,
@@ -57,8 +57,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 21,
-            "views": 6346,
-            "likes": 241,
+            "views": 6358,
+            "likes": 242,
             "comments": 0,
             "posts": 32,
             "topContent": [
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=rT9Ya3xyYBY"
               }
             ],
-            "syncedAt": "17/12/2026 09:19",
-            "apiOkAt": "2026-12-17T09:19:42"
+            "syncedAt": "17/12/2026 09:49",
+            "apiOkAt": "2026-12-17T09:49:43"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,7 +127,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 53,
-            "views": 10299,
+            "views": 10304,
             "likes": 531,
             "comments": 1,
             "posts": 15,
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "17/12/2026 09:19",
-            "apiOkAt": "2026-12-17T09:19:42",
+            "syncedAt": "17/12/2026 09:49",
+            "apiOkAt": "2026-12-17T09:49:43",
             "publicCheck": {
               "followers": 52,
               "likes": null,
               "posts": 15,
               "views": null,
-              "checkedAt": "17/12/2026 09:20"
+              "checkedAt": "17/12/2026 09:50"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "17/12/2026 09:19",
-            "apiOkAt": "2026-12-17T09:19:42",
+            "syncedAt": "17/12/2026 09:49",
+            "apiOkAt": "2026-12-17T09:49:43",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "17/12/2026 09:20"
+              "checkedAt": "17/12/2026 09:50"
             }
           }
         }
@@ -332,11 +332,11 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "17/12/2026 às 09:19",
+        "collectedAt": "17/12/2026 às 09:49",
         "totals": {
-          "followers": 32,
-          "views": 16512,
-          "likes": 593,
+          "followers": 34,
+          "views": 16907,
+          "likes": 607,
           "comments": 10,
           "posts": 19,
           "onlineCount": 3,
@@ -349,9 +349,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
-            "followers": 26,
-            "views": 10946,
-            "likes": 298,
+            "followers": 28,
+            "views": 11223,
+            "likes": 311,
             "comments": 6,
             "posts": 8,
             "topContent": [
@@ -410,8 +410,8 @@
                 "url": "https://www.youtube.com/watch?v=2cH6pfMoHzI"
               }
             ],
-            "syncedAt": "17/12/2026 09:19",
-            "apiOkAt": "2026-12-17T09:19:42"
+            "syncedAt": "17/12/2026 09:49",
+            "apiOkAt": "2026-12-17T09:49:43"
           },
           "instagram": {
             "platform": "instagram",
@@ -420,8 +420,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 4,
-            "views": 4644,
-            "likes": 253,
+            "views": 4762,
+            "likes": 254,
             "comments": 1,
             "posts": 8,
             "topContent": [
@@ -471,24 +471,24 @@
                 "url": "https://www.instagram.com/reel/DgtYkQ2oPhI/"
               },
               {
-                "id": "18108719138456213",
-                "title": "📄 POR QUE O POLVO TEM 3 CORAÇÕES (E UM DELES PARA QUANDO ELE NADA)?",
-                "publishedAt": "2026-12-14",
-                "views": 19,
-                "likes": 4,
+                "id": "18135850400498055",
+                "title": "📄 Como a girafa bebe água sem desmaiar?",
+                "publishedAt": "2026-12-17",
+                "views": 122,
+                "likes": 5,
                 "comments": 0,
-                "url": "https://www.instagram.com/reel/Dg7msnoAOyR/"
+                "url": "https://www.instagram.com/reel/DhDIV-7uSzo/"
               }
             ],
             "note": "",
-            "syncedAt": "17/12/2026 09:19",
-            "apiOkAt": "2026-12-17T09:19:42",
+            "syncedAt": "17/12/2026 09:49",
+            "apiOkAt": "2026-12-17T09:49:43",
             "publicCheck": {
               "followers": 4,
               "likes": null,
               "posts": 8,
               "views": null,
-              "checkedAt": "17/12/2026 09:20"
+              "checkedAt": "17/12/2026 09:50"
             }
           },
           "tiktok": {
@@ -535,14 +535,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "17/12/2026 09:19",
-            "apiOkAt": "2026-12-17T09:19:42",
+            "syncedAt": "17/12/2026 09:49",
+            "apiOkAt": "2026-12-17T09:49:43",
             "publicCheck": {
               "followers": 2,
               "likes": 42,
               "posts": 3,
               "views": null,
-              "checkedAt": "17/12/2026 09:20"
+              "checkedAt": "17/12/2026 09:50"
             }
           }
         }
@@ -600,11 +600,11 @@
       "queueTotal": 21,
       "queueLabel": "6/21 dez (1/dia)",
       "social": {
-        "collectedAt": "17/12/2026 às 09:19",
+        "collectedAt": "17/12/2026 às 09:49",
         "totals": {
-          "followers": 11,
-          "views": 3461,
-          "likes": 139,
+          "followers": 12,
+          "views": 3569,
+          "likes": 142,
           "comments": 1,
           "posts": 11,
           "onlineCount": 3,
@@ -618,8 +618,8 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 6,
-            "views": 2969,
-            "likes": 98,
+            "views": 3063,
+            "likes": 101,
             "comments": 1,
             "posts": 5,
             "topContent": [
@@ -654,8 +654,8 @@
                 "id": "zCBhk4SPGaQ",
                 "title": "Nova Escala 5x2: o que muda no trabalho e no salário? #shorts #escala5x2 #fatosnalousa",
                 "publishedAt": "2026-12-17",
-                "views": 34,
-                "likes": 4,
+                "views": 128,
+                "likes": 7,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=zCBhk4SPGaQ"
               },
@@ -669,8 +669,8 @@
                 "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
               }
             ],
-            "syncedAt": "17/12/2026 09:19",
-            "apiOkAt": "2026-12-17T09:19:42"
+            "syncedAt": "17/12/2026 09:49",
+            "apiOkAt": "2026-12-17T09:49:43"
           },
           "instagram": {
             "platform": "instagram",
@@ -679,7 +679,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 4,
-            "views": 489,
+            "views": 502,
             "likes": 38,
             "comments": 0,
             "posts": 5,
@@ -715,7 +715,7 @@
                 "id": "18588676618078281",
                 "title": "🖍️ Por que sua mente trava no que não terminou? O Efeito Zeigarnik explicado na lousa",
                 "publishedAt": "2026-12-16",
-                "views": 30,
+                "views": 32,
                 "likes": 5,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhA1e80QeTN/"
@@ -724,15 +724,15 @@
                 "id": "17983651026177381",
                 "title": "🖍️ Nova Escala 5x2: o que muda no trabalho e no salário?",
                 "publishedAt": "2026-12-17",
-                "views": 7,
+                "views": 18,
                 "likes": 4,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhDIWTRTLBv/"
               }
             ],
             "note": "",
-            "syncedAt": "17/12/2026 09:19",
-            "apiOkAt": "2026-12-17T09:19:42"
+            "syncedAt": "17/12/2026 09:49",
+            "apiOkAt": "2026-12-17T09:49:43"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -740,8 +740,8 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 1,
-            "views": 3,
+            "followers": 2,
+            "views": 4,
             "likes": 3,
             "comments": 0,
             "shares": 0,
@@ -751,15 +751,15 @@
                 "id": "7718872302523256071",
                 "title": "✏️ Já reparou que, quando você era criança, um ano parecia durar uma eternidade — e hoje d",
                 "publishedAt": "2026-12-13",
-                "views": 3,
+                "views": 4,
                 "likes": 3,
                 "comments": 0,
                 "shares": 0,
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "17/12/2026 09:19",
-            "apiOkAt": "2026-12-17T09:19:42"
+            "syncedAt": "17/12/2026 09:49",
+            "apiOkAt": "2026-12-17T09:49:43"
           }
         }
       },
