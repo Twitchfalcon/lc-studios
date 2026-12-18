@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-18T18:50:12",
-  "updatedAtLabel": "18/12/2026 às 18:50",
+  "updatedAt": "2026-12-18T19:20:16",
+  "updatedAtLabel": "18/12/2026 às 19:20",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-18T19:19:19",
-    "nextSyncLabel": "19:19",
+    "nextSyncAt": "2026-12-18T19:49:49",
+    "nextSyncLabel": "19:49",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,11 +17,11 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 46353,
-    "followers": 150,
-    "likes": 1973,
-    "comments": 22,
-    "onlineApis": 9
+    "views": 32975,
+    "followers": 117,
+    "likes": 1628,
+    "comments": 14,
+    "onlineApis": 8
   },
   "channels": [
     {
@@ -39,10 +39,10 @@
       "queueLabel": "33/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "18/12/2026 às 18:49",
+        "collectedAt": "18/12/2026 às 19:19",
         "totals": {
           "followers": 93,
-          "views": 18674,
+          "views": 18675,
           "likes": 933,
           "comments": 7,
           "posts": 58,
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "18/12/2026 18:49",
-            "apiOkAt": "2026-12-18T18:49:47"
+            "syncedAt": "18/12/2026 19:19",
+            "apiOkAt": "2026-12-18T19:19:51"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,7 +127,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 55,
-            "views": 10544,
+            "views": 10545,
             "likes": 542,
             "comments": 1,
             "posts": 16,
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "18/12/2026 18:49",
-            "apiOkAt": "2026-12-18T18:49:47",
+            "syncedAt": "18/12/2026 19:19",
+            "apiOkAt": "2026-12-18T19:19:51",
             "publicCheck": {
               "followers": 54,
               "likes": null,
               "posts": 16,
               "views": null,
-              "checkedAt": "18/12/2026 18:50"
+              "checkedAt": "18/12/2026 19:20"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "18/12/2026 18:49",
-            "apiOkAt": "2026-12-18T18:49:47",
+            "syncedAt": "18/12/2026 19:19",
+            "apiOkAt": "2026-12-18T19:19:51",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "18/12/2026 18:50"
+              "checkedAt": "18/12/2026 19:20"
             }
           }
         }
@@ -332,88 +332,22 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "18/12/2026 às 18:49",
+        "collectedAt": "18/12/2026 às 19:19",
         "totals": {
-          "followers": 39,
-          "views": 21696,
-          "likes": 840,
-          "comments": 12,
-          "posts": 21,
-          "onlineCount": 3,
+          "followers": 6,
+          "views": 8288,
+          "likes": 495,
+          "comments": 4,
+          "posts": 12,
+          "onlineCount": 2,
           "publicCount": 0
         },
         "platforms": {
           "youtube": {
             "platform": "youtube",
-            "status": "online",
-            "statusLabel": "API Online (último dado)",
-            "accountName": "Fatos em Papel",
-            "handle": "@fatosempapell",
-            "followers": 33,
-            "views": 13409,
-            "likes": 345,
-            "comments": 8,
-            "posts": 9,
-            "topContent": [
-              {
-                "id": "s8Upoo8gkQw",
-                "title": "Por que o flamingo nasce cinza?",
-                "publishedAt": "2026-12-11",
-                "views": 2982,
-                "likes": 58,
-                "comments": 2,
-                "url": "https://www.youtube.com/watch?v=s8Upoo8gkQw"
-              },
-              {
-                "id": "fR3rpkUxeeY",
-                "title": "Por que o bocejo contagia?",
-                "publishedAt": "2026-12-15",
-                "views": 1496,
-                "likes": 67,
-                "comments": 3,
-                "url": "https://www.youtube.com/watch?v=fR3rpkUxeeY"
-              },
-              {
-                "id": "0Ygu2yL1uCA",
-                "title": "Como a girafa bebe água sem desmaiar? #shorts #curiosidades #girafa #natureza #animais #ciencia",
-                "publishedAt": "2026-12-17",
-                "views": 1383,
-                "likes": 35,
-                "comments": 2,
-                "url": "https://www.youtube.com/watch?v=0Ygu2yL1uCA"
-              },
-              {
-                "id": "o7acUerslng",
-                "title": "Por que o dedo enruga na água?",
-                "publishedAt": "2026-12-12",
-                "views": 1323,
-                "likes": 44,
-                "comments": 0,
-                "url": "https://www.youtube.com/watch?v=o7acUerslng"
-              },
-              {
-                "id": "LM1KJs5HLVw",
-                "title": "Por que o pão endurece ainda mais rápido na geladeira?",
-                "publishedAt": "2026-12-16",
-                "views": 1307,
-                "likes": 29,
-                "comments": 1,
-                "url": "https://www.youtube.com/watch?v=LM1KJs5HLVw"
-              },
-              {
-                "id": "BSIHeAtjvBU",
-                "title": "Para que serve o furo da tampa da caneta?",
-                "publishedAt": "2026-12-13",
-                "views": 1303,
-                "likes": 33,
-                "comments": 0,
-                "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
-              }
-            ],
-            "syncedAt": "18/12/2026 12:49",
-            "apiOkAt": "2026-12-18T12:49:56",
-            "stale": true,
-            "note": "A API falhou às 18:49; mostrando os números da última leitura (12:49). Motivo: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+            "status": "error",
+            "statusLabel": "Erro na API",
+            "note": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
           },
           "instagram": {
             "platform": "instagram",
@@ -422,7 +356,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 4,
-            "views": 7365,
+            "views": 7366,
             "likes": 453,
             "comments": 1,
             "posts": 9,
@@ -440,7 +374,7 @@
                 "id": "18356511574250400",
                 "title": "📄 O que acontece quando o pé 'formiga'?",
                 "publishedAt": "2026-12-18",
-                "views": 1453,
+                "views": 1454,
                 "likes": 110,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhFtbZ1hu2-/"
@@ -483,14 +417,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "18/12/2026 18:49",
-            "apiOkAt": "2026-12-18T18:49:47",
+            "syncedAt": "18/12/2026 19:19",
+            "apiOkAt": "2026-12-18T19:19:51",
             "publicCheck": {
               "followers": 4,
               "likes": null,
               "posts": 9,
               "views": null,
-              "checkedAt": "18/12/2026 18:50"
+              "checkedAt": "18/12/2026 19:20"
             }
           },
           "tiktok": {
@@ -537,14 +471,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "18/12/2026 18:49",
-            "apiOkAt": "2026-12-18T18:49:47",
+            "syncedAt": "18/12/2026 19:19",
+            "apiOkAt": "2026-12-18T19:19:51",
             "publicCheck": {
               "followers": 2,
               "likes": 42,
               "posts": 3,
               "views": null,
-              "checkedAt": "18/12/2026 18:50"
+              "checkedAt": "18/12/2026 19:20"
             }
           }
         }
@@ -602,10 +536,10 @@
       "queueTotal": 21,
       "queueLabel": "7/21 dez (1/dia)",
       "social": {
-        "collectedAt": "18/12/2026 às 18:49",
+        "collectedAt": "18/12/2026 às 19:19",
         "totals": {
           "followers": 18,
-          "views": 5983,
+          "views": 6012,
           "likes": 200,
           "comments": 3,
           "posts": 13,
@@ -620,7 +554,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 12,
-            "views": 5105,
+            "views": 5133,
             "likes": 147,
             "comments": 3,
             "posts": 6,
@@ -629,7 +563,7 @@
                 "id": "zCBhk4SPGaQ",
                 "title": "Nova Escala 5x2: o que muda no trabalho e no salário? #shorts #escala5x2 #fatosnalousa",
                 "publishedAt": "2026-12-17",
-                "views": 1678,
+                "views": 1706,
                 "likes": 37,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=zCBhk4SPGaQ"
@@ -680,8 +614,8 @@
                 "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
               }
             ],
-            "syncedAt": "18/12/2026 18:49",
-            "apiOkAt": "2026-12-18T18:49:47"
+            "syncedAt": "18/12/2026 19:19",
+            "apiOkAt": "2026-12-18T19:19:51"
           },
           "instagram": {
             "platform": "instagram",
@@ -690,7 +624,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 4,
-            "views": 874,
+            "views": 875,
             "likes": 50,
             "comments": 0,
             "posts": 6,
@@ -699,7 +633,7 @@
                 "id": "17983592478179305",
                 "title": "🖍️ Regra 80/20: por que poucas ações rendem quase tudo",
                 "publishedAt": "2026-12-18",
-                "views": 276,
+                "views": 277,
                 "likes": 11,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhFtsD6PuVv/"
@@ -751,8 +685,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "18/12/2026 18:49",
-            "apiOkAt": "2026-12-18T18:49:47"
+            "syncedAt": "18/12/2026 19:19",
+            "apiOkAt": "2026-12-18T19:19:51"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -778,8 +712,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "18/12/2026 18:49",
-            "apiOkAt": "2026-12-18T18:49:47"
+            "syncedAt": "18/12/2026 19:19",
+            "apiOkAt": "2026-12-18T19:19:51"
           }
         }
       },
