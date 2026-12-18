@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-18T17:50:22",
-  "updatedAtLabel": "18/12/2026 às 17:50",
+  "updatedAt": "2026-12-18T18:20:17",
+  "updatedAtLabel": "18/12/2026 às 18:20",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-18T18:19:19",
-    "nextSyncLabel": "18:19",
+    "nextSyncAt": "2026-12-18T18:49:49",
+    "nextSyncLabel": "18:49",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,7 +17,7 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 46347,
+    "views": 46352,
     "followers": 150,
     "likes": 1973,
     "comments": 22,
@@ -39,10 +39,10 @@
       "queueLabel": "33/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "18/12/2026 às 17:49",
+        "collectedAt": "18/12/2026 às 18:19",
         "totals": {
           "followers": 93,
-          "views": 18672,
+          "views": 18674,
           "likes": 933,
           "comments": 7,
           "posts": 58,
@@ -57,7 +57,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 22,
-            "views": 6487,
+            "views": 6489,
             "likes": 249,
             "comments": 0,
             "posts": 33,
@@ -99,6 +99,15 @@
                 "url": "https://www.youtube.com/watch?v=x8ZeIDHo1g0"
               },
               {
+                "id": "rT9Ya3xyYBY",
+                "title": "Primeira Guerra Mundial (1914-1918) #curiosidades #guerra #primeiraguerramundial",
+                "publishedAt": "2026-12-04",
+                "views": 340,
+                "likes": 12,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=rT9Ya3xyYBY"
+              },
+              {
                 "id": "pTXiKO31Vi4",
                 "title": "Como surgiu o Império Romano",
                 "publishedAt": "2026-12-06",
@@ -106,19 +115,10 @@
                 "likes": 20,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
-              },
-              {
-                "id": "rT9Ya3xyYBY",
-                "title": "Primeira Guerra Mundial (1914-1918) #curiosidades #guerra #primeiraguerramundial",
-                "publishedAt": "2026-12-04",
-                "views": 338,
-                "likes": 12,
-                "comments": 0,
-                "url": "https://www.youtube.com/watch?v=rT9Ya3xyYBY"
               }
             ],
-            "syncedAt": "18/12/2026 17:49",
-            "apiOkAt": "2026-12-18T17:49:58"
+            "syncedAt": "18/12/2026 18:19",
+            "apiOkAt": "2026-12-18T18:19:53"
           },
           "instagram": {
             "platform": "instagram",
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "18/12/2026 17:49",
-            "apiOkAt": "2026-12-18T17:49:58",
+            "syncedAt": "18/12/2026 18:19",
+            "apiOkAt": "2026-12-18T18:19:53",
             "publicCheck": {
               "followers": 54,
               "likes": null,
               "posts": 16,
               "views": null,
-              "checkedAt": "18/12/2026 17:50"
+              "checkedAt": "18/12/2026 18:20"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "18/12/2026 17:49",
-            "apiOkAt": "2026-12-18T17:49:58",
+            "syncedAt": "18/12/2026 18:19",
+            "apiOkAt": "2026-12-18T18:19:53",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "18/12/2026 17:50"
+              "checkedAt": "18/12/2026 18:20"
             }
           }
         }
@@ -332,10 +332,10 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "18/12/2026 às 17:49",
+        "collectedAt": "18/12/2026 às 18:19",
         "totals": {
           "followers": 39,
-          "views": 21694,
+          "views": 21695,
           "likes": 840,
           "comments": 12,
           "posts": 21,
@@ -413,7 +413,7 @@
             "syncedAt": "18/12/2026 12:49",
             "apiOkAt": "2026-12-18T12:49:56",
             "stale": true,
-            "note": "A API falhou às 17:49; mostrando os números da última leitura (12:49). Motivo: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+            "note": "A API falhou às 18:19; mostrando os números da última leitura (12:49). Motivo: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
           },
           "instagram": {
             "platform": "instagram",
@@ -422,7 +422,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 4,
-            "views": 7363,
+            "views": 7364,
             "likes": 453,
             "comments": 1,
             "posts": 9,
@@ -440,7 +440,7 @@
                 "id": "18356511574250400",
                 "title": "📄 O que acontece quando o pé 'formiga'?",
                 "publishedAt": "2026-12-18",
-                "views": 1451,
+                "views": 1452,
                 "likes": 110,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhFtbZ1hu2-/"
@@ -483,14 +483,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "18/12/2026 17:49",
-            "apiOkAt": "2026-12-18T17:49:58",
+            "syncedAt": "18/12/2026 18:19",
+            "apiOkAt": "2026-12-18T18:19:53",
             "publicCheck": {
               "followers": 4,
               "likes": null,
               "posts": 9,
               "views": null,
-              "checkedAt": "18/12/2026 17:50"
+              "checkedAt": "18/12/2026 18:20"
             }
           },
           "tiktok": {
@@ -537,14 +537,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "18/12/2026 17:49",
-            "apiOkAt": "2026-12-18T17:49:58",
+            "syncedAt": "18/12/2026 18:19",
+            "apiOkAt": "2026-12-18T18:19:53",
             "publicCheck": {
               "followers": 2,
               "likes": 42,
               "posts": 3,
               "views": null,
-              "checkedAt": "18/12/2026 17:50"
+              "checkedAt": "18/12/2026 18:20"
             }
           }
         }
@@ -602,10 +602,10 @@
       "queueTotal": 21,
       "queueLabel": "7/21 dez (1/dia)",
       "social": {
-        "collectedAt": "18/12/2026 às 17:49",
+        "collectedAt": "18/12/2026 às 18:19",
         "totals": {
           "followers": 18,
-          "views": 5981,
+          "views": 5983,
           "likes": 200,
           "comments": 3,
           "posts": 13,
@@ -620,7 +620,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 12,
-            "views": 5103,
+            "views": 5105,
             "likes": 147,
             "comments": 3,
             "posts": 6,
@@ -665,7 +665,7 @@
                 "id": "qKY1A7Lyu-A",
                 "title": "Regra 80/20: por que poucas ações rendem quase tudo #shorts #pareto #fatosnalousa",
                 "publishedAt": "2026-12-18",
-                "views": 345,
+                "views": 347,
                 "likes": 7,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=qKY1A7Lyu-A"
@@ -680,8 +680,8 @@
                 "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
               }
             ],
-            "syncedAt": "18/12/2026 17:49",
-            "apiOkAt": "2026-12-18T17:49:58"
+            "syncedAt": "18/12/2026 18:19",
+            "apiOkAt": "2026-12-18T18:19:53"
           },
           "instagram": {
             "platform": "instagram",
@@ -751,8 +751,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "18/12/2026 17:49",
-            "apiOkAt": "2026-12-18T17:49:58"
+            "syncedAt": "18/12/2026 18:19",
+            "apiOkAt": "2026-12-18T18:19:53"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -778,8 +778,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "18/12/2026 17:49",
-            "apiOkAt": "2026-12-18T17:49:58"
+            "syncedAt": "18/12/2026 18:19",
+            "apiOkAt": "2026-12-18T18:19:53"
           }
         }
       },
