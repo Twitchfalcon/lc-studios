@@ -1,13 +1,13 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-18T09:09:12",
+  "updatedAt": "2026-12-18T09:09:52",
   "updatedAtLabel": "18/12/2026 às 09:09",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-18T09:39:12",
+    "nextSyncAt": "2026-12-18T09:39:52",
     "nextSyncLabel": "09:39"
   },
   "infra": {
@@ -15,9 +15,9 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 42854,
+    "views": 42870,
     "followers": 143,
-    "likes": 1818,
+    "likes": 1819,
     "comments": 22,
     "onlineApis": 9
   },
@@ -37,7 +37,7 @@
       "queueLabel": "33/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "18/12/2026 às 09:08",
+        "collectedAt": "18/12/2026 às 09:09",
         "totals": {
           "followers": 91,
           "views": 18486,
@@ -115,7 +115,7 @@
                 "url": "https://www.youtube.com/watch?v=rT9Ya3xyYBY"
               }
             ],
-            "syncedAt": "18/12/2026 09:08"
+            "syncedAt": "18/12/2026 09:09"
           },
           "instagram": {
             "platform": "instagram",
@@ -185,7 +185,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "18/12/2026 09:08"
+            "syncedAt": "18/12/2026 09:09"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -261,7 +261,7 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "18/12/2026 09:08"
+            "syncedAt": "18/12/2026 09:09"
           }
         }
       },
@@ -316,8 +316,8 @@
         "collectedAt": "18/12/2026 às 09:09",
         "totals": {
           "followers": 35,
-          "views": 19055,
-          "likes": 713,
+          "views": 19071,
+          "likes": 714,
           "comments": 12,
           "posts": 21,
           "onlineCount": 3,
@@ -331,8 +331,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 29,
-            "views": 12224,
-            "likes": 328,
+            "views": 12240,
+            "likes": 329,
             "comments": 8,
             "posts": 9,
             "topContent": [
@@ -391,7 +391,7 @@
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
               }
             ],
-            "syncedAt": "18/12/2026 09:08"
+            "syncedAt": "18/12/2026 09:09"
           },
           "instagram": {
             "platform": "instagram",
