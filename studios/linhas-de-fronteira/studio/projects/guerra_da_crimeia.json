@@ -1,0 +1,2483 @@
+{
+  "id": "guerra_da_crimeia",
+  "title": "Guerra da Crimeia (1853-1856)",
+  "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+  "duration": 134.72,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitles": {
+    "enabled": true
+  },
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#F5F0E4",
+    "land": "#E3DAC4",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "Belém, 1852. Católicos e ortodoxos brigam pelas chaves da Igreja da Natividade. Em Constantinopla, o sultão otomano favorece a França. Do norte, o czar exige proteger todos os ortodoxos do império. Recusado, em julho de 1853, suas tropas cruzam o rio Prut e ocupam a Moldávia e a Valáquia. Ali, no Danúbio, a fé vira pretexto. Nicolau Primeiro queria o Mar Negro e os estreitos que levam ao Mediterrâneo. Os otomanos declaram guerra. E do outro lado do mar, em Sevastopol, a frota russa iça as velas. De Sevastopol, os navios descem o mar até Sinope, na costa da Turquia. Em novembro de 1853, em poucas horas, a frota otomana arde inteira. Cerca de três mil marinheiros morrem. A notícia corre até Londres e Paris. Temendo uma Rússia dona dos estreitos, britânicos e franceses entram na guerra: suas frotas cruzam o Mediterrâneo, os Dardanelos e o Bósforo até Varna. Pressionados, os russos recuam do Danúbio. De Varna, a expedição cruza o mar rumo à Crimeia, desembarca perto de Eupatória, vence no rio Alma e desce até cercar Sevastopol. Em Balaclava e Inkerman, os russos tentam romper o cerco. Fracassam. Em setembro de 1855, os franceses tomam a fortaleza de Malakoff, e Sevastopol cai. Abrindo o mapa, o custo aparece: mais de meio milhão de mortos, a maioria por cólera, tifo e frio. Em Scutari, diante de Constantinopla, Florence Nightingale reinventa a enfermagem. Longe dali, em Paris, o tratado de março de 1856 encerra a guerra. O Mar Negro fica proibido a frotas de guerra, e a Rússia, humilhada, se vê forçada a se modernizar. Assim terminou a Guerra da Crimeia: uma briga por chaves de igreja que redesenhou a Europa. Siga o canal para mais grandes guerras explicadas no mapa.",
+    "voice": "pt-BR-AntonioNeural",
+    "rate": "+0%",
+    "pitch": "-2Hz",
+    "leadIn": 0.65,
+    "autoDuration": true,
+    "segments": [
+      {
+        "id": "cap1_estopim",
+        "start": 0.65,
+        "rate": "+0%",
+        "text": "Belém, 1852. Católicos e ortodoxos brigam pelas chaves da Igreja da Natividade. Em Constantinopla, o sultão otomano favorece a França. Do norte, o czar exige proteger todos os ortodoxos do império. Recusado, em julho de 1853, suas tropas cruzam o rio Prut e ocupam a Moldávia e a Valáquia."
+      },
+      {
+        "id": "cap2_virada",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Ali, no Danúbio, a fé vira pretexto. Nicolau Primeiro queria o Mar Negro e os estreitos que levam ao Mediterrâneo. Os otomanos declaram guerra. E do outro lado do mar, em Sevastopol, a frota russa iça as velas."
+      },
+      {
+        "id": "cap3_sinope",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "De Sevastopol, os navios descem o mar até Sinope, na costa da Turquia. Em novembro de 1853, em poucas horas, a frota otomana arde inteira. Cerca de três mil marinheiros morrem."
+      },
+      {
+        "id": "cap4_aliados",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "A notícia corre até Londres e Paris. Temendo uma Rússia dona dos estreitos, britânicos e franceses entram na guerra: suas frotas cruzam o Mediterrâneo, os Dardanelos e o Bósforo até Varna. Pressionados, os russos recuam do Danúbio."
+      },
+      {
+        "id": "cap5_sevastopol",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "De Varna, a expedição cruza o mar rumo à Crimeia, desembarca perto de Eupatória, vence no rio Alma e desce até cercar Sevastopol. Em Balaclava e Inkerman, os russos tentam romper o cerco. Fracassam. Em setembro de 1855, os franceses tomam a fortaleza de Malakoff, e Sevastopol cai."
+      },
+      {
+        "id": "cap6_impacto",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Abrindo o mapa, o custo aparece: mais de meio milhão de mortos, a maioria por cólera, tifo e frio. Em Scutari, diante de Constantinopla, Florence Nightingale reinventa a enfermagem."
+      },
+      {
+        "id": "cap7_conclusao",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Longe dali, em Paris, o tratado de março de 1856 encerra a guerra. O Mar Negro fica proibido a frotas de guerra, e a Rússia, humilhada, se vê forçada a se modernizar. Assim terminou a Guerra da Crimeia: uma briga por chaves de igreja que redesenhou a Europa. Siga o canal para mais grandes guerras explicadas no mapa."
+      }
+    ],
+    "audioFile": "assets/audio/guerra_da_crimeia_narration.mp3",
+    "mixAudioFile": "assets/audio/guerra_da_crimeia_mix.mp3",
+    "voiceEnd": 131.571,
+    "wordTimings": [
+      {
+        "word": "Belém",
+        "start": 0.75,
+        "end": 1.175
+      },
+      {
+        "word": "1852",
+        "start": 1.4,
+        "end": 3.3
+      },
+      {
+        "word": "Católicos",
+        "start": 4.163,
+        "end": 4.788
+      },
+      {
+        "word": "e",
+        "start": 4.8,
+        "end": 4.913
+      },
+      {
+        "word": "ortodoxos",
+        "start": 4.925,
+        "end": 5.613
+      },
+      {
+        "word": "brigam",
+        "start": 5.625,
+        "end": 5.987
+      },
+      {
+        "word": "pelas",
+        "start": 6.0,
+        "end": 6.287
+      },
+      {
+        "word": "chaves",
+        "start": 6.3,
+        "end": 6.7
+      },
+      {
+        "word": "da",
+        "start": 6.712,
+        "end": 6.85
+      },
+      {
+        "word": "Igreja",
+        "start": 6.863,
+        "end": 7.275
+      },
+      {
+        "word": "da",
+        "start": 7.288,
+        "end": 7.363
+      },
+      {
+        "word": "Natividade",
+        "start": 7.375,
+        "end": 8.112
+      },
+      {
+        "word": "Em",
+        "start": 8.975,
+        "end": 9.162
+      },
+      {
+        "word": "Constantinopla",
+        "start": 9.175,
+        "end": 10.062
+      },
+      {
+        "word": "o",
+        "start": 10.338,
+        "end": 10.412
+      },
+      {
+        "word": "sultão",
+        "start": 10.425,
+        "end": 10.788
+      },
+      {
+        "word": "otomano",
+        "start": 10.8,
+        "end": 11.3
+      },
+      {
+        "word": "favorece",
+        "start": 11.312,
+        "end": 11.85
+      },
+      {
+        "word": "a",
+        "start": 11.863,
+        "end": 11.913
+      },
+      {
+        "word": "França",
+        "start": 11.925,
+        "end": 12.375
+      },
+      {
+        "word": "Do",
+        "start": 13.238,
+        "end": 13.413
+      },
+      {
+        "word": "norte",
+        "start": 13.425,
+        "end": 13.863
+      },
+      {
+        "word": "o",
+        "start": 14.125,
+        "end": 14.2
+      },
+      {
+        "word": "czar",
+        "start": 14.212,
+        "end": 14.638
+      },
+      {
+        "word": "exige",
+        "start": 14.65,
+        "end": 15.062
+      },
+      {
+        "word": "proteger",
+        "start": 15.075,
+        "end": 15.575
+      },
+      {
+        "word": "todos",
+        "start": 15.588,
+        "end": 15.912
+      },
+      {
+        "word": "os",
+        "start": 15.925,
+        "end": 16.013
+      },
+      {
+        "word": "ortodoxos",
+        "start": 16.025,
+        "end": 16.763
+      },
+      {
+        "word": "do",
+        "start": 16.775,
+        "end": 16.862
+      },
+      {
+        "word": "império",
+        "start": 16.875,
+        "end": 17.313
+      },
+      {
+        "word": "Recusado",
+        "start": 18.175,
+        "end": 18.9
+      },
+      {
+        "word": "em",
+        "start": 19.088,
+        "end": 19.225
+      },
+      {
+        "word": "julho",
+        "start": 19.237,
+        "end": 19.575
+      },
+      {
+        "word": "de",
+        "start": 19.588,
+        "end": 19.7
+      },
+      {
+        "word": "1853",
+        "start": 19.712,
+        "end": 21.388
+      },
+      {
+        "word": "suas",
+        "start": 21.65,
+        "end": 21.925
+      },
+      {
+        "word": "tropas",
+        "start": 21.938,
+        "end": 22.363
+      },
+      {
+        "word": "cruzam",
+        "start": 22.375,
+        "end": 22.775
+      },
+      {
+        "word": "o",
+        "start": 22.787,
+        "end": 22.812
+      },
+      {
+        "word": "rio",
+        "start": 22.825,
+        "end": 23.037
+      },
+      {
+        "word": "Prut",
+        "start": 23.05,
+        "end": 23.375
+      },
+      {
+        "word": "e",
+        "start": 23.388,
+        "end": 23.438
+      },
+      {
+        "word": "ocupam",
+        "start": 23.45,
+        "end": 23.863
+      },
+      {
+        "word": "a",
+        "start": 23.875,
+        "end": 23.9
+      },
+      {
+        "word": "Moldávia",
+        "start": 23.912,
+        "end": 24.55
+      },
+      {
+        "word": "e",
+        "start": 24.563,
+        "end": 24.65
+      },
+      {
+        "word": "a",
+        "start": 24.662,
+        "end": 24.725
+      },
+      {
+        "word": "Valáquia",
+        "start": 24.737,
+        "end": 25.225
+      },
+      {
+        "word": "Ali",
+        "start": 26.022,
+        "end": 26.422
+      },
+      {
+        "word": "no",
+        "start": 26.635,
+        "end": 26.76
+      },
+      {
+        "word": "Danúbio",
+        "start": 26.772,
+        "end": 27.259
+      },
+      {
+        "word": "a",
+        "start": 27.447,
+        "end": 27.547
+      },
+      {
+        "word": "fé",
+        "start": 27.559,
+        "end": 27.797
+      },
+      {
+        "word": "vira",
+        "start": 27.809,
+        "end": 28.034
+      },
+      {
+        "word": "pretexto",
+        "start": 28.047,
+        "end": 28.659
+      },
+      {
+        "word": "Nicolau",
+        "start": 29.522,
+        "end": 30.097
+      },
+      {
+        "word": "Primeiro",
+        "start": 30.11,
+        "end": 30.51
+      },
+      {
+        "word": "queria",
+        "start": 30.522,
+        "end": 30.759
+      },
+      {
+        "word": "o",
+        "start": 30.772,
+        "end": 30.809
+      },
+      {
+        "word": "Mar",
+        "start": 30.822,
+        "end": 31.047
+      },
+      {
+        "word": "Negro",
+        "start": 31.06,
+        "end": 31.472
+      },
+      {
+        "word": "e",
+        "start": 31.484,
+        "end": 31.522
+      },
+      {
+        "word": "os",
+        "start": 31.534,
+        "end": 31.572
+      },
+      {
+        "word": "estreitos",
+        "start": 31.584,
+        "end": 32.209
+      },
+      {
+        "word": "que",
+        "start": 32.222,
+        "end": 32.334
+      },
+      {
+        "word": "levam",
+        "start": 32.347,
+        "end": 32.709
+      },
+      {
+        "word": "ao",
+        "start": 32.722,
+        "end": 32.797
+      },
+      {
+        "word": "Mediterrâneo",
+        "start": 32.81,
+        "end": 33.56
+      },
+      {
+        "word": "Os",
+        "start": 34.422,
+        "end": 34.547
+      },
+      {
+        "word": "otomanos",
+        "start": 34.559,
+        "end": 35.209
+      },
+      {
+        "word": "declaram",
+        "start": 35.222,
+        "end": 35.685
+      },
+      {
+        "word": "guerra",
+        "start": 35.697,
+        "end": 36.135
+      },
+      {
+        "word": "E",
+        "start": 36.997,
+        "end": 37.11
+      },
+      {
+        "word": "do",
+        "start": 37.122,
+        "end": 37.272
+      },
+      {
+        "word": "outro",
+        "start": 37.285,
+        "end": 37.622
+      },
+      {
+        "word": "lado",
+        "start": 37.635,
+        "end": 37.959
+      },
+      {
+        "word": "do",
+        "start": 37.972,
+        "end": 38.072
+      },
+      {
+        "word": "mar",
+        "start": 38.084,
+        "end": 38.334
+      },
+      {
+        "word": "em",
+        "start": 38.572,
+        "end": 38.647
+      },
+      {
+        "word": "Sevastopol",
+        "start": 38.66,
+        "end": 39.447
+      },
+      {
+        "word": "a",
+        "start": 39.747,
+        "end": 39.834
+      },
+      {
+        "word": "frota",
+        "start": 39.847,
+        "end": 40.247
+      },
+      {
+        "word": "russa",
+        "start": 40.26,
+        "end": 40.672
+      },
+      {
+        "word": "iça",
+        "start": 40.684,
+        "end": 40.934
+      },
+      {
+        "word": "as",
+        "start": 40.947,
+        "end": 41.072
+      },
+      {
+        "word": "velas",
+        "start": 41.084,
+        "end": 41.61
+      },
+      {
+        "word": "De",
+        "start": 42.344,
+        "end": 42.531
+      },
+      {
+        "word": "Sevastopol",
+        "start": 42.544,
+        "end": 43.306
+      },
+      {
+        "word": "os",
+        "start": 43.607,
+        "end": 43.719
+      },
+      {
+        "word": "navios",
+        "start": 43.732,
+        "end": 44.169
+      },
+      {
+        "word": "descem",
+        "start": 44.182,
+        "end": 44.507
+      },
+      {
+        "word": "o",
+        "start": 44.519,
+        "end": 44.569
+      },
+      {
+        "word": "mar",
+        "start": 44.581,
+        "end": 44.782
+      },
+      {
+        "word": "até",
+        "start": 44.794,
+        "end": 45.006
+      },
+      {
+        "word": "Sinope",
+        "start": 45.019,
+        "end": 45.531
+      },
+      {
+        "word": "na",
+        "start": 45.794,
+        "end": 45.944
+      },
+      {
+        "word": "costa",
+        "start": 45.956,
+        "end": 46.306
+      },
+      {
+        "word": "da",
+        "start": 46.319,
+        "end": 46.444
+      },
+      {
+        "word": "Turquia",
+        "start": 46.457,
+        "end": 46.969
+      },
+      {
+        "word": "Em",
+        "start": 47.832,
+        "end": 47.969
+      },
+      {
+        "word": "novembro",
+        "start": 47.981,
+        "end": 48.481
+      },
+      {
+        "word": "de",
+        "start": 48.494,
+        "end": 48.594
+      },
+      {
+        "word": "1853",
+        "start": 48.606,
+        "end": 50.269
+      },
+      {
+        "word": "em",
+        "start": 50.519,
+        "end": 50.632
+      },
+      {
+        "word": "poucas",
+        "start": 50.644,
+        "end": 51.031
+      },
+      {
+        "word": "horas",
+        "start": 51.044,
+        "end": 51.507
+      },
+      {
+        "word": "a",
+        "start": 51.744,
+        "end": 51.832
+      },
+      {
+        "word": "frota",
+        "start": 51.844,
+        "end": 52.207
+      },
+      {
+        "word": "otomana",
+        "start": 52.219,
+        "end": 52.656
+      },
+      {
+        "word": "arde",
+        "start": 52.669,
+        "end": 52.982
+      },
+      {
+        "word": "inteira",
+        "start": 52.994,
+        "end": 53.457
+      },
+      {
+        "word": "Cerca",
+        "start": 54.319,
+        "end": 54.806
+      },
+      {
+        "word": "de",
+        "start": 54.819,
+        "end": 54.956
+      },
+      {
+        "word": "três",
+        "start": 54.969,
+        "end": 55.319
+      },
+      {
+        "word": "mil",
+        "start": 55.332,
+        "end": 55.544
+      },
+      {
+        "word": "marinheiros",
+        "start": 55.556,
+        "end": 56.107
+      },
+      {
+        "word": "morrem",
+        "start": 56.119,
+        "end": 56.556
+      },
+      {
+        "word": "A",
+        "start": 57.309,
+        "end": 57.397
+      },
+      {
+        "word": "notícia",
+        "start": 57.409,
+        "end": 57.934
+      },
+      {
+        "word": "corre",
+        "start": 57.947,
+        "end": 58.246
+      },
+      {
+        "word": "até",
+        "start": 58.258,
+        "end": 58.483
+      },
+      {
+        "word": "Londres",
+        "start": 58.496,
+        "end": 58.897
+      },
+      {
+        "word": "e",
+        "start": 58.909,
+        "end": 59.02
+      },
+      {
+        "word": "Paris",
+        "start": 59.034,
+        "end": 59.559
+      },
+      {
+        "word": "Temendo",
+        "start": 60.421,
+        "end": 60.871
+      },
+      {
+        "word": "uma",
+        "start": 60.883,
+        "end": 61.02
+      },
+      {
+        "word": "Rússia",
+        "start": 61.034,
+        "end": 61.383
+      },
+      {
+        "word": "dona",
+        "start": 61.397,
+        "end": 61.672
+      },
+      {
+        "word": "dos",
+        "start": 61.684,
+        "end": 61.784
+      },
+      {
+        "word": "estreitos",
+        "start": 61.797,
+        "end": 62.508
+      },
+      {
+        "word": "britânicos",
+        "start": 62.733,
+        "end": 63.297
+      },
+      {
+        "word": "e",
+        "start": 63.309,
+        "end": 63.421
+      },
+      {
+        "word": "franceses",
+        "start": 63.434,
+        "end": 64.02
+      },
+      {
+        "word": "entram",
+        "start": 64.034,
+        "end": 64.383
+      },
+      {
+        "word": "na",
+        "start": 64.397,
+        "end": 64.52
+      },
+      {
+        "word": "guerra",
+        "start": 64.534,
+        "end": 64.883
+      },
+      {
+        "word": "suas",
+        "start": 65.159,
+        "end": 65.409
+      },
+      {
+        "word": "frotas",
+        "start": 65.421,
+        "end": 65.871
+      },
+      {
+        "word": "cruzam",
+        "start": 65.883,
+        "end": 66.258
+      },
+      {
+        "word": "o",
+        "start": 66.27,
+        "end": 66.296
+      },
+      {
+        "word": "Mediterrâneo",
+        "start": 66.308,
+        "end": 67.046
+      },
+      {
+        "word": "os",
+        "start": 67.359,
+        "end": 67.459
+      },
+      {
+        "word": "Dardanelos",
+        "start": 67.471,
+        "end": 68.133
+      },
+      {
+        "word": "e",
+        "start": 68.147,
+        "end": 68.258
+      },
+      {
+        "word": "o",
+        "start": 68.27,
+        "end": 68.322
+      },
+      {
+        "word": "Bósforo",
+        "start": 68.334,
+        "end": 68.808
+      },
+      {
+        "word": "até",
+        "start": 68.822,
+        "end": 69.034
+      },
+      {
+        "word": "Varna",
+        "start": 69.046,
+        "end": 69.472
+      },
+      {
+        "word": "Pressionados",
+        "start": 70.334,
+        "end": 71.121
+      },
+      {
+        "word": "os",
+        "start": 71.371,
+        "end": 71.52
+      },
+      {
+        "word": "russos",
+        "start": 71.534,
+        "end": 71.909
+      },
+      {
+        "word": "recuam",
+        "start": 71.921,
+        "end": 72.334
+      },
+      {
+        "word": "do",
+        "start": 72.346,
+        "end": 72.484
+      },
+      {
+        "word": "Danúbio",
+        "start": 72.496,
+        "end": 72.984
+      },
+      {
+        "word": "De",
+        "start": 73.717,
+        "end": 73.917
+      },
+      {
+        "word": "Varna",
+        "start": 73.929,
+        "end": 74.33
+      },
+      {
+        "word": "a",
+        "start": 74.555,
+        "end": 74.605
+      },
+      {
+        "word": "expedição",
+        "start": 74.617,
+        "end": 75.23
+      },
+      {
+        "word": "cruza",
+        "start": 75.242,
+        "end": 75.567
+      },
+      {
+        "word": "o",
+        "start": 75.579,
+        "end": 75.604
+      },
+      {
+        "word": "mar",
+        "start": 75.617,
+        "end": 75.842
+      },
+      {
+        "word": "rumo",
+        "start": 75.854,
+        "end": 76.104
+      },
+      {
+        "word": "à",
+        "start": 76.117,
+        "end": 76.155
+      },
+      {
+        "word": "Crimeia",
+        "start": 76.167,
+        "end": 76.654
+      },
+      {
+        "word": "desembarca",
+        "start": 76.88,
+        "end": 77.555
+      },
+      {
+        "word": "perto",
+        "start": 77.567,
+        "end": 77.892
+      },
+      {
+        "word": "de",
+        "start": 77.904,
+        "end": 77.979
+      },
+      {
+        "word": "Eupatória",
+        "start": 77.992,
+        "end": 78.567
+      },
+      {
+        "word": "vence",
+        "start": 78.88,
+        "end": 79.242
+      },
+      {
+        "word": "no",
+        "start": 79.255,
+        "end": 79.342
+      },
+      {
+        "word": "rio",
+        "start": 79.354,
+        "end": 79.617
+      },
+      {
+        "word": "Alma",
+        "start": 79.63,
+        "end": 79.917
+      },
+      {
+        "word": "e",
+        "start": 79.929,
+        "end": 79.967
+      },
+      {
+        "word": "desce",
+        "start": 79.979,
+        "end": 80.255
+      },
+      {
+        "word": "até",
+        "start": 80.267,
+        "end": 80.405
+      },
+      {
+        "word": "cercar",
+        "start": 80.417,
+        "end": 80.867
+      },
+      {
+        "word": "Sevastopol",
+        "start": 80.88,
+        "end": 81.679
+      },
+      {
+        "word": "Em",
+        "start": 82.542,
+        "end": 82.667
+      },
+      {
+        "word": "Balaclava",
+        "start": 82.679,
+        "end": 83.267
+      },
+      {
+        "word": "e",
+        "start": 83.279,
+        "end": 83.292
+      },
+      {
+        "word": "Inkerman",
+        "start": 83.305,
+        "end": 83.805
+      },
+      {
+        "word": "os",
+        "start": 84.105,
+        "end": 84.242
+      },
+      {
+        "word": "russos",
+        "start": 84.254,
+        "end": 84.667
+      },
+      {
+        "word": "tentam",
+        "start": 84.679,
+        "end": 84.992
+      },
+      {
+        "word": "romper",
+        "start": 85.004,
+        "end": 85.354
+      },
+      {
+        "word": "o",
+        "start": 85.367,
+        "end": 85.417
+      },
+      {
+        "word": "cerco",
+        "start": 85.429,
+        "end": 85.892
+      },
+      {
+        "word": "Fracassam",
+        "start": 86.754,
+        "end": 87.542
+      },
+      {
+        "word": "Em",
+        "start": 88.404,
+        "end": 88.555
+      },
+      {
+        "word": "setembro",
+        "start": 88.567,
+        "end": 89.142
+      },
+      {
+        "word": "de",
+        "start": 89.154,
+        "end": 89.267
+      },
+      {
+        "word": "1855",
+        "start": 89.279,
+        "end": 91.042
+      },
+      {
+        "word": "os",
+        "start": 91.355,
+        "end": 91.48
+      },
+      {
+        "word": "franceses",
+        "start": 91.492,
+        "end": 92.117
+      },
+      {
+        "word": "tomam",
+        "start": 92.129,
+        "end": 92.442
+      },
+      {
+        "word": "a",
+        "start": 92.454,
+        "end": 92.504
+      },
+      {
+        "word": "fortaleza",
+        "start": 92.517,
+        "end": 93.117
+      },
+      {
+        "word": "de",
+        "start": 93.129,
+        "end": 93.23
+      },
+      {
+        "word": "Malakoff",
+        "start": 93.242,
+        "end": 93.817
+      },
+      {
+        "word": "e",
+        "start": 94.055,
+        "end": 94.105
+      },
+      {
+        "word": "Sevastopol",
+        "start": 94.117,
+        "end": 94.842
+      },
+      {
+        "word": "cai",
+        "start": 94.855,
+        "end": 95.142
+      },
+      {
+        "word": "Abrindo",
+        "start": 95.876,
+        "end": 96.326
+      },
+      {
+        "word": "o",
+        "start": 96.338,
+        "end": 96.364
+      },
+      {
+        "word": "mapa",
+        "start": 96.376,
+        "end": 96.726
+      },
+      {
+        "word": "o",
+        "start": 97.026,
+        "end": 97.113
+      },
+      {
+        "word": "custo",
+        "start": 97.126,
+        "end": 97.451
+      },
+      {
+        "word": "aparece",
+        "start": 97.464,
+        "end": 98.026
+      },
+      {
+        "word": "mais",
+        "start": 98.326,
+        "end": 98.576
+      },
+      {
+        "word": "de",
+        "start": 98.588,
+        "end": 98.676
+      },
+      {
+        "word": "meio",
+        "start": 98.689,
+        "end": 98.951
+      },
+      {
+        "word": "milhão",
+        "start": 98.964,
+        "end": 99.276
+      },
+      {
+        "word": "de",
+        "start": 99.289,
+        "end": 99.389
+      },
+      {
+        "word": "mortos",
+        "start": 99.401,
+        "end": 99.926
+      },
+      {
+        "word": "a",
+        "start": 100.126,
+        "end": 100.188
+      },
+      {
+        "word": "maioria",
+        "start": 100.201,
+        "end": 100.601
+      },
+      {
+        "word": "por",
+        "start": 100.614,
+        "end": 100.776
+      },
+      {
+        "word": "cólera",
+        "start": 100.789,
+        "end": 101.226
+      },
+      {
+        "word": "tifo",
+        "start": 101.451,
+        "end": 101.813
+      },
+      {
+        "word": "e",
+        "start": 101.826,
+        "end": 101.888
+      },
+      {
+        "word": "frio",
+        "start": 101.901,
+        "end": 102.251
+      },
+      {
+        "word": "Em",
+        "start": 103.114,
+        "end": 103.276
+      },
+      {
+        "word": "Scutari",
+        "start": 103.289,
+        "end": 103.763
+      },
+      {
+        "word": "diante",
+        "start": 104.014,
+        "end": 104.439
+      },
+      {
+        "word": "de",
+        "start": 104.451,
+        "end": 104.539
+      },
+      {
+        "word": "Constantinopla",
+        "start": 104.551,
+        "end": 105.414
+      },
+      {
+        "word": "Florence",
+        "start": 105.726,
+        "end": 106.201
+      },
+      {
+        "word": "Nightingale",
+        "start": 106.214,
+        "end": 106.876
+      },
+      {
+        "word": "reinventa",
+        "start": 106.889,
+        "end": 107.414
+      },
+      {
+        "word": "a",
+        "start": 107.426,
+        "end": 107.438
+      },
+      {
+        "word": "enfermagem",
+        "start": 107.451,
+        "end": 108.164
+      },
+      {
+        "word": "Longe",
+        "start": 108.937,
+        "end": 109.362
+      },
+      {
+        "word": "dali",
+        "start": 109.374,
+        "end": 109.737
+      },
+      {
+        "word": "em",
+        "start": 109.899,
+        "end": 110.012
+      },
+      {
+        "word": "Paris",
+        "start": 110.025,
+        "end": 110.487
+      },
+      {
+        "word": "o",
+        "start": 110.812,
+        "end": 110.887
+      },
+      {
+        "word": "tratado",
+        "start": 110.899,
+        "end": 111.35
+      },
+      {
+        "word": "de",
+        "start": 111.362,
+        "end": 111.474
+      },
+      {
+        "word": "março",
+        "start": 111.487,
+        "end": 111.862
+      },
+      {
+        "word": "de",
+        "start": 111.875,
+        "end": 111.975
+      },
+      {
+        "word": "1856",
+        "start": 111.987,
+        "end": 112.732
+      },
+      {
+        "word": "encerra",
+        "start": 112.732,
+        "end": 114.037
+      },
+      {
+        "word": "a",
+        "start": 114.05,
+        "end": 114.075
+      },
+      {
+        "word": "guerra",
+        "start": 114.087,
+        "end": 114.499
+      },
+      {
+        "word": "O",
+        "start": 115.362,
+        "end": 115.475
+      },
+      {
+        "word": "Mar",
+        "start": 115.487,
+        "end": 115.737
+      },
+      {
+        "word": "Negro",
+        "start": 115.749,
+        "end": 116.124
+      },
+      {
+        "word": "fica",
+        "start": 116.137,
+        "end": 116.374
+      },
+      {
+        "word": "proibido",
+        "start": 116.387,
+        "end": 116.837
+      },
+      {
+        "word": "a",
+        "start": 116.849,
+        "end": 116.924
+      },
+      {
+        "word": "frotas",
+        "start": 116.937,
+        "end": 117.362
+      },
+      {
+        "word": "de",
+        "start": 117.374,
+        "end": 117.474
+      },
+      {
+        "word": "guerra",
+        "start": 117.487,
+        "end": 117.862
+      },
+      {
+        "word": "e",
+        "start": 118.137,
+        "end": 118.237
+      },
+      {
+        "word": "a",
+        "start": 118.249,
+        "end": 118.362
+      },
+      {
+        "word": "Rússia",
+        "start": 118.374,
+        "end": 118.812
+      },
+      {
+        "word": "humilhada",
+        "start": 119.025,
+        "end": 119.562
+      },
+      {
+        "word": "se",
+        "start": 119.837,
+        "end": 119.974
+      },
+      {
+        "word": "vê",
+        "start": 119.987,
+        "end": 120.149
+      },
+      {
+        "word": "forçada",
+        "start": 120.162,
+        "end": 120.712
+      },
+      {
+        "word": "a",
+        "start": 120.724,
+        "end": 120.749
+      },
+      {
+        "word": "se",
+        "start": 120.762,
+        "end": 120.887
+      },
+      {
+        "word": "modernizar",
+        "start": 120.899,
+        "end": 121.562
+      },
+      {
+        "word": "Assim",
+        "start": 122.425,
+        "end": 122.85
+      },
+      {
+        "word": "terminou",
+        "start": 122.862,
+        "end": 123.237
+      },
+      {
+        "word": "a",
+        "start": 123.249,
+        "end": 123.324
+      },
+      {
+        "word": "Guerra",
+        "start": 123.337,
+        "end": 123.599
+      },
+      {
+        "word": "da",
+        "start": 123.612,
+        "end": 123.712
+      },
+      {
+        "word": "Crimeia",
+        "start": 123.724,
+        "end": 124.224
+      },
+      {
+        "word": "uma",
+        "start": 124.575,
+        "end": 124.775
+      },
+      {
+        "word": "briga",
+        "start": 124.787,
+        "end": 125.124
+      },
+      {
+        "word": "por",
+        "start": 125.137,
+        "end": 125.287
+      },
+      {
+        "word": "chaves",
+        "start": 125.299,
+        "end": 125.687
+      },
+      {
+        "word": "de",
+        "start": 125.7,
+        "end": 125.775
+      },
+      {
+        "word": "igreja",
+        "start": 125.787,
+        "end": 126.212
+      },
+      {
+        "word": "que",
+        "start": 126.224,
+        "end": 126.325
+      },
+      {
+        "word": "redesenhou",
+        "start": 126.337,
+        "end": 126.875
+      },
+      {
+        "word": "a",
+        "start": 126.887,
+        "end": 126.925
+      },
+      {
+        "word": "Europa",
+        "start": 126.937,
+        "end": 127.437
+      },
+      {
+        "word": "Siga",
+        "start": 128.299,
+        "end": 128.662
+      },
+      {
+        "word": "o",
+        "start": 128.674,
+        "end": 128.699
+      },
+      {
+        "word": "canal",
+        "start": 128.712,
+        "end": 129.099
+      },
+      {
+        "word": "para",
+        "start": 129.112,
+        "end": 129.275
+      },
+      {
+        "word": "mais",
+        "start": 129.287,
+        "end": 129.499
+      },
+      {
+        "word": "grandes",
+        "start": 129.512,
+        "end": 129.95
+      },
+      {
+        "word": "guerras",
+        "start": 129.962,
+        "end": 130.224
+      },
+      {
+        "word": "explicadas",
+        "start": 130.237,
+        "end": 130.937
+      },
+      {
+        "word": "no",
+        "start": 130.95,
+        "end": 131.025
+      },
+      {
+        "word": "mapa",
+        "start": 131.037,
+        "end": 131.412
+      }
+    ],
+    "segmentBounds": [
+      {
+        "id": "cap1_estopim",
+        "start": 0.65,
+        "speechStart": 0.75,
+        "speechEnd": 25.225,
+        "end": 25.372
+      },
+      {
+        "id": "cap2_virada",
+        "start": 25.922,
+        "speechStart": 26.022,
+        "speechEnd": 41.61,
+        "end": 41.744
+      },
+      {
+        "id": "cap3_sinope",
+        "start": 42.244,
+        "speechStart": 42.344,
+        "speechEnd": 56.556,
+        "end": 56.709
+      },
+      {
+        "id": "cap4_aliados",
+        "start": 57.209,
+        "speechStart": 57.309,
+        "speechEnd": 72.984,
+        "end": 73.117
+      },
+      {
+        "id": "cap5_sevastopol",
+        "start": 73.617,
+        "speechStart": 73.717,
+        "speechEnd": 95.142,
+        "end": 95.276
+      },
+      {
+        "id": "cap6_impacto",
+        "start": 95.776,
+        "speechStart": 95.876,
+        "speechEnd": 108.164,
+        "end": 108.287
+      },
+      {
+        "id": "cap7_conclusao",
+        "start": 108.837,
+        "speechStart": 108.937,
+        "speechEnd": 131.412,
+        "end": 131.571
+      }
+    ]
+  },
+  "assets": {
+    "portraitCutout": "assets/nicolau_i_cutout.png",
+    "portraitScale": 0.78,
+    "documentStamp": "ULTIMATO",
+    "documentTitle": "Missão Menshikov ao Sultão",
+    "documentExcerpt": "Sua Majestade o Imperador de Todas as Rússias exige garantias formais de proteção aos súditos ortodoxos do Império Otomano e aos seus santuários na Terra Santa.",
+    "documentMeta": "Constantinopla · maio de 1853 · Arquivo diplomático (paráfrase)"
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 25.52,
+      "atlasHeader": "ATLAS DO MAR NEGRO · 1853",
+      "regionLabel": "TERRA SANTA",
+      "coordinates": "31°42′N · 35°12′E",
+      "bigYear": "1853",
+      "yearAppearAt": 1.4,
+      "caption": "Uma disputa por chaves de igreja vira crise entre impérios",
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "BELÉM · 1852",
+          "headline": "As chaves da Natividade",
+          "sub": "Católicos (França) x ortodoxos (Rússia)",
+          "at": "cap1_estopim",
+          "phase": [
+            0.18,
+            0.92
+          ],
+          "x": 540,
+          "y": 385,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "start": 25.52,
+      "end": 41.99,
+      "initialTag": "O PRETEXTO",
+      "initialName": "DEFESA DA FÉ",
+      "finalName": "DISPUTA PELO MAR NEGRO",
+      "transformAt": 28.05,
+      "highlightAt": 30.82,
+      "roleTag": "CZAR NICOLAU I · IMPÉRIO RUSSO"
+    },
+    "act3": {
+      "start": 41.99,
+      "end": 134.72,
+      "mapHeader": "TEATRO DO MAR NEGRO · 1853–1856",
+      "mapTitle": "A GUERRA DA CRIMEIA",
+      "legendAttacker": "Império Russo",
+      "legendTerritory": "Territórios atacados",
+      "legendRoutes": "Ofensivas e frotas",
+      "legendDashed": "Reforços e recuos",
+      "endCardAt": 122.4,
+      "holdSeconds": 2.6,
+      "finalTitle": "MAR NEGRO NEUTRALIZADO",
+      "finalSubtitle": "Tratado de Paris · 1856",
+      "endDocStamp": "TRATADO",
+      "endDocTitle": "Tratado de Paris",
+      "endDocExcerpt": "O Mar Negro é neutralizado: suas águas e portos, abertos à marinha mercante de todas as nações, ficam formalmente interditados às bandeiras de guerra.",
+      "endDocMeta": "Paris · 30 de março de 1856 · Art. XI",
+      "yearStart": 1853,
+      "yearEnd": 1856,
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "SINOPE · 30 NOV 1853",
+          "headline": "Frota otomana destruída",
+          "sub": "~3 mil marinheiros mortos em uma tarde",
+          "at": "cap3_sinope",
+          "phase": [
+            0.45,
+            0.98
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        },
+        {
+          "style": "note",
+          "kicker": "MARÇO DE 1854",
+          "headline": "Londres e Paris entram na guerra",
+          "sub": "Ao lado dos otomanos, contra a Rússia",
+          "at": "cap4_aliados",
+          "phase": [
+            0.12,
+            0.6
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": 0.012
+        },
+        {
+          "style": "note",
+          "kicker": "SETEMBRO DE 1855",
+          "headline": "Malakoff cai",
+          "sub": "Após 11 meses de cerco, Sevastopol é tomada",
+          "at": "cap5_sevastopol",
+          "phase": [
+            0.72,
+            1.0
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        },
+        {
+          "style": "stat",
+          "kicker": "CUSTO HUMANO",
+          "headline": "+500 MIL MORTOS",
+          "sub": "A maioria por doenças, não em combate",
+          "at": "cap6_impacto",
+          "phase": [
+            0.1,
+            0.62
+          ],
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        },
+        {
+          "style": "note",
+          "kicker": "SCUTARI · 1854–1856",
+          "headline": "Florence Nightingale",
+          "sub": "Nasce a enfermagem moderna",
+          "at": "cap6_impacto",
+          "phase": [
+            0.62,
+            1.0
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        },
+        {
+          "style": "note",
+          "kicker": "PARIS · 30 MAR 1856",
+          "headline": "Fim da guerra",
+          "sub": "Mar Negro fechado a frotas de guerra",
+          "at": "cap7_conclusao",
+          "phase": [
+            0.08,
+            0.5
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": 0.012
+        }
+      ]
+    }
+  },
+  "map": {
+    "focusCountry": "Turkey",
+    "projection": {
+      "minLon": -6,
+      "maxLon": 44,
+      "minLat": 30,
+      "maxLat": 58
+    },
+    "focusPoint": {
+      "lon": 28.5,
+      "lat": 44.5
+    },
+    "camera": {
+      "startLon": 35.2,
+      "startLat": 31.7,
+      "startZoom": 4.2,
+      "focusZoom": 2.4,
+      "act3StartLon": 33.5,
+      "act3StartLat": 44.4,
+      "act3StartZoom": 1.3,
+      "endLon": 20.0,
+      "endLat": 45.0,
+      "endZoom": 0.6
+    },
+    "mountainBelts": [
+      {
+        "lon": 10.0,
+        "lat": 46.4,
+        "rx": 90,
+        "ry": 22,
+        "rot": -0.15,
+        "label": "Alpes"
+      },
+      {
+        "lon": 24.8,
+        "lat": 47.0,
+        "rx": 80,
+        "ry": 22,
+        "rot": 0.9,
+        "label": "Cárpatos"
+      },
+      {
+        "lon": 25.0,
+        "lat": 42.8,
+        "rx": 70,
+        "ry": 14,
+        "rot": 0.0,
+        "label": "Bálcãs"
+      },
+      {
+        "lon": 34.3,
+        "lat": 44.75,
+        "rx": 28,
+        "ry": 7,
+        "rot": 0.35,
+        "label": "Montes da Crimeia"
+      },
+      {
+        "lon": 43.0,
+        "lat": 42.8,
+        "rx": 80,
+        "ry": 16,
+        "rot": -0.35,
+        "label": "Cáucaso"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "MAR NEGRO",
+        "lon": 34.0,
+        "lat": 43.2,
+        "size": 18,
+        "italic": true
+      },
+      {
+        "text": "Mar de Azov",
+        "lon": 36.6,
+        "lat": 46.1,
+        "size": 12,
+        "italic": true
+      },
+      {
+        "text": "MAR MEDITERRÂNEO",
+        "lon": 18.0,
+        "lat": 34.6,
+        "size": 18,
+        "italic": true
+      },
+      {
+        "text": "Mar Egeu",
+        "lon": 25.0,
+        "lat": 38.4,
+        "size": 13,
+        "italic": true
+      },
+      {
+        "text": "Rio Danúbio",
+        "lon": 25.2,
+        "lat": 43.8,
+        "size": 12,
+        "italic": true
+      },
+      {
+        "text": "Bósforo",
+        "lon": 29.4,
+        "lat": 41.3,
+        "size": 11,
+        "italic": true
+      },
+      {
+        "text": "Dardanelos",
+        "lon": 26.2,
+        "lat": 40.0,
+        "size": 11,
+        "italic": true
+      },
+      {
+        "text": "CRIMEIA",
+        "lon": 34.2,
+        "lat": 45.4,
+        "size": 14,
+        "italic": false
+      },
+      {
+        "text": "ANATÓLIA",
+        "lon": 33.0,
+        "lat": 39.0,
+        "size": 15,
+        "italic": false
+      }
+    ],
+    "territories": [
+      {
+        "id": "t_principados",
+        "label": "Moldávia e Valáquia ocupadas",
+        "year": "1853",
+        "role": "attacked",
+        "revealDir": "south",
+        "countries": [
+          "Romania",
+          "Moldova"
+        ],
+        "at": "cap1_estopim",
+        "phase": [
+          0.82,
+          1.0
+        ]
+      },
+      {
+        "id": "t_russia",
+        "label": "Império Russo",
+        "year": "1853",
+        "role": "attacker",
+        "revealDir": "fade",
+        "countries": [
+          "Russia"
+        ],
+        "at": "cap3_sinope",
+        "phase": [
+          0.0,
+          0.25
+        ]
+      },
+      {
+        "id": "t_otomano",
+        "label": "Império Otomano",
+        "year": "1853",
+        "role": "attacked",
+        "revealDir": "south",
+        "countries": [
+          "Turkey"
+        ],
+        "at": "cap3_sinope",
+        "phase": [
+          0.45,
+          0.8
+        ]
+      },
+      {
+        "id": "t_aliados",
+        "label": "Grã-Bretanha e França",
+        "year": "1854",
+        "role": "allied",
+        "revealDir": "fade",
+        "countries": [
+          "United Kingdom",
+          "France"
+        ],
+        "at": "cap4_aliados",
+        "phase": [
+          0.04,
+          0.32
+        ]
+      },
+      {
+        "id": "t_crimeia",
+        "label": "Crimeia invadida",
+        "year": "1854",
+        "role": "attacked",
+        "revealDir": "south",
+        "countries": [
+          "Ukraine",
+          "Russia"
+        ],
+        "clipBounds": {
+          "minLon": 32.4,
+          "maxLon": 36.65,
+          "minLat": 44.3,
+          "maxLat": 45.98
+        },
+        "at": "cap5_sevastopol",
+        "phase": [
+          0.2,
+          0.55
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "r_prut",
+        "label": "Russos cruzam o Prut",
+        "style": "solid",
+        "points": [
+          [
+            29.6,
+            47.6
+          ],
+          [
+            28.3,
+            47.3
+          ],
+          [
+            27.6,
+            47.15
+          ],
+          [
+            27.0,
+            46.2
+          ],
+          [
+            26.5,
+            45.3
+          ],
+          [
+            26.1,
+            44.45
+          ]
+        ],
+        "at": "cap1_estopim",
+        "phase": [
+          0.7,
+          0.97
+        ]
+      },
+      {
+        "id": "r_sinope",
+        "label": "Frota russa → Sinope",
+        "style": "solid",
+        "points": [
+          [
+            33.52,
+            44.6
+          ],
+          [
+            33.7,
+            44.1
+          ],
+          [
+            34.0,
+            43.5
+          ],
+          [
+            34.4,
+            42.85
+          ],
+          [
+            34.85,
+            42.3
+          ],
+          [
+            35.15,
+            42.03
+          ]
+        ],
+        "at": "cap3_sinope",
+        "phase": [
+          0.04,
+          0.48
+        ]
+      },
+      {
+        "id": "r_britanicos",
+        "label": "Frota britânica",
+        "style": "dashed",
+        "points": [
+          [
+            -1.1,
+            50.75
+          ],
+          [
+            -4.8,
+            48.9
+          ],
+          [
+            -9.4,
+            43.4
+          ],
+          [
+            -9.6,
+            38.6
+          ],
+          [
+            -6.3,
+            36.0
+          ],
+          [
+            -5.3,
+            35.95
+          ],
+          [
+            0.5,
+            37.2
+          ],
+          [
+            5.5,
+            38.0
+          ],
+          [
+            9.5,
+            38.3
+          ]
+        ],
+        "at": "cap4_aliados",
+        "phase": [
+          0.1,
+          0.42
+        ]
+      },
+      {
+        "id": "r_aliados",
+        "label": "Frotas aliadas → Varna",
+        "style": "solid",
+        "points": [
+          [
+            5.93,
+            43.1
+          ],
+          [
+            8.5,
+            40.0
+          ],
+          [
+            11.5,
+            37.6
+          ],
+          [
+            14.5,
+            35.9
+          ],
+          [
+            19.5,
+            36.3
+          ],
+          [
+            23.5,
+            37.4
+          ],
+          [
+            26.0,
+            39.9
+          ],
+          [
+            27.6,
+            40.6
+          ],
+          [
+            29.05,
+            41.1
+          ],
+          [
+            29.3,
+            41.6
+          ],
+          [
+            28.6,
+            42.5
+          ],
+          [
+            27.95,
+            43.2
+          ]
+        ],
+        "at": "cap4_aliados",
+        "phase": [
+          0.3,
+          0.78
+        ]
+      },
+      {
+        "id": "r_recuo",
+        "label": "Recuo russo do Danúbio",
+        "style": "dashed",
+        "points": [
+          [
+            26.1,
+            44.45
+          ],
+          [
+            27.0,
+            45.4
+          ],
+          [
+            27.9,
+            46.4
+          ],
+          [
+            28.8,
+            47.2
+          ],
+          [
+            29.6,
+            47.6
+          ]
+        ],
+        "at": "cap4_aliados",
+        "phase": [
+          0.8,
+          0.99
+        ]
+      },
+      {
+        "id": "r_crimeia",
+        "label": "Desembarque na Crimeia",
+        "style": "solid",
+        "points": [
+          [
+            27.95,
+            43.2
+          ],
+          [
+            29.4,
+            43.75
+          ],
+          [
+            31.0,
+            44.35
+          ],
+          [
+            32.5,
+            44.85
+          ],
+          [
+            33.3,
+            45.05
+          ],
+          [
+            33.6,
+            44.92
+          ],
+          [
+            33.65,
+            44.82
+          ],
+          [
+            33.58,
+            44.66
+          ]
+        ],
+        "at": "cap5_sevastopol",
+        "phase": [
+          0.03,
+          0.42
+        ]
+      },
+      {
+        "id": "r_contra_russo",
+        "label": "Ataques russos ao cerco",
+        "style": "dashed",
+        "points": [
+          [
+            34.15,
+            44.78
+          ],
+          [
+            33.95,
+            44.66
+          ],
+          [
+            33.78,
+            44.57
+          ],
+          [
+            33.62,
+            44.52
+          ]
+        ],
+        "at": "cap5_sevastopol",
+        "phase": [
+          0.46,
+          0.66
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "Belém",
+        "lon": 35.2,
+        "lat": 31.7,
+        "major": true,
+        "at": "cap1_estopim",
+        "phase": 0.03
+      },
+      {
+        "name": "Constantinopla",
+        "lon": 28.98,
+        "lat": 41.01,
+        "major": true,
+        "at": "cap1_estopim",
+        "phase": 0.3
+      },
+      {
+        "name": "Bucareste",
+        "lon": 26.1,
+        "lat": 44.43,
+        "major": false,
+        "at": "cap1_estopim",
+        "phase": 0.9
+      },
+      {
+        "name": "Sevastopol",
+        "lon": 33.52,
+        "lat": 44.6,
+        "major": true,
+        "at": "cap2_virada",
+        "phase": 0.85
+      },
+      {
+        "name": "Sinope",
+        "lon": 35.15,
+        "lat": 42.03,
+        "major": true,
+        "at": "cap3_sinope",
+        "phase": 0.3
+      },
+      {
+        "name": "Londres",
+        "lon": -0.13,
+        "lat": 51.5,
+        "major": true,
+        "at": "cap4_aliados",
+        "phase": 0.06
+      },
+      {
+        "name": "Paris",
+        "lon": 2.35,
+        "lat": 48.86,
+        "major": true,
+        "at": "cap4_aliados",
+        "phase": 0.09
+      },
+      {
+        "name": "Varna",
+        "lon": 27.92,
+        "lat": 43.21,
+        "major": true,
+        "at": "cap4_aliados",
+        "phase": 0.7
+      },
+      {
+        "name": "Eupatória",
+        "lon": 33.37,
+        "lat": 45.19,
+        "major": false,
+        "at": "cap5_sevastopol",
+        "phase": 0.22
+      },
+      {
+        "name": "Balaclava",
+        "lon": 33.6,
+        "lat": 44.5,
+        "major": false,
+        "at": "cap5_sevastopol",
+        "phase": 0.5
+      },
+      {
+        "name": "Scutari",
+        "lon": 29.03,
+        "lat": 41.02,
+        "major": false,
+        "at": "cap6_impacto",
+        "phase": 0.62
+      }
+    ],
+    "cameraWaypoints": [
+      {
+        "at": "cap3_sinope",
+        "phase": 0.0,
+        "lon": 33.5,
+        "lat": 44.3,
+        "zoom": 1.3
+      },
+      {
+        "followRoute": "r_sinope",
+        "zoom": 1.25
+      },
+      {
+        "at": "cap3_sinope",
+        "phase": 0.9,
+        "lon": 33.6,
+        "lat": 42.4,
+        "zoom": 1.15
+      },
+      {
+        "at": "cap4_aliados",
+        "phase": 0.18,
+        "lon": 18.0,
+        "lat": 42.5,
+        "zoom": 0.8
+      },
+      {
+        "followRoute": "r_aliados",
+        "zoom": 0.85
+      },
+      {
+        "at": "cap4_aliados",
+        "phase": 0.92,
+        "lon": 28.3,
+        "lat": 44.2,
+        "zoom": 1.0
+      },
+      {
+        "followRoute": "r_crimeia",
+        "zoom": 1.2
+      },
+      {
+        "at": "cap5_sevastopol",
+        "phase": 0.7,
+        "lon": 33.7,
+        "lat": 44.7,
+        "zoom": 2.05
+      },
+      {
+        "at": "cap6_impacto",
+        "phase": 0.45,
+        "lon": 22.0,
+        "lat": 44.0,
+        "zoom": 0.64
+      },
+      {
+        "at": "cap7_conclusao",
+        "phase": 0.3,
+        "lon": 20.0,
+        "lat": 45.0,
+        "zoom": 0.6
+      }
+    ],
+    "dataFile": "maps_world.js",
+    "homelandPolygon": [
+      [
+        34.5,
+        32.5
+      ],
+      [
+        36.0,
+        32.5
+      ],
+      [
+        36.0,
+        31.0
+      ],
+      [
+        34.5,
+        31.0
+      ]
+    ]
+  },
+  "sfxCues": [
+    {
+      "time": 0.55,
+      "type": "paper_slide",
+      "gain": 0.45
+    },
+    {
+      "time": 1.4,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 21.65,
+      "type": "pen_scratch",
+      "gain": 0.45
+    },
+    {
+      "time": 25.52,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 30.82,
+      "type": "highlighter_swipe",
+      "gain": 0.62
+    },
+    {
+      "time": 41.99,
+      "type": "camera_whoosh",
+      "gain": 0.52
+    },
+    {
+      "time": 43.73,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 57.21,
+      "type": "camera_whoosh",
+      "gain": 0.48
+    },
+    {
+      "time": 65.16,
+      "type": "pen_scratch",
+      "gain": 0.46
+    },
+    {
+      "time": 73.62,
+      "type": "camera_whoosh",
+      "gain": 0.48
+    },
+    {
+      "time": 93.24,
+      "type": "stamp_tick",
+      "gain": 0.52
+    },
+    {
+      "time": 98.33,
+      "type": "stamp_tick",
+      "gain": 0.58
+    },
+    {
+      "time": 105.73,
+      "type": "highlighter_swipe",
+      "gain": 0.48
+    },
+    {
+      "time": 122.4,
+      "type": "paper_slide",
+      "gain": 0.55
+    }
+  ]
+}

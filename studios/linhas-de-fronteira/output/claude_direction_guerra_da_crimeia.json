@@ -1,0 +1,862 @@
+{
+  "id": "guerra_da_crimeia",
+  "youtubeTitle": "Guerra da Crimeia (1853-1856)",
+  "playlist": "Grandes Guerras",
+  "portrait": {
+    "filename": "nicolau_i_cutout.png",
+    "prompt": "Historically faithful mid-19th-century portrait of Tsar Nicholas I of Russia around 1852, head-and-shoulders bust in three-quarter view, academic oil painting combined with period lithograph technique, restrained sepia wash with muted gold accents. Tall stern man in his fifties, high receding hairline, neatly combed side hair, thick mustache joined to short sideburns, cold commanding gaze. Dark green Russian imperial general's uniform with high stiff gold-embroidered collar, heavy gold fringed epaulettes, pale blue sash of the Order of Saint Andrew across the chest, silver eight-pointed order star, fine engraved crosshatching in the shadows. Isolated on a pure solid white background (#FFFFFF) with clean empty margins on all sides, no text, no border, no frame, no vignette, no shadow on the background."
+  },
+  "thumbnail": {
+    "badge": "1853–1856",
+    "line1": "GUERRA DA",
+    "line2": "CRIMEIA",
+    "subline": "Chaves de igreja que incendiaram o Mar Negro"
+  },
+  "narrationSegments": [
+    {
+      "id": "cap1_estopim",
+      "start": 0.65,
+      "rate": "+0%",
+      "text": "Belém, 1852. Católicos e ortodoxos brigam pelas chaves da Igreja da Natividade. Em Constantinopla, o sultão otomano favorece a França. Do norte, o czar exige proteger todos os ortodoxos do império. Recusado, em julho de 1853, suas tropas cruzam o rio Prut e ocupam a Moldávia e a Valáquia."
+    },
+    {
+      "id": "cap2_virada",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "Ali, no Danúbio, a fé vira pretexto. Nicolau Primeiro queria o Mar Negro e os estreitos que levam ao Mediterrâneo. Os otomanos declaram guerra. E do outro lado do mar, em Sevastopol, a frota russa iça as velas."
+    },
+    {
+      "id": "cap3_sinope",
+      "gapBefore": 0.5,
+      "rate": "+0%",
+      "text": "De Sevastopol, os navios descem o mar até Sinope, na costa da Turquia. Em novembro de 1853, em poucas horas, a frota otomana arde inteira. Cerca de três mil marinheiros morrem."
+    },
+    {
+      "id": "cap4_aliados",
+      "gapBefore": 0.5,
+      "rate": "+0%",
+      "text": "A notícia corre até Londres e Paris. Temendo uma Rússia dona dos estreitos, britânicos e franceses entram na guerra: suas frotas cruzam o Mediterrâneo, os Dardanelos e o Bósforo até Varna. Pressionados, os russos recuam do Danúbio."
+    },
+    {
+      "id": "cap5_sevastopol",
+      "gapBefore": 0.5,
+      "rate": "+0%",
+      "text": "De Varna, a expedição cruza o mar rumo à Crimeia, desembarca perto de Eupatória, vence no rio Alma e desce até cercar Sevastopol. Em Balaclava e Inkerman, os russos tentam romper o cerco. Fracassam. Em setembro de 1855, os franceses tomam a fortaleza de Malakoff, e Sevastopol cai."
+    },
+    {
+      "id": "cap6_impacto",
+      "gapBefore": 0.5,
+      "rate": "+0%",
+      "text": "Abrindo o mapa, o custo aparece: mais de meio milhão de mortos, a maioria por cólera, tifo e frio. Em Scutari, diante de Constantinopla, Florence Nightingale reinventa a enfermagem."
+    },
+    {
+      "id": "cap7_conclusao",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "Longe dali, em Paris, o tratado de março de 1856 encerra a guerra. O Mar Negro fica proibido a frotas de guerra, e a Rússia, humilhada, se vê forçada a se modernizar. Assim terminou a Guerra da Crimeia: uma briga por chaves de igreja que redesenhou a Europa."
+    }
+  ],
+  "assets": {
+    "documentStamp": "ULTIMATO",
+    "documentTitle": "Missão Menshikov ao Sultão",
+    "documentExcerpt": "Sua Majestade o Imperador de Todas as Rússias exige garantias formais de proteção aos súditos ortodoxos do Império Otomano e aos seus santuários na Terra Santa.",
+    "documentMeta": "Constantinopla · maio de 1853 · Arquivo diplomático (paráfrase)"
+  },
+  "acts": {
+    "act1": {
+      "atlasHeader": "ATLAS DO MAR NEGRO · 1853",
+      "regionLabel": "TERRA SANTA → DANÚBIO",
+      "coordinates": "31°42′N · 35°12′E",
+      "bigYear": "1853",
+      "caption": "Uma disputa por chaves de igreja vira crise entre impérios",
+      "callout": {
+        "kicker": "BELÉM · 1852",
+        "headline": "As chaves da Natividade",
+        "sub": "Católicos (França) x ortodoxos (Rússia)"
+      }
+    },
+    "act2": {
+      "initialTag": "O PRETEXTO",
+      "initialName": "DEFESA DA FÉ",
+      "finalName": "DISPUTA PELO MAR NEGRO",
+      "roleTag": "CZAR NICOLAU I · IMPÉRIO RUSSO"
+    },
+    "act3": {
+      "mapHeader": "TEATRO DO MAR NEGRO · 1853–1856",
+      "mapTitle": "A GUERRA DA CRIMEIA",
+      "legendAttacker": "Império Russo",
+      "legendTerritory": "Territórios atacados",
+      "legendRoutes": "Ofensivas e frotas",
+      "legendDashed": "Reforços e recuos",
+      "finalTitle": "MAR NEGRO NEUTRALIZADO",
+      "finalSubtitle": "Tratado de Paris · 1856",
+      "endDocStamp": "TRATADO",
+      "endDocTitle": "Tratado de Paris",
+      "endDocExcerpt": "O Mar Negro é neutralizado: suas águas e portos, abertos à marinha mercante de todas as nações, ficam formalmente interditados às bandeiras de guerra.",
+      "endDocMeta": "Paris · 30 de março de 1856 · Art. XI (paráfrase)",
+      "yearStart": 1853,
+      "yearEnd": 1856,
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "SINOPE · 30 NOV 1853",
+          "headline": "Frota otomana destruída",
+          "sub": "~3 mil marinheiros mortos em uma tarde",
+          "at": "cap3_sinope",
+          "phase": [
+            0.45,
+            0.98
+          ]
+        },
+        {
+          "style": "note",
+          "kicker": "MARÇO DE 1854",
+          "headline": "Londres e Paris entram na guerra",
+          "sub": "Ao lado dos otomanos, contra a Rússia",
+          "at": "cap4_aliados",
+          "phase": [
+            0.12,
+            0.6
+          ]
+        },
+        {
+          "style": "note",
+          "kicker": "SETEMBRO DE 1855",
+          "headline": "Malakoff cai",
+          "sub": "Após 11 meses de cerco, Sevastopol é tomada",
+          "at": "cap5_sevastopol",
+          "phase": [
+            0.72,
+            1.0
+          ]
+        },
+        {
+          "style": "stat",
+          "kicker": "CUSTO HUMANO",
+          "headline": "+500 MIL MORTOS",
+          "sub": "A maioria por doenças, não em combate",
+          "at": "cap6_impacto",
+          "phase": [
+            0.1,
+            0.62
+          ]
+        },
+        {
+          "style": "note",
+          "kicker": "SCUTARI · 1854–1856",
+          "headline": "Florence Nightingale",
+          "sub": "Nasce a enfermagem moderna",
+          "at": "cap6_impacto",
+          "phase": [
+            0.62,
+            1.0
+          ]
+        },
+        {
+          "style": "note",
+          "kicker": "PARIS · 30 MAR 1856",
+          "headline": "Fim da guerra",
+          "sub": "Mar Negro fechado a frotas de guerra",
+          "at": "cap7_conclusao",
+          "phase": [
+            0.08,
+            0.5
+          ]
+        }
+      ]
+    }
+  },
+  "map": {
+    "focusCountry": "Turkey",
+    "fetchBbox": "-12,50,26,62",
+    "projection": {
+      "minLon": -6,
+      "maxLon": 44,
+      "minLat": 30,
+      "maxLat": 58
+    },
+    "focusPoint": {
+      "lon": 28.5,
+      "lat": 44.5
+    },
+    "camera": {
+      "startLon": 35.2,
+      "startLat": 31.7,
+      "startZoom": 4.2,
+      "focusZoom": 2.4,
+      "act3StartLon": 33.5,
+      "act3StartLat": 44.4,
+      "act3StartZoom": 1.3,
+      "endLon": 20.0,
+      "endLat": 45.0,
+      "endZoom": 0.6
+    },
+    "geoJourney": [
+      "Belém",
+      "Constantinopla",
+      "Rio Prut",
+      "Moldávia e Valáquia (Danúbio)",
+      "Sevastopol",
+      "Sinope",
+      "Londres e Paris",
+      "Mediterrâneo",
+      "Dardanelos e Bósforo",
+      "Varna",
+      "Eupatória",
+      "Rio Alma",
+      "Sevastopol",
+      "Balaclava e Inkerman",
+      "Scutari",
+      "Paris"
+    ],
+    "mountainBelts": [
+      {
+        "lon": 10.0,
+        "lat": 46.4,
+        "rx": 90,
+        "ry": 22,
+        "rot": -0.15,
+        "label": "Alpes"
+      },
+      {
+        "lon": 24.8,
+        "lat": 47.0,
+        "rx": 80,
+        "ry": 22,
+        "rot": 0.9,
+        "label": "Cárpatos"
+      },
+      {
+        "lon": 25.0,
+        "lat": 42.8,
+        "rx": 70,
+        "ry": 14,
+        "rot": 0.0,
+        "label": "Bálcãs"
+      },
+      {
+        "lon": 34.3,
+        "lat": 44.75,
+        "rx": 28,
+        "ry": 7,
+        "rot": 0.35,
+        "label": "Montes da Crimeia"
+      },
+      {
+        "lon": 43.0,
+        "lat": 42.8,
+        "rx": 80,
+        "ry": 16,
+        "rot": -0.35,
+        "label": "Cáucaso"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "MAR NEGRO",
+        "lon": 34.0,
+        "lat": 43.2,
+        "size": 18,
+        "italic": true
+      },
+      {
+        "text": "Mar de Azov",
+        "lon": 36.6,
+        "lat": 46.1,
+        "size": 12,
+        "italic": true
+      },
+      {
+        "text": "MAR MEDITERRÂNEO",
+        "lon": 18.0,
+        "lat": 34.6,
+        "size": 18,
+        "italic": true
+      },
+      {
+        "text": "Mar Egeu",
+        "lon": 25.0,
+        "lat": 38.4,
+        "size": 13,
+        "italic": true
+      },
+      {
+        "text": "Rio Danúbio",
+        "lon": 25.2,
+        "lat": 43.8,
+        "size": 12,
+        "italic": true
+      },
+      {
+        "text": "Bósforo",
+        "lon": 29.4,
+        "lat": 41.3,
+        "size": 11,
+        "italic": true
+      },
+      {
+        "text": "Dardanelos",
+        "lon": 26.2,
+        "lat": 40.0,
+        "size": 11,
+        "italic": true
+      },
+      {
+        "text": "CRIMEIA",
+        "lon": 34.2,
+        "lat": 45.4,
+        "size": 14,
+        "italic": false
+      },
+      {
+        "text": "ANATÓLIA",
+        "lon": 33.0,
+        "lat": 39.0,
+        "size": 15,
+        "italic": false
+      }
+    ],
+    "territories": [
+      {
+        "id": "t_principados",
+        "label": "Moldávia e Valáquia ocupadas",
+        "year": "1853",
+        "role": "attacked",
+        "revealDir": "south",
+        "countries": [
+          "Romania",
+          "Moldova"
+        ],
+        "at": "cap1_estopim",
+        "phase": [
+          0.82,
+          1.0
+        ]
+      },
+      {
+        "id": "t_russia",
+        "label": "Império Russo",
+        "year": "1853",
+        "role": "attacker",
+        "revealDir": "fade",
+        "countries": [
+          "Russia"
+        ],
+        "at": "cap3_sinope",
+        "phase": [
+          0.0,
+          0.25
+        ]
+      },
+      {
+        "id": "t_otomano",
+        "label": "Império Otomano",
+        "year": "1853",
+        "role": "attacked",
+        "revealDir": "south",
+        "countries": [
+          "Turkey"
+        ],
+        "at": "cap3_sinope",
+        "phase": [
+          0.45,
+          0.8
+        ]
+      },
+      {
+        "id": "t_aliados",
+        "label": "Grã-Bretanha e França",
+        "year": "1854",
+        "role": "allied",
+        "revealDir": "fade",
+        "countries": [
+          "United Kingdom",
+          "France"
+        ],
+        "at": "cap4_aliados",
+        "phase": [
+          0.04,
+          0.32
+        ]
+      },
+      {
+        "id": "t_crimeia",
+        "label": "Crimeia invadida",
+        "year": "1854",
+        "role": "attacked",
+        "revealDir": "south",
+        "countries": [
+          "Ukraine",
+          "Russia"
+        ],
+        "clipBounds": {
+          "minLon": 32.4,
+          "maxLon": 36.65,
+          "minLat": 44.3,
+          "maxLat": 45.98
+        },
+        "at": "cap5_sevastopol",
+        "phase": [
+          0.2,
+          0.55
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "r_prut",
+        "label": "Russos cruzam o Prut",
+        "style": "solid",
+        "points": [
+          [
+            29.6,
+            47.6
+          ],
+          [
+            28.3,
+            47.3
+          ],
+          [
+            27.6,
+            47.15
+          ],
+          [
+            27.0,
+            46.2
+          ],
+          [
+            26.5,
+            45.3
+          ],
+          [
+            26.1,
+            44.45
+          ]
+        ],
+        "at": "cap1_estopim",
+        "phase": [
+          0.7,
+          0.97
+        ]
+      },
+      {
+        "id": "r_sinope",
+        "label": "Frota russa → Sinope",
+        "style": "solid",
+        "points": [
+          [
+            33.52,
+            44.6
+          ],
+          [
+            33.7,
+            44.1
+          ],
+          [
+            34.0,
+            43.5
+          ],
+          [
+            34.4,
+            42.85
+          ],
+          [
+            34.85,
+            42.3
+          ],
+          [
+            35.15,
+            42.03
+          ]
+        ],
+        "at": "cap3_sinope",
+        "phase": [
+          0.04,
+          0.48
+        ]
+      },
+      {
+        "id": "r_britanicos",
+        "label": "Frota britânica",
+        "style": "dashed",
+        "points": [
+          [
+            -1.1,
+            50.75
+          ],
+          [
+            -4.8,
+            48.9
+          ],
+          [
+            -9.4,
+            43.4
+          ],
+          [
+            -9.6,
+            38.6
+          ],
+          [
+            -6.3,
+            36.0
+          ],
+          [
+            -5.3,
+            35.95
+          ],
+          [
+            0.5,
+            37.2
+          ],
+          [
+            5.5,
+            38.0
+          ],
+          [
+            9.5,
+            38.3
+          ]
+        ],
+        "at": "cap4_aliados",
+        "phase": [
+          0.1,
+          0.42
+        ]
+      },
+      {
+        "id": "r_aliados",
+        "label": "Frotas aliadas → Varna",
+        "style": "solid",
+        "points": [
+          [
+            5.93,
+            43.1
+          ],
+          [
+            8.5,
+            40.0
+          ],
+          [
+            11.5,
+            37.6
+          ],
+          [
+            14.5,
+            35.9
+          ],
+          [
+            19.5,
+            36.3
+          ],
+          [
+            23.5,
+            37.4
+          ],
+          [
+            26.0,
+            39.9
+          ],
+          [
+            27.6,
+            40.6
+          ],
+          [
+            29.05,
+            41.1
+          ],
+          [
+            29.3,
+            41.6
+          ],
+          [
+            28.6,
+            42.5
+          ],
+          [
+            27.95,
+            43.2
+          ]
+        ],
+        "at": "cap4_aliados",
+        "phase": [
+          0.3,
+          0.78
+        ]
+      },
+      {
+        "id": "r_recuo",
+        "label": "Recuo russo do Danúbio",
+        "style": "dashed",
+        "points": [
+          [
+            26.1,
+            44.45
+          ],
+          [
+            27.0,
+            45.4
+          ],
+          [
+            27.9,
+            46.4
+          ],
+          [
+            28.8,
+            47.2
+          ],
+          [
+            29.6,
+            47.6
+          ]
+        ],
+        "at": "cap4_aliados",
+        "phase": [
+          0.8,
+          0.99
+        ]
+      },
+      {
+        "id": "r_crimeia",
+        "label": "Desembarque na Crimeia",
+        "style": "solid",
+        "points": [
+          [
+            27.95,
+            43.2
+          ],
+          [
+            29.4,
+            43.75
+          ],
+          [
+            31.0,
+            44.35
+          ],
+          [
+            32.5,
+            44.85
+          ],
+          [
+            33.3,
+            45.05
+          ],
+          [
+            33.6,
+            44.92
+          ],
+          [
+            33.65,
+            44.82
+          ],
+          [
+            33.58,
+            44.66
+          ]
+        ],
+        "at": "cap5_sevastopol",
+        "phase": [
+          0.03,
+          0.42
+        ]
+      },
+      {
+        "id": "r_contra_russo",
+        "label": "Ataques russos ao cerco",
+        "style": "dashed",
+        "points": [
+          [
+            34.15,
+            44.78
+          ],
+          [
+            33.95,
+            44.66
+          ],
+          [
+            33.78,
+            44.57
+          ],
+          [
+            33.62,
+            44.52
+          ]
+        ],
+        "at": "cap5_sevastopol",
+        "phase": [
+          0.46,
+          0.66
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "Belém",
+        "lon": 35.2,
+        "lat": 31.7,
+        "major": true,
+        "at": "cap1_estopim",
+        "phase": 0.03
+      },
+      {
+        "name": "Constantinopla",
+        "lon": 28.98,
+        "lat": 41.01,
+        "major": true,
+        "at": "cap1_estopim",
+        "phase": 0.3
+      },
+      {
+        "name": "Bucareste",
+        "lon": 26.1,
+        "lat": 44.43,
+        "major": false,
+        "at": "cap1_estopim",
+        "phase": 0.9
+      },
+      {
+        "name": "Sevastopol",
+        "lon": 33.52,
+        "lat": 44.6,
+        "major": true,
+        "at": "cap2_virada",
+        "phase": 0.85
+      },
+      {
+        "name": "Sinope",
+        "lon": 35.15,
+        "lat": 42.03,
+        "major": true,
+        "at": "cap3_sinope",
+        "phase": 0.3
+      },
+      {
+        "name": "Londres",
+        "lon": -0.13,
+        "lat": 51.5,
+        "major": true,
+        "at": "cap4_aliados",
+        "phase": 0.06
+      },
+      {
+        "name": "Paris",
+        "lon": 2.35,
+        "lat": 48.86,
+        "major": true,
+        "at": "cap4_aliados",
+        "phase": 0.09
+      },
+      {
+        "name": "Varna",
+        "lon": 27.92,
+        "lat": 43.21,
+        "major": true,
+        "at": "cap4_aliados",
+        "phase": 0.7
+      },
+      {
+        "name": "Eupatória",
+        "lon": 33.37,
+        "lat": 45.19,
+        "major": false,
+        "at": "cap5_sevastopol",
+        "phase": 0.22
+      },
+      {
+        "name": "Rio Alma",
+        "lon": 33.65,
+        "lat": 44.85,
+        "major": false,
+        "at": "cap5_sevastopol",
+        "phase": 0.3
+      },
+      {
+        "name": "Balaclava",
+        "lon": 33.6,
+        "lat": 44.5,
+        "major": false,
+        "at": "cap5_sevastopol",
+        "phase": 0.5
+      },
+      {
+        "name": "Inkerman",
+        "lon": 33.62,
+        "lat": 44.61,
+        "major": false,
+        "at": "cap5_sevastopol",
+        "phase": 0.55
+      },
+      {
+        "name": "Scutari",
+        "lon": 29.03,
+        "lat": 41.02,
+        "major": false,
+        "at": "cap6_impacto",
+        "phase": 0.62
+      }
+    ],
+    "cameraWaypoints": [
+      {
+        "at": "cap3_sinope",
+        "phase": 0.0,
+        "lon": 33.5,
+        "lat": 44.3,
+        "zoom": 1.3
+      },
+      {
+        "followRoute": "r_sinope",
+        "zoom": 1.25
+      },
+      {
+        "at": "cap3_sinope",
+        "phase": 0.9,
+        "lon": 33.6,
+        "lat": 42.4,
+        "zoom": 1.15
+      },
+      {
+        "at": "cap4_aliados",
+        "phase": 0.18,
+        "lon": 18.0,
+        "lat": 42.5,
+        "zoom": 0.8
+      },
+      {
+        "followRoute": "r_aliados",
+        "zoom": 0.85
+      },
+      {
+        "at": "cap4_aliados",
+        "phase": 0.92,
+        "lon": 28.3,
+        "lat": 44.2,
+        "zoom": 1.0
+      },
+      {
+        "followRoute": "r_crimeia",
+        "zoom": 1.2
+      },
+      {
+        "at": "cap5_sevastopol",
+        "phase": 0.7,
+        "lon": 33.7,
+        "lat": 44.7,
+        "zoom": 1.55
+      },
+      {
+        "at": "cap6_impacto",
+        "phase": 0.45,
+        "lon": 22.0,
+        "lat": 44.0,
+        "zoom": 0.64
+      },
+      {
+        "at": "cap7_conclusao",
+        "phase": 0.3,
+        "lon": 20.0,
+        "lat": 45.0,
+        "zoom": 0.6
+      }
+    ]
+  },
+  "youtubeDescription": "TÍTULOS SUGERIDOS:\n1. Guerra da Crimeia (1853-1856)\n2. Guerra da Crimeia (1853-1856): a briga por chaves de igreja que incendiou o Mar Negro\n3. Guerra da Crimeia (1853-1856) explicada em mapas\n\n====================================================================\nDESCRIÇÃO BASE:\n====================================================================\n\nTudo começou com uma disputa pelas chaves de uma igreja em Belém e terminou com Rússia, Império Otomano, Grã-Bretanha e França em guerra pelo Mar Negro.\n\nNeste episódio do Linhas de Fronteira, seguimos a Guerra da Crimeia (1853-1856) pelo mapa:\n\n• A disputa entre católicos e ortodoxos na Terra Santa e o ultimato do czar Nicolau I ao sultão otomano\n• A ocupação russa da Moldávia e da Valáquia, às margens do Danúbio\n• O massacre naval de Sinope, que destruiu a frota otomana em poucas horas\n• A entrada de britânicos e franceses na guerra e a travessia das frotas pelos Dardanelos e pelo Bósforo\n• O desembarque na Crimeia, a batalha do Alma e o cerco de 11 meses a Sevastopol\n• Balaclava, Inkerman e a queda da fortaleza de Malakoff\n• Mais de meio milhão de mortos, a maioria por doenças, e o trabalho de Florence Nightingale em Scutari\n• O Tratado de Paris (1856), que fechou o Mar Negro às frotas de guerra e forçou a Rússia a se modernizar\n\nUma guerra que começou como questão religiosa e virou uma disputa entre impérios pelo controle do Mar Negro e dos estreitos e que redesenhou o equilíbrio de poder na Europa.\n\n📍 Linhas de Fronteira: guerras, impérios e geopolítica em mapas.\n👉 Inscreva-se e ative o sininho para não perder os próximos episódios da playlist Grandes Guerras.\n💬 Comente: qual guerra você quer ver no mapa?\n\n#GuerraDaCrimeia #HistóriaEmMapas #LinhasDeFronteira #GrandesGuerras #Sevastopol #ImpérioOtomano #ImpérioRusso #MarNegro #FlorenceNightingale #Século19 #História #Geopolítica #Shorts"
+}

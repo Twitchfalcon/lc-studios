@@ -142,6 +142,86 @@
   },
   "episodes": [
     {
+      "id": "ep07-principio-80-20",
+      "number": 7,
+      "slug": "principio-80-20",
+      "title": "Regra 80/20: por que poucas ações rendem quase tudo #shorts #pareto #fatosnalousa",
+      "date": "2026-12-18",
+      "status": "produzido",
+      "format": "pizarra-blanca",
+      "duration_s": 78.43,
+      "words": 219,
+      "resolution": "1080x1920 @ 30fps",
+      "size_mb": 27.25,
+      "video_url": null,
+      "video_url_local": null,
+      "audioMix": {
+        "url": "/assets/audio/ep07_principio_80_20_vo.mp3",
+        "name": "ep07_principio_80_20_vo.mp3",
+        "sizeLabel": "1807 KB"
+      },
+      "thumb16x9": {
+        "url": "/assets/thumbs/ep07_principio_80_20_thumb_16x9.png",
+        "name": "ep07_principio_80_20_thumb_16x9.png",
+        "sizeLabel": "269 KB"
+      },
+      "thumb9x16": {
+        "url": "/assets/thumbs/ep07_principio_80_20_thumb_9x16.png",
+        "name": "ep07_principio_80_20_thumb_9x16.png",
+        "sizeLabel": "659 KB"
+      },
+      "qaSheet": {
+        "url": "/assets/thumbs/ep07_principio_80_20_qa_sheet.jpg",
+        "name": "ep07_principio_80_20_qa_sheet.jpg",
+        "sizeLabel": "178 KB"
+      },
+      "defaultThumb": {
+        "line1": "POR QUE 20% DECIDE TUDO?",
+        "line2": "REGRA 80/20 (PARETO)",
+        "tag": "Fatos na Lousa",
+        "accent": "red"
+      },
+      "frames": [
+        {
+          "t": "0:05",
+          "label": "01 · 10 quadrados, 2 carregam 80%",
+          "src": "/assets/frames/ep07_01_gancho.jpg"
+        },
+        {
+          "t": "0:19",
+          "label": "02 · Vilfredo Pareto (1896–1897)",
+          "src": "/assets/frames/ep07_02_pareto.jpg"
+        },
+        {
+          "t": "0:34",
+          "label": "03 · Joseph Juran: poucos vitais",
+          "src": "/assets/frames/ep07_03_juran.jpg"
+        },
+        {
+          "t": "0:51",
+          "label": "04 · Vantagem acumulada (70/30 · 90/10)",
+          "src": "/assets/frames/ep07_04_mecanismo.jpg"
+        },
+        {
+          "t": "1:03",
+          "label": "05 · Prova 100 pts: 80% do tempo",
+          "src": "/assets/frames/ep07_05_prova.jpg"
+        },
+        {
+          "t": "1:16",
+          "label": "06 · Curva 20% → 80% e CTA",
+          "src": "/assets/frames/ep07_06_fecho.jpg"
+        }
+      ],
+      "script": "Dez quadradinhos na lousa. Só dois ficam vermelhos, e esses dois carregam quase todo o peso.\n\nEntre 1896 e 1897, o economista italiano Vilfredo Pareto estudou dados de renda e de propriedade e notou um padrão estranho. Uma parte pequena da população concentrava a maior parte da riqueza, e o mesmo desenho aparecia em vários países.\n\nDécadas depois, o engenheiro Joseph Juran encontrou essa curva nos defeitos de fábrica. Poucas causas explicavam a maioria dos problemas. Ele chamou isso de poucos vitais e muitos triviais, e deu à ideia o nome de Pareto.\n\nA conta tem pouco de mágica. Quando os resultados se acumulam, quem sai na frente ganha mais espaço para crescer, e a distribuição fica torta. Por isso a proporção muda bastante. Às vezes fica em setenta e trinta, às vezes em noventa e dez, e os dois números nem precisam somar cem.\n\nAgora imagine uma prova de cem pontos com dez assuntos. Dois deles valem oitenta pontos. Os outros oito dividem os vinte que sobram. Quem estuda tudo por igual passa oitenta por cento do tempo no que vale pouco.\n\nVale olhar qualquer lista procurando os itens que puxam a curva para cima. Costumam ser poucos, e raramente são os mais confortáveis.\n\nSiga o Fatos na Lousa para ver mais ideias explicadas assim, direto no traço.",
+      "caption": "A regra 80/20 explicada na lousa, do jeito que ela realmente surgiu.\n\nEm 1896 e 1897, o economista italiano Vilfredo Pareto percebeu que a renda se concentrava em uma parte pequena da população, num padrão que se repetia em vários países. Décadas depois, nos anos 1940 e em 1951, o engenheiro Joseph Juran levou essa observação para os defeitos de fábrica e cunhou o nome princípio de Pareto: poucos vitais respondendo pela maioria dos problemas.\n\nNeste vídeo do Fatos na Lousa, desenhamos ao vivo por que essa conta tem pouco de mágica:\n• Vantagem acumulada: quem sai na frente ganha mais espaço para crescer e a distribuição fica torta.\n• Proporções reais variam: pode ser 70/30, 80/20 ou 90/10, e os dois números nem precisam somar 100 porque medem conjuntos diferentes (causas e efeitos).\n• Exemplo prático na lousa: numa prova de 100 pontos com 10 assuntos onde 2 valem 80 pontos, quem estuda tudo por igual passa 80% do tempo no que vale pouco.\n\nConteúdo informativo e educativo.\n\nFontes consultadas:\n• Vilfredo Pareto, Cours d'économie politique (1896–1897)\n• Joseph M. Juran, Quality Control Handbook (1951) e The Non-Pareto Principle; Mea Culpa (1975)\n• M. E. J. Newman, Power laws, Pareto distributions and Zipf's law (2005)\n• R. K. Merton, The Matthew Effect in Science (1968)\n\nSiga o Fatos na Lousa para mais ideias explicadas assim, direto no traço!",
+      "youtube": {
+        "id": "qKY1A7Lyu-A",
+        "url": "https://www.youtube.com/watch?v=qKY1A7Lyu-A",
+        "embed": "https://www.youtube-nocookie.com/embed/qKY1A7Lyu-A"
+      }
+    },
+    {
       "id": "ep06-escala-5x2",
       "number": 6,
       "slug": "escala-5x2",
@@ -702,9 +782,9 @@
       "date": "18/12/2026",
       "pillar": "Números & Lógica",
       "topic": "Princípio 80/20 (Pareto): por que 20% das ações geram 80% do resultado",
-      "ytTitle": "A regra 80/20 explicada na lousa",
-      "diagram": "5 barras comparativas onde 1 barra vermelha entrega 80% do resultado",
-      "status": "PENDENTE"
+      "ytTitle": "Regra 80/20: por que poucas ações rendem quase tudo #shorts #pareto #fatosnalousa",
+      "diagram": "10 quadradinhos → barras 40+40 vs 20 → ordenação + curva acumulada 20% → 80%",
+      "status": "PRODUZIDO"
     },
     {
       "id": "fnl-07",
@@ -872,7 +952,7 @@
       "title": "Princípio 80/20 (Pareto) desenhado na lousa",
       "first_image": "5 barras onde só 1 vermelha vale 80% do total",
       "metaphor": "Cortar o ruído e circular a única barra que move o ponteiro.",
-      "status": "agendado_18_12"
+      "status": "produzido"
     },
     {
       "id": "idea-07",
@@ -908,6 +988,30 @@
     }
   ],
   "thumbnails": [
+    {
+      "file": "ep07_principio_80_20_qa_sheet.jpg",
+      "url": "/assets/thumbs/ep07_principio_80_20_qa_sheet.jpg",
+      "fmt": "qa",
+      "episodeId": "ep07-principio-80-20",
+      "label": "EP #07 · Prancha QA (12 Quadros)",
+      "sizeLabel": "178 KB"
+    },
+    {
+      "file": "ep07_principio_80_20_thumb_16x9.png",
+      "url": "/assets/thumbs/ep07_principio_80_20_thumb_16x9.png",
+      "fmt": "16x9",
+      "episodeId": "ep07-principio-80-20",
+      "label": "EP #07 · Thumbnail 16:9 (Regra 80/20)",
+      "sizeLabel": "269 KB"
+    },
+    {
+      "file": "ep07_principio_80_20_thumb_9x16.png",
+      "url": "/assets/thumbs/ep07_principio_80_20_thumb_9x16.png",
+      "fmt": "9x16",
+      "episodeId": "ep07-principio-80-20",
+      "label": "EP #07 · Capa 9:16 (Regra 80/20)",
+      "sizeLabel": "659 KB"
+    },
     {
       "file": "ep06_escala_5x2_qa_sheet.jpg",
       "url": "/assets/thumbs/ep06_escala_5x2_qa_sheet.jpg",
