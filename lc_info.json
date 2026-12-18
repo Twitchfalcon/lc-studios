@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-18T16:20:11",
-  "updatedAtLabel": "18/12/2026 às 16:20",
+  "updatedAt": "2026-12-18T16:50:14",
+  "updatedAtLabel": "18/12/2026 às 16:50",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-18T16:49:49",
-    "nextSyncLabel": "16:49",
+    "nextSyncAt": "2026-12-18T17:19:19",
+    "nextSyncLabel": "17:19",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,7 +17,7 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 46280,
+    "views": 46310,
     "followers": 150,
     "likes": 1973,
     "comments": 22,
@@ -39,10 +39,10 @@
       "queueLabel": "33/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "18/12/2026 às 16:19",
+        "collectedAt": "18/12/2026 às 16:49",
         "totals": {
           "followers": 93,
-          "views": 18666,
+          "views": 18667,
           "likes": 933,
           "comments": 7,
           "posts": 58,
@@ -57,7 +57,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 22,
-            "views": 6481,
+            "views": 6482,
             "likes": 249,
             "comments": 0,
             "posts": 33,
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=rT9Ya3xyYBY"
               }
             ],
-            "syncedAt": "18/12/2026 16:19",
-            "apiOkAt": "2026-12-18T16:19:47"
+            "syncedAt": "18/12/2026 16:49",
+            "apiOkAt": "2026-12-18T16:49:50"
           },
           "instagram": {
             "platform": "instagram",
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "18/12/2026 16:19",
-            "apiOkAt": "2026-12-18T16:19:47",
+            "syncedAt": "18/12/2026 16:49",
+            "apiOkAt": "2026-12-18T16:49:50",
             "publicCheck": {
               "followers": 54,
               "likes": null,
               "posts": 16,
               "views": null,
-              "checkedAt": "18/12/2026 16:20"
+              "checkedAt": "18/12/2026 16:50"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "18/12/2026 16:19",
-            "apiOkAt": "2026-12-18T16:19:47",
+            "syncedAt": "18/12/2026 16:49",
+            "apiOkAt": "2026-12-18T16:49:50",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "18/12/2026 16:20"
+              "checkedAt": "18/12/2026 16:50"
             }
           }
         }
@@ -332,10 +332,10 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "18/12/2026 às 16:19",
+        "collectedAt": "18/12/2026 às 16:49",
         "totals": {
           "followers": 39,
-          "views": 21691,
+          "views": 21693,
           "likes": 840,
           "comments": 12,
           "posts": 21,
@@ -413,7 +413,7 @@
             "syncedAt": "18/12/2026 12:49",
             "apiOkAt": "2026-12-18T12:49:56",
             "stale": true,
-            "note": "A API falhou às 16:19; mostrando os números da última leitura (12:49). Motivo: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+            "note": "A API falhou às 16:49; mostrando os números da última leitura (12:49). Motivo: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
           },
           "instagram": {
             "platform": "instagram",
@@ -422,7 +422,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 4,
-            "views": 7360,
+            "views": 7362,
             "likes": 453,
             "comments": 1,
             "posts": 9,
@@ -440,7 +440,7 @@
                 "id": "18356511574250400",
                 "title": "📄 O que acontece quando o pé 'formiga'?",
                 "publishedAt": "2026-12-18",
-                "views": 1448,
+                "views": 1450,
                 "likes": 110,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhFtbZ1hu2-/"
@@ -483,14 +483,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "18/12/2026 16:19",
-            "apiOkAt": "2026-12-18T16:19:47",
+            "syncedAt": "18/12/2026 16:49",
+            "apiOkAt": "2026-12-18T16:49:50",
             "publicCheck": {
               "followers": 4,
               "likes": null,
               "posts": 9,
               "views": null,
-              "checkedAt": "18/12/2026 16:20"
+              "checkedAt": "18/12/2026 16:50"
             }
           },
           "tiktok": {
@@ -537,14 +537,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "18/12/2026 16:19",
-            "apiOkAt": "2026-12-18T16:19:47",
+            "syncedAt": "18/12/2026 16:49",
+            "apiOkAt": "2026-12-18T16:49:50",
             "publicCheck": {
               "followers": 2,
               "likes": 42,
               "posts": 3,
               "views": null,
-              "checkedAt": "18/12/2026 16:20"
+              "checkedAt": "18/12/2026 16:50"
             }
           }
         }
@@ -602,10 +602,10 @@
       "queueTotal": 21,
       "queueLabel": "7/21 dez (1/dia)",
       "social": {
-        "collectedAt": "18/12/2026 às 16:19",
+        "collectedAt": "18/12/2026 às 16:49",
         "totals": {
           "followers": 18,
-          "views": 5923,
+          "views": 5950,
           "likes": 200,
           "comments": 3,
           "posts": 13,
@@ -620,7 +620,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 12,
-            "views": 5048,
+            "views": 5073,
             "likes": 147,
             "comments": 3,
             "posts": 6,
@@ -665,7 +665,7 @@
                 "id": "qKY1A7Lyu-A",
                 "title": "Regra 80/20: por que poucas ações rendem quase tudo #shorts #pareto #fatosnalousa",
                 "publishedAt": "2026-12-18",
-                "views": 290,
+                "views": 315,
                 "likes": 7,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=qKY1A7Lyu-A"
@@ -680,8 +680,8 @@
                 "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
               }
             ],
-            "syncedAt": "18/12/2026 16:19",
-            "apiOkAt": "2026-12-18T16:19:47"
+            "syncedAt": "18/12/2026 16:49",
+            "apiOkAt": "2026-12-18T16:49:50"
           },
           "instagram": {
             "platform": "instagram",
@@ -690,7 +690,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 4,
-            "views": 871,
+            "views": 873,
             "likes": 50,
             "comments": 0,
             "posts": 6,
@@ -699,7 +699,7 @@
                 "id": "17983592478179305",
                 "title": "🖍️ Regra 80/20: por que poucas ações rendem quase tudo",
                 "publishedAt": "2026-12-18",
-                "views": 273,
+                "views": 275,
                 "likes": 11,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhFtsD6PuVv/"
@@ -751,8 +751,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "18/12/2026 16:19",
-            "apiOkAt": "2026-12-18T16:19:47"
+            "syncedAt": "18/12/2026 16:49",
+            "apiOkAt": "2026-12-18T16:49:50"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -778,8 +778,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "18/12/2026 16:19",
-            "apiOkAt": "2026-12-18T16:19:47"
+            "syncedAt": "18/12/2026 16:49",
+            "apiOkAt": "2026-12-18T16:49:50"
           }
         }
       },
