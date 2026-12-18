@@ -1,23 +1,25 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-18T09:09:52",
-  "updatedAtLabel": "18/12/2026 às 09:09",
+  "updatedAt": "2026-12-18T09:20:05",
+  "updatedAtLabel": "18/12/2026 às 09:20",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-18T09:39:52",
-    "nextSyncLabel": "09:39"
+    "nextSyncAt": "2026-12-18T09:49:49",
+    "nextSyncLabel": "09:49",
+    "lastTrigger": "agendado",
+    "onDemand": true
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 42870,
+    "views": 43009,
     "followers": 143,
-    "likes": 1819,
+    "likes": 1820,
     "comments": 22,
     "onlineApis": 9
   },
@@ -37,7 +39,7 @@
       "queueLabel": "33/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "18/12/2026 às 09:09",
+        "collectedAt": "18/12/2026 às 09:19",
         "totals": {
           "followers": 91,
           "views": 18486,
@@ -115,7 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=rT9Ya3xyYBY"
               }
             ],
-            "syncedAt": "18/12/2026 09:09"
+            "syncedAt": "18/12/2026 09:19",
+            "apiOkAt": "2026-12-18T09:19:41"
           },
           "instagram": {
             "platform": "instagram",
@@ -185,7 +188,15 @@
               }
             ],
             "note": "",
-            "syncedAt": "18/12/2026 09:09"
+            "syncedAt": "18/12/2026 09:19",
+            "apiOkAt": "2026-12-18T09:19:41",
+            "publicCheck": {
+              "followers": 52,
+              "likes": null,
+              "posts": 15,
+              "views": null,
+              "checkedAt": "18/12/2026 09:20"
+            }
           },
           "tiktok": {
             "platform": "tiktok",
@@ -261,7 +272,15 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "18/12/2026 09:09"
+            "syncedAt": "18/12/2026 09:19",
+            "apiOkAt": "2026-12-18T09:19:41",
+            "publicCheck": {
+              "followers": 16,
+              "likes": 142,
+              "posts": 9,
+              "views": null,
+              "checkedAt": "18/12/2026 09:20"
+            }
           }
         }
       },
@@ -313,11 +332,11 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "18/12/2026 às 09:09",
+        "collectedAt": "18/12/2026 às 09:19",
         "totals": {
           "followers": 35,
-          "views": 19071,
-          "likes": 714,
+          "views": 19199,
+          "likes": 715,
           "comments": 12,
           "posts": 21,
           "onlineCount": 3,
@@ -331,7 +350,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 29,
-            "views": 12240,
+            "views": 12368,
             "likes": 329,
             "comments": 8,
             "posts": 9,
@@ -391,7 +410,8 @@
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
               }
             ],
-            "syncedAt": "18/12/2026 09:09"
+            "syncedAt": "18/12/2026 09:19",
+            "apiOkAt": "2026-12-18T09:19:41"
           },
           "instagram": {
             "platform": "instagram",
@@ -401,7 +421,7 @@
             "handle": "@fatosempapel",
             "followers": 4,
             "views": 5909,
-            "likes": 343,
+            "likes": 344,
             "comments": 1,
             "posts": 9,
             "topContent": [
@@ -461,7 +481,15 @@
               }
             ],
             "note": "",
-            "syncedAt": "18/12/2026 09:09"
+            "syncedAt": "18/12/2026 09:19",
+            "apiOkAt": "2026-12-18T09:19:41",
+            "publicCheck": {
+              "followers": 4,
+              "likes": null,
+              "posts": 9,
+              "views": null,
+              "checkedAt": "18/12/2026 09:20"
+            }
           },
           "tiktok": {
             "platform": "tiktok",
@@ -507,7 +535,15 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "18/12/2026 09:09"
+            "syncedAt": "18/12/2026 09:19",
+            "apiOkAt": "2026-12-18T09:19:41",
+            "publicCheck": {
+              "followers": 2,
+              "likes": 42,
+              "posts": 3,
+              "views": null,
+              "checkedAt": "18/12/2026 09:20"
+            }
           }
         }
       },
@@ -564,10 +600,10 @@
       "queueTotal": 21,
       "queueLabel": "7/21 dez (1/dia)",
       "social": {
-        "collectedAt": "18/12/2026 às 09:09",
+        "collectedAt": "18/12/2026 às 09:19",
         "totals": {
           "followers": 17,
-          "views": 5313,
+          "views": 5324,
           "likes": 183,
           "comments": 3,
           "posts": 13,
@@ -582,8 +618,8 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 11,
-            "views": 4711,
-            "likes": 141,
+            "views": 4720,
+            "likes": 140,
             "comments": 3,
             "posts": 6,
             "topContent": [
@@ -591,8 +627,8 @@
                 "id": "zCBhk4SPGaQ",
                 "title": "Nova Escala 5x2: o que muda no trabalho e no salário? #shorts #escala5x2 #fatosnalousa",
                 "publishedAt": "2026-12-17",
-                "views": 1637,
-                "likes": 38,
+                "views": 1638,
+                "likes": 37,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=zCBhk4SPGaQ"
               },
@@ -636,13 +672,14 @@
                 "id": "qKY1A7Lyu-A",
                 "title": "Regra 80/20: por que poucas ações rendem quase tudo #shorts #pareto #fatosnalousa",
                 "publishedAt": "2026-12-18",
-                "views": 0,
+                "views": 8,
                 "likes": 0,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=qKY1A7Lyu-A"
               }
             ],
-            "syncedAt": "18/12/2026 09:09"
+            "syncedAt": "18/12/2026 09:19",
+            "apiOkAt": "2026-12-18T09:19:41"
           },
           "instagram": {
             "platform": "instagram",
@@ -651,8 +688,8 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 4,
-            "views": 598,
-            "likes": 39,
+            "views": 600,
+            "likes": 40,
             "comments": 0,
             "posts": 6,
             "topContent": [
@@ -705,14 +742,15 @@
                 "id": "17983592478179305",
                 "title": "🖍️ Regra 80/20: por que poucas ações rendem quase tudo",
                 "publishedAt": "2026-12-18",
-                "views": 0,
-                "likes": 0,
+                "views": 2,
+                "likes": 1,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhFtsD6PuVv/"
               }
             ],
             "note": "",
-            "syncedAt": "18/12/2026 09:09"
+            "syncedAt": "18/12/2026 09:19",
+            "apiOkAt": "2026-12-18T09:19:41"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -738,7 +776,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "18/12/2026 09:09"
+            "syncedAt": "18/12/2026 09:19",
+            "apiOkAt": "2026-12-18T09:19:41"
           }
         }
       },
