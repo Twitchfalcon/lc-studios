@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-17T20:50:14",
-  "updatedAtLabel": "17/12/2026 às 20:50",
+  "updatedAt": "2026-12-17T21:50:22",
+  "updatedAtLabel": "17/12/2026 às 21:50",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-17T21:19:19",
-    "nextSyncLabel": "21:19",
+    "nextSyncAt": "2026-12-17T22:19:19",
+    "nextSyncLabel": "22:19",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 42373,
+    "views": 42448,
     "followers": 143,
-    "likes": 1810,
+    "likes": 1812,
     "comments": 21,
     "onlineApis": 9
   },
@@ -39,10 +39,10 @@
       "queueLabel": "32/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "17/12/2026 às 20:49",
+        "collectedAt": "17/12/2026 às 21:49",
         "totals": {
           "followers": 91,
-          "views": 18464,
+          "views": 18468,
           "likes": 922,
           "comments": 7,
           "posts": 56,
@@ -57,7 +57,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 21,
-            "views": 6418,
+            "views": 6421,
             "likes": 246,
             "comments": 0,
             "posts": 32,
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=rT9Ya3xyYBY"
               }
             ],
-            "syncedAt": "17/12/2026 20:49",
-            "apiOkAt": "2026-12-17T20:49:51"
+            "syncedAt": "17/12/2026 21:49",
+            "apiOkAt": "2026-12-17T21:49:52"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,7 +127,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 54,
-            "views": 10409,
+            "views": 10410,
             "likes": 534,
             "comments": 1,
             "posts": 15,
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "17/12/2026 20:49",
-            "apiOkAt": "2026-12-17T20:49:51",
+            "syncedAt": "17/12/2026 21:49",
+            "apiOkAt": "2026-12-17T21:49:52",
             "publicCheck": {
               "followers": 52,
               "likes": null,
               "posts": 15,
               "views": null,
-              "checkedAt": "17/12/2026 20:50"
+              "checkedAt": "17/12/2026 21:50"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "17/12/2026 20:49",
-            "apiOkAt": "2026-12-17T20:49:51",
+            "syncedAt": "17/12/2026 21:49",
+            "apiOkAt": "2026-12-17T21:49:52",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "17/12/2026 20:50"
+              "checkedAt": "17/12/2026 21:50"
             }
           }
         }
@@ -332,10 +332,10 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "17/12/2026 às 20:49",
+        "collectedAt": "17/12/2026 às 21:49",
         "totals": {
           "followers": 35,
-          "views": 18980,
+          "views": 18981,
           "likes": 714,
           "comments": 12,
           "posts": 19,
@@ -350,7 +350,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 29,
-            "views": 12150,
+            "views": 12151,
             "likes": 328,
             "comments": 8,
             "posts": 8,
@@ -395,7 +395,7 @@
                 "id": "LM1KJs5HLVw",
                 "title": "Por que o pão endurece ainda mais rápido na geladeira?",
                 "publishedAt": "2026-12-16",
-                "views": 1305,
+                "views": 1306,
                 "likes": 29,
                 "comments": 1,
                 "url": "https://www.youtube.com/watch?v=LM1KJs5HLVw"
@@ -410,8 +410,8 @@
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
               }
             ],
-            "syncedAt": "17/12/2026 20:49",
-            "apiOkAt": "2026-12-17T20:49:51"
+            "syncedAt": "17/12/2026 21:49",
+            "apiOkAt": "2026-12-17T21:49:52"
           },
           "instagram": {
             "platform": "instagram",
@@ -481,14 +481,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "17/12/2026 20:49",
-            "apiOkAt": "2026-12-17T20:49:51",
+            "syncedAt": "17/12/2026 21:49",
+            "apiOkAt": "2026-12-17T21:49:52",
             "publicCheck": {
               "followers": 4,
               "likes": null,
               "posts": 8,
               "views": null,
-              "checkedAt": "17/12/2026 20:50"
+              "checkedAt": "17/12/2026 21:50"
             }
           },
           "tiktok": {
@@ -535,14 +535,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "17/12/2026 20:49",
-            "apiOkAt": "2026-12-17T20:49:51",
+            "syncedAt": "17/12/2026 21:49",
+            "apiOkAt": "2026-12-17T21:49:52",
             "publicCheck": {
               "followers": 2,
               "likes": 42,
               "posts": 3,
               "views": null,
-              "checkedAt": "17/12/2026 20:50"
+              "checkedAt": "17/12/2026 21:50"
             }
           }
         }
@@ -600,11 +600,11 @@
       "queueTotal": 21,
       "queueLabel": "6/21 dez (1/dia)",
       "social": {
-        "collectedAt": "17/12/2026 às 20:49",
+        "collectedAt": "17/12/2026 às 21:49",
         "totals": {
           "followers": 17,
-          "views": 4929,
-          "likes": 174,
+          "views": 4999,
+          "likes": 176,
           "comments": 2,
           "posts": 11,
           "onlineCount": 3,
@@ -618,8 +618,8 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 11,
-            "views": 4388,
-            "likes": 133,
+            "views": 4455,
+            "likes": 135,
             "comments": 2,
             "posts": 5,
             "topContent": [
@@ -627,8 +627,8 @@
                 "id": "zCBhk4SPGaQ",
                 "title": "Nova Escala 5x2: o que muda no trabalho e no salário? #shorts #escala5x2 #fatosnalousa",
                 "publishedAt": "2026-12-17",
-                "views": 1370,
-                "likes": 33,
+                "views": 1431,
+                "likes": 35,
                 "comments": 1,
                 "url": "https://www.youtube.com/watch?v=zCBhk4SPGaQ"
               },
@@ -645,7 +645,7 @@
                 "id": "keCyeFm1MlA",
                 "title": "A Regra dos 72 #ciencia #curvadoesquecimento #estudos",
                 "publishedAt": "2026-12-16",
-                "views": 1152,
+                "views": 1158,
                 "likes": 42,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=keCyeFm1MlA"
@@ -669,8 +669,8 @@
                 "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
               }
             ],
-            "syncedAt": "17/12/2026 20:49",
-            "apiOkAt": "2026-12-17T20:49:51"
+            "syncedAt": "17/12/2026 21:49",
+            "apiOkAt": "2026-12-17T21:49:52"
           },
           "instagram": {
             "platform": "instagram",
@@ -679,7 +679,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 4,
-            "views": 537,
+            "views": 540,
             "likes": 38,
             "comments": 0,
             "posts": 5,
@@ -715,7 +715,7 @@
                 "id": "17983651026177381",
                 "title": "🖍️ Nova Escala 5x2: o que muda no trabalho e no salário?",
                 "publishedAt": "2026-12-17",
-                "views": 47,
+                "views": 50,
                 "likes": 4,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhDIWTRTLBv/"
@@ -731,8 +731,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "17/12/2026 20:49",
-            "apiOkAt": "2026-12-17T20:49:51"
+            "syncedAt": "17/12/2026 21:49",
+            "apiOkAt": "2026-12-17T21:49:52"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -758,8 +758,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "17/12/2026 20:49",
-            "apiOkAt": "2026-12-17T20:49:51"
+            "syncedAt": "17/12/2026 21:49",
+            "apiOkAt": "2026-12-17T21:49:52"
           }
         }
       },
