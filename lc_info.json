@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-18T20:50:20",
-  "updatedAtLabel": "18/12/2026 às 20:50",
+  "updatedAt": "2026-12-19T08:03:42",
+  "updatedAtLabel": "19/12/2026 às 08:03",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-18T21:19:19",
-    "nextSyncLabel": "21:19",
+    "nextSyncAt": "2026-12-19T08:19:19",
+    "nextSyncLabel": "08:19",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 33033,
-    "followers": 117,
-    "likes": 1630,
+    "views": 33332,
+    "followers": 119,
+    "likes": 1637,
     "comments": 14,
     "onlineApis": 8
   },
@@ -39,10 +39,10 @@
       "queueLabel": "33/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "18/12/2026 às 20:49",
+        "collectedAt": "19/12/2026 às 08:02",
         "totals": {
           "followers": 93,
-          "views": 18677,
+          "views": 18699,
           "likes": 933,
           "comments": 7,
           "posts": 58,
@@ -57,7 +57,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 22,
-            "views": 6491,
+            "views": 6510,
             "likes": 249,
             "comments": 0,
             "posts": 33,
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "18/12/2026 20:49",
-            "apiOkAt": "2026-12-18T20:49:56"
+            "syncedAt": "19/12/2026 08:02",
+            "apiOkAt": "2026-12-19T08:03:16"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,7 +127,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 55,
-            "views": 10545,
+            "views": 10547,
             "likes": 542,
             "comments": 1,
             "posts": 16,
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "18/12/2026 20:49",
-            "apiOkAt": "2026-12-18T20:49:56",
+            "syncedAt": "19/12/2026 08:02",
+            "apiOkAt": "2026-12-19T08:03:16",
             "publicCheck": {
               "followers": 54,
               "likes": null,
               "posts": 16,
               "views": null,
-              "checkedAt": "18/12/2026 20:50"
+              "checkedAt": "19/12/2026 08:03"
             }
           },
           "tiktok": {
@@ -205,7 +205,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 16,
-            "views": 1641,
+            "views": 1642,
             "likes": 142,
             "comments": 6,
             "shares": 1,
@@ -245,7 +245,7 @@
                 "id": "7715652061295119624",
                 "title": "🗺️ No início do século XIII, as estepes da Mongólia eram fragmentadas por tribos nômades e",
                 "publishedAt": "2026-12-05",
-                "views": 158,
+                "views": 159,
                 "likes": 8,
                 "comments": 1,
                 "shares": 0,
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "18/12/2026 20:49",
-            "apiOkAt": "2026-12-18T20:49:56",
+            "syncedAt": "19/12/2026 08:02",
+            "apiOkAt": "2026-12-19T08:03:16",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "18/12/2026 20:50"
+              "checkedAt": "19/12/2026 08:03"
             }
           }
         }
@@ -332,11 +332,11 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "18/12/2026 às 20:49",
+        "collectedAt": "19/12/2026 às 08:03",
         "totals": {
           "followers": 6,
-          "views": 8289,
-          "likes": 495,
+          "views": 8341,
+          "likes": 499,
           "comments": 4,
           "posts": 12,
           "onlineCount": 2,
@@ -356,8 +356,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 4,
-            "views": 7367,
-            "likes": 453,
+            "views": 7419,
+            "likes": 457,
             "comments": 1,
             "posts": 9,
             "topContent": [
@@ -374,8 +374,8 @@
                 "id": "18356511574250400",
                 "title": "📄 O que acontece quando o pé 'formiga'?",
                 "publishedAt": "2026-12-18",
-                "views": 1455,
-                "likes": 110,
+                "views": 1503,
+                "likes": 114,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhFtbZ1hu2-/"
               },
@@ -392,7 +392,7 @@
                 "id": "18195226501408027",
                 "title": "📌 A explicação da esponja para o dedo enrugado está errada.",
                 "publishedAt": "2026-12-12",
-                "views": 1370,
+                "views": 1372,
                 "likes": 74,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dg2ZC_so7qb/"
@@ -410,21 +410,21 @@
                 "id": "17914071456598736",
                 "title": "📄 Por que o bocejo contagia?",
                 "publishedAt": "2026-12-15",
-                "views": 159,
+                "views": 161,
                 "likes": 7,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dg-DDXSTVM5/"
               }
             ],
             "note": "",
-            "syncedAt": "18/12/2026 20:49",
-            "apiOkAt": "2026-12-18T20:49:56",
+            "syncedAt": "19/12/2026 08:03",
+            "apiOkAt": "2026-12-19T08:03:16",
             "publicCheck": {
               "followers": 4,
               "likes": null,
               "posts": 9,
               "views": null,
-              "checkedAt": "18/12/2026 20:50"
+              "checkedAt": "19/12/2026 08:03"
             }
           },
           "tiktok": {
@@ -471,14 +471,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "18/12/2026 20:49",
-            "apiOkAt": "2026-12-18T20:49:56",
+            "syncedAt": "19/12/2026 08:03",
+            "apiOkAt": "2026-12-19T08:03:16",
             "publicCheck": {
               "followers": 2,
               "likes": 42,
               "posts": 3,
               "views": null,
-              "checkedAt": "18/12/2026 20:50"
+              "checkedAt": "19/12/2026 08:03"
             }
           }
         }
@@ -536,11 +536,11 @@
       "queueTotal": 21,
       "queueLabel": "7/21 dez (1/dia)",
       "social": {
-        "collectedAt": "18/12/2026 às 20:49",
+        "collectedAt": "19/12/2026 às 08:03",
         "totals": {
-          "followers": 18,
-          "views": 6067,
-          "likes": 202,
+          "followers": 20,
+          "views": 6292,
+          "likes": 205,
           "comments": 3,
           "posts": 13,
           "onlineCount": 3,
@@ -553,9 +553,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 12,
-            "views": 5188,
-            "likes": 149,
+            "followers": 14,
+            "views": 5395,
+            "likes": 152,
             "comments": 3,
             "posts": 6,
             "topContent": [
@@ -563,7 +563,7 @@
                 "id": "zCBhk4SPGaQ",
                 "title": "Nova Escala 5x2: o que muda no trabalho e no salário? #shorts #escala5x2 #fatosnalousa",
                 "publishedAt": "2026-12-17",
-                "views": 1706,
+                "views": 1796,
                 "likes": 37,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=zCBhk4SPGaQ"
@@ -572,7 +572,7 @@
                 "id": "cd-A0jyPSbs",
                 "title": "Por que você esquece quase tudo em 24 horas? (Curva de Ebbinghaus) #shorts",
                 "publishedAt": "2026-12-14",
-                "views": 1234,
+                "views": 1236,
                 "likes": 43,
                 "comments": 1,
                 "url": "https://www.youtube.com/watch?v=cd-A0jyPSbs"
@@ -581,7 +581,7 @@
                 "id": "keCyeFm1MlA",
                 "title": "A Regra dos 72 #ciencia #curvadoesquecimento #estudos",
                 "publishedAt": "2026-12-16",
-                "views": 1204,
+                "views": 1206,
                 "likes": 45,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=keCyeFm1MlA"
@@ -599,8 +599,8 @@
                 "id": "qKY1A7Lyu-A",
                 "title": "Regra 80/20: por que poucas ações rendem quase tudo #shorts #pareto #fatosnalousa",
                 "publishedAt": "2026-12-18",
-                "views": 402,
-                "likes": 9,
+                "views": 512,
+                "likes": 12,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=qKY1A7Lyu-A"
               },
@@ -608,14 +608,14 @@
                 "id": "M7Qgie4Wf5A",
                 "title": "Por que o tempo passa mais rápido quando você envelhece? #shorts",
                 "publishedAt": "2026-12-13",
-                "views": 11,
+                "views": 14,
                 "likes": 3,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
               }
             ],
-            "syncedAt": "18/12/2026 20:49",
-            "apiOkAt": "2026-12-18T20:49:56"
+            "syncedAt": "19/12/2026 08:03",
+            "apiOkAt": "2026-12-19T08:03:16"
           },
           "instagram": {
             "platform": "instagram",
@@ -624,7 +624,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 4,
-            "views": 875,
+            "views": 893,
             "likes": 50,
             "comments": 0,
             "posts": 6,
@@ -633,7 +633,7 @@
                 "id": "17983592478179305",
                 "title": "🖍️ Regra 80/20: por que poucas ações rendem quase tudo",
                 "publishedAt": "2026-12-18",
-                "views": 277,
+                "views": 293,
                 "likes": 11,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhFtsD6PuVv/"
@@ -642,7 +642,7 @@
                 "id": "17919209628515243",
                 "title": "📍 Já reparou que, quando você era criança, um ano parecia durar uma eternidade — e hoje de",
                 "publishedAt": "2026-12-13",
-                "views": 171,
+                "views": 173,
                 "likes": 12,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dg5HnhqhQed/"
@@ -685,8 +685,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "18/12/2026 20:49",
-            "apiOkAt": "2026-12-18T20:49:56"
+            "syncedAt": "19/12/2026 08:03",
+            "apiOkAt": "2026-12-19T08:03:16"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -712,8 +712,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "18/12/2026 20:49",
-            "apiOkAt": "2026-12-18T20:49:56"
+            "syncedAt": "19/12/2026 08:03",
+            "apiOkAt": "2026-12-19T08:03:16"
           }
         }
       },
