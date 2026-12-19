@@ -386,7 +386,12 @@
         "Eficiência dos ossos do crânio para frequências graves — Ascent Audiology / AudioHertz",
         "Captação aérea do microfone e percepção externa — Irish Examiner"
       ],
-      "video_url_local": "/assets/videos/voz-gravada.mp4"
+      "video_url_local": "/assets/videos/voz-gravada.mp4",
+      "youtube": {
+        "id": "YgV527E-ORI",
+        "url": "https://www.youtube.com/watch?v=YgV527E-ORI",
+        "embed": "https://www.youtube-nocookie.com/embed/YgV527E-ORI"
+      }
     },
     {
       "id": "ep02-flamingo-cinza",
@@ -538,7 +543,12 @@
         "Leite vermelho (crop milk) de macho e fêmea; pais desbotam ao alimentar — Smithsonian National Zoo / San Diego Zoo / A-Z Animals"
       ],
       "voice": "ElevenLabs · Malu (Casual Explainer) · eleven_v4 · x1.08",
-      "video_url_local": "/assets/videos/flamingo-cinza.mp4"
+      "video_url_local": "/assets/videos/flamingo-cinza.mp4",
+      "youtube": {
+        "id": "s8Upoo8gkQw",
+        "url": "https://www.youtube.com/watch?v=s8Upoo8gkQw",
+        "embed": "https://www.youtube-nocookie.com/embed/s8Upoo8gkQw"
+      }
     },
     {
       "id": "ep03-por-que-o-dedo-enruga-na-agua",
@@ -687,7 +697,12 @@
         "theme": "day",
         "mood": "wow"
       },
-      "video_url_local": "/assets/videos/por-que-o-dedo-enruga-na-agua.mp4"
+      "video_url_local": "/assets/videos/por-que-o-dedo-enruga-na-agua.mp4",
+      "youtube": {
+        "id": "o7acUerslng",
+        "url": "https://www.youtube.com/watch?v=o7acUerslng",
+        "embed": "https://www.youtube-nocookie.com/embed/o7acUerslng"
+      }
     },
     {
       "id": "ep04-para-que-serve-o-furo-da-tampa-da-caneta",
@@ -837,7 +852,12 @@
         "theme": "day",
         "mood": "wow"
       },
-      "video_url_local": "/assets/videos/para-que-serve-o-furo-da-tampa-da-caneta.mp4"
+      "video_url_local": "/assets/videos/para-que-serve-o-furo-da-tampa-da-caneta.mp4",
+      "youtube": {
+        "id": "BSIHeAtjvBU",
+        "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU",
+        "embed": "https://www.youtube-nocookie.com/embed/BSIHeAtjvBU"
+      }
     },
     {
       "id": "ep05-por-que-o-polvo-tem-3-coracoes",
@@ -1090,7 +1110,12 @@
         "theme": "day",
         "mood": "wow"
       },
-      "video_url_local": "/assets/videos/por-que-o-bocejo-contagia.mp4"
+      "video_url_local": "/assets/videos/por-que-o-bocejo-contagia.mp4",
+      "youtube": {
+        "id": "fR3rpkUxeeY",
+        "url": "https://www.youtube.com/watch?v=fR3rpkUxeeY",
+        "embed": "https://www.youtube-nocookie.com/embed/fR3rpkUxeeY"
+      }
     },
     {
       "id": "ep07-por-que-o-pao-endurece-ainda-mais-rapido-na-geladeira",
@@ -1239,7 +1264,12 @@
         "theme": "day",
         "mood": "wow"
       },
-      "video_url_local": "/assets/videos/por-que-o-pao-endurece-ainda-mais-rapido-na-geladeira.mp4"
+      "video_url_local": "/assets/videos/por-que-o-pao-endurece-ainda-mais-rapido-na-geladeira.mp4",
+      "youtube": {
+        "id": "LM1KJs5HLVw",
+        "url": "https://www.youtube.com/watch?v=LM1KJs5HLVw",
+        "embed": "https://www.youtube-nocookie.com/embed/LM1KJs5HLVw"
+      }
     },
     {
       "id": "ep08-como-a-girafa-bebe-agua-sem-desmaiar",
@@ -1391,7 +1421,12 @@
         "theme": "day",
         "mood": "wow"
       },
-      "video_url_local": "/assets/videos/como-a-girafa-bebe-agua-sem-desmaiar.mp4"
+      "video_url_local": "/assets/videos/como-a-girafa-bebe-agua-sem-desmaiar.mp4",
+      "youtube": {
+        "id": "0Ygu2yL1uCA",
+        "url": "https://www.youtube.com/watch?v=0Ygu2yL1uCA",
+        "embed": "https://www.youtube-nocookie.com/embed/0Ygu2yL1uCA"
+      }
     },
     {
       "id": "ep09-o-que-acontece-quando-o-pe-formiga",
@@ -1540,7 +1575,166 @@
         "theme": "day",
         "mood": "wow"
       },
-      "video_url_local": "/assets/videos/o-que-acontece-quando-o-pe-formiga.mp4"
+      "video_url_local": "/assets/videos/o-que-acontece-quando-o-pe-formiga.mp4",
+      "youtube": {
+        "id": "kDUon4qGPXY",
+        "url": "https://www.youtube.com/watch?v=kDUon4qGPXY",
+        "embed": "https://www.youtube-nocookie.com/embed/kDUon4qGPXY"
+      }
+    },
+    {
+      "id": "ep10-por-que-o-ceu-e-azul-se-a-luz-do-sol-e-branca",
+      "number": 10,
+      "slug": "por-que-o-ceu-e-azul-se-a-luz-do-sol-e-branca",
+      "title": "Por que o céu é azul se a luz do Sol é branca?",
+      "date": "2026-12-19",
+      "status": "published_ready",
+      "format": "papel",
+      "duration_s": 126.0,
+      "resolution": "1080x1920 @ 30fps",
+      "size_mb": 171.9,
+      "project_path": "C:\\Users\\luizc\\.gemini\\antigravity\\scratch\\war-history-vox-studio\\videos\\por-que-o-ceu-e-azul-se-a-luz-do-sol-e-branca",
+      "video_url": null,
+      "thumb16x9": {
+        "url": "/assets/thumbs/ep10_por_que_o_ceu_e_azul_se_a_luz_do_sol_e_branca_thumb_16x9.png",
+        "name": "ep10_por_que_o_ceu_e_azul_se_a_luz_do_sol_e_branca_thumb_16x9.png",
+        "sizeLabel": "840 KB"
+      },
+      "thumb9x16": {
+        "url": "/assets/thumbs/ep10_por_que_o_ceu_e_azul_se_a_luz_do_sol_e_branca_thumb_9x16.png",
+        "name": "ep10_por_que_o_ceu_e_azul_se_a_luz_do_sol_e_branca_thumb_9x16.png",
+        "sizeLabel": "2.0 MB"
+      },
+      "qaSheet": {
+        "url": "/assets/thumbs/ep10_por_que_o_ceu_e_azul_se_a_luz_do_sol_e_branca_qa_sheet.jpg",
+        "name": "ep10_por_que_o_ceu_e_azul_se_a_luz_do_sol_e_branca_qa_sheet.jpg",
+        "sizeLabel": "86 KB"
+      },
+      "audioMix": {
+        "url": "/assets/audio/ep10_por_que_o_ceu_e_azul_se_a_luz_do_sol_e_branca_mix.mp3",
+        "name": "ep10_por_que_o_ceu_e_azul_se_a_luz_do_sol_e_branca_mix.mp3",
+        "sizeLabel": "2.4 MB"
+      },
+      "frames": [
+        {
+          "t": "0:00",
+          "label": "01 · 0:00",
+          "src": "/assets/frames/ep10_por_que_o_ceu_e_azul_se_a_luz_do_sol_e_branca_01.jpg"
+        },
+        {
+          "t": "0:18",
+          "label": "02 · 0:18",
+          "src": "/assets/frames/ep10_por_que_o_ceu_e_azul_se_a_luz_do_sol_e_branca_02.jpg"
+        },
+        {
+          "t": "0:38",
+          "label": "03 · 0:38",
+          "src": "/assets/frames/ep10_por_que_o_ceu_e_azul_se_a_luz_do_sol_e_branca_03.jpg"
+        },
+        {
+          "t": "1:06",
+          "label": "04 · 1:06",
+          "src": "/assets/frames/ep10_por_que_o_ceu_e_azul_se_a_luz_do_sol_e_branca_04.jpg"
+        },
+        {
+          "t": "1:25",
+          "label": "05 · 1:25",
+          "src": "/assets/frames/ep10_por_que_o_ceu_e_azul_se_a_luz_do_sol_e_branca_05.jpg"
+        },
+        {
+          "t": "1:45",
+          "label": "06 · 1:45",
+          "src": "/assets/frames/ep10_por_que_o_ceu_e_azul_se_a_luz_do_sol_e_branca_06.jpg"
+        },
+        {
+          "t": "2:05",
+          "label": "07 · 2:05",
+          "src": "/assets/frames/ep10_por_que_o_ceu_e_azul_se_a_luz_do_sol_e_branca_07.jpg"
+        }
+      ],
+      "cover_timestamps": [
+        "0:00",
+        "1:06"
+      ],
+      "script": "Olha pra cima num dia de sol. O céu está azul. Só que a luz que chega do Sol é branca. Então de onde sai esse azul?\n\nA resposta está no ar que você respira. E ela explica até a cor do pôr do sol.\n\nPrimeiro, um segredo da luz branca: ela é uma mistura de todas as cores. Passe a luz do Sol por um prisma, ou pelas gotas de chuva, e ela se abre num arco-íris.\n\nCada cor viaja como uma onda, e o tamanho da onda muda de uma cor para outra. O vermelho tem ondas longas, preguiçosas. O azul e o violeta têm ondas curtinhas, bem apertadas.\n\nAgora entra o ar. Ele é feito de moléculas de nitrogênio e de oxigênio, minúsculas perto dessas ondas. Quando a luz do Sol bate nelas, um pouco dela é jogado para os lados, em todas as direções. Isso se chama espalhamento. E as ondas curtas são espalhadas muito mais que as longas.\n\nEntão o vermelho e o amarelo passam quase direto. Já o azul fica pulando de molécula em molécula pelo céu inteiro. Para qualquer lado que você olhe, chega azul espalhado no seu olho. Por isso o céu todo parece azul, e não só o pedaço perto do Sol.\n\nEsse efeito ganhou o nome de espalhamento de Rayleigh, em homenagem a Lord Rayleigh, o cientista que estudou isso a fundo. E a Lua mostra que é o ar mesmo: lá não tem ar, e o céu é preto até de dia.\n\nMas espera. Se a onda mais curta espalha mais, quem devia ganhar era o violeta. O céu devia ser roxo!\n\nEle só não é por dois motivos. O Sol já manda menos violeta do que azul, e uma parte ainda fica presa lá no alto da atmosfera. E o nosso olho é bem menos sensível ao violeta. Somando tudo, o que a gente enxerga é azul.\n\nE a prova dessa regra aparece todo fim de tarde. Com o Sol baixinho no horizonte, a luz precisa atravessar muito mais ar até chegar em você. No caminho, o azul vai sendo espalhado para longe, e sobra o que espalha pouco: o laranja e o vermelho.\n\nO mesmo ar que pinta o céu de azul ao meio-dia pinta o pôr do sol de laranja.\n\nSiga o Fatos em Papel para descobrir mais coisas assim.",
+      "words": 394,
+      "caption": "Pela regra da luz, o céu devia ser roxo. E não é.\n\nA luz do Sol parece branca, mas é uma mistura de todas as cores: passe ela por um prisma ou pelas gotas de chuva e aparece o arco-íris. Cada cor viaja como uma onda, e o vermelho tem ondas longas, enquanto o azul e o violeta têm ondas curtinhas. Quando a luz bate nas moléculas minúsculas de nitrogênio e oxigênio do ar, um pouco dela é jogado para todos os lados, e as ondas curtas são espalhadas muito mais que as longas. Esse espalhamento leva o nome de Lord Rayleigh, o cientista que estudou isso a fundo. Por isso o azul chega ao seu olho vindo do céu inteiro, e na Lua, que não tem ar, o céu é preto até de dia. O violeta espalha ainda mais, mas o Sol manda menos violeta, parte dele fica no alto da atmosfera e o nosso olho é menos sensível a ele: o resultado é azul. No fim de tarde, a luz atravessa muito mais ar, o azul se espalha pelo caminho e sobram o laranja e o vermelho do pôr do sol. Fontes: NASA Space Place, Why Is the Sky Blue? / Met Office, Why the sky is blue and sunsets red / Royal Museums Greenwich, Why is the sky blue? / Physics FAQ (UC Riverside), Why is the sky blue?.\n\nCurtiu descobrir como funciona por dentro? Inscreva-se e comente qual curiosidade você quer ver no próximo vídeo!\n\n#curiosidades #ceuazul #ciencia #pordosol #luz #shorts",
+      "hooks": [
+        {
+          "text": "Olha pra cima num dia de sol. O céu está azul. Só que a luz que chega do Sol é branca.",
+          "chosen": true,
+          "used": true
+        },
+        {
+          "text": "Se a luz do Sol é branca, de onde sai o azul do céu?",
+          "chosen": true,
+          "used": false
+        },
+        {
+          "text": "Pela regra da luz, o céu devia ser roxo. E não é.",
+          "chosen": true,
+          "used": false
+        },
+        {
+          "text": "A luz branca do Sol carrega um arco-íris escondido.",
+          "chosen": false,
+          "used": false
+        },
+        {
+          "text": "O azul do céu é luz pulando de molécula em molécula.",
+          "chosen": false,
+          "used": false
+        },
+        {
+          "text": "Na Lua o céu é preto até de dia. A diferença é o ar.",
+          "chosen": false,
+          "used": false
+        },
+        {
+          "text": "O pôr do sol laranja e o céu azul são a mesma regra.",
+          "chosen": false,
+          "used": false
+        },
+        {
+          "text": "O ar que você respira é quem pinta o céu.",
+          "chosen": false,
+          "used": false
+        },
+        {
+          "text": "O vermelho passa direto pelo ar. O azul fica preso pulando.",
+          "chosen": false,
+          "used": false
+        },
+        {
+          "text": "Por que o céu não é violeta, se o violeta espalha ainda mais?",
+          "chosen": false,
+          "used": false
+        }
+      ],
+      "sources": [
+        "A luz do Sol parece branca, mas é uma mistura de todas as cores do arco-íris; um prisma (ou gotas de chuva) separa as cores | NASA Space Place, \"Why Is the Sky Blue?\" https://spaceplace.nasa.gov/blue-sky/ ; Royal Museums Greenwich, \"Why is the sky blue?\" https://www.rmg.co.uk/stories/topics/why-sky-blue",
+        "Cada cor tem um comprimento de onda diferente: o vermelho tem as ondas mais longas, o azul e o violeta as mais curtas | Met Office, \"Why the sky is blue and sunsets red\" https://weather.metoffice.gov.uk/learn-about/weather/optical-effects/why-is-the-sky-blue ; RMG https://www.rmg.co.uk/stories/topics/why-sky-blue",
+        "O ar é formado principalmente por moléculas minúsculas de nitrogênio e oxigênio, e são elas que espalham a luz | Met Office (link acima) ; Physics FAQ (UC Riverside), \"Why is the sky blue?\" https://math.ucr.edu/home/baez/physics/General/BlueSky/blue_sky.html",
+        "A luz do Sol é espalhada em todas as direções pelos gases do ar, e as ondas curtas (azul) são espalhadas muito mais que as longas | NASA Space Place https://spaceplace.nasa.gov/blue-sky/ ; Met Office (link acima)",
+        "A luz azul espalhada é redirecionada para muitas direções em todo o céu, enquanto as outras cores são pouco espalhadas | RMG https://www.rmg.co.uk/stories/topics/why-sky-blue",
+        "O fenômeno se chama espalhamento de Rayleigh, em homenagem a Lord Rayleigh (John William Strutt), que o estudou em detalhe | RMG https://www.rmg.co.uk/stories/topics/why-sky-blue ; Physics FAQ https://math.ucr.edu/home/baez/physics/General/BlueSky/blue_sky.html",
+        "Na Lua, que não tem atmosfera, o céu é preto, seja dia ou noite | RMG https://www.rmg.co.uk/stories/topics/why-sky-blue",
+        "O céu não é violeta porque o Sol emite menos violeta, parte dele é absorvida no alto da atmosfera, e nossos olhos são menos sensíveis ao violeta | Physics FAQ https://math.ucr.edu/home/baez/physics/General/BlueSky/blue_sky.html ; Met Office (link acima)",
+        "No pôr do sol a luz atravessa uma camada muito mais grossa de atmosfera; o azul é espalhado para longe no caminho e sobram o laranja e o vermelho | Met Office ; NASA Space Place ; Physics FAQ (links acima)"
+      ],
+      "defaultThumb": {
+        "line1": "POR QUE O CÉU É AZUL SE A LUZ DO SOL É BRANCA?",
+        "line2": "",
+        "tag": "FATOS EM PAPEL",
+        "theme": "day",
+        "mood": "wow"
+      },
+      "video_url_local": "/assets/videos/por-que-o-ceu-e-azul-se-a-luz-do-sol-e-branca.mp4",
+      "youtube": {
+        "id": "VmsCBNoHm0c",
+        "url": "https://www.youtube.com/watch?v=VmsCBNoHm0c",
+        "embed": "https://www.youtube-nocookie.com/embed/VmsCBNoHm0c"
+      }
     }
   ],
   "backlog": [
@@ -1776,7 +1970,7 @@
       "pillar": "Dia a Dia",
       "topic": "Por que o céu é azul se a luz do Sol é branca?",
       "ytTitle": "Por que o céu é azul?",
-      "status": "PENDENTE"
+      "status": "PRODUZIDO"
     },
     {
       "id": "cal-11",
