@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-19T12:20:15",
-  "updatedAtLabel": "19/12/2026 às 12:20",
+  "updatedAt": "2026-12-19T15:07:41",
+  "updatedAtLabel": "19/12/2026 às 15:07",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-19T12:49:49",
-    "nextSyncLabel": "12:49",
+    "nextSyncAt": "2026-12-19T15:19:19",
+    "nextSyncLabel": "15:19",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,10 +17,10 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 50150,
-    "followers": 157,
-    "likes": 2170,
-    "comments": 22,
+    "views": 51234,
+    "followers": 158,
+    "likes": 2195,
+    "comments": 23,
     "onlineApis": 9
   },
   "channels": [
@@ -39,11 +39,11 @@
       "queueLabel": "34/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "19/12/2026 às 12:19",
+        "collectedAt": "19/12/2026 às 15:06",
         "totals": {
           "followers": 93,
-          "views": 18800,
-          "likes": 941,
+          "views": 18856,
+          "likes": 944,
           "comments": 7,
           "posts": 60,
           "onlineCount": 3,
@@ -57,8 +57,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 22,
-            "views": 6576,
-            "likes": 252,
+            "views": 6603,
+            "likes": 253,
             "comments": 0,
             "posts": 34,
             "topContent": [
@@ -75,7 +75,7 @@
                 "id": "wwCfsng_zIo",
                 "title": "Como foi a dissolução da União Soviética",
                 "publishedAt": "2026-12-09",
-                "views": 483,
+                "views": 484,
                 "likes": 10,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=wwCfsng_zIo"
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "19/12/2026 12:19",
-            "apiOkAt": "2026-12-19T12:19:50"
+            "syncedAt": "19/12/2026 15:06",
+            "apiOkAt": "2026-12-19T15:07:15"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,8 +127,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 55,
-            "views": 10581,
-            "likes": 547,
+            "views": 10608,
+            "likes": 549,
             "comments": 1,
             "posts": 17,
             "topContent": [
@@ -136,7 +136,7 @@
                 "id": "18197380183395122",
                 "title": "📍 No início do século XIII, as estepes da Mongólia eram fragmentadas por tribos nômades em",
                 "publishedAt": "2026-12-05",
-                "views": 1441,
+                "views": 1442,
                 "likes": 91,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DgjSPnuBRZR/"
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "19/12/2026 12:19",
-            "apiOkAt": "2026-12-19T12:19:50",
+            "syncedAt": "19/12/2026 15:06",
+            "apiOkAt": "2026-12-19T15:07:15",
             "publicCheck": {
               "followers": 55,
               "likes": null,
               "posts": 17,
               "views": null,
-              "checkedAt": "19/12/2026 12:20"
+              "checkedAt": "19/12/2026 15:07"
             }
           },
           "tiktok": {
@@ -205,7 +205,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 16,
-            "views": 1643,
+            "views": 1645,
             "likes": 142,
             "comments": 6,
             "shares": 1,
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "19/12/2026 12:19",
-            "apiOkAt": "2026-12-19T12:19:50",
+            "syncedAt": "19/12/2026 15:06",
+            "apiOkAt": "2026-12-19T15:07:15",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "19/12/2026 12:20"
+              "checkedAt": "19/12/2026 15:07"
             }
           }
         }
@@ -332,12 +332,12 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "19/12/2026 às 12:19",
+        "collectedAt": "19/12/2026 às 15:07",
         "totals": {
           "followers": 37,
-          "views": 23632,
-          "likes": 964,
-          "comments": 12,
+          "views": 24260,
+          "likes": 977,
+          "comments": 13,
           "posts": 23,
           "onlineCount": 3,
           "publicCount": 0
@@ -350,7 +350,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 31,
-            "views": 14338,
+            "views": 14691,
             "likes": 366,
             "comments": 8,
             "posts": 10,
@@ -368,7 +368,7 @@
                 "id": "fR3rpkUxeeY",
                 "title": "Por que o bocejo contagia?",
                 "publishedAt": "2026-12-15",
-                "views": 1498,
+                "views": 1499,
                 "likes": 67,
                 "comments": 3,
                 "url": "https://www.youtube.com/watch?v=fR3rpkUxeeY"
@@ -377,7 +377,7 @@
                 "id": "0Ygu2yL1uCA",
                 "title": "Como a girafa bebe água sem desmaiar? #shorts #curiosidades #girafa #natureza #animais #ciencia",
                 "publishedAt": "2026-12-17",
-                "views": 1366,
+                "views": 1367,
                 "likes": 35,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=0Ygu2yL1uCA"
@@ -395,7 +395,7 @@
                 "id": "LM1KJs5HLVw",
                 "title": "Por que o pão endurece ainda mais rápido na geladeira?",
                 "publishedAt": "2026-12-16",
-                "views": 1308,
+                "views": 1309,
                 "likes": 29,
                 "comments": 1,
                 "url": "https://www.youtube.com/watch?v=LM1KJs5HLVw"
@@ -410,8 +410,8 @@
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
               }
             ],
-            "syncedAt": "19/12/2026 12:19",
-            "apiOkAt": "2026-12-19T12:19:50"
+            "syncedAt": "19/12/2026 15:07",
+            "apiOkAt": "2026-12-19T15:07:15"
           },
           "instagram": {
             "platform": "instagram",
@@ -420,9 +420,9 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 4,
-            "views": 8372,
-            "likes": 556,
-            "comments": 1,
+            "views": 8646,
+            "likes": 569,
+            "comments": 2,
             "posts": 10,
             "topContent": [
               {
@@ -438,7 +438,7 @@
                 "id": "18356511574250400",
                 "title": "📄 O que acontece quando o pé 'formiga'?",
                 "publishedAt": "2026-12-18",
-                "views": 1504,
+                "views": 1509,
                 "likes": 114,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhFtbZ1hu2-/"
@@ -447,7 +447,7 @@
                 "id": "18134510926854712",
                 "title": "📄 Por que o pão endurece ainda mais rápido na geladeira?",
                 "publishedAt": "2026-12-16",
-                "views": 1397,
+                "views": 1398,
                 "likes": 88,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhAjl_9zDku/"
@@ -465,7 +465,7 @@
                 "id": "18135850400498055",
                 "title": "📄 Como a girafa bebe água sem desmaiar?",
                 "publishedAt": "2026-12-17",
-                "views": 1270,
+                "views": 1272,
                 "likes": 95,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhDIV-7uSzo/"
@@ -474,21 +474,21 @@
                 "id": "18164254546512180",
                 "title": "📄 Por que o céu é azul se a luz do Sol é branca?",
                 "publishedAt": "2026-12-19",
-                "views": 952,
-                "likes": 99,
-                "comments": 0,
+                "views": 1216,
+                "likes": 112,
+                "comments": 1,
                 "url": "https://www.instagram.com/reel/DhITlkCoCAI/"
               }
             ],
             "note": "",
-            "syncedAt": "19/12/2026 12:19",
-            "apiOkAt": "2026-12-19T12:19:50",
+            "syncedAt": "19/12/2026 15:07",
+            "apiOkAt": "2026-12-19T15:07:15",
             "publicCheck": {
               "followers": 4,
               "likes": null,
               "posts": 10,
               "views": null,
-              "checkedAt": "19/12/2026 12:20"
+              "checkedAt": "19/12/2026 15:07"
             }
           },
           "tiktok": {
@@ -498,7 +498,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 2,
-            "views": 922,
+            "views": 923,
             "likes": 42,
             "comments": 3,
             "shares": 1,
@@ -508,7 +508,7 @@
                 "id": "7718087999182900481",
                 "title": "✂️ Todo flamingo nasce cinza. O rosa ele ainda vai ter que comer. A cor vem dos carotenoid",
                 "publishedAt": "2026-12-11",
-                "views": 566,
+                "views": 567,
                 "likes": 20,
                 "comments": 2,
                 "shares": 0,
@@ -535,14 +535,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "19/12/2026 12:19",
-            "apiOkAt": "2026-12-19T12:19:50",
+            "syncedAt": "19/12/2026 15:07",
+            "apiOkAt": "2026-12-19T15:07:15",
             "publicCheck": {
               "followers": 2,
               "likes": 42,
               "posts": 3,
               "views": null,
-              "checkedAt": "19/12/2026 12:20"
+              "checkedAt": "19/12/2026 15:07"
             }
           }
         }
@@ -600,11 +600,11 @@
       "queueTotal": 21,
       "queueLabel": "8/21 dez (1/dia)",
       "social": {
-        "collectedAt": "19/12/2026 às 12:19",
+        "collectedAt": "19/12/2026 às 15:07",
         "totals": {
-          "followers": 27,
-          "views": 7718,
-          "likes": 265,
+          "followers": 28,
+          "views": 8118,
+          "likes": 274,
           "comments": 3,
           "posts": 15,
           "onlineCount": 3,
@@ -617,9 +617,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 16,
-            "views": 5758,
-            "likes": 166,
+            "followers": 17,
+            "views": 6003,
+            "likes": 171,
             "comments": 3,
             "posts": 7,
             "topContent": [
@@ -627,7 +627,7 @@
                 "id": "zCBhk4SPGaQ",
                 "title": "Nova Escala 5x2: o que muda no trabalho e no salário? #shorts #escala5x2 #fatosnalousa",
                 "publishedAt": "2026-12-17",
-                "views": 1837,
+                "views": 1861,
                 "likes": 37,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=zCBhk4SPGaQ"
@@ -636,7 +636,7 @@
                 "id": "cd-A0jyPSbs",
                 "title": "Por que você esquece quase tudo em 24 horas? (Curva de Ebbinghaus) #shorts",
                 "publishedAt": "2026-12-14",
-                "views": 1247,
+                "views": 1255,
                 "likes": 44,
                 "comments": 1,
                 "url": "https://www.youtube.com/watch?v=cd-A0jyPSbs"
@@ -654,7 +654,7 @@
                 "id": "Zdqh2XzFW7Q",
                 "title": "Por que sua mente trava no que não terminou? #shorts #fatosnalousa #psicologia",
                 "publishedAt": "2026-12-16",
-                "views": 633,
+                "views": 634,
                 "likes": 12,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=Zdqh2XzFW7Q"
@@ -663,7 +663,7 @@
                 "id": "qKY1A7Lyu-A",
                 "title": "Regra 80/20: por que poucas ações rendem quase tudo #shorts #pareto #fatosnalousa",
                 "publishedAt": "2026-12-18",
-                "views": 520,
+                "views": 532,
                 "likes": 14,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=qKY1A7Lyu-A"
@@ -672,14 +672,14 @@
                 "id": "CBXdMLajjeE",
                 "title": "Por que ter 20 opções paralisa você? #shorts #fatosnalousa #psicologia",
                 "publishedAt": "2026-12-19",
-                "views": 284,
-                "likes": 11,
+                "views": 474,
+                "likes": 16,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=CBXdMLajjeE"
               }
             ],
-            "syncedAt": "19/12/2026 12:19",
-            "apiOkAt": "2026-12-19T12:19:50"
+            "syncedAt": "19/12/2026 15:07",
+            "apiOkAt": "2026-12-19T15:07:15"
           },
           "instagram": {
             "platform": "instagram",
@@ -688,8 +688,8 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 9,
-            "views": 1956,
-            "likes": 96,
+            "views": 2111,
+            "likes": 100,
             "comments": 0,
             "posts": 7,
             "topContent": [
@@ -697,8 +697,8 @@
                 "id": "18139125103783183",
                 "title": "🖍️ Por que ter 20 opções paralisa você?",
                 "publishedAt": "2026-12-19",
-                "views": 1057,
-                "likes": 46,
+                "views": 1212,
+                "likes": 50,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhIR1q1NHDS/"
               },
@@ -749,8 +749,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "19/12/2026 12:19",
-            "apiOkAt": "2026-12-19T12:19:50"
+            "syncedAt": "19/12/2026 15:07",
+            "apiOkAt": "2026-12-19T15:07:15"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -776,8 +776,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "19/12/2026 12:19",
-            "apiOkAt": "2026-12-19T12:19:50"
+            "syncedAt": "19/12/2026 15:07",
+            "apiOkAt": "2026-12-19T15:07:15"
           }
         }
       },
