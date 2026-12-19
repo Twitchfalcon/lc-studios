@@ -1,0 +1,920 @@
+{
+  "id": "guerra_civil_americana",
+  "youtubeTitle": "Guerra Civil Americana (1861-1865)",
+  "playlist": "Grandes Guerras",
+  "portrait": {
+    "filename": "abraham_lincoln_cutout.png",
+    "prompt": "Retrato histórico fiel de Abraham Lincoln em 1863, presidente dos Estados Unidos durante a Guerra Civil Americana: busto em três quartos, do peito para cima, rosto magro e anguloso, barba escura sem bigode, cabelo preto curto e desalinhado, olhar sério e cansado. Veste sobrecasaca preta de lã, colete escuro, camisa branca de colarinho alto e gravata-borboleta preta. Técnica de litografia histórica do século XIX misturada a retrato acadêmico a óleo, com lavagem de sépia, hachuras finas de gravura e brilhos dourados contidos. Figura isolada e centralizada sobre fundo branco sólido puro (#FFFFFF), com margens limpas e amplas em volta para recorte editorial, sem texto, sem borda, sem moldura, sem cenário, sem sombra no fundo e sem vinheta."
+  },
+  "thumbnail": {
+    "badge": "1861–1865",
+    "line1": "IRMÃOS",
+    "line2": "EM GUERRA",
+    "subline": "A guerra que partiu os Estados Unidos ao meio"
+  },
+  "narrationSegments": [
+    {
+      "id": "cap1_estopim",
+      "start": 0.65,
+      "rate": "+0%",
+      "text": "Abril de 1861. No porto de Charleston, na Carolina do Sul, canhões abrem fogo contra o Forte Sumter, onde ainda tremula a bandeira dos Estados Unidos. Sete estados do Sul tinham rompido com a União para proteger a escravidão, que sustentava suas plantações de algodão. Trinta e quatro horas de bombardeio, e o forte se rende. Dali, a notícia corre para o norte, até Washington."
+    },
+    {
+      "id": "cap2_virada",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "Em Washington, Abraham Lincoln convoca setenta e cinco mil voluntários. No começo, o objetivo era um só: salvar a União. Mas em 1863, com a Proclamação de Emancipação, a guerra muda de natureza. Agora o Norte luta para acabar com a escravidão. E a primeira frente fica logo ao sul da capital, na Virgínia."
+    },
+    {
+      "id": "cap3_virginia",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "Entre Washington e Richmond, a capital confederada, há apenas cento e sessenta quilômetros. Ali, em Bull Run, o Norte sofre sua primeira derrota. Robert E. Lee defende a Virgínia, cruza o rio Potomac e avança para o norte, até Antietam. Em 1863 ele tenta de novo: sobe pelo vale do Shenandoah e entra na Pensilvânia. Em Gettysburg, três dias de combate. Lee recua. O Sul nunca mais invadiria o Norte."
+    },
+    {
+      "id": "cap4_mississippi",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "Naquele mesmo julho, mil e quinhentos quilômetros a oeste, o golpe decisivo vinha pelo rio Mississippi. Ulysses Grant desce o rio a partir de Illinois, passa por Memphis e cerca Vicksburg. Do sul, a frota da União já tinha subido do Golfo do México e tomado Nova Orleans. No dia quatro de julho, Vicksburg se rende: o rio passa a ser da União, e a Confederação fica partida ao meio."
+    },
+    {
+      "id": "cap5_marcha",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "Dali, a União vira para o leste. De Chattanooga, no Tennessee, William Sherman desce pelas montanhas e toma Atlanta em setembro de 1864. Então corta a Geórgia rumo ao oceano, queimando ferrovias, fazendas e armazéns numa faixa de cem quilômetros de largura. No Natal, entrega Savannah a Lincoln como presente."
+    },
+    {
+      "id": "cap6_impacto",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "De Savannah, Sherman sobe pelas Carolinas, e Columbia arde. Mais ao norte, Grant cerca Petersburg por quase dez meses, até que as linhas de Lee se rompem e Richmond cai, em abril de 1865. Em quatro anos, entre seiscentos e vinte e setecentos e cinquenta mil soldados morreram. Foi a guerra mais mortal da história americana."
+    },
+    {
+      "id": "cap7_conclusao",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "Lee foge para o oeste, mas é cercado em Appomattox. Em nove de abril de 1865, ele se rende a Grant. Cinco dias depois, Lincoln é assassinado em Washington. No fim daquele ano, a Décima Terceira Emenda abole a escravidão, e quatro milhões de pessoas deixam de ser propriedade. Os Estados Unidos sobreviveram como um só país. Mas a luta pela igualdade estava só começando."
+    }
+  ],
+  "assets": {
+    "documentStamp": "EMANCIPAÇÃO",
+    "documentTitle": "Proclamação de Emancipação",
+    "documentExcerpt": "“...todas as pessoas mantidas como escravas em qualquer estado em rebelião contra os Estados Unidos serão, a partir de então, e para sempre, livres.”",
+    "documentMeta": "Washington, D.C. · 1º de janeiro de 1863 · Abraham Lincoln"
+  },
+  "acts": {
+    "act1": {
+      "atlasHeader": "ATLAS · AMÉRICA DO NORTE",
+      "regionLabel": "CHARLESTON · CAROLINA DO SUL",
+      "coordinates": "32°45′N · 79°52′W",
+      "bigYear": "1861",
+      "caption": "Confederados bombardeiam o Forte Sumter",
+      "callout": {
+        "kicker": "12 DE ABRIL DE 1861",
+        "headline": "O primeiro tiro",
+        "sub": "34 horas de bombardeio contra o Forte Sumter"
+      }
+    },
+    "act2": {
+      "initialTag": "OBJETIVO DE 1861",
+      "initialName": "SALVAR A UNIÃO",
+      "finalName": "FIM DA ESCRAVIDÃO",
+      "roleTag": "PROCLAMAÇÃO DE EMANCIPAÇÃO · 1863"
+    },
+    "act3": {
+      "mapHeader": "ESTADOS UNIDOS · 1861–1865",
+      "mapTitle": "Uma nação partida ao meio",
+      "legendAttacker": "Confederação (1861)",
+      "legendTerritory": "Território tomado pela União",
+      "legendRoutes": "Ofensivas principais",
+      "legendDashed": "Frota, raides e retiradas",
+      "finalTitle": "UMA SÓ NAÇÃO",
+      "finalSubtitle": "620–750 mil mortos · 4 milhões de pessoas libertas",
+      "endDocStamp": "RENDIÇÃO",
+      "endDocTitle": "Termos de Appomattox",
+      "endDocExcerpt": "“Os oficiais e soldados darão sua palavra de não pegar em armas contra o governo dos Estados Unidos.”",
+      "endDocMeta": "Appomattox Court House, Virgínia · 9 de abril de 1865",
+      "yearStart": 1861,
+      "yearEnd": 1865,
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "GETTYSBURG · JULHO DE 1863",
+          "headline": "A maior batalha da guerra",
+          "sub": "~50 mil baixas em três dias; Lee recua para a Virgínia",
+          "at": "cap3_virginia",
+          "phase": [
+            0.7,
+            0.98
+          ]
+        },
+        {
+          "style": "note",
+          "kicker": "VICKSBURG · 4 DE JULHO DE 1863",
+          "headline": "A Confederação partida ao meio",
+          "sub": "A União passa a controlar todo o rio Mississippi",
+          "at": "cap4_mississippi",
+          "phase": [
+            0.78,
+            1.0
+          ]
+        },
+        {
+          "style": "note",
+          "kicker": "MARCHA PARA O MAR · 1864",
+          "headline": "Terra arrasada até Savannah",
+          "sub": "Ferrovias, fazendas e armazéns destruídos numa faixa de 100 km",
+          "at": "cap5_marcha",
+          "phase": [
+            0.5,
+            0.95
+          ]
+        },
+        {
+          "style": "stat",
+          "kicker": "1861–1865",
+          "headline": "~620–750 MIL MORTOS",
+          "sub": "A guerra mais mortal da história dos Estados Unidos",
+          "at": "cap6_impacto",
+          "phase": [
+            0.6,
+            1.0
+          ]
+        },
+        {
+          "style": "note",
+          "kicker": "APPOMATTOX · 9 DE ABRIL DE 1865",
+          "headline": "Lee se rende a Grant",
+          "sub": "Fim da Confederação; Décima Terceira Emenda abole a escravidão",
+          "at": "cap7_conclusao",
+          "phase": [
+            0.2,
+            0.6
+          ]
+        }
+      ]
+    }
+  },
+  "map": {
+    "focusCountry": "United States of America",
+    "projection": {
+      "minLon": -98,
+      "maxLon": -68,
+      "minLat": 24,
+      "maxLat": 46
+    },
+    "focusPoint": {
+      "lon": -79.87,
+      "lat": 32.75
+    },
+    "camera": {
+      "startLon": -79.87,
+      "startLat": 32.75,
+      "startZoom": 4.2,
+      "focusZoom": 2.4,
+      "act3StartLon": -77.3,
+      "act3StartLat": 38.4,
+      "act3StartZoom": 1.5,
+      "endLon": -82.5,
+      "endLat": 35.5,
+      "endZoom": 0.65
+    },
+    "geoJourney": [
+      "Charleston / Forte Sumter",
+      "Washington",
+      "Bull Run (Manassas)",
+      "Richmond",
+      "Antietam",
+      "Vale do Shenandoah",
+      "Gettysburg",
+      "Cairo, Illinois",
+      "Memphis",
+      "Vicksburg",
+      "Nova Orleans",
+      "Chattanooga",
+      "Atlanta",
+      "Savannah",
+      "Columbia",
+      "Petersburg",
+      "Appomattox"
+    ],
+    "mountainBelts": [
+      {
+        "lon": -81.0,
+        "lat": 37.0,
+        "rx": 230,
+        "ry": 42,
+        "rot": -0.75,
+        "label": "Montes Apalaches"
+      },
+      {
+        "lon": -92.5,
+        "lat": 36.4,
+        "rx": 80,
+        "ry": 32,
+        "rot": 0.0,
+        "label": "Ozarks"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "Oceano Atlântico",
+        "lon": -72.0,
+        "lat": 31.0,
+        "size": 18,
+        "italic": true
+      },
+      {
+        "text": "Golfo do México",
+        "lon": -89.0,
+        "lat": 26.5,
+        "size": 17,
+        "italic": true
+      },
+      {
+        "text": "Rio Mississippi",
+        "lon": -91.4,
+        "lat": 34.2,
+        "size": 13,
+        "italic": true
+      },
+      {
+        "text": "Rio Potomac",
+        "lon": -77.9,
+        "lat": 38.95,
+        "size": 11,
+        "italic": true
+      },
+      {
+        "text": "UNIÃO",
+        "lon": -82.0,
+        "lat": 41.6,
+        "size": 20,
+        "italic": false
+      },
+      {
+        "text": "CONFEDERAÇÃO",
+        "lon": -87.5,
+        "lat": 32.6,
+        "size": 20,
+        "italic": false
+      }
+    ],
+    "territories": [
+      {
+        "id": "t_uniao",
+        "label": "União (Norte)",
+        "year": "1861",
+        "role": "allied",
+        "revealDir": "fade",
+        "countries": [
+          "United States of America"
+        ],
+        "clipBounds": {
+          "minLon": -97.0,
+          "maxLon": -66.5,
+          "minLat": 38.6,
+          "maxLat": 49.5
+        },
+        "at": "cap3_virginia",
+        "phase": [
+          0.0,
+          0.18
+        ]
+      },
+      {
+        "id": "t_confederacia",
+        "label": "Confederação",
+        "year": "1861",
+        "role": "attacker",
+        "revealDir": "fade",
+        "countries": [
+          "United States of America"
+        ],
+        "clipBounds": {
+          "minLon": -100.0,
+          "maxLon": -75.4,
+          "minLat": 24.5,
+          "maxLat": 36.5
+        },
+        "at": "cap3_virginia",
+        "phase": [
+          0.04,
+          0.24
+        ]
+      },
+      {
+        "id": "t_virginia_conf",
+        "label": "Virgínia confederada",
+        "year": "1861",
+        "role": "attacker",
+        "revealDir": "fade",
+        "countries": [
+          "United States of America"
+        ],
+        "clipBounds": {
+          "minLon": -83.0,
+          "maxLon": -75.4,
+          "minLat": 36.5,
+          "maxLat": 38.6
+        },
+        "at": "cap3_virginia",
+        "phase": [
+          0.06,
+          0.26
+        ]
+      },
+      {
+        "id": "t_vale_mississippi",
+        "label": "Vale do Mississippi",
+        "year": "1862–1863",
+        "role": "attacked",
+        "revealDir": "south",
+        "countries": [
+          "United States of America"
+        ],
+        "clipBounds": {
+          "minLon": -91.8,
+          "maxLon": -88.2,
+          "minLat": 29.0,
+          "maxLat": 36.6
+        },
+        "at": "cap4_mississippi",
+        "phase": [
+          0.72,
+          0.98
+        ]
+      },
+      {
+        "id": "t_georgia",
+        "label": "Geórgia arrasada",
+        "year": "1864",
+        "role": "attacked",
+        "revealDir": "east",
+        "countries": [
+          "United States of America"
+        ],
+        "clipBounds": {
+          "minLon": -85.5,
+          "maxLon": -80.8,
+          "minLat": 31.6,
+          "maxLat": 35.0
+        },
+        "at": "cap5_marcha",
+        "phase": [
+          0.46,
+          0.88
+        ]
+      },
+      {
+        "id": "t_carolinas",
+        "label": "Carolinas",
+        "year": "1865",
+        "role": "attacked",
+        "revealDir": "north",
+        "countries": [
+          "United States of America"
+        ],
+        "clipBounds": {
+          "minLon": -82.4,
+          "maxLon": -77.5,
+          "minLat": 33.0,
+          "maxLat": 36.5
+        },
+        "at": "cap6_impacto",
+        "phase": [
+          0.1,
+          0.4
+        ]
+      },
+      {
+        "id": "t_virginia_tomada",
+        "label": "Queda de Richmond",
+        "year": "abr. 1865",
+        "role": "attacked",
+        "revealDir": "north",
+        "countries": [
+          "United States of America"
+        ],
+        "clipBounds": {
+          "minLon": -79.5,
+          "maxLon": -76.0,
+          "minLat": 36.5,
+          "maxLat": 38.6
+        },
+        "at": "cap6_impacto",
+        "phase": [
+          0.42,
+          0.66
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "r_bull_run",
+        "label": "Bull Run (1861)",
+        "style": "dashed",
+        "points": [
+          [
+            -77.04,
+            38.9
+          ],
+          [
+            -77.18,
+            38.88
+          ],
+          [
+            -77.32,
+            38.83
+          ],
+          [
+            -77.47,
+            38.8
+          ]
+        ],
+        "at": "cap3_virginia",
+        "phase": [
+          0.14,
+          0.32
+        ]
+      },
+      {
+        "id": "r_lee_norte",
+        "label": "Invasões de Lee (1862–1863)",
+        "style": "solid",
+        "points": [
+          [
+            -77.44,
+            37.54
+          ],
+          [
+            -77.46,
+            38.3
+          ],
+          [
+            -78.0,
+            38.47
+          ],
+          [
+            -78.16,
+            39.18
+          ],
+          [
+            -77.75,
+            39.47
+          ],
+          [
+            -77.72,
+            39.64
+          ],
+          [
+            -77.23,
+            39.83
+          ]
+        ],
+        "at": "cap3_virginia",
+        "phase": [
+          0.38,
+          0.8
+        ]
+      },
+      {
+        "id": "r_grant_mississippi",
+        "label": "Grant desce o Mississippi",
+        "style": "solid",
+        "points": [
+          [
+            -89.18,
+            37.0
+          ],
+          [
+            -89.55,
+            36.5
+          ],
+          [
+            -90.05,
+            35.15
+          ],
+          [
+            -90.6,
+            34.3
+          ],
+          [
+            -91.1,
+            33.4
+          ],
+          [
+            -91.05,
+            32.8
+          ],
+          [
+            -90.88,
+            32.35
+          ]
+        ],
+        "at": "cap4_mississippi",
+        "phase": [
+          0.14,
+          0.55
+        ]
+      },
+      {
+        "id": "r_frota_golfo",
+        "label": "Frota da União pelo Golfo",
+        "style": "dashed",
+        "points": [
+          [
+            -89.4,
+            28.9
+          ],
+          [
+            -89.6,
+            29.4
+          ],
+          [
+            -90.07,
+            29.95
+          ],
+          [
+            -91.19,
+            30.45
+          ],
+          [
+            -91.4,
+            31.3
+          ],
+          [
+            -91.0,
+            32.1
+          ]
+        ],
+        "at": "cap4_mississippi",
+        "phase": [
+          0.52,
+          0.76
+        ]
+      },
+      {
+        "id": "r_sherman_atlanta",
+        "label": "Sherman toma Atlanta",
+        "style": "solid",
+        "points": [
+          [
+            -85.31,
+            35.05
+          ],
+          [
+            -84.97,
+            34.77
+          ],
+          [
+            -84.94,
+            34.58
+          ],
+          [
+            -84.6,
+            33.98
+          ],
+          [
+            -84.39,
+            33.75
+          ]
+        ],
+        "at": "cap5_marcha",
+        "phase": [
+          0.1,
+          0.42
+        ]
+      },
+      {
+        "id": "r_marcha_mar",
+        "label": "Marcha para o Mar",
+        "style": "solid",
+        "points": [
+          [
+            -84.39,
+            33.75
+          ],
+          [
+            -83.8,
+            33.45
+          ],
+          [
+            -83.23,
+            33.08
+          ],
+          [
+            -82.5,
+            32.95
+          ],
+          [
+            -81.94,
+            32.8
+          ],
+          [
+            -81.5,
+            32.4
+          ],
+          [
+            -81.1,
+            32.08
+          ]
+        ],
+        "at": "cap5_marcha",
+        "phase": [
+          0.42,
+          0.82
+        ]
+      },
+      {
+        "id": "r_carolinas",
+        "label": "Campanha das Carolinas",
+        "style": "solid",
+        "points": [
+          [
+            -81.1,
+            32.08
+          ],
+          [
+            -80.9,
+            32.9
+          ],
+          [
+            -81.03,
+            34.0
+          ],
+          [
+            -80.3,
+            34.6
+          ],
+          [
+            -78.88,
+            35.05
+          ],
+          [
+            -77.99,
+            35.38
+          ],
+          [
+            -78.64,
+            35.78
+          ]
+        ],
+        "at": "cap6_impacto",
+        "phase": [
+          0.0,
+          0.32
+        ]
+      },
+      {
+        "id": "r_grant_petersburg",
+        "label": "Grant rumo a Petersburg",
+        "style": "solid",
+        "points": [
+          [
+            -77.75,
+            38.3
+          ],
+          [
+            -77.59,
+            38.2
+          ],
+          [
+            -77.4,
+            37.9
+          ],
+          [
+            -77.28,
+            37.59
+          ],
+          [
+            -77.4,
+            37.23
+          ]
+        ],
+        "at": "cap6_impacto",
+        "phase": [
+          0.28,
+          0.5
+        ]
+      },
+      {
+        "id": "r_retirada_lee",
+        "label": "Retirada de Lee",
+        "style": "dashed",
+        "points": [
+          [
+            -77.4,
+            37.23
+          ],
+          [
+            -77.9,
+            37.3
+          ],
+          [
+            -78.39,
+            37.3
+          ],
+          [
+            -78.8,
+            37.38
+          ]
+        ],
+        "at": "cap7_conclusao",
+        "phase": [
+          0.0,
+          0.28
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "Washington",
+        "lon": -77.04,
+        "lat": 38.9,
+        "major": true,
+        "at": "cap3_virginia",
+        "phase": 0.02
+      },
+      {
+        "name": "Richmond",
+        "lon": -77.44,
+        "lat": 37.54,
+        "major": true,
+        "at": "cap3_virginia",
+        "phase": 0.08
+      },
+      {
+        "name": "Bull Run",
+        "lon": -77.47,
+        "lat": 38.8,
+        "major": false,
+        "at": "cap3_virginia",
+        "phase": 0.2
+      },
+      {
+        "name": "Antietam",
+        "lon": -77.75,
+        "lat": 39.47,
+        "major": false,
+        "at": "cap3_virginia",
+        "phase": 0.5
+      },
+      {
+        "name": "Gettysburg",
+        "lon": -77.23,
+        "lat": 39.83,
+        "major": true,
+        "at": "cap3_virginia",
+        "phase": 0.72
+      },
+      {
+        "name": "Memphis",
+        "lon": -90.05,
+        "lat": 35.15,
+        "major": false,
+        "at": "cap4_mississippi",
+        "phase": 0.3
+      },
+      {
+        "name": "Vicksburg",
+        "lon": -90.88,
+        "lat": 32.35,
+        "major": true,
+        "at": "cap4_mississippi",
+        "phase": 0.45
+      },
+      {
+        "name": "Nova Orleans",
+        "lon": -90.07,
+        "lat": 29.95,
+        "major": true,
+        "at": "cap4_mississippi",
+        "phase": 0.64
+      },
+      {
+        "name": "Chattanooga",
+        "lon": -85.31,
+        "lat": 35.05,
+        "major": false,
+        "at": "cap5_marcha",
+        "phase": 0.12
+      },
+      {
+        "name": "Atlanta",
+        "lon": -84.39,
+        "lat": 33.75,
+        "major": true,
+        "at": "cap5_marcha",
+        "phase": 0.38
+      },
+      {
+        "name": "Savannah",
+        "lon": -81.1,
+        "lat": 32.08,
+        "major": true,
+        "at": "cap5_marcha",
+        "phase": 0.8
+      },
+      {
+        "name": "Columbia",
+        "lon": -81.03,
+        "lat": 34.0,
+        "major": false,
+        "at": "cap6_impacto",
+        "phase": 0.12
+      },
+      {
+        "name": "Petersburg",
+        "lon": -77.4,
+        "lat": 37.23,
+        "major": false,
+        "at": "cap6_impacto",
+        "phase": 0.36
+      },
+      {
+        "name": "Appomattox",
+        "lon": -78.8,
+        "lat": 37.38,
+        "major": true,
+        "at": "cap7_conclusao",
+        "phase": 0.25
+      }
+    ],
+    "cameraWaypoints": [
+      {
+        "at": "cap3_virginia",
+        "phase": 0.0,
+        "lon": -77.3,
+        "lat": 38.4,
+        "zoom": 1.5
+      },
+      {
+        "followRoute": "r_lee_norte",
+        "zoom": 1.4
+      },
+      {
+        "at": "cap3_virginia",
+        "phase": 0.95,
+        "lon": -77.6,
+        "lat": 39.3,
+        "zoom": 1.3
+      },
+      {
+        "at": "cap4_mississippi",
+        "phase": 0.1,
+        "lon": -84.5,
+        "lat": 36.6,
+        "zoom": 0.95
+      },
+      {
+        "followRoute": "r_grant_mississippi",
+        "zoom": 1.0
+      },
+      {
+        "at": "cap4_mississippi",
+        "phase": 0.9,
+        "lon": -90.4,
+        "lat": 32.0,
+        "zoom": 1.0
+      },
+      {
+        "at": "cap5_marcha",
+        "phase": 0.08,
+        "lon": -86.8,
+        "lat": 34.3,
+        "zoom": 1.0
+      },
+      {
+        "followRoute": "r_marcha_mar",
+        "zoom": 0.95
+      },
+      {
+        "at": "cap5_marcha",
+        "phase": 0.92,
+        "lon": -81.6,
+        "lat": 32.5,
+        "zoom": 0.92
+      },
+      {
+        "followRoute": "r_carolinas",
+        "zoom": 0.85
+      },
+      {
+        "at": "cap6_impacto",
+        "phase": 0.75,
+        "lon": -84.0,
+        "lat": 35.2,
+        "zoom": 0.62
+      },
+      {
+        "at": "cap7_conclusao",
+        "phase": 0.3,
+        "lon": -82.5,
+        "lat": 35.5,
+        "zoom": 0.65
+      }
+    ]
+  },
+  "youtubeDescription": "TÍTULOS SUGERIDOS:\n1. Guerra Civil Americana (1861-1865)\n2. A guerra que partiu os Estados Unidos ao meio\n3. Do Forte Sumter a Appomattox: a Guerra Civil Americana em mapas\n\n====================================================================\nDESCRIÇÃO BASE:\n====================================================================\n\nEm abril de 1861, canhões confederados abriram fogo contra o Forte Sumter, em Charleston, e os Estados Unidos entraram na guerra mais mortal da sua história. Neste vídeo, a gente percorre o mapa do conflito: da Virgínia até o rio Mississippi, da Geórgia até a rendição em Appomattox.\n\nNeste episódio:\n• Por que os estados do Sul romperam com a União e o papel da escravidão no conflito\n• Abraham Lincoln e a Proclamação de Emancipação: de \"salvar a União\" a \"acabar com a escravidão\"\n• Bull Run, Antietam e Gettysburg: as invasões de Robert E. Lee e o ponto de virada no leste\n• Vicksburg: como o controle do rio Mississippi partiu a Confederação ao meio\n• A Marcha para o Mar de Sherman, de Atlanta a Savannah\n• O cerco de Petersburg, a queda de Richmond e a rendição de Lee em Appomattox\n• O custo: entre 620 e 750 mil mortos, 4 milhões de pessoas libertas e a Décima Terceira Emenda\n\nInscreva-se no Linhas de Fronteira para ver guerras, impérios e geopolítica explicados em mapas. Ative o sininho e comente qual conflito você quer ver no próximo episódio!\n\n#GuerraCivilAmericana #HistóriaDosEUA #AbrahamLincoln #Gettysburg #GrandesGuerras #História #Mapas #Geopolítica #LinhasDeFronteira #Shorts"
+}

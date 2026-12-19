@@ -1,0 +1,6221 @@
+{
+  "id": "guerra_civil_americana",
+  "title": "Guerra Civil Americana (1861-1865)",
+  "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+  "duration": 167.12,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitles": {
+    "enabled": true
+  },
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#F5F0E4",
+    "land": "#E3DAC4",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "Abril de 1861. No porto de Charleston, na Carolina do Sul, canhões abrem fogo contra o Forte Sumter, onde ainda tremula a bandeira americana. Sete estados do Sul tinham rompido com a União para proteger a escravidão, base de suas plantações de algodão. Após trinta e quatro horas de bombardeio, o forte se rende. Dali, a notícia corre para o norte, até Washington. Em Washington, Abraham Lincoln convoca setenta e cinco mil voluntários. No início, o objetivo era um só: salvar a União. Mas em 1863, com a Proclamação de Emancipação, a guerra muda de rumo. Agora o Norte luta para acabar com a escravidão. E a primeira frente fica logo ao sul, na Virgínia. Entre Washington e Richmond, a capital confederada, há apenas cento e sessenta quilômetros. Em Bull Run, o Norte sofre sua primeira derrota. Robert E. Lee defende a Virgínia, cruza o Potomac e avança até Antietam. Em 1863 tenta de novo: sobe pelo vale do Shenandoah e entra na Pensilvânia. Em Gettysburg, três dias de combate. Lee recua e o Sul nunca mais invade o Norte. Naquele mesmo julho, a oeste, o golpe decisivo vinha pelo rio Mississippi. Ulysses Grant desce de Illinois, passa por Memphis e cerca Vicksburg. Do sul, a frota da União já tinha subido do Golfo e tomado Nova Orleans. Em quatro de julho, Vicksburg se rende: o rio passa à União, e a Confederação fica partida ao meio. Dali, a União vira para o leste. De Chattanooga, William Sherman desce pelas montanhas e toma Atlanta em setembro de 1864. Então corta a Geórgia rumo ao oceano, destruindo ferrovias, fazendas e armazéns numa faixa de cem quilômetros. No Natal, entrega Savannah a Lincoln. De Savannah, Sherman sobe pelas Carolinas, e Columbia arde. Ao norte, Grant cerca Petersburg por quase dez meses, até romper as linhas de Lee e tomar Richmond, em abril de 1865. Em quatro anos, entre seiscentos e vinte e setecentos e cinquenta mil soldados morreram: a guerra mais mortal da história americana. Lee foge para o oeste, mas é cercado em Appomattox e se rende a Grant em nove de abril de 1865. Cinco dias depois, Lincoln é assassinado em Washington. No fim do ano, a Décima Terceira Emenda abole a escravidão, libertando quatro milhões de pessoas. Os Estados Unidos sobreviveram unidos, mas a luta pela igualdade estava só começando. Siga o canal para mais grandes guerras explicadas no mapa.",
+    "voice": "pt-BR-AntonioNeural",
+    "rate": "+6%",
+    "pitch": "-2Hz",
+    "leadIn": 0.65,
+    "autoDuration": true,
+    "segments": [
+      {
+        "id": "cap1_estopim",
+        "start": 0.65,
+        "rate": "+6%",
+        "text": "Abril de 1861. No porto de Charleston, na Carolina do Sul, canhões abrem fogo contra o Forte Sumter, onde ainda tremula a bandeira americana. Sete estados do Sul tinham rompido com a União para proteger a escravidão, base de suas plantações de algodão. Após trinta e quatro horas de bombardeio, o forte se rende. Dali, a notícia corre para o norte, até Washington."
+      },
+      {
+        "id": "cap2_virada",
+        "gapBefore": 0.48,
+        "rate": "+6%",
+        "text": "Em Washington, Abraham Lincoln convoca setenta e cinco mil voluntários. No início, o objetivo era um só: salvar a União. Mas em 1863, com a Proclamação de Emancipação, a guerra muda de rumo. Agora o Norte luta para acabar com a escravidão. E a primeira frente fica logo ao sul, na Virgínia."
+      },
+      {
+        "id": "cap3_virginia",
+        "gapBefore": 0.48,
+        "rate": "+6%",
+        "text": "Entre Washington e Richmond, a capital confederada, há apenas cento e sessenta quilômetros. Em Bull Run, o Norte sofre sua primeira derrota. Robert E. Lee defende a Virgínia, cruza o Potomac e avança até Antietam. Em 1863 tenta de novo: sobe pelo vale do Shenandoah e entra na Pensilvânia. Em Gettysburg, três dias de combate. Lee recua e o Sul nunca mais invade o Norte."
+      },
+      {
+        "id": "cap4_mississippi",
+        "gapBefore": 0.48,
+        "rate": "+6%",
+        "text": "Naquele mesmo julho, a oeste, o golpe decisivo vinha pelo rio Mississippi. Ulysses Grant desce de Illinois, passa por Memphis e cerca Vicksburg. Do sul, a frota da União já tinha subido do Golfo e tomado Nova Orleans. Em quatro de julho, Vicksburg se rende: o rio passa à União, e a Confederação fica partida ao meio."
+      },
+      {
+        "id": "cap5_marcha",
+        "gapBefore": 0.48,
+        "rate": "+6%",
+        "text": "Dali, a União vira para o leste. De Chattanooga, William Sherman desce pelas montanhas e toma Atlanta em setembro de 1864. Então corta a Geórgia rumo ao oceano, destruindo ferrovias, fazendas e armazéns numa faixa de cem quilômetros. No Natal, entrega Savannah a Lincoln."
+      },
+      {
+        "id": "cap6_impacto",
+        "gapBefore": 0.48,
+        "rate": "+6%",
+        "text": "De Savannah, Sherman sobe pelas Carolinas, e Columbia arde. Ao norte, Grant cerca Petersburg por quase dez meses, até romper as linhas de Lee e tomar Richmond, em abril de 1865. Em quatro anos, entre seiscentos e vinte e setecentos e cinquenta mil soldados morreram: a guerra mais mortal da história americana."
+      },
+      {
+        "id": "cap7_conclusao",
+        "gapBefore": 0.48,
+        "rate": "+6%",
+        "text": "Lee foge para o oeste, mas é cercado em Appomattox e se rende a Grant em nove de abril de 1865. Cinco dias depois, Lincoln é assassinado em Washington. No fim do ano, a Décima Terceira Emenda abole a escravidão, libertando quatro milhões de pessoas. Os Estados Unidos sobreviveram unidos, mas a luta pela igualdade estava só começando. Siga o canal para mais grandes guerras explicadas no mapa."
+      }
+    ],
+    "audioFile": "assets/audio/guerra_civil_americana_narration.mp3",
+    "mixAudioFile": "assets/audio/guerra_civil_americana_mix.mp3",
+    "voiceEnd": 163.966,
+    "wordTimings": [
+      {
+        "word": "Abril",
+        "start": 0.747,
+        "end": 1.172
+      },
+      {
+        "word": "de",
+        "start": 1.183,
+        "end": 1.29
+      },
+      {
+        "word": "1861",
+        "start": 1.301,
+        "end": 2.917
+      },
+      {
+        "word": "No",
+        "start": 3.728,
+        "end": 3.905
+      },
+      {
+        "word": "porto",
+        "start": 3.917,
+        "end": 4.27
+      },
+      {
+        "word": "de",
+        "start": 4.282,
+        "end": 4.388
+      },
+      {
+        "word": "Charleston",
+        "start": 4.4,
+        "end": 4.954
+      },
+      {
+        "word": "na",
+        "start": 5.202,
+        "end": 5.296
+      },
+      {
+        "word": "Carolina",
+        "start": 5.308,
+        "end": 5.744
+      },
+      {
+        "word": "do",
+        "start": 5.756,
+        "end": 5.85
+      },
+      {
+        "word": "Sul",
+        "start": 5.862,
+        "end": 6.169
+      },
+      {
+        "word": "canhões",
+        "start": 6.393,
+        "end": 6.794
+      },
+      {
+        "word": "abrem",
+        "start": 6.806,
+        "end": 7.148
+      },
+      {
+        "word": "fogo",
+        "start": 7.159,
+        "end": 7.501
+      },
+      {
+        "word": "contra",
+        "start": 7.513,
+        "end": 7.761
+      },
+      {
+        "word": "o",
+        "start": 7.773,
+        "end": 7.796
+      },
+      {
+        "word": "Forte",
+        "start": 7.808,
+        "end": 8.185
+      },
+      {
+        "word": "Sumter",
+        "start": 8.197,
+        "end": 8.633
+      },
+      {
+        "word": "onde",
+        "start": 8.905,
+        "end": 9.07
+      },
+      {
+        "word": "ainda",
+        "start": 9.082,
+        "end": 9.329
+      },
+      {
+        "word": "tremula",
+        "start": 9.341,
+        "end": 9.766
+      },
+      {
+        "word": "a",
+        "start": 9.777,
+        "end": 9.801
+      },
+      {
+        "word": "bandeira",
+        "start": 9.813,
+        "end": 10.178
+      },
+      {
+        "word": "americana",
+        "start": 10.19,
+        "end": 10.78
+      },
+      {
+        "word": "Sete",
+        "start": 11.593,
+        "end": 11.983
+      },
+      {
+        "word": "estados",
+        "start": 11.994,
+        "end": 12.419
+      },
+      {
+        "word": "do",
+        "start": 12.431,
+        "end": 12.537
+      },
+      {
+        "word": "Sul",
+        "start": 12.549,
+        "end": 12.761
+      },
+      {
+        "word": "tinham",
+        "start": 12.773,
+        "end": 13.02
+      },
+      {
+        "word": "rompido",
+        "start": 13.032,
+        "end": 13.504
+      },
+      {
+        "word": "com",
+        "start": 13.516,
+        "end": 13.645
+      },
+      {
+        "word": "a",
+        "start": 13.657,
+        "end": 13.704
+      },
+      {
+        "word": "União",
+        "start": 13.716,
+        "end": 14.07
+      },
+      {
+        "word": "para",
+        "start": 14.082,
+        "end": 14.259
+      },
+      {
+        "word": "proteger",
+        "start": 14.27,
+        "end": 14.718
+      },
+      {
+        "word": "a",
+        "start": 14.73,
+        "end": 14.754
+      },
+      {
+        "word": "escravidão",
+        "start": 14.766,
+        "end": 15.355
+      },
+      {
+        "word": "base",
+        "start": 15.662,
+        "end": 16.027
+      },
+      {
+        "word": "de",
+        "start": 16.039,
+        "end": 16.145
+      },
+      {
+        "word": "suas",
+        "start": 16.157,
+        "end": 16.428
+      },
+      {
+        "word": "plantações",
+        "start": 16.44,
+        "end": 17.065
+      },
+      {
+        "word": "de",
+        "start": 17.077,
+        "end": 17.136
+      },
+      {
+        "word": "algodão",
+        "start": 17.148,
+        "end": 17.619
+      },
+      {
+        "word": "Após",
+        "start": 18.433,
+        "end": 18.893
+      },
+      {
+        "word": "trinta",
+        "start": 18.905,
+        "end": 19.141
+      },
+      {
+        "word": "e",
+        "start": 19.152,
+        "end": 19.176
+      },
+      {
+        "word": "quatro",
+        "start": 19.188,
+        "end": 19.471
+      },
+      {
+        "word": "horas",
+        "start": 19.483,
+        "end": 19.754
+      },
+      {
+        "word": "de",
+        "start": 19.766,
+        "end": 19.836
+      },
+      {
+        "word": "bombardeio",
+        "start": 19.848,
+        "end": 20.461
+      },
+      {
+        "word": "o",
+        "start": 20.697,
+        "end": 20.756
+      },
+      {
+        "word": "forte",
+        "start": 20.768,
+        "end": 21.192
+      },
+      {
+        "word": "se",
+        "start": 21.204,
+        "end": 21.346
+      },
+      {
+        "word": "rende",
+        "start": 21.358,
+        "end": 21.723
+      },
+      {
+        "word": "Dali",
+        "start": 22.537,
+        "end": 22.985
+      },
+      {
+        "word": "a",
+        "start": 23.256,
+        "end": 23.315
+      },
+      {
+        "word": "notícia",
+        "start": 23.327,
+        "end": 23.74
+      },
+      {
+        "word": "corre",
+        "start": 23.751,
+        "end": 24.023
+      },
+      {
+        "word": "para",
+        "start": 24.034,
+        "end": 24.199
+      },
+      {
+        "word": "o",
+        "start": 24.211,
+        "end": 24.235
+      },
+      {
+        "word": "norte",
+        "start": 24.247,
+        "end": 24.671
+      },
+      {
+        "word": "até",
+        "start": 24.86,
+        "end": 25.096
+      },
+      {
+        "word": "Washington",
+        "start": 25.108,
+        "end": 25.733
+      },
+      {
+        "word": "Em",
+        "start": 26.436,
+        "end": 26.589
+      },
+      {
+        "word": "Washington",
+        "start": 26.601,
+        "end": 27.167
+      },
+      {
+        "word": "Abraham",
+        "start": 27.427,
+        "end": 27.674
+      },
+      {
+        "word": "Lincoln",
+        "start": 27.686,
+        "end": 28.04
+      },
+      {
+        "word": "convoca",
+        "start": 28.052,
+        "end": 28.547
+      },
+      {
+        "word": "setenta",
+        "start": 28.559,
+        "end": 29.03
+      },
+      {
+        "word": "e",
+        "start": 29.042,
+        "end": 29.066
+      },
+      {
+        "word": "cinco",
+        "start": 29.078,
+        "end": 29.361
+      },
+      {
+        "word": "mil",
+        "start": 29.373,
+        "end": 29.561
+      },
+      {
+        "word": "voluntários",
+        "start": 29.573,
+        "end": 30.292
+      },
+      {
+        "word": "No",
+        "start": 31.103,
+        "end": 31.256
+      },
+      {
+        "word": "início",
+        "start": 31.268,
+        "end": 31.693
+      },
+      {
+        "word": "o",
+        "start": 31.988,
+        "end": 32.047
+      },
+      {
+        "word": "objetivo",
+        "start": 32.058,
+        "end": 32.695
+      },
+      {
+        "word": "era",
+        "start": 32.707,
+        "end": 32.813
+      },
+      {
+        "word": "um",
+        "start": 32.825,
+        "end": 32.896
+      },
+      {
+        "word": "só",
+        "start": 32.907,
+        "end": 33.202
+      },
+      {
+        "word": "salvar",
+        "start": 33.45,
+        "end": 33.827
+      },
+      {
+        "word": "a",
+        "start": 33.839,
+        "end": 33.898
+      },
+      {
+        "word": "União",
+        "start": 33.91,
+        "end": 34.311
+      },
+      {
+        "word": "Mas",
+        "start": 35.124,
+        "end": 35.301
+      },
+      {
+        "word": "em",
+        "start": 35.313,
+        "end": 35.918
+      },
+      {
+        "word": "1863",
+        "start": 35.918,
+        "end": 37.129
+      },
+      {
+        "word": "com",
+        "start": 37.365,
+        "end": 37.483
+      },
+      {
+        "word": "a",
+        "start": 37.495,
+        "end": 37.53
+      },
+      {
+        "word": "Proclamação",
+        "start": 37.542,
+        "end": 38.167
+      },
+      {
+        "word": "de",
+        "start": 38.179,
+        "end": 38.261
+      },
+      {
+        "word": "Emancipação",
+        "start": 38.273,
+        "end": 38.933
+      },
+      {
+        "word": "a",
+        "start": 39.169,
+        "end": 39.252
+      },
+      {
+        "word": "guerra",
+        "start": 39.264,
+        "end": 39.535
+      },
+      {
+        "word": "muda",
+        "start": 39.547,
+        "end": 39.889
+      },
+      {
+        "word": "de",
+        "start": 39.9,
+        "end": 39.983
+      },
+      {
+        "word": "rumo",
+        "start": 39.995,
+        "end": 40.325
+      },
+      {
+        "word": "Agora",
+        "start": 41.139,
+        "end": 41.539
+      },
+      {
+        "word": "o",
+        "start": 41.551,
+        "end": 41.575
+      },
+      {
+        "word": "Norte",
+        "start": 41.587,
+        "end": 41.952
+      },
+      {
+        "word": "luta",
+        "start": 41.964,
+        "end": 42.294
+      },
+      {
+        "word": "para",
+        "start": 42.306,
+        "end": 42.447
+      },
+      {
+        "word": "acabar",
+        "start": 42.459,
+        "end": 42.872
+      },
+      {
+        "word": "com",
+        "start": 42.884,
+        "end": 43.037
+      },
+      {
+        "word": "a",
+        "start": 43.049,
+        "end": 43.072
+      },
+      {
+        "word": "escravidão",
+        "start": 43.084,
+        "end": 43.697
+      },
+      {
+        "word": "E",
+        "start": 44.511,
+        "end": 44.617
+      },
+      {
+        "word": "a",
+        "start": 44.629,
+        "end": 44.7
+      },
+      {
+        "word": "primeira",
+        "start": 44.712,
+        "end": 45.042
+      },
+      {
+        "word": "frente",
+        "start": 45.054,
+        "end": 45.466
+      },
+      {
+        "word": "fica",
+        "start": 45.478,
+        "end": 45.702
+      },
+      {
+        "word": "logo",
+        "start": 45.714,
+        "end": 46.009
+      },
+      {
+        "word": "ao",
+        "start": 46.021,
+        "end": 46.103
+      },
+      {
+        "word": "sul",
+        "start": 46.115,
+        "end": 46.422
+      },
+      {
+        "word": "na",
+        "start": 46.669,
+        "end": 46.787
+      },
+      {
+        "word": "Virgínia",
+        "start": 46.799,
+        "end": 47.365
+      },
+      {
+        "word": "Entre",
+        "start": 48.095,
+        "end": 48.414
+      },
+      {
+        "word": "Washington",
+        "start": 48.425,
+        "end": 48.98
+      },
+      {
+        "word": "e",
+        "start": 48.991,
+        "end": 49.015
+      },
+      {
+        "word": "Richmond",
+        "start": 49.027,
+        "end": 49.498
+      },
+      {
+        "word": "a",
+        "start": 49.77,
+        "end": 49.829
+      },
+      {
+        "word": "capital",
+        "start": 49.84,
+        "end": 50.253
+      },
+      {
+        "word": "confederada",
+        "start": 50.265,
+        "end": 50.937
+      },
+      {
+        "word": "há",
+        "start": 51.149,
+        "end": 51.256
+      },
+      {
+        "word": "apenas",
+        "start": 51.267,
+        "end": 51.704
+      },
+      {
+        "word": "cento",
+        "start": 51.715,
+        "end": 52.01
+      },
+      {
+        "word": "e",
+        "start": 52.022,
+        "end": 52.057
+      },
+      {
+        "word": "sessenta",
+        "start": 52.069,
+        "end": 52.423
+      },
+      {
+        "word": "quilômetros",
+        "start": 52.435,
+        "end": 53.048
+      },
+      {
+        "word": "Em",
+        "start": 53.859,
+        "end": 54.024
+      },
+      {
+        "word": "Bull",
+        "start": 54.036,
+        "end": 54.26
+      },
+      {
+        "word": "Run",
+        "start": 54.272,
+        "end": 54.519
+      },
+      {
+        "word": "o",
+        "start": 54.779,
+        "end": 54.838
+      },
+      {
+        "word": "Norte",
+        "start": 54.849,
+        "end": 55.239
+      },
+      {
+        "word": "sofre",
+        "start": 55.25,
+        "end": 55.616
+      },
+      {
+        "word": "sua",
+        "start": 55.628,
+        "end": 55.828
+      },
+      {
+        "word": "primeira",
+        "start": 55.84,
+        "end": 56.158
+      },
+      {
+        "word": "derrota",
+        "start": 56.17,
+        "end": 56.642
+      },
+      {
+        "word": "Robert",
+        "start": 57.456,
+        "end": 58.022
+      },
+      {
+        "word": "E",
+        "start": 58.033,
+        "end": 58.069
+      },
+      {
+        "word": "Lee",
+        "start": 58.151,
+        "end": 58.305
+      },
+      {
+        "word": "defende",
+        "start": 58.316,
+        "end": 58.717
+      },
+      {
+        "word": "a",
+        "start": 58.729,
+        "end": 58.765
+      },
+      {
+        "word": "Virgínia",
+        "start": 58.776,
+        "end": 59.26
+      },
+      {
+        "word": "cruza",
+        "start": 59.555,
+        "end": 59.849
+      },
+      {
+        "word": "o",
+        "start": 59.861,
+        "end": 59.885
+      },
+      {
+        "word": "Potomac",
+        "start": 59.897,
+        "end": 60.427
+      },
+      {
+        "word": "e",
+        "start": 60.439,
+        "end": 60.486
+      },
+      {
+        "word": "avança",
+        "start": 60.498,
+        "end": 60.911
+      },
+      {
+        "word": "até",
+        "start": 60.923,
+        "end": 61.088
+      },
+      {
+        "word": "Antietam",
+        "start": 61.099,
+        "end": 61.689
+      },
+      {
+        "word": "Em",
+        "start": 62.503,
+        "end": 63.057
+      },
+      {
+        "word": "1863",
+        "start": 63.057,
+        "end": 64.165
+      },
+      {
+        "word": "tenta",
+        "start": 64.177,
+        "end": 64.413
+      },
+      {
+        "word": "de",
+        "start": 64.425,
+        "end": 64.519
+      },
+      {
+        "word": "novo",
+        "start": 64.531,
+        "end": 64.826
+      },
+      {
+        "word": "sobe",
+        "start": 65.132,
+        "end": 65.439
+      },
+      {
+        "word": "pelo",
+        "start": 65.451,
+        "end": 65.663
+      },
+      {
+        "word": "vale",
+        "start": 65.675,
+        "end": 65.946
+      },
+      {
+        "word": "do",
+        "start": 65.958,
+        "end": 66.052
+      },
+      {
+        "word": "Shenandoah",
+        "start": 66.064,
+        "end": 66.689
+      },
+      {
+        "word": "e",
+        "start": 66.701,
+        "end": 66.854
+      },
+      {
+        "word": "entra",
+        "start": 66.866,
+        "end": 67.137
+      },
+      {
+        "word": "na",
+        "start": 67.149,
+        "end": 67.267
+      },
+      {
+        "word": "Pensilvânia",
+        "start": 67.279,
+        "end": 67.998
+      },
+      {
+        "word": "Em",
+        "start": 68.812,
+        "end": 68.941
+      },
+      {
+        "word": "Gettysburg",
+        "start": 68.953,
+        "end": 69.625
+      },
+      {
+        "word": "três",
+        "start": 69.802,
+        "end": 70.121
+      },
+      {
+        "word": "dias",
+        "start": 70.132,
+        "end": 70.439
+      },
+      {
+        "word": "de",
+        "start": 70.451,
+        "end": 70.533
+      },
+      {
+        "word": "combate",
+        "start": 70.545,
+        "end": 71.064
+      },
+      {
+        "word": "Lee",
+        "start": 71.878,
+        "end": 72.09
+      },
+      {
+        "word": "recua",
+        "start": 72.102,
+        "end": 72.456
+      },
+      {
+        "word": "e",
+        "start": 72.467,
+        "end": 72.503
+      },
+      {
+        "word": "o",
+        "start": 72.515,
+        "end": 72.573
+      },
+      {
+        "word": "Sul",
+        "start": 72.585,
+        "end": 72.821
+      },
+      {
+        "word": "nunca",
+        "start": 72.833,
+        "end": 73.222
+      },
+      {
+        "word": "mais",
+        "start": 73.234,
+        "end": 73.446
+      },
+      {
+        "word": "invade",
+        "start": 73.458,
+        "end": 73.894
+      },
+      {
+        "word": "o",
+        "start": 73.906,
+        "end": 73.918
+      },
+      {
+        "word": "Norte",
+        "start": 73.93,
+        "end": 74.342
+      },
+      {
+        "word": "Naquele",
+        "start": 75.063,
+        "end": 75.499
+      },
+      {
+        "word": "mesmo",
+        "start": 75.511,
+        "end": 75.865
+      },
+      {
+        "word": "julho",
+        "start": 75.877,
+        "end": 76.242
+      },
+      {
+        "word": "a",
+        "start": 76.36,
+        "end": 76.455
+      },
+      {
+        "word": "oeste",
+        "start": 76.466,
+        "end": 76.938
+      },
+      {
+        "word": "o",
+        "start": 77.15,
+        "end": 77.209
+      },
+      {
+        "word": "golpe",
+        "start": 77.221,
+        "end": 77.551
+      },
+      {
+        "word": "decisivo",
+        "start": 77.563,
+        "end": 78.106
+      },
+      {
+        "word": "vinha",
+        "start": 78.117,
+        "end": 78.4
+      },
+      {
+        "word": "pelo",
+        "start": 78.412,
+        "end": 78.613
+      },
+      {
+        "word": "rio",
+        "start": 78.625,
+        "end": 78.801
+      },
+      {
+        "word": "Mississippi",
+        "start": 78.813,
+        "end": 79.45
+      },
+      {
+        "word": "Ulysses",
+        "start": 80.261,
+        "end": 80.732
+      },
+      {
+        "word": "Grant",
+        "start": 80.744,
+        "end": 81.098
+      },
+      {
+        "word": "desce",
+        "start": 81.11,
+        "end": 81.322
+      },
+      {
+        "word": "de",
+        "start": 81.334,
+        "end": 81.416
+      },
+      {
+        "word": "Illinois",
+        "start": 81.428,
+        "end": 81.876
+      },
+      {
+        "word": "passa",
+        "start": 82.136,
+        "end": 82.419
+      },
+      {
+        "word": "por",
+        "start": 82.431,
+        "end": 82.56
+      },
+      {
+        "word": "Memphis",
+        "start": 82.572,
+        "end": 82.938
+      },
+      {
+        "word": "e",
+        "start": 82.95,
+        "end": 83.067
+      },
+      {
+        "word": "cerca",
+        "start": 83.079,
+        "end": 83.421
+      },
+      {
+        "word": "Vicksburg",
+        "start": 83.433,
+        "end": 84.034
+      },
+      {
+        "word": "Do",
+        "start": 84.848,
+        "end": 85.049
+      },
+      {
+        "word": "sul",
+        "start": 85.06,
+        "end": 85.367
+      },
+      {
+        "word": "a",
+        "start": 85.638,
+        "end": 85.721
+      },
+      {
+        "word": "frota",
+        "start": 85.733,
+        "end": 86.11
+      },
+      {
+        "word": "da",
+        "start": 86.122,
+        "end": 86.24
+      },
+      {
+        "word": "União",
+        "start": 86.251,
+        "end": 86.629
+      },
+      {
+        "word": "já",
+        "start": 86.641,
+        "end": 86.747
+      },
+      {
+        "word": "tinha",
+        "start": 86.758,
+        "end": 87.03
+      },
+      {
+        "word": "subido",
+        "start": 87.041,
+        "end": 87.419
+      },
+      {
+        "word": "do",
+        "start": 87.431,
+        "end": 87.549
+      },
+      {
+        "word": "Golfo",
+        "start": 87.56,
+        "end": 87.926
+      },
+      {
+        "word": "e",
+        "start": 87.938,
+        "end": 87.973
+      },
+      {
+        "word": "tomado",
+        "start": 87.985,
+        "end": 88.374
+      },
+      {
+        "word": "Nova",
+        "start": 88.386,
+        "end": 88.692
+      },
+      {
+        "word": "Orleans",
+        "start": 88.704,
+        "end": 89.258
+      },
+      {
+        "word": "Em",
+        "start": 90.072,
+        "end": 90.214
+      },
+      {
+        "word": "quatro",
+        "start": 90.225,
+        "end": 90.591
+      },
+      {
+        "word": "de",
+        "start": 90.603,
+        "end": 90.685
+      },
+      {
+        "word": "julho",
+        "start": 90.697,
+        "end": 91.051
+      },
+      {
+        "word": "Vicksburg",
+        "start": 91.322,
+        "end": 91.912
+      },
+      {
+        "word": "se",
+        "start": 91.924,
+        "end": 92.065
+      },
+      {
+        "word": "rende",
+        "start": 92.077,
+        "end": 92.442
+      },
+      {
+        "word": "o",
+        "start": 92.761,
+        "end": 92.843
+      },
+      {
+        "word": "rio",
+        "start": 92.855,
+        "end": 93.103
+      },
+      {
+        "word": "passa",
+        "start": 93.115,
+        "end": 93.398
+      },
+      {
+        "word": "à",
+        "start": 93.409,
+        "end": 93.433
+      },
+      {
+        "word": "União",
+        "start": 93.445,
+        "end": 93.787
+      },
+      {
+        "word": "e",
+        "start": 94.093,
+        "end": 94.176
+      },
+      {
+        "word": "a",
+        "start": 94.188,
+        "end": 94.258
+      },
+      {
+        "word": "Confederação",
+        "start": 94.27,
+        "end": 94.966
+      },
+      {
+        "word": "fica",
+        "start": 94.978,
+        "end": 95.19
+      },
+      {
+        "word": "partida",
+        "start": 95.202,
+        "end": 95.579
+      },
+      {
+        "word": "ao",
+        "start": 95.591,
+        "end": 95.674
+      },
+      {
+        "word": "meio",
+        "start": 95.685,
+        "end": 95.992
+      },
+      {
+        "word": "Dali",
+        "start": 96.739,
+        "end": 97.187
+      },
+      {
+        "word": "a",
+        "start": 97.459,
+        "end": 97.553
+      },
+      {
+        "word": "União",
+        "start": 97.565,
+        "end": 97.989
+      },
+      {
+        "word": "vira",
+        "start": 98.001,
+        "end": 98.308
+      },
+      {
+        "word": "para",
+        "start": 98.319,
+        "end": 98.484
+      },
+      {
+        "word": "o",
+        "start": 98.496,
+        "end": 98.508
+      },
+      {
+        "word": "leste",
+        "start": 98.52,
+        "end": 98.992
+      },
+      {
+        "word": "De",
+        "start": 99.802,
+        "end": 99.932
+      },
+      {
+        "word": "Chattanooga",
+        "start": 99.944,
+        "end": 100.569
+      },
+      {
+        "word": "William",
+        "start": 100.793,
+        "end": 101.1
+      },
+      {
+        "word": "Sherman",
+        "start": 101.111,
+        "end": 101.5
+      },
+      {
+        "word": "desce",
+        "start": 101.512,
+        "end": 101.736
+      },
+      {
+        "word": "pelas",
+        "start": 101.748,
+        "end": 101.972
+      },
+      {
+        "word": "montanhas",
+        "start": 101.984,
+        "end": 102.456
+      },
+      {
+        "word": "e",
+        "start": 102.467,
+        "end": 102.597
+      },
+      {
+        "word": "toma",
+        "start": 102.609,
+        "end": 102.774
+      },
+      {
+        "word": "Atlanta",
+        "start": 102.786,
+        "end": 103.14
+      },
+      {
+        "word": "em",
+        "start": 103.151,
+        "end": 103.199
+      },
+      {
+        "word": "setembro",
+        "start": 103.21,
+        "end": 103.717
+      },
+      {
+        "word": "de",
+        "start": 103.729,
+        "end": 103.824
+      },
+      {
+        "word": "1864",
+        "start": 103.835,
+        "end": 105.439
+      },
+      {
+        "word": "Então",
+        "start": 106.253,
+        "end": 106.642
+      },
+      {
+        "word": "corta",
+        "start": 106.654,
+        "end": 106.984
+      },
+      {
+        "word": "a",
+        "start": 106.996,
+        "end": 107.019
+      },
+      {
+        "word": "Geórgia",
+        "start": 107.031,
+        "end": 107.456
+      },
+      {
+        "word": "rumo",
+        "start": 107.467,
+        "end": 107.715
+      },
+      {
+        "word": "ao",
+        "start": 107.727,
+        "end": 107.786
+      },
+      {
+        "word": "oceano",
+        "start": 107.798,
+        "end": 108.269
+      },
+      {
+        "word": "destruindo",
+        "start": 108.517,
+        "end": 109.059
+      },
+      {
+        "word": "ferrovias",
+        "start": 109.071,
+        "end": 109.802
+      },
+      {
+        "word": "fazendas",
+        "start": 110.026,
+        "end": 110.498
+      },
+      {
+        "word": "e",
+        "start": 110.51,
+        "end": 110.592
+      },
+      {
+        "word": "armazéns",
+        "start": 110.604,
+        "end": 111.088
+      },
+      {
+        "word": "numa",
+        "start": 111.1,
+        "end": 111.3
+      },
+      {
+        "word": "faixa",
+        "start": 111.312,
+        "end": 111.677
+      },
+      {
+        "word": "de",
+        "start": 111.689,
+        "end": 111.807
+      },
+      {
+        "word": "cem",
+        "start": 111.819,
+        "end": 112.09
+      },
+      {
+        "word": "quilômetros",
+        "start": 112.102,
+        "end": 112.75
+      },
+      {
+        "word": "No",
+        "start": 113.564,
+        "end": 113.717
+      },
+      {
+        "word": "Natal",
+        "start": 113.729,
+        "end": 114.166
+      },
+      {
+        "word": "entrega",
+        "start": 114.366,
+        "end": 114.826
+      },
+      {
+        "word": "Savannah",
+        "start": 114.838,
+        "end": 115.357
+      },
+      {
+        "word": "a",
+        "start": 115.368,
+        "end": 115.392
+      },
+      {
+        "word": "Lincoln",
+        "start": 115.404,
+        "end": 115.828
+      },
+      {
+        "word": "De",
+        "start": 116.542,
+        "end": 116.707
+      },
+      {
+        "word": "Savannah",
+        "start": 116.719,
+        "end": 117.226
+      },
+      {
+        "word": "Sherman",
+        "start": 117.474,
+        "end": 117.816
+      },
+      {
+        "word": "sobe",
+        "start": 117.828,
+        "end": 118.17
+      },
+      {
+        "word": "pelas",
+        "start": 118.181,
+        "end": 118.417
+      },
+      {
+        "word": "Carolinas",
+        "start": 118.429,
+        "end": 119.019
+      },
+      {
+        "word": "e",
+        "start": 119.254,
+        "end": 119.325
+      },
+      {
+        "word": "Columbia",
+        "start": 119.337,
+        "end": 119.868
+      },
+      {
+        "word": "arde",
+        "start": 119.879,
+        "end": 120.245
+      },
+      {
+        "word": "Ao",
+        "start": 121.056,
+        "end": 121.221
+      },
+      {
+        "word": "norte",
+        "start": 121.233,
+        "end": 121.634
+      },
+      {
+        "word": "Grant",
+        "start": 121.811,
+        "end": 122.164
+      },
+      {
+        "word": "cerca",
+        "start": 122.176,
+        "end": 122.471
+      },
+      {
+        "word": "Petersburg",
+        "start": 122.483,
+        "end": 123.131
+      },
+      {
+        "word": "por",
+        "start": 123.143,
+        "end": 123.285
+      },
+      {
+        "word": "quase",
+        "start": 123.296,
+        "end": 123.627
+      },
+      {
+        "word": "dez",
+        "start": 123.638,
+        "end": 123.898
+      },
+      {
+        "word": "meses",
+        "start": 123.91,
+        "end": 124.358
+      },
+      {
+        "word": "até",
+        "start": 124.605,
+        "end": 124.818
+      },
+      {
+        "word": "romper",
+        "start": 124.829,
+        "end": 125.183
+      },
+      {
+        "word": "as",
+        "start": 125.195,
+        "end": 125.337
+      },
+      {
+        "word": "linhas",
+        "start": 125.348,
+        "end": 125.608
+      },
+      {
+        "word": "de",
+        "start": 125.62,
+        "end": 125.726
+      },
+      {
+        "word": "Lee",
+        "start": 125.737,
+        "end": 125.855
+      },
+      {
+        "word": "e",
+        "start": 125.867,
+        "end": 125.926
+      },
+      {
+        "word": "tomar",
+        "start": 125.938,
+        "end": 126.209
+      },
+      {
+        "word": "Richmond",
+        "start": 126.221,
+        "end": 126.728
+      },
+      {
+        "word": "em",
+        "start": 127.011,
+        "end": 127.07
+      },
+      {
+        "word": "abril",
+        "start": 127.082,
+        "end": 127.412
+      },
+      {
+        "word": "de",
+        "start": 127.424,
+        "end": 127.53
+      },
+      {
+        "word": "1865",
+        "start": 127.542,
+        "end": 129.181
+      },
+      {
+        "word": "Em",
+        "start": 129.995,
+        "end": 130.136
+      },
+      {
+        "word": "quatro",
+        "start": 130.148,
+        "end": 130.513
+      },
+      {
+        "word": "anos",
+        "start": 130.525,
+        "end": 130.82
+      },
+      {
+        "word": "entre",
+        "start": 131.032,
+        "end": 131.244
+      },
+      {
+        "word": "seiscentos",
+        "start": 131.256,
+        "end": 131.763
+      },
+      {
+        "word": "e",
+        "start": 131.775,
+        "end": 131.881
+      },
+      {
+        "word": "vinte",
+        "start": 131.893,
+        "end": 132.094
+      },
+      {
+        "word": "e",
+        "start": 132.105,
+        "end": 132.129
+      },
+      {
+        "word": "setecentos",
+        "start": 132.141,
+        "end": 132.707
+      },
+      {
+        "word": "e",
+        "start": 132.719,
+        "end": 132.813
+      },
+      {
+        "word": "cinquenta",
+        "start": 132.825,
+        "end": 133.249
+      },
+      {
+        "word": "mil",
+        "start": 133.261,
+        "end": 133.426
+      },
+      {
+        "word": "soldados",
+        "start": 133.438,
+        "end": 133.969
+      },
+      {
+        "word": "morreram",
+        "start": 133.98,
+        "end": 134.428
+      },
+      {
+        "word": "a",
+        "start": 134.712,
+        "end": 134.794
+      },
+      {
+        "word": "guerra",
+        "start": 134.806,
+        "end": 135.089
+      },
+      {
+        "word": "mais",
+        "start": 135.101,
+        "end": 135.278
+      },
+      {
+        "word": "mortal",
+        "start": 135.289,
+        "end": 135.69
+      },
+      {
+        "word": "da",
+        "start": 135.702,
+        "end": 135.773
+      },
+      {
+        "word": "história",
+        "start": 135.785,
+        "end": 136.138
+      },
+      {
+        "word": "americana",
+        "start": 136.15,
+        "end": 136.752
+      },
+      {
+        "word": "Lee",
+        "start": 137.485,
+        "end": 137.662
+      },
+      {
+        "word": "foge",
+        "start": 137.674,
+        "end": 138.11
+      },
+      {
+        "word": "para",
+        "start": 138.122,
+        "end": 138.287
+      },
+      {
+        "word": "o",
+        "start": 138.299,
+        "end": 138.322
+      },
+      {
+        "word": "oeste",
+        "start": 138.334,
+        "end": 138.723
+      },
+      {
+        "word": "mas",
+        "start": 138.995,
+        "end": 139.089
+      },
+      {
+        "word": "é",
+        "start": 139.101,
+        "end": 139.219
+      },
+      {
+        "word": "cercado",
+        "start": 139.23,
+        "end": 139.726
+      },
+      {
+        "word": "em",
+        "start": 139.738,
+        "end": 139.785
+      },
+      {
+        "word": "Appomattox",
+        "start": 139.797,
+        "end": 140.433
+      },
+      {
+        "word": "e",
+        "start": 140.445,
+        "end": 140.551
+      },
+      {
+        "word": "se",
+        "start": 140.563,
+        "end": 140.705
+      },
+      {
+        "word": "rende",
+        "start": 140.716,
+        "end": 140.952
+      },
+      {
+        "word": "a",
+        "start": 140.964,
+        "end": 140.999
+      },
+      {
+        "word": "Grant",
+        "start": 141.011,
+        "end": 141.318
+      },
+      {
+        "word": "em",
+        "start": 141.33,
+        "end": 141.377
+      },
+      {
+        "word": "nove",
+        "start": 141.388,
+        "end": 141.66
+      },
+      {
+        "word": "de",
+        "start": 141.672,
+        "end": 141.754
+      },
+      {
+        "word": "abril",
+        "start": 141.766,
+        "end": 142.072
+      },
+      {
+        "word": "de",
+        "start": 142.084,
+        "end": 142.19
+      },
+      {
+        "word": "1865",
+        "start": 142.202,
+        "end": 143.806
+      },
+      {
+        "word": "Cinco",
+        "start": 144.617,
+        "end": 145.041
+      },
+      {
+        "word": "dias",
+        "start": 145.053,
+        "end": 145.336
+      },
+      {
+        "word": "depois",
+        "start": 145.348,
+        "end": 145.843
+      },
+      {
+        "word": "Lincoln",
+        "start": 146.044,
+        "end": 146.504
+      },
+      {
+        "word": "é",
+        "start": 146.515,
+        "end": 146.598
+      },
+      {
+        "word": "assassinado",
+        "start": 146.61,
+        "end": 147.223
+      },
+      {
+        "word": "em",
+        "start": 147.235,
+        "end": 147.329
+      },
+      {
+        "word": "Washington",
+        "start": 147.341,
+        "end": 147.942
+      },
+      {
+        "word": "No",
+        "start": 148.756,
+        "end": 148.921
+      },
+      {
+        "word": "fim",
+        "start": 148.933,
+        "end": 149.145
+      },
+      {
+        "word": "do",
+        "start": 149.157,
+        "end": 149.346
+      },
+      {
+        "word": "ano",
+        "start": 149.357,
+        "end": 149.617
+      },
+      {
+        "word": "a",
+        "start": 149.853,
+        "end": 149.959
+      },
+      {
+        "word": "Décima",
+        "start": 149.971,
+        "end": 150.43
+      },
+      {
+        "word": "Terceira",
+        "start": 150.442,
+        "end": 150.796
+      },
+      {
+        "word": "Emenda",
+        "start": 150.808,
+        "end": 151.114
+      },
+      {
+        "word": "abole",
+        "start": 151.126,
+        "end": 151.433
+      },
+      {
+        "word": "a",
+        "start": 151.445,
+        "end": 151.468
+      },
+      {
+        "word": "escravidão",
+        "start": 151.48,
+        "end": 152.093
+      },
+      {
+        "word": "libertando",
+        "start": 152.364,
+        "end": 152.978
+      },
+      {
+        "word": "quatro",
+        "start": 152.989,
+        "end": 153.343
+      },
+      {
+        "word": "milhões",
+        "start": 153.355,
+        "end": 153.744
+      },
+      {
+        "word": "de",
+        "start": 153.756,
+        "end": 153.827
+      },
+      {
+        "word": "pessoas",
+        "start": 153.838,
+        "end": 154.44
+      },
+      {
+        "word": "Os",
+        "start": 155.254,
+        "end": 155.36
+      },
+      {
+        "word": "Estados",
+        "start": 155.371,
+        "end": 155.831
+      },
+      {
+        "word": "Unidos",
+        "start": 155.843,
+        "end": 156.268
+      },
+      {
+        "word": "sobreviveram",
+        "start": 156.28,
+        "end": 156.869
+      },
+      {
+        "word": "unidos",
+        "start": 156.881,
+        "end": 157.329
+      },
+      {
+        "word": "mas",
+        "start": 157.565,
+        "end": 157.683
+      },
+      {
+        "word": "a",
+        "start": 157.695,
+        "end": 157.824
+      },
+      {
+        "word": "luta",
+        "start": 157.836,
+        "end": 158.202
+      },
+      {
+        "word": "pela",
+        "start": 158.213,
+        "end": 158.355
+      },
+      {
+        "word": "igualdade",
+        "start": 158.367,
+        "end": 158.874
+      },
+      {
+        "word": "estava",
+        "start": 158.886,
+        "end": 159.204
+      },
+      {
+        "word": "só",
+        "start": 159.216,
+        "end": 159.428
+      },
+      {
+        "word": "começando",
+        "start": 159.44,
+        "end": 160.065
+      },
+      {
+        "word": "Siga",
+        "start": 160.879,
+        "end": 161.221
+      },
+      {
+        "word": "o",
+        "start": 161.232,
+        "end": 161.256
+      },
+      {
+        "word": "canal",
+        "start": 161.268,
+        "end": 161.633
+      },
+      {
+        "word": "para",
+        "start": 161.645,
+        "end": 161.798
+      },
+      {
+        "word": "mais",
+        "start": 161.81,
+        "end": 162.011
+      },
+      {
+        "word": "grandes",
+        "start": 162.022,
+        "end": 162.435
+      },
+      {
+        "word": "guerras",
+        "start": 162.447,
+        "end": 162.695
+      },
+      {
+        "word": "explicadas",
+        "start": 162.706,
+        "end": 163.367
+      },
+      {
+        "word": "no",
+        "start": 163.379,
+        "end": 163.449
+      },
+      {
+        "word": "mapa",
+        "start": 163.461,
+        "end": 163.815
+      }
+    ],
+    "segmentBounds": [
+      {
+        "id": "cap1_estopim",
+        "start": 0.65,
+        "speechStart": 0.747,
+        "speechEnd": 25.733,
+        "end": 25.859
+      },
+      {
+        "id": "cap2_virada",
+        "start": 26.339,
+        "speechStart": 26.436,
+        "speechEnd": 47.365,
+        "end": 47.518
+      },
+      {
+        "id": "cap3_virginia",
+        "start": 47.998,
+        "speechStart": 48.095,
+        "speechEnd": 74.342,
+        "end": 74.486
+      },
+      {
+        "id": "cap4_mississippi",
+        "start": 74.966,
+        "speechStart": 75.063,
+        "speechEnd": 95.992,
+        "end": 96.162
+      },
+      {
+        "id": "cap5_marcha",
+        "start": 96.642,
+        "speechStart": 96.739,
+        "speechEnd": 115.828,
+        "end": 115.965
+      },
+      {
+        "id": "cap6_impacto",
+        "start": 116.445,
+        "speechStart": 116.542,
+        "speechEnd": 136.752,
+        "end": 136.908
+      },
+      {
+        "id": "cap7_conclusao",
+        "start": 137.388,
+        "speechStart": 137.485,
+        "speechEnd": 163.815,
+        "end": 163.966
+      }
+    ]
+  },
+  "assets": {
+    "portraitCutout": "assets/abraham_lincoln_cutout.png",
+    "portraitScale": 0.78,
+    "documentStamp": "EMANCIPAÇÃO",
+    "documentTitle": "Proclamação de Emancipação",
+    "documentExcerpt": "“...todas as pessoas mantidas como escravas em qualquer estado em rebelião contra os Estados Unidos serão, a partir de então, e para sempre, livres.”",
+    "documentMeta": "Washington, D.C. · 1º de janeiro de 1863 · Abraham Lincoln"
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 26.05,
+      "atlasHeader": "ATLAS · AMÉRICA DO NORTE",
+      "regionLabel": "CHARLESTON, SC",
+      "coordinates": "32°45′N · 79°52′W",
+      "bigYear": "1861",
+      "yearAppearAt": 1.3,
+      "caption": "Confederados bombardeiam o Forte Sumter",
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "12 DE ABRIL DE 1861",
+          "headline": "O primeiro tiro",
+          "sub": "34 horas de bombardeio contra o Forte Sumter",
+          "at": "cap1_estopim",
+          "phase": [
+            0.18,
+            0.92
+          ],
+          "x": 540,
+          "y": 385,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "start": 26.05,
+      "end": 47.75,
+      "initialTag": "OBJETIVO DE 1861",
+      "initialName": "SALVAR A UNIÃO",
+      "finalName": "FIM DA ESCRAVIDÃO",
+      "transformAt": 39.25,
+      "highlightAt": 42.45,
+      "roleTag": "PROCLAMAÇÃO DE EMANCIPAÇÃO · 1863"
+    },
+    "act3": {
+      "start": 47.75,
+      "end": 167.12,
+      "mapHeader": "ESTADOS UNIDOS · 1861–1865",
+      "mapTitle": "Uma nação partida ao meio",
+      "legendAttacker": "Confederação (1861)",
+      "legendTerritory": "Território tomado pela União",
+      "legendRoutes": "Ofensivas principais",
+      "legendDashed": "Frota, raides e retiradas",
+      "endCardAt": 155.25,
+      "holdSeconds": 2.6,
+      "finalTitle": "UMA SÓ NAÇÃO",
+      "finalSubtitle": "620–750 mil mortos · 4 milhões de pessoas libertas",
+      "endDocStamp": "RENDIÇÃO",
+      "endDocTitle": "Termos de Appomattox",
+      "endDocExcerpt": "“Os oficiais e soldados darão sua palavra de não pegar em armas contra o governo dos Estados Unidos.”",
+      "endDocMeta": "Appomattox Court House, Virgínia · 9 de abril de 1865",
+      "yearStart": 1861,
+      "yearEnd": 1865,
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "GETTYSBURG · JULHO DE 1863",
+          "headline": "A maior batalha da guerra",
+          "sub": "~50 mil baixas em três dias; Lee recua para a Virgínia",
+          "at": "cap3_virginia",
+          "phase": [
+            0.7,
+            0.98
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        },
+        {
+          "style": "note",
+          "kicker": "VICKSBURG · 4 DE JULHO DE 1863",
+          "headline": "A Confederação partida ao meio",
+          "sub": "A União passa a controlar todo o rio Mississippi",
+          "at": "cap4_mississippi",
+          "phase": [
+            0.78,
+            1.0
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": 0.012
+        },
+        {
+          "style": "note",
+          "kicker": "MARCHA PARA O MAR · 1864",
+          "headline": "Terra arrasada até Savannah",
+          "sub": "Ferrovias, fazendas e armazéns destruídos numa faixa de 100 km",
+          "at": "cap5_marcha",
+          "phase": [
+            0.5,
+            0.95
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        },
+        {
+          "style": "stat",
+          "kicker": "1861–1865",
+          "headline": "~620–750 MIL MORTOS",
+          "sub": "A guerra mais mortal da história dos Estados Unidos",
+          "at": "cap6_impacto",
+          "phase": [
+            0.6,
+            1.0
+          ],
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        },
+        {
+          "style": "note",
+          "kicker": "APPOMATTOX · 9 DE ABRIL DE 1865",
+          "headline": "Lee se rende a Grant",
+          "sub": "Fim da Confederação; Décima Terceira Emenda abole a escravidão",
+          "at": "cap7_conclusao",
+          "phase": [
+            0.1,
+            0.48
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": 0.012
+        }
+      ]
+    }
+  },
+  "map": {
+    "focusCountry": "United States of America",
+    "projection": {
+      "minLon": -98,
+      "maxLon": -68,
+      "minLat": 24,
+      "maxLat": 46
+    },
+    "focusPoint": {
+      "lon": -79.87,
+      "lat": 32.75
+    },
+    "camera": {
+      "startLon": -79.87,
+      "startLat": 32.75,
+      "startZoom": 4.2,
+      "focusZoom": 2.4,
+      "act3StartLon": -77.3,
+      "act3StartLat": 38.4,
+      "act3StartZoom": 1.5,
+      "endLon": -82.5,
+      "endLat": 35.5,
+      "endZoom": 0.65
+    },
+    "geoJourney": [
+      "Charleston / Forte Sumter",
+      "Washington",
+      "Bull Run (Manassas)",
+      "Richmond",
+      "Antietam",
+      "Vale do Shenandoah",
+      "Gettysburg",
+      "Cairo, Illinois",
+      "Memphis",
+      "Vicksburg",
+      "Nova Orleans",
+      "Chattanooga",
+      "Atlanta",
+      "Savannah",
+      "Columbia",
+      "Petersburg",
+      "Appomattox"
+    ],
+    "mountainBelts": [
+      {
+        "lon": -81.0,
+        "lat": 37.0,
+        "rx": 230,
+        "ry": 42,
+        "rot": -0.75,
+        "label": "Montes Apalaches"
+      },
+      {
+        "lon": -92.5,
+        "lat": 36.4,
+        "rx": 80,
+        "ry": 32,
+        "rot": 0.0,
+        "label": "Ozarks"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "Oceano Atlântico",
+        "lon": -72.0,
+        "lat": 31.0,
+        "size": 18,
+        "italic": true
+      },
+      {
+        "text": "Golfo do México",
+        "lon": -89.0,
+        "lat": 26.5,
+        "size": 17,
+        "italic": true
+      },
+      {
+        "text": "Rio Mississippi",
+        "lon": -91.4,
+        "lat": 34.2,
+        "size": 13,
+        "italic": true
+      },
+      {
+        "text": "Rio Potomac",
+        "lon": -77.9,
+        "lat": 38.95,
+        "size": 11,
+        "italic": true
+      },
+      {
+        "text": "UNIÃO",
+        "lon": -82.0,
+        "lat": 41.6,
+        "size": 20,
+        "italic": false
+      },
+      {
+        "text": "CONFEDERAÇÃO",
+        "lon": -87.5,
+        "lat": 32.6,
+        "size": 20,
+        "italic": false
+      }
+    ],
+    "territories": [
+      {
+        "id": "t_uniao",
+        "label": "União (Norte)",
+        "year": "1861",
+        "role": "allied",
+        "revealDir": "fade",
+        "polygon": [
+          [
+            -103.07,
+            48.99
+          ],
+          [
+            -102.65,
+            48.99
+          ],
+          [
+            -102.22,
+            48.99
+          ],
+          [
+            -101.79,
+            48.99
+          ],
+          [
+            -101.37,
+            48.99
+          ],
+          [
+            -100.94,
+            48.99
+          ],
+          [
+            -100.51,
+            48.99
+          ],
+          [
+            -100.09,
+            48.99
+          ],
+          [
+            -99.66,
+            48.99
+          ],
+          [
+            -99.24,
+            48.99
+          ],
+          [
+            -98.81,
+            48.99
+          ],
+          [
+            -98.38,
+            48.99
+          ],
+          [
+            -97.96,
+            48.99
+          ],
+          [
+            -97.53,
+            48.99
+          ],
+          [
+            -97.1,
+            48.99
+          ],
+          [
+            -96.68,
+            48.99
+          ],
+          [
+            -96.25,
+            48.99
+          ],
+          [
+            -95.82,
+            48.99
+          ],
+          [
+            -95.4,
+            48.99
+          ],
+          [
+            -95.16,
+            48.99
+          ],
+          [
+            -95.16,
+            49.2
+          ],
+          [
+            -95.16,
+            49.37
+          ],
+          [
+            -94.94,
+            49.35
+          ],
+          [
+            -94.84,
+            49.12
+          ],
+          [
+            -94.71,
+            48.86
+          ],
+          [
+            -94.41,
+            48.7
+          ],
+          [
+            -94.06,
+            48.66
+          ],
+          [
+            -93.85,
+            48.61
+          ],
+          [
+            -93.71,
+            48.53
+          ],
+          [
+            -93.46,
+            48.56
+          ],
+          [
+            -93.26,
+            48.63
+          ],
+          [
+            -93.05,
+            48.62
+          ],
+          [
+            -92.84,
+            48.57
+          ],
+          [
+            -92.58,
+            48.47
+          ],
+          [
+            -92.41,
+            48.28
+          ],
+          [
+            -92.17,
+            48.34
+          ],
+          [
+            -92.01,
+            48.3
+          ],
+          [
+            -91.86,
+            48.2
+          ],
+          [
+            -91.65,
+            48.1
+          ],
+          [
+            -91.39,
+            48.06
+          ],
+          [
+            -91.22,
+            48.1
+          ],
+          [
+            -91.04,
+            48.19
+          ],
+          [
+            -90.84,
+            48.2
+          ],
+          [
+            -90.61,
+            48.11
+          ],
+          [
+            -90.32,
+            48.1
+          ],
+          [
+            -90.09,
+            48.12
+          ],
+          [
+            -89.9,
+            48.0
+          ],
+          [
+            -89.55,
+            48.0
+          ],
+          [
+            -89.27,
+            48.02
+          ],
+          [
+            -89.06,
+            48.09
+          ],
+          [
+            -88.9,
+            48.16
+          ],
+          [
+            -88.61,
+            48.26
+          ],
+          [
+            -88.38,
+            48.3
+          ],
+          [
+            -88.16,
+            48.23
+          ],
+          [
+            -87.99,
+            48.16
+          ],
+          [
+            -87.74,
+            48.06
+          ],
+          [
+            -87.49,
+            47.96
+          ],
+          [
+            -87.21,
+            47.85
+          ],
+          [
+            -86.92,
+            47.74
+          ],
+          [
+            -86.67,
+            47.64
+          ],
+          [
+            -86.5,
+            47.57
+          ],
+          [
+            -86.23,
+            47.46
+          ],
+          [
+            -86.04,
+            47.38
+          ],
+          [
+            -85.85,
+            47.3
+          ],
+          [
+            -85.65,
+            47.22
+          ],
+          [
+            -85.46,
+            47.14
+          ],
+          [
+            -85.26,
+            47.06
+          ],
+          [
+            -85.07,
+            46.98
+          ],
+          [
+            -84.88,
+            46.9
+          ],
+          [
+            -84.78,
+            46.64
+          ],
+          [
+            -84.56,
+            46.46
+          ],
+          [
+            -84.4,
+            46.52
+          ],
+          [
+            -84.19,
+            46.55
+          ],
+          [
+            -84.12,
+            46.37
+          ],
+          [
+            -84.03,
+            46.15
+          ],
+          [
+            -83.76,
+            46.11
+          ],
+          [
+            -83.52,
+            46.06
+          ],
+          [
+            -83.59,
+            45.82
+          ],
+          [
+            -83.4,
+            45.73
+          ],
+          [
+            -83.18,
+            45.63
+          ],
+          [
+            -82.92,
+            45.52
+          ],
+          [
+            -82.76,
+            45.45
+          ],
+          [
+            -82.55,
+            45.35
+          ],
+          [
+            -82.49,
+            45.08
+          ],
+          [
+            -82.45,
+            44.92
+          ],
+          [
+            -82.41,
+            44.74
+          ],
+          [
+            -82.37,
+            44.57
+          ],
+          [
+            -82.33,
+            44.39
+          ],
+          [
+            -82.28,
+            44.19
+          ],
+          [
+            -82.24,
+            44.02
+          ],
+          [
+            -82.2,
+            43.82
+          ],
+          [
+            -82.14,
+            43.57
+          ],
+          [
+            -82.3,
+            43.26
+          ],
+          [
+            -82.41,
+            43.07
+          ],
+          [
+            -82.49,
+            42.74
+          ],
+          [
+            -82.65,
+            42.56
+          ],
+          [
+            -82.87,
+            42.39
+          ],
+          [
+            -83.07,
+            42.3
+          ],
+          [
+            -83.15,
+            42.14
+          ],
+          [
+            -83.14,
+            41.98
+          ],
+          [
+            -83.03,
+            41.83
+          ],
+          [
+            -82.87,
+            41.75
+          ],
+          [
+            -82.69,
+            41.68
+          ],
+          [
+            -82.44,
+            41.67
+          ],
+          [
+            -82.21,
+            41.78
+          ],
+          [
+            -81.97,
+            41.89
+          ],
+          [
+            -81.76,
+            41.99
+          ],
+          [
+            -81.51,
+            42.1
+          ],
+          [
+            -81.28,
+            42.21
+          ],
+          [
+            -81.03,
+            42.25
+          ],
+          [
+            -80.68,
+            42.3
+          ],
+          [
+            -80.25,
+            42.37
+          ],
+          [
+            -80.04,
+            42.44
+          ],
+          [
+            -79.76,
+            42.54
+          ],
+          [
+            -79.45,
+            42.65
+          ],
+          [
+            -79.17,
+            42.75
+          ],
+          [
+            -78.94,
+            42.86
+          ],
+          [
+            -79.03,
+            43.02
+          ],
+          [
+            -79.06,
+            43.28
+          ],
+          [
+            -79.17,
+            43.47
+          ],
+          [
+            -79.0,
+            43.53
+          ],
+          [
+            -78.85,
+            43.58
+          ],
+          [
+            -78.46,
+            43.63
+          ],
+          [
+            -78.21,
+            43.63
+          ],
+          [
+            -77.88,
+            43.63
+          ],
+          [
+            -77.6,
+            43.63
+          ],
+          [
+            -77.27,
+            43.63
+          ],
+          [
+            -77.07,
+            43.63
+          ],
+          [
+            -76.82,
+            43.63
+          ],
+          [
+            -76.7,
+            43.78
+          ],
+          [
+            -76.59,
+            43.92
+          ],
+          [
+            -76.46,
+            44.06
+          ],
+          [
+            -76.25,
+            44.21
+          ],
+          [
+            -76.02,
+            44.36
+          ],
+          [
+            -75.82,
+            44.47
+          ],
+          [
+            -75.4,
+            44.77
+          ],
+          [
+            -75.18,
+            44.9
+          ],
+          [
+            -75.0,
+            44.97
+          ],
+          [
+            -74.76,
+            45.0
+          ],
+          [
+            -74.71,
+            45.0
+          ],
+          [
+            -74.71,
+            45.0
+          ],
+          [
+            -74.43,
+            45.0
+          ],
+          [
+            -74.01,
+            45.0
+          ],
+          [
+            -73.6,
+            45.01
+          ],
+          [
+            -73.18,
+            45.01
+          ],
+          [
+            -72.77,
+            45.01
+          ],
+          [
+            -72.35,
+            45.01
+          ],
+          [
+            -71.93,
+            45.01
+          ],
+          [
+            -71.52,
+            45.01
+          ],
+          [
+            -71.42,
+            45.2
+          ],
+          [
+            -71.2,
+            45.26
+          ],
+          [
+            -71.0,
+            45.34
+          ],
+          [
+            -70.84,
+            45.31
+          ],
+          [
+            -70.71,
+            45.41
+          ],
+          [
+            -70.6,
+            45.64
+          ],
+          [
+            -70.42,
+            45.74
+          ],
+          [
+            -70.3,
+            45.91
+          ],
+          [
+            -70.28,
+            46.15
+          ],
+          [
+            -70.18,
+            46.34
+          ],
+          [
+            -70.04,
+            46.57
+          ],
+          [
+            -69.87,
+            46.84
+          ],
+          [
+            -69.72,
+            46.99
+          ],
+          [
+            -69.47,
+            47.24
+          ],
+          [
+            -69.3,
+            47.4
+          ],
+          [
+            -69.15,
+            47.44
+          ],
+          [
+            -69.05,
+            47.27
+          ],
+          [
+            -68.89,
+            47.2
+          ],
+          [
+            -68.67,
+            47.25
+          ],
+          [
+            -68.48,
+            47.29
+          ],
+          [
+            -68.31,
+            47.35
+          ],
+          [
+            -68.1,
+            47.27
+          ],
+          [
+            -67.93,
+            47.17
+          ],
+          [
+            -67.8,
+            46.94
+          ],
+          [
+            -67.8,
+            46.62
+          ],
+          [
+            -67.79,
+            46.34
+          ],
+          [
+            -67.79,
+            46.04
+          ],
+          [
+            -67.78,
+            45.87
+          ],
+          [
+            -67.78,
+            45.7
+          ],
+          [
+            -67.6,
+            45.62
+          ],
+          [
+            -67.43,
+            45.6
+          ],
+          [
+            -67.48,
+            45.45
+          ],
+          [
+            -67.47,
+            45.28
+          ],
+          [
+            -67.32,
+            45.15
+          ],
+          [
+            -67.12,
+            45.17
+          ],
+          [
+            -67.08,
+            44.99
+          ],
+          [
+            -66.99,
+            44.85
+          ],
+          [
+            -67.19,
+            44.68
+          ],
+          [
+            -67.36,
+            44.7
+          ],
+          [
+            -67.56,
+            44.64
+          ],
+          [
+            -67.73,
+            44.57
+          ],
+          [
+            -67.91,
+            44.45
+          ],
+          [
+            -68.06,
+            44.38
+          ],
+          [
+            -68.2,
+            44.52
+          ],
+          [
+            -68.37,
+            44.45
+          ],
+          [
+            -68.52,
+            44.38
+          ],
+          [
+            -68.72,
+            44.34
+          ],
+          [
+            -68.77,
+            44.51
+          ],
+          [
+            -68.96,
+            44.43
+          ],
+          [
+            -69.06,
+            44.17
+          ],
+          [
+            -69.23,
+            43.99
+          ],
+          [
+            -69.43,
+            43.96
+          ],
+          [
+            -69.59,
+            43.89
+          ],
+          [
+            -69.76,
+            43.86
+          ],
+          [
+            -69.93,
+            43.8
+          ],
+          [
+            -70.18,
+            43.77
+          ],
+          [
+            -70.36,
+            43.48
+          ],
+          [
+            -70.52,
+            43.35
+          ],
+          [
+            -70.64,
+            43.13
+          ],
+          [
+            -70.78,
+            42.94
+          ],
+          [
+            -70.8,
+            42.77
+          ],
+          [
+            -70.65,
+            42.67
+          ],
+          [
+            -70.83,
+            42.55
+          ],
+          [
+            -71.05,
+            42.33
+          ],
+          [
+            -70.82,
+            42.26
+          ],
+          [
+            -70.62,
+            42.04
+          ],
+          [
+            -70.51,
+            41.8
+          ],
+          [
+            -70.3,
+            41.73
+          ],
+          [
+            -70.14,
+            41.77
+          ],
+          [
+            -70.01,
+            41.87
+          ],
+          [
+            -70.11,
+            42.03
+          ],
+          [
+            -69.94,
+            41.81
+          ],
+          [
+            -70.06,
+            41.68
+          ],
+          [
+            -70.4,
+            41.63
+          ],
+          [
+            -70.66,
+            41.53
+          ],
+          [
+            -70.67,
+            41.71
+          ],
+          [
+            -70.97,
+            41.55
+          ],
+          [
+            -71.17,
+            41.49
+          ],
+          [
+            -71.15,
+            41.75
+          ],
+          [
+            -71.31,
+            41.72
+          ],
+          [
+            -71.44,
+            41.45
+          ],
+          [
+            -71.77,
+            41.33
+          ],
+          [
+            -71.93,
+            41.34
+          ],
+          [
+            -72.27,
+            41.29
+          ],
+          [
+            -72.48,
+            41.28
+          ],
+          [
+            -72.85,
+            41.27
+          ],
+          [
+            -73.02,
+            41.22
+          ],
+          [
+            -73.18,
+            41.18
+          ],
+          [
+            -73.58,
+            41.02
+          ],
+          [
+            -73.78,
+            40.88
+          ],
+          [
+            -73.95,
+            40.78
+          ],
+          [
+            -73.87,
+            41.06
+          ],
+          [
+            -73.93,
+            41.22
+          ],
+          [
+            -73.91,
+            41.0
+          ],
+          [
+            -74.03,
+            40.76
+          ],
+          [
+            -74.19,
+            40.65
+          ],
+          [
+            -74.24,
+            40.46
+          ],
+          [
+            -74.05,
+            40.43
+          ],
+          [
+            -73.97,
+            40.25
+          ],
+          [
+            -74.03,
+            40.07
+          ],
+          [
+            -74.08,
+            39.79
+          ],
+          [
+            -74.06,
+            39.99
+          ],
+          [
+            -74.18,
+            39.73
+          ],
+          [
+            -74.33,
+            39.54
+          ],
+          [
+            -74.43,
+            39.39
+          ],
+          [
+            -74.58,
+            39.32
+          ],
+          [
+            -74.79,
+            39.0
+          ],
+          [
+            -74.95,
+            38.95
+          ],
+          [
+            -74.9,
+            39.15
+          ],
+          [
+            -75.05,
+            39.21
+          ],
+          [
+            -75.23,
+            39.28
+          ],
+          [
+            -75.52,
+            39.49
+          ],
+          [
+            -75.47,
+            39.71
+          ],
+          [
+            -75.35,
+            39.83
+          ],
+          [
+            -75.15,
+            39.87
+          ],
+          [
+            -75.32,
+            39.86
+          ],
+          [
+            -75.46,
+            39.78
+          ],
+          [
+            -75.59,
+            39.64
+          ],
+          [
+            -75.57,
+            39.48
+          ],
+          [
+            -75.41,
+            39.28
+          ],
+          [
+            -75.39,
+            39.09
+          ],
+          [
+            -75.19,
+            38.82
+          ],
+          [
+            -75.13,
+            38.63
+          ],
+          [
+            -75.04,
+            38.43
+          ],
+          [
+            -75.14,
+            38.3
+          ],
+          [
+            -75.29,
+            38.13
+          ],
+          [
+            -75.6,
+            37.63
+          ],
+          [
+            -75.77,
+            37.47
+          ],
+          [
+            -75.85,
+            37.3
+          ],
+          [
+            -75.93,
+            37.15
+          ],
+          [
+            -75.98,
+            37.4
+          ],
+          [
+            -75.89,
+            37.62
+          ],
+          [
+            -75.79,
+            37.76
+          ],
+          [
+            -75.66,
+            37.95
+          ],
+          [
+            -75.85,
+            37.97
+          ],
+          [
+            -75.86,
+            38.14
+          ],
+          [
+            -75.88,
+            38.32
+          ],
+          [
+            -76.05,
+            38.28
+          ],
+          [
+            -76.21,
+            38.36
+          ],
+          [
+            -76.26,
+            38.6
+          ],
+          [
+            -76.0,
+            38.6
+          ],
+          [
+            -76.17,
+            38.71
+          ],
+          [
+            -76.34,
+            38.71
+          ],
+          [
+            -76.17,
+            38.85
+          ],
+          [
+            -76.33,
+            38.91
+          ],
+          [
+            -76.19,
+            38.99
+          ],
+          [
+            -76.24,
+            39.19
+          ],
+          [
+            -76.07,
+            39.37
+          ],
+          [
+            -75.88,
+            39.38
+          ],
+          [
+            -75.96,
+            39.59
+          ],
+          [
+            -76.08,
+            39.47
+          ],
+          [
+            -76.22,
+            39.38
+          ],
+          [
+            -76.41,
+            39.3
+          ],
+          [
+            -76.57,
+            39.27
+          ],
+          [
+            -76.43,
+            39.13
+          ],
+          [
+            -76.49,
+            38.95
+          ],
+          [
+            -76.54,
+            38.74
+          ],
+          [
+            -76.5,
+            38.53
+          ],
+          [
+            -76.39,
+            38.37
+          ],
+          [
+            -76.57,
+            38.44
+          ],
+          [
+            -76.66,
+            38.58
+          ],
+          [
+            -76.41,
+            38.27
+          ],
+          [
+            -76.34,
+            38.09
+          ],
+          [
+            -76.59,
+            38.23
+          ],
+          [
+            -76.77,
+            38.26
+          ],
+          [
+            -76.87,
+            38.39
+          ],
+          [
+            -77.08,
+            38.44
+          ],
+          [
+            -77.24,
+            38.49
+          ],
+          [
+            -77.13,
+            38.65
+          ],
+          [
+            -77.02,
+            38.78
+          ],
+          [
+            -77.02,
+            38.78
+          ],
+          [
+            -77.9,
+            39.2
+          ],
+          [
+            -79.5,
+            38.9
+          ],
+          [
+            -80.4,
+            38.0
+          ],
+          [
+            -81.9,
+            37.3
+          ],
+          [
+            -83.7,
+            36.6
+          ],
+          [
+            -88.0,
+            36.65
+          ],
+          [
+            -89.1,
+            36.9
+          ],
+          [
+            -89.5,
+            36.5
+          ],
+          [
+            -94.6,
+            36.5
+          ],
+          [
+            -100.0,
+            36.5
+          ],
+          [
+            -103.0,
+            36.5
+          ],
+          [
+            -103.07,
+            48.99
+          ]
+        ],
+        "at": "cap3_virginia",
+        "phase": [
+          0.0,
+          0.18
+        ]
+      },
+      {
+        "id": "t_confederacia",
+        "label": "Confederação",
+        "year": "1861",
+        "role": "attacker",
+        "revealDir": "fade",
+        "polygon": [
+          [
+            -103.0,
+            36.5
+          ],
+          [
+            -100.0,
+            36.5
+          ],
+          [
+            -94.6,
+            36.5
+          ],
+          [
+            -89.5,
+            36.5
+          ],
+          [
+            -89.1,
+            36.9
+          ],
+          [
+            -88.0,
+            36.65
+          ],
+          [
+            -83.7,
+            36.6
+          ],
+          [
+            -81.9,
+            37.3
+          ],
+          [
+            -80.4,
+            38.0
+          ],
+          [
+            -79.5,
+            38.9
+          ],
+          [
+            -77.9,
+            39.2
+          ],
+          [
+            -77.02,
+            38.78
+          ],
+          [
+            -77.16,
+            38.68
+          ],
+          [
+            -77.28,
+            38.53
+          ],
+          [
+            -77.27,
+            38.35
+          ],
+          [
+            -77.11,
+            38.37
+          ],
+          [
+            -76.91,
+            38.2
+          ],
+          [
+            -76.64,
+            38.13
+          ],
+          [
+            -76.47,
+            38.01
+          ],
+          [
+            -76.26,
+            37.89
+          ],
+          [
+            -76.31,
+            37.72
+          ],
+          [
+            -76.49,
+            37.68
+          ],
+          [
+            -76.79,
+            37.94
+          ],
+          [
+            -76.94,
+            38.1
+          ],
+          [
+            -77.11,
+            38.17
+          ],
+          [
+            -76.93,
+            38.03
+          ],
+          [
+            -76.72,
+            37.81
+          ],
+          [
+            -76.55,
+            37.67
+          ],
+          [
+            -76.31,
+            37.57
+          ],
+          [
+            -76.26,
+            37.36
+          ],
+          [
+            -76.45,
+            37.27
+          ],
+          [
+            -76.76,
+            37.51
+          ],
+          [
+            -76.61,
+            37.32
+          ],
+          [
+            -76.4,
+            37.21
+          ],
+          [
+            -76.28,
+            37.05
+          ],
+          [
+            -76.46,
+            37.03
+          ],
+          [
+            -76.6,
+            37.14
+          ],
+          [
+            -77.01,
+            37.32
+          ],
+          [
+            -77.25,
+            37.33
+          ],
+          [
+            -77.0,
+            37.27
+          ],
+          [
+            -76.77,
+            37.18
+          ],
+          [
+            -76.63,
+            37.05
+          ],
+          [
+            -76.49,
+            36.9
+          ],
+          [
+            -76.24,
+            36.95
+          ],
+          [
+            -76.0,
+            36.91
+          ],
+          [
+            -75.89,
+            36.66
+          ],
+          [
+            -75.76,
+            36.23
+          ],
+          [
+            -75.56,
+            35.88
+          ],
+          [
+            -75.73,
+            36.1
+          ],
+          [
+            -75.81,
+            36.27
+          ],
+          [
+            -75.89,
+            36.57
+          ],
+          [
+            -75.98,
+            36.43
+          ],
+          [
+            -75.87,
+            36.27
+          ],
+          [
+            -75.82,
+            36.11
+          ],
+          [
+            -75.95,
+            36.21
+          ],
+          [
+            -76.15,
+            36.28
+          ],
+          [
+            -76.23,
+            36.12
+          ],
+          [
+            -76.42,
+            36.07
+          ],
+          [
+            -76.68,
+            36.08
+          ],
+          [
+            -76.73,
+            36.23
+          ],
+          [
+            -76.72,
+            36.03
+          ],
+          [
+            -76.5,
+            35.96
+          ],
+          [
+            -76.26,
+            35.97
+          ],
+          [
+            -76.07,
+            35.97
+          ],
+          [
+            -76.08,
+            35.79
+          ],
+          [
+            -75.85,
+            35.96
+          ],
+          [
+            -75.74,
+            35.77
+          ],
+          [
+            -75.97,
+            35.51
+          ],
+          [
+            -76.1,
+            35.38
+          ],
+          [
+            -76.28,
+            35.37
+          ],
+          [
+            -76.45,
+            35.41
+          ],
+          [
+            -76.58,
+            35.53
+          ],
+          [
+            -76.74,
+            35.43
+          ],
+          [
+            -77.04,
+            35.53
+          ],
+          [
+            -76.6,
+            35.33
+          ],
+          [
+            -76.61,
+            35.15
+          ],
+          [
+            -76.78,
+            34.99
+          ],
+          [
+            -77.07,
+            35.15
+          ],
+          [
+            -76.97,
+            35.03
+          ],
+          [
+            -76.74,
+            34.94
+          ],
+          [
+            -76.46,
+            34.99
+          ],
+          [
+            -76.52,
+            34.78
+          ],
+          [
+            -76.71,
+            34.75
+          ],
+          [
+            -76.9,
+            34.7
+          ],
+          [
+            -77.13,
+            34.71
+          ],
+          [
+            -77.3,
+            34.6
+          ],
+          [
+            -77.41,
+            34.73
+          ],
+          [
+            -77.4,
+            34.55
+          ],
+          [
+            -77.65,
+            34.36
+          ],
+          [
+            -77.86,
+            34.15
+          ],
+          [
+            -77.93,
+            33.94
+          ],
+          [
+            -77.95,
+            34.17
+          ],
+          [
+            -77.97,
+            33.99
+          ],
+          [
+            -78.41,
+            33.92
+          ],
+          [
+            -78.58,
+            33.87
+          ],
+          [
+            -78.84,
+            33.72
+          ],
+          [
+            -79.14,
+            33.41
+          ],
+          [
+            -79.19,
+            33.24
+          ],
+          [
+            -79.23,
+            33.4
+          ],
+          [
+            -79.23,
+            33.19
+          ],
+          [
+            -79.42,
+            33.04
+          ],
+          [
+            -79.59,
+            33.0
+          ],
+          [
+            -79.74,
+            32.82
+          ],
+          [
+            -79.93,
+            32.81
+          ],
+          [
+            -80.02,
+            32.62
+          ],
+          [
+            -80.18,
+            32.59
+          ],
+          [
+            -80.36,
+            32.5
+          ],
+          [
+            -80.57,
+            32.53
+          ],
+          [
+            -80.49,
+            32.35
+          ],
+          [
+            -80.65,
+            32.4
+          ],
+          [
+            -80.8,
+            32.45
+          ],
+          [
+            -80.73,
+            32.27
+          ],
+          [
+            -80.85,
+            32.11
+          ],
+          [
+            -80.92,
+            31.94
+          ],
+          [
+            -81.08,
+            31.89
+          ],
+          [
+            -81.16,
+            31.74
+          ],
+          [
+            -81.24,
+            31.57
+          ],
+          [
+            -81.29,
+            31.37
+          ],
+          [
+            -81.36,
+            31.17
+          ],
+          [
+            -81.47,
+            31.01
+          ],
+          [
+            -81.52,
+            30.8
+          ],
+          [
+            -81.46,
+            30.64
+          ],
+          [
+            -81.39,
+            30.27
+          ],
+          [
+            -81.25,
+            29.79
+          ],
+          [
+            -81.1,
+            29.46
+          ],
+          [
+            -80.9,
+            29.05
+          ],
+          [
+            -80.56,
+            28.56
+          ],
+          [
+            -80.58,
+            28.36
+          ],
+          [
+            -80.57,
+            28.18
+          ],
+          [
+            -80.46,
+            27.9
+          ],
+          [
+            -80.61,
+            28.18
+          ],
+          [
+            -80.61,
+            28.52
+          ],
+          [
+            -80.69,
+            28.34
+          ],
+          [
+            -80.73,
+            28.52
+          ],
+          [
+            -80.78,
+            28.68
+          ],
+          [
+            -80.75,
+            28.38
+          ],
+          [
+            -80.65,
+            28.18
+          ],
+          [
+            -80.23,
+            27.21
+          ],
+          [
+            -80.09,
+            26.99
+          ],
+          [
+            -80.05,
+            26.81
+          ],
+          [
+            -80.04,
+            26.57
+          ],
+          [
+            -80.11,
+            26.13
+          ],
+          [
+            -80.13,
+            25.83
+          ],
+          [
+            -80.3,
+            25.62
+          ],
+          [
+            -80.33,
+            25.43
+          ],
+          [
+            -80.48,
+            25.23
+          ],
+          [
+            -80.74,
+            25.16
+          ],
+          [
+            -81.01,
+            25.13
+          ],
+          [
+            -81.17,
+            25.23
+          ],
+          [
+            -80.97,
+            25.22
+          ],
+          [
+            -81.11,
+            25.37
+          ],
+          [
+            -81.23,
+            25.58
+          ],
+          [
+            -81.35,
+            25.73
+          ],
+          [
+            -81.57,
+            25.89
+          ],
+          [
+            -81.72,
+            25.98
+          ],
+          [
+            -81.81,
+            26.15
+          ],
+          [
+            -81.87,
+            26.44
+          ],
+          [
+            -81.9,
+            26.6
+          ],
+          [
+            -82.08,
+            26.7
+          ],
+          [
+            -82.07,
+            26.89
+          ],
+          [
+            -82.24,
+            26.85
+          ],
+          [
+            -82.44,
+            27.06
+          ],
+          [
+            -82.62,
+            27.4
+          ],
+          [
+            -82.52,
+            27.68
+          ],
+          [
+            -82.4,
+            27.84
+          ],
+          [
+            -82.58,
+            27.96
+          ],
+          [
+            -82.61,
+            27.78
+          ],
+          [
+            -82.78,
+            27.73
+          ],
+          [
+            -82.75,
+            28.24
+          ],
+          [
+            -82.66,
+            28.49
+          ],
+          [
+            -82.65,
+            28.77
+          ],
+          [
+            -82.77,
+            29.05
+          ],
+          [
+            -83.29,
+            29.45
+          ],
+          [
+            -83.69,
+            29.93
+          ],
+          [
+            -84.04,
+            30.1
+          ],
+          [
+            -84.31,
+            30.06
+          ],
+          [
+            -84.38,
+            29.91
+          ],
+          [
+            -84.55,
+            29.9
+          ],
+          [
+            -84.8,
+            29.77
+          ],
+          [
+            -84.97,
+            29.75
+          ],
+          [
+            -85.19,
+            29.71
+          ],
+          [
+            -85.38,
+            29.7
+          ],
+          [
+            -85.35,
+            29.88
+          ],
+          [
+            -85.5,
+            29.98
+          ],
+          [
+            -85.68,
+            30.12
+          ],
+          [
+            -85.6,
+            30.29
+          ],
+          [
+            -85.74,
+            30.2
+          ],
+          [
+            -86.18,
+            30.33
+          ],
+          [
+            -86.45,
+            30.4
+          ],
+          [
+            -86.24,
+            30.43
+          ],
+          [
+            -86.45,
+            30.5
+          ],
+          [
+            -86.61,
+            30.42
+          ],
+          [
+            -86.97,
+            30.37
+          ],
+          [
+            -87.2,
+            30.34
+          ],
+          [
+            -86.99,
+            30.43
+          ],
+          [
+            -87.12,
+            30.54
+          ],
+          [
+            -87.25,
+            30.4
+          ],
+          [
+            -87.48,
+            30.29
+          ],
+          [
+            -88.01,
+            30.23
+          ],
+          [
+            -87.79,
+            30.29
+          ],
+          [
+            -87.9,
+            30.41
+          ],
+          [
+            -87.95,
+            30.63
+          ],
+          [
+            -88.12,
+            30.42
+          ],
+          [
+            -88.35,
+            30.37
+          ],
+          [
+            -88.69,
+            30.36
+          ],
+          [
+            -88.87,
+            30.42
+          ],
+          [
+            -89.05,
+            30.37
+          ],
+          [
+            -89.22,
+            30.33
+          ],
+          [
+            -89.44,
+            30.22
+          ],
+          [
+            -89.95,
+            30.27
+          ],
+          [
+            -90.13,
+            30.37
+          ],
+          [
+            -90.33,
+            30.28
+          ],
+          [
+            -90.28,
+            30.07
+          ],
+          [
+            -89.99,
+            30.06
+          ],
+          [
+            -89.81,
+            30.12
+          ],
+          [
+            -89.74,
+            29.93
+          ],
+          [
+            -89.56,
+            30.0
+          ],
+          [
+            -89.4,
+            30.05
+          ],
+          [
+            -89.36,
+            29.84
+          ],
+          [
+            -89.53,
+            29.77
+          ],
+          [
+            -89.68,
+            29.67
+          ],
+          [
+            -89.58,
+            29.49
+          ],
+          [
+            -89.25,
+            29.33
+          ],
+          [
+            -89.07,
+            29.22
+          ],
+          [
+            -89.13,
+            29.05
+          ],
+          [
+            -89.33,
+            29.0
+          ],
+          [
+            -89.44,
+            29.19
+          ],
+          [
+            -89.62,
+            29.3
+          ],
+          [
+            -89.79,
+            29.33
+          ],
+          [
+            -90.16,
+            29.54
+          ],
+          [
+            -90.05,
+            29.34
+          ],
+          [
+            -90.1,
+            29.18
+          ],
+          [
+            -90.3,
+            29.26
+          ],
+          [
+            -90.5,
+            29.3
+          ],
+          [
+            -90.68,
+            29.15
+          ],
+          [
+            -91.0,
+            29.19
+          ],
+          [
+            -91.29,
+            29.29
+          ],
+          [
+            -91.24,
+            29.46
+          ],
+          [
+            -91.51,
+            29.56
+          ],
+          [
+            -91.67,
+            29.75
+          ],
+          [
+            -91.89,
+            29.84
+          ],
+          [
+            -92.08,
+            29.76
+          ],
+          [
+            -92.08,
+            29.59
+          ],
+          [
+            -92.26,
+            29.56
+          ],
+          [
+            -92.67,
+            29.6
+          ],
+          [
+            -92.95,
+            29.71
+          ],
+          [
+            -93.18,
+            29.78
+          ],
+          [
+            -93.39,
+            29.78
+          ],
+          [
+            -93.69,
+            29.77
+          ],
+          [
+            -93.87,
+            29.76
+          ],
+          [
+            -93.77,
+            29.91
+          ],
+          [
+            -93.95,
+            29.81
+          ],
+          [
+            -94.1,
+            29.67
+          ],
+          [
+            -94.57,
+            29.48
+          ],
+          [
+            -94.76,
+            29.38
+          ],
+          [
+            -94.53,
+            29.55
+          ],
+          [
+            -94.73,
+            29.54
+          ],
+          [
+            -94.74,
+            29.75
+          ],
+          [
+            -94.89,
+            29.68
+          ],
+          [
+            -94.99,
+            29.53
+          ],
+          [
+            -94.89,
+            29.37
+          ],
+          [
+            -95.02,
+            29.26
+          ],
+          [
+            -95.15,
+            29.08
+          ],
+          [
+            -95.27,
+            28.96
+          ],
+          [
+            -95.66,
+            28.74
+          ],
+          [
+            -95.85,
+            28.64
+          ],
+          [
+            -96.02,
+            28.59
+          ],
+          [
+            -96.18,
+            28.5
+          ],
+          [
+            -96.01,
+            28.63
+          ],
+          [
+            -96.28,
+            28.66
+          ],
+          [
+            -96.45,
+            28.59
+          ],
+          [
+            -96.58,
+            28.72
+          ],
+          [
+            -96.52,
+            28.49
+          ],
+          [
+            -96.68,
+            28.34
+          ],
+          [
+            -96.81,
+            28.22
+          ],
+          [
+            -96.97,
+            28.19
+          ],
+          [
+            -97.16,
+            28.14
+          ],
+          [
+            -97.07,
+            27.99
+          ],
+          [
+            -97.25,
+            27.85
+          ],
+          [
+            -97.43,
+            27.84
+          ],
+          [
+            -97.29,
+            27.67
+          ],
+          [
+            -97.38,
+            27.42
+          ],
+          [
+            -97.52,
+            27.31
+          ],
+          [
+            -97.68,
+            27.39
+          ],
+          [
+            -97.49,
+            27.24
+          ],
+          [
+            -97.52,
+            27.05
+          ],
+          [
+            -97.49,
+            26.76
+          ],
+          [
+            -97.44,
+            26.49
+          ],
+          [
+            -97.21,
+            26.07
+          ],
+          [
+            -97.34,
+            25.91
+          ],
+          [
+            -97.59,
+            25.98
+          ],
+          [
+            -97.8,
+            26.04
+          ],
+          [
+            -98.08,
+            26.06
+          ],
+          [
+            -98.28,
+            26.11
+          ],
+          [
+            -98.49,
+            26.22
+          ],
+          [
+            -98.69,
+            26.28
+          ],
+          [
+            -98.87,
+            26.38
+          ],
+          [
+            -99.11,
+            26.45
+          ],
+          [
+            -99.23,
+            26.76
+          ],
+          [
+            -103.0,
+            31.8
+          ],
+          [
+            -103.0,
+            36.5
+          ]
+        ],
+        "at": "cap3_virginia",
+        "phase": [
+          0.04,
+          0.24
+        ]
+      },
+      {
+        "id": "t_vale_mississippi",
+        "label": "Vale do Mississippi",
+        "year": "1862–1863",
+        "role": "attacked",
+        "revealDir": "south",
+        "polygon": [
+          [
+            -89.1,
+            36.9
+          ],
+          [
+            -89.5,
+            35.4
+          ],
+          [
+            -90.1,
+            33.8
+          ],
+          [
+            -90.3,
+            32.3
+          ],
+          [
+            -90.0,
+            30.5
+          ],
+          [
+            -89.25,
+            29.33
+          ],
+          [
+            -89.07,
+            29.22
+          ],
+          [
+            -89.13,
+            29.05
+          ],
+          [
+            -89.33,
+            29.0
+          ],
+          [
+            -89.44,
+            29.19
+          ],
+          [
+            -89.62,
+            29.3
+          ],
+          [
+            -89.79,
+            29.33
+          ],
+          [
+            -90.16,
+            29.54
+          ],
+          [
+            -90.05,
+            29.34
+          ],
+          [
+            -90.1,
+            29.18
+          ],
+          [
+            -90.3,
+            29.26
+          ],
+          [
+            -91.3,
+            30.6
+          ],
+          [
+            -91.6,
+            32.3
+          ],
+          [
+            -91.1,
+            34.0
+          ],
+          [
+            -90.5,
+            35.5
+          ],
+          [
+            -89.8,
+            36.7
+          ]
+        ],
+        "at": "cap4_mississippi",
+        "phase": [
+          0.72,
+          0.98
+        ]
+      },
+      {
+        "id": "t_georgia",
+        "label": "Geórgia arrasada",
+        "year": "1864",
+        "role": "attacked",
+        "revealDir": "east",
+        "polygon": [
+          [
+            -85.6,
+            35.0
+          ],
+          [
+            -83.1,
+            35.0
+          ],
+          [
+            -82.2,
+            33.7
+          ],
+          [
+            -81.3,
+            32.5
+          ],
+          [
+            -80.85,
+            32.11
+          ],
+          [
+            -80.92,
+            31.94
+          ],
+          [
+            -81.08,
+            31.89
+          ],
+          [
+            -81.16,
+            31.74
+          ],
+          [
+            -81.24,
+            31.57
+          ],
+          [
+            -81.29,
+            31.37
+          ],
+          [
+            -81.36,
+            31.17
+          ],
+          [
+            -81.47,
+            31.01
+          ],
+          [
+            -81.52,
+            30.8
+          ],
+          [
+            -81.46,
+            30.64
+          ],
+          [
+            -84.8,
+            30.7
+          ],
+          [
+            -85.1,
+            32.3
+          ],
+          [
+            -85.6,
+            34.5
+          ]
+        ],
+        "at": "cap5_marcha",
+        "phase": [
+          0.46,
+          0.88
+        ]
+      },
+      {
+        "id": "t_carolinas",
+        "label": "Carolinas",
+        "year": "1865",
+        "role": "attacked",
+        "revealDir": "north",
+        "polygon": [
+          [
+            -81.9,
+            36.55
+          ],
+          [
+            -75.89,
+            36.66
+          ],
+          [
+            -75.76,
+            36.23
+          ],
+          [
+            -75.56,
+            35.88
+          ],
+          [
+            -75.73,
+            36.1
+          ],
+          [
+            -75.81,
+            36.27
+          ],
+          [
+            -75.89,
+            36.57
+          ],
+          [
+            -75.98,
+            36.43
+          ],
+          [
+            -75.87,
+            36.27
+          ],
+          [
+            -75.82,
+            36.11
+          ],
+          [
+            -75.95,
+            36.21
+          ],
+          [
+            -76.15,
+            36.28
+          ],
+          [
+            -76.23,
+            36.12
+          ],
+          [
+            -76.42,
+            36.07
+          ],
+          [
+            -76.68,
+            36.08
+          ],
+          [
+            -76.73,
+            36.23
+          ],
+          [
+            -76.72,
+            36.03
+          ],
+          [
+            -76.5,
+            35.96
+          ],
+          [
+            -76.26,
+            35.97
+          ],
+          [
+            -76.07,
+            35.97
+          ],
+          [
+            -76.08,
+            35.79
+          ],
+          [
+            -75.85,
+            35.96
+          ],
+          [
+            -75.74,
+            35.77
+          ],
+          [
+            -75.97,
+            35.51
+          ],
+          [
+            -76.1,
+            35.38
+          ],
+          [
+            -76.28,
+            35.37
+          ],
+          [
+            -76.45,
+            35.41
+          ],
+          [
+            -76.58,
+            35.53
+          ],
+          [
+            -76.74,
+            35.43
+          ],
+          [
+            -77.04,
+            35.53
+          ],
+          [
+            -76.6,
+            35.33
+          ],
+          [
+            -76.61,
+            35.15
+          ],
+          [
+            -76.78,
+            34.99
+          ],
+          [
+            -77.07,
+            35.15
+          ],
+          [
+            -76.97,
+            35.03
+          ],
+          [
+            -76.74,
+            34.94
+          ],
+          [
+            -76.46,
+            34.99
+          ],
+          [
+            -76.52,
+            34.78
+          ],
+          [
+            -76.71,
+            34.75
+          ],
+          [
+            -76.9,
+            34.7
+          ],
+          [
+            -77.13,
+            34.71
+          ],
+          [
+            -77.3,
+            34.6
+          ],
+          [
+            -77.41,
+            34.73
+          ],
+          [
+            -77.4,
+            34.55
+          ],
+          [
+            -77.65,
+            34.36
+          ],
+          [
+            -77.86,
+            34.15
+          ],
+          [
+            -77.93,
+            33.94
+          ],
+          [
+            -77.95,
+            34.17
+          ],
+          [
+            -77.97,
+            33.99
+          ],
+          [
+            -78.41,
+            33.92
+          ],
+          [
+            -78.58,
+            33.87
+          ],
+          [
+            -78.84,
+            33.72
+          ],
+          [
+            -79.14,
+            33.41
+          ],
+          [
+            -79.19,
+            33.24
+          ],
+          [
+            -79.23,
+            33.4
+          ],
+          [
+            -79.23,
+            33.19
+          ],
+          [
+            -79.42,
+            33.04
+          ],
+          [
+            -79.59,
+            33.0
+          ],
+          [
+            -79.74,
+            32.82
+          ],
+          [
+            -79.93,
+            32.81
+          ],
+          [
+            -80.02,
+            32.62
+          ],
+          [
+            -80.18,
+            32.59
+          ],
+          [
+            -80.36,
+            32.5
+          ],
+          [
+            -80.57,
+            32.53
+          ],
+          [
+            -80.49,
+            32.35
+          ],
+          [
+            -80.65,
+            32.4
+          ],
+          [
+            -80.8,
+            32.45
+          ],
+          [
+            -80.73,
+            32.27
+          ],
+          [
+            -80.85,
+            32.11
+          ],
+          [
+            -81.3,
+            32.5
+          ],
+          [
+            -82.2,
+            33.7
+          ],
+          [
+            -83.1,
+            35.0
+          ],
+          [
+            -84.3,
+            35.0
+          ]
+        ],
+        "at": "cap6_impacto",
+        "phase": [
+          0.1,
+          0.4
+        ]
+      },
+      {
+        "id": "t_virginia_tomada",
+        "label": "Queda de Richmond",
+        "year": "abr. 1865",
+        "role": "attacked",
+        "revealDir": "north",
+        "polygon": [
+          [
+            -81.9,
+            37.3
+          ],
+          [
+            -80.4,
+            38.0
+          ],
+          [
+            -79.5,
+            38.9
+          ],
+          [
+            -77.9,
+            39.2
+          ],
+          [
+            -77.02,
+            38.78
+          ],
+          [
+            -77.16,
+            38.68
+          ],
+          [
+            -77.28,
+            38.53
+          ],
+          [
+            -77.27,
+            38.35
+          ],
+          [
+            -77.11,
+            38.37
+          ],
+          [
+            -76.91,
+            38.2
+          ],
+          [
+            -76.64,
+            38.13
+          ],
+          [
+            -76.47,
+            38.01
+          ],
+          [
+            -76.26,
+            37.89
+          ],
+          [
+            -76.31,
+            37.72
+          ],
+          [
+            -76.49,
+            37.68
+          ],
+          [
+            -76.79,
+            37.94
+          ],
+          [
+            -76.94,
+            38.1
+          ],
+          [
+            -77.11,
+            38.17
+          ],
+          [
+            -76.93,
+            38.03
+          ],
+          [
+            -76.72,
+            37.81
+          ],
+          [
+            -76.55,
+            37.67
+          ],
+          [
+            -76.31,
+            37.57
+          ],
+          [
+            -76.26,
+            37.36
+          ],
+          [
+            -76.45,
+            37.27
+          ],
+          [
+            -76.76,
+            37.51
+          ],
+          [
+            -76.61,
+            37.32
+          ],
+          [
+            -76.4,
+            37.21
+          ],
+          [
+            -76.28,
+            37.05
+          ],
+          [
+            -76.46,
+            37.03
+          ],
+          [
+            -76.6,
+            37.14
+          ],
+          [
+            -77.01,
+            37.32
+          ],
+          [
+            -77.25,
+            37.33
+          ],
+          [
+            -77.0,
+            37.27
+          ],
+          [
+            -76.77,
+            37.18
+          ],
+          [
+            -76.63,
+            37.05
+          ],
+          [
+            -76.49,
+            36.9
+          ],
+          [
+            -76.24,
+            36.95
+          ],
+          [
+            -76.0,
+            36.91
+          ],
+          [
+            -75.89,
+            36.66
+          ],
+          [
+            -81.9,
+            36.55
+          ]
+        ],
+        "at": "cap6_impacto",
+        "phase": [
+          0.42,
+          0.66
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "r_bull_run",
+        "label": "Bull Run (1861)",
+        "style": "dashed",
+        "points": [
+          [
+            -77.04,
+            38.9
+          ],
+          [
+            -77.18,
+            38.88
+          ],
+          [
+            -77.32,
+            38.83
+          ],
+          [
+            -77.47,
+            38.8
+          ]
+        ],
+        "at": "cap3_virginia",
+        "phase": [
+          0.14,
+          0.32
+        ]
+      },
+      {
+        "id": "r_lee_norte",
+        "label": "Invasões de Lee (1862–1863)",
+        "style": "solid",
+        "points": [
+          [
+            -77.44,
+            37.54
+          ],
+          [
+            -77.46,
+            38.3
+          ],
+          [
+            -78.0,
+            38.47
+          ],
+          [
+            -78.16,
+            39.18
+          ],
+          [
+            -77.75,
+            39.47
+          ],
+          [
+            -77.72,
+            39.64
+          ],
+          [
+            -77.23,
+            39.83
+          ]
+        ],
+        "at": "cap3_virginia",
+        "phase": [
+          0.38,
+          0.8
+        ]
+      },
+      {
+        "id": "r_grant_mississippi",
+        "label": "Grant desce o Mississippi",
+        "style": "solid",
+        "points": [
+          [
+            -89.18,
+            37.0
+          ],
+          [
+            -89.55,
+            36.5
+          ],
+          [
+            -90.05,
+            35.15
+          ],
+          [
+            -90.6,
+            34.3
+          ],
+          [
+            -91.1,
+            33.4
+          ],
+          [
+            -91.05,
+            32.8
+          ],
+          [
+            -90.88,
+            32.35
+          ]
+        ],
+        "at": "cap4_mississippi",
+        "phase": [
+          0.14,
+          0.55
+        ]
+      },
+      {
+        "id": "r_frota_golfo",
+        "label": "Frota da União pelo Golfo",
+        "style": "dashed",
+        "points": [
+          [
+            -89.4,
+            28.9
+          ],
+          [
+            -89.6,
+            29.4
+          ],
+          [
+            -90.07,
+            29.95
+          ],
+          [
+            -91.19,
+            30.45
+          ],
+          [
+            -91.4,
+            31.3
+          ],
+          [
+            -91.0,
+            32.1
+          ]
+        ],
+        "at": "cap4_mississippi",
+        "phase": [
+          0.52,
+          0.76
+        ]
+      },
+      {
+        "id": "r_sherman_atlanta",
+        "label": "Sherman toma Atlanta",
+        "style": "solid",
+        "points": [
+          [
+            -85.31,
+            35.05
+          ],
+          [
+            -84.97,
+            34.77
+          ],
+          [
+            -84.94,
+            34.58
+          ],
+          [
+            -84.6,
+            33.98
+          ],
+          [
+            -84.39,
+            33.75
+          ]
+        ],
+        "at": "cap5_marcha",
+        "phase": [
+          0.1,
+          0.42
+        ]
+      },
+      {
+        "id": "r_marcha_mar",
+        "label": "Marcha para o Mar",
+        "style": "solid",
+        "points": [
+          [
+            -84.39,
+            33.75
+          ],
+          [
+            -83.8,
+            33.45
+          ],
+          [
+            -83.23,
+            33.08
+          ],
+          [
+            -82.5,
+            32.95
+          ],
+          [
+            -81.94,
+            32.8
+          ],
+          [
+            -81.5,
+            32.4
+          ],
+          [
+            -81.1,
+            32.08
+          ]
+        ],
+        "at": "cap5_marcha",
+        "phase": [
+          0.42,
+          0.82
+        ]
+      },
+      {
+        "id": "r_carolinas",
+        "label": "Campanha das Carolinas",
+        "style": "solid",
+        "points": [
+          [
+            -81.1,
+            32.08
+          ],
+          [
+            -80.9,
+            32.9
+          ],
+          [
+            -81.03,
+            34.0
+          ],
+          [
+            -80.3,
+            34.6
+          ],
+          [
+            -78.88,
+            35.05
+          ],
+          [
+            -77.99,
+            35.38
+          ],
+          [
+            -78.64,
+            35.78
+          ]
+        ],
+        "at": "cap6_impacto",
+        "phase": [
+          0.0,
+          0.32
+        ]
+      },
+      {
+        "id": "r_grant_petersburg",
+        "label": "Grant rumo a Petersburg",
+        "style": "solid",
+        "points": [
+          [
+            -77.75,
+            38.3
+          ],
+          [
+            -77.59,
+            38.2
+          ],
+          [
+            -77.4,
+            37.9
+          ],
+          [
+            -77.28,
+            37.59
+          ],
+          [
+            -77.4,
+            37.23
+          ]
+        ],
+        "at": "cap6_impacto",
+        "phase": [
+          0.28,
+          0.5
+        ]
+      },
+      {
+        "id": "r_retirada_lee",
+        "label": "Retirada de Lee",
+        "style": "dashed",
+        "points": [
+          [
+            -77.4,
+            37.23
+          ],
+          [
+            -77.9,
+            37.3
+          ],
+          [
+            -78.39,
+            37.3
+          ],
+          [
+            -78.8,
+            37.38
+          ]
+        ],
+        "at": "cap7_conclusao",
+        "phase": [
+          0.0,
+          0.28
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "Washington",
+        "lon": -77.04,
+        "lat": 38.9,
+        "major": true,
+        "at": "cap3_virginia",
+        "phase": 0.02
+      },
+      {
+        "name": "Richmond",
+        "lon": -77.44,
+        "lat": 37.54,
+        "major": true,
+        "at": "cap3_virginia",
+        "phase": 0.08
+      },
+      {
+        "name": "Bull Run",
+        "lon": -77.47,
+        "lat": 38.8,
+        "major": false,
+        "at": "cap3_virginia",
+        "phase": 0.2
+      },
+      {
+        "name": "Antietam",
+        "lon": -77.75,
+        "lat": 39.47,
+        "major": false,
+        "at": "cap3_virginia",
+        "phase": 0.5
+      },
+      {
+        "name": "Gettysburg",
+        "lon": -77.23,
+        "lat": 39.83,
+        "major": true,
+        "at": "cap3_virginia",
+        "phase": 0.72
+      },
+      {
+        "name": "Memphis",
+        "lon": -90.05,
+        "lat": 35.15,
+        "major": false,
+        "at": "cap4_mississippi",
+        "phase": 0.3
+      },
+      {
+        "name": "Vicksburg",
+        "lon": -90.88,
+        "lat": 32.35,
+        "major": true,
+        "at": "cap4_mississippi",
+        "phase": 0.45
+      },
+      {
+        "name": "Nova Orleans",
+        "lon": -90.07,
+        "lat": 29.95,
+        "major": true,
+        "at": "cap4_mississippi",
+        "phase": 0.64
+      },
+      {
+        "name": "Chattanooga",
+        "lon": -85.31,
+        "lat": 35.05,
+        "major": false,
+        "at": "cap5_marcha",
+        "phase": 0.12
+      },
+      {
+        "name": "Atlanta",
+        "lon": -84.39,
+        "lat": 33.75,
+        "major": true,
+        "at": "cap5_marcha",
+        "phase": 0.38
+      },
+      {
+        "name": "Savannah",
+        "lon": -81.1,
+        "lat": 32.08,
+        "major": true,
+        "at": "cap5_marcha",
+        "phase": 0.8
+      },
+      {
+        "name": "Columbia",
+        "lon": -81.03,
+        "lat": 34.0,
+        "major": false,
+        "at": "cap6_impacto",
+        "phase": 0.12
+      },
+      {
+        "name": "Petersburg",
+        "lon": -77.4,
+        "lat": 37.23,
+        "major": false,
+        "at": "cap6_impacto",
+        "phase": 0.36
+      },
+      {
+        "name": "Appomattox",
+        "lon": -78.8,
+        "lat": 37.38,
+        "major": true,
+        "at": "cap7_conclusao",
+        "phase": 0.25
+      }
+    ],
+    "cameraWaypoints": [
+      {
+        "at": "cap3_virginia",
+        "phase": 0.0,
+        "lon": -77.3,
+        "lat": 38.4,
+        "zoom": 1.5
+      },
+      {
+        "followRoute": "r_lee_norte",
+        "zoom": 1.4
+      },
+      {
+        "at": "cap3_virginia",
+        "phase": 0.95,
+        "lon": -77.6,
+        "lat": 39.3,
+        "zoom": 1.3
+      },
+      {
+        "at": "cap4_mississippi",
+        "phase": 0.1,
+        "lon": -84.5,
+        "lat": 36.6,
+        "zoom": 0.95
+      },
+      {
+        "followRoute": "r_grant_mississippi",
+        "zoom": 1.0
+      },
+      {
+        "at": "cap4_mississippi",
+        "phase": 0.9,
+        "lon": -90.4,
+        "lat": 32.0,
+        "zoom": 1.0
+      },
+      {
+        "at": "cap5_marcha",
+        "phase": 0.08,
+        "lon": -86.8,
+        "lat": 34.3,
+        "zoom": 1.0
+      },
+      {
+        "followRoute": "r_marcha_mar",
+        "zoom": 0.95
+      },
+      {
+        "at": "cap5_marcha",
+        "phase": 0.92,
+        "lon": -81.6,
+        "lat": 32.5,
+        "zoom": 0.92
+      },
+      {
+        "followRoute": "r_carolinas",
+        "zoom": 0.85
+      },
+      {
+        "at": "cap6_impacto",
+        "phase": 0.75,
+        "lon": -84.0,
+        "lat": 35.2,
+        "zoom": 0.62
+      },
+      {
+        "at": "cap7_conclusao",
+        "phase": 0.3,
+        "lon": -82.5,
+        "lat": 35.5,
+        "zoom": 0.65
+      }
+    ],
+    "dataFile": "maps_world.js",
+    "homelandPolygon": [
+      [
+        -80.4,
+        33.2
+      ],
+      [
+        -79.3,
+        33.2
+      ],
+      [
+        -79.3,
+        32.3
+      ],
+      [
+        -80.4,
+        32.3
+      ]
+    ]
+  },
+  "sfxCues": [
+    {
+      "time": 0.55,
+      "type": "paper_slide",
+      "gain": 0.45
+    },
+    {
+      "time": 1.3,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 26.05,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 39.25,
+      "type": "pen_scratch",
+      "gain": 0.46
+    },
+    {
+      "time": 42.45,
+      "type": "highlighter_swipe",
+      "gain": 0.62
+    },
+    {
+      "time": 47.75,
+      "type": "camera_whoosh",
+      "gain": 0.52
+    },
+    {
+      "time": 54.04,
+      "type": "pen_scratch",
+      "gain": 0.45
+    },
+    {
+      "time": 59.55,
+      "type": "pen_scratch",
+      "gain": 0.45
+    },
+    {
+      "time": 68.95,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 74.97,
+      "type": "camera_whoosh",
+      "gain": 0.48
+    },
+    {
+      "time": 80.74,
+      "type": "pen_scratch",
+      "gain": 0.45
+    },
+    {
+      "time": 91.32,
+      "type": "stamp_tick",
+      "gain": 0.52
+    },
+    {
+      "time": 96.64,
+      "type": "camera_whoosh",
+      "gain": 0.48
+    },
+    {
+      "time": 106.25,
+      "type": "pen_scratch",
+      "gain": 0.46
+    },
+    {
+      "time": 116.44,
+      "type": "camera_whoosh",
+      "gain": 0.48
+    },
+    {
+      "time": 130.0,
+      "type": "stamp_tick",
+      "gain": 0.56
+    },
+    {
+      "time": 139.8,
+      "type": "stamp_tick",
+      "gain": 0.52
+    },
+    {
+      "time": 155.25,
+      "type": "paper_slide",
+      "gain": 0.55
+    }
+  ]
+}

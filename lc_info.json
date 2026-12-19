@@ -1,23 +1,21 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-19T08:20:12",
-  "updatedAtLabel": "19/12/2026 às 08:20",
+  "updatedAt": "2026-12-19T08:39:58",
+  "updatedAtLabel": "19/12/2026 às 08:39",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-19T08:49:49",
-    "nextSyncLabel": "08:49",
-    "lastTrigger": "agendado",
-    "onDemand": true
+    "nextSyncAt": "2026-12-19T09:09:58",
+    "nextSyncLabel": "09:09"
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 33331,
+    "views": 33335,
     "followers": 119,
     "likes": 1637,
     "comments": 14,
@@ -32,14 +30,14 @@
       "style": "Editorial Vox · Mapas Reais 2.5D",
       "format": "9:16 Full HD · 30fps",
       "voiceSystem": "PT-BR Neural (Antonio) + Trilha & SFX",
-      "videosReady": 37,
-      "totalDurationSec": 3965.1,
-      "queueDone": 33,
+      "videosReady": 38,
+      "totalDurationSec": 4132.2,
+      "queueDone": 34,
       "queueTotal": 50,
-      "queueLabel": "33/50 calendário",
+      "queueLabel": "34/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "19/12/2026 às 08:19",
+        "collectedAt": "19/12/2026 às 08:39",
         "totals": {
           "followers": 93,
           "views": 18699,
@@ -117,8 +115,7 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "19/12/2026 08:19",
-            "apiOkAt": "2026-12-19T08:19:48"
+            "syncedAt": "19/12/2026 08:39"
           },
           "instagram": {
             "platform": "instagram",
@@ -188,15 +185,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "19/12/2026 08:19",
-            "apiOkAt": "2026-12-19T08:19:48",
-            "publicCheck": {
-              "followers": 54,
-              "likes": null,
-              "posts": 16,
-              "views": null,
-              "checkedAt": "19/12/2026 08:20"
-            }
+            "syncedAt": "19/12/2026 08:39"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -272,19 +261,17 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "19/12/2026 08:19",
-            "apiOkAt": "2026-12-19T08:19:48",
-            "publicCheck": {
-              "followers": 16,
-              "likes": 142,
-              "posts": 9,
-              "views": null,
-              "checkedAt": "19/12/2026 08:20"
-            }
+            "syncedAt": "19/12/2026 08:39"
           }
         }
       },
       "recentEpisodes": [
+        {
+          "id": "guerra_civil_americana",
+          "title": "Guerra Civil Americana (1861-1865)",
+          "duration": 167.12,
+          "sizeLabel": "223.17 MB"
+        },
         {
           "id": "guerra_da_crimeia",
           "title": "Guerra da Crimeia (1853-1856)",
@@ -308,12 +295,6 @@
           "title": "Guerra das Malvinas (1982)",
           "duration": 116.47,
           "sizeLabel": "80.80 MB"
-        },
-        {
-          "id": "imperio_japones",
-          "title": "Como surgiu o Império Japonês",
-          "duration": 130.42,
-          "sizeLabel": "159.02 MB"
         }
       ]
     },
@@ -332,7 +313,7 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "19/12/2026 às 08:19",
+        "collectedAt": "19/12/2026 às 08:39",
         "totals": {
           "followers": 6,
           "views": 8341,
@@ -417,15 +398,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "19/12/2026 08:19",
-            "apiOkAt": "2026-12-19T08:19:48",
-            "publicCheck": {
-              "followers": 4,
-              "likes": null,
-              "posts": 9,
-              "views": null,
-              "checkedAt": "19/12/2026 08:20"
-            }
+            "syncedAt": "19/12/2026 08:39"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -471,15 +444,7 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "19/12/2026 08:19",
-            "apiOkAt": "2026-12-19T08:19:48",
-            "publicCheck": {
-              "followers": 2,
-              "likes": 42,
-              "posts": 3,
-              "views": null,
-              "checkedAt": "19/12/2026 08:20"
-            }
+            "syncedAt": "19/12/2026 08:39"
           }
         }
       },
@@ -530,16 +495,16 @@
       "format": "9:16 Full HD · 30fps",
       "voiceSystem": "ElevenLabs · Muhammad (PT-BR · x1.08)",
       "voiceShort": "Muhammad",
-      "videosReady": 7,
-      "totalDurationSec": 677.8,
-      "queueDone": 7,
+      "videosReady": 8,
+      "totalDurationSec": 759.9,
+      "queueDone": 8,
       "queueTotal": 21,
-      "queueLabel": "7/21 dez (1/dia)",
+      "queueLabel": "8/21 dez (1/dia)",
       "social": {
-        "collectedAt": "19/12/2026 às 08:19",
+        "collectedAt": "19/12/2026 às 08:39",
         "totals": {
           "followers": 20,
-          "views": 6291,
+          "views": 6295,
           "likes": 205,
           "comments": 3,
           "posts": 13,
@@ -554,7 +519,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 14,
-            "views": 5393,
+            "views": 5396,
             "likes": 152,
             "comments": 3,
             "posts": 6,
@@ -572,7 +537,7 @@
                 "id": "cd-A0jyPSbs",
                 "title": "Por que você esquece quase tudo em 24 horas? (Curva de Ebbinghaus) #shorts",
                 "publishedAt": "2026-12-14",
-                "views": 1234,
+                "views": 1237,
                 "likes": 43,
                 "comments": 1,
                 "url": "https://www.youtube.com/watch?v=cd-A0jyPSbs"
@@ -614,8 +579,7 @@
                 "url": "https://www.youtube.com/watch?v=M7Qgie4Wf5A"
               }
             ],
-            "syncedAt": "19/12/2026 08:19",
-            "apiOkAt": "2026-12-19T08:19:48"
+            "syncedAt": "19/12/2026 08:39"
           },
           "instagram": {
             "platform": "instagram",
@@ -624,7 +588,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 4,
-            "views": 894,
+            "views": 895,
             "likes": 50,
             "comments": 0,
             "posts": 6,
@@ -633,7 +597,7 @@
                 "id": "17983592478179305",
                 "title": "🖍️ Regra 80/20: por que poucas ações rendem quase tudo",
                 "publishedAt": "2026-12-18",
-                "views": 294,
+                "views": 295,
                 "likes": 11,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhFtsD6PuVv/"
@@ -685,8 +649,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "19/12/2026 08:19",
-            "apiOkAt": "2026-12-19T08:19:48"
+            "syncedAt": "19/12/2026 08:39"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -712,12 +675,18 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "19/12/2026 08:19",
-            "apiOkAt": "2026-12-19T08:19:48"
+            "syncedAt": "19/12/2026 08:39"
           }
         }
       },
       "recentEpisodes": [
+        {
+          "id": "ep08-paradoxo-da-escolha",
+          "title": "Por que ter 20 opções paralisa você? #shorts #fatosnalousa #psicologia",
+          "duration": 82.07,
+          "sizeLabel": "29.06 MB",
+          "qualityBadge": "Piloto Lousa PASS"
+        },
         {
           "id": "ep07-principio-80-20",
           "title": "Regra 80/20: por que poucas ações rendem quase tudo #shorts #pareto #fatosnalousa",
@@ -744,13 +713,6 @@
           "title": "A conta de 2 segundos dos juros compostos (Regra dos 72)",
           "duration": 123.73,
           "sizeLabel": "38.3 MB",
-          "qualityBadge": "Piloto Lousa PASS"
-        },
-        {
-          "id": "ep03-curva-do-esquecimento",
-          "title": "Por que você esquece quase tudo em 24 horas? (Curva de Ebbinghaus)",
-          "duration": 113.96,
-          "sizeLabel": "36.72 MB",
           "qualityBadge": "Piloto Lousa PASS"
         }
       ]
