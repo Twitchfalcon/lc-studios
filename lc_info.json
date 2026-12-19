@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-19T11:53:49",
-  "updatedAtLabel": "19/12/2026 às 11:53",
+  "updatedAt": "2026-12-19T12:20:15",
+  "updatedAtLabel": "19/12/2026 às 12:20",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-19T12:19:19",
-    "nextSyncLabel": "12:19",
+    "nextSyncAt": "2026-12-19T12:49:49",
+    "nextSyncLabel": "12:49",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 49465,
-    "followers": 155,
-    "likes": 2126,
+    "views": 50150,
+    "followers": 157,
+    "likes": 2170,
     "comments": 22,
     "onlineApis": 9
   },
@@ -39,11 +39,11 @@
       "queueLabel": "34/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "19/12/2026 às 11:49",
+        "collectedAt": "19/12/2026 às 12:19",
         "totals": {
           "followers": 93,
-          "views": 18784,
-          "likes": 940,
+          "views": 18800,
+          "likes": 941,
           "comments": 7,
           "posts": 60,
           "onlineCount": 3,
@@ -57,7 +57,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 22,
-            "views": 6569,
+            "views": 6576,
             "likes": 252,
             "comments": 0,
             "posts": 34,
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "19/12/2026 11:49",
-            "apiOkAt": "2026-12-19T11:49:49"
+            "syncedAt": "19/12/2026 12:19",
+            "apiOkAt": "2026-12-19T12:19:50"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,8 +127,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 55,
-            "views": 10573,
-            "likes": 546,
+            "views": 10581,
+            "likes": 547,
             "comments": 1,
             "posts": 17,
             "topContent": [
@@ -188,8 +188,15 @@
               }
             ],
             "note": "",
-            "syncedAt": "19/12/2026 11:49",
-            "apiOkAt": "2026-12-19T11:49:49"
+            "syncedAt": "19/12/2026 12:19",
+            "apiOkAt": "2026-12-19T12:19:50",
+            "publicCheck": {
+              "followers": 55,
+              "likes": null,
+              "posts": 17,
+              "views": null,
+              "checkedAt": "19/12/2026 12:20"
+            }
           },
           "tiktok": {
             "platform": "tiktok",
@@ -198,7 +205,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 16,
-            "views": 1642,
+            "views": 1643,
             "likes": 142,
             "comments": 6,
             "shares": 1,
@@ -265,8 +272,15 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "19/12/2026 11:49",
-            "apiOkAt": "2026-12-19T11:49:49"
+            "syncedAt": "19/12/2026 12:19",
+            "apiOkAt": "2026-12-19T12:19:50",
+            "publicCheck": {
+              "followers": 16,
+              "likes": 142,
+              "posts": 9,
+              "views": null,
+              "checkedAt": "19/12/2026 12:20"
+            }
           }
         }
       },
@@ -318,11 +332,11 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "19/12/2026 às 11:49",
+        "collectedAt": "19/12/2026 às 12:19",
         "totals": {
           "followers": 37,
-          "views": 23314,
-          "likes": 935,
+          "views": 23632,
+          "likes": 964,
           "comments": 12,
           "posts": 23,
           "onlineCount": 3,
@@ -336,8 +350,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 31,
-            "views": 14286,
-            "likes": 369,
+            "views": 14338,
+            "likes": 366,
             "comments": 8,
             "posts": 10,
             "topContent": [
@@ -396,8 +410,8 @@
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
               }
             ],
-            "syncedAt": "19/12/2026 11:49",
-            "apiOkAt": "2026-12-19T11:49:49"
+            "syncedAt": "19/12/2026 12:19",
+            "apiOkAt": "2026-12-19T12:19:50"
           },
           "instagram": {
             "platform": "instagram",
@@ -406,8 +420,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 4,
-            "views": 8106,
-            "likes": 524,
+            "views": 8372,
+            "likes": 556,
             "comments": 1,
             "posts": 10,
             "topContent": [
@@ -460,15 +474,22 @@
                 "id": "18164254546512180",
                 "title": "📄 Por que o céu é azul se a luz do Sol é branca?",
                 "publishedAt": "2026-12-19",
-                "views": 686,
-                "likes": 67,
+                "views": 952,
+                "likes": 99,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhITlkCoCAI/"
               }
             ],
             "note": "",
-            "syncedAt": "19/12/2026 11:49",
-            "apiOkAt": "2026-12-19T11:49:49"
+            "syncedAt": "19/12/2026 12:19",
+            "apiOkAt": "2026-12-19T12:19:50",
+            "publicCheck": {
+              "followers": 4,
+              "likes": null,
+              "posts": 10,
+              "views": null,
+              "checkedAt": "19/12/2026 12:20"
+            }
           },
           "tiktok": {
             "platform": "tiktok",
@@ -514,8 +535,15 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "19/12/2026 11:49",
-            "apiOkAt": "2026-12-19T11:49:49"
+            "syncedAt": "19/12/2026 12:19",
+            "apiOkAt": "2026-12-19T12:19:50",
+            "publicCheck": {
+              "followers": 2,
+              "likes": 42,
+              "posts": 3,
+              "views": null,
+              "checkedAt": "19/12/2026 12:20"
+            }
           }
         }
       },
@@ -572,11 +600,11 @@
       "queueTotal": 21,
       "queueLabel": "8/21 dez (1/dia)",
       "social": {
-        "collectedAt": "19/12/2026 às 11:49",
+        "collectedAt": "19/12/2026 às 12:19",
         "totals": {
-          "followers": 25,
-          "views": 7367,
-          "likes": 251,
+          "followers": 27,
+          "views": 7718,
+          "likes": 265,
           "comments": 3,
           "posts": 15,
           "onlineCount": 3,
@@ -589,9 +617,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 15,
-            "views": 5665,
-            "likes": 162,
+            "followers": 16,
+            "views": 5758,
+            "likes": 166,
             "comments": 3,
             "posts": 7,
             "topContent": [
@@ -644,14 +672,14 @@
                 "id": "CBXdMLajjeE",
                 "title": "Por que ter 20 opções paralisa você? #shorts #fatosnalousa #psicologia",
                 "publishedAt": "2026-12-19",
-                "views": 191,
-                "likes": 7,
+                "views": 284,
+                "likes": 11,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=CBXdMLajjeE"
               }
             ],
-            "syncedAt": "19/12/2026 11:49",
-            "apiOkAt": "2026-12-19T11:49:49"
+            "syncedAt": "19/12/2026 12:19",
+            "apiOkAt": "2026-12-19T12:19:50"
           },
           "instagram": {
             "platform": "instagram",
@@ -659,9 +687,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 8,
-            "views": 1698,
-            "likes": 86,
+            "followers": 9,
+            "views": 1956,
+            "likes": 96,
             "comments": 0,
             "posts": 7,
             "topContent": [
@@ -669,8 +697,8 @@
                 "id": "18139125103783183",
                 "title": "🖍️ Por que ter 20 opções paralisa você?",
                 "publishedAt": "2026-12-19",
-                "views": 799,
-                "likes": 36,
+                "views": 1057,
+                "likes": 46,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhIR1q1NHDS/"
               },
@@ -721,8 +749,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "19/12/2026 11:49",
-            "apiOkAt": "2026-12-19T11:49:49"
+            "syncedAt": "19/12/2026 12:19",
+            "apiOkAt": "2026-12-19T12:19:50"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -748,8 +776,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "19/12/2026 11:49",
-            "apiOkAt": "2026-12-19T11:49:49"
+            "syncedAt": "19/12/2026 12:19",
+            "apiOkAt": "2026-12-19T12:19:50"
           }
         }
       },
