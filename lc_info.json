@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-19T23:42:22",
-  "updatedAtLabel": "19/12/2026 às 23:42",
+  "updatedAt": "2026-12-19T23:50:14",
+  "updatedAtLabel": "19/12/2026 às 23:50",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-19T23:49:49",
-    "nextSyncLabel": "23:49",
+    "nextSyncAt": "2026-12-20T00:19:19",
+    "nextSyncLabel": "00:19",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,7 +17,7 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 51873,
+    "views": 51874,
     "followers": 160,
     "likes": 2207,
     "comments": 23,
@@ -39,7 +39,7 @@
       "queueLabel": "34/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "19/12/2026 às 23:41",
+        "collectedAt": "19/12/2026 às 23:49",
         "totals": {
           "followers": 95,
           "views": 19035,
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "19/12/2026 23:41",
-            "apiOkAt": "2026-12-19T23:41:56"
+            "syncedAt": "19/12/2026 23:49",
+            "apiOkAt": "2026-12-19T23:49:50"
           },
           "instagram": {
             "platform": "instagram",
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "19/12/2026 23:41",
-            "apiOkAt": "2026-12-19T23:41:56",
+            "syncedAt": "19/12/2026 23:49",
+            "apiOkAt": "2026-12-19T23:49:50",
             "publicCheck": {
               "followers": 55,
               "likes": null,
               "posts": 17,
               "views": null,
-              "checkedAt": "19/12/2026 23:42"
+              "checkedAt": "19/12/2026 23:50"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "19/12/2026 23:41",
-            "apiOkAt": "2026-12-19T23:41:56",
+            "syncedAt": "19/12/2026 23:49",
+            "apiOkAt": "2026-12-19T23:49:50",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "19/12/2026 23:42"
+              "checkedAt": "19/12/2026 23:50"
             }
           }
         }
@@ -332,10 +332,10 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "19/12/2026 às 23:41",
+        "collectedAt": "19/12/2026 às 23:49",
         "totals": {
           "followers": 37,
-          "views": 24307,
+          "views": 24308,
           "likes": 977,
           "comments": 13,
           "posts": 23,
@@ -410,8 +410,8 @@
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
               }
             ],
-            "syncedAt": "19/12/2026 23:41",
-            "apiOkAt": "2026-12-19T23:41:56"
+            "syncedAt": "19/12/2026 23:49",
+            "apiOkAt": "2026-12-19T23:49:50"
           },
           "instagram": {
             "platform": "instagram",
@@ -420,7 +420,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 4,
-            "views": 8659,
+            "views": 8660,
             "likes": 569,
             "comments": 2,
             "posts": 10,
@@ -474,21 +474,21 @@
                 "id": "18164254546512180",
                 "title": "📄 Por que o céu é azul se a luz do Sol é branca?",
                 "publishedAt": "2026-12-19",
-                "views": 1227,
+                "views": 1228,
                 "likes": 113,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/DhITlkCoCAI/"
               }
             ],
             "note": "",
-            "syncedAt": "19/12/2026 23:41",
-            "apiOkAt": "2026-12-19T23:41:56",
+            "syncedAt": "19/12/2026 23:49",
+            "apiOkAt": "2026-12-19T23:49:50",
             "publicCheck": {
               "followers": 4,
               "likes": null,
               "posts": 10,
               "views": null,
-              "checkedAt": "19/12/2026 23:42"
+              "checkedAt": "19/12/2026 23:50"
             }
           },
           "tiktok": {
@@ -535,14 +535,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "19/12/2026 23:41",
-            "apiOkAt": "2026-12-19T23:41:56",
+            "syncedAt": "19/12/2026 23:49",
+            "apiOkAt": "2026-12-19T23:49:50",
             "publicCheck": {
               "followers": 2,
               "likes": 42,
               "posts": 3,
               "views": null,
-              "checkedAt": "19/12/2026 23:42"
+              "checkedAt": "19/12/2026 23:50"
             }
           }
         }
@@ -600,7 +600,7 @@
       "queueTotal": 21,
       "queueLabel": "8/21 dez (1/dia)",
       "social": {
-        "collectedAt": "19/12/2026 às 23:41",
+        "collectedAt": "19/12/2026 às 23:49",
         "totals": {
           "followers": 28,
           "views": 8531,
@@ -678,8 +678,8 @@
                 "url": "https://www.youtube.com/watch?v=qKY1A7Lyu-A"
               }
             ],
-            "syncedAt": "19/12/2026 23:41",
-            "apiOkAt": "2026-12-19T23:41:56"
+            "syncedAt": "19/12/2026 23:49",
+            "apiOkAt": "2026-12-19T23:49:50"
           },
           "instagram": {
             "platform": "instagram",
@@ -749,8 +749,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "19/12/2026 23:41",
-            "apiOkAt": "2026-12-19T23:41:56"
+            "syncedAt": "19/12/2026 23:49",
+            "apiOkAt": "2026-12-19T23:49:50"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -776,8 +776,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "19/12/2026 23:41",
-            "apiOkAt": "2026-12-19T23:41:56"
+            "syncedAt": "19/12/2026 23:49",
+            "apiOkAt": "2026-12-19T23:49:50"
           }
         }
       },
