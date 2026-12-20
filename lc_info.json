@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-20T13:20:22",
-  "updatedAtLabel": "20/12/2026 às 13:20",
+  "updatedAt": "2026-12-20T13:50:35",
+  "updatedAtLabel": "20/12/2026 às 13:50",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-20T13:49:49",
-    "nextSyncLabel": "13:49",
+    "nextSyncAt": "2026-12-20T14:19:19",
+    "nextSyncLabel": "14:19",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 54337,
+    "views": 54374,
     "followers": 171,
-    "likes": 2323,
+    "likes": 2325,
     "comments": 26,
     "onlineApis": 9
   },
@@ -39,11 +39,11 @@
       "queueLabel": "35/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "20/12/2026 às 13:19",
+        "collectedAt": "20/12/2026 às 13:49",
         "totals": {
           "followers": 100,
-          "views": 19586,
-          "likes": 990,
+          "views": 19624,
+          "likes": 992,
           "comments": 10,
           "posts": 62,
           "onlineCount": 3,
@@ -57,7 +57,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 23,
-            "views": 6869,
+            "views": 6875,
             "likes": 266,
             "comments": 0,
             "posts": 35,
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "20/12/2026 13:19",
-            "apiOkAt": "2026-12-20T13:19:55"
+            "syncedAt": "20/12/2026 13:49",
+            "apiOkAt": "2026-12-20T13:50:09"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,8 +127,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 61,
-            "views": 11066,
-            "likes": 582,
+            "views": 11098,
+            "likes": 584,
             "comments": 4,
             "posts": 18,
             "topContent": [
@@ -154,7 +154,7 @@
                 "id": "18020025089987513",
                 "title": "📍 A maior ilha do mundo fica na América do Norte, mas faz parte de um pequeno reino europe",
                 "publishedAt": "2026-12-12",
-                "views": 1292,
+                "views": 1293,
                 "likes": 59,
                 "comments": 4,
                 "url": "https://www.instagram.com/reel/Dg2o1bePidh/"
@@ -172,7 +172,7 @@
                 "id": "18142975192647082",
                 "title": "Em 1954, o Vietnã foi dividido no Paralelo 17 entre um Norte comunista liderado por Ho Chi",
                 "publishedAt": "2026-12-08",
-                "views": 1191,
+                "views": 1193,
                 "likes": 52,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dgr_MyLBSu7/"
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "20/12/2026 13:19",
-            "apiOkAt": "2026-12-20T13:19:55",
+            "syncedAt": "20/12/2026 13:49",
+            "apiOkAt": "2026-12-20T13:50:09",
             "publicCheck": {
               "followers": 57,
               "likes": null,
               "posts": 18,
               "views": null,
-              "checkedAt": "20/12/2026 13:20"
+              "checkedAt": "20/12/2026 13:50"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "20/12/2026 13:19",
-            "apiOkAt": "2026-12-20T13:19:55",
+            "syncedAt": "20/12/2026 13:49",
+            "apiOkAt": "2026-12-20T13:50:09",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "20/12/2026 13:20"
+              "checkedAt": "20/12/2026 13:50"
             }
           }
         }
@@ -332,10 +332,10 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "20/12/2026 às 13:19",
+        "collectedAt": "20/12/2026 às 13:49",
         "totals": {
           "followers": 40,
-          "views": 25507,
+          "views": 25505,
           "likes": 1030,
           "comments": 13,
           "posts": 25,
@@ -350,7 +350,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 34,
-            "views": 15557,
+            "views": 15549,
             "likes": 390,
             "comments": 8,
             "posts": 11,
@@ -410,8 +410,8 @@
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
               }
             ],
-            "syncedAt": "20/12/2026 13:19",
-            "apiOkAt": "2026-12-20T13:19:55"
+            "syncedAt": "20/12/2026 13:49",
+            "apiOkAt": "2026-12-20T13:50:09"
           },
           "instagram": {
             "platform": "instagram",
@@ -420,7 +420,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 4,
-            "views": 9027,
+            "views": 9033,
             "likes": 598,
             "comments": 2,
             "posts": 11,
@@ -481,14 +481,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "20/12/2026 13:19",
-            "apiOkAt": "2026-12-20T13:19:55",
+            "syncedAt": "20/12/2026 13:49",
+            "apiOkAt": "2026-12-20T13:50:09",
             "publicCheck": {
               "followers": 4,
               "likes": null,
               "posts": 11,
               "views": null,
-              "checkedAt": "20/12/2026 13:20"
+              "checkedAt": "20/12/2026 13:50"
             }
           },
           "tiktok": {
@@ -535,14 +535,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "20/12/2026 13:19",
-            "apiOkAt": "2026-12-20T13:19:55",
+            "syncedAt": "20/12/2026 13:49",
+            "apiOkAt": "2026-12-20T13:50:09",
             "publicCheck": {
               "followers": 2,
               "likes": 42,
               "posts": 3,
               "views": null,
-              "checkedAt": "20/12/2026 13:20"
+              "checkedAt": "20/12/2026 13:50"
             }
           }
         }
@@ -600,10 +600,10 @@
       "queueTotal": 21,
       "queueLabel": "9/21 dez (1/dia)",
       "social": {
-        "collectedAt": "20/12/2026 às 13:19",
+        "collectedAt": "20/12/2026 às 13:50",
         "totals": {
           "followers": 31,
-          "views": 9244,
+          "views": 9245,
           "likes": 303,
           "comments": 3,
           "posts": 17,
@@ -681,7 +681,7 @@
             "syncedAt": "20/12/2026 11:19",
             "apiOkAt": "2026-12-20T11:19:57",
             "stale": true,
-            "note": "A API falhou às 13:19; mostrando os números da última leitura (11:19). Motivo: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+            "note": "A API falhou às 13:50; mostrando os números da última leitura (11:19). Motivo: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
           },
           "instagram": {
             "platform": "instagram",
@@ -690,7 +690,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 9,
-            "views": 2305,
+            "views": 2306,
             "likes": 110,
             "comments": 0,
             "posts": 8,
@@ -723,6 +723,15 @@
                 "url": "https://www.instagram.com/reel/Dg5HnhqhQed/"
               },
               {
+                "id": "18042464723854915",
+                "title": "🖍️ Como aprender qualquer tema em 4 passos (Técnica Feynman)",
+                "publishedAt": "2026-12-20",
+                "views": 147,
+                "likes": 9,
+                "comments": 0,
+                "url": "https://www.instagram.com/reel/DhK3IcGSRC3/"
+              },
+              {
                 "id": "18237743107325979",
                 "title": "🖍️ A conta de 2 segundos dos juros compostos",
                 "publishedAt": "2026-12-15",
@@ -730,15 +739,6 @@
                 "likes": 9,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dg-3QMltzFr/"
-              },
-              {
-                "id": "18042464723854915",
-                "title": "🖍️ Como aprender qualquer tema em 4 passos (Técnica Feynman)",
-                "publishedAt": "2026-12-20",
-                "views": 146,
-                "likes": 9,
-                "comments": 0,
-                "url": "https://www.instagram.com/reel/DhK3IcGSRC3/"
               },
               {
                 "id": "18114838232250834",
@@ -751,8 +751,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "20/12/2026 13:19",
-            "apiOkAt": "2026-12-20T13:19:55"
+            "syncedAt": "20/12/2026 13:50",
+            "apiOkAt": "2026-12-20T13:50:09"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -778,8 +778,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "20/12/2026 13:19",
-            "apiOkAt": "2026-12-20T13:19:55"
+            "syncedAt": "20/12/2026 13:50",
+            "apiOkAt": "2026-12-20T13:50:09"
           }
         }
       },
