@@ -30,7 +30,14 @@
       "projectFile": "projects/guerra_franco_prussiana.json",
       "projectUrl": "/studio/projects/guerra_franco_prussiana.json",
       "editorUrl": "/studio/index.html?project=projects/guerra_franco_prussiana.json",
-      "mp4": null,
+      "mp4": {
+        "name": "guerra_franco_prussiana_9x16.mp4",
+        "url": null,
+        "sizeBytes": 124715281,
+        "sizeLabel": "118.94 MB",
+        "mtime": 1797768689,
+        "onSite": false
+      },
       "thumb16x9": {
         "name": "guerra_franco_prussiana_thumb_16x9.png",
         "url": "/output/guerra_franco_prussiana_thumb_16x9.png",
@@ -46,11 +53,11 @@
         "mtime": 1797767950
       },
       "qaSheet": {
-        "name": "qa_guerra_civil_americana.png",
-        "url": "/output/qa_guerra_civil_americana.png",
-        "sizeBytes": 1900257,
-        "sizeLabel": "1.81 MB",
-        "mtime": 1797680103
+        "name": "qa_guerra_franco_prussiana.png",
+        "url": "/output/qa_guerra_franco_prussiana.png",
+        "sizeBytes": 1394487,
+        "sizeLabel": "1.33 MB",
+        "mtime": 1797768620
       },
       "portrait": {
         "name": "otto_von_bismarck_cutout.png",
@@ -1943,11 +1950,11 @@
       "thumb16x9": null,
       "thumb9x16": null,
       "qaSheet": {
-        "name": "qa_guerra_civil_americana.png",
-        "url": "/output/qa_guerra_civil_americana.png",
-        "sizeBytes": 1900257,
-        "sizeLabel": "1.81 MB",
-        "mtime": 1797680103
+        "name": "qa_guerra_franco_prussiana.png",
+        "url": "/output/qa_guerra_franco_prussiana.png",
+        "sizeBytes": 1394487,
+        "sizeLabel": "1.33 MB",
+        "mtime": 1797768620
       },
       "portrait": {
         "name": "gustavus_portrait_cutout.png",
@@ -3124,7 +3131,7 @@
         "date": "20/12/2026",
         "playlist": "Grandes Guerras",
         "topic": "Guerra Franco-Prussiana",
-        "status": "PENDENTE"
+        "status": "PRODUZIDO"
       },
       {
         "date": "20/12/2026",
