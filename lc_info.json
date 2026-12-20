@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-20T11:20:24",
-  "updatedAtLabel": "20/12/2026 às 11:20",
+  "updatedAt": "2026-12-20T11:50:21",
+  "updatedAtLabel": "20/12/2026 às 11:50",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-20T11:49:49",
-    "nextSyncLabel": "11:49",
+    "nextSyncAt": "2026-12-20T12:19:19",
+    "nextSyncLabel": "12:19",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 53955,
-    "followers": 169,
-    "likes": 2297,
+    "views": 54099,
+    "followers": 171,
+    "likes": 2310,
     "comments": 26,
     "onlineApis": 9
   },
@@ -39,11 +39,11 @@
       "queueLabel": "35/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "20/12/2026 às 11:19",
+        "collectedAt": "20/12/2026 às 11:49",
         "totals": {
-          "followers": 98,
-          "views": 19385,
-          "likes": 978,
+          "followers": 99,
+          "views": 19436,
+          "likes": 982,
           "comments": 10,
           "posts": 62,
           "onlineCount": 3,
@@ -57,8 +57,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 23,
-            "views": 6782,
-            "likes": 261,
+            "views": 6808,
+            "likes": 263,
             "comments": 0,
             "posts": 35,
             "topContent": [
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "20/12/2026 11:19",
-            "apiOkAt": "2026-12-20T11:19:57"
+            "syncedAt": "20/12/2026 11:49",
+            "apiOkAt": "2026-12-20T11:49:55"
           },
           "instagram": {
             "platform": "instagram",
@@ -126,9 +126,9 @@
             "statusLabel": "API Online",
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
-            "followers": 59,
-            "views": 10953,
-            "likes": 575,
+            "followers": 60,
+            "views": 10978,
+            "likes": 577,
             "comments": 4,
             "posts": 18,
             "topContent": [
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "20/12/2026 11:19",
-            "apiOkAt": "2026-12-20T11:19:57",
+            "syncedAt": "20/12/2026 11:49",
+            "apiOkAt": "2026-12-20T11:49:55",
             "publicCheck": {
-              "followers": 55,
+              "followers": 57,
               "likes": null,
               "posts": 18,
               "views": null,
-              "checkedAt": "20/12/2026 11:20"
+              "checkedAt": "20/12/2026 11:50"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "20/12/2026 11:19",
-            "apiOkAt": "2026-12-20T11:19:57",
+            "syncedAt": "20/12/2026 11:49",
+            "apiOkAt": "2026-12-20T11:49:55",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "20/12/2026 11:20"
+              "checkedAt": "20/12/2026 11:50"
             }
           }
         }
@@ -332,11 +332,11 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "20/12/2026 às 11:19",
+        "collectedAt": "20/12/2026 às 11:49",
         "totals": {
-          "followers": 40,
-          "views": 25333,
-          "likes": 1016,
+          "followers": 41,
+          "views": 25423,
+          "likes": 1025,
           "comments": 13,
           "posts": 25,
           "onlineCount": 3,
@@ -349,9 +349,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
-            "followers": 34,
-            "views": 15527,
-            "likes": 388,
+            "followers": 35,
+            "views": 15557,
+            "likes": 391,
             "comments": 8,
             "posts": 11,
             "topContent": [
@@ -410,8 +410,8 @@
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
               }
             ],
-            "syncedAt": "20/12/2026 11:19",
-            "apiOkAt": "2026-12-20T11:19:57"
+            "syncedAt": "20/12/2026 11:49",
+            "apiOkAt": "2026-12-20T11:49:55"
           },
           "instagram": {
             "platform": "instagram",
@@ -420,8 +420,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 4,
-            "views": 8883,
-            "likes": 586,
+            "views": 8943,
+            "likes": 592,
             "comments": 2,
             "posts": 11,
             "topContent": [
@@ -481,14 +481,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "20/12/2026 11:19",
-            "apiOkAt": "2026-12-20T11:19:57",
+            "syncedAt": "20/12/2026 11:49",
+            "apiOkAt": "2026-12-20T11:49:55",
             "publicCheck": {
               "followers": 4,
               "likes": null,
               "posts": 11,
               "views": null,
-              "checkedAt": "20/12/2026 11:20"
+              "checkedAt": "20/12/2026 11:50"
             }
           },
           "tiktok": {
@@ -535,14 +535,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "20/12/2026 11:19",
-            "apiOkAt": "2026-12-20T11:19:57",
+            "syncedAt": "20/12/2026 11:49",
+            "apiOkAt": "2026-12-20T11:49:55",
             "publicCheck": {
               "followers": 2,
               "likes": 42,
               "posts": 3,
               "views": null,
-              "checkedAt": "20/12/2026 11:20"
+              "checkedAt": "20/12/2026 11:50"
             }
           }
         }
@@ -600,10 +600,10 @@
       "queueTotal": 21,
       "queueLabel": "9/21 dez (1/dia)",
       "social": {
-        "collectedAt": "20/12/2026 às 11:19",
+        "collectedAt": "20/12/2026 às 11:49",
         "totals": {
           "followers": 31,
-          "views": 9237,
+          "views": 9240,
           "likes": 303,
           "comments": 3,
           "posts": 17,
@@ -614,7 +614,7 @@
           "youtube": {
             "platform": "youtube",
             "status": "online",
-            "statusLabel": "API Online",
+            "statusLabel": "API Online (último dado)",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 20,
@@ -679,7 +679,9 @@
               }
             ],
             "syncedAt": "20/12/2026 11:19",
-            "apiOkAt": "2026-12-20T11:19:57"
+            "apiOkAt": "2026-12-20T11:19:57",
+            "stale": true,
+            "note": "A API falhou às 11:49; mostrando os números da última leitura (11:19). Motivo: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
           },
           "instagram": {
             "platform": "instagram",
@@ -688,7 +690,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 9,
-            "views": 2298,
+            "views": 2301,
             "likes": 110,
             "comments": 0,
             "posts": 8,
@@ -733,7 +735,7 @@
                 "id": "18042464723854915",
                 "title": "🖍️ Como aprender qualquer tema em 4 passos (Técnica Feynman)",
                 "publishedAt": "2026-12-20",
-                "views": 139,
+                "views": 142,
                 "likes": 9,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhK3IcGSRC3/"
@@ -749,8 +751,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "20/12/2026 11:19",
-            "apiOkAt": "2026-12-20T11:19:57"
+            "syncedAt": "20/12/2026 11:49",
+            "apiOkAt": "2026-12-20T11:49:55"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -776,8 +778,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "20/12/2026 11:19",
-            "apiOkAt": "2026-12-20T11:19:57"
+            "syncedAt": "20/12/2026 11:49",
+            "apiOkAt": "2026-12-20T11:49:55"
           }
         }
       },
