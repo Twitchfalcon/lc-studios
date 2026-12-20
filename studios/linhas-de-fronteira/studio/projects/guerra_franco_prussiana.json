@@ -1,0 +1,2795 @@
+{
+  "id": "guerra_franco_prussiana",
+  "title": "Guerra Franco-Prussiana (1870-1871)",
+  "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+  "duration": 116.34,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitles": {
+    "enabled": true
+  },
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#F5F0E4",
+    "land": "#E3DAC4",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "Julho de 1870. Em Ems, perto do Reno, o embaixador francês exige do rei Guilherme da Prússia uma promessa: nenhum parente seu no trono da Espanha. O rei recusa e envia um telegrama ao seu chanceler. O chanceler, Otto von Bismarck, corta o texto para soar como insulto e o entrega aos jornais. Em Paris, Napoleão Terceiro morde a isca e declara guerra. Era a armadilha perfeita para unir os estados alemães, que logo se reuniram ao longo do Reno. Dali, três exércitos alemães cruzaram a fronteira em agosto. No sul, avançaram pela Alsácia e venceram em Wörth. Mais ao norte, romperam em Spicheren e empurraram os franceses até Metz, onde um exército inteiro ficou cercado. De Metz, o olhar segue para oeste. Para salvar a cidade, um segundo exército francês partiu de Châlons rumo ao norte. Os alemães giraram e o encurralaram em Sedan. Em 2 de setembro, o próprio Napoleão Terceiro se rendeu. De Sedan, o caminho estava aberto. Os alemães desceram pelo vale do Marne e, em 19 de setembro, cercaram Paris. A cidade, agora uma república, resistiu, e o ministro Léon Gambetta escapou de balão rumo a Tours. Foram quatro meses de fome e bombardeio. Em janeiro de 1871, ali ao lado, em Versalhes, Guilherme foi proclamado imperador da Alemanha. Dias depois, Paris capitulou. A guerra matou cerca de 180 mil soldados. A paz veio do outro lado do Reno, em Frankfurt: a França perdeu a Alsácia e parte da Lorena e pagou cinco bilhões de francos. Assim nasceu o Império Alemão, e com ele um rancor que, 43 anos depois, ajudaria a incendiar a Primeira Guerra Mundial. Siga o canal para mais grandes guerras explicadas no mapa.",
+    "voice": "pt-BR-AntonioNeural",
+    "rate": "+6%",
+    "pitch": "-2Hz",
+    "leadIn": 0.65,
+    "autoDuration": true,
+    "segments": [
+      {
+        "id": "cap1_estopim",
+        "start": 0.65,
+        "rate": "+6%",
+        "text": "Julho de 1870. Em Ems, perto do Reno, o embaixador francês exige do rei Guilherme da Prússia uma promessa: nenhum parente seu no trono da Espanha. O rei recusa e envia um telegrama ao seu chanceler."
+      },
+      {
+        "id": "cap2_virada",
+        "gapBefore": 0.48,
+        "rate": "+6%",
+        "text": "O chanceler, Otto von Bismarck, corta o texto para soar como insulto e o entrega aos jornais. Em Paris, Napoleão Terceiro morde a isca e declara guerra. Era a armadilha perfeita para unir os estados alemães, que logo se reuniram ao longo do Reno."
+      },
+      {
+        "id": "cap3_invasao",
+        "gapBefore": 0.48,
+        "rate": "+6%",
+        "text": "Dali, três exércitos alemães cruzaram a fronteira em agosto. No sul, avançaram pela Alsácia e venceram em Wörth. Mais ao norte, romperam em Spicheren e empurraram os franceses até Metz, onde um exército inteiro ficou cercado."
+      },
+      {
+        "id": "cap4_sedan",
+        "gapBefore": 0.48,
+        "rate": "+6%",
+        "text": "De Metz, o olhar segue para oeste. Para salvar a cidade, um segundo exército francês partiu de Châlons rumo ao norte. Os alemães giraram e o encurralaram em Sedan. Em 2 de setembro, o próprio Napoleão Terceiro se rendeu."
+      },
+      {
+        "id": "cap5_cerco_paris",
+        "gapBefore": 0.48,
+        "rate": "+6%",
+        "text": "De Sedan, o caminho estava aberto. Os alemães desceram pelo vale do Marne e, em 19 de setembro, cercaram Paris. A cidade, agora uma república, resistiu, e o ministro Léon Gambetta escapou de balão rumo a Tours."
+      },
+      {
+        "id": "cap6_impacto",
+        "gapBefore": 0.48,
+        "rate": "+6%",
+        "text": "Foram quatro meses de fome e bombardeio. Em janeiro de 1871, ali ao lado, em Versalhes, Guilherme foi proclamado imperador da Alemanha. Dias depois, Paris capitulou. A guerra matou cerca de 180 mil soldados."
+      },
+      {
+        "id": "cap7_conclusao",
+        "gapBefore": 0.48,
+        "rate": "+6%",
+        "text": "A paz veio do outro lado do Reno, em Frankfurt: a França perdeu a Alsácia e parte da Lorena e pagou cinco bilhões de francos. Assim nasceu o Império Alemão, e com ele um rancor que, 43 anos depois, ajudaria a incendiar a Primeira Guerra Mundial. Siga o canal para mais grandes guerras explicadas no mapa."
+      }
+    ],
+    "audioFile": "assets/audio/guerra_franco_prussiana_narration.mp3",
+    "mixAudioFile": "assets/audio/guerra_franco_prussiana_mix.mp3",
+    "voiceEnd": 113.186,
+    "wordTimings": [
+      {
+        "word": "Julho",
+        "start": 0.747,
+        "end": 1.136
+      },
+      {
+        "word": "de",
+        "start": 1.148,
+        "end": 1.254
+      },
+      {
+        "word": "1870",
+        "start": 1.266,
+        "end": 2.646
+      },
+      {
+        "word": "Em",
+        "start": 3.457,
+        "end": 3.645
+      },
+      {
+        "word": "Ems",
+        "start": 3.657,
+        "end": 3.94
+      },
+      {
+        "word": "perto",
+        "start": 4.211,
+        "end": 4.53
+      },
+      {
+        "word": "do",
+        "start": 4.542,
+        "end": 4.612
+      },
+      {
+        "word": "Reno",
+        "start": 4.624,
+        "end": 4.942
+      },
+      {
+        "word": "o",
+        "start": 5.178,
+        "end": 5.261
+      },
+      {
+        "word": "embaixador",
+        "start": 5.273,
+        "end": 5.862
+      },
+      {
+        "word": "francês",
+        "start": 5.874,
+        "end": 6.24
+      },
+      {
+        "word": "exige",
+        "start": 6.251,
+        "end": 6.617
+      },
+      {
+        "word": "do",
+        "start": 6.629,
+        "end": 6.723
+      },
+      {
+        "word": "rei",
+        "start": 6.735,
+        "end": 6.912
+      },
+      {
+        "word": "Guilherme",
+        "start": 6.924,
+        "end": 7.372
+      },
+      {
+        "word": "da",
+        "start": 7.384,
+        "end": 7.49
+      },
+      {
+        "word": "Prússia",
+        "start": 7.501,
+        "end": 7.784
+      },
+      {
+        "word": "uma",
+        "start": 7.796,
+        "end": 7.914
+      },
+      {
+        "word": "promessa",
+        "start": 7.926,
+        "end": 8.445
+      },
+      {
+        "word": "nenhum",
+        "start": 8.645,
+        "end": 9.023
+      },
+      {
+        "word": "parente",
+        "start": 9.034,
+        "end": 9.412
+      },
+      {
+        "word": "seu",
+        "start": 9.424,
+        "end": 9.6
+      },
+      {
+        "word": "no",
+        "start": 9.612,
+        "end": 9.73
+      },
+      {
+        "word": "trono",
+        "start": 9.742,
+        "end": 10.025
+      },
+      {
+        "word": "da",
+        "start": 10.037,
+        "end": 10.119
+      },
+      {
+        "word": "Espanha",
+        "start": 10.131,
+        "end": 10.591
+      },
+      {
+        "word": "O",
+        "start": 11.405,
+        "end": 11.511
+      },
+      {
+        "word": "rei",
+        "start": 11.523,
+        "end": 11.723
+      },
+      {
+        "word": "recusa",
+        "start": 11.735,
+        "end": 12.207
+      },
+      {
+        "word": "e",
+        "start": 12.218,
+        "end": 12.242
+      },
+      {
+        "word": "envia",
+        "start": 12.254,
+        "end": 12.56
+      },
+      {
+        "word": "um",
+        "start": 12.572,
+        "end": 12.619
+      },
+      {
+        "word": "telegrama",
+        "start": 12.631,
+        "end": 13.115
+      },
+      {
+        "word": "ao",
+        "start": 13.126,
+        "end": 13.221
+      },
+      {
+        "word": "seu",
+        "start": 13.233,
+        "end": 13.398
+      },
+      {
+        "word": "chanceler",
+        "start": 13.409,
+        "end": 13.987
+      },
+      {
+        "word": "O",
+        "start": 14.782,
+        "end": 14.888
+      },
+      {
+        "word": "chanceler",
+        "start": 14.9,
+        "end": 15.513
+      },
+      {
+        "word": "Otto",
+        "start": 15.726,
+        "end": 15.997
+      },
+      {
+        "word": "von",
+        "start": 16.009,
+        "end": 16.162
+      },
+      {
+        "word": "Bismarck",
+        "start": 16.174,
+        "end": 16.728
+      },
+      {
+        "word": "corta",
+        "start": 16.964,
+        "end": 17.294
+      },
+      {
+        "word": "o",
+        "start": 17.306,
+        "end": 17.365
+      },
+      {
+        "word": "texto",
+        "start": 17.377,
+        "end": 17.719
+      },
+      {
+        "word": "para",
+        "start": 17.73,
+        "end": 17.895
+      },
+      {
+        "word": "soar",
+        "start": 17.907,
+        "end": 18.249
+      },
+      {
+        "word": "como",
+        "start": 18.261,
+        "end": 18.473
+      },
+      {
+        "word": "insulto",
+        "start": 18.485,
+        "end": 19.004
+      },
+      {
+        "word": "e",
+        "start": 19.016,
+        "end": 19.075
+      },
+      {
+        "word": "o",
+        "start": 19.086,
+        "end": 19.145
+      },
+      {
+        "word": "entrega",
+        "start": 19.157,
+        "end": 19.523
+      },
+      {
+        "word": "aos",
+        "start": 19.535,
+        "end": 19.641
+      },
+      {
+        "word": "jornais",
+        "start": 19.652,
+        "end": 20.218
+      },
+      {
+        "word": "Em",
+        "start": 21.029,
+        "end": 21.171
+      },
+      {
+        "word": "Paris",
+        "start": 21.183,
+        "end": 21.666
+      },
+      {
+        "word": "Napoleão",
+        "start": 21.819,
+        "end": 22.374
+      },
+      {
+        "word": "Terceiro",
+        "start": 22.385,
+        "end": 22.798
+      },
+      {
+        "word": "morde",
+        "start": 22.81,
+        "end": 23.14
+      },
+      {
+        "word": "a",
+        "start": 23.152,
+        "end": 23.246
+      },
+      {
+        "word": "isca",
+        "start": 23.258,
+        "end": 23.6
+      },
+      {
+        "word": "e",
+        "start": 23.612,
+        "end": 23.659
+      },
+      {
+        "word": "declara",
+        "start": 23.671,
+        "end": 24.084
+      },
+      {
+        "word": "guerra",
+        "start": 24.095,
+        "end": 24.473
+      },
+      {
+        "word": "Era",
+        "start": 25.286,
+        "end": 25.487
+      },
+      {
+        "word": "a",
+        "start": 25.499,
+        "end": 25.51
+      },
+      {
+        "word": "armadilha",
+        "start": 25.522,
+        "end": 26.041
+      },
+      {
+        "word": "perfeita",
+        "start": 26.053,
+        "end": 26.56
+      },
+      {
+        "word": "para",
+        "start": 26.572,
+        "end": 26.725
+      },
+      {
+        "word": "unir",
+        "start": 26.737,
+        "end": 26.961
+      },
+      {
+        "word": "os",
+        "start": 26.973,
+        "end": 27.008
+      },
+      {
+        "word": "estados",
+        "start": 27.02,
+        "end": 27.456
+      },
+      {
+        "word": "alemães",
+        "start": 27.468,
+        "end": 28.046
+      },
+      {
+        "word": "que",
+        "start": 28.258,
+        "end": 28.4
+      },
+      {
+        "word": "logo",
+        "start": 28.411,
+        "end": 28.801
+      },
+      {
+        "word": "se",
+        "start": 28.812,
+        "end": 28.907
+      },
+      {
+        "word": "reuniram",
+        "start": 28.918,
+        "end": 29.402
+      },
+      {
+        "word": "ao",
+        "start": 29.414,
+        "end": 29.496
+      },
+      {
+        "word": "longo",
+        "start": 29.508,
+        "end": 29.815
+      },
+      {
+        "word": "do",
+        "start": 29.827,
+        "end": 29.921
+      },
+      {
+        "word": "Reno",
+        "start": 29.933,
+        "end": 30.263
+      },
+      {
+        "word": "Dali",
+        "start": 30.996,
+        "end": 31.48
+      },
+      {
+        "word": "três",
+        "start": 31.645,
+        "end": 31.857
+      },
+      {
+        "word": "exércitos",
+        "start": 31.869,
+        "end": 32.423
+      },
+      {
+        "word": "alemães",
+        "start": 32.435,
+        "end": 32.954
+      },
+      {
+        "word": "cruzaram",
+        "start": 32.966,
+        "end": 33.484
+      },
+      {
+        "word": "a",
+        "start": 33.496,
+        "end": 33.543
+      },
+      {
+        "word": "fronteira",
+        "start": 33.555,
+        "end": 34.015
+      },
+      {
+        "word": "em",
+        "start": 34.027,
+        "end": 34.098
+      },
+      {
+        "word": "agosto",
+        "start": 34.109,
+        "end": 34.616
+      },
+      {
+        "word": "No",
+        "start": 35.427,
+        "end": 35.628
+      },
+      {
+        "word": "sul",
+        "start": 35.64,
+        "end": 35.982
+      },
+      {
+        "word": "avançaram",
+        "start": 36.276,
+        "end": 36.831
+      },
+      {
+        "word": "pela",
+        "start": 36.842,
+        "end": 36.984
+      },
+      {
+        "word": "Alsácia",
+        "start": 36.996,
+        "end": 37.55
+      },
+      {
+        "word": "e",
+        "start": 37.562,
+        "end": 37.609
+      },
+      {
+        "word": "venceram",
+        "start": 37.621,
+        "end": 38.116
+      },
+      {
+        "word": "em",
+        "start": 38.128,
+        "end": 38.21
+      },
+      {
+        "word": "Wörth",
+        "start": 38.222,
+        "end": 38.647
+      },
+      {
+        "word": "Mais",
+        "start": 39.46,
+        "end": 39.732
+      },
+      {
+        "word": "ao",
+        "start": 39.743,
+        "end": 39.885
+      },
+      {
+        "word": "norte",
+        "start": 39.897,
+        "end": 40.309
+      },
+      {
+        "word": "romperam",
+        "start": 40.569,
+        "end": 41.029
+      },
+      {
+        "word": "em",
+        "start": 41.041,
+        "end": 41.111
+      },
+      {
+        "word": "Spicheren",
+        "start": 41.123,
+        "end": 41.665
+      },
+      {
+        "word": "e",
+        "start": 41.677,
+        "end": 41.689
+      },
+      {
+        "word": "empurraram",
+        "start": 41.701,
+        "end": 42.208
+      },
+      {
+        "word": "os",
+        "start": 42.22,
+        "end": 42.302
+      },
+      {
+        "word": "franceses",
+        "start": 42.314,
+        "end": 42.774
+      },
+      {
+        "word": "até",
+        "start": 42.786,
+        "end": 43.045
+      },
+      {
+        "word": "Metz",
+        "start": 43.057,
+        "end": 43.493
+      },
+      {
+        "word": "onde",
+        "start": 43.729,
+        "end": 43.941
+      },
+      {
+        "word": "um",
+        "start": 43.953,
+        "end": 44.048
+      },
+      {
+        "word": "exército",
+        "start": 44.059,
+        "end": 44.507
+      },
+      {
+        "word": "inteiro",
+        "start": 44.519,
+        "end": 44.861
+      },
+      {
+        "word": "ficou",
+        "start": 44.873,
+        "end": 45.156
+      },
+      {
+        "word": "cercado",
+        "start": 45.168,
+        "end": 45.699
+      },
+      {
+        "word": "De",
+        "start": 46.443,
+        "end": 46.62
+      },
+      {
+        "word": "Metz",
+        "start": 46.632,
+        "end": 47.092
+      },
+      {
+        "word": "o",
+        "start": 47.387,
+        "end": 47.41
+      },
+      {
+        "word": "olhar",
+        "start": 47.422,
+        "end": 47.764
+      },
+      {
+        "word": "segue",
+        "start": 47.776,
+        "end": 48.153
+      },
+      {
+        "word": "para",
+        "start": 48.165,
+        "end": 48.342
+      },
+      {
+        "word": "oeste",
+        "start": 48.354,
+        "end": 48.802
+      },
+      {
+        "word": "Para",
+        "start": 49.613,
+        "end": 49.825
+      },
+      {
+        "word": "salvar",
+        "start": 49.837,
+        "end": 50.19
+      },
+      {
+        "word": "a",
+        "start": 50.202,
+        "end": 50.249
+      },
+      {
+        "word": "cidade",
+        "start": 50.261,
+        "end": 50.733
+      },
+      {
+        "word": "um",
+        "start": 50.957,
+        "end": 51.063
+      },
+      {
+        "word": "segundo",
+        "start": 51.075,
+        "end": 51.417
+      },
+      {
+        "word": "exército",
+        "start": 51.429,
+        "end": 51.912
+      },
+      {
+        "word": "francês",
+        "start": 51.924,
+        "end": 52.348
+      },
+      {
+        "word": "partiu",
+        "start": 52.36,
+        "end": 52.69
+      },
+      {
+        "word": "de",
+        "start": 52.702,
+        "end": 52.785
+      },
+      {
+        "word": "Châlons",
+        "start": 52.796,
+        "end": 53.186
+      },
+      {
+        "word": "rumo",
+        "start": 53.197,
+        "end": 53.457
+      },
+      {
+        "word": "ao",
+        "start": 53.469,
+        "end": 53.551
+      },
+      {
+        "word": "norte",
+        "start": 53.563,
+        "end": 54.011
+      },
+      {
+        "word": "Os",
+        "start": 54.825,
+        "end": 54.931
+      },
+      {
+        "word": "alemães",
+        "start": 54.943,
+        "end": 55.438
+      },
+      {
+        "word": "giraram",
+        "start": 55.45,
+        "end": 55.886
+      },
+      {
+        "word": "e",
+        "start": 55.898,
+        "end": 55.945
+      },
+      {
+        "word": "o",
+        "start": 55.957,
+        "end": 56.004
+      },
+      {
+        "word": "encurralaram",
+        "start": 56.016,
+        "end": 56.641
+      },
+      {
+        "word": "em",
+        "start": 56.653,
+        "end": 56.7
+      },
+      {
+        "word": "Sedan",
+        "start": 56.712,
+        "end": 57.065
+      },
+      {
+        "word": "Em",
+        "start": 57.879,
+        "end": 58.021
+      },
+      {
+        "word": "2",
+        "start": 58.032,
+        "end": 58.183
+      },
+      {
+        "word": "de",
+        "start": 58.183,
+        "end": 58.335
+      },
+      {
+        "word": "setembro",
+        "start": 58.335,
+        "end": 58.94
+      },
+      {
+        "word": "o",
+        "start": 59.188,
+        "end": 59.294
+      },
+      {
+        "word": "próprio",
+        "start": 59.306,
+        "end": 59.683
+      },
+      {
+        "word": "Napoleão",
+        "start": 59.695,
+        "end": 60.179
+      },
+      {
+        "word": "Terceiro",
+        "start": 60.19,
+        "end": 60.603
+      },
+      {
+        "word": "se",
+        "start": 60.615,
+        "end": 60.733
+      },
+      {
+        "word": "rendeu",
+        "start": 60.745,
+        "end": 61.204
+      },
+      {
+        "word": "De",
+        "start": 61.914,
+        "end": 62.091
+      },
+      {
+        "word": "Sedan",
+        "start": 62.103,
+        "end": 62.445
+      },
+      {
+        "word": "o",
+        "start": 62.74,
+        "end": 62.799
+      },
+      {
+        "word": "caminho",
+        "start": 62.81,
+        "end": 63.2
+      },
+      {
+        "word": "estava",
+        "start": 63.211,
+        "end": 63.518
+      },
+      {
+        "word": "aberto",
+        "start": 63.53,
+        "end": 63.954
+      },
+      {
+        "word": "Os",
+        "start": 64.765,
+        "end": 64.871
+      },
+      {
+        "word": "alemães",
+        "start": 64.883,
+        "end": 65.378
+      },
+      {
+        "word": "desceram",
+        "start": 65.39,
+        "end": 65.791
+      },
+      {
+        "word": "pelo",
+        "start": 65.803,
+        "end": 66.003
+      },
+      {
+        "word": "vale",
+        "start": 66.015,
+        "end": 66.275
+      },
+      {
+        "word": "do",
+        "start": 66.286,
+        "end": 66.392
+      },
+      {
+        "word": "Marne",
+        "start": 66.404,
+        "end": 66.841
+      },
+      {
+        "word": "e",
+        "start": 66.852,
+        "end": 66.947
+      },
+      {
+        "word": "em",
+        "start": 67.147,
+        "end": 67.253
+      },
+      {
+        "word": "19",
+        "start": 67.265,
+        "end": 67.456
+      },
+      {
+        "word": "de",
+        "start": 67.456,
+        "end": 67.646
+      },
+      {
+        "word": "setembro",
+        "start": 67.646,
+        "end": 68.409
+      },
+      {
+        "word": "cercaram",
+        "start": 68.668,
+        "end": 69.128
+      },
+      {
+        "word": "Paris",
+        "start": 69.14,
+        "end": 69.624
+      },
+      {
+        "word": "A",
+        "start": 70.437,
+        "end": 70.543
+      },
+      {
+        "word": "cidade",
+        "start": 70.555,
+        "end": 71.074
+      },
+      {
+        "word": "agora",
+        "start": 71.275,
+        "end": 71.581
+      },
+      {
+        "word": "uma",
+        "start": 71.593,
+        "end": 71.699
+      },
+      {
+        "word": "república",
+        "start": 71.711,
+        "end": 72.277
+      },
+      {
+        "word": "resistiu",
+        "start": 72.513,
+        "end": 73.138
+      },
+      {
+        "word": "e",
+        "start": 73.456,
+        "end": 73.539
+      },
+      {
+        "word": "o",
+        "start": 73.55,
+        "end": 73.586
+      },
+      {
+        "word": "ministro",
+        "start": 73.598,
+        "end": 74.01
+      },
+      {
+        "word": "Léon",
+        "start": 74.022,
+        "end": 74.293
+      },
+      {
+        "word": "Gambetta",
+        "start": 74.305,
+        "end": 74.718
+      },
+      {
+        "word": "escapou",
+        "start": 74.73,
+        "end": 75.143
+      },
+      {
+        "word": "de",
+        "start": 75.154,
+        "end": 75.237
+      },
+      {
+        "word": "balão",
+        "start": 75.249,
+        "end": 75.614
+      },
+      {
+        "word": "rumo",
+        "start": 75.626,
+        "end": 75.874
+      },
+      {
+        "word": "a",
+        "start": 75.885,
+        "end": 75.944
+      },
+      {
+        "word": "Tours",
+        "start": 75.956,
+        "end": 76.369
+      },
+      {
+        "word": "Foram",
+        "start": 77.085,
+        "end": 77.392
+      },
+      {
+        "word": "quatro",
+        "start": 77.404,
+        "end": 77.769
+      },
+      {
+        "word": "meses",
+        "start": 77.781,
+        "end": 78.099
+      },
+      {
+        "word": "de",
+        "start": 78.111,
+        "end": 78.205
+      },
+      {
+        "word": "fome",
+        "start": 78.217,
+        "end": 78.583
+      },
+      {
+        "word": "e",
+        "start": 78.595,
+        "end": 78.63
+      },
+      {
+        "word": "bombardeio",
+        "start": 78.642,
+        "end": 79.314
+      },
+      {
+        "word": "Em",
+        "start": 80.125,
+        "end": 80.266
+      },
+      {
+        "word": "janeiro",
+        "start": 80.278,
+        "end": 80.714
+      },
+      {
+        "word": "de",
+        "start": 80.726,
+        "end": 80.832
+      },
+      {
+        "word": "1871",
+        "start": 80.844,
+        "end": 82.224
+      },
+      {
+        "word": "ali",
+        "start": 82.53,
+        "end": 82.766
+      },
+      {
+        "word": "ao",
+        "start": 82.778,
+        "end": 82.896
+      },
+      {
+        "word": "lado",
+        "start": 82.908,
+        "end": 83.297
+      },
+      {
+        "word": "em",
+        "start": 83.556,
+        "end": 83.639
+      },
+      {
+        "word": "Versalhes",
+        "start": 83.651,
+        "end": 84.311
+      },
+      {
+        "word": "Guilherme",
+        "start": 84.5,
+        "end": 84.936
+      },
+      {
+        "word": "foi",
+        "start": 84.948,
+        "end": 85.078
+      },
+      {
+        "word": "proclamado",
+        "start": 85.089,
+        "end": 85.644
+      },
+      {
+        "word": "imperador",
+        "start": 85.655,
+        "end": 86.174
+      },
+      {
+        "word": "da",
+        "start": 86.186,
+        "end": 86.28
+      },
+      {
+        "word": "Alemanha",
+        "start": 86.292,
+        "end": 86.799
+      },
+      {
+        "word": "Dias",
+        "start": 87.613,
+        "end": 87.955
+      },
+      {
+        "word": "depois",
+        "start": 87.967,
+        "end": 88.438
+      },
+      {
+        "word": "Paris",
+        "start": 88.663,
+        "end": 89.005
+      },
+      {
+        "word": "capitulou",
+        "start": 89.016,
+        "end": 89.629
+      },
+      {
+        "word": "A",
+        "start": 90.443,
+        "end": 90.573
+      },
+      {
+        "word": "guerra",
+        "start": 90.585,
+        "end": 90.868
+      },
+      {
+        "word": "matou",
+        "start": 90.88,
+        "end": 91.21
+      },
+      {
+        "word": "cerca",
+        "start": 91.221,
+        "end": 91.575
+      },
+      {
+        "word": "de",
+        "start": 91.587,
+        "end": 91.693
+      },
+      {
+        "word": "180",
+        "start": 91.705,
+        "end": 92.183
+      },
+      {
+        "word": "mil",
+        "start": 92.183,
+        "end": 92.66
+      },
+      {
+        "word": "soldados",
+        "start": 92.672,
+        "end": 93.321
+      },
+      {
+        "word": "A",
+        "start": 94.048,
+        "end": 94.178
+      },
+      {
+        "word": "paz",
+        "start": 94.19,
+        "end": 94.473
+      },
+      {
+        "word": "veio",
+        "start": 94.484,
+        "end": 94.732
+      },
+      {
+        "word": "do",
+        "start": 94.744,
+        "end": 94.862
+      },
+      {
+        "word": "outro",
+        "start": 94.874,
+        "end": 95.145
+      },
+      {
+        "word": "lado",
+        "start": 95.157,
+        "end": 95.416
+      },
+      {
+        "word": "do",
+        "start": 95.428,
+        "end": 95.534
+      },
+      {
+        "word": "Reno",
+        "start": 95.546,
+        "end": 95.876
+      },
+      {
+        "word": "em",
+        "start": 96.076,
+        "end": 96.194
+      },
+      {
+        "word": "Frankfurt",
+        "start": 96.206,
+        "end": 96.914
+      },
+      {
+        "word": "a",
+        "start": 97.126,
+        "end": 97.209
+      },
+      {
+        "word": "França",
+        "start": 97.22,
+        "end": 97.657
+      },
+      {
+        "word": "perdeu",
+        "start": 97.668,
+        "end": 98.01
+      },
+      {
+        "word": "a",
+        "start": 98.022,
+        "end": 98.034
+      },
+      {
+        "word": "Alsácia",
+        "start": 98.046,
+        "end": 98.553
+      },
+      {
+        "word": "e",
+        "start": 98.565,
+        "end": 98.588
+      },
+      {
+        "word": "parte",
+        "start": 98.6,
+        "end": 98.918
+      },
+      {
+        "word": "da",
+        "start": 98.93,
+        "end": 98.989
+      },
+      {
+        "word": "Lorena",
+        "start": 99.001,
+        "end": 99.402
+      },
+      {
+        "word": "e",
+        "start": 99.414,
+        "end": 99.461
+      },
+      {
+        "word": "pagou",
+        "start": 99.473,
+        "end": 99.815
+      },
+      {
+        "word": "cinco",
+        "start": 99.826,
+        "end": 100.227
+      },
+      {
+        "word": "bilhões",
+        "start": 100.239,
+        "end": 100.699
+      },
+      {
+        "word": "de",
+        "start": 100.711,
+        "end": 100.805
+      },
+      {
+        "word": "francos",
+        "start": 100.817,
+        "end": 101.348
+      },
+      {
+        "word": "Assim",
+        "start": 102.159,
+        "end": 102.559
+      },
+      {
+        "word": "nasceu",
+        "start": 102.571,
+        "end": 102.925
+      },
+      {
+        "word": "o",
+        "start": 102.937,
+        "end": 102.96
+      },
+      {
+        "word": "Império",
+        "start": 102.972,
+        "end": 103.361
+      },
+      {
+        "word": "Alemão",
+        "start": 103.373,
+        "end": 103.751
+      },
+      {
+        "word": "e",
+        "start": 104.034,
+        "end": 104.116
+      },
+      {
+        "word": "com",
+        "start": 104.128,
+        "end": 104.34
+      },
+      {
+        "word": "ele",
+        "start": 104.352,
+        "end": 104.529
+      },
+      {
+        "word": "um",
+        "start": 104.541,
+        "end": 104.623
+      },
+      {
+        "word": "rancor",
+        "start": 104.635,
+        "end": 105.048
+      },
+      {
+        "word": "que",
+        "start": 105.059,
+        "end": 105.272
+      },
+      {
+        "word": "43",
+        "start": 105.519,
+        "end": 105.802
+      },
+      {
+        "word": "anos",
+        "start": 105.802,
+        "end": 106.368
+      },
+      {
+        "word": "depois",
+        "start": 106.38,
+        "end": 106.864
+      },
+      {
+        "word": "ajudaria",
+        "start": 107.076,
+        "end": 107.559
+      },
+      {
+        "word": "a",
+        "start": 107.571,
+        "end": 107.595
+      },
+      {
+        "word": "incendiar",
+        "start": 107.607,
+        "end": 108.114
+      },
+      {
+        "word": "a",
+        "start": 108.126,
+        "end": 108.173
+      },
+      {
+        "word": "Primeira",
+        "start": 108.184,
+        "end": 108.503
+      },
+      {
+        "word": "Guerra",
+        "start": 108.515,
+        "end": 108.762
+      },
+      {
+        "word": "Mundial",
+        "start": 108.774,
+        "end": 109.281
+      },
+      {
+        "word": "Siga",
+        "start": 110.095,
+        "end": 110.437
+      },
+      {
+        "word": "o",
+        "start": 110.449,
+        "end": 110.472
+      },
+      {
+        "word": "canal",
+        "start": 110.484,
+        "end": 110.85
+      },
+      {
+        "word": "para",
+        "start": 110.861,
+        "end": 111.015
+      },
+      {
+        "word": "mais",
+        "start": 111.026,
+        "end": 111.227
+      },
+      {
+        "word": "grandes",
+        "start": 111.239,
+        "end": 111.651
+      },
+      {
+        "word": "guerras",
+        "start": 111.663,
+        "end": 111.911
+      },
+      {
+        "word": "explicadas",
+        "start": 111.923,
+        "end": 112.583
+      },
+      {
+        "word": "no",
+        "start": 112.595,
+        "end": 112.666
+      },
+      {
+        "word": "mapa",
+        "start": 112.677,
+        "end": 113.031
+      }
+    ],
+    "segmentBounds": [
+      {
+        "id": "cap1_estopim",
+        "start": 0.65,
+        "speechStart": 0.747,
+        "speechEnd": 13.987,
+        "end": 14.205
+      },
+      {
+        "id": "cap2_virada",
+        "start": 14.685,
+        "speechStart": 14.782,
+        "speechEnd": 30.263,
+        "end": 30.419
+      },
+      {
+        "id": "cap3_invasao",
+        "start": 30.899,
+        "speechStart": 30.996,
+        "speechEnd": 45.699,
+        "end": 45.866
+      },
+      {
+        "id": "cap4_sedan",
+        "start": 46.346,
+        "speechStart": 46.443,
+        "speechEnd": 61.204,
+        "end": 61.337
+      },
+      {
+        "id": "cap5_cerco_paris",
+        "start": 61.817,
+        "speechStart": 61.914,
+        "speechEnd": 76.369,
+        "end": 76.508
+      },
+      {
+        "id": "cap6_impacto",
+        "start": 76.988,
+        "speechStart": 77.085,
+        "speechEnd": 93.321,
+        "end": 93.471
+      },
+      {
+        "id": "cap7_conclusao",
+        "start": 93.951,
+        "speechStart": 94.048,
+        "speechEnd": 113.031,
+        "end": 113.186
+      }
+    ]
+  },
+  "assets": {
+    "portraitCutout": "assets/otto_von_bismarck_cutout.png",
+    "portraitScale": 0.78,
+    "documentStamp": "DESPACHO DE EMS",
+    "documentTitle": "Telegrama de Ems — versão editada por Bismarck",
+    "documentExcerpt": "Sua Majestade o Rei recusou-se então a receber novamente o embaixador francês e mandou dizer-lhe, pelo ajudante de serviço, que nada mais tinha a lhe comunicar.",
+    "documentMeta": "Berlim · 13 de julho de 1870 · Divulgado à imprensa"
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 14.35,
+      "atlasHeader": "LINHAS DE FRONTEIRA · ATLAS DE GUERRA",
+      "regionLabel": "BAD EMS · PRÚSSIA",
+      "coordinates": "50°20′N · 7°43′E",
+      "bigYear": "1870",
+      "yearAppearAt": 1.27,
+      "caption": "Um telegrama, um insulto e uma guerra planejada.",
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "13 DE JULHO DE 1870",
+          "headline": "O Telegrama de Ems",
+          "sub": "Paris exige garantias sobre o trono espanhol",
+          "at": "cap1_estopim",
+          "phase": [
+            0.18,
+            0.92
+          ],
+          "x": 540,
+          "y": 385,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "start": 14.35,
+      "end": 30.75,
+      "initialTag": "O TELEGRAMA DE EMS",
+      "initialName": "INSULTO À FRANÇA",
+      "finalName": "ARMADILHA DE BISMARCK",
+      "transformAt": 16.95,
+      "highlightAt": 25.51,
+      "roleTag": "OTTO VON BISMARCK · CHANCELER DA PRÚSSIA"
+    },
+    "act3": {
+      "start": 30.75,
+      "end": 116.33,
+      "mapHeader": "FRENTE FRANCO-ALEMÃ · 1870–1871",
+      "mapTitle": "A invasão da França",
+      "legendAttacker": "Prússia e estados alemães",
+      "legendTerritory": "França ocupada",
+      "legendRoutes": "Avanço alemão",
+      "legendDashed": "Socorro francês / fuga de Gambetta",
+      "endCardAt": 108.5,
+      "holdSeconds": 2.6,
+      "finalTitle": "NASCE O IMPÉRIO ALEMÃO",
+      "finalSubtitle": "Do telegrama de Ems à paz de Frankfurt",
+      "endDocStamp": "TRATADO DE PAZ",
+      "endDocTitle": "Tratado de Frankfurt",
+      "endDocExcerpt": "A França renuncia, em favor do Império Alemão, a seus direitos sobre a Alsácia e parte da Lorena, e pagará uma indenização de cinco bilhões de francos.",
+      "endDocMeta": "Frankfurt am Main · 10 de maio de 1871",
+      "yearStart": 1870,
+      "yearEnd": 1871,
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "AGOSTO DE 1870",
+          "headline": "Metz cercada",
+          "sub": "Bazaine e cerca de 180 mil homens encurralados",
+          "at": "cap3_invasao",
+          "phase": [
+            0.7,
+            0.98
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        },
+        {
+          "style": "note",
+          "kicker": "2 DE SETEMBRO DE 1870",
+          "headline": "Napoleão III se rende",
+          "sub": "Mais de 100 mil prisioneiros em Sedan",
+          "at": "cap4_sedan",
+          "phase": [
+            0.68,
+            0.98
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": 0.012
+        },
+        {
+          "style": "note",
+          "kicker": "CERCO DE PARIS",
+          "headline": "Quatro meses isolada",
+          "sub": "Gambetta foge de balão para organizar a resistência em Tours",
+          "at": "cap5_cerco_paris",
+          "phase": [
+            0.52,
+            0.96
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        },
+        {
+          "style": "stat",
+          "kicker": "CUSTO HUMANO",
+          "headline": "~180 MIL SOLDADOS MORTOS",
+          "sub": "França e Alemanha · 1870–1871",
+          "at": "cap6_impacto",
+          "phase": [
+            0.7,
+            0.98
+          ],
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        },
+        {
+          "style": "note",
+          "kicker": "TRATADO DE FRANKFURT",
+          "headline": "5 bilhões de francos",
+          "sub": "Alsácia e norte da Lorena passam ao Império Alemão",
+          "at": "cap7_conclusao",
+          "phase": [
+            0.3,
+            0.72
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        }
+      ]
+    }
+  },
+  "map": {
+    "focusCountry": "France",
+    "projection": {
+      "minLon": -4,
+      "maxLon": 14,
+      "minLat": 43.5,
+      "maxLat": 54.5
+    },
+    "focusPoint": {
+      "lon": 7.73,
+      "lat": 50.33
+    },
+    "camera": {
+      "startLon": 8.05,
+      "startLat": 50.33,
+      "startZoom": 4.2,
+      "focusZoom": 2.4,
+      "act3StartLon": 7.8,
+      "act3StartLat": 49.4,
+      "act3StartZoom": 1.35,
+      "endLon": 5.4,
+      "endLat": 49.4,
+      "endZoom": 0.64
+    },
+    "geoJourney": [
+      "Bad Ems (perto do Reno)",
+      "Paris (declaração de guerra)",
+      "Reno / fronteira franco-alemã",
+      "Wissembourg e Wörth (Alsácia)",
+      "Spicheren",
+      "Metz",
+      "Châlons",
+      "Sedan",
+      "Vale do Marne",
+      "Paris",
+      "Tours",
+      "Versalhes",
+      "Frankfurt"
+    ],
+    "mountainBelts": [
+      {
+        "lon": 7.0,
+        "lat": 48.2,
+        "rx": 34,
+        "ry": 70,
+        "rot": 0.35,
+        "label": "Vosges"
+      },
+      {
+        "lon": 8.2,
+        "lat": 48.3,
+        "rx": 28,
+        "ry": 60,
+        "rot": 0.1,
+        "label": "Floresta Negra"
+      },
+      {
+        "lon": 5.4,
+        "lat": 50.0,
+        "rx": 70,
+        "ry": 26,
+        "rot": -0.25,
+        "label": "Ardenas"
+      },
+      {
+        "lon": 2.9,
+        "lat": 45.3,
+        "rx": 70,
+        "ry": 46,
+        "rot": 0.0,
+        "label": "Maciço Central"
+      },
+      {
+        "lon": 8.5,
+        "lat": 46.3,
+        "rx": 110,
+        "ry": 28,
+        "rot": -0.15,
+        "label": "Alpes"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "Rio Reno",
+        "lon": 8.0,
+        "lat": 48.9,
+        "size": 14,
+        "italic": true
+      },
+      {
+        "text": "Rio Mosela",
+        "lon": 6.45,
+        "lat": 49.45,
+        "size": 13,
+        "italic": true
+      },
+      {
+        "text": "Rio Marne",
+        "lon": 3.6,
+        "lat": 48.85,
+        "size": 13,
+        "italic": true
+      },
+      {
+        "text": "Canal da Mancha",
+        "lon": -1.6,
+        "lat": 50.1,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "Mar do Norte",
+        "lon": 4.0,
+        "lat": 53.4,
+        "size": 16,
+        "italic": true
+      },
+      {
+        "text": "FRANÇA",
+        "lon": 2.0,
+        "lat": 46.9,
+        "size": 20,
+        "italic": false
+      },
+      {
+        "text": "ALEMANHA",
+        "lon": 10.2,
+        "lat": 51.2,
+        "size": 20,
+        "italic": false
+      },
+      {
+        "text": "BÉLGICA",
+        "lon": 4.6,
+        "lat": 50.65,
+        "size": 13,
+        "italic": false
+      },
+      {
+        "text": "SUÍÇA",
+        "lon": 7.9,
+        "lat": 46.85,
+        "size": 13,
+        "italic": false
+      }
+    ],
+    "territories": [
+      {
+        "id": "t_alemanha",
+        "label": "Prússia e estados alemães",
+        "year": "1870",
+        "role": "attacker",
+        "revealDir": "fade",
+        "countries": [
+          "Germany"
+        ],
+        "at": "cap3_invasao",
+        "phase": [
+          0.0,
+          0.25
+        ]
+      },
+      {
+        "id": "t_alsacia_lorena_invadida",
+        "label": "Alsácia e Lorena invadidas",
+        "year": "ago. 1870",
+        "role": "attacked",
+        "revealDir": "west",
+        "at": "cap3_invasao",
+        "phase": [
+          0.4,
+          0.85
+        ],
+        "polygon": [
+          [
+            5.96,
+            49.45
+          ],
+          [
+            6.12,
+            49.49
+          ],
+          [
+            6.34,
+            49.45
+          ],
+          [
+            6.53,
+            49.39
+          ],
+          [
+            6.74,
+            49.16
+          ],
+          [
+            6.89,
+            49.21
+          ],
+          [
+            7.04,
+            49.11
+          ],
+          [
+            7.2,
+            49.11
+          ],
+          [
+            7.4,
+            49.15
+          ],
+          [
+            7.61,
+            49.06
+          ],
+          [
+            7.8,
+            49.04
+          ],
+          [
+            8.0,
+            49.01
+          ],
+          [
+            8.14,
+            48.89
+          ],
+          [
+            7.92,
+            48.7
+          ],
+          [
+            7.79,
+            48.55
+          ],
+          [
+            7.71,
+            48.28
+          ],
+          [
+            7.58,
+            48.06
+          ],
+          [
+            7.54,
+            47.77
+          ],
+          [
+            7.57,
+            47.61
+          ],
+          [
+            7.62,
+            47.59
+          ],
+          [
+            7.47,
+            47.51
+          ],
+          [
+            7.27,
+            47.43
+          ],
+          [
+            7.05,
+            47.49
+          ],
+          [
+            6.9,
+            47.39
+          ],
+          [
+            6.45,
+            47.7
+          ],
+          [
+            6.05,
+            48.15
+          ],
+          [
+            5.85,
+            48.65
+          ],
+          [
+            5.75,
+            49.12
+          ],
+          [
+            5.88,
+            49.38
+          ]
+        ]
+      },
+      {
+        "id": "t_ardenas_sedan",
+        "label": "Sedan e Ardenas",
+        "year": "set. 1870",
+        "role": "attacked",
+        "revealDir": "north",
+        "at": "cap4_sedan",
+        "phase": [
+          0.5,
+          0.85
+        ],
+        "polygon": [
+          [
+            4.18,
+            50.05
+          ],
+          [
+            4.37,
+            49.94
+          ],
+          [
+            4.55,
+            49.96
+          ],
+          [
+            4.71,
+            50.1
+          ],
+          [
+            4.79,
+            49.96
+          ],
+          [
+            4.87,
+            49.79
+          ],
+          [
+            5.06,
+            49.76
+          ],
+          [
+            5.22,
+            49.69
+          ],
+          [
+            5.43,
+            49.55
+          ],
+          [
+            5.61,
+            49.53
+          ],
+          [
+            5.79,
+            49.54
+          ],
+          [
+            5.96,
+            49.45
+          ],
+          [
+            6.12,
+            49.49
+          ],
+          [
+            5.85,
+            49.18
+          ],
+          [
+            5.35,
+            49.02
+          ],
+          [
+            4.8,
+            49.08
+          ],
+          [
+            4.38,
+            49.38
+          ],
+          [
+            4.18,
+            49.75
+          ]
+        ]
+      },
+      {
+        "id": "t_norte_ocupado",
+        "label": "Norte da França ocupado",
+        "year": "set. 1870",
+        "role": "attacked",
+        "revealDir": "west",
+        "at": "cap5_cerco_paris",
+        "phase": [
+          0.2,
+          0.55
+        ],
+        "polygon": [
+          [
+            1.55,
+            50.23
+          ],
+          [
+            1.58,
+            50.74
+          ],
+          [
+            1.67,
+            50.89
+          ],
+          [
+            1.91,
+            50.99
+          ],
+          [
+            2.45,
+            51.07
+          ],
+          [
+            2.6,
+            50.96
+          ],
+          [
+            2.76,
+            50.75
+          ],
+          [
+            2.92,
+            50.73
+          ],
+          [
+            3.11,
+            50.78
+          ],
+          [
+            3.23,
+            50.66
+          ],
+          [
+            3.32,
+            50.51
+          ],
+          [
+            3.48,
+            50.5
+          ],
+          [
+            3.67,
+            50.32
+          ],
+          [
+            3.86,
+            50.34
+          ],
+          [
+            4.04,
+            50.32
+          ],
+          [
+            4.17,
+            50.22
+          ],
+          [
+            4.18,
+            50.05
+          ],
+          [
+            4.37,
+            49.94
+          ],
+          [
+            4.55,
+            49.96
+          ],
+          [
+            4.45,
+            49.38
+          ],
+          [
+            4.15,
+            48.85
+          ],
+          [
+            3.55,
+            48.46
+          ],
+          [
+            2.75,
+            48.4
+          ],
+          [
+            2.05,
+            48.55
+          ],
+          [
+            1.62,
+            49.05
+          ],
+          [
+            1.5,
+            49.65
+          ]
+        ]
+      },
+      {
+        "id": "t_alsacia_lorena_anexada",
+        "label": "Alsácia-Lorena anexada",
+        "year": "1871",
+        "role": "attacker",
+        "revealDir": "west",
+        "at": "cap7_conclusao",
+        "phase": [
+          0.22,
+          0.6
+        ],
+        "polygon": [
+          [
+            5.96,
+            49.45
+          ],
+          [
+            6.12,
+            49.49
+          ],
+          [
+            6.34,
+            49.45
+          ],
+          [
+            6.53,
+            49.39
+          ],
+          [
+            6.74,
+            49.16
+          ],
+          [
+            6.89,
+            49.21
+          ],
+          [
+            7.04,
+            49.11
+          ],
+          [
+            7.2,
+            49.11
+          ],
+          [
+            7.4,
+            49.15
+          ],
+          [
+            7.61,
+            49.06
+          ],
+          [
+            7.8,
+            49.04
+          ],
+          [
+            8.0,
+            49.01
+          ],
+          [
+            8.14,
+            48.89
+          ],
+          [
+            7.92,
+            48.7
+          ],
+          [
+            7.79,
+            48.55
+          ],
+          [
+            7.71,
+            48.28
+          ],
+          [
+            7.58,
+            48.06
+          ],
+          [
+            7.54,
+            47.77
+          ],
+          [
+            7.57,
+            47.61
+          ],
+          [
+            7.62,
+            47.59
+          ],
+          [
+            7.47,
+            47.51
+          ],
+          [
+            7.27,
+            47.43
+          ],
+          [
+            7.05,
+            47.49
+          ],
+          [
+            6.9,
+            47.39
+          ],
+          [
+            6.86,
+            47.72
+          ],
+          [
+            6.9,
+            48.15
+          ],
+          [
+            6.76,
+            48.55
+          ],
+          [
+            6.36,
+            48.86
+          ],
+          [
+            6.02,
+            49.12
+          ],
+          [
+            5.92,
+            49.33
+          ]
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "r_alsacia",
+        "label": "3º Exército: Alsácia",
+        "style": "solid",
+        "points": [
+          [
+            8.15,
+            49.25
+          ],
+          [
+            7.95,
+            49.04
+          ],
+          [
+            7.75,
+            48.94
+          ],
+          [
+            7.37,
+            48.74
+          ],
+          [
+            6.85,
+            48.7
+          ],
+          [
+            6.18,
+            48.69
+          ]
+        ],
+        "at": "cap3_invasao",
+        "phase": [
+          0.18,
+          0.5
+        ]
+      },
+      {
+        "id": "r_metz",
+        "label": "1º e 2º Exércitos: Metz",
+        "style": "solid",
+        "points": [
+          [
+            7.25,
+            49.35
+          ],
+          [
+            6.99,
+            49.23
+          ],
+          [
+            6.9,
+            49.19
+          ],
+          [
+            6.6,
+            49.13
+          ],
+          [
+            6.18,
+            49.12
+          ]
+        ],
+        "at": "cap3_invasao",
+        "phase": [
+          0.45,
+          0.78
+        ]
+      },
+      {
+        "id": "r_macmahon",
+        "label": "Exército de MacMahon",
+        "style": "dashed",
+        "points": [
+          [
+            4.36,
+            48.96
+          ],
+          [
+            4.03,
+            49.26
+          ],
+          [
+            4.37,
+            49.51
+          ],
+          [
+            4.72,
+            49.4
+          ],
+          [
+            4.94,
+            49.7
+          ]
+        ],
+        "at": "cap4_sedan",
+        "phase": [
+          0.12,
+          0.42
+        ]
+      },
+      {
+        "id": "r_sedan",
+        "label": "Cerco de Sedan",
+        "style": "solid",
+        "points": [
+          [
+            6.18,
+            49.12
+          ],
+          [
+            5.75,
+            49.15
+          ],
+          [
+            5.38,
+            49.16
+          ],
+          [
+            5.19,
+            49.48
+          ],
+          [
+            5.07,
+            49.6
+          ],
+          [
+            4.94,
+            49.7
+          ]
+        ],
+        "at": "cap4_sedan",
+        "phase": [
+          0.35,
+          0.68
+        ]
+      },
+      {
+        "id": "r_paris",
+        "label": "Marcha sobre Paris",
+        "style": "solid",
+        "points": [
+          [
+            4.94,
+            49.7
+          ],
+          [
+            4.4,
+            49.5
+          ],
+          [
+            4.03,
+            49.26
+          ],
+          [
+            3.95,
+            49.04
+          ],
+          [
+            3.4,
+            49.05
+          ],
+          [
+            2.88,
+            48.96
+          ],
+          [
+            2.45,
+            48.88
+          ]
+        ],
+        "at": "cap5_cerco_paris",
+        "phase": [
+          0.08,
+          0.48
+        ]
+      },
+      {
+        "id": "r_balao",
+        "label": "Fuga de Gambetta de balão",
+        "style": "dashed",
+        "points": [
+          [
+            2.35,
+            48.86
+          ],
+          [
+            1.9,
+            48.5
+          ],
+          [
+            1.3,
+            47.95
+          ],
+          [
+            0.69,
+            47.39
+          ]
+        ],
+        "at": "cap5_cerco_paris",
+        "phase": [
+          0.72,
+          0.97
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "Ems",
+        "lon": 7.73,
+        "lat": 50.33,
+        "major": true,
+        "at": "cap1_estopim",
+        "phase": 0.15
+      },
+      {
+        "name": "Wörth",
+        "lon": 7.75,
+        "lat": 48.94,
+        "major": false,
+        "at": "cap3_invasao",
+        "phase": 0.38
+      },
+      {
+        "name": "Spicheren",
+        "lon": 6.97,
+        "lat": 49.19,
+        "major": false,
+        "at": "cap3_invasao",
+        "phase": 0.55
+      },
+      {
+        "name": "Metz",
+        "lon": 6.18,
+        "lat": 49.12,
+        "major": true,
+        "at": "cap3_invasao",
+        "phase": 0.72
+      },
+      {
+        "name": "Châlons",
+        "lon": 4.36,
+        "lat": 48.96,
+        "major": false,
+        "at": "cap4_sedan",
+        "phase": 0.32
+      },
+      {
+        "name": "Sedan",
+        "lon": 4.94,
+        "lat": 49.7,
+        "major": true,
+        "at": "cap4_sedan",
+        "phase": 0.55
+      },
+      {
+        "name": "Reims",
+        "lon": 4.03,
+        "lat": 49.26,
+        "major": false,
+        "at": "cap5_cerco_paris",
+        "phase": 0.2
+      },
+      {
+        "name": "Paris",
+        "lon": 2.35,
+        "lat": 48.86,
+        "major": true,
+        "at": "cap5_cerco_paris",
+        "phase": 0.45
+      },
+      {
+        "name": "Tours",
+        "lon": 0.69,
+        "lat": 47.39,
+        "major": false,
+        "at": "cap5_cerco_paris",
+        "phase": 0.92
+      },
+      {
+        "name": "Versalhes",
+        "lon": 2.13,
+        "lat": 48.8,
+        "major": true,
+        "at": "cap6_impacto",
+        "phase": 0.3
+      },
+      {
+        "name": "Frankfurt",
+        "lon": 8.68,
+        "lat": 50.11,
+        "major": true,
+        "at": "cap7_conclusao",
+        "phase": 0.12
+      }
+    ],
+    "cameraWaypoints": [
+      {
+        "at": "cap3_invasao",
+        "phase": 0.0,
+        "lon": 7.8,
+        "lat": 49.35,
+        "zoom": 1.3
+      },
+      {
+        "followRoute": "r_alsacia",
+        "zoom": 1.25
+      },
+      {
+        "at": "cap3_invasao",
+        "phase": 0.88,
+        "lon": 6.4,
+        "lat": 49.1,
+        "zoom": 1.2
+      },
+      {
+        "at": "cap4_sedan",
+        "phase": 0.18,
+        "lon": 5.3,
+        "lat": 49.25,
+        "zoom": 1.1
+      },
+      {
+        "followRoute": "r_sedan",
+        "zoom": 1.05
+      },
+      {
+        "at": "cap4_sedan",
+        "phase": 0.92,
+        "lon": 4.85,
+        "lat": 49.6,
+        "zoom": 1.0
+      },
+      {
+        "followRoute": "r_paris",
+        "zoom": 0.95
+      },
+      {
+        "at": "cap5_cerco_paris",
+        "phase": 0.92,
+        "lon": 1.9,
+        "lat": 48.3,
+        "zoom": 0.86
+      },
+      {
+        "at": "cap6_impacto",
+        "phase": 0.28,
+        "lon": 2.3,
+        "lat": 48.75,
+        "zoom": 0.84
+      },
+      {
+        "at": "cap6_impacto",
+        "phase": 0.88,
+        "lon": 4.6,
+        "lat": 49.2,
+        "zoom": 0.62
+      },
+      {
+        "at": "cap7_conclusao",
+        "phase": 0.3,
+        "lon": 5.4,
+        "lat": 49.4,
+        "zoom": 0.64
+      }
+    ],
+    "dataFile": "maps_world.js",
+    "homelandPolygon": [
+      [
+        7.4,
+        50.6
+      ],
+      [
+        8.1,
+        50.6
+      ],
+      [
+        8.1,
+        50.1
+      ],
+      [
+        7.4,
+        50.1
+      ]
+    ]
+  },
+  "sfxCues": [
+    {
+      "time": 0.55,
+      "type": "paper_slide",
+      "gain": 0.45
+    },
+    {
+      "time": 1.27,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 14.35,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 16.95,
+      "type": "pen_scratch",
+      "gain": 0.46
+    },
+    {
+      "time": 25.51,
+      "type": "highlighter_swipe",
+      "gain": 0.62
+    },
+    {
+      "time": 30.75,
+      "type": "camera_whoosh",
+      "gain": 0.52
+    },
+    {
+      "time": 33.58,
+      "type": "pen_scratch",
+      "gain": 0.45
+    },
+    {
+      "time": 37.63,
+      "type": "pen_scratch",
+      "gain": 0.45
+    },
+    {
+      "time": 41.37,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 46.34,
+      "type": "camera_whoosh",
+      "gain": 0.48
+    },
+    {
+      "time": 51.59,
+      "type": "pen_scratch",
+      "gain": 0.45
+    },
+    {
+      "time": 56.53,
+      "type": "stamp_tick",
+      "gain": 0.52
+    },
+    {
+      "time": 61.81,
+      "type": "camera_whoosh",
+      "gain": 0.48
+    },
+    {
+      "time": 62.99,
+      "type": "pen_scratch",
+      "gain": 0.46
+    },
+    {
+      "time": 69.45,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 76.98,
+      "type": "camera_whoosh",
+      "gain": 0.48
+    },
+    {
+      "time": 88.52,
+      "type": "stamp_tick",
+      "gain": 0.56
+    },
+    {
+      "time": 99.71,
+      "type": "stamp_tick",
+      "gain": 0.52
+    },
+    {
+      "time": 108.5,
+      "type": "paper_slide",
+      "gain": 0.55
+    }
+  ]
+}
