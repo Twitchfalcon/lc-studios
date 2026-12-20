@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-20T13:50:35",
-  "updatedAtLabel": "20/12/2026 às 13:50",
+  "updatedAt": "2026-12-20T14:19:55",
+  "updatedAtLabel": "20/12/2026 às 14:19",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-20T14:19:19",
-    "nextSyncLabel": "14:19",
+    "nextSyncAt": "2026-12-20T14:49:49",
+    "nextSyncLabel": "14:49",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 54374,
-    "followers": 171,
-    "likes": 2325,
+    "views": 54427,
+    "followers": 172,
+    "likes": 2326,
     "comments": 26,
     "onlineApis": 9
   },
@@ -39,11 +39,11 @@
       "queueLabel": "35/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "20/12/2026 às 13:49",
+        "collectedAt": "20/12/2026 às 14:19",
         "totals": {
-          "followers": 100,
-          "views": 19624,
-          "likes": 992,
+          "followers": 101,
+          "views": 19668,
+          "likes": 993,
           "comments": 10,
           "posts": 62,
           "onlineCount": 3,
@@ -56,8 +56,8 @@
             "statusLabel": "API Online",
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
-            "followers": 23,
-            "views": 6875,
+            "followers": 24,
+            "views": 6884,
             "likes": 266,
             "comments": 0,
             "posts": 35,
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "20/12/2026 13:49",
-            "apiOkAt": "2026-12-20T13:50:09"
+            "syncedAt": "20/12/2026 14:19",
+            "apiOkAt": "2026-12-20T14:19:52"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,8 +127,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 61,
-            "views": 11098,
-            "likes": 584,
+            "views": 11133,
+            "likes": 585,
             "comments": 4,
             "posts": 18,
             "topContent": [
@@ -136,7 +136,7 @@
                 "id": "18197380183395122",
                 "title": "📍 No início do século XIII, as estepes da Mongólia eram fragmentadas por tribos nômades em",
                 "publishedAt": "2026-12-05",
-                "views": 1443,
+                "views": 1444,
                 "likes": 91,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DgjSPnuBRZR/"
@@ -163,7 +163,7 @@
                 "id": "18384552667214311",
                 "title": "Em 334 a.C., um jovem rei macedônio de apenas 22 anos cruzou o Estreito de Dardanelos à fr",
                 "publishedAt": "2026-12-06",
-                "views": 1204,
+                "views": 1205,
                 "likes": 70,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DgnJEvmADnO/"
@@ -181,22 +181,15 @@
                 "id": "17915150988301602",
                 "title": "Em 1337, a disputa pela coroa francesa e por territórios estratégicos como a Aquitânia e F",
                 "publishedAt": "2026-12-07",
-                "views": 1158,
+                "views": 1159,
                 "likes": 38,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DgpZEBeTiHE/"
               }
             ],
             "note": "",
-            "syncedAt": "20/12/2026 13:49",
-            "apiOkAt": "2026-12-20T13:50:09",
-            "publicCheck": {
-              "followers": 57,
-              "likes": null,
-              "posts": 18,
-              "views": null,
-              "checkedAt": "20/12/2026 13:50"
-            }
+            "syncedAt": "20/12/2026 14:19",
+            "apiOkAt": "2026-12-20T14:19:52"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -272,15 +265,8 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "20/12/2026 13:49",
-            "apiOkAt": "2026-12-20T13:50:09",
-            "publicCheck": {
-              "followers": 16,
-              "likes": 142,
-              "posts": 9,
-              "views": null,
-              "checkedAt": "20/12/2026 13:50"
-            }
+            "syncedAt": "20/12/2026 14:19",
+            "apiOkAt": "2026-12-20T14:19:52"
           }
         }
       },
@@ -332,10 +318,10 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "20/12/2026 às 13:49",
+        "collectedAt": "20/12/2026 às 14:19",
         "totals": {
           "followers": 40,
-          "views": 25505,
+          "views": 25510,
           "likes": 1030,
           "comments": 13,
           "posts": 25,
@@ -350,7 +336,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 34,
-            "views": 15549,
+            "views": 15551,
             "likes": 390,
             "comments": 8,
             "posts": 11,
@@ -410,8 +396,8 @@
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
               }
             ],
-            "syncedAt": "20/12/2026 13:49",
-            "apiOkAt": "2026-12-20T13:50:09"
+            "syncedAt": "20/12/2026 14:19",
+            "apiOkAt": "2026-12-20T14:19:52"
           },
           "instagram": {
             "platform": "instagram",
@@ -420,7 +406,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 4,
-            "views": 9033,
+            "views": 9036,
             "likes": 598,
             "comments": 2,
             "posts": 11,
@@ -481,15 +467,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "20/12/2026 13:49",
-            "apiOkAt": "2026-12-20T13:50:09",
-            "publicCheck": {
-              "followers": 4,
-              "likes": null,
-              "posts": 11,
-              "views": null,
-              "checkedAt": "20/12/2026 13:50"
-            }
+            "syncedAt": "20/12/2026 14:19",
+            "apiOkAt": "2026-12-20T14:19:52"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -535,15 +514,8 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "20/12/2026 13:49",
-            "apiOkAt": "2026-12-20T13:50:09",
-            "publicCheck": {
-              "followers": 2,
-              "likes": 42,
-              "posts": 3,
-              "views": null,
-              "checkedAt": "20/12/2026 13:50"
-            }
+            "syncedAt": "20/12/2026 14:19",
+            "apiOkAt": "2026-12-20T14:19:52"
           }
         }
       },
@@ -600,10 +572,10 @@
       "queueTotal": 21,
       "queueLabel": "9/21 dez (1/dia)",
       "social": {
-        "collectedAt": "20/12/2026 às 13:50",
+        "collectedAt": "20/12/2026 às 14:19",
         "totals": {
           "followers": 31,
-          "views": 9245,
+          "views": 9249,
           "likes": 303,
           "comments": 3,
           "posts": 17,
@@ -681,7 +653,7 @@
             "syncedAt": "20/12/2026 11:19",
             "apiOkAt": "2026-12-20T11:19:57",
             "stale": true,
-            "note": "A API falhou às 13:50; mostrando os números da última leitura (11:19). Motivo: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+            "note": "A API falhou às 14:19; mostrando os números da última leitura (11:19). Motivo: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
           },
           "instagram": {
             "platform": "instagram",
@@ -690,7 +662,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 9,
-            "views": 2306,
+            "views": 2310,
             "likes": 110,
             "comments": 0,
             "posts": 8,
@@ -726,7 +698,7 @@
                 "id": "18042464723854915",
                 "title": "🖍️ Como aprender qualquer tema em 4 passos (Técnica Feynman)",
                 "publishedAt": "2026-12-20",
-                "views": 147,
+                "views": 151,
                 "likes": 9,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhK3IcGSRC3/"
@@ -751,8 +723,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "20/12/2026 13:50",
-            "apiOkAt": "2026-12-20T13:50:09"
+            "syncedAt": "20/12/2026 14:19",
+            "apiOkAt": "2026-12-20T14:19:52"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -778,8 +750,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "20/12/2026 13:50",
-            "apiOkAt": "2026-12-20T13:50:09"
+            "syncedAt": "20/12/2026 14:19",
+            "apiOkAt": "2026-12-20T14:19:52"
           }
         }
       },
