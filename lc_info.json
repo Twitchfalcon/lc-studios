@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-20T00:50:17",
-  "updatedAtLabel": "20/12/2026 às 00:50",
+  "updatedAt": "2026-12-20T08:51:08",
+  "updatedAtLabel": "20/12/2026 às 08:51",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-20T01:19:19",
-    "nextSyncLabel": "01:19",
+    "nextSyncAt": "2026-12-20T09:19:19",
+    "nextSyncLabel": "09:19",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,11 +17,11 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 51889,
-    "followers": 160,
-    "likes": 2209,
-    "comments": 23,
-    "onlineApis": 9
+    "views": 45714,
+    "followers": 141,
+    "likes": 1972,
+    "comments": 25,
+    "onlineApis": 8
   },
   "channels": [
     {
@@ -39,86 +39,22 @@
       "queueLabel": "34/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "20/12/2026 às 00:49",
+        "collectedAt": "20/12/2026 às 08:50",
         "totals": {
-          "followers": 95,
-          "views": 19042,
-          "likes": 950,
-          "comments": 7,
-          "posts": 60,
-          "onlineCount": 3,
+          "followers": 74,
+          "views": 12472,
+          "likes": 708,
+          "comments": 9,
+          "posts": 26,
+          "onlineCount": 2,
           "publicCount": 0
         },
         "platforms": {
           "youtube": {
             "platform": "youtube",
-            "status": "online",
-            "statusLabel": "API Online",
-            "accountName": "Linhas de Fronteira",
-            "handle": "@linhasdefronteira",
-            "followers": 22,
-            "views": 6671,
-            "likes": 254,
-            "comments": 0,
-            "posts": 34,
-            "topContent": [
-              {
-                "id": "UKFdnnggwxI",
-                "title": "Como surgiu o Império Português",
-                "publishedAt": "2026-12-11",
-                "views": 1014,
-                "likes": 12,
-                "comments": 0,
-                "url": "https://www.youtube.com/watch?v=UKFdnnggwxI"
-              },
-              {
-                "id": "wwCfsng_zIo",
-                "title": "Como foi a dissolução da União Soviética",
-                "publishedAt": "2026-12-09",
-                "views": 485,
-                "likes": 10,
-                "comments": 0,
-                "url": "https://www.youtube.com/watch?v=wwCfsng_zIo"
-              },
-              {
-                "id": "HFCbrO4IiXs",
-                "title": "Segunda Guerra Mundial (1939-1945)",
-                "publishedAt": "2026-12-04",
-                "views": 426,
-                "likes": 16,
-                "comments": 0,
-                "url": "https://www.youtube.com/watch?v=HFCbrO4IiXs"
-              },
-              {
-                "id": "x8ZeIDHo1g0",
-                "title": "Por que Portugal não faz parte da Espanha?",
-                "publishedAt": "2026-12-10",
-                "views": 346,
-                "likes": 13,
-                "comments": 0,
-                "url": "https://www.youtube.com/watch?v=x8ZeIDHo1g0"
-              },
-              {
-                "id": "rT9Ya3xyYBY",
-                "title": "Primeira Guerra Mundial (1914-1918) #curiosidades #guerra #primeiraguerramundial",
-                "publishedAt": "2026-12-04",
-                "views": 343,
-                "likes": 12,
-                "comments": 0,
-                "url": "https://www.youtube.com/watch?v=rT9Ya3xyYBY"
-              },
-              {
-                "id": "pTXiKO31Vi4",
-                "title": "Como surgiu o Império Romano",
-                "publishedAt": "2026-12-06",
-                "views": 341,
-                "likes": 20,
-                "comments": 0,
-                "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
-              }
-            ],
-            "syncedAt": "20/12/2026 00:49",
-            "apiOkAt": "2026-12-20T00:49:52"
+            "status": "error",
+            "statusLabel": "Erro na API",
+            "note": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
           },
           "instagram": {
             "platform": "instagram",
@@ -126,17 +62,17 @@
             "statusLabel": "API Online",
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
-            "followers": 57,
-            "views": 10723,
-            "likes": 554,
-            "comments": 1,
+            "followers": 58,
+            "views": 10823,
+            "likes": 566,
+            "comments": 3,
             "posts": 17,
             "topContent": [
               {
                 "id": "18197380183395122",
                 "title": "📍 No início do século XIII, as estepes da Mongólia eram fragmentadas por tribos nômades em",
                 "publishedAt": "2026-12-05",
-                "views": 1442,
+                "views": 1443,
                 "likes": 91,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DgjSPnuBRZR/"
@@ -145,7 +81,7 @@
                 "id": "17897978889436210",
                 "title": "📍 Em 1803, a Europa mergulhou em doze anos de conflitos que mudaram para sempre o mapa do ",
                 "publishedAt": "2026-12-05",
-                "views": 1329,
+                "views": 1331,
                 "likes": 72,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DgkmefOPZSJ/"
@@ -154,16 +90,16 @@
                 "id": "18020025089987513",
                 "title": "📍 A maior ilha do mundo fica na América do Norte, mas faz parte de um pequeno reino europe",
                 "publishedAt": "2026-12-12",
-                "views": 1285,
-                "likes": 58,
-                "comments": 1,
+                "views": 1292,
+                "likes": 59,
+                "comments": 3,
                 "url": "https://www.instagram.com/reel/Dg2o1bePidh/"
               },
               {
                 "id": "18384552667214311",
                 "title": "Em 334 a.C., um jovem rei macedônio de apenas 22 anos cruzou o Estreito de Dardanelos à fr",
                 "publishedAt": "2026-12-06",
-                "views": 1202,
+                "views": 1204,
                 "likes": 70,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DgnJEvmADnO/"
@@ -172,8 +108,8 @@
                 "id": "18142975192647082",
                 "title": "Em 1954, o Vietnã foi dividido no Paralelo 17 entre um Norte comunista liderado por Ho Chi",
                 "publishedAt": "2026-12-08",
-                "views": 1190,
-                "likes": 51,
+                "views": 1191,
+                "likes": 52,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dgr_MyLBSu7/"
               },
@@ -181,21 +117,21 @@
                 "id": "17915150988301602",
                 "title": "Em 1337, a disputa pela coroa francesa e por territórios estratégicos como a Aquitânia e F",
                 "publishedAt": "2026-12-07",
-                "views": 1156,
+                "views": 1158,
                 "likes": 38,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DgpZEBeTiHE/"
               }
             ],
             "note": "",
-            "syncedAt": "20/12/2026 00:49",
-            "apiOkAt": "2026-12-20T00:49:52",
+            "syncedAt": "20/12/2026 08:50",
+            "apiOkAt": "2026-12-20T08:50:40",
             "publicCheck": {
               "followers": 55,
               "likes": null,
               "posts": 17,
               "views": null,
-              "checkedAt": "20/12/2026 00:50"
+              "checkedAt": "20/12/2026 08:51"
             }
           },
           "tiktok": {
@@ -205,7 +141,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 16,
-            "views": 1648,
+            "views": 1649,
             "likes": 142,
             "comments": 6,
             "shares": 1,
@@ -272,14 +208,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "20/12/2026 00:49",
-            "apiOkAt": "2026-12-20T00:49:52",
+            "syncedAt": "20/12/2026 08:50",
+            "apiOkAt": "2026-12-20T08:50:40",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "20/12/2026 00:50"
+              "checkedAt": "20/12/2026 08:51"
             }
           }
         }
@@ -332,11 +268,11 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "20/12/2026 às 00:49",
+        "collectedAt": "20/12/2026 às 08:50",
         "totals": {
           "followers": 37,
-          "views": 24312,
-          "likes": 977,
+          "views": 24348,
+          "likes": 979,
           "comments": 13,
           "posts": 23,
           "onlineCount": 3,
@@ -350,7 +286,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 31,
-            "views": 14726,
+            "views": 14730,
             "likes": 366,
             "comments": 8,
             "posts": 10,
@@ -377,7 +313,7 @@
                 "id": "0Ygu2yL1uCA",
                 "title": "Como a girafa bebe água sem desmaiar? #shorts #curiosidades #girafa #natureza #animais #ciencia",
                 "publishedAt": "2026-12-17",
-                "views": 1368,
+                "views": 1369,
                 "likes": 35,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=0Ygu2yL1uCA"
@@ -410,8 +346,8 @@
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
               }
             ],
-            "syncedAt": "20/12/2026 00:49",
-            "apiOkAt": "2026-12-20T00:49:52"
+            "syncedAt": "20/12/2026 08:50",
+            "apiOkAt": "2026-12-20T08:50:40"
           },
           "instagram": {
             "platform": "instagram",
@@ -420,8 +356,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 4,
-            "views": 8663,
-            "likes": 569,
+            "views": 8695,
+            "likes": 571,
             "comments": 2,
             "posts": 10,
             "topContent": [
@@ -474,21 +410,21 @@
                 "id": "18164254546512180",
                 "title": "📄 Por que o céu é azul se a luz do Sol é branca?",
                 "publishedAt": "2026-12-19",
-                "views": 1231,
-                "likes": 113,
+                "views": 1263,
+                "likes": 115,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/DhITlkCoCAI/"
               }
             ],
             "note": "",
-            "syncedAt": "20/12/2026 00:49",
-            "apiOkAt": "2026-12-20T00:49:52",
+            "syncedAt": "20/12/2026 08:50",
+            "apiOkAt": "2026-12-20T08:50:40",
             "publicCheck": {
               "followers": 4,
               "likes": null,
               "posts": 10,
               "views": null,
-              "checkedAt": "20/12/2026 00:50"
+              "checkedAt": "20/12/2026 08:51"
             }
           },
           "tiktok": {
@@ -535,14 +471,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "20/12/2026 00:49",
-            "apiOkAt": "2026-12-20T00:49:52",
+            "syncedAt": "20/12/2026 08:50",
+            "apiOkAt": "2026-12-20T08:50:40",
             "publicCheck": {
               "followers": 2,
               "likes": 42,
               "posts": 3,
               "views": null,
-              "checkedAt": "20/12/2026 00:50"
+              "checkedAt": "20/12/2026 08:51"
             }
           }
         }
@@ -600,11 +536,11 @@
       "queueTotal": 21,
       "queueLabel": "8/21 dez (1/dia)",
       "social": {
-        "collectedAt": "20/12/2026 às 00:49",
+        "collectedAt": "20/12/2026 às 08:50",
         "totals": {
-          "followers": 28,
-          "views": 8535,
-          "likes": 282,
+          "followers": 30,
+          "views": 8894,
+          "likes": 285,
           "comments": 3,
           "posts": 15,
           "onlineCount": 3,
@@ -617,9 +553,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 17,
-            "views": 6386,
-            "likes": 179,
+            "followers": 19,
+            "views": 6741,
+            "likes": 182,
             "comments": 3,
             "posts": 7,
             "topContent": [
@@ -627,7 +563,7 @@
                 "id": "zCBhk4SPGaQ",
                 "title": "Nova Escala 5x2: o que muda no trabalho e no salário? #shorts #escala5x2 #fatosnalousa",
                 "publishedAt": "2026-12-17",
-                "views": 1864,
+                "views": 1869,
                 "likes": 37,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=zCBhk4SPGaQ"
@@ -636,7 +572,7 @@
                 "id": "cd-A0jyPSbs",
                 "title": "Por que você esquece quase tudo em 24 horas? (Curva de Ebbinghaus) #shorts",
                 "publishedAt": "2026-12-14",
-                "views": 1260,
+                "views": 1261,
                 "likes": 44,
                 "comments": 1,
                 "url": "https://www.youtube.com/watch?v=cd-A0jyPSbs"
@@ -654,8 +590,8 @@
                 "id": "CBXdMLajjeE",
                 "title": "Por que ter 20 opções paralisa você? #shorts #fatosnalousa #psicologia",
                 "publishedAt": "2026-12-19",
-                "views": 823,
-                "likes": 24,
+                "views": 1116,
+                "likes": 25,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=CBXdMLajjeE"
               },
@@ -663,7 +599,7 @@
                 "id": "Zdqh2XzFW7Q",
                 "title": "Por que sua mente trava no que não terminou? #shorts #fatosnalousa #psicologia",
                 "publishedAt": "2026-12-16",
-                "views": 634,
+                "views": 635,
                 "likes": 12,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=Zdqh2XzFW7Q"
@@ -672,14 +608,14 @@
                 "id": "qKY1A7Lyu-A",
                 "title": "Regra 80/20: por que poucas ações rendem quase tudo #shorts #pareto #fatosnalousa",
                 "publishedAt": "2026-12-18",
-                "views": 558,
-                "likes": 14,
+                "views": 609,
+                "likes": 16,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=qKY1A7Lyu-A"
               }
             ],
-            "syncedAt": "20/12/2026 00:49",
-            "apiOkAt": "2026-12-20T00:49:52"
+            "syncedAt": "20/12/2026 08:50",
+            "apiOkAt": "2026-12-20T08:50:40"
           },
           "instagram": {
             "platform": "instagram",
@@ -688,7 +624,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 9,
-            "views": 2145,
+            "views": 2149,
             "likes": 100,
             "comments": 0,
             "posts": 7,
@@ -697,7 +633,7 @@
                 "id": "18139125103783183",
                 "title": "🖍️ Por que ter 20 opções paralisa você?",
                 "publishedAt": "2026-12-19",
-                "views": 1245,
+                "views": 1246,
                 "likes": 50,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhIR1q1NHDS/"
@@ -742,15 +678,15 @@
                 "id": "17983651026177381",
                 "title": "🖍️ Nova Escala 5x2: o que muda no trabalho e no salário?",
                 "publishedAt": "2026-12-17",
-                "views": 108,
+                "views": 110,
                 "likes": 5,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhDIWTRTLBv/"
               }
             ],
             "note": "",
-            "syncedAt": "20/12/2026 00:49",
-            "apiOkAt": "2026-12-20T00:49:52"
+            "syncedAt": "20/12/2026 08:50",
+            "apiOkAt": "2026-12-20T08:50:40"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -776,8 +712,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "20/12/2026 00:49",
-            "apiOkAt": "2026-12-20T00:49:52"
+            "syncedAt": "20/12/2026 08:50",
+            "apiOkAt": "2026-12-20T08:50:40"
           }
         }
       },
