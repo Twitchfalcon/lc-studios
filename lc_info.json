@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-20T22:20:23",
-  "updatedAtLabel": "20/12/2026 às 22:20",
+  "updatedAt": "2026-12-20T22:50:25",
+  "updatedAtLabel": "20/12/2026 às 22:50",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-20T22:49:49",
-    "nextSyncLabel": "22:49",
+    "nextSyncAt": "2026-12-20T23:19:19",
+    "nextSyncLabel": "23:19",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,11 +17,11 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 48847,
-    "followers": 165,
-    "likes": 2188,
-    "comments": 23,
-    "onlineApis": 8
+    "views": 56278,
+    "followers": 185,
+    "likes": 2389,
+    "comments": 26,
+    "onlineApis": 9
   },
   "channels": [
     {
@@ -39,10 +39,10 @@
       "queueLabel": "35/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "20/12/2026 às 22:19",
+        "collectedAt": "20/12/2026 às 22:49",
         "totals": {
           "followers": 113,
-          "views": 20585,
+          "views": 20627,
           "likes": 1041,
           "comments": 10,
           "posts": 62,
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "20/12/2026 22:19",
-            "apiOkAt": "2026-12-20T22:19:57"
+            "syncedAt": "20/12/2026 22:49",
+            "apiOkAt": "2026-12-20T22:49:57"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,7 +127,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 73,
-            "views": 11904,
+            "views": 11946,
             "likes": 629,
             "comments": 4,
             "posts": 18,
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "20/12/2026 22:19",
-            "apiOkAt": "2026-12-20T22:19:57",
+            "syncedAt": "20/12/2026 22:49",
+            "apiOkAt": "2026-12-20T22:49:57",
             "publicCheck": {
               "followers": 57,
               "likes": null,
               "posts": 18,
               "views": null,
-              "checkedAt": "20/12/2026 22:20"
+              "checkedAt": "20/12/2026 22:50"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "20/12/2026 22:19",
-            "apiOkAt": "2026-12-20T22:19:57",
+            "syncedAt": "20/12/2026 22:49",
+            "apiOkAt": "2026-12-20T22:49:57",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "20/12/2026 22:20"
+              "checkedAt": "20/12/2026 22:50"
             }
           }
         }
@@ -332,10 +332,10 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "20/12/2026 às 22:19",
+        "collectedAt": "20/12/2026 às 22:49",
         "totals": {
           "followers": 40,
-          "views": 25933,
+          "views": 25936,
           "likes": 1033,
           "comments": 13,
           "posts": 25,
@@ -410,8 +410,8 @@
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
               }
             ],
-            "syncedAt": "20/12/2026 22:19",
-            "apiOkAt": "2026-12-20T22:19:57"
+            "syncedAt": "20/12/2026 22:49",
+            "apiOkAt": "2026-12-20T22:49:57"
           },
           "instagram": {
             "platform": "instagram",
@@ -420,7 +420,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 4,
-            "views": 9075,
+            "views": 9078,
             "likes": 600,
             "comments": 2,
             "posts": 11,
@@ -474,21 +474,21 @@
                 "id": "18164254546512180",
                 "title": "📄 Por que o céu é azul se a luz do Sol é branca?",
                 "publishedAt": "2026-12-19",
-                "views": 1264,
+                "views": 1265,
                 "likes": 115,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/DhITlkCoCAI/"
               }
             ],
             "note": "",
-            "syncedAt": "20/12/2026 22:19",
-            "apiOkAt": "2026-12-20T22:19:57",
+            "syncedAt": "20/12/2026 22:49",
+            "apiOkAt": "2026-12-20T22:49:57",
             "publicCheck": {
               "followers": 4,
               "likes": null,
               "posts": 11,
               "views": null,
-              "checkedAt": "20/12/2026 22:20"
+              "checkedAt": "20/12/2026 22:50"
             }
           },
           "tiktok": {
@@ -535,14 +535,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "20/12/2026 22:19",
-            "apiOkAt": "2026-12-20T22:19:57",
+            "syncedAt": "20/12/2026 22:49",
+            "apiOkAt": "2026-12-20T22:49:57",
             "publicCheck": {
               "followers": 2,
               "likes": 42,
               "posts": 3,
               "views": null,
-              "checkedAt": "20/12/2026 22:20"
+              "checkedAt": "20/12/2026 22:50"
             }
           }
         }
@@ -600,22 +600,86 @@
       "queueTotal": 21,
       "queueLabel": "9/21 dez (1/dia)",
       "social": {
-        "collectedAt": "20/12/2026 às 22:19",
+        "collectedAt": "20/12/2026 às 22:49",
         "totals": {
-          "followers": 12,
-          "views": 2329,
-          "likes": 114,
-          "comments": 0,
-          "posts": 9,
-          "onlineCount": 2,
+          "followers": 32,
+          "views": 9715,
+          "likes": 315,
+          "comments": 3,
+          "posts": 17,
+          "onlineCount": 3,
           "publicCount": 0
         },
         "platforms": {
           "youtube": {
             "platform": "youtube",
-            "status": "error",
-            "statusLabel": "Erro na API",
-            "note": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+            "status": "online",
+            "statusLabel": "API Online",
+            "accountName": "Fatos na Lousa",
+            "handle": "@fatosnalousa",
+            "followers": 20,
+            "views": 7385,
+            "likes": 201,
+            "comments": 3,
+            "posts": 8,
+            "topContent": [
+              {
+                "id": "zCBhk4SPGaQ",
+                "title": "Nova Escala 5x2: o que muda no trabalho e no salário? #shorts #escala5x2 #fatosnalousa",
+                "publishedAt": "2026-12-17",
+                "views": 1878,
+                "likes": 37,
+                "comments": 2,
+                "url": "https://www.youtube.com/watch?v=zCBhk4SPGaQ"
+              },
+              {
+                "id": "cd-A0jyPSbs",
+                "title": "Por que você esquece quase tudo em 24 horas? (Curva de Ebbinghaus) #shorts",
+                "publishedAt": "2026-12-14",
+                "views": 1263,
+                "likes": 45,
+                "comments": 1,
+                "url": "https://www.youtube.com/watch?v=cd-A0jyPSbs"
+              },
+              {
+                "id": "keCyeFm1MlA",
+                "title": "A Regra dos 72 #ciencia #curvadoesquecimento #estudos",
+                "publishedAt": "2026-12-16",
+                "views": 1209,
+                "likes": 45,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=keCyeFm1MlA"
+              },
+              {
+                "id": "CBXdMLajjeE",
+                "title": "Por que ter 20 opções paralisa você? #shorts #fatosnalousa #psicologia",
+                "publishedAt": "2026-12-19",
+                "views": 1111,
+                "likes": 25,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=CBXdMLajjeE"
+              },
+              {
+                "id": "qKY1A7Lyu-A",
+                "title": "Regra 80/20: por que poucas ações rendem quase tudo #shorts #pareto #fatosnalousa",
+                "publishedAt": "2026-12-18",
+                "views": 667,
+                "likes": 16,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=qKY1A7Lyu-A"
+              },
+              {
+                "id": "Zdqh2XzFW7Q",
+                "title": "Por que sua mente trava no que não terminou? #shorts #fatosnalousa #psicologia",
+                "publishedAt": "2026-12-16",
+                "views": 635,
+                "likes": 12,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=Zdqh2XzFW7Q"
+              }
+            ],
+            "syncedAt": "20/12/2026 22:49",
+            "apiOkAt": "2026-12-20T22:49:57"
           },
           "instagram": {
             "platform": "instagram",
@@ -624,7 +688,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 10,
-            "views": 2325,
+            "views": 2326,
             "likes": 111,
             "comments": 0,
             "posts": 8,
@@ -660,7 +724,7 @@
                 "id": "18042464723854915",
                 "title": "🖍️ Como aprender qualquer tema em 4 passos (Técnica Feynman)",
                 "publishedAt": "2026-12-20",
-                "views": 166,
+                "views": 167,
                 "likes": 10,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhK3IcGSRC3/"
@@ -685,8 +749,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "20/12/2026 22:19",
-            "apiOkAt": "2026-12-20T22:19:57"
+            "syncedAt": "20/12/2026 22:49",
+            "apiOkAt": "2026-12-20T22:49:57"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -712,8 +776,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "20/12/2026 22:19",
-            "apiOkAt": "2026-12-20T22:19:57"
+            "syncedAt": "20/12/2026 22:49",
+            "apiOkAt": "2026-12-20T22:49:57"
           }
         }
       },
