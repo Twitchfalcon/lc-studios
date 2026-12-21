@@ -20,6 +20,70 @@
   },
   "episodes": [
     {
+      "id": "guerra_russo_japonesa",
+      "title": "Guerra Russo-Japonesa (1904-1905)",
+      "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+      "duration": 109.16,
+      "hasSubtitles": true,
+      "narrationText": "Em 1904, o porto mais cobiçado da Ásia ficava na ponta da Manchúria: Port Arthur, a base russa de águas quentes. Na noite de 8 de fevereiro, torpedeiros japoneses atacaram a frota ali ancorada, sem aviso. Por trás do golpe estava o almirante Tōgō Heihachirō. A Europa via o Japão como um país atrasado; em meio século, ele tinha virado uma potência moderna. E, enquanto sua frota trancava o porto, o exército desembarcava logo ao lado, na Coreia. De Chemulpo, as tropas subiram a península até o rio Yalu e, em maio, cruzaram a fronteira, expulsando os russos. Dali, um segundo exército desceu na costa de Liaodong e cercou Port Arthur por terra. Port Arthur resistiu cinco meses, até cair a Colina 203. Em janeiro de 1905, a fortaleza se rendeu. Os japoneses então subiram pela ferrovia até Mukden, onde mais de meio milhão de homens se enfrentaram. Os russos recuaram para o norte, rumo a Harbin. Enquanto isso, a frota russa do Báltico navegou sete meses ao redor do mundo e surgiu no Mar do Sul da China, rumo a Vladivostok. Mas no estreito de Tsushima, Tōgō a esperava. Em maio de 1905, ela foi aniquilada em dois dias. Do estreito, o olhar se abre sobre toda a guerra. Em dezenove meses, mais de cem mil soldados morreram. O Japão saiu exausto e endividado. A Rússia, humilhada, mergulhou na revolução de 1905. A paz foi assinada longe dali, em Portsmouth, nos Estados Unidos. O Japão ficou com Port Arthur, o sul da Manchúria e metade da ilha de Sacalina, e anexou a Coreia em 1910. Assim, pela primeira vez na era moderna, uma nação asiática derrotava um império europeu. Siga o canal para mais grandes guerras explicadas no mapa.",
+      "yearRange": "1904–1905",
+      "projectFile": "projects/guerra_russo_japonesa.json",
+      "projectUrl": "/studio/projects/guerra_russo_japonesa.json",
+      "editorUrl": "/studio/index.html?project=projects/guerra_russo_japonesa.json",
+      "mp4": {
+        "name": "guerra_russo_japonesa_9x16.mp4",
+        "url": null,
+        "sizeBytes": 82268646,
+        "sizeLabel": "78.46 MB",
+        "mtime": 1797851717,
+        "onSite": false
+      },
+      "thumb16x9": {
+        "name": "guerra_russo_japonesa_thumb_16x9.png",
+        "url": "/output/guerra_russo_japonesa_thumb_16x9.png",
+        "sizeBytes": 1264823,
+        "sizeLabel": "1.21 MB",
+        "mtime": 1797851164
+      },
+      "thumb9x16": {
+        "name": "guerra_russo_japonesa_thumb_9x16.png",
+        "url": "/output/guerra_russo_japonesa_thumb_9x16.png",
+        "sizeBytes": 2579676,
+        "sizeLabel": "2.46 MB",
+        "mtime": 1797851162
+      },
+      "qaSheet": {
+        "name": "qa_guerra_russo_japonesa.png",
+        "url": "/output/qa_guerra_russo_japonesa.png",
+        "sizeBytes": 1071900,
+        "sizeLabel": "1.02 MB",
+        "mtime": 1797851677
+      },
+      "portrait": {
+        "name": "togo_heihachiro_cutout.png",
+        "url": "/studio/assets/togo_heihachiro_cutout.png",
+        "sizeBytes": 1357938,
+        "sizeLabel": "1.30 MB",
+        "mtime": 1797851072
+      },
+      "audioMix": {
+        "name": "guerra_russo_japonesa_mix.mp3",
+        "url": "/studio/assets/audio/guerra_russo_japonesa_mix.mp3",
+        "sizeBytes": 2621420,
+        "sizeLabel": "2.50 MB",
+        "mtime": 1797851155
+      },
+      "descriptionFile": {
+        "name": "guerra_russo_japonesa_youtube_descricao.txt",
+        "url": "/output/guerra_russo_japonesa_youtube_descricao.txt",
+        "sizeBytes": 1698,
+        "sizeLabel": "2 KB",
+        "mtime": 1797851090
+      },
+      "descriptionText": "TÍTULOS SUGERIDOS:\n1. Guerra Russo-Japonesa (1904-1905)\n2. Como o Japão derrotou o Império Russo\n3. A guerra que mostrou ao mundo uma nova potência\n4. Port Arthur, Mukden e Tsushima: a guerra que chocou a Europa\n\n====================================================================\nDESCRIÇÃO BASE:\n====================================================================\n\nEm 1904, um país que meio século antes vivia fechado ao mundo atacou um dos maiores impérios da Terra, e venceu.\n\nNeste episódio do Linhas de Fronteira, acompanhamos no mapa a Guerra Russo-Japonesa, do ataque surpresa a Port Arthur até a paz assinada nos Estados Unidos:\n\n• O ataque de torpedeiros japoneses à frota russa em Port Arthur (fevereiro de 1904)\n• O almirante Tōgō Heihachirō e a modernização relâmpago do Japão Meiji\n• A marcha pela Coreia e a travessia do rio Yalu\n• O cerco de Port Arthur e a queda da Colina 203\n• Mukden: mais de meio milhão de homens na maior batalha da história até então\n• A viagem de sete meses da frota do Báltico e sua destruição em Tsushima\n• Mais de 100 mil mortos, a revolução de 1905 na Rússia e o Tratado de Portsmouth\n• Como o Japão ficou com Port Arthur, o sul da Manchúria e de Sacalina, e anexou a Coreia em 1910\n\nPela primeira vez na era moderna, uma nação asiática derrotava um império europeu, e o equilíbrio de poder no Pacífico nunca mais foi o mesmo.\n\n📍 Linhas de Fronteira: guerras, impérios e geopolítica em mapas.\n🔔 Inscreva-se e ative o sininho para não perder os próximos episódios da playlist Grandes Guerras.\n💬 Comente: qual guerra você quer ver no mapa no próximo vídeo?\n",
+      "socialPack": null
+    },
+    {
       "id": "guerra_franco_prussiana",
       "title": "Guerra Franco-Prussiana (1870-1871)",
       "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
@@ -2085,11 +2149,11 @@
       "thumb16x9": null,
       "thumb9x16": null,
       "qaSheet": {
-        "name": "qa_guerra_franco_prussiana.png",
-        "url": "/output/qa_guerra_franco_prussiana.png",
-        "sizeBytes": 1394487,
-        "sizeLabel": "1.33 MB",
-        "mtime": 1797768620
+        "name": "qa_guerra_russo_japonesa.png",
+        "url": "/output/qa_guerra_russo_japonesa.png",
+        "sizeBytes": 1071900,
+        "sizeLabel": "1.02 MB",
+        "mtime": 1797851677
       },
       "portrait": {
         "name": "gustavus_portrait_cutout.png",
@@ -2981,6 +3045,13 @@
         "sizeBytes": 1474759,
         "sizeLabel": "1.41 MB",
         "mtime": 1796987201
+      },
+      {
+        "name": "togo_heihachiro_cutout.png",
+        "url": "/studio/assets/togo_heihachiro_cutout.png",
+        "sizeBytes": 1357938,
+        "sizeLabel": "1.30 MB",
+        "mtime": 1797851072
       }
     ],
     "maps": [
@@ -3324,7 +3395,7 @@
         "date": "21/12/2026",
         "playlist": "Grandes Guerras",
         "topic": "Guerra Russo-Japonesa",
-        "status": "PENDENTE"
+        "status": "PRODUZIDO"
       },
       {
         "date": "21/12/2026",

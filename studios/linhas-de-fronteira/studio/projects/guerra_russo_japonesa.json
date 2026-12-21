@@ -1,0 +1,2425 @@
+{
+  "id": "guerra_russo_japonesa",
+  "title": "Guerra Russo-Japonesa (1904-1905)",
+  "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+  "duration": 109.16,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitles": {
+    "enabled": true
+  },
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#F5F0E4",
+    "land": "#E3DAC4",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "Em 1904, o porto mais cobiçado da Ásia ficava na ponta da Manchúria: Port Arthur, a base russa de águas quentes. Na noite de 8 de fevereiro, torpedeiros japoneses atacaram a frota ali ancorada, sem aviso. Por trás do golpe estava o almirante Tōgō Heihachirō. A Europa via o Japão como um país atrasado; em meio século, ele tinha virado uma potência moderna. E, enquanto sua frota trancava o porto, o exército desembarcava logo ao lado, na Coreia. De Chemulpo, as tropas subiram a península até o rio Yalu e, em maio, cruzaram a fronteira, expulsando os russos. Dali, um segundo exército desceu na costa de Liaodong e cercou Port Arthur por terra. Port Arthur resistiu cinco meses, até cair a Colina 203. Em janeiro de 1905, a fortaleza se rendeu. Os japoneses então subiram pela ferrovia até Mukden, onde mais de meio milhão de homens se enfrentaram. Os russos recuaram para o norte, rumo a Harbin. Enquanto isso, a frota russa do Báltico navegou sete meses ao redor do mundo e surgiu no Mar do Sul da China, rumo a Vladivostok. Mas no estreito de Tsushima, Tōgō a esperava. Em maio de 1905, ela foi aniquilada em dois dias. Do estreito, o olhar se abre sobre toda a guerra. Em dezenove meses, mais de cem mil soldados morreram. O Japão saiu exausto e endividado. A Rússia, humilhada, mergulhou na revolução de 1905. A paz foi assinada longe dali, em Portsmouth, nos Estados Unidos. O Japão ficou com Port Arthur, o sul da Manchúria e metade da ilha de Sacalina, e anexou a Coreia em 1910. Assim, pela primeira vez na era moderna, uma nação asiática derrotava um império europeu. Siga o canal para mais grandes guerras explicadas no mapa.",
+    "provider": "elevenlabs",
+    "voice": "RJeuT9DsnIXyxLZG6HuV",
+    "voiceName": "Brian - Clear, Natural & Educational",
+    "model": "eleven_v4",
+    "language": "pt",
+    "speed": 1.06,
+    "stability": 0.48,
+    "similarity": 0.8,
+    "style": 0.18,
+    "rate": "+6%",
+    "pitch": "-2Hz",
+    "leadIn": 0.65,
+    "autoDuration": true,
+    "segments": [
+      {
+        "id": "cap1_estopim",
+        "start": 0.65,
+        "rate": "+6%",
+        "text": "Em 1904, o porto mais cobiçado da Ásia ficava na ponta da Manchúria: Port Arthur, a base russa de águas quentes. Na noite de 8 de fevereiro, torpedeiros japoneses atacaram a frota ali ancorada, sem aviso."
+      },
+      {
+        "id": "cap2_virada",
+        "gapBefore": 0.48,
+        "rate": "+6%",
+        "text": "Por trás do golpe estava o almirante Tōgō Heihachirō. A Europa via o Japão como um país atrasado; em meio século, ele tinha virado uma potência moderna. E, enquanto sua frota trancava o porto, o exército desembarcava logo ao lado, na Coreia."
+      },
+      {
+        "id": "cap3_coreia",
+        "gapBefore": 0.48,
+        "rate": "+6%",
+        "text": "De Chemulpo, as tropas subiram a península até o rio Yalu e, em maio, cruzaram a fronteira, expulsando os russos. Dali, um segundo exército desceu na costa de Liaodong e cercou Port Arthur por terra."
+      },
+      {
+        "id": "cap4_cerco_mukden",
+        "gapBefore": 0.48,
+        "rate": "+6%",
+        "text": "Port Arthur resistiu cinco meses, até cair a Colina 203. Em janeiro de 1905, a fortaleza se rendeu. Os japoneses então subiram pela ferrovia até Mukden, onde mais de meio milhão de homens se enfrentaram. Os russos recuaram para o norte, rumo a Harbin."
+      },
+      {
+        "id": "cap5_tsushima",
+        "gapBefore": 0.48,
+        "rate": "+6%",
+        "text": "Enquanto isso, a frota russa do Báltico navegou sete meses ao redor do mundo e surgiu no Mar do Sul da China, rumo a Vladivostok. Mas no estreito de Tsushima, Tōgō a esperava. Em maio de 1905, ela foi aniquilada em dois dias."
+      },
+      {
+        "id": "cap6_impacto",
+        "gapBefore": 0.48,
+        "rate": "+6%",
+        "text": "Do estreito, o olhar se abre sobre toda a guerra. Em dezenove meses, mais de cem mil soldados morreram. O Japão saiu exausto e endividado. A Rússia, humilhada, mergulhou na revolução de 1905."
+      },
+      {
+        "id": "cap7_conclusao",
+        "gapBefore": 0.48,
+        "rate": "+6%",
+        "text": "A paz foi assinada longe dali, em Portsmouth, nos Estados Unidos. O Japão ficou com Port Arthur, o sul da Manchúria e metade da ilha de Sacalina, e anexou a Coreia em 1910. Assim, pela primeira vez na era moderna, uma nação asiática derrotava um império europeu. Siga o canal para mais grandes guerras explicadas no mapa."
+      }
+    ],
+    "audioFile": "assets/audio/guerra_russo_japonesa_narration.mp3",
+    "mixAudioFile": "assets/audio/guerra_russo_japonesa_mix.mp3",
+    "voiceEnd": 106.011,
+    "wordTimings": [
+      {
+        "word": "Em",
+        "start": 0.65,
+        "end": 0.801
+      },
+      {
+        "word": "1904",
+        "start": 0.876,
+        "end": 2.084
+      },
+      {
+        "word": "o",
+        "start": 2.159,
+        "end": 2.197
+      },
+      {
+        "word": "porto",
+        "start": 2.235,
+        "end": 2.537
+      },
+      {
+        "word": "mais",
+        "start": 2.612,
+        "end": 2.839
+      },
+      {
+        "word": "cobiçado",
+        "start": 2.914,
+        "end": 3.292
+      },
+      {
+        "word": "da",
+        "start": 3.367,
+        "end": 3.442
+      },
+      {
+        "word": "Ásia",
+        "start": 3.518,
+        "end": 3.744
+      },
+      {
+        "word": "ficava",
+        "start": 3.82,
+        "end": 4.122
+      },
+      {
+        "word": "na",
+        "start": 4.235,
+        "end": 4.348
+      },
+      {
+        "word": "ponta",
+        "start": 4.424,
+        "end": 4.575
+      },
+      {
+        "word": "da",
+        "start": 4.65,
+        "end": 4.688
+      },
+      {
+        "word": "Manchúria",
+        "start": 4.725,
+        "end": 5.631
+      },
+      {
+        "word": "Port",
+        "start": 5.744,
+        "end": 5.858
+      },
+      {
+        "word": "Arthur",
+        "start": 6.008,
+        "end": 6.688
+      },
+      {
+        "word": "a",
+        "start": 6.725,
+        "end": 6.763
+      },
+      {
+        "word": "base",
+        "start": 6.839,
+        "end": 7.065
+      },
+      {
+        "word": "russa",
+        "start": 7.141,
+        "end": 7.405
+      },
+      {
+        "word": "de",
+        "start": 7.442,
+        "end": 7.518
+      },
+      {
+        "word": "águas",
+        "start": 7.556,
+        "end": 7.744
+      },
+      {
+        "word": "quentes",
+        "start": 7.82,
+        "end": 8.499
+      },
+      {
+        "word": "Na",
+        "start": 8.725,
+        "end": 8.876
+      },
+      {
+        "word": "noite",
+        "start": 8.914,
+        "end": 9.103
+      },
+      {
+        "word": "de",
+        "start": 9.178,
+        "end": 9.254
+      },
+      {
+        "word": "8",
+        "start": 9.329,
+        "end": 9.48
+      },
+      {
+        "word": "de",
+        "start": 9.556,
+        "end": 9.631
+      },
+      {
+        "word": "fevereiro",
+        "start": 9.707,
+        "end": 10.31
+      },
+      {
+        "word": "torpedeiros",
+        "start": 10.386,
+        "end": 10.839
+      },
+      {
+        "word": "japoneses",
+        "start": 10.889,
+        "end": 11.367
+      },
+      {
+        "word": "atacaram",
+        "start": 11.442,
+        "end": 11.895
+      },
+      {
+        "word": "a",
+        "start": 11.971,
+        "end": 12.008
+      },
+      {
+        "word": "frota",
+        "start": 12.046,
+        "end": 12.348
+      },
+      {
+        "word": "ali",
+        "start": 12.424,
+        "end": 12.499
+      },
+      {
+        "word": "ancorada",
+        "start": 12.575,
+        "end": 13.178
+      },
+      {
+        "word": "sem",
+        "start": 13.254,
+        "end": 13.329
+      },
+      {
+        "word": "aviso",
+        "start": 13.405,
+        "end": 13.858
+      },
+      {
+        "word": "Por",
+        "start": 14.159,
+        "end": 14.31
+      },
+      {
+        "word": "trás",
+        "start": 14.386,
+        "end": 14.537
+      },
+      {
+        "word": "do",
+        "start": 14.612,
+        "end": 14.65
+      },
+      {
+        "word": "golpe",
+        "start": 14.688,
+        "end": 15.065
+      },
+      {
+        "word": "estava",
+        "start": 15.216,
+        "end": 15.518
+      },
+      {
+        "word": "o",
+        "start": 15.556,
+        "end": 15.593
+      },
+      {
+        "word": "almirante",
+        "start": 15.669,
+        "end": 16.122
+      },
+      {
+        "word": "Tōgō",
+        "start": 16.273,
+        "end": 16.575
+      },
+      {
+        "word": "Heihachirō",
+        "start": 16.65,
+        "end": 17.48
+      },
+      {
+        "word": "A",
+        "start": 17.707,
+        "end": 17.782
+      },
+      {
+        "word": "Europa",
+        "start": 17.858,
+        "end": 18.159
+      },
+      {
+        "word": "via",
+        "start": 18.235,
+        "end": 18.386
+      },
+      {
+        "word": "o",
+        "start": 18.424,
+        "end": 18.461
+      },
+      {
+        "word": "Japão",
+        "start": 18.499,
+        "end": 18.839
+      },
+      {
+        "word": "como",
+        "start": 18.914,
+        "end": 18.99
+      },
+      {
+        "word": "um",
+        "start": 19.027,
+        "end": 19.065
+      },
+      {
+        "word": "país",
+        "start": 19.141,
+        "end": 19.367
+      },
+      {
+        "word": "atrasado",
+        "start": 19.442,
+        "end": 20.273
+      },
+      {
+        "word": "em",
+        "start": 20.348,
+        "end": 20.424
+      },
+      {
+        "word": "meio",
+        "start": 20.499,
+        "end": 20.725
+      },
+      {
+        "word": "século",
+        "start": 20.801,
+        "end": 21.329
+      },
+      {
+        "word": "ele",
+        "start": 21.405,
+        "end": 21.48
+      },
+      {
+        "word": "tinha",
+        "start": 21.556,
+        "end": 21.631
+      },
+      {
+        "word": "virado",
+        "start": 21.707,
+        "end": 21.933
+      },
+      {
+        "word": "uma",
+        "start": 22.008,
+        "end": 22.084
+      },
+      {
+        "word": "potência",
+        "start": 22.159,
+        "end": 22.612
+      },
+      {
+        "word": "moderna",
+        "start": 22.688,
+        "end": 23.405
+      },
+      {
+        "word": "E",
+        "start": 23.593,
+        "end": 23.971
+      },
+      {
+        "word": "enquanto",
+        "start": 24.046,
+        "end": 24.273
+      },
+      {
+        "word": "sua",
+        "start": 24.31,
+        "end": 24.499
+      },
+      {
+        "word": "frota",
+        "start": 24.537,
+        "end": 24.801
+      },
+      {
+        "word": "trancava",
+        "start": 24.839,
+        "end": 25.178
+      },
+      {
+        "word": "o",
+        "start": 25.254,
+        "end": 25.329
+      },
+      {
+        "word": "porto",
+        "start": 25.48,
+        "end": 25.858
+      },
+      {
+        "word": "o",
+        "start": 25.895,
+        "end": 25.933
+      },
+      {
+        "word": "exército",
+        "start": 26.046,
+        "end": 26.461
+      },
+      {
+        "word": "desembarcava",
+        "start": 26.537,
+        "end": 27.141
+      },
+      {
+        "word": "logo",
+        "start": 27.216,
+        "end": 27.442
+      },
+      {
+        "word": "ao",
+        "start": 27.48,
+        "end": 27.518
+      },
+      {
+        "word": "lado",
+        "start": 27.593,
+        "end": 28.046
+      },
+      {
+        "word": "na",
+        "start": 28.084,
+        "end": 28.122
+      },
+      {
+        "word": "Coreia",
+        "start": 28.197,
+        "end": 28.65
+      },
+      {
+        "word": "De",
+        "start": 29.027,
+        "end": 29.178
+      },
+      {
+        "word": "Chemulpo",
+        "start": 29.292,
+        "end": 29.858
+      },
+      {
+        "word": "as",
+        "start": 29.933,
+        "end": 30.008
+      },
+      {
+        "word": "tropas",
+        "start": 30.046,
+        "end": 30.31
+      },
+      {
+        "word": "subiram",
+        "start": 30.424,
+        "end": 30.688
+      },
+      {
+        "word": "a",
+        "start": 30.725,
+        "end": 30.763
+      },
+      {
+        "word": "península",
+        "start": 30.839,
+        "end": 31.292
+      },
+      {
+        "word": "até",
+        "start": 31.367,
+        "end": 31.518
+      },
+      {
+        "word": "o",
+        "start": 31.556,
+        "end": 31.593
+      },
+      {
+        "word": "rio",
+        "start": 31.669,
+        "end": 31.82
+      },
+      {
+        "word": "Yalu",
+        "start": 31.895,
+        "end": 32.273
+      },
+      {
+        "word": "e",
+        "start": 32.499,
+        "end": 32.801
+      },
+      {
+        "word": "em",
+        "start": 32.876,
+        "end": 32.952
+      },
+      {
+        "word": "maio",
+        "start": 33.027,
+        "end": 33.405
+      },
+      {
+        "word": "cruzaram",
+        "start": 33.442,
+        "end": 33.858
+      },
+      {
+        "word": "a",
+        "start": 33.933,
+        "end": 33.971
+      },
+      {
+        "word": "fronteira",
+        "start": 34.008,
+        "end": 34.612
+      },
+      {
+        "word": "expulsando",
+        "start": 34.725,
+        "end": 35.216
+      },
+      {
+        "word": "os",
+        "start": 35.254,
+        "end": 35.292
+      },
+      {
+        "word": "russos",
+        "start": 35.367,
+        "end": 35.82
+      },
+      {
+        "word": "Dali",
+        "start": 36.197,
+        "end": 36.65
+      },
+      {
+        "word": "um",
+        "start": 36.725,
+        "end": 36.801
+      },
+      {
+        "word": "segundo",
+        "start": 36.876,
+        "end": 37.178
+      },
+      {
+        "word": "exército",
+        "start": 37.254,
+        "end": 37.707
+      },
+      {
+        "word": "desceu",
+        "start": 37.82,
+        "end": 38.084
+      },
+      {
+        "word": "na",
+        "start": 38.159,
+        "end": 38.235
+      },
+      {
+        "word": "costa",
+        "start": 38.348,
+        "end": 38.537
+      },
+      {
+        "word": "de",
+        "start": 38.575,
+        "end": 38.612
+      },
+      {
+        "word": "Liaodong",
+        "start": 38.688,
+        "end": 39.216
+      },
+      {
+        "word": "e",
+        "start": 39.367,
+        "end": 39.442
+      },
+      {
+        "word": "cercou",
+        "start": 39.48,
+        "end": 39.82
+      },
+      {
+        "word": "Port",
+        "start": 39.895,
+        "end": 40.046
+      },
+      {
+        "word": "Arthur",
+        "start": 40.122,
+        "end": 40.424
+      },
+      {
+        "word": "por",
+        "start": 40.499,
+        "end": 40.575
+      },
+      {
+        "word": "terra",
+        "start": 40.725,
+        "end": 41.216
+      },
+      {
+        "word": "Port",
+        "start": 41.405,
+        "end": 41.631
+      },
+      {
+        "word": "Arthur",
+        "start": 41.707,
+        "end": 42.008
+      },
+      {
+        "word": "resistiu",
+        "start": 42.084,
+        "end": 42.537
+      },
+      {
+        "word": "cinco",
+        "start": 42.612,
+        "end": 42.839
+      },
+      {
+        "word": "meses",
+        "start": 42.914,
+        "end": 43.442
+      },
+      {
+        "word": "até",
+        "start": 43.556,
+        "end": 43.744
+      },
+      {
+        "word": "cair",
+        "start": 43.82,
+        "end": 44.046
+      },
+      {
+        "word": "a",
+        "start": 44.122,
+        "end": 44.159
+      },
+      {
+        "word": "Colina",
+        "start": 44.197,
+        "end": 44.499
+      },
+      {
+        "word": "203",
+        "start": 44.575,
+        "end": 45.48
+      },
+      {
+        "word": "Em",
+        "start": 45.858,
+        "end": 45.933
+      },
+      {
+        "word": "janeiro",
+        "start": 45.971,
+        "end": 46.31
+      },
+      {
+        "word": "de",
+        "start": 46.386,
+        "end": 46.461
+      },
+      {
+        "word": "1905",
+        "start": 46.537,
+        "end": 47.82
+      },
+      {
+        "word": "a",
+        "start": 47.858,
+        "end": 47.895
+      },
+      {
+        "word": "fortaleza",
+        "start": 47.971,
+        "end": 48.424
+      },
+      {
+        "word": "se",
+        "start": 48.499,
+        "end": 48.575
+      },
+      {
+        "word": "rendeu",
+        "start": 48.688,
+        "end": 49.027
+      },
+      {
+        "word": "Os",
+        "start": 49.329,
+        "end": 49.405
+      },
+      {
+        "word": "japoneses",
+        "start": 49.48,
+        "end": 49.933
+      },
+      {
+        "word": "então",
+        "start": 50.008,
+        "end": 50.235
+      },
+      {
+        "word": "subiram",
+        "start": 50.31,
+        "end": 50.763
+      },
+      {
+        "word": "pela",
+        "start": 50.813,
+        "end": 50.914
+      },
+      {
+        "word": "ferrovia",
+        "start": 50.99,
+        "end": 51.367
+      },
+      {
+        "word": "até",
+        "start": 51.442,
+        "end": 51.593
+      },
+      {
+        "word": "Mukden",
+        "start": 51.669,
+        "end": 52.197
+      },
+      {
+        "word": "onde",
+        "start": 52.31,
+        "end": 52.424
+      },
+      {
+        "word": "mais",
+        "start": 52.499,
+        "end": 52.65
+      },
+      {
+        "word": "de",
+        "start": 52.763,
+        "end": 52.876
+      },
+      {
+        "word": "meio",
+        "start": 52.952,
+        "end": 53.103
+      },
+      {
+        "word": "milhão",
+        "start": 53.178,
+        "end": 53.48
+      },
+      {
+        "word": "de",
+        "start": 53.556,
+        "end": 53.631
+      },
+      {
+        "word": "homens",
+        "start": 53.707,
+        "end": 53.933
+      },
+      {
+        "word": "se",
+        "start": 54.008,
+        "end": 54.046
+      },
+      {
+        "word": "enfrentaram",
+        "start": 54.084,
+        "end": 54.763
+      },
+      {
+        "word": "Os",
+        "start": 54.914,
+        "end": 55.065
+      },
+      {
+        "word": "russos",
+        "start": 55.141,
+        "end": 55.442
+      },
+      {
+        "word": "recuaram",
+        "start": 55.518,
+        "end": 55.895
+      },
+      {
+        "word": "para",
+        "start": 55.971,
+        "end": 56.046
+      },
+      {
+        "word": "o",
+        "start": 56.084,
+        "end": 56.122
+      },
+      {
+        "word": "norte",
+        "start": 56.197,
+        "end": 56.65
+      },
+      {
+        "word": "rumo",
+        "start": 56.725,
+        "end": 56.902
+      },
+      {
+        "word": "a",
+        "start": 56.926,
+        "end": 56.952
+      },
+      {
+        "word": "Harbin",
+        "start": 57.027,
+        "end": 57.48
+      },
+      {
+        "word": "Enquanto",
+        "start": 57.782,
+        "end": 58.159
+      },
+      {
+        "word": "isso",
+        "start": 58.235,
+        "end": 58.612
+      },
+      {
+        "word": "a",
+        "start": 58.65,
+        "end": 58.688
+      },
+      {
+        "word": "frota",
+        "start": 58.763,
+        "end": 59.065
+      },
+      {
+        "word": "russa",
+        "start": 59.141,
+        "end": 59.367
+      },
+      {
+        "word": "do",
+        "start": 59.405,
+        "end": 59.442
+      },
+      {
+        "word": "Báltico",
+        "start": 59.518,
+        "end": 59.895
+      },
+      {
+        "word": "navegou",
+        "start": 59.933,
+        "end": 60.348
+      },
+      {
+        "word": "sete",
+        "start": 60.424,
+        "end": 60.725
+      },
+      {
+        "word": "meses",
+        "start": 60.801,
+        "end": 61.103
+      },
+      {
+        "word": "ao",
+        "start": 61.141,
+        "end": 61.178
+      },
+      {
+        "word": "redor",
+        "start": 61.254,
+        "end": 61.48
+      },
+      {
+        "word": "do",
+        "start": 61.556,
+        "end": 61.631
+      },
+      {
+        "word": "mundo",
+        "start": 61.707,
+        "end": 61.933
+      },
+      {
+        "word": "e",
+        "start": 62.084,
+        "end": 62.159
+      },
+      {
+        "word": "surgiu",
+        "start": 62.235,
+        "end": 62.537
+      },
+      {
+        "word": "no",
+        "start": 62.612,
+        "end": 62.688
+      },
+      {
+        "word": "Mar",
+        "start": 62.763,
+        "end": 62.914
+      },
+      {
+        "word": "do",
+        "start": 62.952,
+        "end": 62.99
+      },
+      {
+        "word": "Sul",
+        "start": 63.141,
+        "end": 63.216
+      },
+      {
+        "word": "da",
+        "start": 63.292,
+        "end": 63.367
+      },
+      {
+        "word": "China",
+        "start": 63.442,
+        "end": 63.895
+      },
+      {
+        "word": "rumo",
+        "start": 63.971,
+        "end": 64.147
+      },
+      {
+        "word": "a",
+        "start": 64.172,
+        "end": 64.197
+      },
+      {
+        "word": "Vladivostok",
+        "start": 64.273,
+        "end": 65.178
+      },
+      {
+        "word": "Mas",
+        "start": 65.329,
+        "end": 65.48
+      },
+      {
+        "word": "no",
+        "start": 65.556,
+        "end": 65.593
+      },
+      {
+        "word": "estreito",
+        "start": 65.631,
+        "end": 66.008
+      },
+      {
+        "word": "de",
+        "start": 66.084,
+        "end": 66.122
+      },
+      {
+        "word": "Tsushima",
+        "start": 66.159,
+        "end": 66.99
+      },
+      {
+        "word": "Tōgō",
+        "start": 67.027,
+        "end": 67.367
+      },
+      {
+        "word": "a",
+        "start": 67.518,
+        "end": 67.556
+      },
+      {
+        "word": "esperava",
+        "start": 67.593,
+        "end": 68.31
+      },
+      {
+        "word": "Em",
+        "start": 68.499,
+        "end": 68.65
+      },
+      {
+        "word": "maio",
+        "start": 68.725,
+        "end": 68.952
+      },
+      {
+        "word": "de",
+        "start": 68.99,
+        "end": 69.027
+      },
+      {
+        "word": "1905",
+        "start": 69.178,
+        "end": 70.461
+      },
+      {
+        "word": "ela",
+        "start": 70.537,
+        "end": 70.688
+      },
+      {
+        "word": "foi",
+        "start": 70.725,
+        "end": 70.801
+      },
+      {
+        "word": "aniquilada",
+        "start": 70.839,
+        "end": 71.367
+      },
+      {
+        "word": "em",
+        "start": 71.48,
+        "end": 71.593
+      },
+      {
+        "word": "dois",
+        "start": 71.631,
+        "end": 71.82
+      },
+      {
+        "word": "dias",
+        "start": 71.895,
+        "end": 72.575
+      },
+      {
+        "word": "Do",
+        "start": 72.801,
+        "end": 72.876
+      },
+      {
+        "word": "estreito",
+        "start": 73.027,
+        "end": 73.556
+      },
+      {
+        "word": "o",
+        "start": 73.631,
+        "end": 73.669
+      },
+      {
+        "word": "olhar",
+        "start": 73.707,
+        "end": 73.933
+      },
+      {
+        "word": "se",
+        "start": 74.008,
+        "end": 74.159
+      },
+      {
+        "word": "abre",
+        "start": 74.235,
+        "end": 74.461
+      },
+      {
+        "word": "sobre",
+        "start": 74.537,
+        "end": 74.688
+      },
+      {
+        "word": "toda",
+        "start": 74.839,
+        "end": 75.065
+      },
+      {
+        "word": "a",
+        "start": 75.103,
+        "end": 75.141
+      },
+      {
+        "word": "guerra",
+        "start": 75.216,
+        "end": 75.707
+      },
+      {
+        "word": "Em",
+        "start": 75.895,
+        "end": 75.971
+      },
+      {
+        "word": "dezenove",
+        "start": 76.046,
+        "end": 76.424
+      },
+      {
+        "word": "meses",
+        "start": 76.575,
+        "end": 77.103
+      },
+      {
+        "word": "mais",
+        "start": 77.178,
+        "end": 77.329
+      },
+      {
+        "word": "de",
+        "start": 77.405,
+        "end": 77.556
+      },
+      {
+        "word": "cem",
+        "start": 77.631,
+        "end": 77.782
+      },
+      {
+        "word": "mil",
+        "start": 77.933,
+        "end": 78.084
+      },
+      {
+        "word": "soldados",
+        "start": 78.159,
+        "end": 78.612
+      },
+      {
+        "word": "morreram",
+        "start": 78.688,
+        "end": 79.141
+      },
+      {
+        "word": "O",
+        "start": 79.367,
+        "end": 79.442
+      },
+      {
+        "word": "Japão",
+        "start": 79.518,
+        "end": 79.82
+      },
+      {
+        "word": "saiu",
+        "start": 79.895,
+        "end": 80.122
+      },
+      {
+        "word": "exausto",
+        "start": 80.235,
+        "end": 80.725
+      },
+      {
+        "word": "e",
+        "start": 80.876,
+        "end": 80.952
+      },
+      {
+        "word": "endividado",
+        "start": 81.027,
+        "end": 81.782
+      },
+      {
+        "word": "A",
+        "start": 81.933,
+        "end": 82.008
+      },
+      {
+        "word": "Rússia",
+        "start": 82.084,
+        "end": 82.537
+      },
+      {
+        "word": "humilhada",
+        "start": 82.612,
+        "end": 83.292
+      },
+      {
+        "word": "mergulhou",
+        "start": 83.367,
+        "end": 83.82
+      },
+      {
+        "word": "na",
+        "start": 83.858,
+        "end": 83.895
+      },
+      {
+        "word": "revolução",
+        "start": 83.971,
+        "end": 84.424
+      },
+      {
+        "word": "de",
+        "start": 84.499,
+        "end": 84.575
+      },
+      {
+        "word": "1905",
+        "start": 84.65,
+        "end": 86.159
+      },
+      {
+        "word": "A",
+        "start": 86.235,
+        "end": 86.31
+      },
+      {
+        "word": "paz",
+        "start": 86.386,
+        "end": 86.537
+      },
+      {
+        "word": "foi",
+        "start": 86.612,
+        "end": 86.789
+      },
+      {
+        "word": "assinada",
+        "start": 86.889,
+        "end": 87.141
+      },
+      {
+        "word": "longe",
+        "start": 87.292,
+        "end": 87.556
+      },
+      {
+        "word": "dali",
+        "start": 87.593,
+        "end": 88.046
+      },
+      {
+        "word": "em",
+        "start": 88.122,
+        "end": 88.197
+      },
+      {
+        "word": "Portsmouth",
+        "start": 88.273,
+        "end": 88.876
+      },
+      {
+        "word": "nos",
+        "start": 88.952,
+        "end": 89.027
+      },
+      {
+        "word": "Estados",
+        "start": 89.141,
+        "end": 89.329
+      },
+      {
+        "word": "Unidos",
+        "start": 89.405,
+        "end": 90.008
+      },
+      {
+        "word": "O",
+        "start": 90.159,
+        "end": 90.235
+      },
+      {
+        "word": "Japão",
+        "start": 90.31,
+        "end": 90.612
+      },
+      {
+        "word": "ficou",
+        "start": 90.688,
+        "end": 90.914
+      },
+      {
+        "word": "com",
+        "start": 90.99,
+        "end": 91.065
+      },
+      {
+        "word": "Port",
+        "start": 91.141,
+        "end": 91.292
+      },
+      {
+        "word": "Arthur",
+        "start": 91.442,
+        "end": 91.895
+      },
+      {
+        "word": "o",
+        "start": 91.933,
+        "end": 91.971
+      },
+      {
+        "word": "sul",
+        "start": 92.046,
+        "end": 92.197
+      },
+      {
+        "word": "da",
+        "start": 92.235,
+        "end": 92.273
+      },
+      {
+        "word": "Manchúria",
+        "start": 92.348,
+        "end": 92.801
+      },
+      {
+        "word": "e",
+        "start": 92.952,
+        "end": 93.027
+      },
+      {
+        "word": "metade",
+        "start": 93.178,
+        "end": 93.48
+      },
+      {
+        "word": "da",
+        "start": 93.556,
+        "end": 93.631
+      },
+      {
+        "word": "ilha",
+        "start": 93.707,
+        "end": 93.782
+      },
+      {
+        "word": "de",
+        "start": 93.858,
+        "end": 93.933
+      },
+      {
+        "word": "Sacalina",
+        "start": 94.008,
+        "end": 94.688
+      },
+      {
+        "word": "e",
+        "start": 94.725,
+        "end": 94.763
+      },
+      {
+        "word": "anexou",
+        "start": 94.839,
+        "end": 95.141
+      },
+      {
+        "word": "a",
+        "start": 95.178,
+        "end": 95.216
+      },
+      {
+        "word": "Coreia",
+        "start": 95.292,
+        "end": 95.744
+      },
+      {
+        "word": "em",
+        "start": 95.82,
+        "end": 95.895
+      },
+      {
+        "word": "1910",
+        "start": 95.933,
+        "end": 97.405
+      },
+      {
+        "word": "Assim",
+        "start": 97.518,
+        "end": 97.933
+      },
+      {
+        "word": "pela",
+        "start": 98.008,
+        "end": 98.159
+      },
+      {
+        "word": "primeira",
+        "start": 98.31,
+        "end": 98.537
+      },
+      {
+        "word": "vez",
+        "start": 98.688,
+        "end": 98.839
+      },
+      {
+        "word": "na",
+        "start": 98.914,
+        "end": 98.99
+      },
+      {
+        "word": "era",
+        "start": 99.065,
+        "end": 99.141
+      },
+      {
+        "word": "moderna",
+        "start": 99.216,
+        "end": 99.82
+      },
+      {
+        "word": "uma",
+        "start": 99.895,
+        "end": 99.971
+      },
+      {
+        "word": "nação",
+        "start": 100.084,
+        "end": 100.348
+      },
+      {
+        "word": "asiática",
+        "start": 100.461,
+        "end": 100.952
+      },
+      {
+        "word": "derrotava",
+        "start": 101.027,
+        "end": 101.48
+      },
+      {
+        "word": "um",
+        "start": 101.556,
+        "end": 101.593
+      },
+      {
+        "word": "império",
+        "start": 101.631,
+        "end": 102.008
+      },
+      {
+        "word": "europeu",
+        "start": 102.046,
+        "end": 102.99
+      },
+      {
+        "word": "Siga",
+        "start": 103.027,
+        "end": 103.216
+      },
+      {
+        "word": "o",
+        "start": 103.254,
+        "end": 103.292
+      },
+      {
+        "word": "canal",
+        "start": 103.367,
+        "end": 103.593
+      },
+      {
+        "word": "para",
+        "start": 103.669,
+        "end": 103.82
+      },
+      {
+        "word": "mais",
+        "start": 103.895,
+        "end": 104.122
+      },
+      {
+        "word": "grandes",
+        "start": 104.235,
+        "end": 104.499
+      },
+      {
+        "word": "guerras",
+        "start": 104.575,
+        "end": 104.801
+      },
+      {
+        "word": "explicadas",
+        "start": 104.876,
+        "end": 105.405
+      },
+      {
+        "word": "no",
+        "start": 105.442,
+        "end": 105.48
+      },
+      {
+        "word": "mapa",
+        "start": 105.556,
+        "end": 106.084
+      }
+    ],
+    "segmentBounds": [
+      {
+        "id": "cap1_estopim",
+        "start": 0.65,
+        "speechStart": 0.65,
+        "speechEnd": 13.858,
+        "end": 13.998
+      },
+      {
+        "id": "cap2_virada",
+        "start": 14.079,
+        "speechStart": 14.159,
+        "speechEnd": 28.65,
+        "end": 28.79
+      },
+      {
+        "id": "cap3_coreia",
+        "start": 28.947,
+        "speechStart": 29.027,
+        "speechEnd": 41.216,
+        "end": 41.356
+      },
+      {
+        "id": "cap4_cerco_mukden",
+        "start": 41.356,
+        "speechStart": 41.405,
+        "speechEnd": 57.48,
+        "end": 57.62
+      },
+      {
+        "id": "cap5_tsushima",
+        "start": 57.702,
+        "speechStart": 57.782,
+        "speechEnd": 72.575,
+        "end": 72.715
+      },
+      {
+        "id": "cap6_impacto",
+        "start": 72.721,
+        "speechStart": 72.801,
+        "speechEnd": 86.159,
+        "end": 86.299
+      },
+      {
+        "id": "cap7_conclusao",
+        "start": 86.299,
+        "speechStart": 86.235,
+        "speechEnd": 106.084,
+        "end": 106.224
+      }
+    ]
+  },
+  "assets": {
+    "portraitCutout": "assets/togo_heihachiro_cutout.png",
+    "portraitScale": 0.78,
+    "documentStamp": "SINAL Z",
+    "documentTitle": "Mensagem de Tōgō à Frota Combinada",
+    "documentExcerpt": "“O destino do Império depende desta batalha. Que cada homem dê o máximo de si.”",
+    "documentMeta": "Encouraçado Mikasa · 27 de maio de 1905"
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 14.05,
+      "atlasHeader": "ATLAS DA ÁSIA ORIENTAL · 1904",
+      "regionLabel": "MANCHÚRIA & COREIA",
+      "coordinates": "38°48′N · 121°15′E",
+      "bigYear": "1904",
+      "yearAppearAt": 0.88,
+      "caption": "Port Arthur: o porto de águas quentes da Rússia",
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "8 DE FEVEREIRO DE 1904",
+          "headline": "ATAQUE A PORT ARTHUR",
+          "sub": "Torpedeiros japoneses atacam sem declaração de guerra",
+          "at": "cap1_estopim",
+          "phase": [
+            0.18,
+            0.92
+          ],
+          "x": 540,
+          "y": 385,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "start": 14.05,
+      "end": 28.85,
+      "initialTag": "ALMIRANTE TŌGŌ HEIHACHIRŌ",
+      "initialName": "PAÍS ATRASADO",
+      "finalName": "POTÊNCIA MODERNA",
+      "transformAt": 19.44,
+      "highlightAt": 22.16,
+      "roleTag": "COMANDANTE DA FROTA COMBINADA"
+    },
+    "act3": {
+      "start": 28.85,
+      "end": 109.16,
+      "mapHeader": "TEATRO DE GUERRA · 1904–1905",
+      "mapTitle": "A GUERRA PELA MANCHÚRIA",
+      "legendAttacker": "Império do Japão",
+      "legendTerritory": "Áreas tomadas pelo Japão",
+      "legendRoutes": "Ofensivas japonesas",
+      "legendDashed": "Recuo e frota russa",
+      "endCardAt": 101.03,
+      "holdSeconds": 2.6,
+      "finalTitle": "O JAPÃO VENCE UM IMPÉRIO EUROPEU",
+      "finalSubtitle": "Guerra Russo-Japonesa · 1904–1905",
+      "endDocStamp": "TRATADO",
+      "endDocTitle": "Tratado de Portsmouth",
+      "endDocExcerpt": "A Rússia reconhece os interesses preponderantes do Japão na Coreia e transfere o arrendamento de Port Arthur e o sul de Sacalina.",
+      "endDocMeta": "Portsmouth, EUA · 5 de setembro de 1905",
+      "yearStart": 1904,
+      "yearEnd": 1905,
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "MAIO DE 1904",
+          "headline": "BATALHA DO RIO YALU",
+          "sub": "O Japão cruza a fronteira da Manchúria",
+          "at": "cap3_coreia",
+          "phase": [
+            0.3,
+            0.62
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        },
+        {
+          "style": "note",
+          "kicker": "AGO 1904 – JAN 1905",
+          "headline": "CERCO DE PORT ARTHUR",
+          "sub": "A Colina 203 decide a fortaleza",
+          "at": "cap4_cerco_mukden",
+          "phase": [
+            0.02,
+            0.42
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": 0.012
+        },
+        {
+          "style": "note",
+          "kicker": "MARÇO DE 1905",
+          "headline": "BATALHA DE MUKDEN",
+          "sub": "Mais de 500 mil homens em combate",
+          "at": "cap4_cerco_mukden",
+          "phase": [
+            0.6,
+            0.95
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        },
+        {
+          "style": "note",
+          "kicker": "27–28 DE MAIO DE 1905",
+          "headline": "BATALHA DE TSUSHIMA",
+          "sub": "21 navios russos afundados",
+          "at": "cap5_tsushima",
+          "phase": [
+            0.66,
+            0.98
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": 0.012
+        },
+        {
+          "style": "stat",
+          "kicker": "CUSTO HUMANO",
+          "headline": "+100 MIL MORTOS",
+          "sub": "em 19 meses de guerra",
+          "at": "cap6_impacto",
+          "phase": [
+            0.25,
+            0.85
+          ],
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        },
+        {
+          "style": "note",
+          "kicker": "5 DE SETEMBRO DE 1905",
+          "headline": "TRATADO DE PORTSMOUTH",
+          "sub": "Paz mediada por Theodore Roosevelt",
+          "at": "cap7_conclusao",
+          "phase": [
+            0.03,
+            0.38
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": 0.012
+        }
+      ]
+    }
+  },
+  "map": {
+    "focusCountry": "Japan",
+    "projection": {
+      "minLon": 104,
+      "maxLon": 150,
+      "minLat": 10,
+      "maxLat": 54
+    },
+    "focusPoint": {
+      "lon": 121.25,
+      "lat": 38.8
+    },
+    "camera": {
+      "startLon": 121.25,
+      "startLat": 38.8,
+      "startZoom": 4.2,
+      "focusZoom": 2.4,
+      "act3StartLon": 125.6,
+      "act3StartLat": 38.4,
+      "act3StartZoom": 1.3,
+      "endLon": 131.0,
+      "endLat": 40.5,
+      "endZoom": 0.56
+    },
+    "geoJourney": [
+      "Port Arthur",
+      "Chemulpo",
+      "Rio Yalu",
+      "Península de Liaodong",
+      "Colina 203",
+      "Mukden",
+      "Harbin",
+      "Mar do Sul da China",
+      "Estreito de Tsushima",
+      "Sacalina"
+    ],
+    "mountainBelts": [
+      {
+        "lon": 128.0,
+        "lat": 42.0,
+        "rx": 60,
+        "ry": 20,
+        "rot": -0.6,
+        "label": "Montes Changbai"
+      },
+      {
+        "lon": 120.5,
+        "lat": 48.0,
+        "rx": 30,
+        "ry": 80,
+        "rot": 0.3,
+        "label": "Grande Khingan"
+      },
+      {
+        "lon": 137.8,
+        "lat": 36.2,
+        "rx": 40,
+        "ry": 14,
+        "rot": -0.9,
+        "label": "Alpes Japoneses"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "Manchúria",
+        "lon": 126.0,
+        "lat": 46.0,
+        "size": 17,
+        "italic": false
+      },
+      {
+        "text": "Mar Amarelo",
+        "lon": 123.5,
+        "lat": 36.0,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "Mar do Japão",
+        "lon": 134.0,
+        "lat": 40.0,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "Oceano Pacífico",
+        "lon": 143.0,
+        "lat": 30.0,
+        "size": 16,
+        "italic": true
+      },
+      {
+        "text": "Mar do Sul da China",
+        "lon": 114.0,
+        "lat": 16.0,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "Estreito de Tsushima",
+        "lon": 129.6,
+        "lat": 33.9,
+        "size": 12,
+        "italic": true
+      },
+      {
+        "text": "Rio Yalu",
+        "lon": 125.0,
+        "lat": 40.7,
+        "size": 11,
+        "italic": true
+      },
+      {
+        "text": "Península de Liaodong",
+        "lon": 122.3,
+        "lat": 39.9,
+        "size": 11,
+        "italic": false
+      },
+      {
+        "text": "Sacalina",
+        "lon": 143.2,
+        "lat": 50.6,
+        "size": 12,
+        "italic": false
+      }
+    ],
+    "territories": [
+      {
+        "id": "t_japao",
+        "label": "Império do Japão",
+        "year": "1904",
+        "role": "attacker",
+        "revealDir": "fade",
+        "countries": [
+          "Japan"
+        ],
+        "at": "cap3_coreia",
+        "phase": [
+          0.0,
+          0.12
+        ]
+      },
+      {
+        "id": "t_coreia",
+        "label": "Coreia ocupada",
+        "year": "1904",
+        "role": "attacked",
+        "revealDir": "north",
+        "countries": [
+          "South Korea",
+          "North Korea"
+        ],
+        "at": "cap3_coreia",
+        "phase": [
+          0.12,
+          0.5
+        ]
+      },
+      {
+        "id": "t_liaodong",
+        "label": "Port Arthur e Liaodong",
+        "year": "1905",
+        "role": "attacked",
+        "revealDir": "south",
+        "countries": [
+          "China"
+        ],
+        "clipBounds": {
+          "minLon": 120.8,
+          "maxLon": 123.6,
+          "minLat": 38.6,
+          "maxLat": 40.4
+        },
+        "at": "cap4_cerco_mukden",
+        "phase": [
+          0.3,
+          0.5
+        ]
+      },
+      {
+        "id": "t_manchuria_sul",
+        "label": "Sul da Manchúria",
+        "year": "1905",
+        "role": "attacked",
+        "revealDir": "north",
+        "countries": [
+          "China"
+        ],
+        "clipBounds": {
+          "minLon": 121.0,
+          "maxLon": 126.0,
+          "minLat": 40.4,
+          "maxLat": 43.0
+        },
+        "at": "cap4_cerco_mukden",
+        "phase": [
+          0.58,
+          0.82
+        ]
+      },
+      {
+        "id": "t_sacalina_sul",
+        "label": "Sul de Sacalina",
+        "year": "1905",
+        "role": "attacked",
+        "revealDir": "north",
+        "countries": [
+          "Russia"
+        ],
+        "clipBounds": {
+          "minLon": 141.5,
+          "maxLon": 144.8,
+          "minLat": 45.8,
+          "maxLat": 50.0
+        },
+        "at": "cap7_conclusao",
+        "phase": [
+          0.35,
+          0.58
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "r_coreia",
+        "label": "Avanço pela Coreia",
+        "style": "solid",
+        "points": [
+          [
+            126.6,
+            37.47
+          ],
+          [
+            126.2,
+            38.2
+          ],
+          [
+            125.75,
+            39.02
+          ],
+          [
+            125.4,
+            39.6
+          ],
+          [
+            124.8,
+            40.0
+          ],
+          [
+            124.45,
+            40.2
+          ],
+          [
+            124.2,
+            40.45
+          ]
+        ],
+        "at": "cap3_coreia",
+        "phase": [
+          0.05,
+          0.5
+        ]
+      },
+      {
+        "id": "r_liaodong",
+        "label": "Desembarque em Liaodong",
+        "style": "solid",
+        "points": [
+          [
+            123.9,
+            39.6
+          ],
+          [
+            123.3,
+            39.35
+          ],
+          [
+            122.85,
+            39.45
+          ],
+          [
+            122.3,
+            39.25
+          ],
+          [
+            121.75,
+            39.1
+          ],
+          [
+            121.4,
+            38.92
+          ],
+          [
+            121.25,
+            38.82
+          ]
+        ],
+        "at": "cap3_coreia",
+        "phase": [
+          0.6,
+          0.95
+        ]
+      },
+      {
+        "id": "r_mukden",
+        "label": "Marcha a Mukden",
+        "style": "solid",
+        "points": [
+          [
+            121.25,
+            38.82
+          ],
+          [
+            121.7,
+            39.2
+          ],
+          [
+            122.1,
+            39.9
+          ],
+          [
+            122.5,
+            40.6
+          ],
+          [
+            122.95,
+            41.1
+          ],
+          [
+            123.2,
+            41.5
+          ],
+          [
+            123.43,
+            41.8
+          ]
+        ],
+        "at": "cap4_cerco_mukden",
+        "phase": [
+          0.45,
+          0.68
+        ]
+      },
+      {
+        "id": "r_recuo_russo",
+        "label": "Recuo russo",
+        "style": "dashed",
+        "points": [
+          [
+            123.43,
+            41.8
+          ],
+          [
+            123.85,
+            42.3
+          ],
+          [
+            124.4,
+            43.2
+          ],
+          [
+            125.3,
+            43.9
+          ],
+          [
+            126.0,
+            44.9
+          ],
+          [
+            126.6,
+            45.75
+          ]
+        ],
+        "at": "cap4_cerco_mukden",
+        "phase": [
+          0.82,
+          0.98
+        ]
+      },
+      {
+        "id": "r_frota_baltico",
+        "label": "Frota russa do Báltico",
+        "style": "dashed",
+        "points": [
+          [
+            109.2,
+            11.9
+          ],
+          [
+            112.0,
+            15.0
+          ],
+          [
+            117.0,
+            19.5
+          ],
+          [
+            121.5,
+            21.8
+          ],
+          [
+            124.5,
+            26.0
+          ],
+          [
+            127.0,
+            30.5
+          ],
+          [
+            129.0,
+            33.6
+          ],
+          [
+            129.5,
+            34.3
+          ]
+        ],
+        "at": "cap5_tsushima",
+        "phase": [
+          0.15,
+          0.62
+        ]
+      },
+      {
+        "id": "r_togo",
+        "label": "Frota de Tōgō",
+        "style": "solid",
+        "points": [
+          [
+            128.6,
+            35.1
+          ],
+          [
+            128.85,
+            34.85
+          ],
+          [
+            129.1,
+            34.6
+          ],
+          [
+            129.4,
+            34.4
+          ]
+        ],
+        "at": "cap5_tsushima",
+        "phase": [
+          0.6,
+          0.76
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "Chemulpo",
+        "lon": 126.6,
+        "lat": 37.47,
+        "major": false,
+        "at": "cap3_coreia",
+        "phase": 0.05
+      },
+      {
+        "name": "Port Arthur",
+        "lon": 121.25,
+        "lat": 38.8,
+        "major": true,
+        "at": "cap3_coreia",
+        "phase": 0.85
+      },
+      {
+        "name": "Mukden",
+        "lon": 123.43,
+        "lat": 41.8,
+        "major": true,
+        "at": "cap4_cerco_mukden",
+        "phase": 0.62
+      },
+      {
+        "name": "Harbin",
+        "lon": 126.6,
+        "lat": 45.75,
+        "major": false,
+        "at": "cap4_cerco_mukden",
+        "phase": 0.92
+      },
+      {
+        "name": "Vladivostok",
+        "lon": 131.9,
+        "lat": 43.1,
+        "major": true,
+        "at": "cap5_tsushima",
+        "phase": 0.45
+      },
+      {
+        "name": "Tsushima",
+        "lon": 129.3,
+        "lat": 34.4,
+        "major": false,
+        "at": "cap5_tsushima",
+        "phase": 0.6
+      }
+    ],
+    "cameraWaypoints": [
+      {
+        "at": "cap3_coreia",
+        "phase": 0.0,
+        "lon": 125.6,
+        "lat": 38.4,
+        "zoom": 1.3
+      },
+      {
+        "followRoute": "r_coreia",
+        "zoom": 1.25
+      },
+      {
+        "followRoute": "r_liaodong",
+        "zoom": 1.2
+      },
+      {
+        "at": "cap4_cerco_mukden",
+        "phase": 0.12,
+        "lon": 121.6,
+        "lat": 39.0,
+        "zoom": 1.2
+      },
+      {
+        "followRoute": "r_mukden",
+        "zoom": 1.05
+      },
+      {
+        "at": "cap4_cerco_mukden",
+        "phase": 0.95,
+        "lon": 124.5,
+        "lat": 43.4,
+        "zoom": 0.95
+      },
+      {
+        "at": "cap5_tsushima",
+        "phase": 0.12,
+        "lon": 116.0,
+        "lat": 21.0,
+        "zoom": 0.62
+      },
+      {
+        "followRoute": "r_frota_baltico",
+        "zoom": 0.75
+      },
+      {
+        "at": "cap5_tsushima",
+        "phase": 0.8,
+        "lon": 129.3,
+        "lat": 34.6,
+        "zoom": 0.95
+      },
+      {
+        "at": "cap6_impacto",
+        "phase": 0.45,
+        "lon": 128.0,
+        "lat": 37.5,
+        "zoom": 0.56
+      },
+      {
+        "at": "cap7_conclusao",
+        "phase": 0.3,
+        "lon": 131.0,
+        "lat": 40.5,
+        "zoom": 0.56
+      }
+    ],
+    "dataFile": "maps_world.js",
+    "homelandPolygon": [
+      [
+        120.8,
+        39.2
+      ],
+      [
+        122.0,
+        39.2
+      ],
+      [
+        122.0,
+        38.5
+      ],
+      [
+        120.8,
+        38.5
+      ]
+    ]
+  },
+  "sfxCues": [
+    {
+      "time": 0.55,
+      "type": "paper_slide",
+      "gain": 0.45
+    },
+    {
+      "time": 0.88,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 14.05,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 19.44,
+      "type": "pen_scratch",
+      "gain": 0.46
+    },
+    {
+      "time": 22.16,
+      "type": "highlighter_swipe",
+      "gain": 0.62
+    },
+    {
+      "time": 28.85,
+      "type": "camera_whoosh",
+      "gain": 0.52
+    },
+    {
+      "time": 33.44,
+      "type": "pen_scratch",
+      "gain": 0.45
+    },
+    {
+      "time": 38.69,
+      "type": "pen_scratch",
+      "gain": 0.45
+    },
+    {
+      "time": 41.41,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 49.33,
+      "type": "camera_whoosh",
+      "gain": 0.48
+    },
+    {
+      "time": 52.31,
+      "type": "stamp_tick",
+      "gain": 0.52
+    },
+    {
+      "time": 57.78,
+      "type": "camera_whoosh",
+      "gain": 0.48
+    },
+    {
+      "time": 66.16,
+      "type": "stamp_tick",
+      "gain": 0.52
+    },
+    {
+      "time": 72.8,
+      "type": "camera_whoosh",
+      "gain": 0.48
+    },
+    {
+      "time": 77.63,
+      "type": "stamp_tick",
+      "gain": 0.56
+    },
+    {
+      "time": 86.3,
+      "type": "camera_whoosh",
+      "gain": 0.48
+    },
+    {
+      "time": 93.86,
+      "type": "stamp_tick",
+      "gain": 0.52
+    },
+    {
+      "time": 101.03,
+      "type": "paper_slide",
+      "gain": 0.55
+    }
+  ]
+}

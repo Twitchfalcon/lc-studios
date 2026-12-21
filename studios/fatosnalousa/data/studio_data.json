@@ -142,6 +142,81 @@
   },
   "episodes": [
     {
+      "id": "ep10-efeito-1-por-cento",
+      "number": 10,
+      "slug": "efeito-1-por-cento",
+      "title": "Quanto vale melhorar 1% ao dia em 1 ano? #shorts #fatosnalousa",
+      "date": "2026-12-21",
+      "status": "agendado",
+      "format": "pizarra-blanca",
+      "duration_s": 81.53,
+      "words": 256,
+      "resolution": "1080x1920 @ 30fps",
+      "size_mb": 27.58,
+      "video_url": null,
+      "video_url_local": null,
+      "audioMix": {
+        "url": "/assets/audio/ep10_efeito_1_por_cento_vo.mp3",
+        "name": "ep10_efeito_1_por_cento_vo.mp3",
+        "sizeLabel": "1880 KB"
+      },
+      "thumb16x9": {
+        "url": "/assets/thumbs/ep10_efeito_1_por_cento_thumb_16x9.png",
+        "name": "ep10_efeito_1_por_cento_thumb_16x9.png",
+        "sizeLabel": "179 KB"
+      },
+      "thumb9x16": {
+        "url": "/assets/thumbs/ep10_efeito_1_por_cento_thumb_9x16.png",
+        "name": "ep10_efeito_1_por_cento_thumb_9x16.png",
+        "sizeLabel": "421 KB"
+      },
+      "qaSheet": {
+        "url": "/assets/thumbs/ep10_efeito_1_por_cento_qa_sheet.jpg",
+        "name": "ep10_efeito_1_por_cento_qa_sheet.jpg",
+        "sizeLabel": "108 KB"
+      },
+      "defaultThumb": {
+        "line1": "QUANTO VALE 1% AO DIA?",
+        "line2": "37,78× EM 1 ANO",
+        "tag": "Fatos na Lousa",
+        "accent": "red"
+      },
+      "frames": [
+        {
+          "t": "0:05",
+          "label": "01 · Gancho: +1% ao dia → ×37,78",
+          "src": "/assets/frames/ep10_01_gancho.jpg"
+        },
+        {
+          "t": "0:26",
+          "label": "02 · 1,01³⁶⁵ = 37,78× vs 0,99³⁶⁵ = 0,03×",
+          "src": "/assets/frames/ep10_02_conta.jpg"
+        },
+        {
+          "t": "0:39",
+          "label": "03 · O platô nos primeiros meses",
+          "src": "/assets/frames/ep10_03_plato.jpg"
+        },
+        {
+          "t": "0:47",
+          "label": "04 · Virada nos últimos 65 dias",
+          "src": "/assets/frames/ep10_04_virada.jpg"
+        },
+        {
+          "t": "1:01",
+          "label": "05 · Hábitos Atômicos e ciclismo (2003)",
+          "src": "/assets/frames/ep10_05_origem.jpg"
+        },
+        {
+          "t": "1:20",
+          "label": "06 · Modelo × Vida Real e chamada",
+          "src": "/assets/frames/ep10_06_ressalva.jpg"
+        }
+      ],
+      "script": "Se você melhorar um por cento por dia durante um ano, termina trinta e sete vezes melhor. Parece exagero, mas a conta é simples. Olha na lousa.\n\nComece com o número um e multiplique por um vírgula zero um a cada dia. Depois de trezentas e sessenta e cinco vezes, o resultado é trinta e sete vírgula setenta e oito. Já no sentido inverso, piorando um por cento por dia, você multiplica por zero vírgula noventa e nove, e no fim do ano sobra zero vírgula zero três. Quase nada.\n\nAgora repara no caminho. Com cem dias, você está pouco menos de três vezes melhor. Na metade do ano, seis vezes. A curva fica quase deitada por meses, e é aí que muita gente desiste.\n\nSó que no segundo semestre ela empina, e nos últimos sessenta e cinco dias o valor quase dobra, de vinte para trinta e oito. É o que se costuma chamar de ponto de inflexão.\n\nEssa conta ficou famosa com Hábitos Atômicos, livro de James Clear. Lá aparece Dave Brailsford, que assumiu o ciclismo britânico em dois mil e três apostando em ganhos marginais, pequenos ajustes em tudo, do selim ao travesseiro.\n\nAgora a ressalva honesta. Ninguém melhora um por cento todo santo dia para sempre. O progresso desacelera e esbarra em limites do corpo e da técnica. O gráfico serve para enxergar o acúmulo, e funciona melhor como bússola do que como promessa.\n\nSe você gosta de ver a matemática do dia a dia desenhada assim, segue o Fatos na Lousa.",
+      "caption": "Se você melhorar 1% por dia durante 1 ano, termina 37,78 vezes melhor — e se piorar 1% ao dia, sobra 0,03 no fim do ano. Neste vídeo do Fatos na Lousa, desenhamos ao vivo a conta e a forma real da curva exponencial:\n\n• A conta na lousa: 1,01 elevado a 365 dá 37,78. Já 0,99 elevado a 365 cai para 0,0255 (cerca de 0,03).\n• O platô dos primeiros meses: no dia 100 o acumulado ainda está em 2,7x e na metade do ano (dia 182) em cerca de 6x — é nessa faixa plana que muita gente desiste.\n• A virada no segundo semestre: o valor dobra aproximadamente a cada 70 dias, e nos últimos 65 dias salta de cerca de 20 para quase 38.\n• A origem do exemplo: popularizado por James Clear em Hábitos Atômicos, com o caso de Dave Brailsford no ciclismo britânico em 2003 e a ideia dos ganhos marginais.\n• A ressalva honesta: na prática, ninguém melhora 1% todo dia para sempre; o progresso real desacelera e esbarra em limites do corpo e da técnica. O gráfico funciona como bússola, não como promessa.\n\nConteúdo informativo e educativo.\n\nFontes consultadas:\n• Clear, James (2018). Atomic Habits (Ed. brasileira: Hábitos Atômicos, Alta Books, 2019), cap. 1.\n• Clear, James. \"This Coach Improved Every Tiny Thing by 1 Percent and Here's What Happened\" (jamesclear.com/marginal-gains).\n• Harrell, Eben (30 out. 2015). \"How 1% Performance Improvements Led to Olympic Gold\", Harvard Business Review.\n• Newell, A. & Rosenbloom, P. S. (1981). \"Mechanisms of skill acquisition and the law of practice\", in Cognitive Skills and Their Acquisition, pp. 1–55.\n• Heathcote, A., Brown, S. & Mewhort, D. J. K. (2000). \"The power law repealed: The case for an exponential law of practice\", Psychonomic Bulletin & Review, 7(2), 185–207.\n\nSiga o Fatos na Lousa para ver mais ideias e matemática do dia a dia explicadas direto no traço!"
+    },
+    {
       "id": "ep09-tecnica-feynman",
       "number": 9,
       "slug": "tecnica-feynman",
@@ -983,7 +1058,7 @@
       "topic": "O efeito 1% ao dia: por que pequenas melhoras mudam o ano inteiro",
       "ytTitle": "Quanto vale melhorar 1% ao dia em 1 ano",
       "diagram": "Gráfico exponencial: 1,01^365 = 37,7x (verde) vs 0,99^365 = 0,03 (vermelho)",
-      "status": "PENDENTE"
+      "status": "PRODUZIDO"
     },
     {
       "id": "fnl-10",
@@ -1148,7 +1223,7 @@
       "title": "Efeito 1% ao dia: 37,7x em um ano",
       "first_image": "Post-it '1,01^365 = 37,7x' ao lado de curva exponencial verde",
       "metaphor": "Duas curvas que parecem iguais no mês 1 e explodem no mês 12.",
-      "status": "agendado_21_12"
+      "status": "produzido"
     },
     {
       "id": "idea-10",
@@ -1160,6 +1235,30 @@
     }
   ],
   "thumbnails": [
+    {
+      "file": "ep10_efeito_1_por_cento_qa_sheet.jpg",
+      "url": "/assets/thumbs/ep10_efeito_1_por_cento_qa_sheet.jpg",
+      "fmt": "qa",
+      "episodeId": "ep10-efeito-1-por-cento",
+      "label": "EP #10 · Prancha QA (Quadros)",
+      "sizeLabel": "108 KB"
+    },
+    {
+      "file": "ep10_efeito_1_por_cento_thumb_16x9.png",
+      "url": "/assets/thumbs/ep10_efeito_1_por_cento_thumb_16x9.png",
+      "fmt": "16x9",
+      "episodeId": "ep10-efeito-1-por-cento",
+      "label": "EP #10 · Thumbnail 16:9 (Efeito 1%)",
+      "sizeLabel": "179 KB"
+    },
+    {
+      "file": "ep10_efeito_1_por_cento_thumb_9x16.png",
+      "url": "/assets/thumbs/ep10_efeito_1_por_cento_thumb_9x16.png",
+      "fmt": "9x16",
+      "episodeId": "ep10-efeito-1-por-cento",
+      "label": "EP #10 · Capa 9:16 (Efeito 1%)",
+      "sizeLabel": "421 KB"
+    },
     {
       "file": "ep09_tecnica_feynman_qa_sheet.jpg",
       "url": "/assets/thumbs/ep09_tecnica_feynman_qa_sheet.jpg",

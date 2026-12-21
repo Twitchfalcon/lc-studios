@@ -1,23 +1,21 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-21T07:50:18",
-  "updatedAtLabel": "21/12/2026 às 07:50",
+  "updatedAt": "2026-12-21T08:18:03",
+  "updatedAtLabel": "21/12/2026 às 08:18",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-21T08:19:19",
-    "nextSyncLabel": "08:19",
-    "lastTrigger": "agendado",
-    "onDemand": true
+    "nextSyncAt": "2026-12-21T08:48:03",
+    "nextSyncLabel": "08:48"
   },
   "infra": {
     "supabaseRef": "ufcarqmpnxdugpmmyoiy",
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 56806,
+    "views": 56820,
     "followers": 191,
     "likes": 2410,
     "comments": 26,
@@ -32,17 +30,17 @@
       "style": "Editorial Vox · Mapas Reais 2.5D",
       "format": "9:16 Full HD · 30fps",
       "voiceSystem": "PT-BR Neural (Antonio) + Trilha & SFX",
-      "videosReady": 39,
-      "totalDurationSec": 4240.4,
-      "queueDone": 35,
+      "videosReady": 40,
+      "totalDurationSec": 4349.6,
+      "queueDone": 36,
       "queueTotal": 50,
-      "queueLabel": "35/50 calendário",
+      "queueLabel": "36/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "21/12/2026 às 07:49",
+        "collectedAt": "21/12/2026 às 08:17",
         "totals": {
           "followers": 117,
-          "views": 20879,
+          "views": 20882,
           "likes": 1054,
           "comments": 10,
           "posts": 62,
@@ -117,8 +115,7 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "21/12/2026 07:49",
-            "apiOkAt": "2026-12-21T07:49:53"
+            "syncedAt": "21/12/2026 08:17"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,7 +124,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 77,
-            "views": 12126,
+            "views": 12129,
             "likes": 642,
             "comments": 4,
             "posts": 18,
@@ -163,7 +160,7 @@
                 "id": "18095659217245765",
                 "title": "Em julho de 1870, um telegrama editado por Otto von Bismarck transformou uma crise diplomá",
                 "publishedAt": "2026-12-20",
-                "views": 1254,
+                "views": 1257,
                 "likes": 70,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhK8ScFATKJ/"
@@ -188,15 +185,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "21/12/2026 07:49",
-            "apiOkAt": "2026-12-21T07:49:53",
-            "publicCheck": {
-              "followers": 57,
-              "likes": null,
-              "posts": 18,
-              "views": null,
-              "checkedAt": "21/12/2026 07:50"
-            }
+            "syncedAt": "21/12/2026 08:17"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -272,19 +261,17 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "21/12/2026 07:49",
-            "apiOkAt": "2026-12-21T07:49:53",
-            "publicCheck": {
-              "followers": 16,
-              "likes": 142,
-              "posts": 9,
-              "views": null,
-              "checkedAt": "21/12/2026 07:50"
-            }
+            "syncedAt": "21/12/2026 08:17"
           }
         }
       },
       "recentEpisodes": [
+        {
+          "id": "guerra_russo_japonesa",
+          "title": "Guerra Russo-Japonesa (1904-1905)",
+          "duration": 109.16,
+          "sizeLabel": "78.46 MB"
+        },
         {
           "id": "guerra_franco_prussiana",
           "title": "Guerra Franco-Prussiana (1870-1871)",
@@ -308,12 +295,6 @@
           "title": "Guerra dos Sete Anos (1756-1763)",
           "duration": 135.56,
           "sizeLabel": "101.91 MB"
-        },
-        {
-          "id": "segunda_guerra_punica",
-          "title": "Segunda Guerra Púnica (218-201 a.C.)",
-          "duration": 153.54,
-          "sizeLabel": "140.41 MB"
         }
       ]
     },
@@ -332,10 +313,10 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "21/12/2026 às 07:49",
+        "collectedAt": "21/12/2026 às 08:17",
         "totals": {
           "followers": 40,
-          "views": 25976,
+          "views": 25984,
           "likes": 1034,
           "comments": 13,
           "posts": 25,
@@ -410,8 +391,7 @@
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
               }
             ],
-            "syncedAt": "21/12/2026 07:49",
-            "apiOkAt": "2026-12-21T07:49:53"
+            "syncedAt": "21/12/2026 08:17"
           },
           "instagram": {
             "platform": "instagram",
@@ -420,7 +400,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 4,
-            "views": 9111,
+            "views": 9119,
             "likes": 602,
             "comments": 2,
             "posts": 11,
@@ -481,15 +461,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "21/12/2026 07:49",
-            "apiOkAt": "2026-12-21T07:49:53",
-            "publicCheck": {
-              "followers": 4,
-              "likes": null,
-              "posts": 11,
-              "views": null,
-              "checkedAt": "21/12/2026 07:50"
-            }
+            "syncedAt": "21/12/2026 08:17"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -535,15 +507,7 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "21/12/2026 07:49",
-            "apiOkAt": "2026-12-21T07:49:53",
-            "publicCheck": {
-              "followers": 2,
-              "likes": 42,
-              "posts": 3,
-              "views": null,
-              "checkedAt": "21/12/2026 07:50"
-            }
+            "syncedAt": "21/12/2026 08:17"
           }
         }
       },
@@ -594,16 +558,16 @@
       "format": "9:16 Full HD · 30fps",
       "voiceSystem": "ElevenLabs · Muhammad (PT-BR · x1.08)",
       "voiceShort": "Muhammad",
-      "videosReady": 9,
-      "totalDurationSec": 836.8,
-      "queueDone": 9,
+      "videosReady": 10,
+      "totalDurationSec": 918.4,
+      "queueDone": 10,
       "queueTotal": 21,
-      "queueLabel": "9/21 dez (1/dia)",
+      "queueLabel": "10/21 dez (1/dia)",
       "social": {
-        "collectedAt": "21/12/2026 às 07:49",
+        "collectedAt": "21/12/2026 às 08:18",
         "totals": {
           "followers": 34,
-          "views": 9951,
+          "views": 9954,
           "likes": 322,
           "comments": 3,
           "posts": 17,
@@ -618,7 +582,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 22,
-            "views": 7606,
+            "views": 7609,
             "likes": 208,
             "comments": 3,
             "posts": 8,
@@ -627,7 +591,7 @@
                 "id": "zCBhk4SPGaQ",
                 "title": "Nova Escala 5x2: o que muda no trabalho e no salário? #shorts #escala5x2 #fatosnalousa",
                 "publishedAt": "2026-12-17",
-                "views": 1890,
+                "views": 1893,
                 "likes": 37,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=zCBhk4SPGaQ"
@@ -678,8 +642,7 @@
                 "url": "https://www.youtube.com/watch?v=qKY1A7Lyu-A"
               }
             ],
-            "syncedAt": "21/12/2026 07:49",
-            "apiOkAt": "2026-12-21T07:49:53"
+            "syncedAt": "21/12/2026 08:17"
           },
           "instagram": {
             "platform": "instagram",
@@ -749,8 +712,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "21/12/2026 07:49",
-            "apiOkAt": "2026-12-21T07:49:53"
+            "syncedAt": "21/12/2026 08:18"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -776,12 +738,18 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "21/12/2026 07:49",
-            "apiOkAt": "2026-12-21T07:49:53"
+            "syncedAt": "21/12/2026 08:18"
           }
         }
       },
       "recentEpisodes": [
+        {
+          "id": "ep10-efeito-1-por-cento",
+          "title": "Quanto vale melhorar 1% ao dia em 1 ano? #shorts #fatosnalousa",
+          "duration": 81.53,
+          "sizeLabel": "27.58 MB",
+          "qualityBadge": "Piloto Lousa PASS"
+        },
         {
           "id": "ep09-tecnica-feynman",
           "title": "Como aprender qualquer tema em 4 passos (Técnica Feynman) #shorts #fatosnalousa",
@@ -808,13 +776,6 @@
           "title": "Nova Escala 5x2: o que muda no trabalho e no salário? #shorts #escala5x2 #fatosnalousa",
           "duration": 152.83,
           "sizeLabel": "51.49 MB",
-          "qualityBadge": "Piloto Lousa PASS"
-        },
-        {
-          "id": "ep05-efeito-zeigarnik",
-          "title": "Por que sua mente trava no que não terminou? #shorts #fatosnalousa #psicologia",
-          "duration": 76.84,
-          "sizeLabel": "26.46 MB",
           "qualityBadge": "Piloto Lousa PASS"
         }
       ]

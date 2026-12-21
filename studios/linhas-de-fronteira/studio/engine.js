@@ -663,6 +663,23 @@
     });
   }
 
+  // Auto-fit font size so text NEVER clips or overflows its container box
+  function fitFontSize(ctx, text, maxWidth, maxPx, minPx, fontBuilder) {
+    const str = String(text || "");
+    let sz = maxPx;
+    ctx.font = fontBuilder(sz);
+    if (!str || maxWidth <= 0) return sz;
+    const w0 = ctx.measureText(str).width;
+    if (w0 <= maxWidth) return sz;
+    sz = Math.max(minPx, Math.floor(sz * (maxWidth / w0)));
+    ctx.font = fontBuilder(sz);
+    while (sz > minPx && ctx.measureText(str).width > maxWidth) {
+      sz -= 1;
+      ctx.font = fontBuilder(sz);
+    }
+    return sz;
+  }
+
   function drawEditorialSubtitles(ctx, t, phrases, pal) {
     if (!phrases || !phrases.length) return;
     let active = null;
@@ -681,7 +698,9 @@
 
     ctx.save();
     ctx.globalAlpha = alpha;
-    ctx.font = '800 37px "Inter", "Segoe UI", sans-serif';
+    const fullLine = active.words.map((w) => w.word).join(" ");
+    const subSz = fitFontSize(ctx, fullLine, W - 180, 37, 24, (s) => `800 ${s}px "Inter", "Segoe UI", sans-serif`);
+    ctx.font = `800 ${subSz}px "Inter", "Segoe UI", sans-serif`;
 
     const spaceW = ctx.measureText(" ").width;
     const widths = active.words.map((w) => ctx.measureText(w.word).width);
@@ -766,26 +785,32 @@
 
     ctx.textAlign = "left";
     const leftX = -cardW / 2 + 34;
+    const maxCalloutW = cardW - 64;
 
     ctx.fillStyle = isStat ? pal.territoryRed : pal.mutedInk;
-    ctx.font = '700 20px "JetBrains Mono", monospace';
-    ctx.fillText(callout.kicker || "", leftX, -cardH / 2 + 38);
+    const kickTxt = callout.kicker || "";
+    fitFontSize(ctx, kickTxt, maxCalloutW, 20, 14, (s) => `700 ${s}px "JetBrains Mono", monospace`);
+    ctx.fillText(kickTxt, leftX, -cardH / 2 + 38);
 
     if (isStat) {
-      drawHighlighterStroke(ctx, leftX - 4, -22, Math.min(cardW - 76, 610), 54, pIn, pal.highlightYellow, -0.006);
+      const headTxt = callout.headline || "";
+      fitFontSize(ctx, headTxt, maxCalloutW - 8, 54, 28, (s) => `700 ${s}px "Oswald", sans-serif`);
+      const hlW = Math.min(maxCalloutW, ctx.measureText(headTxt).width + 32);
+      drawHighlighterStroke(ctx, leftX - 4, -22, hlW, 54, pIn, pal.highlightYellow, -0.006);
       ctx.fillStyle = pal.ink;
-      ctx.font = '700 54px "Oswald", sans-serif';
-      ctx.fillText(callout.headline || "", leftX + 4, 22);
+      ctx.fillText(headTxt, leftX + 4, 22);
+      const subTxt = callout.sub || "";
       ctx.fillStyle = pal.mutedInk;
-      ctx.font = '700 22px "JetBrains Mono", monospace';
-      ctx.fillText(callout.sub || "", leftX, 66);
+      fitFontSize(ctx, subTxt, maxCalloutW, 22, 14, (s) => `700 ${s}px "JetBrains Mono", monospace`);
+      ctx.fillText(subTxt, leftX, 66);
     } else {
+      const headTxt = callout.headline || "";
       ctx.fillStyle = pal.ink;
-      ctx.font = '700 34px "Oswald", sans-serif';
-      ctx.fillText(callout.headline || "", leftX, 14);
+      fitFontSize(ctx, headTxt, maxCalloutW, 34, 20, (s) => `700 ${s}px "Oswald", sans-serif`);
+      ctx.fillText(headTxt, leftX, 14);
       if (callout.sub) {
         ctx.fillStyle = pal.mutedInk;
-        ctx.font = '600 18px "JetBrains Mono", monospace';
+        fitFontSize(ctx, callout.sub, maxCalloutW, 18, 13, (s) => `600 ${s}px "JetBrains Mono", monospace`);
         ctx.fillText(callout.sub, leftX, 46);
       }
     }
@@ -1622,16 +1647,19 @@
         ctx.lineWidth = 3;
         ctx.strokeRect(-450, -122, 900, 236);
 
-        ctx.font = '700 22px "JetBrains Mono", monospace';
         ctx.textAlign = "center";
         if (pTrans < 0.5) {
+          const initTagTxt = acts.act2.initialTag || "LÍDER DAS ESTEPES · NOME ORIGINAL";
+          fitFontSize(ctx, initTagTxt, 820, 22, 14, (s) => `700 ${s}px "JetBrains Mono", monospace`);
           ctx.fillStyle = pal.mutedInk;
           ctx.globalAlpha = pNameIn * (1 - pFly) * (1 - pTrans * 2);
-          ctx.fillText(acts.act2.initialTag || "LÍDER DAS ESTEPES · NOME ORIGINAL", 0, -74);
+          ctx.fillText(initTagTxt, 0, -74);
         } else {
+          const roleTagTxt = acts.act2.roleTag || "SOBERANO UNIVERSAL";
+          fitFontSize(ctx, roleTagTxt, 820, 22, 14, (s) => `700 ${s}px "JetBrains Mono", monospace`);
           ctx.fillStyle = pal.territoryRed;
           ctx.globalAlpha = pNameIn * (1 - pFly) * ((pTrans - 0.5) * 2);
-          ctx.fillText(acts.act2.roleTag || "SOBERANO UNIVERSAL", 0, -74);
+          ctx.fillText(roleTagTxt, 0, -74);
         }
 
         ctx.save();
@@ -1642,8 +1670,9 @@
 
         const initTxt = acts.act2.initialName || "TEMÜJIN";
         const finalTxt = acts.act2.finalName || "GÊNGIS KHAN";
-        const initFontSize = initTxt.length > 13 ? 86 : 108;
-        const finalFontSize = finalTxt.length > 13 ? 88 : 112;
+        const act2Font = (s) => `700 ${s}px "Oswald", "Arial Narrow", sans-serif`;
+        const initFontSize = fitFontSize(ctx, initTxt, 800, 108, 40, act2Font);
+        const finalFontSize = fitFontSize(ctx, finalTxt, 800, 112, 40, act2Font);
 
         if (pHigh > 0.005) {
           ctx.font = `700 ${finalFontSize}px "Oswald", "Arial Narrow", sans-serif`;
@@ -1716,12 +1745,13 @@
         ctx.strokeRect(68, 150, 944, 154);
 
         ctx.fillStyle = pal.mutedInk;
-        ctx.font = '700 20px "JetBrains Mono", monospace';
+        const mapHeaderTxt = acts.act3.mapHeader || "EXPANSÃO TERRITORIAL · ÁSIA";
+        fitFontSize(ctx, mapHeaderTxt, 610, 20, 13, (s) => `700 ${s}px "JetBrains Mono", monospace`);
         ctx.textAlign = "left";
-        ctx.fillText(acts.act3.mapHeader || "EXPANSÃO TERRITORIAL · ÁSIA", 98, 198);
+        ctx.fillText(mapHeaderTxt, 98, 198);
 
         const mapTitle = acts.act3.mapTitle || "IMPÉRIO MONGOL";
-        ctx.font = '700 46px "Oswald", sans-serif';
+        fitFontSize(ctx, mapTitle, 550, 46, 26, (s) => `700 ${s}px "Oswald", sans-serif`);
         const mtW = Math.min(580, ctx.measureText(mapTitle).width + 44);
         drawHighlighterStroke(ctx, 96, 212, mtW, 58, pAct3In, pal.highlightYellow, -0.006);
         ctx.fillStyle = pal.ink;
@@ -1923,20 +1953,25 @@
         const line1 = parts.slice(0, splitIdx).join(" ");
         const line2 = parts.slice(splitIdx).join(" ");
 
-        ctx.font = '900 84px "Playfair Display", Georgia, serif';
-        const l2w = Math.min(760, ctx.measureText(line2).width + 64);
+        const endTitleFont = (s) => `900 ${s}px "Playfair Display", Georgia, serif`;
+        const l1Sz = fitFontSize(ctx, line1, 840, 72, 34, endTitleFont);
+        const l2Sz = fitFontSize(ctx, line2, 840, 84, 36, endTitleFont);
+
+        ctx.font = endTitleFont(l2Sz);
+        const l2w = Math.min(820, ctx.measureText(line2).width + 64);
         drawHighlighterStroke(ctx, W * 0.5 + 6 - l2w * 0.5, ty + 16, l2w, 66, pTitleHigh, pal.highlightYellow, -0.008);
 
         ctx.fillStyle = pal.ink;
         ctx.textAlign = "center";
-        ctx.font = '900 72px "Playfair Display", Georgia, serif';
+        ctx.font = endTitleFont(l1Sz);
         ctx.fillText(line1, W * 0.5 + 6, ty - 16);
-        ctx.font = '900 84px "Playfair Display", Georgia, serif';
+        ctx.font = endTitleFont(l2Sz);
         ctx.fillText(line2, W * 0.5 + 6, ty + 68);
 
+        const endSubTxt = acts.act3.finalSubtitle || "";
         ctx.fillStyle = pal.mutedInk;
-        ctx.font = '700 22px "JetBrains Mono", monospace';
-        ctx.fillText(acts.act3.finalSubtitle || "", W * 0.5 + 6, ty + 122);
+        fitFontSize(ctx, endSubTxt, 840, 22, 13, (s) => `700 ${s}px "JetBrains Mono", monospace`);
+        ctx.fillText(endSubTxt, W * 0.5 + 6, ty + 122);
         ctx.restore();
       }
     }

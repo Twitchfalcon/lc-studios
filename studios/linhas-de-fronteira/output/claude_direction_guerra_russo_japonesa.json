@@ -1,0 +1,741 @@
+{
+  "id": "guerra_russo_japonesa",
+  "youtubeTitle": "Guerra Russo-Japonesa (1904-1905)",
+  "playlist": "Grandes Guerras",
+  "portrait": {
+    "filename": "togo_heihachiro_cutout.png",
+    "prompt": "Historical portrait of Admiral Togo Heihachiro around 1905, head-and-shoulders, three-quarter view, Imperial Japanese Navy dark dress uniform with high standing collar, gold epaulettes and rows of medals, short grey hair, trimmed grey moustache and short beard, calm and stern expression; Meiji-era studio photograph retouched as an editorial sepia halftone with fine archival press grain and subtle muted gold accents; isolated on a pure solid white background (#FFFFFF) with clean wide margins, no text, no border, no frame, no vignette, no background shadow."
+  },
+  "thumbnail": {
+    "badge": "1904–1905",
+    "line1": "JAPÃO CONTRA",
+    "line2": "O CZAR",
+    "subline": "Guerra Russo-Japonesa"
+  },
+  "narrationSegments": [
+    {
+      "id": "cap1_estopim",
+      "start": 0.65,
+      "rate": "+0%",
+      "text": "Em 1904, o porto mais cobiçado da Ásia ficava na ponta da Manchúria: Port Arthur, a base russa de águas quentes. Na noite de 8 de fevereiro, torpedeiros japoneses atacaram a frota ali ancorada, sem aviso."
+    },
+    {
+      "id": "cap2_virada",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "Por trás do golpe estava o almirante Tōgō Heihachirō. A Europa via o Japão como um país atrasado; em meio século, ele tinha virado uma potência moderna. E, enquanto sua frota trancava o porto, o exército desembarcava logo ao lado, na Coreia."
+    },
+    {
+      "id": "cap3_coreia",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "De Chemulpo, as tropas subiram a península até o rio Yalu e, em maio, cruzaram a fronteira, expulsando os russos. Dali, um segundo exército desceu na costa de Liaodong e cercou Port Arthur por terra."
+    },
+    {
+      "id": "cap4_cerco_mukden",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "Port Arthur resistiu cinco meses, até cair a Colina 203. Em janeiro de 1905, a fortaleza se rendeu. Os japoneses então subiram pela ferrovia até Mukden, onde mais de meio milhão de homens se enfrentaram. Os russos recuaram para o norte, rumo a Harbin."
+    },
+    {
+      "id": "cap5_tsushima",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "Enquanto isso, a frota russa do Báltico navegou sete meses ao redor do mundo e surgiu no Mar do Sul da China, rumo a Vladivostok. Mas no estreito de Tsushima, Tōgō a esperava. Em maio de 1905, ela foi aniquilada em dois dias."
+    },
+    {
+      "id": "cap6_impacto",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "Do estreito, o olhar se abre sobre toda a guerra. Em dezenove meses, mais de cem mil soldados morreram. O Japão saiu exausto e endividado. A Rússia, humilhada, mergulhou na revolução de 1905."
+    },
+    {
+      "id": "cap7_conclusao",
+      "gapBefore": 0.55,
+      "rate": "+0%",
+      "text": "A paz foi assinada longe dali, em Portsmouth, nos Estados Unidos. O Japão ficou com Port Arthur, o sul da Manchúria e metade da ilha de Sacalina, e anexou a Coreia em 1910. Assim, pela primeira vez na era moderna, uma nação asiática derrotava um império europeu."
+    }
+  ],
+  "assets": {
+    "documentStamp": "SINAL Z",
+    "documentTitle": "Mensagem de Tōgō à Frota Combinada",
+    "documentExcerpt": "“O destino do Império depende desta batalha. Que cada homem dê o máximo de si.”",
+    "documentMeta": "Encouraçado Mikasa · 27 de maio de 1905"
+  },
+  "acts": {
+    "act1": {
+      "atlasHeader": "ATLAS DA ÁSIA ORIENTAL · 1904",
+      "regionLabel": "MANCHÚRIA & COREIA",
+      "coordinates": "38°48′N · 121°15′E",
+      "bigYear": "1904",
+      "caption": "Port Arthur: o porto de águas quentes da Rússia",
+      "callout": {
+        "kicker": "8 DE FEVEREIRO DE 1904",
+        "headline": "ATAQUE A PORT ARTHUR",
+        "sub": "Torpedeiros japoneses atacam sem declaração de guerra"
+      }
+    },
+    "act2": {
+      "initialTag": "ALMIRANTE TŌGŌ HEIHACHIRŌ",
+      "initialName": "PAÍS ATRASADO",
+      "finalName": "POTÊNCIA MODERNA",
+      "roleTag": "COMANDANTE DA FROTA COMBINADA"
+    },
+    "act3": {
+      "mapHeader": "TEATRO DE GUERRA · 1904–1905",
+      "mapTitle": "A GUERRA PELA MANCHÚRIA",
+      "legendAttacker": "Império do Japão",
+      "legendTerritory": "Áreas tomadas pelo Japão",
+      "legendRoutes": "Ofensivas japonesas",
+      "legendDashed": "Recuo e frota russa",
+      "finalTitle": "O JAPÃO VENCE UM IMPÉRIO EUROPEU",
+      "finalSubtitle": "Guerra Russo-Japonesa · 1904–1905",
+      "endDocStamp": "TRATADO",
+      "endDocTitle": "Tratado de Portsmouth",
+      "endDocExcerpt": "A Rússia reconhece os interesses preponderantes do Japão na Coreia e transfere o arrendamento de Port Arthur e o sul de Sacalina.",
+      "endDocMeta": "Portsmouth, EUA · 5 de setembro de 1905",
+      "yearStart": 1904,
+      "yearEnd": 1905,
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "MAIO DE 1904",
+          "headline": "BATALHA DO RIO YALU",
+          "sub": "O Japão cruza a fronteira da Manchúria",
+          "at": "cap3_coreia",
+          "phase": [
+            0.3,
+            0.62
+          ]
+        },
+        {
+          "style": "note",
+          "kicker": "AGO 1904 – JAN 1905",
+          "headline": "CERCO DE PORT ARTHUR",
+          "sub": "A Colina 203 decide a fortaleza",
+          "at": "cap4_cerco_mukden",
+          "phase": [
+            0.02,
+            0.42
+          ]
+        },
+        {
+          "style": "note",
+          "kicker": "MARÇO DE 1905",
+          "headline": "BATALHA DE MUKDEN",
+          "sub": "Mais de 500 mil homens em combate",
+          "at": "cap4_cerco_mukden",
+          "phase": [
+            0.6,
+            0.95
+          ]
+        },
+        {
+          "style": "note",
+          "kicker": "27–28 DE MAIO DE 1905",
+          "headline": "BATALHA DE TSUSHIMA",
+          "sub": "21 navios russos afundados",
+          "at": "cap5_tsushima",
+          "phase": [
+            0.66,
+            0.98
+          ]
+        },
+        {
+          "style": "stat",
+          "kicker": "CUSTO HUMANO",
+          "headline": "+100 MIL MORTOS",
+          "sub": "em 19 meses de guerra",
+          "at": "cap6_impacto",
+          "phase": [
+            0.25,
+            0.85
+          ]
+        },
+        {
+          "style": "note",
+          "kicker": "5 DE SETEMBRO DE 1905",
+          "headline": "TRATADO DE PORTSMOUTH",
+          "sub": "Paz mediada por Theodore Roosevelt",
+          "at": "cap7_conclusao",
+          "phase": [
+            0.03,
+            0.38
+          ]
+        }
+      ]
+    }
+  },
+  "map": {
+    "focusCountry": "Japan",
+    "projection": {
+      "minLon": 104,
+      "maxLon": 150,
+      "minLat": 10,
+      "maxLat": 54
+    },
+    "focusPoint": {
+      "lon": 121.25,
+      "lat": 38.8
+    },
+    "camera": {
+      "startLon": 121.25,
+      "startLat": 38.8,
+      "startZoom": 4.2,
+      "focusZoom": 2.4,
+      "act3StartLon": 125.6,
+      "act3StartLat": 38.4,
+      "act3StartZoom": 1.3,
+      "endLon": 131.0,
+      "endLat": 40.5,
+      "endZoom": 0.56
+    },
+    "geoJourney": [
+      "Port Arthur",
+      "Chemulpo",
+      "Rio Yalu",
+      "Península de Liaodong",
+      "Colina 203",
+      "Mukden",
+      "Harbin",
+      "Mar do Sul da China",
+      "Estreito de Tsushima",
+      "Sacalina"
+    ],
+    "mountainBelts": [
+      {
+        "lon": 128.0,
+        "lat": 42.0,
+        "rx": 60,
+        "ry": 20,
+        "rot": -0.6,
+        "label": "Montes Changbai"
+      },
+      {
+        "lon": 120.5,
+        "lat": 48.0,
+        "rx": 30,
+        "ry": 80,
+        "rot": 0.3,
+        "label": "Grande Khingan"
+      },
+      {
+        "lon": 137.8,
+        "lat": 36.2,
+        "rx": 40,
+        "ry": 14,
+        "rot": -0.9,
+        "label": "Alpes Japoneses"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "Manchúria",
+        "lon": 126.0,
+        "lat": 46.0,
+        "size": 17,
+        "italic": false
+      },
+      {
+        "text": "Mar Amarelo",
+        "lon": 123.5,
+        "lat": 36.0,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "Mar do Japão",
+        "lon": 134.0,
+        "lat": 40.0,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "Oceano Pacífico",
+        "lon": 143.0,
+        "lat": 30.0,
+        "size": 16,
+        "italic": true
+      },
+      {
+        "text": "Mar do Sul da China",
+        "lon": 114.0,
+        "lat": 16.0,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "Estreito de Tsushima",
+        "lon": 129.6,
+        "lat": 33.9,
+        "size": 12,
+        "italic": true
+      },
+      {
+        "text": "Rio Yalu",
+        "lon": 125.0,
+        "lat": 40.7,
+        "size": 11,
+        "italic": true
+      },
+      {
+        "text": "Península de Liaodong",
+        "lon": 122.3,
+        "lat": 39.9,
+        "size": 11,
+        "italic": false
+      },
+      {
+        "text": "Sacalina",
+        "lon": 143.2,
+        "lat": 50.6,
+        "size": 12,
+        "italic": false
+      }
+    ],
+    "territories": [
+      {
+        "id": "t_japao",
+        "label": "Império do Japão",
+        "year": "1904",
+        "role": "attacker",
+        "revealDir": "fade",
+        "countries": [
+          "Japan"
+        ],
+        "at": "cap3_coreia",
+        "phase": [
+          0.0,
+          0.12
+        ]
+      },
+      {
+        "id": "t_coreia",
+        "label": "Coreia ocupada",
+        "year": "1904",
+        "role": "attacked",
+        "revealDir": "north",
+        "countries": [
+          "South Korea",
+          "North Korea"
+        ],
+        "at": "cap3_coreia",
+        "phase": [
+          0.12,
+          0.5
+        ]
+      },
+      {
+        "id": "t_liaodong",
+        "label": "Port Arthur e Liaodong",
+        "year": "1905",
+        "role": "attacked",
+        "revealDir": "south",
+        "countries": [
+          "China"
+        ],
+        "clipBounds": {
+          "minLon": 120.8,
+          "maxLon": 123.6,
+          "minLat": 38.6,
+          "maxLat": 40.4
+        },
+        "at": "cap4_cerco_mukden",
+        "phase": [
+          0.3,
+          0.5
+        ]
+      },
+      {
+        "id": "t_manchuria_sul",
+        "label": "Sul da Manchúria",
+        "year": "1905",
+        "role": "attacked",
+        "revealDir": "north",
+        "countries": [
+          "China"
+        ],
+        "clipBounds": {
+          "minLon": 121.0,
+          "maxLon": 126.0,
+          "minLat": 40.4,
+          "maxLat": 43.0
+        },
+        "at": "cap4_cerco_mukden",
+        "phase": [
+          0.58,
+          0.82
+        ]
+      },
+      {
+        "id": "t_sacalina_sul",
+        "label": "Sul de Sacalina",
+        "year": "1905",
+        "role": "attacked",
+        "revealDir": "north",
+        "countries": [
+          "Russia"
+        ],
+        "clipBounds": {
+          "minLon": 141.5,
+          "maxLon": 144.8,
+          "minLat": 45.8,
+          "maxLat": 50.0
+        },
+        "at": "cap7_conclusao",
+        "phase": [
+          0.35,
+          0.58
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "r_coreia",
+        "label": "Avanço pela Coreia",
+        "style": "solid",
+        "points": [
+          [
+            126.6,
+            37.47
+          ],
+          [
+            126.2,
+            38.2
+          ],
+          [
+            125.75,
+            39.02
+          ],
+          [
+            125.4,
+            39.6
+          ],
+          [
+            124.8,
+            40.0
+          ],
+          [
+            124.45,
+            40.2
+          ],
+          [
+            124.2,
+            40.45
+          ]
+        ],
+        "at": "cap3_coreia",
+        "phase": [
+          0.05,
+          0.5
+        ]
+      },
+      {
+        "id": "r_liaodong",
+        "label": "Desembarque em Liaodong",
+        "style": "solid",
+        "points": [
+          [
+            123.9,
+            39.6
+          ],
+          [
+            123.3,
+            39.35
+          ],
+          [
+            122.85,
+            39.45
+          ],
+          [
+            122.3,
+            39.25
+          ],
+          [
+            121.75,
+            39.1
+          ],
+          [
+            121.4,
+            38.92
+          ],
+          [
+            121.25,
+            38.82
+          ]
+        ],
+        "at": "cap3_coreia",
+        "phase": [
+          0.6,
+          0.95
+        ]
+      },
+      {
+        "id": "r_mukden",
+        "label": "Marcha a Mukden",
+        "style": "solid",
+        "points": [
+          [
+            121.25,
+            38.82
+          ],
+          [
+            121.7,
+            39.2
+          ],
+          [
+            122.1,
+            39.9
+          ],
+          [
+            122.5,
+            40.6
+          ],
+          [
+            122.95,
+            41.1
+          ],
+          [
+            123.2,
+            41.5
+          ],
+          [
+            123.43,
+            41.8
+          ]
+        ],
+        "at": "cap4_cerco_mukden",
+        "phase": [
+          0.45,
+          0.68
+        ]
+      },
+      {
+        "id": "r_recuo_russo",
+        "label": "Recuo russo",
+        "style": "dashed",
+        "points": [
+          [
+            123.43,
+            41.8
+          ],
+          [
+            123.85,
+            42.3
+          ],
+          [
+            124.4,
+            43.2
+          ],
+          [
+            125.3,
+            43.9
+          ],
+          [
+            126.0,
+            44.9
+          ],
+          [
+            126.6,
+            45.75
+          ]
+        ],
+        "at": "cap4_cerco_mukden",
+        "phase": [
+          0.82,
+          0.98
+        ]
+      },
+      {
+        "id": "r_frota_baltico",
+        "label": "Frota russa do Báltico",
+        "style": "dashed",
+        "points": [
+          [
+            109.2,
+            11.9
+          ],
+          [
+            112.0,
+            15.0
+          ],
+          [
+            117.0,
+            19.5
+          ],
+          [
+            121.5,
+            21.8
+          ],
+          [
+            124.5,
+            26.0
+          ],
+          [
+            127.0,
+            30.5
+          ],
+          [
+            129.0,
+            33.6
+          ],
+          [
+            129.5,
+            34.3
+          ]
+        ],
+        "at": "cap5_tsushima",
+        "phase": [
+          0.15,
+          0.62
+        ]
+      },
+      {
+        "id": "r_togo",
+        "label": "Frota de Tōgō",
+        "style": "solid",
+        "points": [
+          [
+            128.6,
+            35.1
+          ],
+          [
+            128.85,
+            34.85
+          ],
+          [
+            129.1,
+            34.6
+          ],
+          [
+            129.4,
+            34.4
+          ]
+        ],
+        "at": "cap5_tsushima",
+        "phase": [
+          0.6,
+          0.76
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "Chemulpo",
+        "lon": 126.6,
+        "lat": 37.47,
+        "major": false,
+        "at": "cap3_coreia",
+        "phase": 0.05
+      },
+      {
+        "name": "Port Arthur",
+        "lon": 121.25,
+        "lat": 38.8,
+        "major": true,
+        "at": "cap3_coreia",
+        "phase": 0.85
+      },
+      {
+        "name": "Mukden",
+        "lon": 123.43,
+        "lat": 41.8,
+        "major": true,
+        "at": "cap4_cerco_mukden",
+        "phase": 0.62
+      },
+      {
+        "name": "Harbin",
+        "lon": 126.6,
+        "lat": 45.75,
+        "major": false,
+        "at": "cap4_cerco_mukden",
+        "phase": 0.92
+      },
+      {
+        "name": "Vladivostok",
+        "lon": 131.9,
+        "lat": 43.1,
+        "major": true,
+        "at": "cap5_tsushima",
+        "phase": 0.45
+      },
+      {
+        "name": "Tsushima",
+        "lon": 129.3,
+        "lat": 34.4,
+        "major": false,
+        "at": "cap5_tsushima",
+        "phase": 0.6
+      }
+    ],
+    "cameraWaypoints": [
+      {
+        "at": "cap3_coreia",
+        "phase": 0.0,
+        "lon": 125.6,
+        "lat": 38.4,
+        "zoom": 1.3
+      },
+      {
+        "followRoute": "r_coreia",
+        "zoom": 1.25
+      },
+      {
+        "followRoute": "r_liaodong",
+        "zoom": 1.2
+      },
+      {
+        "at": "cap4_cerco_mukden",
+        "phase": 0.12,
+        "lon": 121.6,
+        "lat": 39.0,
+        "zoom": 1.2
+      },
+      {
+        "followRoute": "r_mukden",
+        "zoom": 1.05
+      },
+      {
+        "at": "cap4_cerco_mukden",
+        "phase": 0.95,
+        "lon": 124.5,
+        "lat": 43.4,
+        "zoom": 0.95
+      },
+      {
+        "at": "cap5_tsushima",
+        "phase": 0.12,
+        "lon": 116.0,
+        "lat": 21.0,
+        "zoom": 0.62
+      },
+      {
+        "followRoute": "r_frota_baltico",
+        "zoom": 0.75
+      },
+      {
+        "at": "cap5_tsushima",
+        "phase": 0.8,
+        "lon": 129.3,
+        "lat": 34.6,
+        "zoom": 0.95
+      },
+      {
+        "at": "cap6_impacto",
+        "phase": 0.45,
+        "lon": 128.0,
+        "lat": 37.5,
+        "zoom": 0.56
+      },
+      {
+        "at": "cap7_conclusao",
+        "phase": 0.3,
+        "lon": 131.0,
+        "lat": 40.5,
+        "zoom": 0.56
+      }
+    ]
+  },
+  "youtubeDescription": "TÍTULOS SUGERIDOS:\n1. Guerra Russo-Japonesa (1904-1905)\n2. Como o Japão derrotou o Império Russo\n3. A guerra que mostrou ao mundo uma nova potência\n4. Port Arthur, Mukden e Tsushima: a guerra que chocou a Europa\n\n====================================================================\nDESCRIÇÃO BASE:\n====================================================================\n\nEm 1904, um país que meio século antes vivia fechado ao mundo atacou um dos maiores impérios da Terra, e venceu.\n\nNeste episódio do Linhas de Fronteira, acompanhamos no mapa a Guerra Russo-Japonesa, do ataque surpresa a Port Arthur até a paz assinada nos Estados Unidos:\n\n• O ataque de torpedeiros japoneses à frota russa em Port Arthur (fevereiro de 1904)\n• O almirante Tōgō Heihachirō e a modernização relâmpago do Japão Meiji\n• A marcha pela Coreia e a travessia do rio Yalu\n• O cerco de Port Arthur e a queda da Colina 203\n• Mukden: mais de meio milhão de homens na maior batalha da história até então\n• A viagem de sete meses da frota do Báltico e sua destruição em Tsushima\n• Mais de 100 mil mortos, a revolução de 1905 na Rússia e o Tratado de Portsmouth\n• Como o Japão ficou com Port Arthur, o sul da Manchúria e de Sacalina, e anexou a Coreia em 1910\n\nPela primeira vez na era moderna, uma nação asiática derrotava um império europeu, e o equilíbrio de poder no Pacífico nunca mais foi o mesmo.\n\n📍 Linhas de Fronteira: guerras, impérios e geopolítica em mapas.\n🔔 Inscreva-se e ative o sininho para não perder os próximos episódios da playlist Grandes Guerras.\n💬 Comente: qual guerra você quer ver no mapa no próximo vídeo?\n\n#GuerraRussoJaponesa #HistóriaMilitar #Japão #Rússia #Tsushima #PortArthur #ImpérioJaponês #GrandesGuerras #LinhasDeFronteira #HistóriaEmMapas #Geopolítica #Shorts"
+}
