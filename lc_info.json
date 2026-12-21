@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-21T11:50:22",
-  "updatedAtLabel": "21/12/2026 às 11:50",
+  "updatedAt": "2026-12-21T12:20:15",
+  "updatedAtLabel": "21/12/2026 às 12:20",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-21T12:19:19",
-    "nextSyncLabel": "12:19",
+    "nextSyncAt": "2026-12-21T12:49:49",
+    "nextSyncLabel": "12:49",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 60143,
-    "followers": 198,
-    "likes": 2576,
+    "views": 60821,
+    "followers": 201,
+    "likes": 2613,
     "comments": 26,
     "onlineApis": 9
   },
@@ -39,11 +39,11 @@
       "queueLabel": "36/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "21/12/2026 às 11:49",
+        "collectedAt": "21/12/2026 às 12:19",
         "totals": {
-          "followers": 119,
-          "views": 21670,
-          "likes": 1109,
+          "followers": 123,
+          "views": 22010,
+          "likes": 1137,
           "comments": 10,
           "posts": 64,
           "onlineCount": 3,
@@ -56,9 +56,9 @@
             "statusLabel": "API Online",
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
-            "followers": 24,
-            "views": 7186,
-            "likes": 273,
+            "followers": 25,
+            "views": 7197,
+            "likes": 275,
             "comments": 0,
             "posts": 36,
             "topContent": [
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "21/12/2026 11:49",
-            "apiOkAt": "2026-12-21T11:49:58"
+            "syncedAt": "21/12/2026 12:19",
+            "apiOkAt": "2026-12-21T12:19:51"
           },
           "instagram": {
             "platform": "instagram",
@@ -126,9 +126,9 @@
             "statusLabel": "API Online",
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
-            "followers": 79,
-            "views": 12832,
-            "likes": 694,
+            "followers": 82,
+            "views": 13160,
+            "likes": 720,
             "comments": 4,
             "posts": 19,
             "topContent": [
@@ -163,7 +163,7 @@
                 "id": "18095659217245765",
                 "title": "Em julho de 1870, um telegrama editado por Otto von Bismarck transformou uma crise diplomá",
                 "publishedAt": "2026-12-20",
-                "views": 1282,
+                "views": 1287,
                 "likes": 71,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhK8ScFATKJ/"
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "21/12/2026 11:49",
-            "apiOkAt": "2026-12-21T11:49:58",
+            "syncedAt": "21/12/2026 12:19",
+            "apiOkAt": "2026-12-21T12:19:51",
             "publicCheck": {
               "followers": 77,
               "likes": null,
               "posts": 19,
               "views": null,
-              "checkedAt": "21/12/2026 11:50"
+              "checkedAt": "21/12/2026 12:20"
             }
           },
           "tiktok": {
@@ -205,7 +205,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 16,
-            "views": 1652,
+            "views": 1653,
             "likes": 142,
             "comments": 6,
             "shares": 1,
@@ -225,7 +225,7 @@
                 "id": "7715238463259282695",
                 "title": "PRIMEIRA GUERRA MUNDIAL Em junho de 1914, o atentado de Sarajevo desencadeou uma reação em",
                 "publishedAt": "2026-12-03",
-                "views": 215,
+                "views": 216,
                 "likes": 23,
                 "comments": 1,
                 "shares": 0,
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "21/12/2026 11:49",
-            "apiOkAt": "2026-12-21T11:49:58",
+            "syncedAt": "21/12/2026 12:19",
+            "apiOkAt": "2026-12-21T12:19:51",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "21/12/2026 11:50"
+              "checkedAt": "21/12/2026 12:20"
             }
           }
         }
@@ -332,11 +332,11 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "21/12/2026 às 11:49",
+        "collectedAt": "21/12/2026 às 12:19",
         "totals": {
-          "followers": 45,
-          "views": 27551,
-          "likes": 1098,
+          "followers": 44,
+          "views": 27637,
+          "likes": 1096,
           "comments": 13,
           "posts": 27,
           "onlineCount": 3,
@@ -349,9 +349,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
-            "followers": 39,
-            "views": 16782,
-            "likes": 417,
+            "followers": 38,
+            "views": 16868,
+            "likes": 415,
             "comments": 8,
             "posts": 12,
             "topContent": [
@@ -410,8 +410,8 @@
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
               }
             ],
-            "syncedAt": "21/12/2026 11:49",
-            "apiOkAt": "2026-12-21T11:49:58"
+            "syncedAt": "21/12/2026 12:19",
+            "apiOkAt": "2026-12-21T12:19:51"
           },
           "instagram": {
             "platform": "instagram",
@@ -481,14 +481,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "21/12/2026 11:49",
-            "apiOkAt": "2026-12-21T11:49:58",
+            "syncedAt": "21/12/2026 12:19",
+            "apiOkAt": "2026-12-21T12:19:51",
             "publicCheck": {
               "followers": 4,
               "likes": null,
               "posts": 12,
               "views": null,
-              "checkedAt": "21/12/2026 11:50"
+              "checkedAt": "21/12/2026 12:20"
             }
           },
           "tiktok": {
@@ -535,14 +535,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "21/12/2026 11:49",
-            "apiOkAt": "2026-12-21T11:49:58",
+            "syncedAt": "21/12/2026 12:19",
+            "apiOkAt": "2026-12-21T12:19:51",
             "publicCheck": {
               "followers": 2,
               "likes": 42,
               "posts": 3,
               "views": null,
-              "checkedAt": "21/12/2026 11:50"
+              "checkedAt": "21/12/2026 12:20"
             }
           }
         }
@@ -600,11 +600,11 @@
       "queueTotal": 21,
       "queueLabel": "10/21 dez (1/dia)",
       "social": {
-        "collectedAt": "21/12/2026 às 11:49",
+        "collectedAt": "21/12/2026 às 12:19",
         "totals": {
           "followers": 34,
-          "views": 10922,
-          "likes": 369,
+          "views": 11174,
+          "likes": 380,
           "comments": 3,
           "posts": 19,
           "onlineCount": 3,
@@ -618,7 +618,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 22,
-            "views": 7814,
+            "views": 7849,
             "likes": 214,
             "comments": 3,
             "posts": 9,
@@ -678,8 +678,8 @@
                 "url": "https://www.youtube.com/watch?v=qKY1A7Lyu-A"
               }
             ],
-            "syncedAt": "21/12/2026 11:49",
-            "apiOkAt": "2026-12-21T11:49:58"
+            "syncedAt": "21/12/2026 12:19",
+            "apiOkAt": "2026-12-21T12:19:51"
           },
           "instagram": {
             "platform": "instagram",
@@ -688,8 +688,8 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 10,
-            "views": 3104,
-            "likes": 152,
+            "views": 3321,
+            "likes": 163,
             "comments": 0,
             "posts": 9,
             "topContent": [
@@ -706,8 +706,8 @@
                 "id": "17892502455624499",
                 "title": "🖍️ Quanto vale melhorar 1% ao dia em 1 ano?",
                 "publishedAt": "2026-12-21",
-                "views": 762,
-                "likes": 41,
+                "views": 979,
+                "likes": 52,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhNbcNeT4TN/"
               },
@@ -749,8 +749,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "21/12/2026 11:49",
-            "apiOkAt": "2026-12-21T11:49:58"
+            "syncedAt": "21/12/2026 12:19",
+            "apiOkAt": "2026-12-21T12:19:51"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -776,8 +776,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "21/12/2026 11:49",
-            "apiOkAt": "2026-12-21T11:49:58"
+            "syncedAt": "21/12/2026 12:19",
+            "apiOkAt": "2026-12-21T12:19:51"
           }
         }
       },
