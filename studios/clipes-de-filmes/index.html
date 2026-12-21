@@ -432,7 +432,7 @@
         const head = ep.film !== lastFilm ? `<div class="film-head">🎞️ ${esc(ep.filmTitle)}${ep.year ? ' (' + ep.year + ')' : ''}</div>` : '';
         lastFilm = ep.film;
         const sch = scheduledOf(ep.id);
-        const st = sch.some((x) => x.status === 'POSTADO') ? `<span class="pill pill-ok" style="padding:1px 6px;font-size:9px;">POSTADO</span>`
+        const st = (ep.youtube || sch.some((x) => x.status === 'POSTADO')) ? `<span class="pill pill-ok" style="padding:1px 6px;font-size:9px;">${ep.youtube ? 'NO YOUTUBE' : 'POSTADO'}</span>`
           : sch.length ? `<span class="pill pill-yellow" style="padding:1px 6px;font-size:9px;">AGENDADO</span>` : `<span class="pill" style="padding:1px 6px;font-size:9px;">PRONTO</span>`;
         return head + `
           <div class="ep-item ${ep.id === ACTIVE_EP_ID ? 'active' : ''}" onclick="selectEpisode('${esc(ep.id)}')">
@@ -465,12 +465,15 @@
             <h2 class="detail-title">${esc(ep.title)}</h2>
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            ${ep.youtube ? `<a class="btn btn-red" href="${esc(ep.youtube.url)}" target="_blank" rel="noopener">▶ YouTube</a>` : ''}
+            ${ep.tiktok_url ? `<a class="btn" href="${esc(ep.tiktok_url)}" target="_blank" rel="noopener">♪ TikTok</a>` : ''}
+            ${ep.instagram_url ? `<a class="btn" href="${esc(ep.instagram_url)}" target="_blank" rel="noopener">📷 Instagram</a>` : ''}
             ${ep.video ? `<a class="btn btn-green" href="${ep.video.url}" download="${esc(ep.video.name)}">⬇ Baixar MP4 (${esc(ep.video.sizeLabel)})</a>` : ''}
             <button class="btn btn-primary" onclick="sendToSocial('${esc(ep.id)}')">📣 YouTube / TikTok / IG</button>
           </div>
         </div>
         <div class="video-stage-grid">
-          <div class="phone-shell">${ep.video
+          <div class="phone-shell">${ep.video && IS_LOCAL_API
             ? `<video controls playsinline preload="metadata" poster="${ep.thumb9x16 ? resolveRel(ep.thumb9x16.url) : ''}" src="${ep.video.url}?v=${ep.video.mtime}"></video>`
             : (ep.youtube && ep.youtube.id
               ? `<iframe src="https://www.youtube-nocookie.com/embed/${esc(ep.youtube.id)}" style="width:100%;aspect-ratio:9/16;border:0;border-radius:16px;display:block;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`
@@ -495,6 +498,17 @@
                 <div style="font-size:12.5px;color:var(--muted);">📅 ${sch.length ? sch.map((x) => `${esc(x.date)} às ${esc(x.time)} (${esc(x.status)})`).join(' · ') : 'Ainda não está no calendário.'}</div>
               </div>
             </div>
+            ${IS_LOCAL_API ? `
+            <div class="box" style="margin-bottom:0;background:var(--board-soft);">
+              <div class="box-head"><h3>🔗 Links da Publicação</h3><span class="pill ${ep.youtube ? 'pill-ok' : ''}">${ep.youtube ? 'NO AR' : 'ainda não postado'}</span></div>
+              <div style="display:flex;flex-direction:column;gap:8px;">
+                <input type="text" id="lnkYT" value="${esc(ep.youtube ? ep.youtube.url : '')}" placeholder="▶ Link do vídeo no YouTube (Shorts)" />
+                <input type="text" id="lnkTT" value="${esc(ep.tiktok_url)}" placeholder="♪ Link no TikTok (opcional)" />
+                <input type="text" id="lnkIG" value="${esc(ep.instagram_url)}" placeholder="📷 Link no Instagram (opcional)" />
+                <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;"><button class="btn btn-green" onclick="saveLinks('${esc(ep.id)}')">💾 Salvar Links</button>
+                <span style="font-size:11.5px;color:var(--muted);">Com o link do YouTube, o site do LC STUDIOS mostra o vídeo do YouTube neste clipe.</span></div>
+              </div>
+            </div>` : ''}
             <div class="box" style="margin-bottom:0;background:var(--board-soft);">
               <div class="box-head"><h3>🖼️ Thumbnails</h3><span class="pill pill-yellow">${thumbs.length} arquivo(s)</span></div>
               <div class="thumbs-row">${thumbs.map((t) => `
@@ -514,6 +528,13 @@
             <div class="text-block">${esc(ep.social.instagram)}</div>
           </div>
         </div>`;
+    }
+    async function saveLinks(epId) {
+      try {
+        const r = await api('/api/save-links', { id: epId, youtube: document.getElementById('lnkYT').value, tiktok: document.getElementById('lnkTT').value, instagram: document.getElementById('lnkIG').value });
+        showToast(r.site === 'atualizado' ? 'Links salvos! A versão do site também foi atualizada.' : 'Links salvos!');
+        await loadData(false); selectEpisode(epId);
+      } catch (e) { showToast(e.message); }
     }
     function sendToSocial(epId) { document.getElementById('socialEpSelect').value = epId; loadEpisodeIntoSocial(epId); switchTab('social'); }
 
