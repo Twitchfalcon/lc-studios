@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-21T15:50:25",
-  "updatedAtLabel": "21/12/2026 às 15:50",
+  "updatedAt": "2026-12-21T16:20:12",
+  "updatedAtLabel": "21/12/2026 às 16:20",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-21T16:19:19",
-    "nextSyncLabel": "16:19",
+    "nextSyncAt": "2026-12-21T16:49:49",
+    "nextSyncLabel": "16:49",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,7 +17,7 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 62179,
+    "views": 62199,
     "followers": 206,
     "likes": 2655,
     "comments": 26,
@@ -39,10 +39,10 @@
       "queueLabel": "36/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "21/12/2026 às 15:49",
+        "collectedAt": "21/12/2026 às 16:19",
         "totals": {
           "followers": 127,
-          "views": 22668,
+          "views": 22682,
           "likes": 1167,
           "comments": 10,
           "posts": 64,
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "21/12/2026 15:49",
-            "apiOkAt": "2026-12-21T15:50:01"
+            "syncedAt": "21/12/2026 16:19",
+            "apiOkAt": "2026-12-21T16:19:48"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,7 +127,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 86,
-            "views": 13780,
+            "views": 13794,
             "likes": 747,
             "comments": 4,
             "posts": 19,
@@ -136,7 +136,7 @@
                 "id": "17977749147194086",
                 "title": "🗺️ 1. Guerra Russo-Japonesa (1904-1905)",
                 "publishedAt": "2026-12-21",
-                "views": 1520,
+                "views": 1533,
                 "likes": 104,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhNbderS8Zr/"
@@ -163,7 +163,7 @@
                 "id": "18095659217245765",
                 "title": "Em julho de 1870, um telegrama editado por Otto von Bismarck transformou uma crise diplomá",
                 "publishedAt": "2026-12-20",
-                "views": 1302,
+                "views": 1303,
                 "likes": 71,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhK8ScFATKJ/"
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "21/12/2026 15:49",
-            "apiOkAt": "2026-12-21T15:50:01",
+            "syncedAt": "21/12/2026 16:19",
+            "apiOkAt": "2026-12-21T16:19:48",
             "publicCheck": {
               "followers": 77,
               "likes": null,
               "posts": 19,
               "views": null,
-              "checkedAt": "21/12/2026 15:50"
+              "checkedAt": "21/12/2026 16:20"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "21/12/2026 15:49",
-            "apiOkAt": "2026-12-21T15:50:01",
+            "syncedAt": "21/12/2026 16:19",
+            "apiOkAt": "2026-12-21T16:19:48",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "21/12/2026 15:50"
+              "checkedAt": "21/12/2026 16:20"
             }
           }
         }
@@ -332,10 +332,10 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "21/12/2026 às 15:49",
+        "collectedAt": "21/12/2026 às 16:19",
         "totals": {
           "followers": 44,
-          "views": 27897,
+          "views": 27898,
           "likes": 1094,
           "comments": 13,
           "posts": 27,
@@ -350,7 +350,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 38,
-            "views": 17113,
+            "views": 17114,
             "likes": 413,
             "comments": 8,
             "posts": 12,
@@ -410,8 +410,8 @@
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
               }
             ],
-            "syncedAt": "21/12/2026 15:49",
-            "apiOkAt": "2026-12-21T15:50:01"
+            "syncedAt": "21/12/2026 16:19",
+            "apiOkAt": "2026-12-21T16:19:48"
           },
           "instagram": {
             "platform": "instagram",
@@ -481,14 +481,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "21/12/2026 15:49",
-            "apiOkAt": "2026-12-21T15:50:01",
+            "syncedAt": "21/12/2026 16:19",
+            "apiOkAt": "2026-12-21T16:19:48",
             "publicCheck": {
               "followers": 4,
               "likes": null,
               "posts": 12,
               "views": null,
-              "checkedAt": "21/12/2026 15:50"
+              "checkedAt": "21/12/2026 16:20"
             }
           },
           "tiktok": {
@@ -535,14 +535,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "21/12/2026 15:49",
-            "apiOkAt": "2026-12-21T15:50:01",
+            "syncedAt": "21/12/2026 16:19",
+            "apiOkAt": "2026-12-21T16:19:48",
             "publicCheck": {
               "followers": 2,
               "likes": 43,
               "posts": 3,
               "views": null,
-              "checkedAt": "21/12/2026 15:50"
+              "checkedAt": "21/12/2026 16:20"
             }
           }
         }
@@ -600,10 +600,10 @@
       "queueTotal": 21,
       "queueLabel": "10/21 dez (1/dia)",
       "social": {
-        "collectedAt": "21/12/2026 às 15:50",
+        "collectedAt": "21/12/2026 às 16:19",
         "totals": {
           "followers": 35,
-          "views": 11614,
+          "views": 11619,
           "likes": 394,
           "comments": 3,
           "posts": 19,
@@ -678,8 +678,8 @@
                 "url": "https://www.youtube.com/watch?v=qKY1A7Lyu-A"
               }
             ],
-            "syncedAt": "21/12/2026 15:49",
-            "apiOkAt": "2026-12-21T15:50:01"
+            "syncedAt": "21/12/2026 16:19",
+            "apiOkAt": "2026-12-21T16:19:48"
           },
           "instagram": {
             "platform": "instagram",
@@ -688,7 +688,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 10,
-            "views": 3558,
+            "views": 3563,
             "likes": 173,
             "comments": 0,
             "posts": 9,
@@ -706,7 +706,7 @@
                 "id": "17892502455624499",
                 "title": "🖍️ Quanto vale melhorar 1% ao dia em 1 ano?",
                 "publishedAt": "2026-12-21",
-                "views": 1216,
+                "views": 1221,
                 "likes": 62,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhNbcNeT4TN/"
@@ -749,8 +749,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "21/12/2026 15:50",
-            "apiOkAt": "2026-12-21T15:50:01"
+            "syncedAt": "21/12/2026 16:19",
+            "apiOkAt": "2026-12-21T16:19:48"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -776,8 +776,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "21/12/2026 15:50",
-            "apiOkAt": "2026-12-21T15:50:01"
+            "syncedAt": "21/12/2026 16:19",
+            "apiOkAt": "2026-12-21T16:19:48"
           }
         }
       },
