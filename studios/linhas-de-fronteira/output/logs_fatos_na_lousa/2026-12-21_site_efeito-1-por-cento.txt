@@ -1,0 +1,32 @@
+  Linhas de Fronteira: 36 episódios ligados ao YouTube (MP4 fora do site).
+  Fatos em Papel: 11 episódios ligados ao YouTube (MP4 fora do site).
+  fatosnalousa: 8 episódios ligados ao YouTube (MP4 fora do site).
+Coletando métricas reais das APIs conectadas (YouTube / Instagram / TikTok)...
+  Linhas de Fronteira APIs: 3/3 online (views=20886, seguidores=117, curtidas=1054)
+  fatosnalousa APIs: 3/3 online (views=9955, seguidores=34, curtidas=322)
+Pacote LC STUDIOS gerado em C:\Users\luizc\.gemini\antigravity\scratch\lc-studios-hub\deploy: Linhas de Fronteira (40 vídeos) + Fatos em Papel (11 vídeo, 19 ideias) + fatosnalousa (10 vídeo, 21 dias calendário).
+>> gh repo view Twitchfalcon/lc-studios
+>> git remote get-url origin
+>> git remote set-url origin https://github.com/Twitchfalcon/lc-studios.git
+>> git add -A
+>> git status --porcelain
+>> git commit -m Atualiza LC STUDIOS (2026-12-21 09:03)
+>> gh auth setup-git
+Enviando arquivos para Twitchfalcon/lc-studios...
+>> git push -u origin main --force
+Push concluído em Twitchfalcon/lc-studios!
+>> gh api repos/Twitchfalcon/lc-studios/pages
+>> gh repo view Twitchfalcon/linhas-de-fronteira-studio
+>> git remote get-url origin
+>> git remote set-url origin https://github.com/Twitchfalcon/linhas-de-fronteira-studio.git
+>> git add -A
+>> git status --porcelain
+Nenhuma alteração nova em Twitchfalcon/linhas-de-fronteira-studio.
+>> gh auth setup-git
+Enviando arquivos para Twitchfalcon/linhas-de-fronteira-studio...
+>> git push -u origin main --force
+Push concluído em Twitchfalcon/linhas-de-fronteira-studio!
+>> gh api repos/Twitchfalcon/linhas-de-fronteira-studio/pages
+
+URL PÚBLICA LC STUDIOS: https://twitchfalcon.github.io/lc-studios/
+

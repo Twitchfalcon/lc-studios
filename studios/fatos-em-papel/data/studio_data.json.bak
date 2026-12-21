@@ -1681,6 +1681,109 @@
         "theme": "day",
         "mood": "wow"
       }
+    },
+    {
+      "id": "ep11-por-que-a-cigarra-canta-tao-alto-no-verao",
+      "number": 11,
+      "slug": "por-que-a-cigarra-canta-tao-alto-no-verao",
+      "title": "Por que a cigarra canta tão alto no verão?",
+      "date": "2026-12-20",
+      "status": "published_ready",
+      "format": "papel",
+      "duration_s": 124.2,
+      "resolution": "1080x1920 @ 30fps",
+      "size_mb": 175.1,
+      "project_path": "C:\\Users\\luizc\\.gemini\\antigravity\\scratch\\war-history-vox-studio\\videos\\por-que-a-cigarra-canta-tao-alto-no-verao",
+      "video_url": "/assets/videos/por-que-a-cigarra-canta-tao-alto-no-verao.mp4",
+      "thumb16x9": {
+        "url": "/assets/thumbs/ep11_por_que_a_cigarra_canta_tao_alto_no_verao_thumb_16x9.png",
+        "name": "ep11_por_que_a_cigarra_canta_tao_alto_no_verao_thumb_16x9.png",
+        "sizeLabel": "842 KB"
+      },
+      "thumb9x16": {
+        "url": "/assets/thumbs/ep11_por_que_a_cigarra_canta_tao_alto_no_verao_thumb_9x16.png",
+        "name": "ep11_por_que_a_cigarra_canta_tao_alto_no_verao_thumb_9x16.png",
+        "sizeLabel": "2.0 MB"
+      },
+      "audioMix": {
+        "url": "/assets/audio/ep11_por_que_a_cigarra_canta_tao_alto_no_verao_mix.mp3",
+        "name": "ep11_por_que_a_cigarra_canta_tao_alto_no_verao_mix.mp3",
+        "sizeLabel": "2.4 MB"
+      },
+      "script": "Chegou o verão, e com ele aquele chiado sem fim no meio das árvores. É a cigarra. Mas como um bicho desse tamanhinho faz um barulho tão grande?\n\nE o som sai de um lugar que quase ninguém imagina: da barriga.\n\nPrimeiro, quem canta é o macho. Dos dois lados da barriga, ele tem uma plaquinha dura, cheia de nervuras, chamada tímbalo.\n\nUm músculo puxa o tímbalo para dentro, e ele estala. Clec! O músculo solta, e ele volta para o lugar com outro clec. Pensa numa tampinha de metal sendo apertada com o dedo. Só que a cigarra faz isso centenas de vezes por segundo, e os estalos colados viram um zumbido contínuo.\n\nMas estalo sozinho não faria tanto barulho. Aí vem o truque: a barriga do macho é quase toda oca. O som entra nesse vazio e ressoa, como no corpo de um violão. A cigarra é o instrumento e a caixa de som ao mesmo tempo.\n\nEntão por que isso explode justo no verão? Porque ela passou anos escondida. A ninfa vive debaixo da terra, sugando a seiva das raízes. Quanto tempo, depende da espécie: algumas ficam uns dois anos, e umas cigarras da América do Norte ficam até dezessete.\n\nQuando chega a hora, ela sobe, se agarra num tronco e troca de pele. Aquela casquinha seca que você acha nas árvores é a roupa velha dela.\n\nE aí o relógio aperta. O adulto vive só algumas semanas, e esse é o tempo que o macho tem para achar uma parceira. Cada espécie tem a sua música, e a fêmea da mesma espécie vai atrás do som. Quem canta mais alto é ouvido mais longe.\n\nE o calor dá uma força. A cigarra depende do calor de fora para esquentar o corpo, tanto que muitas tomam sol antes de cantar. Com o músculo quente, o tímbalo bate mais rápido, e o canto acelera.\n\nEntão aquele chiado que anuncia o verão é um macho que esperou anos debaixo da terra, tocando a própria barriga feito tambor, no ritmo que o sol deixa.\n\nSiga o Fatos em Papel para descobrir mais sons da natureza assim.",
+      "words": 356,
+      "caption": "A cigarra não canta com a boca. O som sai da barriga.\n\nQuem canta é o macho: dos dois lados da barriga ele tem uma plaquinha dura, cheia de nervuras, chamada tímbalo. Um músculo puxa o tímbalo para dentro e ele estala; quando o músculo solta, ele volta com outro estalo, como uma tampinha de metal apertada com o dedo, só que centenas de vezes por segundo, e os estalos viram um zumbido contínuo. A barriga do macho é quase toda oca, e o som ressoa nesse vazio como no corpo de um violão: a cigarra é o instrumento e a caixa de som ao mesmo tempo. No verão é a hora dela: a ninfa passa anos debaixo da terra sugando a seiva das raízes (o tempo varia por espécie, de uns dois anos até dezessete em algumas cigarras da América do Norte), depois sobe num tronco, troca de pele e deixa a casquinha seca para trás. O adulto vive só algumas semanas, e é nesse tempo que o macho precisa achar uma parceira; cada espécie tem a sua música, e a fêmea da mesma espécie vai atrás do som. O calor ajuda: a cigarra depende do calor de fora para esquentar o corpo, muitas tomam sol antes de cantar, e com o músculo quente o canto acelera. Fontes: National Geographic, After 17 years, the cicada choruses are back / Ask a Biologist (Arizona State University), Cicada Sound / Embrapa, Circular Técnica 46 (cigarras) / UConn, Periodical Cicada Information / Smithsonian, Cicada life cycle / Science News, African cicadas warm up before singing / Temperature dependence of cicada songs (PubMed).\n\nCurtiu descobrir como funciona por dentro? Inscreva-se e comente qual curiosidade você quer ver no próximo vídeo!\n\n#curiosidades #cigarra #natureza #verao #ciencia #shorts",
+      "hooks": [
+        {
+          "text": "Chegou o verão, e com ele aquele chiado sem fim no meio das árvores. Como um bicho desse tamanhinho faz um barulho tão grande?",
+          "chosen": true,
+          "used": true
+        },
+        {
+          "text": "A cigarra não canta com a boca. O som sai da barriga.",
+          "chosen": true,
+          "used": false
+        },
+        {
+          "text": "Só o macho da cigarra canta. E ele usa a barriga como caixa de som.",
+          "chosen": true,
+          "used": false
+        },
+        {
+          "text": "Por que a cigarra só aparece cantando no verão?",
+          "chosen": false,
+          "used": false
+        },
+        {
+          "text": "Aquela casquinha seca grudada na árvore é a roupa velha de uma cigarra.",
+          "chosen": false,
+          "used": false
+        },
+        {
+          "text": "A cigarra pode ter passado anos debaixo da terra antes de cantar para você.",
+          "chosen": false,
+          "used": false
+        },
+        {
+          "text": "Uma tampinha de metal apertada centenas de vezes por segundo: esse é o som da cigarra.",
+          "chosen": false,
+          "used": false
+        },
+        {
+          "text": "Quanto mais quente o dia, mais rápido a cigarra canta.",
+          "chosen": false,
+          "used": false
+        },
+        {
+          "text": "O canto da cigarra é um anúncio de namoro com prazo curto.",
+          "chosen": false,
+          "used": false
+        },
+        {
+          "text": "O que tem dentro da barriga de uma cigarra? Quase nada, e é isso que faz o barulho.",
+          "chosen": false,
+          "used": false
+        }
+      ],
+      "sources": [
+        "Só o macho canta, com o canto para atrair as fêmeas; o aparelho sonoro do macho são duas membranas com nervuras, os tímbalos | National Geographic, \"After 17 years, the cicada choruses are back\" https://www.nationalgeographic.com/animals/article/after-17-years-the-cicada-choruses-are-back ; Ask a Biologist (ASU), Cicada Sound https://askabiologist.asu.edu/cicada-sound",
+        "Canto dos machos para atrair as fêmeas (timbalização), ninfa subterrânea que suga a seiva das raízes | Embrapa, Circular Técnica 46 (cigarra Quesada gigas) https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/943363/1/CircTec46.pdf",
+        "Um músculo dobra o tímbalo para dentro e ele volta ao soltar; músculos muito rápidos produzem centenas de estalos por segundo | National Geographic (acima); Wikipedia, Tymbal https://en.wikipedia.org/wiki/Tymbal ; Bennet-Clark, J Exp Biol 173:123 https://cob.silverchair.com/jeb/article/173/1/123/737/A-MODEL-OF-THE-MECHANISM-OF-SOUND-PRODUCTION-IN",
+        "Abdômen do macho quase todo oco, funciona como ressonador que amplifica o som | Ask a Biologist (ASU) https://askabiologist.asu.edu/cicada-sound ; Young & Bennet-Clark, J Exp Biol 198:1001 https://cob.silverchair.com/jeb/article-pdf/198/4/1001/3385828/jexbio_198_4_1001.pdf",
+        "Tempo da ninfa debaixo da terra varia por espécie: a maioria 2 a 5 anos; Magicicada (América do Norte) 13 ou 17 anos | UConn, General Periodical Cicada Information https://cicadas.uconn.edu ; National Geographic Kids, Cicada https://kids.nationalgeographic.com/animals/invertebrates/facts/cicada",
+        "A ninfa sobe, troca de pele num tronco e deixa a casca (exúvia); o adulto vive poucas semanas | Smithsonian NMNH, Cicada life cycle infographic https://www.naturalhistory.si.edu/sites/default/files/media/file/cicada-life-cycle-infographic-handout.pdf ; Ask a Biologist, The Life of a Cicada https://askabiologist.asu.edu/cicada-life-cycle",
+        "Cada espécie tem um canto próprio, que atrai só a sua espécie | NIEHS Kids, Cicada! https://www.niehs.nih.gov/health/kids/topics/natural-world/wildlife/insects/cicadas",
+        "Cigarras dependem do calor externo; muitas aquecem tomando sol antes de cantar; o músculo do tímbalo precisa estar aquecido para o canto | Science News, \"African cicadas warm up before singing\" https://www.sciencenews.org/article/african-cicadas-warm-singing",
+        "O ritmo do canto acelera com a temperatura | Sueur & Aubin / \"Temperature dependence of cicada songs (Homoptera, Cicadoidea)\", PubMed 11913815 https://pubmed.ncbi.nlm.nih.gov/11913815/",
+        "a cigarra faz isso centenas de vezes por segundo (300 a 400 estalos por segundo), e os estalos viram um zumbido contínuo | National Geographic https://www.nationalgeographic.com/animals/article/after-17-years-the-cicada-choruses-are-back"
+      ],
+      "defaultThumb": {
+        "line1": "POR QUE A CIGARRA CANTA TÃO ALTO NO VERÃO?",
+        "line2": "",
+        "tag": "FATOS EM PAPEL",
+        "theme": "day",
+        "mood": "wow"
+      }
     }
   ],
   "backlog": [
@@ -1924,7 +2027,7 @@
       "pillar": "Natureza",
       "topic": "Por que a cigarra canta tão alto no verão?",
       "ytTitle": "Por que a cigarra canta tão alto?",
-      "status": "PENDENTE"
+      "status": "PRODUZIDO"
     },
     {
       "id": "cal-12",
