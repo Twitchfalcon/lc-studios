@@ -2,10 +2,11 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
+  <!-- seguranca-lc --><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-BD1izy/MIevatugKrLVEfHGd92eR2lyhSarAgfmVslg=' 'sha256-gs3I/mOWcv8pQKkDFOOmbB+E/GmMMas728Hpbl7GjyU='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'" /><script>/* não deixa outro site exibir esta página dentro de uma moldura */try{if(top!==self&&top.location.origin!==location.origin)throw 0}catch(e){document.documentElement.style.display='none';top.location=self.location.href}</script><!-- seguranca-lc -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Callback OAuth Meta — Linhas de Fronteira Studio</title>
-  <link rel="icon" href="favicon.ico" />
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="robots" content="noindex" />
   <style>
     body { font-family: system-ui, -apple-system, sans-serif; background: #F3EDE0; color: #161614; max-width: 720px; margin: 60px auto; padding: 0 20px; line-height: 1.55; }
     .badge { display: inline-block; background: #F6CF3B; padding: 3px 10px; font-family: monospace; font-weight: 700; font-size: 12px; }
@@ -23,23 +24,31 @@
   </div>
   <script>
     (function () {
-      const qs = window.location.search || "";
-      const params = new URLSearchParams(qs);
+      // Tudo que chega pela URL é tratado como texto puro (nunca como HTML) e só os campos
+      // conhecidos do login da Meta seguem para o aplicativo local.
+      const params = new URLSearchParams(window.location.search || "");
       const code = params.get("code");
+      const state = params.get("state");
       const err = params.get("error_message") || params.get("error_description") || params.get("error");
       const statusEl = document.getElementById("status");
       const fbEl = document.getElementById("fallback");
       const codeBox = document.getElementById("codeBox");
+      // Tira o código da barra de endereço e do histórico do navegador.
+      if (window.location.search) history.replaceState(null, "", window.location.pathname);
 
-      if (code) {
-        statusEl.textContent = "Código recebido! Redirecionando para o aplicativo local em http://127.0.0.1:8792/callback ...";
+      const codigoValido = code && /^[\w#.\-|=%~+\/]{10,2048}$/.test(code);
+      if (codigoValido) {
         codeBox.textContent = code;
         fbEl.style.display = "block";
-        window.location.href = "http://127.0.0.1:8792/callback" + qs;
-      } else if (err) {
-        statusEl.innerHTML = '<span class="err">Erro na autorização Meta:</span> ' + err;
-        codeBox.textContent = qs;
-        fbEl.style.display = "block";
+        if (state && /^[\w\-]{16,256}$/.test(state)) {
+          statusEl.textContent = "Código recebido! Redirecionando para o aplicativo local em http://127.0.0.1:8792/callback ...";
+          window.location.href = "http://127.0.0.1:8792/callback?" + new URLSearchParams({ code: code, state: state }).toString();
+        } else {
+          statusEl.textContent = "Código recebido sem o identificador de segurança (state). Por proteção, ele não foi enviado sozinho ao aplicativo: refaça o login pelo studio.";
+        }
+      } else if (err || code) {
+        statusEl.textContent = "Erro na autorização Meta: " + String(err || "código em formato inesperado").slice(0, 300);
+        statusEl.className = "err";
       }
     })();
   </script>

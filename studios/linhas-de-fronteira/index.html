@@ -2,6 +2,7 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
+  <!-- seguranca-lc --><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-BD1izy/MIevatugKrLVEfHGd92eR2lyhSarAgfmVslg=' 'sha256-c/jjo1iOeltPOh+fQsVaHGM+PvcX6hqHYWjvqtKmDVM=' 'unsafe-hashes' 'sha256-2HgT7iYKJmH/pzjKJP9HXLhMThLieVQcBeooFMOsneY=' 'sha256-Dh2GXZfWcV2gSXerCTxI3C23zOqUQ8a73krbF0oDFag=' 'sha256-oYs5jZ177YMZBZrvI6A/8ZcRa7GPV86LreRHLhT4M3M=' 'sha256-yyKbFOd4rHMfyTxlbhc4gBXjYKZ5LrOBLp4M1TwhWjw='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; frame-src 'self' https://www.youtube-nocookie.com; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests" /><script>/* não deixa outro site exibir esta página dentro de uma moldura */try{if(top!==self&&top.location.origin!==location.origin)throw 0}catch(e){document.documentElement.style.display='none';top.location=self.location.href}</script><!-- seguranca-lc -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#181613" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -849,9 +850,17 @@
     let ACTIVE_EP_ID = null;
     const IS_LOCAL_API = (location.hostname === "127.0.0.1" || location.hostname === "localhost") && !location.pathname.includes("/studios/");
 
+    // Segurança: todo dado que entra em innerHTML passa por esc(), e botões criados por código usam
+    // data-click + data-args (ver ACOES no fim). Nunca coloque dado dentro de um atributo on-alguma-coisa.
+    function esc(s) {
+      return String(s ?? "").replace(/[&<>"']/g, (m) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]));
+    }
+    const dataArgs = (...a) => esc(JSON.stringify(a));
+
     function resolveAssetUrl(u) {
       if (!u) return "";
       if (/^https?:\/\//i.test(u)) return u;
+      if (/^[a-z][a-z0-9+.-]*:/i.test(u)) return ""; // recusa javascript:, data: etc.
       // On GitHub Pages subpath (/repo-name/), keep paths relative to site root (./...)
       if (!IS_LOCAL_API && u.startsWith("/")) return "." + u;
       return u;
@@ -918,10 +927,10 @@
             const tu = resolveAssetUrl(t.info.url);
             return `
             <div class="thumb-card">
-              <img src="${tu}?v=${t.info.mtime}" alt="${t.label}" onclick="openLightbox('${tu}?v=${t.info.mtime}')" />
+              <img src="${esc(tu)}?v=${esc(t.info.mtime)}" alt="${esc(t.label)}" data-click="openLightbox" data-args="${dataArgs(tu + "?v=" + t.info.mtime)}" />
               <div class="thumb-foot">
-                <span><strong>${t.label}</strong><br/>${t.info.sizeLabel}</span>
-                <a class="btn" href="${tu}" download="${t.info.name}">⬇</a>
+                <span><strong>${esc(t.label)}</strong><br/>${esc(t.info.sizeLabel)}</span>
+                <a class="btn" href="${esc(tu)}" download="${esc(t.info.name)}">⬇</a>
               </div>
             </div>`;
           }).join("")}</div>`
@@ -929,42 +938,42 @@
 
       const descLen = (ep.descriptionText || "").length;
       const descSection = ep.descriptionText
-        ? `<textarea class="desc-box" id="epDescBox">${ep.descriptionText.replace(/</g, "&lt;")}</textarea>`
-        : `<div style="color:var(--muted);font-size:13px;">Descrição YouTube ainda não gerada para este episódio. Roteiro da narração:<br/><br/><em>"${ep.narrationText}"</em></div>`;
+        ? `<textarea class="desc-box" id="epDescBox">${esc(ep.descriptionText)}</textarea>`
+        : `<div style="color:var(--muted);font-size:13px;">Descrição YouTube ainda não gerada para este episódio. Roteiro da narração:<br/><br/><em>"${esc(ep.narrationText)}"</em></div>`;
 
       const edUrl = resolveAssetUrl(ep.editorUrl);
       const pjUrl = resolveAssetUrl(ep.projectUrl);
       // No site publicado o MP4 não é hospedado (mp4.url vazio): o player vem do YouTube (ep.youtube). Localmente, toca o arquivo.
       const mp4Url = ep.mp4 && ep.mp4.url ? resolveAssetUrl(ep.mp4.url) : "";
-      const ytId = ep.youtube && ep.youtube.id;
+      const ytId = ep.youtube && /^[\w-]{11}$/.test(ep.youtube.id || "") ? ep.youtube.id : "";
       const audUrl = ep.audioMix ? resolveAssetUrl(ep.audioMix.url) : "";
 
       document.getElementById("epDetail").innerHTML = `
         <div class="detail-header">
           <div>
-            <h2 class="detail-title">${ep.title}</h2>
-            <div class="detail-sub">${ep.subtitle || "Mini-Documentário Editorial"} · ${ep.yearRange ? ep.yearRange + " · " : ""}${Number(ep.duration).toFixed(1)}s · 1080×1920 @ 30fps</div>
+            <h2 class="detail-title">${esc(ep.title)}</h2>
+            <div class="detail-sub">${esc(ep.subtitle || "Mini-Documentário Editorial")} · ${ep.yearRange ? esc(ep.yearRange) + " · " : ""}${Number(ep.duration).toFixed(1)}s · 1080×1920 @ 30fps</div>
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            <button class="btn btn-primary" onclick="openEpisodeInEditor('${edUrl}')">🎬 Abrir no Editor ao Vivo</button>
-            <a class="btn" href="${pjUrl}" download="${ep.id}.json">⬇ Baixar Projeto (.json)</a>
+            <button class="btn btn-primary" data-click="openEpisodeInEditor" data-args="${dataArgs(edUrl)}">🎬 Abrir no Editor ao Vivo</button>
+            <a class="btn" href="${esc(pjUrl)}" download="${esc(ep.id)}.json">⬇ Baixar Projeto (.json)</a>
           </div>
         </div>
 
         <div class="detail-body">
           <div class="video-stage">
             ${mp4Url
-              ? `<video controls playsinline preload="metadata" src="${mp4Url}?v=${ep.mp4.mtime}"></video>
+              ? `<video controls playsinline preload="metadata" src="${esc(mp4Url)}?v=${esc(ep.mp4.mtime)}"></video>
                  <div class="video-actions">
-                   <a class="btn btn-primary" style="flex:1;justify-content:center;" href="${mp4Url}" download="${ep.mp4.name}">⬇ Baixar MP4 (${ep.mp4.sizeLabel})</a>
+                   <a class="btn btn-primary" style="flex:1;justify-content:center;" href="${esc(mp4Url)}" download="${esc(ep.mp4.name)}">⬇ Baixar MP4 (${esc(ep.mp4.sizeLabel)})</a>
                  </div>`
               : ytId
-              ? `<iframe src="https://www.youtube-nocookie.com/embed/${ytId}?rel=0&playsinline=1" title="${ep.title}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="width:100%;aspect-ratio:9/16;border:0;display:block;background:#000;"></iframe>
+              ? `<iframe src="https://www.youtube-nocookie.com/embed/${ytId}?rel=0&playsinline=1" title="${esc(ep.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="width:100%;aspect-ratio:9/16;border:0;display:block;background:#000;"></iframe>
                  <div class="video-actions">
                    <a class="btn btn-primary" style="flex:1;justify-content:center;" href="https://www.youtube.com/watch?v=${ytId}" target="_blank" rel="noopener">▶ Ver no YouTube</a>
                  </div>`
               : ep.mp4
-              ? `<div class="video-empty">Vídeo pronto (${ep.mp4.sizeLabel}), ainda não publicado no YouTube.</div>`
+              ? `<div class="video-empty">Vídeo pronto (${esc(ep.mp4.sizeLabel)}), ainda não publicado no YouTube.</div>`
               : `<div class="video-empty">Vídeo MP4 ainda não renderizado.<br/><br/>Abra no Editor ao Vivo ou peça no chat para renderizar.</div>`
             }
           </div>
@@ -983,7 +992,7 @@
                 <h3>Descrição &amp; Publicação Multiplataforma</h3>
                 <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
                   ${ep.descriptionText ? `<span class="pill pill-yellow">${descLen} caracteres</span><button class="btn btn-primary" onclick="copyText(document.getElementById('epDescBox').value, 'Descrição do vídeo copiada!')">📋 Copiar</button>` : ""}
-                  <button class="btn" onclick="openEpisodeInSocial('${ep.id}')">📣 YouTube / TikTok / Instagram</button>
+                  <button class="btn" data-click="openEpisodeInSocial" data-args="${dataArgs(ep.id)}">📣 YouTube / TikTok / Instagram</button>
                 </div>
               </div>
               ${descSection}
@@ -993,10 +1002,10 @@
             <div class="box">
               <div class="box-head">
                 <h3>Áudio Masterizado (Voz + Trilha + SFX)</h3>
-                <a class="btn" href="${audUrl}" download="${ep.audioMix.name}">⬇ Baixar MP3 (${ep.audioMix.sizeLabel})</a>
+                <a class="btn" href="${esc(audUrl)}" download="${esc(ep.audioMix.name)}">⬇ Baixar MP3 (${esc(ep.audioMix.sizeLabel)})</a>
               </div>
               <div class="audio-row">
-                <audio controls src="${audUrl}?v=${ep.audioMix.mtime}"></audio>
+                <audio controls src="${esc(audUrl)}?v=${esc(ep.audioMix.mtime)}"></audio>
               </div>
             </div>` : ""}
           </div>
@@ -1046,9 +1055,9 @@
         item.className = "ep-item";
         item.dataset.id = ep.id;
         item.innerHTML = `
-          <img class="ep-thumb-mini" src="${ep.portrait ? resolveAssetUrl(ep.portrait.url) : ''}" alt="${ep.title}" />
+          <img class="ep-thumb-mini" src="${ep.portrait ? esc(resolveAssetUrl(ep.portrait.url)) : ''}" alt="${esc(ep.title)}" />
           <div style="min-width:0;flex:1;">
-            <div class="ep-item-title">${ep.title}</div>
+            <div class="ep-item-title">${esc(ep.title)}</div>
             <div class="ep-item-meta">
               <span>${Number(ep.duration).toFixed(0)}s</span>
               ${ep.mp4 ? `<span class="pill pill-ok">MP4</span>` : `<span class="pill">JSON</span>`}
@@ -1099,11 +1108,11 @@
         return `
         <div class="asset-card">
           <div class="asset-checker">
-            <img src="${pu}?v=${p.mtime}" alt="${p.name}" onclick="openLightbox('${pu}?v=${p.mtime}')" />
+            <img src="${esc(pu)}?v=${esc(p.mtime)}" alt="${esc(p.name)}" data-click="openLightbox" data-args="${dataArgs(pu + "?v=" + p.mtime)}" />
           </div>
           <div class="asset-foot">
-            <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${p.name}</span>
-            <a class="btn" href="${pu}" download="${p.name}">⬇</a>
+            <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${esc(p.name)}</span>
+            <a class="btn" href="${esc(pu)}" download="${esc(p.name)}">⬇</a>
           </div>
         </div>`;
       }).join("");
@@ -1112,9 +1121,9 @@
         const mu = resolveAssetUrl(m.url);
         return `
         <div class="asset-card" style="padding:14px;">
-          <div style="font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:700;color:var(--yellow);margin-bottom:6px;">🗺 ${m.name}</div>
-          <div style="font-size:12px;color:var(--muted);margin-bottom:12px;">Natural Earth 50m · ${m.sizeLabel}</div>
-          <a class="btn" href="${mu}" download="${m.name}">⬇ Baixar JS</a>
+          <div style="font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:700;color:var(--yellow);margin-bottom:6px;">🗺 ${esc(m.name)}</div>
+          <div style="font-size:12px;color:var(--muted);margin-bottom:12px;">Natural Earth 50m · ${esc(m.sizeLabel)}</div>
+          <a class="btn" href="${esc(mu)}" download="${esc(m.name)}">⬇ Baixar JS</a>
         </div>`;
       }).join("");
     }
@@ -1560,11 +1569,11 @@
         const pubTargets = row.playlist === "Grandes Guerras"
           ? `publique no YouTube (via youtube_upload.py na playlist "${row.playlist}" seguindo o padrão oficial de títulos), TikTok e Instagram (confirmando cada # no popup)`
           : `publique SOMENTE no YouTube (via youtube_upload.py na playlist "${row.playlist}" seguindo o padrão oficial de títulos; por enquanto TikTok e Instagram recebem apenas Grandes Guerras)`;
-        const promptCmd = `Use a skill war-history-vox-director para processar a pauta de ${row.date} (${row.playlist}): "${row.topic}". Produza o vídeo com duração livre e rigor histórico (se ainda não estiver pronto), salve em C:\\Users\\luizc\\Desktop\\Linhas de Fronteira, ${pubTargets} e marque como [FEITO] em pautas.txt.`;
+        const promptCmd = `Use a skill war-history-vox-director para processar a pauta de ${row.date} (${row.playlist}): "${row.topic}". Produza o vídeo com duração livre e rigor histórico (se ainda não estiver pronto), salve em %USERPROFILE%\\Desktop\\Linhas de Fronteira, ${pubTargets} e marque como [FEITO] em pautas.txt.`;
 
         tr.innerHTML = `
           <td style="white-space:nowrap;">
-            <input class="cal-date-input" data-idx="${idx}" value="${String(row.date || "").replace(/"/g, "&quot;")}" placeholder="DD/MM/AAAA" maxlength="10" />
+            <input class="cal-date-input" data-idx="${idx}" value="${esc(row.date || "")}" placeholder="DD/MM/AAAA" maxlength="10" />
             ${row.date === today ? '<span class="pill pill-yellow" style="margin-left:3px;">HOJE</span>' : ""}
           </td>
           <td>
@@ -1574,10 +1583,10 @@
               <option value="Impérios e Civilizações" ${row.playlist === "Impérios e Civilizações" ? "selected" : ""}>Impérios e Civilizações</option>
             </select>
           </td>
-          <td><input class="cal-topic-input" data-idx="${idx}" value="${row.topic.replace(/"/g, "&quot;")}" /></td>
-          <td style="font-size:11.5px;color:var(--muted);">${ytPreview.replace(/</g, "&lt;")}</td>
+          <td><input class="cal-topic-input" data-idx="${idx}" value="${esc(row.topic)}" /></td>
+          <td style="font-size:11.5px;color:var(--muted);">${esc(ytPreview)}</td>
           <td>
-            <select class="cal-status-select st-${row.status}" data-idx="${idx}">
+            <select class="cal-status-select st-${esc(row.status)}" data-idx="${idx}">
               <option value="PENDENTE" ${row.status === "PENDENTE" ? "selected" : ""}>PENDENTE</option>
               <option value="PRODUZIDO" ${row.status === "PRODUZIDO" ? "selected" : ""}>PRODUZIDO</option>
               <option value="FEITO" ${row.status === "FEITO" ? "selected" : ""}>FEITO</option>
@@ -1768,7 +1777,8 @@
         });
         const data = await resp.json();
         if (data.ok && data.result) {
-          out.innerHTML = `✅ Enviado (${data.result.privacy}): <a href="${data.result.url}" target="_blank" style="color:var(--yellow);text-decoration:underline;">${data.result.url}</a>`;
+          const link = /^https:\/\//i.test(data.result.url || "") ? data.result.url : "#";
+          out.innerHTML = `✅ Enviado (${esc(data.result.privacy)}): <a href="${esc(link)}" target="_blank" rel="noopener" style="color:var(--yellow);text-decoration:underline;">${esc(data.result.url)}</a>`;
           showToast("Vídeo enviado para o YouTube com sucesso!");
         } else {
           out.textContent = "❌ " + (data.error || "Erro desconhecido");
@@ -1778,6 +1788,14 @@
         btn.disabled = false;
         btn.textContent = "▶ Enviar Agora para o YouTube";
       }
+    });
+
+    // Segurança: botões criados por código só chamam as funções desta lista, com argumentos em JSON.
+    const ACOES = { openLightbox, openEpisodeInEditor, openEpisodeInSocial };
+    document.addEventListener("click", (ev) => {
+      const el = ev.target instanceof Element ? ev.target.closest("[data-click]") : null;
+      if (!el || !Object.hasOwn(ACOES, el.dataset.click)) return;
+      ACOES[el.dataset.click](...JSON.parse(el.dataset.args || "[]"));
     });
 
     loadCatalog();

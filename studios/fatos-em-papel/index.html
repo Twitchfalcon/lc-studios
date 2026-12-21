@@ -2,6 +2,7 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
+  <!-- seguranca-lc --><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-BD1izy/MIevatugKrLVEfHGd92eR2lyhSarAgfmVslg=' 'sha256-dkb2SyO5xLi+OgJY6Cnkgs0niHuZAccIuCxKMYZLIDk=' 'unsafe-hashes' 'sha256-117QK3OP98Pr6pfAI8jTEVrfRNwoVfwEFMZmIYGFk/Q=' 'sha256-1WArNOJkzd1gs/s4ur7iF0YUkoAG1U9fVjuyrubYCqE=' 'sha256-3TDkptLbFgwrG625W/Q/zRZi3vYBAilASR+cboBQpfA=' 'sha256-3z2z+dUz/4AbWlmtywGyong5NIkQLhjQtHivoAoF7eE=' 'sha256-6BPOsEOKo7Sqycu4uqFh+Wm4envELFodzNAEBpnUzwM=' 'sha256-98oO3WWfyiSjMN37sMELatQKaig7OSgQauTaAvi2HxU=' 'sha256-Dh2GXZfWcV2gSXerCTxI3C23zOqUQ8a73krbF0oDFag=' 'sha256-DvuqTBlYryiUCcu7HXkqqnZOC6vEQaet0qaLqwkhfFk=' 'sha256-QalvntFH5MBjVqC3I6ecSTUT2DMQklLifaCl6/jHFuE=' 'sha256-QbQZxHUb6i1XDOuwZjIXRBRtib72GtodV/0+rQsBjkY=' 'sha256-RAwq/K5hKeXlgkpp9mzxPQHiuiGzIw8cErV9jE+3w4E=' 'sha256-WwlYfLWaLcmsrTRs8kisi4pcR3xxx3joFoBRYsuXwsc=' 'sha256-X9vHkQA9o2/MdKrXeAhmJJRdBKO90cQchPz29PbuIyQ=' 'sha256-Xcwi0/DnOiARtX2JcsSRTWvP8DVeP8DxZ3w/2TUaa7g=' 'sha256-aynSmC0AEzrB9r0NJO+e0K8LvhY4K+UMYz0THMNDWVo=' 'sha256-ebduSIKzlfzW8MsqA0wnF/ZITouKs6Rc7EudW5fS5b0=' 'sha256-fZbsCxDpN4PRBPj+007YMf3ehapas12XLceaSAcLw3I=' 'sha256-uVZdwyLrmdDqXKkR/xMLU78MYAxj26sSCO7jR7xIC7I=' 'sha256-vkQmc7X5C6HUxvBWahpo5oJ0irgf8vAQqtW+HV5j+O8=' 'sha256-yyKbFOd4rHMfyTxlbhc4gBXjYKZ5LrOBLp4M1TwhWjw=' 'sha256-zqOHL9coGaOlswyQAaZS5MgA0fK8LSw+El58Tjf6A24='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; frame-src 'self' https://www.youtube-nocookie.com; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests" /><script>/* não deixa outro site exibir esta página dentro de uma moldura */try{if(top!==self&&top.location.origin!==location.origin)throw 0}catch(e){document.documentElement.style.display='none';top.location=self.location.href}</script><!-- seguranca-lc -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Fatos em Papel — Central Visual do Canal</title>
   <link rel="icon" type="image/png" href="./favicon-192.png" />
@@ -1235,33 +1236,34 @@
         <h3>🔊 Amostras Oficiais de Referência</h3>
         <span class="pill pill-sky">24 kHz · Clonagem &amp; Master</span>
       </div>
-      <div class="audio-row">
+      <p id="vozSoNoPc" style="display:none;font-size:13.5px;color:var(--muted);line-height:1.55;margin:0;">As amostras da Voz Mestre ficam só no PC: com elas qualquer pessoa poderia clonar a voz do canal. Para ouvir, abra o studio no PC (abrir-studio.bat).</p>
+      <div class="audio-row" data-voz-local>
         <div>
           <strong>Áudio Mestre Completo (58,0 s)</strong>
           <div style="font-size:12px;color:var(--muted);">Referência integral de entonação, dicção e ritmo (<code>master_voice_ref.mp3</code>)</div>
         </div>
         <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-          <audio controls src="./voice-system/master_voice_ref.mp3"></audio>
+          <audio controls preload="none" src="./voice-system/master_voice_ref.mp3"></audio>
           <a class="btn" href="./voice-system/master_voice_ref.mp3" download>⬇ MP3</a>
         </div>
       </div>
-      <div class="audio-row">
+      <div class="audio-row" data-voz-local>
         <div>
           <strong>Amostra de Clonagem Curta — 8,6 s</strong>
           <div style="font-size:12px;color:var(--muted);">Ideal para clonagem zero-shot no VoiceStudio (<code>clone_ref_8s.wav</code>)</div>
         </div>
         <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-          <audio controls src="./voice-system/clone_ref_8s.wav"></audio>
+          <audio controls preload="none" src="./voice-system/clone_ref_8s.wav"></audio>
           <a class="btn" href="./voice-system/clone_ref_8s.wav" download>⬇ WAV</a>
         </div>
       </div>
-      <div class="audio-row">
+      <div class="audio-row" data-voz-local>
         <div>
           <strong>Amostra de Clonagem Longa — 14,3 s</strong>
           <div style="font-size:12px;color:var(--muted);">Ideal para XTTS / ElevenLabs Instant Clone (<code>clone_ref_14s.wav</code>)</div>
         </div>
         <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-          <audio controls src="./voice-system/clone_ref_14s.wav"></audio>
+          <audio controls preload="none" src="./voice-system/clone_ref_14s.wav"></audio>
           <a class="btn" href="./voice-system/clone_ref_14s.wav" download>⬇ WAV</a>
         </div>
       </div>
@@ -1414,11 +1416,15 @@
     let LOCAL_THUMBS = [];
     let LIVE_THUMB_DATAURL = '';
 
+    // Segurança: todo dado que entra em innerHTML passa por esc(); botões criados por código usam data-click /
+    // data-change + data-args (ver ACOES no fim). Nunca coloque dado dentro de um atributo on-alguma-coisa.
     function resolveRel(u) {
       if (!u) return '';
-      if (/^(https?:|data:|blob:)/i.test(u)) return u;
+      if (/^(https?:|data:image\/|blob:)/i.test(u)) return u;
+      if (/^[a-z][a-z0-9+.-]*:/i.test(u)) return ''; // recusa javascript:, data:text etc.
       return u.startsWith('/') ? '.' + u : u;
     }
+    const dataArgs = (...a) => esc(JSON.stringify(a));
 
     function esc(s) {
       return String(s ?? '').replace(/[&<>"']/g, (m) => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
@@ -1476,8 +1482,8 @@
       document.getElementById('epList').innerHTML = eps.map((ep) => {
         const cover = ep.thumb9x16 ? resolveRel(ep.thumb9x16.url) : (ep.frames && ep.frames[0] ? resolveRel(ep.frames[0].src) : '');
         return `
-          <div class="ep-item ${ep.id === ACTIVE_EP_ID ? 'active' : ''}" onclick="selectEpisode('${esc(ep.id)}')">
-            ${cover ? `<img class="ep-thumb-mini" src="${cover}" alt="${esc(ep.title)}" />` : `<div class="ep-thumb-mini"></div>`}
+          <div class="ep-item ${ep.id === ACTIVE_EP_ID ? 'active' : ''}" data-click="selectEpisode" data-args="${dataArgs(ep.id)}">
+            ${cover ? `<img class="ep-thumb-mini" src="${esc(cover)}" alt="${esc(ep.title)}" />` : `<div class="ep-thumb-mini"></div>`}
             <div style="min-width:0;flex:1;">
               <span class="pill pill-coral" style="font-size:9.5px;padding:2px 7px;margin-bottom:4px;">EP #${String(ep.number || 1).padStart(2, '0')}</span>
               <div class="ep-item-title">${esc(ep.title)}</div>
@@ -1520,9 +1526,9 @@
 
       // No site publicado o MP4 não é hospedado: o player vem do YouTube (ep.youtube). Localmente, toca o arquivo.
       const vUrl = ep.video_url ? resolveRel(ep.video_url) : '';
-      const ytId = ep.youtube && ep.youtube.id;
+      const ytId = ep.youtube && /^[\w-]{11}$/.test(ep.youtube.id || '') ? ep.youtube.id : '';
       const coverBtns = (ep.cover_timestamps || ['0:02', '0:26']).map((ts) =>
-        `<button class="btn" onclick="jumpVideo(${parseTime(ts)})">Capa ${esc(ts)}</button>`
+        `<button class="btn" data-click="jumpVideo" data-args="${dataArgs(parseTime(ts))}">Capa ${esc(ts)}</button>`
       ).join('');
 
       const thumbs = [];
@@ -1535,10 +1541,10 @@
             const tu = resolveRel(t.info.url);
             return `
               <div class="thumb-card">
-                <img src="${tu}" alt="${esc(t.label)}" onclick="openLightbox('${esc(tu)}')" />
+                <img src="${esc(tu)}" alt="${esc(t.label)}" data-click="openLightbox" data-args="${dataArgs(tu)}" />
                 <div class="thumb-foot">
                   <span><strong>${esc(t.label)}</strong><br/><span style="color:var(--muted);">${esc(t.info.sizeLabel || 'PNG')}</span></span>
-                  <a class="btn" href="${tu}" download="${esc(t.info.name || 'thumbnail.png')}">⬇</a>
+                  <a class="btn" href="${esc(tu)}" download="${esc(t.info.name || 'thumbnail.png')}">⬇</a>
                 </div>
               </div>`;
           }).join('')}</div>`
@@ -1557,10 +1563,10 @@
             <h2 class="detail-title">${esc(ep.title)}</h2>
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            ${vUrl ? `<a class="btn btn-mint" href="${vUrl}" download="${esc(ep.slug || ep.id)}.mp4">⬇ Baixar MP4 (${ep.size_mb} MB)</a>` : ytId ? `<a class="btn btn-mint" href="https://www.youtube.com/watch?v=${ytId}" target="_blank" rel="noopener">▶ Assistir no YouTube</a>` : ''}
-            <button class="btn btn-coral" onclick="openThumbForEpisode('${esc(ep.id)}')">🖼️ Gerar / Editar Thumbnail</button>
-            <button class="btn btn-primary" onclick="sendToSocial('${esc(ep.id)}')">📣 YouTube / TikTok / IG</button>
-            <button class="btn" onclick="downloadEpisodeJson('${esc(ep.id)}')">⬇ Projeto (.json)</button>
+            ${vUrl ? `<a class="btn btn-mint" href="${esc(vUrl)}" download="${esc(ep.slug || ep.id)}.mp4">⬇ Baixar MP4 (${esc(ep.size_mb)} MB)</a>` : ytId ? `<a class="btn btn-mint" href="https://www.youtube.com/watch?v=${ytId}" target="_blank" rel="noopener">▶ Assistir no YouTube</a>` : ''}
+            <button class="btn btn-coral" data-click="openThumbForEpisode" data-args="${dataArgs(ep.id)}">🖼️ Gerar / Editar Thumbnail</button>
+            <button class="btn btn-primary" data-click="sendToSocial" data-args="${dataArgs(ep.id)}">📣 YouTube / TikTok / IG</button>
+            <button class="btn" data-click="downloadEpisodeJson" data-args="${dataArgs(ep.id)}">⬇ Projeto (.json)</button>
           </div>
         </div>
 
@@ -1569,7 +1575,7 @@
             <div class="phone-shell">
               <div class="phone-notch"></div>
               ${vUrl
-                ? `<video id="epVideo" controls playsinline preload="metadata" src="${vUrl}"></video>`
+                ? `<video id="epVideo" controls playsinline preload="metadata" src="${esc(vUrl)}"></video>`
                 : ytId
                   ? `<iframe id="epYt" src="https://www.youtube-nocookie.com/embed/${ytId}?enablejsapi=1&rel=0&playsinline=1" title="${esc(ep.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="width:100%;aspect-ratio:9/16;border:0;display:block;background:#000;"></iframe>`
                   : `<div style="aspect-ratio:9/16;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;color:#c9c2b0;background:#1f1d38;font-size:13px;">Vídeo ainda não publicado no YouTube.</div>`}
@@ -1583,7 +1589,7 @@
                 <h3>🖼️ Thumbnails &amp; Validação Visual</h3>
                 <div style="display:flex;gap:7px;align-items:center;">
                   <span class="pill pill-yellow">${thumbs.length} arquivo(s)</span>
-                  <button class="btn btn-coral" onclick="openThumbForEpisode('${esc(ep.id)}')">✨ Personalizar</button>
+                  <button class="btn btn-coral" data-click="openThumbForEpisode" data-args="${dataArgs(ep.id)}">✨ Personalizar</button>
                 </div>
               </div>
               ${thumbsHtml}
@@ -1593,18 +1599,18 @@
             <div class="box" style="margin-bottom:0;background:var(--paper-soft);">
               <div class="box-head">
                 <h3>🎙️ Áudio Masterizado (Voz Mestre · -14 LUFS)</h3>
-                <a class="btn" href="${audUrl}" download="${esc(ep.audioMix.name)}">⬇ Baixar MP3 (${esc(ep.audioMix.sizeLabel)})</a>
+                <a class="btn" href="${esc(audUrl)}" download="${esc(ep.audioMix.name)}">⬇ Baixar MP3 (${esc(ep.audioMix.sizeLabel)})</a>
               </div>
-              <audio controls style="width:100%;height:38px;" src="${audUrl}"></audio>
+              <audio controls style="width:100%;height:38px;" src="${esc(audUrl)}"></audio>
             </div>` : ''}
 
             <div class="metrics-grid" style="margin-bottom:0;">
-              <div class="metric-card"><strong>${ep.duration_s}s</strong><span>Duração (${ep.words} pal.)</span></div>
-              <div class="metric-card pass"><strong>${ep.metrics.craft_lines_s} l/s</strong><span>Craft PASS (≥35)</span></div>
-              <div class="metric-card pass"><strong>${ep.metrics.motion}</strong><span>Motion PASS (≥5.0)</span></div>
-              <div class="metric-card pass"><strong>${ep.metrics.flat_pct}%</strong><span>Flat PASS (≤15%)</span></div>
-              <div class="metric-card"><strong>${ep.metrics.sfx_count} SFX</strong><span>Mix -14 LUFS</span></div>
-              <div class="metric-card"><strong>${ep.size_mb} MB</strong><span>9:16 MP4</span></div>
+              <div class="metric-card"><strong>${esc(ep.duration_s)}s</strong><span>Duração (${esc(ep.words)} pal.)</span></div>
+              <div class="metric-card pass"><strong>${esc(ep.metrics.craft_lines_s)} l/s</strong><span>Craft PASS (≥35)</span></div>
+              <div class="metric-card pass"><strong>${esc(ep.metrics.motion)}</strong><span>Motion PASS (≥5.0)</span></div>
+              <div class="metric-card pass"><strong>${esc(ep.metrics.flat_pct)}%</strong><span>Flat PASS (≤15%)</span></div>
+              <div class="metric-card"><strong>${esc(ep.metrics.sfx_count)} SFX</strong><span>Mix -14 LUFS</span></div>
+              <div class="metric-card"><strong>${esc(ep.size_mb)} MB</strong><span>9:16 MP4</span></div>
             </div>
           </div>
         </div>
@@ -1618,9 +1624,9 @@
             ${(ep.frames || []).map((f) => {
               const src = resolveRel(f.src);
               return `
-                <div class="frame-tile" onclick="jumpVideo(${parseTime(f.t)})">
-                  <button class="frame-zoom" title="Ampliar quadro" onclick="event.stopPropagation(); openLightbox('${esc(src)}')">🔍</button>
-                  <img src="${src}" alt="${esc(f.label)}" loading="lazy" />
+                <div class="frame-tile" data-click="jumpVideo" data-args="${dataArgs(parseTime(f.t))}">
+                  <button class="frame-zoom" title="Ampliar quadro" data-click="openLightbox" data-args="${dataArgs(src)}">🔍</button>
+                  <img src="${esc(src)}" alt="${esc(f.label)}" loading="lazy" />
                   <div class="f-cap">${esc(f.label)}<br/><span style="color:var(--coral);">${esc(f.t)}</span></div>
                 </div>`;
             }).join('')}
@@ -1631,7 +1637,7 @@
           <div>
             <div class="box-head">
               <h3>📝 Legenda Pronta</h3>
-              <button class="btn" onclick="copyText(STATE.studio.episodes.find(x=>x.id==='${esc(ep.id)}').caption, 'Legenda copiada!')">📋 Copiar</button>
+              <button class="btn" data-click="copyText" data-args="${dataArgs(ep.caption, 'Legenda copiada!')}">📋 Copiar</button>
             </div>
             <div class="text-block">${esc(ep.caption)}</div>
 
@@ -1647,8 +1653,8 @@
 
           <div>
             <div class="box-head">
-              <h3>📄 Roteiro Completo (${ep.words} palavras)</h3>
-              <button class="btn" onclick="copyText(STATE.studio.episodes.find(x=>x.id==='${esc(ep.id)}').script, 'Roteiro copiado!')">📋 Copiar</button>
+              <h3>📄 Roteiro Completo (${esc(ep.words)} palavras)</h3>
+              <button class="btn" data-click="copyText" data-args="${dataArgs(ep.script, 'Roteiro copiado!')}">📋 Copiar</button>
             </div>
             <div class="text-block">${esc(ep.script)}</div>
 
@@ -1806,13 +1812,13 @@
             const u = resolveRel(t.url);
             return `
               <div class="thumb-card">
-                <img src="${u}" alt="${esc(t.label || t.file)}" onclick="openLightbox('${esc(u)}')" />
+                <img src="${esc(u)}" alt="${esc(t.label || t.file)}" data-click="openLightbox" data-args="${dataArgs(u)}" />
                 <div class="thumb-foot">
                   <span style="min-width:0;overflow:hidden;text-overflow:ellipsis;">
                     <strong>${esc(t.label || t.file)}</strong><br/>
                     <span style="color:var(--muted);font-size:11px;">${esc(t.sizeLabel || '')}</span>
                   </span>
-                  <a class="btn btn-sky" href="${u}" download="${esc(t.file)}">⬇</a>
+                  <a class="btn btn-sky" href="${esc(u)}" download="${esc(t.file)}">⬇</a>
                 </div>
               </div>`;
           }).join('')
@@ -1859,18 +1865,18 @@
         const cmd = `Produza o vídeo do canal Fatos em Papel (estilo papel recortado + Voz Mestre) sobre: "${item.topic}" (Pilar: ${item.pillar}, Título YT: "${item.ytTitle || item.topic}"). Gere MP4 9:16, thumbnails 16:9 e 9:16, prancha QA e atualize o studio.`;
         return `
           <tr>
-            <td><input type="text" value="${esc(item.date)}" onchange="updateCalField(${idx}, 'date', this.value)" /></td>
+            <td><input type="text" value="${esc(item.date)}" data-change="updateCalField" data-args="${dataArgs(idx, 'date')}" /></td>
             <td>
-              <select onchange="updateCalField(${idx}, 'pillar', this.value)">
+              <select data-change="updateCalField" data-args="${dataArgs(idx, 'pillar')}">
                 ${['Corpo Humano', 'Natureza', 'Dia a Dia', 'Mente & Percepção', 'Física & Tecnologia'].map((p) =>
                   `<option value="${esc(p)}" ${item.pillar === p ? 'selected' : ''}>${esc(p)}</option>`
                 ).join('')}
               </select>
             </td>
-            <td><input type="text" value="${esc(item.topic)}" onchange="updateCalField(${idx}, 'topic', this.value)" /></td>
-            <td><input type="text" value="${esc(item.ytTitle || '')}" onchange="updateCalField(${idx}, 'ytTitle', this.value)" /></td>
+            <td><input type="text" value="${esc(item.topic)}" data-change="updateCalField" data-args="${dataArgs(idx, 'topic')}" /></td>
+            <td><input type="text" value="${esc(item.ytTitle || '')}" data-change="updateCalField" data-args="${dataArgs(idx, 'ytTitle')}" /></td>
             <td>
-              <select onchange="updateCalField(${idx}, 'status', this.value)">
+              <select data-change="updateCalField" data-args="${dataArgs(idx, 'status')}">
                 ${['PENDENTE', 'PRODUZIDO', 'FEITO'].map((s) =>
                   `<option value="${s}" ${item.status === s ? 'selected' : ''}>${s}</option>`
                 ).join('')}
@@ -1878,8 +1884,8 @@
             </td>
             <td>
               <div style="display:flex;gap:5px;">
-                <button class="btn btn-primary" style="padding:5px 8px;font-size:11px;" onclick='copyText(${JSON.stringify(cmd)}, "Comando copiado! Cole no chat.")'>📋 Comando</button>
-                <button class="btn" style="padding:5px 8px;font-size:11px;" title="Remover pauta" onclick="removeCalRow(${idx})">🗑</button>
+                <button class="btn btn-primary" style="padding:5px 8px;font-size:11px;" data-click="copyText" data-args="${dataArgs(cmd, 'Comando copiado! Cole no chat.')}">📋 Comando</button>
+                <button class="btn" style="padding:5px 8px;font-size:11px;" title="Remover pauta" data-click="removeCalRow" data-args="${dataArgs(idx)}">🗑</button>
               </div>
             </td>
           </tr>`;
@@ -2002,7 +2008,7 @@
       document.getElementById('backlogCountPill').textContent = `${items.length} ideias`;
       const pillars = ['Todos', ...new Set(items.map((x) => x.pillar))];
       document.getElementById('pillarFilters').innerHTML = pillars.map((p) =>
-        `<button class="btn ${p === ACTIVE_PILLAR ? 'btn-coral' : ''}" onclick="setPillar('${esc(p)}')">${esc(p)}</button>`
+        `<button class="btn ${p === ACTIVE_PILLAR ? 'btn-coral' : ''}" data-click="setPillar" data-args="${dataArgs(p)}">${esc(p)}</button>`
       ).join('');
 
       const q = (document.getElementById('backlogSearch').value || '').trim().toLowerCase();
@@ -2025,7 +2031,7 @@
             <div class="idea-meta"><strong>1ª imagem:</strong> ${esc(item.first_image)}</div>
             <div class="idea-meta"><strong>Metáfora:</strong> ${esc(item.metaphor)}</div>
             <div style="margin-top:auto;padding-top:6px;">
-              <button class="btn btn-primary" onclick='copyText(${JSON.stringify(prompt)}, "Prompt de produção copiado!")'>✨ Copiar Prompt</button>
+              <button class="btn btn-primary" data-click="copyText" data-args="${dataArgs(prompt, 'Prompt de produção copiado!')}">✨ Copiar Prompt</button>
             </div>
           </div>`;
       }).join('') || '<div class="box" style="grid-column:1/-1;text-align:center;color:var(--muted);">Nenhuma ideia encontrada.</div>';
@@ -2280,10 +2286,10 @@
       const dna = voice.acoustic_dna;
       const mc = voice.mastering_chain;
       document.getElementById('voiceDna').innerHTML = `
-        <div class="metric-card"><strong>${dna.raw_wpm} → ${dna.mastered_wpm}</strong><span>WPM (x${mc.playback_speed})</span></div>
-        <div class="metric-card pass"><strong>${dna.target_lufs} LUFS</strong><span>Broadcast (raw ${dna.raw_lufs})</span></div>
-        <div class="metric-card"><strong>${dna.raw_lra_lu} LU</strong><span>Consistência Vocal</span></div>
-        <div class="metric-card"><strong>${mc.highpass_hz} Hz + EQ</strong><span>Cadeia Fixa</span></div>
+        <div class="metric-card"><strong>${esc(dna.raw_wpm)} → ${esc(dna.mastered_wpm)}</strong><span>WPM (x${esc(mc.playback_speed)})</span></div>
+        <div class="metric-card pass"><strong>${esc(dna.target_lufs)} LUFS</strong><span>Broadcast (raw ${esc(dna.raw_lufs)})</span></div>
+        <div class="metric-card"><strong>${esc(dna.raw_lra_lu)} LU</strong><span>Consistência Vocal</span></div>
+        <div class="metric-card"><strong>${esc(mc.highpass_hz)} Hz + EQ</strong><span>Cadeia Fixa</span></div>
         <div class="metric-card"><strong>${esc(voice.voicestudio.profile_id || 'Pendente')}</strong><span>ID Perfil VoiceStudio</span></div>
       `;
       const np = 'paper-cut-studio\\voice-system\\narrate.py';
@@ -2299,7 +2305,7 @@ python ${np} pull-latest "videos\\novo-episodio"`;
 
       // Aba 6: Paleta, Regras, Retenção & Benchmarks
       document.getElementById('paletteGrid').innerHTML = (studio.bible.palette || []).map((c) => `
-        <div class="swatch" onclick="copyText('${esc(c.hex)}', 'Cor ${esc(c.hex)} copiada!')">
+        <div class="swatch" data-click="copyText" data-args="${dataArgs(c.hex, `Cor ${c.hex} copiada!`)}">
           <div class="swatch-top" style="background:${esc(c.hex)};"></div>
           <div class="swatch-body">
             <strong>${esc(c.name)}</strong>
@@ -2357,10 +2363,10 @@ python ${np} pull-latest "videos\\novo-episodio"`;
         const u = resolveRel(it.url);
         return `
           <div class="thumb-card">
-            <img src="${u}" alt="${esc(it.label)}" onclick="openLightbox('${esc(u)}')" />
+            <img src="${esc(u)}" alt="${esc(it.label)}" data-click="openLightbox" data-args="${dataArgs(u)}" />
             <div class="thumb-foot">
               <span><strong>${esc(it.label)}</strong><br/><span style="color:var(--muted);">${esc(it.dimensions || '')} · ${esc(it.sizeLabel || '')}</span></span>
-              <a class="btn" href="${u}" download="${esc(it.name)}">⬇</a>
+              <a class="btn" href="${esc(u)}" download="${esc(it.name)}">⬇</a>
             </div>
           </div>`;
       }).join('');
@@ -2391,7 +2397,28 @@ python ${np} pull-latest "videos\\novo-episodio"`;
       if (bust) showToast('Biblioteca do Fatos em Papel atualizada!');
     }
 
-    // Expor handlers usados nos onclick inline
+    // No site publicado as amostras de voz não existem: mostra só o aviso.
+    if (!IS_LOCAL_API) {
+      document.querySelectorAll('[data-voz-local]').forEach((el) => el.remove());
+      document.getElementById('vozSoNoPc').style.display = '';
+    }
+
+    // Segurança: botões e campos criados por código só chamam as funções desta lista, com argumentos em JSON.
+    const ACOES = {
+      selectEpisode, sendToSocial, openThumbForEpisode, downloadEpisodeJson, copyText, openLightbox, jumpVideo,
+      updateCalField, removeCalRow, setPillar,
+    };
+    for (const tipo of ['click', 'change']) {
+      document.addEventListener(tipo, (ev) => {
+        const el = ev.target instanceof Element ? ev.target.closest(`[data-${tipo}]`) : null;
+        if (!el || !Object.hasOwn(ACOES, el.dataset[tipo])) return;
+        const a = JSON.parse(el.dataset.args || '[]');
+        if (tipo === 'change') a.push(el.type === 'checkbox' ? el.checked : el.value);
+        ACOES[el.dataset[tipo]](...a);
+      });
+    }
+
+    // Expor handlers usados nos botões fixos da página
     Object.assign(window, {
       loadData, selectEpisode, sendToSocial, openThumbForEpisode, downloadEpisodeJson,
       copyText, openLightbox, jumpVideo, saveGeneratedThumb,

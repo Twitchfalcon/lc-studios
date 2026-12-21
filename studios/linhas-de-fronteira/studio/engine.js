@@ -2153,13 +2153,23 @@
     return currentTime;
   }
 
+  // Segurança: ?project= só abre .json deste mesmo endereço. Sem isso, um link com ?project=https://outro-site/...
+  // carregava um projeto (e o script de mapa que ele mandasse) de qualquer lugar.
+  function arquivoDoProprioSite(valor) {
+    const u = new URL(valor, window.location.href);
+    if (u.protocol !== window.location.protocol || u.host !== window.location.host || !/\.json$/i.test(u.pathname)) {
+      throw new Error("Projeto recusado: só abre arquivos .json deste site.");
+    }
+    return u.href;
+  }
+
   async function init() {
     const params = new URLSearchParams(window.location.search);
     isRenderMode = params.get("render") === "1";
     if (isRenderMode) {
       document.body.classList.add("render-mode");
     }
-    const projectUrl = params.get("project") || "projects/guerra_dos_30_anos.json";
+    const projectUrl = arquivoDoProprioSite(params.get("project") || "projects/guerra_dos_30_anos.json");
 
     const resp = await fetch(projectUrl);
     PROJECT = await resp.json();
@@ -2168,6 +2178,7 @@
 
     // Dynamically load the region map data specified by the project
     const mapFile = (PROJECT.map && PROJECT.map.dataFile) || "maps_eurasia.js";
+    if (!/^(\.\/)?maps_[\w-]+\.js$/.test(mapFile)) throw new Error("Arquivo de mapa recusado: " + mapFile);
     window.VOX_MAP_DATA = null;
     await loadScript(mapFile);
 

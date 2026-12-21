@@ -2,6 +2,7 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
+  <!-- seguranca-lc --><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-BD1izy/MIevatugKrLVEfHGd92eR2lyhSarAgfmVslg=' 'sha256-V0T/Xs0UvkBnKssaXGpCT+cX/ZK9HFpDhPokmxk1YFc=' 'unsafe-hashes' 'sha256-+otLxSAA4jomGK67xbFywmbqmqFawd06epmuIrn6OWU=' 'sha256-/vmRXxX6aL6QgWzSkMMkikZhQyebNLhZ+sh3fdUtEOY=' 'sha256-1ThUqAqDo/cKR2D8Ww3oPNHUu9YGOUFA6OzorYYQVQY=' 'sha256-3NjrDLr7qorsSOVkGuRG90/3QiVGfO5Jdmnh0dEHMXg=' 'sha256-3TDkptLbFgwrG625W/Q/zRZi3vYBAilASR+cboBQpfA=' 'sha256-3z2z+dUz/4AbWlmtywGyong5NIkQLhjQtHivoAoF7eE=' 'sha256-6BPOsEOKo7Sqycu4uqFh+Wm4envELFodzNAEBpnUzwM=' 'sha256-98oO3WWfyiSjMN37sMELatQKaig7OSgQauTaAvi2HxU=' 'sha256-Dh2GXZfWcV2gSXerCTxI3C23zOqUQ8a73krbF0oDFag=' 'sha256-EWuKx1SvmKDDyqdY+g678c78BDbkigJ6AjUsMsfenBo=' 'sha256-Ifv87Vb0AcPKAdcX0RCrmuwLwRspB9EmcEs4ou+H10Q=' 'sha256-KLzSz6FXG1q8y/6P4ZQZIZ/aIfBXrB5d7MoED18gcLs=' 'sha256-L2spql8n7rtrlPZBkFlhEu+g9nHfKJ6C5oHxuZMuAsI=' 'sha256-OtMtWwDhLme5RTR0aytMTl7bVpxVZQTHOStxLani0d0=' 'sha256-QbQZxHUb6i1XDOuwZjIXRBRtib72GtodV/0+rQsBjkY=' 'sha256-ZCKpIoEtaalZJ3sQKb8sz50TJ2w+Vpg0/3b6wTYwpGU=' 'sha256-ebduSIKzlfzW8MsqA0wnF/ZITouKs6Rc7EudW5fS5b0=' 'sha256-jQ3JG1O9RAzZ62dha4ULUJlsmP7KxubnTfcuSMYUft4=' 'sha256-kLbsBH0yIa5kfi56XHEDGNFGTj11TCPdCcSyddOf3Lg=' 'sha256-oJdt0au7UsJCiBrD2JwarxiZx5L1mSYUIPg8FUx+O4k=' 'sha256-uM6MSTaei5yrTzQuY4geriQZ7tH400kQh+VCEsGdQ3o=' 'sha256-vkQmc7X5C6HUxvBWahpo5oJ0irgf8vAQqtW+HV5j+O8=' 'sha256-yyKbFOd4rHMfyTxlbhc4gBXjYKZ5LrOBLp4M1TwhWjw=' 'sha256-zqOHL9coGaOlswyQAaZS5MgA0fK8LSw+El58Tjf6A24='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; frame-src 'self' https://www.youtube-nocookie.com; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests" /><script>/* não deixa outro site exibir esta página dentro de uma moldura */try{if(top!==self&&top.location.origin!==location.origin)throw 0}catch(e){document.documentElement.style.display='none';top.location=self.location.href}</script><!-- seguranca-lc -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Clipes de Filmes — Central Visual do Canal</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -383,7 +384,15 @@
     let STATE = null, ACTIVE_EP_ID = null, CALENDAR_ITEMS = [], SOCIAL_EP = null;
     // No PC (abrir_clipes.bat, porta 8795) tudo funciona; no site do LC STUDIOS a página é só de consulta.
     const IS_LOCAL_API = location.port === '8795';
-    const resolveRel = (u) => !u ? '' : (/^(https?:|data:|blob:|\/media\/|\/api\/)/i.test(u) ? u : (u.startsWith('/') ? '.' + u : u));
+    // Segurança: todo dado que entra em innerHTML passa por esc(); botões criados por código usam data-click /
+    // data-change + data-args (ver ACOES no fim). Nunca coloque dado dentro de um atributo on-alguma-coisa.
+    const resolveRel = (u) => {
+      if (!u) return '';
+      if (/^(https?:|data:image\/|blob:|\/media\/|\/api\/)/i.test(u)) return u;
+      if (/^[a-z][a-z0-9+.-]*:/i.test(u)) return ''; // recusa javascript:, data:text etc.
+      return u.startsWith('/') ? '.' + u : u;
+    };
+    const linkOk = (u) => (/^https?:\/\//i.test(String(u || '')) ? u : '#');
     const RULES = [
       'Vídeo vertical 9:16 (1080×1920), mesmo layout em todos os clipes: título no topo, filme no centro, legenda karaokê embaixo.',
       'Tudo em português do Brasil: títulos, legendas e descrições.',
@@ -394,6 +403,7 @@
       'Quem corta e renderiza é o Antigravity (ou o Claude), seguindo o GEMINI.md da pasta do studio.',
     ];
     const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (m) => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
+    const dataArgs = (...a) => esc(JSON.stringify(a));
     const fmtDur = (s) => { s = Math.round(s); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); };
     function showToast(msg) { const el = document.getElementById('toast'); el.textContent = msg; el.classList.add('show'); clearTimeout(el._t); el._t = setTimeout(() => el.classList.remove('show'), 3200); }
     function copyText(txt, msg = 'Copiado!') { navigator.clipboard.writeText(txt).then(() => showToast(msg)).catch(() => showToast('Copie manualmente.')); }
@@ -429,18 +439,18 @@
       document.getElementById('epCount').textContent = String(EPS().length);
       let lastFilm = null;
       document.getElementById('epList').innerHTML = eps.map((ep) => {
-        const head = ep.film !== lastFilm ? `<div class="film-head">🎞️ ${esc(ep.filmTitle)}${ep.year ? ' (' + ep.year + ')' : ''}</div>` : '';
+        const head = ep.film !== lastFilm ? `<div class="film-head">🎞️ ${esc(ep.filmTitle)}${ep.year ? ' (' + esc(ep.year) + ')' : ''}</div>` : '';
         lastFilm = ep.film;
         const sch = scheduledOf(ep.id);
         const st = (ep.youtube || sch.some((x) => x.status === 'POSTADO')) ? `<span class="pill pill-ok" style="padding:1px 6px;font-size:9px;">${ep.youtube ? 'NO YOUTUBE' : 'POSTADO'}</span>`
           : sch.length ? `<span class="pill pill-yellow" style="padding:1px 6px;font-size:9px;">AGENDADO</span>` : `<span class="pill" style="padding:1px 6px;font-size:9px;">PRONTO</span>`;
         return head + `
-          <div class="ep-item ${ep.id === ACTIVE_EP_ID ? 'active' : ''}" onclick="selectEpisode('${esc(ep.id)}')">
-            ${ep.thumb9x16 ? `<img class="ep-thumb-mini" loading="lazy" src="${resolveRel(ep.thumb9x16.url)}" alt="" />` : `<div class="ep-thumb-mini"></div>`}
+          <div class="ep-item ${ep.id === ACTIVE_EP_ID ? 'active' : ''}" data-click="selectEpisode" data-args="${dataArgs(ep.id)}">
+            ${ep.thumb9x16 ? `<img class="ep-thumb-mini" loading="lazy" src="${esc(resolveRel(ep.thumb9x16.url))}" alt="" />` : `<div class="ep-thumb-mini"></div>`}
             <div style="min-width:0;flex:1;">
               <span class="pill pill-red" style="font-size:9.5px;padding:2px 7px;margin-bottom:4px;">CLIPE #${String(ep.number).padStart(2, '0')}</span>
               <div class="ep-item-title">${esc(ep.title)}</div>
-              <div class="ep-item-meta"><span>${fmtDur(ep.duration_s)}</span>${ep.score != null ? `<span>· viral ${ep.score}</span>` : ''} ${st}</div>
+              <div class="ep-item-meta"><span>${fmtDur(ep.duration_s)}</span>${ep.score != null ? `<span>· viral ${esc(ep.score)}</span>` : ''} ${st}</div>
             </div>
           </div>`;
       }).join('') || '<div class="empty">Nenhum clipe ainda.</div>';
@@ -459,32 +469,32 @@
             <div style="display:flex;gap:6px;flex-wrap:wrap;">
               <span class="pill pill-red">CLIPE #${String(ep.number).padStart(2, '0')}</span>
               <span class="pill pill-ok">${esc(ep.resolution)}</span>
-              <span class="pill">${esc(ep.filmTitle)}${ep.year ? ' (' + ep.year + ')' : ''}</span>
-              ${ep.parte > 1 || /PARTE/i.test(ep.hook) ? `<span class="pill pill-blue">PARTE ${ep.parte}</span>` : ''}
+              <span class="pill">${esc(ep.filmTitle)}${ep.year ? ' (' + esc(ep.year) + ')' : ''}</span>
+              ${ep.parte > 1 || /PARTE/i.test(ep.hook) ? `<span class="pill pill-blue">PARTE ${esc(ep.parte)}</span>` : ''}
             </div>
             <h2 class="detail-title">${esc(ep.title)}</h2>
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            ${ep.youtube ? `<a class="btn btn-red" href="${esc(ep.youtube.url)}" target="_blank" rel="noopener">▶ YouTube</a>` : ''}
-            ${ep.tiktok_url ? `<a class="btn" href="${esc(ep.tiktok_url)}" target="_blank" rel="noopener">♪ TikTok</a>` : ''}
-            ${ep.instagram_url ? `<a class="btn" href="${esc(ep.instagram_url)}" target="_blank" rel="noopener">📷 Instagram</a>` : ''}
-            ${ep.video ? `<a class="btn btn-green" href="${ep.video.url}" download="${esc(ep.video.name)}">⬇ Baixar MP4 (${esc(ep.video.sizeLabel)})</a>` : ''}
-            <button class="btn btn-primary" onclick="sendToSocial('${esc(ep.id)}')">📣 YouTube / TikTok / IG</button>
+            ${ep.youtube ? `<a class="btn btn-red" href="${esc(linkOk(ep.youtube.url))}" target="_blank" rel="noopener">▶ YouTube</a>` : ''}
+            ${ep.tiktok_url ? `<a class="btn" href="${esc(linkOk(ep.tiktok_url))}" target="_blank" rel="noopener">♪ TikTok</a>` : ''}
+            ${ep.instagram_url ? `<a class="btn" href="${esc(linkOk(ep.instagram_url))}" target="_blank" rel="noopener">📷 Instagram</a>` : ''}
+            ${ep.video ? `<a class="btn btn-green" href="${esc(ep.video.url)}" download="${esc(ep.video.name)}">⬇ Baixar MP4 (${esc(ep.video.sizeLabel)})</a>` : ''}
+            <button class="btn btn-primary" data-click="sendToSocial" data-args="${dataArgs(ep.id)}">📣 YouTube / TikTok / IG</button>
           </div>
         </div>
         <div class="video-stage-grid">
           <div class="phone-shell">${ep.video && IS_LOCAL_API
-            ? `<video controls playsinline preload="metadata" poster="${ep.thumb9x16 ? resolveRel(ep.thumb9x16.url) : ''}" src="${ep.video.url}?v=${ep.video.mtime}"></video>`
+            ? `<video controls playsinline preload="metadata" poster="${ep.thumb9x16 ? esc(resolveRel(ep.thumb9x16.url)) : ''}" src="${esc(ep.video.url)}?v=${esc(ep.video.mtime)}"></video>`
             : (ep.youtube && ep.youtube.id
               ? `<iframe src="https://www.youtube-nocookie.com/embed/${esc(ep.youtube.id)}" style="width:100%;aspect-ratio:9/16;border:0;border-radius:16px;display:block;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`
-              : `<div style="position:relative;">${ep.thumb9x16 ? `<img src="${resolveRel(ep.thumb9x16.url)}" style="width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:16px;display:block;cursor:zoom-in;" onclick="openLightbox('${esc(resolveRel(ep.thumb9x16.url))}')" />` : ''}
+              : `<div style="position:relative;">${ep.thumb9x16 ? `<img src="${esc(resolveRel(ep.thumb9x16.url))}" alt="" style="width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:16px;display:block;cursor:zoom-in;" data-click="openLightbox" data-args="${dataArgs(resolveRel(ep.thumb9x16.url))}" />` : ''}
                  <div style="position:absolute;left:10px;right:10px;bottom:10px;background:rgba(0,0,0,.75);border-radius:10px;padding:8px;font-size:11.5px;color:var(--muted);text-align:center;">O MP4 fica no PC (o site não hospeda os vídeos).</div></div>`)}</div>
           <div style="display:flex;flex-direction:column;gap:14px;">
             <div class="metrics-grid">
               <div class="metric-card ${ep.duration_s < 175 ? 'pass' : ''}"><strong>${fmtDur(ep.duration_s)}</strong><span>Duração (limite 2:55)</span></div>
-              <div class="metric-card"><strong>${ep.score != null ? ep.score + '/100' : '—'}</strong><span>Nota de viral</span></div>
+              <div class="metric-card"><strong>${ep.score != null ? esc(ep.score) + '/100' : '—'}</strong><span>Nota de viral</span></div>
               <div class="metric-card"><strong>${esc(ep.trecho)}</strong><span>Trecho do filme</span></div>
-              <div class="metric-card"><strong>${ep.size_mb} MB</strong><span>MP4 9:16</span></div>
+              <div class="metric-card"><strong>${esc(ep.size_mb)} MB</strong><span>MP4 9:16</span></div>
             </div>
             <div class="box" style="margin-bottom:0;background:var(--board-soft);">
               <div class="box-head"><h3>✂️ Clipagem</h3>${ep.accent ? `<span class="pill" title="Cor das letras deste filme"><span style="display:inline-block;width:11px;height:11px;border-radius:3px;background:${esc(ep.accent)}"></span> ${esc(ep.accent)}</span>` : ''}</div>
@@ -493,7 +503,7 @@
                 ${ep.desc ? `<div class="note"><strong>Cena:</strong> ${esc(ep.desc)}</div>` : ''}
                 ${ep.desfecho ? `<div class="note"><strong>Desfecho:</strong> ${esc(ep.desfecho)}</div>` : ''}
                 ${ep.porQueViraliza ? `<div class="note"><strong>Por que viraliza:</strong> ${esc(ep.porQueViraliza)}</div>` : ''}
-                ${crit.length ? `<div style="font-size:12px;color:var(--muted);">${crit.map(([k, v]) => ({ gancho: 'gancho', emocao: 'emoção', sozinho: 'entende sozinho', desfecho: 'desfecho', compartilhavel: 'compartilhável' }[k] || k) + ' ' + v + '/20').join(' · ')}</div>` : ''}
+                ${crit.length ? `<div style="font-size:12px;color:var(--muted);">${crit.map(([k, v]) => ({ gancho: 'gancho', emocao: 'emoção', sozinho: 'entende sozinho', desfecho: 'desfecho', compartilhavel: 'compartilhável' }[k] || esc(k)) + ' ' + esc(v) + '/20').join(' · ')}</div>` : ''}
                 ${ep.corte_por_tempo ? `<div class="note" style="border-color:var(--red);">Este clipe foi encurtado para caber no limite. Vale conferir o final.</div>` : ''}
                 <div style="font-size:12.5px;color:var(--muted);">📅 ${sch.length ? sch.map((x) => `${esc(x.date)} às ${esc(x.time)} (${esc(x.status)})`).join(' · ') : 'Ainda não está no calendário.'}</div>
               </div>
@@ -505,26 +515,26 @@
                 <input type="text" id="lnkYT" value="${esc(ep.youtube ? ep.youtube.url : '')}" placeholder="▶ Link do vídeo no YouTube (Shorts)" />
                 <input type="text" id="lnkTT" value="${esc(ep.tiktok_url)}" placeholder="♪ Link no TikTok (opcional)" />
                 <input type="text" id="lnkIG" value="${esc(ep.instagram_url)}" placeholder="📷 Link no Instagram (opcional)" />
-                <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;"><button class="btn btn-green" onclick="saveLinks('${esc(ep.id)}')">💾 Salvar Links</button>
+                <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;"><button class="btn btn-green" data-click="saveLinks" data-args="${dataArgs(ep.id)}">💾 Salvar Links</button>
                 <span style="font-size:11.5px;color:var(--muted);">Com o link do YouTube, o site do LC STUDIOS mostra o vídeo do YouTube neste clipe.</span></div>
               </div>
             </div>` : ''}
             <div class="box" style="margin-bottom:0;background:var(--board-soft);">
               <div class="box-head"><h3>🖼️ Thumbnails</h3><span class="pill pill-yellow">${thumbs.length} arquivo(s)</span></div>
               <div class="thumbs-row">${thumbs.map((t) => `
-                <div class="thumb-card"><img src="${resolveRel(t.info.url)}" alt="${esc(t.label)}" onclick="openLightbox('${esc(resolveRel(t.info.url))}')" />
+                <div class="thumb-card"><img src="${esc(resolveRel(t.info.url))}" alt="${esc(t.label)}" data-click="openLightbox" data-args="${dataArgs(resolveRel(t.info.url))}" />
                   <div class="thumb-foot"><span><strong>${esc(t.label)}</strong><br/><span style="color:var(--muted);">${esc(t.info.sizeLabel)}</span></span>
-                  <a class="btn" href="${resolveRel(t.info.url)}" download="${esc(t.info.name)}">⬇</a></div></div>`).join('')}</div>
+                  <a class="btn" href="${esc(resolveRel(t.info.url))}" download="${esc(t.info.name)}">⬇</a></div></div>`).join('')}</div>
             </div>
           </div>
         </div>
         <div class="sub-grid-2">
           <div>
-            <div class="box-head"><h3>▶ Título &amp; Descrição YouTube</h3><button class="btn" onclick="copyText(epById('${esc(ep.id)}').social.youtube_title + '\\n\\n' + epById('${esc(ep.id)}').social.youtube, 'Texto do YouTube copiado!')">📋 Copiar</button></div>
+            <div class="box-head"><h3>▶ Título &amp; Descrição YouTube</h3><button class="btn" data-click="copyText" data-args="${dataArgs(ep.social.youtube_title + '\n\n' + ep.social.youtube, 'Texto do YouTube copiado!')}">📋 Copiar</button></div>
             <div class="text-block"><strong>${esc(ep.social.youtube_title)}</strong>\n\n${esc(ep.social.youtube)}</div>
           </div>
           <div>
-            <div class="box-head"><h3>📝 Legenda TikTok / Instagram</h3><button class="btn" onclick="copyText(epById('${esc(ep.id)}').social.instagram, 'Legenda copiada!')">📋 Copiar</button></div>
+            <div class="box-head"><h3>📝 Legenda TikTok / Instagram</h3><button class="btn" data-click="copyText" data-args="${dataArgs(ep.social.instagram, 'Legenda copiada!')}">📋 Copiar</button></div>
             <div class="text-block">${esc(ep.social.instagram)}</div>
           </div>
         </div>`;
@@ -543,7 +553,7 @@
       const f = document.getElementById('thFilm').value;
       const all = ((STATE && STATE.studio.thumbnails) || []).filter((t) => !f || (epById(t.episodeId) || {}).film === f);
       document.getElementById('thCount').textContent = `${all.length} arquivo(s)`;
-      document.getElementById('thGrid').innerHTML = all.map((t) => { const u = resolveRel(t.url); return `<div class="thumb-card"><img loading="lazy" src="${u}" alt="${esc(t.label)}" onclick="openLightbox('${esc(u)}')" /><div class="thumb-foot"><span><strong>${esc(t.label)}</strong><br/><span style="color:var(--muted);font-size:11px;">${esc(t.sizeLabel)}</span></span><a class="btn btn-blue" href="${u}" download="${esc(t.name)}">⬇</a></div></div>`; }).join('') || '<div class="empty">Nenhuma thumbnail ainda.</div>';
+      document.getElementById('thGrid').innerHTML = all.map((t) => { const u = resolveRel(t.url); return `<div class="thumb-card"><img loading="lazy" src="${esc(u)}" alt="${esc(t.label)}" data-click="openLightbox" data-args="${dataArgs(u)}" /><div class="thumb-foot"><span><strong>${esc(t.label)}</strong><br/><span style="color:var(--muted);font-size:11px;">${esc(t.sizeLabel)}</span></span><a class="btn btn-blue" href="${esc(u)}" download="${esc(t.name)}">⬇</a></div></div>`; }).join('') || '<div class="empty">Nenhuma thumbnail ainda.</div>';
     }
 
     /* ABA 3: CALENDÁRIO */
@@ -551,7 +561,7 @@
       const n = Math.max(1, Math.min(12, +document.getElementById('cfgPorDia').value || 1));
       const cur = [...document.querySelectorAll('.horaIn')].map((i) => i.value);
       const base = STATE.studio.calendarConfig.horarios || [];
-      document.getElementById('cfgHoras').innerHTML = Array.from({ length: n }, (_, i) => `<input type="time" class="horaIn" value="${cur[i] || base[i] || '12:00'}" style="width:108px;" />`).join('');
+      document.getElementById('cfgHoras').innerHTML = Array.from({ length: n }, (_, i) => `<input type="time" class="horaIn" value="${esc(cur[i] || base[i] || '12:00')}" style="width:108px;" />`).join('');
       document.getElementById('calRule').textContent = `${n} / dia`;
     }
     function calMath() {
@@ -592,12 +602,12 @@
         const pl = item.platforms || {};
         return sep + `
           <tr class="${item.status === 'POSTADO' ? 'postado' : ''}">
-            <td><input type="text" value="${esc(item.date)}" onchange="updateCalField(${idx}, 'date', this.value)" /></td>
-            <td><input type="time" value="${esc(item.time || '12:00')}" onchange="updateCalField(${idx}, 'time', this.value)" /></td>
-            <td><select onchange="updateCalField(${idx}, 'clipId', this.value)">${ep ? '' : '<option>⚠ clipe não encontrado</option>'}${clipOptions(item.clipId)}</select></td>
-            <td style="font-size:12px;white-space:nowrap;">${[['youtube', '▶ YT'], ['tiktok', '♪ TT'], ['instagram', '📷 IG']].map(([k, l]) => `<label style="margin-right:7px;cursor:pointer;"><input type="checkbox" style="width:auto;" ${pl[k] !== false ? 'checked' : ''} onchange="updatePlat(${idx}, '${k}', this.checked)" /> ${l}</label>`).join('')}</td>
-            <td><select onchange="updateCalField(${idx}, 'status', this.value)">${['AGENDADO', 'POSTADO'].map((s) => `<option value="${s}" ${item.status === s ? 'selected' : ''}>${s}</option>`).join('')}</select></td>
-            <td><div style="display:flex;gap:5px;">${ep ? `<button class="btn btn-primary" style="padding:5px 8px;font-size:11px;" onclick="switchTab('videos');selectEpisode('${esc(ep.id)}')">▶ Ver</button>` : ''}<button class="btn" style="padding:5px 8px;font-size:11px;" onclick="removeCalRow(${idx})">🗑</button></div></td>
+            <td><input type="text" value="${esc(item.date)}" data-change="updateCalField" data-args="${dataArgs(idx, 'date')}" /></td>
+            <td><input type="time" value="${esc(item.time || '12:00')}" data-change="updateCalField" data-args="${dataArgs(idx, 'time')}" /></td>
+            <td><select data-change="updateCalField" data-args="${dataArgs(idx, 'clipId')}">${ep ? '' : '<option>⚠ clipe não encontrado</option>'}${clipOptions(item.clipId)}</select></td>
+            <td style="font-size:12px;white-space:nowrap;">${[['youtube', '▶ YT'], ['tiktok', '♪ TT'], ['instagram', '📷 IG']].map(([k, l]) => `<label style="margin-right:7px;cursor:pointer;"><input type="checkbox" style="width:auto;" ${pl[k] !== false ? 'checked' : ''} data-change="updatePlat" data-args="${dataArgs(idx, k)}" /> ${l}</label>`).join('')}</td>
+            <td><select data-change="updateCalField" data-args="${dataArgs(idx, 'status')}">${['AGENDADO', 'POSTADO'].map((s) => `<option value="${s}" ${item.status === s ? 'selected' : ''}>${s}</option>`).join('')}</select></td>
+            <td><div style="display:flex;gap:5px;">${ep ? `<button class="btn btn-primary" style="padding:5px 8px;font-size:11px;" data-click="verClipe" data-args="${dataArgs(ep.id)}">▶ Ver</button>` : ''}<button class="btn" style="padding:5px 8px;font-size:11px;" data-click="removeCalRow" data-args="${dataArgs(idx)}">🗑</button></div></td>
           </tr>`;
       }).join('') || '<tr><td colspan="6" class="empty">Calendário vazio. Use ⚡ Gerar Calendário ou + Adicionar.</td></tr>';
     }
@@ -710,7 +720,7 @@
       rd.readAsDataURL(f);
     }
     function setImg(el, info) {
-      if (info) { const u = resolveRel(info.url); el.innerHTML = `<img src="${u}?v=${info.mtime}" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;" onclick="openLightbox('${u}')" />`; }
+      if (info) { const u = resolveRel(info.url); el.innerHTML = `<img src="${esc(u)}?v=${esc(info.mtime)}" alt="" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;" data-click="openLightbox" data-args="${dataArgs(u)}" />`; }
     }
 
     function renderAll() {
@@ -729,7 +739,7 @@
       document.getElementById('avatarMeta').textContent = ch.avatar ? `${ch.avatar.name} · ${ch.avatar.sizeLabel} (limite YouTube: 4 MB)` : 'Sem foto ainda — clique em ⬆ Trocar';
       if (ch.banner) {
         const bu = resolveRel(ch.banner.url);
-        document.getElementById('bannerStage').innerHTML = `<img src="${bu}?v=${ch.banner.mtime}" onclick="openLightbox('${bu}')" />`;
+        document.getElementById('bannerStage').innerHTML = `<img src="${esc(bu)}?v=${esc(ch.banner.mtime)}" alt="" data-click="openLightbox" data-args="${dataArgs(bu)}" />`;
         const dl = document.getElementById('dlBanner'); dl.href = bu; dl.style.display = ''; dl.download = ch.banner.name;
       }
       document.getElementById('inChannelName').value = nm;
@@ -739,13 +749,13 @@
       document.getElementById('chanDescCount').textContent = `${(ch.description || '').length} / 1000`;
 
       const films = studio.films || [];
-      const fOpts = (all) => `<option value="">${all}</option>` + films.map((f) => `<option value="${esc(f.slug)}">${esc(f.title)}${f.year ? ' (' + f.year + ')' : ''}</option>`).join('');
+      const fOpts = (all) => `<option value="">${all}</option>` + films.map((f) => `<option value="${esc(f.slug)}">${esc(f.title)}${f.year ? ' (' + esc(f.year) + ')' : ''}</option>`).join('');
       ['filmFilter', 'thFilm', 'calFilterFilm'].forEach((id) => { const el = document.getElementById(id); const v = el.value; el.innerHTML = fOpts('Todos os filmes'); el.value = v; });
       document.getElementById('libPill').textContent = `${EPS().length} clipes · ${films.length} filme(s)`;
       document.getElementById('filmsCount').textContent = String(films.length);
-      document.getElementById('filmsList').innerHTML = films.map((f) => `<li><strong>${esc(f.title)}</strong>${f.year ? ' (' + f.year + ')' : ''}${f.originalTitle ? ` <span style="color:var(--muted);">· ${esc(f.originalTitle)}</span>` : ''}<br/><span style="color:var(--muted);font-size:12px;">${f.clips} clipes${f.importado ? ' · cortado pelo Antigravity' : ''}</span></li>`).join('') || '<li>Nenhum filme ainda.</li>';
+      document.getElementById('filmsList').innerHTML = films.map((f) => `<li><strong>${esc(f.title)}</strong>${f.year ? ' (' + esc(f.year) + ')' : ''}${f.originalTitle ? ` <span style="color:var(--muted);">· ${esc(f.originalTitle)}</span>` : ''}<br/><span style="color:var(--muted);font-size:12px;">${esc(f.clips)} clipes${f.importado ? ' · cortado pelo Antigravity' : ''}</span></li>`).join('') || '<li>Nenhum filme ainda.</li>';
       document.getElementById('paletteGrid').innerHTML = films.filter((f) => f.accent).map((f) => `
-        <div class="swatch" onclick="copyText('${esc(f.accent)}', 'Cor ${esc(f.accent)} copiada!')"><div class="swatch-top" style="background:${esc(f.accent)};"></div>
+        <div class="swatch" data-click="copyText" data-args="${dataArgs(f.accent, `Cor ${f.accent} copiada!`)}"><div class="swatch-top" style="background:${esc(f.accent)};"></div>
         <div class="swatch-body"><strong>${esc(f.title)}</strong><code>${esc(f.accent)}</code></div></div>`).join('') || '<div style="color:var(--muted);font-size:13px;">Cada filme mostra aqui a cor das letras dos seus clipes.</div>';
       document.getElementById('rulesList').innerHTML = RULES.map((r, i) => `<li><span class="pill pill-yellow" style="margin-right:6px;">${i + 1}</span>${esc(r)}</li>`).join('');
 
@@ -777,6 +787,19 @@
       renderAll();
       if (bust) showToast('Biblioteca atualizada!');
     }
+    // Segurança: botões e campos criados por código só chamam as funções desta lista, com argumentos em JSON.
+    const verClipe = (id) => { switchTab('videos'); selectEpisode(id); };
+    const ACOES = { selectEpisode, sendToSocial, saveLinks, copyText, openLightbox, updateCalField, updatePlat, removeCalRow, verClipe };
+    for (const tipo of ['click', 'change']) {
+      document.addEventListener(tipo, (ev) => {
+        const el = ev.target instanceof Element ? ev.target.closest(`[data-${tipo}]`) : null;
+        if (!el || !Object.hasOwn(ACOES, el.dataset[tipo])) return;
+        const a = JSON.parse(el.dataset.args || '[]');
+        if (tipo === 'change') a.push(el.type === 'checkbox' ? el.checked : el.value);
+        ACOES[el.dataset[tipo]](...a);
+      });
+    }
+
     loadData(false);
   </script>
 </body>

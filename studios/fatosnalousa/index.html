@@ -2,6 +2,7 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
+  <!-- seguranca-lc --><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-BD1izy/MIevatugKrLVEfHGd92eR2lyhSarAgfmVslg=' 'sha256-9fwSLNWxVXvNkz5PS8iWpakQ5exOBBaFgvGYdLgP6nA=' 'unsafe-hashes' 'sha256-/z/ZHeubaBd0YhJNgsxw9KR0fI5z7FG1YWDQlQvN16o=' 'sha256-3TDkptLbFgwrG625W/Q/zRZi3vYBAilASR+cboBQpfA=' 'sha256-3z2z+dUz/4AbWlmtywGyong5NIkQLhjQtHivoAoF7eE=' 'sha256-6BPOsEOKo7Sqycu4uqFh+Wm4envELFodzNAEBpnUzwM=' 'sha256-98oO3WWfyiSjMN37sMELatQKaig7OSgQauTaAvi2HxU=' 'sha256-Dh2GXZfWcV2gSXerCTxI3C23zOqUQ8a73krbF0oDFag=' 'sha256-QalvntFH5MBjVqC3I6ecSTUT2DMQklLifaCl6/jHFuE=' 'sha256-QbQZxHUb6i1XDOuwZjIXRBRtib72GtodV/0+rQsBjkY=' 'sha256-WwlYfLWaLcmsrTRs8kisi4pcR3xxx3joFoBRYsuXwsc=' 'sha256-Xcwi0/DnOiARtX2JcsSRTWvP8DVeP8DxZ3w/2TUaa7g=' 'sha256-ebduSIKzlfzW8MsqA0wnF/ZITouKs6Rc7EudW5fS5b0=' 'sha256-fZbsCxDpN4PRBPj+007YMf3ehapas12XLceaSAcLw3I=' 'sha256-uM6MSTaei5yrTzQuY4geriQZ7tH400kQh+VCEsGdQ3o=' 'sha256-uVZdwyLrmdDqXKkR/xMLU78MYAxj26sSCO7jR7xIC7I=' 'sha256-vkQmc7X5C6HUxvBWahpo5oJ0irgf8vAQqtW+HV5j+O8=' 'sha256-yyKbFOd4rHMfyTxlbhc4gBXjYKZ5LrOBLp4M1TwhWjw=' 'sha256-zqOHL9coGaOlswyQAaZS5MgA0fK8LSw+El58Tjf6A24='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; frame-src 'self' https://www.youtube-nocookie.com; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests" /><script>/* não deixa outro site exibir esta página dentro de uma moldura */try{if(top!==self&&top.location.origin!==location.origin)throw 0}catch(e){document.documentElement.style.display='none';top.location=self.location.href}</script><!-- seguranca-lc -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Fatos na Lousa — Central Visual do Canal</title>
   <link rel="icon" type="image/png" href="./favicon-192.png" />
@@ -697,8 +698,17 @@
     let LOCAL_THUMBS = [];
     let LIVE_THUMB_DATAURL = '';
 
-    const resolveRel = (u) => !u ? '' : (/^(https?:|data:|blob:)/i.test(u) ? u : (u.startsWith('/') ? '.' + u : u));
+    // Segurança: todo dado que entra em innerHTML passa por esc(); botões criados por código usam data-click /
+    // data-change + data-args (ver ACOES no fim). Nunca coloque dado dentro de um atributo on-alguma-coisa.
+    const resolveRel = (u) => {
+      if (!u) return '';
+      if (/^(https?:|data:image\/|blob:)/i.test(u)) return u;
+      if (/^[a-z][a-z0-9+.-]*:/i.test(u)) return ''; // recusa javascript:, data:text etc.
+      return u.startsWith('/') ? '.' + u : u;
+    };
+    const linkOk = (u) => (/^https?:\/\//i.test(String(u || '')) ? u : '#');
     const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (m) => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
+    const dataArgs = (...a) => esc(JSON.stringify(a));
     function showToast(msg) { const el = document.getElementById('toast'); el.textContent = msg; el.classList.add('show'); setTimeout(() => el.classList.remove('show'), 2400); }
     function copyText(txt, msg = 'Copiado!') { navigator.clipboard.writeText(txt).then(() => showToast(msg)).catch(() => showToast('Copie manualmente.')); }
     function openLightbox(src) { document.getElementById('lightboxImg').src = src; document.getElementById('lightbox').classList.add('open'); }
@@ -717,8 +727,8 @@
       document.getElementById('epList').innerHTML = eps.map((ep) => {
         const cover = ep.thumb9x16 ? resolveRel(ep.thumb9x16.url) : '';
         return `
-          <div class="ep-item ${ep.id === ACTIVE_EP_ID ? 'active' : ''}" onclick="selectEpisode('${esc(ep.id)}')">
-            ${cover ? `<img class="ep-thumb-mini" src="${cover}" alt="${esc(ep.title)}" />` : `<div class="ep-thumb-mini"></div>`}
+          <div class="ep-item ${ep.id === ACTIVE_EP_ID ? 'active' : ''}" data-click="selectEpisode" data-args="${dataArgs(ep.id)}">
+            ${cover ? `<img class="ep-thumb-mini" src="${esc(cover)}" alt="${esc(ep.title)}" />` : `<div class="ep-thumb-mini"></div>`}
             <div style="min-width:0;flex:1;">
               <span class="pill pill-red" style="font-size:9.5px;padding:2px 7px;margin-bottom:4px;">EP #${String(ep.number || 1).padStart(2, '0')}</span>
               <div class="ep-item-title">${esc(ep.title)}</div>
@@ -755,21 +765,22 @@
         const tu = resolveRel(t.info.url);
         return `
           <div class="thumb-card">
-            <img src="${tu}" alt="${esc(t.label)}" onclick="openLightbox('${esc(tu)}')" />
+            <img src="${esc(tu)}" alt="${esc(t.label)}" data-click="openLightbox" data-args="${dataArgs(tu)}" />
             <div class="thumb-foot">
               <span><strong>${esc(t.label)}</strong><br/><span style="color:var(--muted);">${esc(t.info.sizeLabel || '')}</span></span>
-              <a class="btn" href="${tu}" download="${esc(t.info.name)}">⬇</a>
+              <a class="btn" href="${esc(tu)}" download="${esc(t.info.name)}">⬇</a>
             </div>
           </div>`;
       }).join('')}</div>`;
 
-      const ytEmbed = ep.youtube && (ep.youtube.embed || ep.youtube.embedUrl || (ep.youtube.id ? `https://www.youtube-nocookie.com/embed/${ep.youtube.id}` : ''));
+      const ytBruto = ep.youtube && (ep.youtube.embed || ep.youtube.embedUrl || (ep.youtube.id ? `https://www.youtube-nocookie.com/embed/${ep.youtube.id}` : ''));
+      const ytEmbed = /^https:\/\/www\.youtube(-nocookie)?\.com\/embed\/[\w-]{11}([?]|$)/.test(ytBruto || '') ? ytBruto : '';
       const playerHtml = ytEmbed
         ? `<iframe src="${esc(ytEmbed)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`
         : (ep.video_url
-          ? `<video controls playsinline preload="metadata" src="${resolveRel(ep.video_url)}"></video>`
+          ? `<video controls playsinline preload="metadata" src="${esc(resolveRel(ep.video_url))}"></video>`
           : `<div class="phone-empty">
-               ${ep.thumb9x16 ? `<img src="${resolveRel(ep.thumb9x16.url)}" alt="${esc(ep.title)}" onclick="openLightbox('${esc(resolveRel(ep.thumb9x16.url))}')" style="cursor:zoom-in;" />` : ''}
+               ${ep.thumb9x16 ? `<img src="${esc(resolveRel(ep.thumb9x16.url))}" alt="${esc(ep.title)}" data-click="openLightbox" data-args="${dataArgs(resolveRel(ep.thumb9x16.url))}" style="cursor:zoom-in;" />` : ''}
                <div style="font-size:11.5px;color:var(--muted);">MP4 local em <code>${esc(ep.video_url_local || 'testes_render/')}</code> (site não hospeda MP4).</div>
              </div>`);
 
@@ -786,10 +797,10 @@
             <h2 class="detail-title">${esc(ep.title)}</h2>
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            ${ep.youtube && ep.youtube.url ? `<a class="btn" href="${esc(ep.youtube.url)}" target="_blank" rel="noopener">▶ YouTube</a>` : ''}
-            ${ep.instagram && ep.instagram.url ? `<a class="btn" href="${esc(ep.instagram.url)}" target="_blank" rel="noopener">📷 Instagram</a>` : ''}
-            <button class="btn btn-red" onclick="openThumbForEpisode('${esc(ep.id)}')">🖼️ Gerar / Editar Thumbnail</button>
-            <button class="btn btn-primary" onclick="sendToSocial('${esc(ep.id)}')">📣 YouTube / TikTok / IG</button>
+            ${ep.youtube && ep.youtube.url ? `<a class="btn" href="${esc(linkOk(ep.youtube.url))}" target="_blank" rel="noopener">▶ YouTube</a>` : ''}
+            ${ep.instagram && ep.instagram.url ? `<a class="btn" href="${esc(linkOk(ep.instagram.url))}" target="_blank" rel="noopener">📷 Instagram</a>` : ''}
+            <button class="btn btn-red" data-click="openThumbForEpisode" data-args="${dataArgs(ep.id)}">🖼️ Gerar / Editar Thumbnail</button>
+            <button class="btn btn-primary" data-click="sendToSocial" data-args="${dataArgs(ep.id)}">📣 YouTube / TikTok / IG</button>
           </div>
         </div>
 
@@ -807,14 +818,14 @@
             <div class="box" style="margin-bottom:0;background:var(--board-soft);">
               <div class="box-head">
                 <h3>🎙️ Narração Oficial (Muhammad · PT-BR)</h3>
-                <a class="btn" href="${audUrl}" download="${esc(ep.audioMix.name)}">⬇ MP3</a>
+                <a class="btn" href="${esc(audUrl)}" download="${esc(ep.audioMix.name)}">⬇ MP3</a>
               </div>
-              <audio controls style="width:100%;height:38px;" src="${audUrl}"></audio>
+              <audio controls style="width:100%;height:38px;" src="${esc(audUrl)}"></audio>
             </div>` : ''}
             <div class="metrics-grid" style="margin-bottom:0;">
-              <div class="metric-card"><strong>${ep.duration_s}s</strong><span>Duração (${ep.words} pal.)</span></div>
+              <div class="metric-card"><strong>${esc(ep.duration_s)}s</strong><span>Duração (${esc(ep.words)} pal.)</span></div>
               <div class="metric-card pass"><strong>pizarra-blanca</strong><span>Lousa Branca</span></div>
-              <div class="metric-card"><strong>${ep.size_mb} MB</strong><span>9:16 MP4 local</span></div>
+              <div class="metric-card"><strong>${esc(ep.size_mb)} MB</strong><span>9:16 MP4 local</span></div>
             </div>
           </div>
         </div>
@@ -824,18 +835,18 @@
           <div class="frames-grid">
             ${(ep.frames || []).map((f) => {
               const src = resolveRel(f.src);
-              return `<div class="frame-tile" onclick="openLightbox('${esc(src)}')"><img src="${src}" alt="${esc(f.label)}" loading="lazy" /><div class="f-cap">${esc(f.label)}<br/><span style="color:var(--red);">${esc(f.t)}</span></div></div>`;
+              return `<div class="frame-tile" data-click="openLightbox" data-args="${dataArgs(src)}"><img src="${esc(src)}" alt="${esc(f.label)}" loading="lazy" /><div class="f-cap">${esc(f.label)}<br/><span style="color:var(--red);">${esc(f.t)}</span></div></div>`;
             }).join('')}
           </div>
         </div>
 
         <div class="sub-grid-2">
           <div>
-            <div class="box-head"><h3>📝 Legenda Pronta</h3><button class="btn" onclick="copyText(STATE.studio.episodes.find(x=>x.id==='${esc(ep.id)}').caption, 'Legenda copiada!')">📋 Copiar</button></div>
+            <div class="box-head"><h3>📝 Legenda Pronta</h3><button class="btn" data-click="copyText" data-args="${dataArgs(ep.caption, 'Legenda copiada!')}">📋 Copiar</button></div>
             <div class="text-block">${esc(ep.caption)}</div>
           </div>
           <div>
-            <div class="box-head"><h3>📄 Roteiro (${ep.words} palavras)</h3><button class="btn" onclick="copyText(STATE.studio.episodes.find(x=>x.id==='${esc(ep.id)}').script, 'Roteiro copiado!')">📋 Copiar</button></div>
+            <div class="box-head"><h3>📄 Roteiro (${esc(ep.words)} palavras)</h3><button class="btn" data-click="copyText" data-args="${dataArgs(ep.script, 'Roteiro copiado!')}">📋 Copiar</button></div>
             <div class="text-block">${esc(ep.script)}</div>
           </div>
         </div>
@@ -911,7 +922,7 @@
       document.getElementById('thCount').textContent = `${all.length} arquivo(s)`;
       document.getElementById('thGrid').innerHTML = all.map((t) => {
         const u = resolveRel(t.url);
-        return `<div class="thumb-card"><img src="${u}" alt="${esc(t.label)}" onclick="openLightbox('${esc(u)}')" /><div class="thumb-foot"><span><strong>${esc(t.label)}</strong><br/><span style="color:var(--muted);font-size:11px;">${esc(t.sizeLabel || '')}</span></span><a class="btn btn-blue" href="${u}" download="${esc(t.file)}">⬇</a></div></div>`;
+        return `<div class="thumb-card"><img src="${esc(u)}" alt="${esc(t.label)}" data-click="openLightbox" data-args="${dataArgs(u)}" /><div class="thumb-foot"><span><strong>${esc(t.label)}</strong><br/><span style="color:var(--muted);font-size:11px;">${esc(t.sizeLabel || '')}</span></span><a class="btn btn-blue" href="${esc(u)}" download="${esc(t.file)}">⬇</a></div></div>`;
       }).join('');
     }
 
@@ -953,12 +964,12 @@
         const cmd = `Produza o vídeo do canal Fatos na Lousa (formato pizarra-blanca, voz Muhammad MjS9ecoVZlOFzvnemirW) sobre: "${item.topic}" (Data: ${item.date}, Pilar: ${item.pillar}). Diagrama na lousa: ${item.diagram || 'desenho passo a passo'}.`;
         return `
           <tr>
-            <td><input type="text" value="${esc(item.date)}" onchange="updateCalField(${idx}, 'date', this.value)" /></td>
-            <td><select onchange="updateCalField(${idx}, 'pillar', this.value)">${['Métodos & Hábitos', 'Mente & Psicologia', 'Números & Lógica', 'Como Funciona'].map((p) => `<option value="${esc(p)}" ${item.pillar === p ? 'selected' : ''}>${esc(p)}</option>`).join('')}</select></td>
-            <td><input type="text" value="${esc(item.topic)}" onchange="updateCalField(${idx}, 'topic', this.value)" /></td>
+            <td><input type="text" value="${esc(item.date)}" data-change="updateCalField" data-args="${dataArgs(idx, 'date')}" /></td>
+            <td><select data-change="updateCalField" data-args="${dataArgs(idx, 'pillar')}">${['Métodos & Hábitos', 'Mente & Psicologia', 'Números & Lógica', 'Como Funciona'].map((p) => `<option value="${esc(p)}" ${item.pillar === p ? 'selected' : ''}>${esc(p)}</option>`).join('')}</select></td>
+            <td><input type="text" value="${esc(item.topic)}" data-change="updateCalField" data-args="${dataArgs(idx, 'topic')}" /></td>
             <td style="font-size:11.5px;color:var(--muted);">${esc(item.diagram || '')}</td>
-            <td><select onchange="updateCalField(${idx}, 'status', this.value)">${['PENDENTE', 'PRODUZIDO', 'FEITO'].map((s) => `<option value="${s}" ${item.status === s ? 'selected' : ''}>${s}</option>`).join('')}</select></td>
-            <td><div style="display:flex;gap:5px;"><button class="btn btn-primary" style="padding:5px 8px;font-size:11px;" onclick='copyText(${JSON.stringify(cmd)}, "Comando copiado!")'>📋 Comando</button><button class="btn" style="padding:5px 8px;font-size:11px;" onclick="removeCalRow(${idx})">🗑</button></div></td>
+            <td><select data-change="updateCalField" data-args="${dataArgs(idx, 'status')}">${['PENDENTE', 'PRODUZIDO', 'FEITO'].map((s) => `<option value="${s}" ${item.status === s ? 'selected' : ''}>${s}</option>`).join('')}</select></td>
+            <td><div style="display:flex;gap:5px;"><button class="btn btn-primary" style="padding:5px 8px;font-size:11px;" data-click="copyText" data-args="${dataArgs(cmd, 'Comando copiado!')}">📋 Comando</button><button class="btn" style="padding:5px 8px;font-size:11px;" data-click="removeCalRow" data-args="${dataArgs(idx)}">🗑</button></div></td>
           </tr>`;
       }).join('');
     }
@@ -1087,10 +1098,10 @@
       `;
       document.getElementById('voiceCommands').textContent =
 `# Gerar narração oficial do Fatos na Lousa (voz Muhammad):
-python C:\\Users\\luizc\\.gemini\\config\\skills\\luis-alcorta\\tools\\tts.py videos\\<slug> --voice MjS9ecoVZlOFzvnemirW --cost`;
+python %USERPROFILE%\\.gemini\\config\\skills\\luis-alcorta\\tools\\tts.py videos\\<slug> --voice MjS9ecoVZlOFzvnemirW --cost`;
 
       document.getElementById('paletteGrid').innerHTML = (studio.bible.palette || []).map((c) => `
-        <div class="swatch" onclick="copyText('${esc(c.hex)}', 'Cor ${esc(c.hex)} copiada!')">
+        <div class="swatch" data-click="copyText" data-args="${dataArgs(c.hex, `Cor ${c.hex} copiada!`)}">
           <div class="swatch-top" style="background:${esc(c.hex)};"></div>
           <div class="swatch-body"><strong>${esc(c.name)}</strong><code>${esc(c.hex)}</code><div style="color:var(--muted);margin-top:3px;">${esc(c.role)}</div></div>
         </div>`).join('');
@@ -1111,7 +1122,7 @@ python C:\\Users\\luizc\\.gemini\\config\\skills\\luis-alcorta\\tools\\tts.py vi
       ].filter(Boolean);
       document.getElementById('brandAssetsGrid').innerHTML = brandItems.map((it) => {
         const u = resolveRel(it.url);
-        return `<div class="thumb-card"><img src="${u}" alt="${esc(it.label)}" onclick="openLightbox('${esc(u)}')" /><div class="thumb-foot"><span><strong>${esc(it.label)}</strong><br/><span style="color:var(--muted);">${esc(it.dimensions || '')}</span></span><a class="btn" href="${u}" download="${esc(it.name)}">⬇</a></div></div>`;
+        return `<div class="thumb-card"><img src="${esc(u)}" alt="${esc(it.label)}" data-click="openLightbox" data-args="${dataArgs(u)}" /><div class="thumb-foot"><span><strong>${esc(it.label)}</strong><br/><span style="color:var(--muted);">${esc(it.dimensions || '')}</span></span><a class="btn" href="${esc(u)}" download="${esc(it.name)}">⬇</a></div></div>`;
       }).join('');
     }
 
@@ -1125,6 +1136,18 @@ python C:\\Users\\luizc\\.gemini\\config\\skills\\luis-alcorta\\tools\\tts.py vi
       STATE = loaded;
       renderAll();
       if (bust) showToast('Biblioteca do Fatos na Lousa atualizada!');
+    }
+
+    // Segurança: botões e campos criados por código só chamam as funções desta lista, com argumentos em JSON.
+    const ACOES = { selectEpisode, sendToSocial, openThumbForEpisode, copyText, openLightbox, updateCalField, removeCalRow };
+    for (const tipo of ['click', 'change']) {
+      document.addEventListener(tipo, (ev) => {
+        const el = ev.target instanceof Element ? ev.target.closest(`[data-${tipo}]`) : null;
+        if (!el || !Object.hasOwn(ACOES, el.dataset[tipo])) return;
+        const a = JSON.parse(el.dataset.args || '[]');
+        if (tipo === 'change') a.push(el.type === 'checkbox' ? el.checked : el.value);
+        ACOES[el.dataset[tipo]](...a);
+      });
     }
 
     Object.assign(window, {

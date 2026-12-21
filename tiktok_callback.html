@@ -2,7 +2,10 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
+  <!-- seguranca-lc --><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-BD1izy/MIevatugKrLVEfHGd92eR2lyhSarAgfmVslg=' 'sha256-IDjjJW156Ph/KLtey9kQhRv0O1/aSy9gg7XPoYAfsiA=' 'unsafe-hashes' 'sha256-FXE+dezV8aDjebiyf18FQz4o5X6twNSp2Kr0UVkiVeg='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests" /><script>/* não deixa outro site exibir esta página dentro de uma moldura */try{if(top!==self&&top.location.origin!==location.origin)throw 0}catch(e){document.documentElement.style.display='none';top.location=self.location.href}</script><!-- seguranca-lc -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="robots" content="noindex" />
   <title>Callback OAuth TikTok — LC STUDIOS</title>
   <style>
     body { font-family: system-ui, -apple-system, sans-serif; background: #09090c; color: #f6f6f9; max-width: 680px; margin: 48px auto; padding: 0 20px; }
@@ -25,6 +28,8 @@
   </div>
   <script>
     const params = new URLSearchParams(window.location.search || "");
+    // Tira o código da barra de endereço e do histórico do navegador.
+    if (window.location.search) history.replaceState(null, "", window.location.pathname);
     const code = params.get("code");
     const err = params.get("error_description") || params.get("error");
     function copyCode() {
@@ -38,7 +43,7 @@
       document.getElementById("codeBox").textContent = code;
       document.getElementById("result").style.display = "block";
     } else if (err) {
-      document.getElementById("status").textContent = "❌ Erro retornado pelo TikTok: " + err;
+      document.getElementById("status").textContent = "❌ Erro retornado pelo TikTok: " + String(err).slice(0, 300);
     } else {
       document.getElementById("status").textContent = "Aguardando retorno OAuth do TikTok.";
     }

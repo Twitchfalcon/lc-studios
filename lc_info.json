@@ -13,8 +13,8 @@
     "onDemand": true
   },
   "infra": {
-    "supabaseRef": "ufcarqmpnxdugpmmyoiy",
-    "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
+    "supabaseRef": "conectado",
+    "analyticsWorker": "conectado"
   },
   "socialTotals": {
     "views": 62333,

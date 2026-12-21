@@ -2,6 +2,7 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
+  <!-- seguranca-lc --><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-BD1izy/MIevatugKrLVEfHGd92eR2lyhSarAgfmVslg=' 'sha256-On3ELxc9eTX38h6dJe2DfnfP5ADtXI1iRpjju/01WMc=' 'unsafe-hashes' 'sha256-4e4LmM59wV1VkMA2oMfxAY5kxl9QMSDYIm6nrBP4WeA=' 'sha256-9BguNPK/YhTJ09m624EVJcSpfg7IJY0Foxf6uqJ0JXM=' 'sha256-DPNTKswH3xviJjdV1M5NZLSFbAiYH/o9zZbg4Dr+FKE=' 'sha256-ImEMFTdZvcDv7KrwRWxbahQub+T7M0IA/qIf6IBf9M8=' 'sha256-Z3JZACXvNNnPiSN3uVG85B70qNclWxcqovn/NE0HrR4=' 'sha256-lBAZy0BwqPP9xJrNSiiwqe4P0wwYaWh9v5mfWr3mIes=' 'sha256-zXx6IguMSsXQszziwWQgERmz6hdtWSAQXoab1KnXO0o='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' https://ntfy.sh; frame-src 'self' https://www.youtube-nocookie.com; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests" /><script>/* não deixa outro site exibir esta página dentro de uma moldura */try{if(top!==self&&top.location.origin!==location.origin)throw 0}catch(e){document.documentElement.style.display='none';top.location=self.location.href}</script><!-- seguranca-lc -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>LC STUDIOS — Central de Estúdios &amp; Info dos Canais</title>
   <meta name="theme-color" content="#0B0B0F" />
@@ -934,6 +935,7 @@
               <button id="btnRefreshMetrics" class="lc-btn" data-live-sync style="padding:6px 10px;" onclick="atualizarAgora()">↻ Atualizar</button>
               <span class="sec-hint" id="metricsSyncTime">AUTO-SYNC 30 MIN · 0 TOKENS</span>
               <span class="sec-hint" id="syncLiveStatus" style="display:none;color:var(--gold);"></span>
+              <button id="btnTrocarCodigo" class="lc-btn" style="display:none;padding:6px 10px;">Trocar código</button>
             </div>
           </div>
 
@@ -1247,6 +1249,21 @@
     </section>
   </main>
 
+  <!-- Código do botão Atualizar (pedido uma vez por aparelho) -->
+  <dialog id="dlgCodigo" aria-labelledby="tituloCodigo" style="margin:auto;width:min(420px,calc(100vw - 32px));background:var(--surface-2);color:var(--ink);border:1px solid var(--border-strong);border-radius:16px;padding:20px;">
+    <form id="formCodigo" style="display:flex;flex-direction:column;gap:12px;">
+      <h2 id="tituloCodigo" style="font-size:17px;margin:0;">Código do botão Atualizar</h2>
+      <p style="font-size:13.5px;line-height:1.5;color:var(--muted);margin:0;">Digite o código que está no seu PC, no arquivo <strong style="color:var(--ink);">CODIGO_DO_BOTAO.txt</strong> da pasta lc-studios-hub. Ele fica salvo só neste aparelho.</p>
+      <label for="inCodigo" style="font-size:12.5px;color:var(--muted);">Código (16 letras e números)</label>
+      <input id="inCodigo" type="text" inputmode="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="24" placeholder="XXXX-XXXX-XXXX-XXXX" style="background:var(--bg);color:var(--ink);border:1px solid var(--border-strong);border-radius:10px;padding:12px;font-size:16px;font-family:'JetBrains Mono',monospace;letter-spacing:0.06em;" />
+      <div id="codigoAviso" role="status" style="font-size:12.5px;color:var(--gold);min-height:18px;"></div>
+      <div style="display:flex;gap:8px;justify-content:flex-end;">
+        <button type="button" id="btnCancelarCodigo" class="lc-btn">Cancelar</button>
+        <button type="submit" class="lc-btn gold">Salvar e atualizar</button>
+      </div>
+    </form>
+  </dialog>
+
   <script>
     const DIRECT_URLS = {
       'linhas-de-fronteira': './studios/linhas-de-fronteira/index.html',
@@ -1269,7 +1286,7 @@
         document.getElementById('cdfCalendar').textContent = String((d.calendar || []).filter((c) => c.status !== 'POSTADO').length);
         document.getElementById('pillCdfCount').textContent = eps.length + ' clipes';
         const av = d.channel && d.channel.avatar;
-        if (av && av.url) document.getElementById('cdfAvatarWrap').innerHTML = `<img src="./studios/clipes-de-filmes/${av.url.replace(/^\.\//, '')}" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;" alt="Clipes de Filmes" />`;
+        if (av && av.url) document.getElementById('cdfAvatarWrap').innerHTML = `<img src="./studios/clipes-de-filmes/${e(String(av.url).replace(/^\.\//, ''))}" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;" alt="Clipes de Filmes" />`;
         document.getElementById('cdfRecent').innerHTML = eps.slice().sort((a, b) => (b.score || 0) - (a.score || 0)).slice(0, 3).map((ep) => `
           <div class="recent-item">
             <span class="r-title">${e(ep.title)}</span>
@@ -1319,6 +1336,9 @@
       return String(s ?? '').replace(/[&<>"']/g, (m) => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
     }
 
+    // Segurança: links vindos dos dados só valem se forem http(s) (barra javascript: e parecidos).
+    const linkOk = (u) => (/^https?:\/\//i.test(String(u || '')) ? u : '#');
+
     const AUTO_REFRESH_MS = 30 * 60 * 1000;
     let LAST_FETCH_TS = 0;
 
@@ -1337,7 +1357,42 @@
 
     // Botão Atualizar: pede ao PC (via ntfy.sh) uma consulta NA HORA às redes, acompanha o andamento e
     // recarrega quando os números novos chegam ao site. Se o PC estiver desligado, mostra a última sincronização.
-    const LIVE_SYNC = { server: 'https://ntfy.sh', topic: 'lcstudios-sync-2c5a18bd5a06cd72' };
+    // Segurança: esta página é pública, então ela NÃO traz o canal nem a senha do PC. O dono digita uma vez, em cada
+    // aparelho, o código que está no PC (lc-studios-hub/CODIGO_DO_BOTAO.txt). O nome do canal sai desse código e cada
+    // pedido vai assinado (HMAC-SHA256) com data e número único; sem o código, o PC ignora.
+    const LIVE_SERVER = 'https://ntfy.sh';
+    const LIVE_KEY = 'lc_codigo_botao';
+    const lerCodigo = () => { try { return localStorage.getItem(LIVE_KEY) || ''; } catch { return ''; } };
+    const gravarCodigo = (c) => { try { c ? localStorage.setItem(LIVE_KEY, c) : localStorage.removeItem(LIVE_KEY); } catch {} };
+    const normalizarCodigo = (c) => String(c || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
+    async function hmacHex(codigo, texto) {
+      const enc = new TextEncoder();
+      const chave = await crypto.subtle.importKey('raw', enc.encode(codigo), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+      const assinatura = await crypto.subtle.sign('HMAC', chave, enc.encode(texto));
+      return [...new Uint8Array(assinatura)].map((x) => x.toString(16).padStart(2, '0')).join('');
+    }
+    function pedirCodigo(aviso = '') {
+      const dlg = document.getElementById('dlgCodigo');
+      const campo = document.getElementById('inCodigo');
+      document.getElementById('codigoAviso').textContent = aviso;
+      campo.value = '';
+      return new Promise((resolve) => {
+        const fim = (valor) => { form.removeEventListener('submit', enviar); dlg.removeEventListener('close', fechar); if (dlg.open) dlg.close(); resolve(valor); };
+        const form = document.getElementById('formCodigo');
+        const enviar = (ev) => {
+          ev.preventDefault();
+          const c = normalizarCodigo(campo.value);
+          if (c.length !== 16) { document.getElementById('codigoAviso').textContent = 'O código tem 16 letras e números (ex.: ABCD-EFGH-JKMN-PQRS).'; return; }
+          fim(c);
+        };
+        const fechar = () => fim('');
+        form.addEventListener('submit', enviar);
+        dlg.addEventListener('close', fechar);
+        dlg.showModal();
+        campo.focus();
+      });
+    }
+    document.getElementById('btnCancelarCodigo').addEventListener('click', () => document.getElementById('dlgCodigo').close());
     let LIVE_BUSY = false;
     function setLiveMsg(t) {
       const el = document.getElementById('syncLiveStatus');
@@ -1353,9 +1408,16 @@
     }
     async function atualizarAgora() {
       if (LIVE_BUSY) return;
+      let codigo = lerCodigo();
+      if (!codigo) {
+        codigo = await pedirCodigo();
+        if (!codigo) return;
+        gravarCodigo(codigo);
+      }
       LIVE_BUSY = true;
       setLiveButtons(true);
-      const reqId = Math.random().toString(36).slice(2, 12);
+      const reqId = [...crypto.getRandomValues(new Uint8Array(10))].map((x) => x.toString(16).padStart(2, '0')).join('');
+      const canal = 'lcs-' + (await hmacHex(codigo, 'canal')).slice(0, 40);
       let es = null;
       let acked = false;
       let finished = false;
@@ -1385,7 +1447,7 @@
       };
       setLiveMsg('Pedindo consulta às redes…');
       try {
-        es = new EventSource(`${LIVE_SYNC.server}/${LIVE_SYNC.topic}-status/sse`);
+        es = new EventSource(`${LIVE_SERVER}/${canal}-status/sse`);
         es.onmessage = (e) => {
           let m;
           try { m = JSON.parse(JSON.parse(e.data).message || '{}'); } catch (_) { return; }
@@ -1401,7 +1463,9 @@
           }
         };
         await new Promise((r) => { es.onopen = r; setTimeout(r, 4000); });
-        await fetch(`${LIVE_SYNC.server}/${LIVE_SYNC.topic}`, { method: 'POST', body: JSON.stringify({ id: reqId }) });
+        const ts = Math.floor(Date.now() / 1000);
+        const sig = await hmacHex(codigo, `atualizar|${reqId}|${ts}`);
+        await fetch(`${LIVE_SERVER}/${canal}`, { method: 'POST', body: JSON.stringify({ id: reqId, ts, sig }) });
       } catch (err) {
         await loadInfo(false);
         finish('Não consegui pedir a consulta; mostrando a última sincronização.', 15000);
@@ -1410,10 +1474,19 @@
       setTimeout(async () => {
         if (!acked && !finished) {
           await loadInfo(false);
-          finish('O PC está desligado ou sem internet: mostrando a última sincronização.', 15000);
+          finish('O PC não respondeu: ele está desligado, sem internet, ou o código deste aparelho está errado. Mostrando a última sincronização.', 20000);
+          document.getElementById('btnTrocarCodigo').style.display = '';
         }
       }, 20000);
     }
+
+    document.getElementById('btnTrocarCodigo').addEventListener('click', async () => {
+      const novo = await pedirCodigo('O código anterior deste aparelho será trocado.');
+      if (!novo) return;
+      gravarCodigo(novo);
+      document.getElementById('btnTrocarCodigo').style.display = 'none';
+      atualizarAgora();
+    });
 
     let LAST_DATA = null;
 
@@ -1516,13 +1589,13 @@
               <div class="api-stat"><strong>${nil(p.likes) ? '—' : fmtNum(p.likes)}</strong><span>${nil(p.likes) ? 'Curtidas (só com a API)' : 'Curtidas'}</span></div>
               <div class="api-stat"><strong>${nil(p.comments) ? '—' : fmtNum(p.comments)}</strong><span>${nil(p.comments) ? 'Comentários' : 'Comentários'} (${fmtNum(p.posts)} posts)</span></div>
             </div>
-            ${isPublic && p.note ? `<div style="font-size:11px;color:var(--muted);line-height:1.4;">${esc(p.note)}${p.url ? ` · <a href="${esc(p.url)}" target="_blank" rel="noopener" style="color:var(--gold);">ver perfil</a>` : ''}</div>` : ''}
+            ${isPublic && p.note ? `<div style="font-size:11px;color:var(--muted);line-height:1.4;">${esc(p.note)}${p.url ? ` · <a href="${esc(linkOk(p.url))}" target="_blank" rel="noopener" style="color:var(--gold);">ver perfil</a>` : ''}</div>` : ''}
             ${(p.topContent && p.topContent.length) ? `
               <div>
                 <div style="font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--muted);margin-bottom:6px;letter-spacing:0.06em;">TOP CONTEÚDOS PUBLICADOS</div>
                 <div style="display:flex;flex-direction:column;gap:6px;">
                   ${p.topContent.slice(0, 4).map((v) => `
-                    <a class="top-vid-link" href="${esc(v.url || '#')}" target="_blank" rel="noopener">
+                    <a class="top-vid-link" href="${esc(linkOk(v.url))}" target="_blank" rel="noopener">
                       <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600;">${esc(v.title)}</span>
                       <span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--gold);flex-shrink:0;">${v.views === null || v.views === undefined ? '' : fmtNum(v.views) + ' views · '}❤ ${fmtNum(v.likes)}</span>
                     </a>
@@ -1623,10 +1696,10 @@
           <td>${esc(ch.style)}</td>
           <td><span class="plat-tag">${esc(ch.format)}</span></td>
           <td>${esc(ch.voiceSystem)}</td>
-          <td><strong>${ch.videosReady}</strong></td>
-          <td>${ch.queueLabel}</td>
+          <td><strong>${esc(ch.videosReady)}</strong></td>
+          <td>${esc(ch.queueLabel)}</td>
           <td>
-            <button class="lc-btn" onclick="switchView('${esc(ch.id)}')">Abrir →</button>
+            <button class="lc-btn" data-view-open="${esc(ch.id)}">Abrir →</button>
           </td>
         </tr>
       `).join('');
@@ -1640,9 +1713,15 @@
         ['Auto-Sync Canais', autoSync.enabled ? `A cada ${autoSync.intervalMinutes || 30} min (0 tokens · local)` : 'Manual'],
         ['Mapa Global', 'maps_world.js (230 países · 0 recortes)'],
         ['Analytics Worker', infra.analyticsWorker ? 'Cloudflare Worker conectado' : 'Pronto para conectar'],
-        ['Banco Analytics', infra.supabaseRef ? `Supabase (${infra.supabaseRef})` : 'Local'],
+        ['Banco Analytics', infra.supabaseRef ? 'Supabase conectado' : 'Local'],
       ].map(([k, v]) => `<div class="kv-row"><span>${esc(k)}</span><strong>${esc(v)}</strong></div>`).join('');
     }
+
+    // Botões criados por código: o valor vem de data-view-open, nunca de dentro de um atributo on-alguma-coisa.
+    document.addEventListener('click', (ev) => {
+      const b = ev.target instanceof Element ? ev.target.closest('[data-view-open]') : null;
+      if (b && document.getElementById('view-' + b.dataset.viewOpen)) switchView(b.dataset.viewOpen);
+    });
 
     // Local persistent notes for LC STUDIOS Info
     const notesEl = document.getElementById('lcNotes');
