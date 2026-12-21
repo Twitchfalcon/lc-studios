@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Clipes de Filmes — Central Visual do Canal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      /* Identidade Clipes de Filmes (sala de cinema) */
+      --board: #121214;
+      --board-card: #1b1b20;
+      --board-soft: #24242b;
+      --ink: #f2efe8;
+      --dark: #0b0b0e;
+      --muted: #a3a0ab;
+      --red: #e53945;
+      --blue: #3d8bff;
+      --green: #2fb67c;
+      --yellow: #ffd23f;
+      --border: rgba(242, 239, 232, 0.14);
+      --border-strong: #3a3a44;
+      --shadow: 3px 4px 0 rgba(0, 0, 0, 0.45);
+      --shadow-solid: 2px 3px 0 #000;
+      --radius: 13px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      min-height: 100%; max-width: 100%; overflow-x: hidden;
+      background-color: var(--board);
+      background-image: radial-gradient(rgba(255,255,255,0.025) 1px, transparent 1px);
+      background-size: 22px 22px;
+      color: var(--ink); font-family: 'Nunito', system-ui, -apple-system, sans-serif; -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    .topbar {
+      position: sticky; top: 0; z-index: 60; background: rgba(14, 14, 17, 0.96); backdrop-filter: blur(10px);
+      border-bottom: 3px solid var(--border-strong); padding: 10px 20px; display: flex; align-items: center;
+      justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; flex-shrink: 0; }
+    .brand-avatar { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; border: 2.5px solid var(--yellow); box-shadow: var(--shadow-solid); background: var(--board-soft); display: grid; place-items: center; font-size: 21px; }
+    .brand-title { font-size: 19px; font-weight: 900; letter-spacing: -0.02em; line-height: 1.1; }
+    .brand-title span { color: var(--yellow); }
+    .brand-sub { font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--muted); letter-spacing: 0.05em; margin-top: 2px; }
+    .tabs { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .tab-btn { appearance: none; font-family: inherit; font-size: 12.5px; font-weight: 800; padding: 7px 12px; border-radius: 10px; border: 2px solid var(--border-strong); background: var(--board-card); color: var(--ink); cursor: pointer; box-shadow: 2px 2px 0 rgba(0,0,0,0.4); transition: all 0.14s ease; white-space: nowrap; }
+    .tab-btn:hover { background: #2a2a31; transform: translate(-1px, -1px); }
+    .tab-btn.active { background: var(--yellow); color: #16140c; border-color: var(--yellow); box-shadow: var(--shadow-solid); transform: translate(-1px, -1px); }
+    .top-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .pill { display: inline-flex; align-items: center; gap: 5px; font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 700; padding: 4px 10px; border-radius: 999px; border: 1.5px solid var(--border-strong); background: var(--board-soft); color: var(--ink); white-space: nowrap; }
+    .pill-ok { background: #123b2a; color: #8df0c2; border-color: #1f6b4b; }
+    .pill-warn, .pill-yellow { background: var(--yellow); color: #3b3000; border-color: var(--yellow); }
+    .pill-red { background: #43161b; color: #ff9aa2; border-color: #7a2730; }
+    .pill-blue { background: #14294a; color: #9cc4ff; border-color: #2a4d86; }
+    .btn { appearance: none; font-family: inherit; font-size: 12.5px; font-weight: 800; padding: 8px 13px; border-radius: 10px; border: 2px solid var(--border-strong); background: var(--board-card); color: var(--ink); cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; box-shadow: 2px 2px 0 rgba(0,0,0,0.4); transition: transform 0.12s ease, background 0.12s ease; white-space: nowrap; }
+    .btn:hover { transform: translate(-1px, -1px); background: #2a2a31; }
+    .btn:disabled { opacity: 0.6; cursor: wait; }
+    .btn-primary { background: var(--yellow); color: #16140c; border-color: var(--yellow); }
+    .btn-primary:hover { background: #ffdf6b; }
+    .btn-red { background: var(--red); color: #fff; border-color: var(--red); }
+    .btn-red:hover { background: #c92e39; }
+    .btn-blue { background: var(--blue); color: #fff; border-color: var(--blue); }
+    .btn-blue:hover { background: #2f74de; }
+    .btn-green { background: var(--green); color: #fff; border-color: var(--green); }
+    .btn-green:hover { background: #259a67; }
+    .pane { display: none; max-width: 1400px; margin: 0 auto; padding: 20px 22px 64px; }
+    .pane.active { display: block; }
+    .box { background: var(--board-card); border: 2px solid var(--border-strong); border-radius: var(--radius); padding: 18px; box-shadow: var(--shadow); margin-bottom: 18px; }
+    .box-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
+    .box-head h3 { font-size: 15.5px; font-weight: 900; letter-spacing: -0.01em; }
+    .episodes-grid { display: grid; grid-template-columns: 330px minmax(0, 1fr); gap: 18px; align-items: start; }
+    .ep-list { display: flex; flex-direction: column; gap: 10px; max-height: calc(100vh - 150px); overflow-y: auto; padding-right: 4px; }
+    .film-head { font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 700; color: var(--yellow); letter-spacing: .06em; margin: 8px 4px 0; text-transform: uppercase; }
+    .ep-item { background: var(--board-card); border: 2px solid var(--border-strong); border-radius: 12px; padding: 10px; display: flex; align-items: center; gap: 11px; cursor: pointer; box-shadow: 2px 2px 0 rgba(0,0,0,0.4); transition: all 0.14s ease; }
+    .ep-item:hover { background: #24242b; transform: translate(-1px, -1px); }
+    .ep-item.active { background: #2e2a16; border-color: var(--yellow); box-shadow: var(--shadow-solid); }
+    .ep-thumb-mini { width: 50px; height: 88px; border-radius: 8px; object-fit: cover; border: 2px solid var(--border-strong); background: var(--dark); flex-shrink: 0; }
+    .ep-item-title { font-size: 13px; font-weight: 800; line-height: 1.25; margin-bottom: 5px; }
+    .ep-item-meta { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--muted); }
+    .detail-panel { background: var(--board-card); border: 2px solid var(--border-strong); border-radius: var(--radius); padding: 20px; box-shadow: var(--shadow); }
+    .detail-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; flex-wrap: wrap; padding-bottom: 16px; margin-bottom: 18px; border-bottom: 2px dashed var(--border); }
+    .detail-title { font-size: 22px; font-weight: 900; margin-top: 6px; line-height: 1.2; }
+    .video-stage-grid { display: grid; grid-template-columns: 290px minmax(0, 1fr); gap: 20px; align-items: start; margin-bottom: 20px; }
+    .phone-shell { background: var(--dark); border-radius: 24px; padding: 10px; border: 3px solid #000; box-shadow: 4px 5px 0 rgba(0,0,0,0.5); }
+    .phone-shell video { width: 100%; aspect-ratio: 9 / 16; border-radius: 16px; display: block; border: 0; background: #000; }
+    .thumbs-row { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 14px; }
+    .thumb-card { background: var(--board-soft); border: 2px solid var(--border-strong); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 2px 2px 0 rgba(0,0,0,0.4); }
+    .thumb-card img { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; background: var(--dark); cursor: zoom-in; display: block; border-bottom: 2px solid var(--border-strong); }
+    .thumb-foot { padding: 9px 11px; display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 12px; line-height: 1.3; }
+    .metrics-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; }
+    .metric-card { background: var(--board-soft); border: 2px solid var(--border-strong); border-radius: 11px; padding: 10px 11px; }
+    .metric-card.pass { background: #123b2a; border-color: #1f6b4b; }
+    .metric-card strong { display: block; font-family: 'JetBrains Mono', monospace; font-size: 15.5px; font-weight: 800; }
+    .metric-card span { font-size: 11px; color: var(--muted); font-weight: 700; }
+    .sub-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 18px; }
+    .text-block { background: var(--board-soft); border: 2px solid var(--border-strong); border-radius: 11px; padding: 13px; font-size: 13px; line-height: 1.55; white-space: pre-wrap; max-height: 280px; overflow-y: auto; }
+    .note { border-left: 4px solid var(--yellow); background: var(--board-soft); border-radius: 0 10px 10px 0; padding: 9px 12px; font-size: 13px; line-height: 1.45; }
+    .auto-top-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-bottom: 18px; }
+    .auto-top-grid .box { margin-bottom: 0; }
+    .kpi-big { font-family: 'JetBrains Mono', monospace; font-size: 30px; font-weight: 900; line-height: 1; }
+    .cal-toolbar { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding: 10px 12px; background: var(--board-soft); border: 2px solid var(--border-strong); border-radius: 10px; margin-bottom: 12px; }
+    .cal-table-wrap { overflow-x: auto; border: 2px solid var(--border-strong); border-radius: 10px; }
+    .cal-table { width: 100%; border-collapse: collapse; font-size: 12.5px; background: var(--board-card); }
+    .cal-table th { text-align: left; padding: 9px 10px; background: var(--dark); color: var(--yellow); font-family: 'JetBrains Mono', monospace; font-size: 11px; }
+    .cal-table td { padding: 7px 8px; border-top: 1.5px solid var(--border); vertical-align: middle; }
+    .cal-table tr.postado td { opacity: .7; }
+    .cal-table input, .cal-table select { width: 100%; padding: 5px 8px; font-size: 12.5px; }
+    .cal-day-sep td { background: #17171b; font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 800; color: var(--yellow); }
+    .brand-grid { display: grid; grid-template-columns: 370px minmax(0, 1fr); gap: 18px; align-items: start; margin-bottom: 18px; }
+    .avatar-preview-wrap { display: flex; justify-content: space-around; align-items: center; gap: 14px; padding: 12px 4px 16px; flex-wrap: wrap; }
+    .avatar-sq, .avatar-circle { width: 136px; height: 136px; border: 2.5px solid var(--border-strong); box-shadow: var(--shadow-solid); object-fit: cover; cursor: zoom-in; background: var(--board-soft); display: grid; place-items: center; font-size: 50px; }
+    .avatar-sq { border-radius: 14px; } .avatar-circle { border-radius: 50%; }
+    .banner-stage { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; border: 2px solid var(--border-strong); background: var(--dark); margin-bottom: 12px; display: grid; place-items: center; color: var(--muted); font-size: 13px; }
+    .banner-stage img { width: 100%; height: 100%; object-fit: cover; display: block; cursor: zoom-in; }
+    .form-row { display: grid; grid-template-columns: 1fr 1.3fr auto; gap: 8px; align-items: center; }
+    .social-top-bar { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
+    .social-platforms-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+    .platform-card { background: var(--board-card); border: 2px solid var(--border-strong); border-radius: var(--radius); padding: 14px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 10px; }
+    .platform-card.yt { border-top: 6px solid var(--red); }
+    .platform-card.tt { border-top: 6px solid var(--green); }
+    .platform-card.ig { border-top: 6px solid var(--blue); }
+    .limit-bar-wrap { width: 100%; height: 7px; background: var(--board-soft); border: 1.5px solid var(--border-strong); border-radius: 999px; overflow: hidden; }
+    .limit-bar { height: 100%; background: var(--green); transition: width 0.2s ease; }
+    .limit-bar.warn { background: var(--yellow); }
+    .limit-bar.over { background: var(--red); }
+    .desc-box, .input, select, input[type="text"], input[type="number"], input[type="time"] { font-family: inherit; font-size: 13px; color: var(--ink); background: var(--board-soft); border: 2px solid var(--border-strong); border-radius: 10px; padding: 8px 11px; outline: none; }
+    .desc-box { width: 100%; min-height: 120px; resize: vertical; line-height: 1.5; }
+    .desc-box:focus, .input:focus, select:focus, input:focus { background: #2b2b33; border-color: var(--yellow); }
+    .field label { display: block; font-family: 'JetBrains Mono', monospace; font-size: 10.5px; font-weight: 700; color: var(--muted); margin-bottom: 5px; text-transform: uppercase; }
+    .form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; align-items: end; }
+    .field .input, .field select { width: 100%; }
+    .palette-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
+    .swatch { border: 2px solid var(--border-strong); border-radius: 11px; overflow: hidden; background: var(--board-card); cursor: pointer; }
+    .swatch-top { height: 56px; border-bottom: 2px solid var(--border-strong); }
+    .swatch-body { padding: 8px 10px; font-size: 11.5px; }
+    .swatch-body code { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--yellow); font-weight: 700; display:block; }
+    ul.clean { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    ul.clean li { background: var(--board-soft); border: 1.5px solid var(--border-strong); border-radius: 10px; padding: 9px 11px; font-size: 13px; line-height: 1.45; }
+    .empty { color: var(--muted); padding: 40px; text-align: center; }
+    .lightbox { position: fixed; inset: 0; z-index: 200; background: rgba(0, 0, 0, 0.9); display: none; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out; }
+    .lightbox.open { display: flex; }
+    .lightbox img { max-width: 94vw; max-height: 92vh; border-radius: 12px; border: 3px solid #fff; }
+    .toast { position: fixed; bottom: 22px; right: 22px; z-index: 300; background: #000; color: #fff; border: 2px solid var(--yellow); padding: 10px 16px; border-radius: 11px; font-size: 13px; font-weight: 800; opacity: 0; transform: translateY(12px); pointer-events: none; transition: all 0.2s ease; max-width: 440px; }
+    .toast.show { opacity: 1; transform: translateY(0); }
+    @media (max-width: 1080px) {
+      .episodes-grid, .video-stage-grid, .brand-grid, .auto-top-grid, .social-platforms-grid, .sub-grid-2 { grid-template-columns: minmax(0, 1fr); }
+      .form-row { grid-template-columns: minmax(0, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div id="navAvatar" class="brand-avatar">🎬</div>
+      <div>
+        <div class="brand-title" id="brandTitle">Clipes <span>de</span> Filmes</div>
+        <div class="brand-sub" id="brandSub">CENTRAL VISUAL DO CANAL · CORTES DE FILMES 9:16</div>
+      </div>
+    </div>
+    <nav class="tabs" aria-label="Abas do Clipes de Filmes Studio">
+      <button class="tab-btn active" data-tab="videos">📺 Vídeos &amp; Entregas</button>
+      <button class="tab-btn" data-tab="thumb">🖼️ Thumbnails</button>
+      <button class="tab-btn" data-tab="automation">📅 Calendário</button>
+      <button class="tab-btn" data-tab="social">📣 Publicação Social</button>
+      <button class="tab-btn" data-tab="branding">🎨 Identidade do Canal</button>
+    </nav>
+    <div class="top-actions">
+      <span class="pill pill-ok" id="libPill">0 clipes</span>
+      <button class="btn" onclick="loadData(true)">↻ Atualizar</button>
+    </div>
+  </header>
+
+  <!-- ABA 1: VÍDEOS & ENTREGAS -->
+  <section class="pane active" id="pane-videos">
+    <div class="episodes-grid">
+      <div>
+        <div style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;color:var(--muted);margin:0 0 10px 4px;letter-spacing:0.08em;">
+          CLIPES PRODUZIDOS (<span id="epCount">0</span>)
+        </div>
+        <select id="filmFilter" style="width:100%;margin-bottom:10px;" onchange="renderEpisodeList()"></select>
+        <div class="ep-list" id="epList"></div>
+      </div>
+      <div class="detail-panel" id="epDetail"><div class="empty">Carregando biblioteca do canal...</div></div>
+    </div>
+  </section>
+
+  <!-- ABA 2: THUMBNAILS -->
+  <section class="pane" id="pane-thumb">
+    <div class="box">
+      <div class="box-head">
+        <h3>🖼️ Galeria de Thumbnails (capas 9:16)</h3>
+        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+          <select id="thFilm" onchange="renderThumbGallery()"></select>
+          <span class="pill pill-ok" id="thCount">0 arquivo(s)</span>
+        </div>
+      </div>
+      <div class="thumbs-row" id="thGrid"></div>
+    </div>
+  </section>
+
+  <!-- ABA 3: CALENDÁRIO -->
+  <section class="pane" id="pane-automation">
+    <div class="auto-top-grid">
+      <div class="box">
+        <div class="box-head"><h3>📅 Progresso do Calendário</h3><span class="pill pill-yellow" id="calPctBadge">0%</span></div>
+        <div style="display:flex;align-items:baseline;gap:10px;margin-bottom:10px;">
+          <div class="kpi-big" id="calDoneKpi">0 / 0</div><span style="font-size:12px;color:var(--muted);">postados</span>
+        </div>
+        <div class="limit-bar-wrap" style="height:9px;margin-bottom:12px;"><div class="limit-bar" id="calProgressBar" style="width:0%"></div></div>
+        <div style="display:flex;gap:7px;flex-wrap:wrap;">
+          <span class="pill pill-ok" id="calCntFeito">POSTADO: 0</span>
+          <span class="pill pill-yellow" id="calCntProduzido">AGENDADO: 0</span>
+          <span class="pill" id="calCntLivres">CLIPES LIVRES: 0</span>
+        </div>
+      </div>
+      <div class="box">
+        <div class="box-head"><h3>⚡ Montar o Mês</h3><span class="pill pill-blue" id="calMath">—</span></div>
+        <div class="form-grid">
+          <div class="field"><label>Começa em</label><input type="text" id="cfgInicio" class="input" placeholder="DD/MM/AAAA" /></div>
+          <div class="field"><label>Dias</label><input type="number" id="cfgDias" class="input" min="1" max="92" oninput="calMath()" /></div>
+          <div class="field"><label>Clipes por dia</label><input type="number" id="cfgPorDia" class="input" min="1" max="12" oninput="drawHoras();calMath()" /></div>
+          <div class="field"><label>Clipes de cada filme</label><input type="number" id="cfgPorFilme" class="input" min="1" max="80" oninput="calMath()" /></div>
+        </div>
+        <div class="field" style="margin-top:10px;"><label>Horários</label><div id="cfgHoras" style="display:flex;gap:6px;flex-wrap:wrap;"></div></div>
+        <div style="display:flex;gap:8px;align-items:end;margin-top:10px;flex-wrap:wrap;">
+          <div class="field" style="flex:1;"><label>Distribuição</label>
+            <select id="cfgModo" style="width:100%;"><option value="misturar">Misturar filmes no mesmo dia</option><option value="filme_do_dia">Um filme por vez</option></select></div>
+          <button data-local-only class="btn btn-red" onclick="gerarCal()">⚡ Gerar Calendário</button>
+        </div>
+      </div>
+      <div class="box">
+        <div class="box-head"><h3>📌 Cadência &amp; Regra</h3><span class="pill pill-red" id="calRule">4 / dia</span></div>
+        <div style="font-size:12.5px;color:var(--muted);line-height:1.6;">
+          • O gerador pega os clipes de <strong>maior nota de viral</strong> de cada filme. Parte 1 e Parte 2 vão juntas.<br/>
+          • O que está <strong>POSTADO</strong> nunca muda quando você gera de novo.<br/>
+          • Em cada dia, <strong>📦 Pacote</strong> baixa vídeos, capas e textos das 3 redes.<br/>
+          • Todo clipe sai abaixo de <strong>2:55</strong> (limite das plataformas).
+        </div>
+      </div>
+    </div>
+
+    <div class="box">
+      <div class="box-head">
+        <h3>📋 Calendário de Postagem (editável)</h3>
+        <div style="display:flex;gap:7px;flex-wrap:wrap;">
+          <button class="btn" onclick="sortCalendar()">↕ Ordenar por Data</button>
+          <button class="btn" onclick="downloadCalTxt()">⬇ Baixar calendario.txt</button>
+          <button data-local-only class="btn btn-primary" onclick="saveCalendarAll()">💾 Salvar Alterações</button>
+        </div>
+      </div>
+      <div class="cal-toolbar">
+        <input type="text" id="calSearch" placeholder="🔍 Buscar filme, título ou data..." style="flex:1;min-width:200px;" oninput="renderCalendarTable()" />
+        <select id="calFilterFilm" onchange="renderCalendarTable()"></select>
+        <select id="calFilterStatus" onchange="renderCalendarTable()">
+          <option value="">Todos os Status</option><option value="AGENDADO">AGENDADO</option><option value="POSTADO">POSTADO</option>
+        </select>
+        <span class="pill" id="calVisibleCount">0 exibidos</span>
+      </div>
+      <div class="cal-toolbar" data-local-only style="background:#221f12;">
+        <span style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:800;color:var(--yellow);">+ ADICIONAR:</span>
+        <input type="text" id="newCalDate" placeholder="DD/MM/AAAA" style="width:118px;" />
+        <input type="time" id="newCalTime" value="12:00" style="width:110px;" />
+        <select id="newCalClip" style="flex:1;min-width:260px;"></select>
+        <button class="btn btn-red" onclick="addCalendarRow()">+ Adicionar</button>
+      </div>
+      <div class="cal-table-wrap">
+        <table class="cal-table">
+          <thead><tr>
+            <th style="width:118px;">Data</th><th style="width:96px;">Hora</th><th>Clipe</th>
+            <th style="width:190px;">Redes</th><th style="width:124px;">Status</th><th style="width:150px;">Ações</th>
+          </tr></thead>
+          <tbody id="calTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABA 4: PUBLICAÇÃO SOCIAL -->
+  <section class="pane" id="pane-social">
+    <div class="box">
+      <div class="box-head"><h3>📣 Central de Descrições Multi-Plataforma</h3><span class="pill pill-ok" id="baseCharCount">0 caracteres</span></div>
+      <div class="social-top-bar">
+        <select id="socialEpSelect" style="min-width:280px;flex:1 1 280px;" onchange="loadEpisodeIntoSocial(this.value)"></select>
+        <button class="btn btn-primary" id="btnRemodel">⚡ Remodelar para YT, TikTok &amp; Instagram</button>
+        <button data-local-only class="btn btn-green" onclick="saveSocial()">💾 Salvar Versões</button>
+        <button data-local-only class="btn" onclick="restoreSocial()">↺ Texto Original</button>
+      </div>
+      <div class="field" style="margin-bottom:10px;"><label>Título YouTube (hashtags só no título · máx. 100) <span id="cntYTT" style="float:right;"></span></label>
+        <input type="text" id="outYTT" style="width:100%;" oninput="refreshSocialMeters()" /></div>
+      <textarea class="desc-box" id="socialBaseBox" placeholder="Texto base do clipe..."></textarea>
+    </div>
+    <div class="social-platforms-grid">
+      <div class="platform-card yt">
+        <div class="box-head" style="margin-bottom:2px;"><h3>▶ YouTube (máx. 5.000)</h3>
+          <div style="display:flex;gap:6px;align-items:center;"><span class="pill pill-ok" id="cntYT">0 / 5000</span>
+          <button class="btn btn-primary" onclick="copyText(document.getElementById('outYT').value, 'Descrição YouTube copiada!')">📋 Copiar</button></div></div>
+        <div class="limit-bar-wrap"><div class="limit-bar" id="barYT" style="width:0%"></div></div>
+        <textarea class="desc-box" id="outYT" style="min-height:300px;"></textarea>
+      </div>
+      <div class="platform-card tt">
+        <div class="box-head" style="margin-bottom:2px;"><h3>♪ TikTok (máx. 4.000)</h3>
+          <div style="display:flex;gap:6px;align-items:center;"><span class="pill pill-ok" id="cntTT">0 / 4000</span>
+          <button class="btn btn-primary" onclick="copyText(document.getElementById('outTT').value, 'Descrição TikTok copiada!')">📋 Copiar</button></div></div>
+        <div class="limit-bar-wrap"><div class="limit-bar" id="barTT" style="width:0%"></div></div>
+        <textarea class="desc-box" id="outTT" style="min-height:300px;"></textarea>
+      </div>
+      <div class="platform-card ig">
+        <div class="box-head" style="margin-bottom:2px;"><h3>📷 Instagram Reels (máx. 2.200)</h3>
+          <div style="display:flex;gap:6px;align-items:center;"><span class="pill pill-ok" id="cntIG">0 / 2200</span>
+          <button class="btn btn-primary" onclick="copyText(document.getElementById('outIG').value, 'Legenda Instagram copiada!')">📋 Copiar</button></div></div>
+        <div class="limit-bar-wrap"><div class="limit-bar" id="barIG" style="width:0%"></div></div>
+        <textarea class="desc-box" id="outIG" style="min-height:300px;"></textarea>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABA 5: IDENTIDADE DO CANAL -->
+  <section class="pane" id="pane-branding">
+    <div class="brand-grid">
+      <div style="display:flex;flex-direction:column;gap:18px;">
+        <div class="box" style="margin-bottom:0;">
+          <div class="box-head"><h3>Foto de Perfil (800×800)</h3>
+            <label class="btn btn-primary" data-local-only>⬆ Trocar<input type="file" accept="image/png,image/jpeg,image/webp" style="display:none" onchange="uploadImg(this,'avatar')" /></label></div>
+          <div class="avatar-preview-wrap">
+            <div style="text-align:center;"><div id="brandAvatarSq" class="avatar-sq">🎬</div><div style="font-size:11px;color:var(--muted);margin-top:6px;font-weight:700;">Original 1:1</div></div>
+            <div style="text-align:center;"><div id="brandAvatarCirc" class="avatar-circle">🎬</div><div style="font-size:11px;color:var(--yellow);margin-top:6px;font-weight:800;">Recorte YouTube / IG</div></div>
+          </div>
+          <div id="avatarMeta" style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--muted);text-align:center;">Sem foto ainda</div>
+        </div>
+        <div class="box" style="margin-bottom:0;">
+          <div class="box-head"><h3>🎞️ Filmes no Canal</h3><span class="pill pill-ok" id="filmsCount">0</span></div>
+          <ul class="clean" id="filmsList"></ul>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:18px;">
+        <div class="box" style="margin-bottom:0;">
+          <div class="box-head"><h3>Banner do YouTube (2048×1152)</h3>
+            <div style="display:flex;gap:8px;"><label class="btn btn-primary" data-local-only>⬆ Enviar Banner<input type="file" accept="image/png,image/jpeg,image/webp" style="display:none" onchange="uploadImg(this,'banner')" /></label>
+            <a class="btn" id="dlBanner" style="display:none;" download>⬇ Baixar</a></div></div>
+          <div class="banner-stage" id="bannerStage">Nenhum banner enviado ainda.</div>
+          <div class="form-row">
+            <input type="text" id="inChannelName" placeholder="Nome do canal" />
+            <input type="text" id="inChannelTagline" placeholder="Subtítulo do studio" />
+            <button data-local-only class="btn btn-red" onclick="saveChannel()">💾 Salvar Nome</button>
+          </div>
+          <div class="form-row" style="grid-template-columns:1fr auto;margin-top:8px;">
+            <input type="text" id="inArroba" placeholder="@ do canal (vai no 'Siga ...' dos textos)" />
+            <span class="pill">usado nos textos automáticos</span>
+          </div>
+        </div>
+        <div class="box" style="margin-bottom:0;">
+          <div class="box-head"><h3>Descrição Oficial do Canal (Sobre · máx. 1000 caracteres)</h3>
+            <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;"><span class="pill pill-yellow" id="chanDescCount">0 / 1000</span>
+              <button data-local-only class="btn btn-green" onclick="saveChannelDesc()">💾 Salvar</button>
+              <button class="btn btn-primary" onclick="copyText(document.getElementById('chanDescBox').value, 'Descrição copiada!')">📋 Copiar</button></div></div>
+          <textarea class="desc-box" id="chanDescBox" style="min-height:175px;"></textarea>
+        </div>
+      </div>
+    </div>
+    <div class="box">
+      <div class="box-head"><h3>🎨 Cores das Letras por Filme (clique para copiar HEX)</h3><span class="pill pill-red">tirada das cores de cada filme</span></div>
+      <div class="palette-grid" id="paletteGrid"></div>
+    </div>
+    <div class="box">
+      <div class="box-head"><h3>📐 Regras Oficiais dos Clipes</h3></div>
+      <ul class="clean" id="rulesList"></ul>
+    </div>
+  </section>
+
+  <div class="lightbox" id="lightbox" onclick="this.classList.remove('open')"><img id="lightboxImg" alt="Preview" /></div>
+  <div class="toast" id="toast"></div>
+
+  <script>
+    let STATE = null, ACTIVE_EP_ID = null, CALENDAR_ITEMS = [], SOCIAL_EP = null;
+    // No PC (abrir_clipes.bat, porta 8795) tudo funciona; no site do LC STUDIOS a página é só de consulta.
+    const IS_LOCAL_API = location.port === '8795';
+    const resolveRel = (u) => !u ? '' : (/^(https?:|data:|blob:|\/media\/|\/api\/)/i.test(u) ? u : (u.startsWith('/') ? '.' + u : u));
+    const RULES = [
+      'Vídeo vertical 9:16 (1080×1920), mesmo layout em todos os clipes: título no topo, filme no centro, legenda karaokê embaixo.',
+      'Tudo em português do Brasil: títulos, legendas e descrições.',
+      'Sem duração fixa: o clipe dura o que a cena durar, mas o arquivo final fica SEMPRE abaixo de 2:55.',
+      'Nunca corte seco: todo clipe termina num desfecho (piada que fecha, revelação, resposta, fim de discussão ou gancho).',
+      'Cena longa vira Parte 1, Parte 2..., cada parte com o seu desfecho.',
+      'A cor das letras muda por filme e é tirada das cores do próprio filme.',
+      'Quem corta e renderiza é o Antigravity (ou o Claude), seguindo o GEMINI.md da pasta do studio.',
+    ];
+    const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (m) => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
+    const fmtDur = (s) => { s = Math.round(s); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); };
+    function showToast(msg) { const el = document.getElementById('toast'); el.textContent = msg; el.classList.add('show'); clearTimeout(el._t); el._t = setTimeout(() => el.classList.remove('show'), 3200); }
+    function copyText(txt, msg = 'Copiado!') { navigator.clipboard.writeText(txt).then(() => showToast(msg)).catch(() => showToast('Copie manualmente.')); }
+    function openLightbox(src) { document.getElementById('lightboxImg').src = src; document.getElementById('lightbox').classList.add('open'); }
+    async function api(path, body) {
+      if (!IS_LOCAL_API) {
+        if (path.startsWith('/api/data')) {
+          const r = await fetch('./data/studio_data.json' + (path.includes('?') ? '?t=' + Date.now() : ''));
+          if (!r.ok) throw new Error('Erro ' + r.status);
+          return { studio: await r.json() };
+        }
+        throw new Error('No site é só consulta: para salvar, gerar ou enviar, use o studio no PC (abrir_clipes.bat).');
+      }
+      const r = await fetch(path, body === undefined ? {} : { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok) throw new Error(j.error || ('Erro ' + r.status));
+      return j;
+    }
+    function switchTab(tabName) {
+      document.querySelectorAll('.tab-btn').forEach((b) => b.classList.toggle('active', b.dataset.tab === tabName));
+      document.querySelectorAll('.pane').forEach((p) => p.classList.toggle('active', p.id === 'pane-' + tabName));
+    }
+    document.querySelectorAll('.tab-btn').forEach((btn) => btn.addEventListener('click', () => switchTab(btn.dataset.tab)));
+    const EPS = () => (STATE && STATE.studio.episodes) || [];
+    const epById = (id) => EPS().find((e) => e.id === id);
+    const epLabel = (e) => `${e.filmTitle} · #${String(e.number).padStart(2, '0')} ${e.title}`;
+    function scheduledOf(id) { return CALENDAR_ITEMS.filter((it) => it.clipId === id); }
+
+    /* ABA 1: VÍDEOS */
+    function renderEpisodeList() {
+      const ff = document.getElementById('filmFilter').value;
+      const eps = EPS().filter((e) => !ff || e.film === ff);
+      document.getElementById('epCount').textContent = String(EPS().length);
+      let lastFilm = null;
+      document.getElementById('epList').innerHTML = eps.map((ep) => {
+        const head = ep.film !== lastFilm ? `<div class="film-head">🎞️ ${esc(ep.filmTitle)}${ep.year ? ' (' + ep.year + ')' : ''}</div>` : '';
+        lastFilm = ep.film;
+        const sch = scheduledOf(ep.id);
+        const st = sch.some((x) => x.status === 'POSTADO') ? `<span class="pill pill-ok" style="padding:1px 6px;font-size:9px;">POSTADO</span>`
+          : sch.length ? `<span class="pill pill-yellow" style="padding:1px 6px;font-size:9px;">AGENDADO</span>` : `<span class="pill" style="padding:1px 6px;font-size:9px;">PRONTO</span>`;
+        return head + `
+          <div class="ep-item ${ep.id === ACTIVE_EP_ID ? 'active' : ''}" onclick="selectEpisode('${esc(ep.id)}')">
+            ${ep.thumb9x16 ? `<img class="ep-thumb-mini" loading="lazy" src="${resolveRel(ep.thumb9x16.url)}" alt="" />` : `<div class="ep-thumb-mini"></div>`}
+            <div style="min-width:0;flex:1;">
+              <span class="pill pill-red" style="font-size:9.5px;padding:2px 7px;margin-bottom:4px;">CLIPE #${String(ep.number).padStart(2, '0')}</span>
+              <div class="ep-item-title">${esc(ep.title)}</div>
+              <div class="ep-item-meta"><span>${fmtDur(ep.duration_s)}</span>${ep.score != null ? `<span>· viral ${ep.score}</span>` : ''} ${st}</div>
+            </div>
+          </div>`;
+      }).join('') || '<div class="empty">Nenhum clipe ainda.</div>';
+    }
+    function selectEpisode(epId) {
+      const ep = epById(epId) || EPS()[0];
+      if (!ep) { document.getElementById('epDetail').innerHTML = '<div class="empty">Nenhum clipe na biblioteca ainda. Quando o Antigravity renderizar um filme nesta pasta, os clipes aparecem aqui.</div>'; return; }
+      ACTIVE_EP_ID = ep.id;
+      renderEpisodeList();
+      const thumbs = [ep.thumb9x16 && { label: 'Capa Shorts / Reels 9:16 (JPG)', info: ep.thumb9x16 }, ep.thumbPng && ep.thumbPng.url !== (ep.thumb9x16 || {}).url && { label: 'Capa 9:16 (PNG)', info: ep.thumbPng }].filter(Boolean);
+      const sch = scheduledOf(ep.id);
+      const crit = Object.entries(ep.criterios || {});
+      document.getElementById('epDetail').innerHTML = `
+        <div class="detail-header">
+          <div>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;">
+              <span class="pill pill-red">CLIPE #${String(ep.number).padStart(2, '0')}</span>
+              <span class="pill pill-ok">${esc(ep.resolution)}</span>
+              <span class="pill">${esc(ep.filmTitle)}${ep.year ? ' (' + ep.year + ')' : ''}</span>
+              ${ep.parte > 1 || /PARTE/i.test(ep.hook) ? `<span class="pill pill-blue">PARTE ${ep.parte}</span>` : ''}
+            </div>
+            <h2 class="detail-title">${esc(ep.title)}</h2>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            ${ep.video ? `<a class="btn btn-green" href="${ep.video.url}" download="${esc(ep.video.name)}">⬇ Baixar MP4 (${esc(ep.video.sizeLabel)})</a>` : ''}
+            <button class="btn btn-primary" onclick="sendToSocial('${esc(ep.id)}')">📣 YouTube / TikTok / IG</button>
+          </div>
+        </div>
+        <div class="video-stage-grid">
+          <div class="phone-shell">${ep.video
+            ? `<video controls playsinline preload="metadata" poster="${ep.thumb9x16 ? resolveRel(ep.thumb9x16.url) : ''}" src="${ep.video.url}?v=${ep.video.mtime}"></video>`
+            : (ep.youtube && ep.youtube.id
+              ? `<iframe src="https://www.youtube-nocookie.com/embed/${esc(ep.youtube.id)}" style="width:100%;aspect-ratio:9/16;border:0;border-radius:16px;display:block;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`
+              : `<div style="position:relative;">${ep.thumb9x16 ? `<img src="${resolveRel(ep.thumb9x16.url)}" style="width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:16px;display:block;cursor:zoom-in;" onclick="openLightbox('${esc(resolveRel(ep.thumb9x16.url))}')" />` : ''}
+                 <div style="position:absolute;left:10px;right:10px;bottom:10px;background:rgba(0,0,0,.75);border-radius:10px;padding:8px;font-size:11.5px;color:var(--muted);text-align:center;">O MP4 fica no PC (o site não hospeda os vídeos).</div></div>`)}</div>
+          <div style="display:flex;flex-direction:column;gap:14px;">
+            <div class="metrics-grid">
+              <div class="metric-card ${ep.duration_s < 175 ? 'pass' : ''}"><strong>${fmtDur(ep.duration_s)}</strong><span>Duração (limite 2:55)</span></div>
+              <div class="metric-card"><strong>${ep.score != null ? ep.score + '/100' : '—'}</strong><span>Nota de viral</span></div>
+              <div class="metric-card"><strong>${esc(ep.trecho)}</strong><span>Trecho do filme</span></div>
+              <div class="metric-card"><strong>${ep.size_mb} MB</strong><span>MP4 9:16</span></div>
+            </div>
+            <div class="box" style="margin-bottom:0;background:var(--board-soft);">
+              <div class="box-head"><h3>✂️ Clipagem</h3>${ep.accent ? `<span class="pill" title="Cor das letras deste filme"><span style="display:inline-block;width:11px;height:11px;border-radius:3px;background:${esc(ep.accent)}"></span> ${esc(ep.accent)}</span>` : ''}</div>
+              <div style="display:flex;flex-direction:column;gap:8px;">
+                <div class="note"><strong>Na tela:</strong> ${esc(ep.hook)}</div>
+                ${ep.desc ? `<div class="note"><strong>Cena:</strong> ${esc(ep.desc)}</div>` : ''}
+                ${ep.desfecho ? `<div class="note"><strong>Desfecho:</strong> ${esc(ep.desfecho)}</div>` : ''}
+                ${ep.porQueViraliza ? `<div class="note"><strong>Por que viraliza:</strong> ${esc(ep.porQueViraliza)}</div>` : ''}
+                ${crit.length ? `<div style="font-size:12px;color:var(--muted);">${crit.map(([k, v]) => ({ gancho: 'gancho', emocao: 'emoção', sozinho: 'entende sozinho', desfecho: 'desfecho', compartilhavel: 'compartilhável' }[k] || k) + ' ' + v + '/20').join(' · ')}</div>` : ''}
+                ${ep.corte_por_tempo ? `<div class="note" style="border-color:var(--red);">Este clipe foi encurtado para caber no limite. Vale conferir o final.</div>` : ''}
+                <div style="font-size:12.5px;color:var(--muted);">📅 ${sch.length ? sch.map((x) => `${esc(x.date)} às ${esc(x.time)} (${esc(x.status)})`).join(' · ') : 'Ainda não está no calendário.'}</div>
+              </div>
+            </div>
+            <div class="box" style="margin-bottom:0;background:var(--board-soft);">
+              <div class="box-head"><h3>🖼️ Thumbnails</h3><span class="pill pill-yellow">${thumbs.length} arquivo(s)</span></div>
+              <div class="thumbs-row">${thumbs.map((t) => `
+                <div class="thumb-card"><img src="${resolveRel(t.info.url)}" alt="${esc(t.label)}" onclick="openLightbox('${esc(resolveRel(t.info.url))}')" />
+                  <div class="thumb-foot"><span><strong>${esc(t.label)}</strong><br/><span style="color:var(--muted);">${esc(t.info.sizeLabel)}</span></span>
+                  <a class="btn" href="${resolveRel(t.info.url)}" download="${esc(t.info.name)}">⬇</a></div></div>`).join('')}</div>
+            </div>
+          </div>
+        </div>
+        <div class="sub-grid-2">
+          <div>
+            <div class="box-head"><h3>▶ Título &amp; Descrição YouTube</h3><button class="btn" onclick="copyText(epById('${esc(ep.id)}').social.youtube_title + '\\n\\n' + epById('${esc(ep.id)}').social.youtube, 'Texto do YouTube copiado!')">📋 Copiar</button></div>
+            <div class="text-block"><strong>${esc(ep.social.youtube_title)}</strong>\n\n${esc(ep.social.youtube)}</div>
+          </div>
+          <div>
+            <div class="box-head"><h3>📝 Legenda TikTok / Instagram</h3><button class="btn" onclick="copyText(epById('${esc(ep.id)}').social.instagram, 'Legenda copiada!')">📋 Copiar</button></div>
+            <div class="text-block">${esc(ep.social.instagram)}</div>
+          </div>
+        </div>`;
+    }
+    function sendToSocial(epId) { document.getElementById('socialEpSelect').value = epId; loadEpisodeIntoSocial(epId); switchTab('social'); }
+
+    /* ABA 2: THUMBNAILS */
+    function renderThumbGallery() {
+      const f = document.getElementById('thFilm').value;
+      const all = ((STATE && STATE.studio.thumbnails) || []).filter((t) => !f || (epById(t.episodeId) || {}).film === f);
+      document.getElementById('thCount').textContent = `${all.length} arquivo(s)`;
+      document.getElementById('thGrid').innerHTML = all.map((t) => { const u = resolveRel(t.url); return `<div class="thumb-card"><img loading="lazy" src="${u}" alt="${esc(t.label)}" onclick="openLightbox('${esc(u)}')" /><div class="thumb-foot"><span><strong>${esc(t.label)}</strong><br/><span style="color:var(--muted);font-size:11px;">${esc(t.sizeLabel)}</span></span><a class="btn btn-blue" href="${u}" download="${esc(t.name)}">⬇</a></div></div>`; }).join('') || '<div class="empty">Nenhuma thumbnail ainda.</div>';
+    }
+
+    /* ABA 3: CALENDÁRIO */
+    function drawHoras() {
+      const n = Math.max(1, Math.min(12, +document.getElementById('cfgPorDia').value || 1));
+      const cur = [...document.querySelectorAll('.horaIn')].map((i) => i.value);
+      const base = STATE.studio.calendarConfig.horarios || [];
+      document.getElementById('cfgHoras').innerHTML = Array.from({ length: n }, (_, i) => `<input type="time" class="horaIn" value="${cur[i] || base[i] || '12:00'}" style="width:108px;" />`).join('');
+      document.getElementById('calRule').textContent = `${n} / dia`;
+    }
+    function calMath() {
+      const d = +document.getElementById('cfgDias').value || 30, p = +document.getElementById('cfgPorDia').value || 1, f = +document.getElementById('cfgPorFilme').value || 1;
+      document.getElementById('calMath').textContent = `${d * p} clipes · ${Math.ceil(d * p / f)} filmes`;
+    }
+    function renderCalendarStats() {
+      const total = CALENDAR_ITEMS.length;
+      const feito = CALENDAR_ITEMS.filter((x) => x.status === 'POSTADO').length;
+      const ag = total - feito;
+      const pct = total ? Math.round((feito / total) * 100) : 0;
+      const usados = new Set(CALENDAR_ITEMS.map((x) => x.clipId));
+      document.getElementById('calPctBadge').textContent = pct + '%';
+      document.getElementById('calDoneKpi').textContent = `${feito} / ${total}`;
+      document.getElementById('calProgressBar').style.width = pct + '%';
+      document.getElementById('calCntFeito').textContent = `POSTADO: ${feito}`;
+      document.getElementById('calCntProduzido').textContent = `AGENDADO: ${ag}`;
+      document.getElementById('calCntLivres').textContent = `CLIPES LIVRES: ${EPS().filter((e) => !usados.has(e.id)).length}`;
+    }
+    const brKey = (d) => { const [dd, mm, yy] = String(d || '').split('/').map(Number); return (yy || 9999) * 10000 + (mm || 99) * 100 + (dd || 99); };
+    function clipOptions(sel) { return EPS().map((e) => `<option value="${esc(e.id)}" ${e.id === sel ? 'selected' : ''}>${esc(epLabel(e))}</option>`).join(''); }
+    function renderCalendarTable() {
+      renderCalendarStats();
+      const q = (document.getElementById('calSearch').value || '').trim().toLowerCase();
+      const ff = document.getElementById('calFilterFilm').value;
+      const st = document.getElementById('calFilterStatus').value;
+      const rows = CALENDAR_ITEMS.map((item, idx) => ({ item, idx, ep: epById(item.clipId) })).filter(({ item, ep }) => {
+        if (ff && item.film !== ff) return false;
+        if (st && item.status !== st) return false;
+        if (q && !(item.date + ' ' + (ep ? epLabel(ep) : item.title || '')).toLowerCase().includes(q)) return false;
+        return true;
+      });
+      document.getElementById('calVisibleCount').textContent = `${rows.length} exibidos`;
+      let lastDay = null;
+      document.getElementById('calTableBody').innerHTML = rows.map(({ item, idx, ep }) => {
+        const sep = item.date !== lastDay ? `<tr class="cal-day-sep"><td colspan="5">📅 ${esc(item.date)}</td><td>${IS_LOCAL_API ? `<a class="btn" style="padding:4px 8px;font-size:11px;" href="/api/pacote?data=${encodeURIComponent(item.date)}">📦 Pacote</a>` : ''}</td></tr>` : '';
+        lastDay = item.date;
+        const pl = item.platforms || {};
+        return sep + `
+          <tr class="${item.status === 'POSTADO' ? 'postado' : ''}">
+            <td><input type="text" value="${esc(item.date)}" onchange="updateCalField(${idx}, 'date', this.value)" /></td>
+            <td><input type="time" value="${esc(item.time || '12:00')}" onchange="updateCalField(${idx}, 'time', this.value)" /></td>
+            <td><select onchange="updateCalField(${idx}, 'clipId', this.value)">${ep ? '' : '<option>⚠ clipe não encontrado</option>'}${clipOptions(item.clipId)}</select></td>
+            <td style="font-size:12px;white-space:nowrap;">${[['youtube', '▶ YT'], ['tiktok', '♪ TT'], ['instagram', '📷 IG']].map(([k, l]) => `<label style="margin-right:7px;cursor:pointer;"><input type="checkbox" style="width:auto;" ${pl[k] !== false ? 'checked' : ''} onchange="updatePlat(${idx}, '${k}', this.checked)" /> ${l}</label>`).join('')}</td>
+            <td><select onchange="updateCalField(${idx}, 'status', this.value)">${['AGENDADO', 'POSTADO'].map((s) => `<option value="${s}" ${item.status === s ? 'selected' : ''}>${s}</option>`).join('')}</select></td>
+            <td><div style="display:flex;gap:5px;">${ep ? `<button class="btn btn-primary" style="padding:5px 8px;font-size:11px;" onclick="switchTab('videos');selectEpisode('${esc(ep.id)}')">▶ Ver</button>` : ''}<button class="btn" style="padding:5px 8px;font-size:11px;" onclick="removeCalRow(${idx})">🗑</button></div></td>
+          </tr>`;
+      }).join('') || '<tr><td colspan="6" class="empty">Calendário vazio. Use ⚡ Gerar Calendário ou + Adicionar.</td></tr>';
+    }
+    function updateCalField(idx, field, val) {
+      CALENDAR_ITEMS[idx][field] = val;
+      if (field === 'clipId') { const e = epById(val); if (e) { CALENDAR_ITEMS[idx].film = e.film; CALENDAR_ITEMS[idx].title = e.title; } }
+      renderCalendarStats();
+    }
+    function updatePlat(idx, k, v) { CALENDAR_ITEMS[idx].platforms = { ...(CALENDAR_ITEMS[idx].platforms || {}), [k]: v }; }
+    function addCalendarRow() {
+      const e = epById(document.getElementById('newCalClip').value);
+      if (!e) { showToast('Escolha o clipe!'); return; }
+      const d = document.getElementById('newCalDate').value.trim();
+      if (!/^\d{2}\/\d{2}\/\d{4}$/.test(d)) { showToast('Data no formato DD/MM/AAAA'); return; }
+      CALENDAR_ITEMS.push({ id: 'c' + Date.now().toString(36), date: d, time: document.getElementById('newCalTime').value || '12:00', film: e.film, clipId: e.id, title: e.title, platforms: { youtube: true, tiktok: true, instagram: true }, status: 'AGENDADO' });
+      sortCalendar(true); showToast('Adicionado! Clique em 💾 Salvar Alterações.');
+    }
+    function removeCalRow(idx) { CALENDAR_ITEMS.splice(idx, 1); renderCalendarTable(); }
+    function sortCalendar(silent) { CALENDAR_ITEMS.sort((a, b) => brKey(a.date) - brKey(b.date) || String(a.time).localeCompare(String(b.time))); renderCalendarTable(); if (silent !== true) showToast('Ordenado por data!'); }
+    function downloadCalTxt() {
+      const txt = ['# CALENDÁRIO DE POSTAGEM — Clipes de Filmes', '# [STATUS] DD/MM/AAAA HH:MM | Filme | Clipe | Redes', '',
+        ...CALENDAR_ITEMS.map((it) => { const e = epById(it.clipId); const r = Object.entries(it.platforms || {}).filter(([, v]) => v).map(([k]) => k).join('+');
+          return `[${it.status}] ${it.date} ${it.time || ''} | ${e ? e.filmTitle : ''} | ${e ? '#' + String(e.number).padStart(2, '0') + ' ' + e.title : it.title || ''} | ${r}`; }), ''].join('\n');
+      const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type: 'text/plain;charset=utf-8' })); a.download = 'calendario_clipes_de_filmes.txt'; a.click();
+    }
+    function cfgFromForm() {
+      return { inicio: document.getElementById('cfgInicio').value.trim(), dias: +document.getElementById('cfgDias').value, por_dia: +document.getElementById('cfgPorDia').value,
+        por_filme: +document.getElementById('cfgPorFilme').value, modo: document.getElementById('cfgModo').value, horarios: [...document.querySelectorAll('.horaIn')].map((i) => i.value) };
+    }
+    async function saveCalendarAll() {
+      try { await api('/api/save-calendar', { items: CALENDAR_ITEMS, config: cfgFromForm() }); showToast('Calendário salvo no disco!'); await loadData(false); }
+      catch (e) { showToast(e.message); }
+    }
+    async function gerarCal() {
+      if (CALENDAR_ITEMS.some((x) => x.status !== 'POSTADO') && !confirm('Gerar de novo troca o que está AGENDADO nesse período (o que está POSTADO fica). Continuar?')) return;
+      try {
+        const r = await api('/api/generate-calendar', cfgFromForm());
+        const s = r.resumo;
+        showToast(s.faltam ? `${s.preenchidas} de ${s.vagas} vagas preenchidas. Faltam ${s.faltam} clipes (corte mais filmes).` : `Calendário montado: ${s.preenchidas} clipes.`);
+        await loadData(false);
+      } catch (e) { showToast(e.message); }
+    }
+
+    /* ABA 4: SOCIAL */
+    function updateMeter(boxId, cntId, barId, max) {
+      const len = document.getElementById(boxId).value.length;
+      document.getElementById(cntId).textContent = `${len} / ${max}`;
+      if (!barId) { document.getElementById(cntId).style.color = len > max ? 'var(--red)' : 'var(--muted)'; return; }
+      const pct = Math.min(100, (len / max) * 100);
+      const bar = document.getElementById(barId); bar.style.width = pct + '%';
+      bar.className = 'limit-bar' + (len > max ? ' over' : (pct > 85 ? ' warn' : ''));
+    }
+    function refreshSocialMeters() {
+      document.getElementById('baseCharCount').textContent = `${document.getElementById('socialBaseBox').value.length} caracteres`;
+      updateMeter('outYTT', 'cntYTT', null, 100); updateMeter('outYT', 'cntYT', 'barYT', 5000); updateMeter('outTT', 'cntTT', 'barTT', 4000); updateMeter('outIG', 'cntIG', 'barIG', 2200);
+    }
+    function remodelSocial(base, ep) {
+      const clean = (base || '').trim();
+      const arroba = (STATE.studio.channel.arroba || '').trim();
+      const siga = arroba ? `Siga ${arroba} para mais cenas de filmes!` : 'Siga para mais cenas de filmes!';
+      const filme = ep ? `${ep.filmTitle}${ep.year ? ' (' + ep.year + ')' : ''}` : '';
+      const tag = ep ? '#' + ep.filmTitle.normalize('NFD').replace(/[^\w]/g, '').toLowerCase() : '';
+      return {
+        youtube: `${clean}\n\nCena do filme ${filme}.\n${siga}`.slice(0, 5000),
+        tiktok: `🎬 ${clean}\nFilme: ${filme}\n\nQual filme você quer ver aqui amanhã? 👇\n\n#filmes #cenasdefilmes ${tag} #fy #viral`.slice(0, 4000),
+        instagram: `🎬 ${clean}\nFilme: ${filme}\n${siga}\n\n#filmes #cenasdefilmes ${tag} #reelsbrasil #viral`.slice(0, 2200),
+      };
+    }
+    function loadEpisodeIntoSocial(epId) {
+      const ep = epById(epId) || EPS()[0];
+      if (!ep) return;
+      SOCIAL_EP = ep.id;
+      document.getElementById('socialEpSelect').value = ep.id;
+      document.getElementById('socialBaseBox').value = ep.social.base || ep.title;
+      document.getElementById('outYTT').value = ep.social.youtube_title || '';
+      document.getElementById('outYT').value = ep.social.youtube || '';
+      document.getElementById('outTT').value = ep.social.tiktok || '';
+      document.getElementById('outIG').value = ep.social.instagram || '';
+      refreshSocialMeters();
+    }
+    document.getElementById('btnRemodel').addEventListener('click', () => {
+      const out = remodelSocial(document.getElementById('socialBaseBox').value, epById(SOCIAL_EP));
+      document.getElementById('outYT').value = out.youtube; document.getElementById('outTT').value = out.tiktok; document.getElementById('outIG').value = out.instagram;
+      refreshSocialMeters(); showToast('Descrições remodeladas! Clique em 💾 Salvar Versões para guardar.');
+    });
+    ['socialBaseBox', 'outYT', 'outTT', 'outIG'].forEach((id) => document.getElementById(id).addEventListener('input', refreshSocialMeters));
+    async function saveSocial() {
+      try {
+        await api('/api/save-social', { id: SOCIAL_EP, base: document.getElementById('socialBaseBox').value, youtube_title: document.getElementById('outYTT').value,
+          youtube: document.getElementById('outYT').value, tiktok: document.getElementById('outTT').value, instagram: document.getElementById('outIG').value });
+        showToast('Textos salvos!'); await loadData(false); loadEpisodeIntoSocial(SOCIAL_EP);
+      } catch (e) { showToast(e.message); }
+    }
+    async function restoreSocial() {
+      try { await api('/api/save-social', { id: SOCIAL_EP, restaurar: true }); showToast('Voltou ao texto original.'); await loadData(false); loadEpisodeIntoSocial(SOCIAL_EP); }
+      catch (e) { showToast(e.message); }
+    }
+
+    /* ABA 5: IDENTIDADE */
+    document.getElementById('chanDescBox').addEventListener('input', (e) => { document.getElementById('chanDescCount').textContent = `${e.target.value.length} / 1000`; });
+    async function saveChannelDesc() { try { await api('/api/save-channel-description', { description: document.getElementById('chanDescBox').value }); showToast('Descrição salva no disco!'); } catch (e) { showToast(e.message); } }
+    async function saveChannel() {
+      try { await api('/api/save-channel', { name: document.getElementById('inChannelName').value, tagline: document.getElementById('inChannelTagline').value, arroba: document.getElementById('inArroba').value }); showToast('Identidade salva!'); loadData(false); }
+      catch (e) { showToast(e.message); }
+    }
+    function uploadImg(inp, kind) {
+      const f = inp.files[0]; if (!f) return;
+      const rd = new FileReader();
+      rd.onload = async () => { try { await api('/api/save-' + kind, { dataUrl: rd.result }); showToast(kind === 'avatar' ? 'Foto de perfil trocada!' : 'Banner enviado!'); loadData(false); } catch (e) { showToast(e.message); } };
+      rd.readAsDataURL(f);
+    }
+    function setImg(el, info) {
+      if (info) { const u = resolveRel(info.url); el.innerHTML = `<img src="${u}?v=${info.mtime}" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;" onclick="openLightbox('${u}')" />`; }
+    }
+
+    function renderAll() {
+      const { studio } = STATE;
+      const ch = studio.channel || {};
+      if (!IS_LOCAL_API) {
+        document.querySelectorAll('[data-local-only]').forEach((el) => { el.style.display = 'none'; });
+        document.getElementById('libPill').title = 'Versão do site: só consulta. Edite no studio do PC.';
+      }
+      const nm = ch.name || 'Clipes de Filmes';
+      const parts = nm.split(' ');
+      document.getElementById('brandTitle').innerHTML = parts.length === 3 ? `${esc(parts[0])} <span>${esc(parts[1])}</span> ${esc(parts[2])}` : esc(nm);
+      document.getElementById('brandSub').textContent = 'CENTRAL VISUAL DO CANAL · ' + (ch.tagline || '');
+      document.title = nm + ' — Central Visual do Canal';
+      [document.getElementById('navAvatar'), document.getElementById('brandAvatarSq'), document.getElementById('brandAvatarCirc')].forEach((el) => setImg(el, ch.avatar));
+      document.getElementById('avatarMeta').textContent = ch.avatar ? `${ch.avatar.name} · ${ch.avatar.sizeLabel} (limite YouTube: 4 MB)` : 'Sem foto ainda — clique em ⬆ Trocar';
+      if (ch.banner) {
+        const bu = resolveRel(ch.banner.url);
+        document.getElementById('bannerStage').innerHTML = `<img src="${bu}?v=${ch.banner.mtime}" onclick="openLightbox('${bu}')" />`;
+        const dl = document.getElementById('dlBanner'); dl.href = bu; dl.style.display = ''; dl.download = ch.banner.name;
+      }
+      document.getElementById('inChannelName').value = nm;
+      document.getElementById('inChannelTagline').value = ch.tagline || '';
+      document.getElementById('inArroba').value = ch.arroba || '';
+      document.getElementById('chanDescBox').value = ch.description || '';
+      document.getElementById('chanDescCount').textContent = `${(ch.description || '').length} / 1000`;
+
+      const films = studio.films || [];
+      const fOpts = (all) => `<option value="">${all}</option>` + films.map((f) => `<option value="${esc(f.slug)}">${esc(f.title)}${f.year ? ' (' + f.year + ')' : ''}</option>`).join('');
+      ['filmFilter', 'thFilm', 'calFilterFilm'].forEach((id) => { const el = document.getElementById(id); const v = el.value; el.innerHTML = fOpts('Todos os filmes'); el.value = v; });
+      document.getElementById('libPill').textContent = `${EPS().length} clipes · ${films.length} filme(s)`;
+      document.getElementById('filmsCount').textContent = String(films.length);
+      document.getElementById('filmsList').innerHTML = films.map((f) => `<li><strong>${esc(f.title)}</strong>${f.year ? ' (' + f.year + ')' : ''}${f.originalTitle ? ` <span style="color:var(--muted);">· ${esc(f.originalTitle)}</span>` : ''}<br/><span style="color:var(--muted);font-size:12px;">${f.clips} clipes${f.importado ? ' · cortado pelo Antigravity' : ''}</span></li>`).join('') || '<li>Nenhum filme ainda.</li>';
+      document.getElementById('paletteGrid').innerHTML = films.filter((f) => f.accent).map((f) => `
+        <div class="swatch" onclick="copyText('${esc(f.accent)}', 'Cor ${esc(f.accent)} copiada!')"><div class="swatch-top" style="background:${esc(f.accent)};"></div>
+        <div class="swatch-body"><strong>${esc(f.title)}</strong><code>${esc(f.accent)}</code></div></div>`).join('') || '<div style="color:var(--muted);font-size:13px;">Cada filme mostra aqui a cor das letras dos seus clipes.</div>';
+      document.getElementById('rulesList').innerHTML = RULES.map((r, i) => `<li><span class="pill pill-yellow" style="margin-right:6px;">${i + 1}</span>${esc(r)}</li>`).join('');
+
+      CALENDAR_ITEMS = JSON.parse(JSON.stringify(studio.calendar || []));
+      const cfg = studio.calendarConfig || {};
+      const t = new Date(); t.setDate(t.getDate() + 1);
+      document.getElementById('cfgInicio').value = cfg.inicio || t.toLocaleDateString('pt-BR');
+      document.getElementById('cfgDias').value = cfg.dias || 30;
+      document.getElementById('cfgPorDia').value = cfg.por_dia || 4;
+      document.getElementById('cfgPorFilme').value = cfg.por_filme || 4;
+      document.getElementById('cfgModo').value = cfg.modo || 'misturar';
+      document.getElementById('cfgHoras').innerHTML = '';
+      drawHoras(); calMath();
+      document.getElementById('newCalClip').innerHTML = clipOptions('');
+      document.getElementById('newCalDate').value = document.getElementById('newCalDate').value || t.toLocaleDateString('pt-BR');
+      renderCalendarTable();
+
+      const eps = EPS();
+      if (!ACTIVE_EP_ID || !epById(ACTIVE_EP_ID)) ACTIVE_EP_ID = eps.length ? eps[0].id : null;
+      selectEpisode(ACTIVE_EP_ID);
+      renderThumbGallery();
+      document.getElementById('socialEpSelect').innerHTML = eps.map((e) => `<option value="${esc(e.id)}">${esc(epLabel(e))}</option>`).join('');
+      if (eps.length) loadEpisodeIntoSocial(SOCIAL_EP && epById(SOCIAL_EP) ? SOCIAL_EP : eps[0].id);
+    }
+
+    async function loadData(bust = false) {
+      try { STATE = await api('/api/data' + (bust ? '?t=' + Date.now() : '')); }
+      catch (e) { document.getElementById('epDetail').innerHTML = `<div class="empty">Não consegui ler a biblioteca: ${esc(e.message)}</div>`; return; }
+      renderAll();
+      if (bust) showToast('Biblioteca atualizada!');
+    }
+    loadData(false);
+  </script>
+</body>
+</html>

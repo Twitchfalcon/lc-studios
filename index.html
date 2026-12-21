@@ -437,6 +437,7 @@
     .studio-card.ldf { border-top: 3px solid var(--gold); }
     .studio-card.c2  { border-top: 3px solid var(--coral); }
     .studio-card.fnl { border-top: 3px solid #1f6feb; }
+    .studio-card.cdf { border-top: 3px solid #e53945; }
     .studio-card.future {
       border: 1.5px dashed var(--border-strong);
       background: rgba(17, 17, 22, 0.45);
@@ -856,6 +857,11 @@
         Fatos na Lousa
         <span class="tab-pill" id="pillFnlCount">—</span>
       </button>
+      <button class="lc-tab" data-view="clipes-de-filmes">
+        <span class="tab-dot" style="background:#e53945;"></span>
+        Clipes de Filmes
+        <span class="tab-pill" id="pillCdfCount">—</span>
+      </button>
     </nav>
 
     <div class="lc-actions">
@@ -1091,6 +1097,49 @@
                 <button class="lc-btn blue" onclick="switchView('fatosnalousa')">Abrir Estúdio →</button>
               </div>
             </article>
+
+            <!-- CARD 4: CLIPES DE FILMES -->
+            <article class="studio-card cdf">
+              <div class="studio-top">
+                <div class="studio-id">
+                  <div id="cdfAvatarWrap" class="studio-avatar" style="display:grid;place-items:center;font-size:24px;background:#1b1b20;">🎬</div>
+                  <div>
+                    <div class="studio-name">Clipes de Filmes</div>
+                    <div class="studio-niche">Cortes de Filmes · 9:16 com legenda PT-BR</div>
+                  </div>
+                </div>
+                <span class="badge gold">Novo</span>
+              </div>
+
+              <div class="mini-stats">
+                <div class="mini-stat">
+                  <strong id="cdfVideos">—</strong>
+                  <span>Clipes prontos</span>
+                </div>
+                <div class="mini-stat">
+                  <strong id="cdfFilms">—</strong>
+                  <span>Filmes cortados</span>
+                </div>
+                <div class="mini-stat">
+                  <strong id="cdfCalendar">—</strong>
+                  <span>Agendados</span>
+                </div>
+              </div>
+
+              <div>
+                <div style="font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);margin-bottom:7px;letter-spacing:0.06em;">MAIS VIRAIS</div>
+                <div class="recent-list" id="cdfRecent"></div>
+              </div>
+
+              <div class="studio-foot">
+                <div class="platforms">
+                  <span class="plat-tag">Shorts</span>
+                  <span class="plat-tag">Reels</span>
+                  <span class="plat-tag">TikTok</span>
+                </div>
+                <button class="lc-btn coral" onclick="switchView('clipes-de-filmes')">Abrir Estúdio →</button>
+              </div>
+            </article>
           </div>
 
           <!-- LC STUDIOS INFO: COMPARATIVE & ANALYTICS -->
@@ -1173,6 +1222,18 @@
       ></iframe>
     </section>
 
+    <!-- VIEW 5: CLIPES DE FILMES (ISOLATED STUDIO #4) -->
+    <section class="lc-view" id="view-clipes-de-filmes">
+      <iframe
+        id="frame-clipes-de-filmes"
+        class="studio-frame"
+        data-src="./studios/clipes-de-filmes/index.html"
+        src="about:blank"
+        title="Clipes de Filmes Studio"
+        allow="clipboard-write; fullscreen"
+      ></iframe>
+    </section>
+
     <!-- VIEW 4: FATOSNALOUSA (ISOLATED STUDIO #3) -->
     <section class="lc-view" id="view-fatosnalousa">
       <iframe
@@ -1191,7 +1252,32 @@
       'linhas-de-fronteira': './studios/linhas-de-fronteira/index.html',
       'fatos-em-papel': './studios/fatos-em-papel/index.html',
       'fatosnalousa': './studios/fatosnalousa/index.html',
+      'clipes-de-filmes': './studios/clipes-de-filmes/index.html',
     };
+
+    // Card do Clipes de Filmes: lê os dados do próprio studio (não depende do lc_info.json do bot)
+    async function loadCdfCard() {
+      try {
+        const r = await fetch('./studios/clipes-de-filmes/data/studio_data.json?t=' + Date.now());
+        if (!r.ok) return;
+        const d = await r.json();
+        const eps = d.episodes || [];
+        const fmt = (s) => { s = Math.round(Number(s) || 0); return Math.floor(s / 60) + 'm ' + String(s % 60).padStart(2, '0') + 's'; };
+        const e = (x) => String(x ?? '').replace(/[&<>"']/g, (m) => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
+        document.getElementById('cdfVideos').textContent = String(eps.length);
+        document.getElementById('cdfFilms').textContent = String((d.films || []).length);
+        document.getElementById('cdfCalendar').textContent = String((d.calendar || []).filter((c) => c.status !== 'POSTADO').length);
+        document.getElementById('pillCdfCount').textContent = eps.length + ' clipes';
+        const av = d.channel && d.channel.avatar;
+        if (av && av.url) document.getElementById('cdfAvatarWrap').innerHTML = `<img src="./studios/clipes-de-filmes/${av.url.replace(/^\.\//, '')}" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;" alt="Clipes de Filmes" />`;
+        document.getElementById('cdfRecent').innerHTML = eps.slice().sort((a, b) => (b.score || 0) - (a.score || 0)).slice(0, 3).map((ep) => `
+          <div class="recent-item">
+            <span class="r-title">${e(ep.title)}</span>
+            <span class="r-meta">${fmt(ep.duration_s)} · viral ${e(ep.score)}</span>
+          </div>`).join('') || '<div class="recent-item"><span class="r-title">Nenhum clipe listado</span></div>';
+      } catch {}
+    }
+    loadCdfCard();
 
     function switchView(viewId) {
       document.querySelectorAll('.lc-tab').forEach((btn) => {
