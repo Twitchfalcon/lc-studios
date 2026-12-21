@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-20T21:27:59",
-  "updatedAtLabel": "20/12/2026 às 21:27",
+  "updatedAt": "2026-12-20T21:50:22",
+  "updatedAtLabel": "20/12/2026 às 21:50",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-20T21:49:49",
-    "nextSyncLabel": "21:49",
+    "nextSyncAt": "2026-12-20T22:19:19",
+    "nextSyncLabel": "22:19",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,7 +17,7 @@
     "analyticsWorker": "https://lc-studios-analytics-worker.infraestrutura-b1a.workers.dev"
   },
   "socialTotals": {
-    "views": 48775,
+    "views": 48808,
     "followers": 165,
     "likes": 2186,
     "comments": 23,
@@ -39,10 +39,10 @@
       "queueLabel": "35/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "20/12/2026 às 21:27",
+        "collectedAt": "20/12/2026 às 21:49",
         "totals": {
           "followers": 113,
-          "views": 20515,
+          "views": 20548,
           "likes": 1039,
           "comments": 10,
           "posts": 62,
@@ -57,7 +57,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 24,
-            "views": 7025,
+            "views": 7030,
             "likes": 270,
             "comments": 0,
             "posts": 35,
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "20/12/2026 21:26",
-            "apiOkAt": "2026-12-20T21:27:29"
+            "syncedAt": "20/12/2026 21:49",
+            "apiOkAt": "2026-12-20T21:49:55"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,7 +127,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 73,
-            "views": 11839,
+            "views": 11867,
             "likes": 627,
             "comments": 4,
             "posts": 18,
@@ -136,7 +136,7 @@
                 "id": "18197380183395122",
                 "title": "📍 No início do século XIII, as estepes da Mongólia eram fragmentadas por tribos nômades em",
                 "publishedAt": "2026-12-05",
-                "views": 1446,
+                "views": 1447,
                 "likes": 92,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DgjSPnuBRZR/"
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "20/12/2026 21:26",
-            "apiOkAt": "2026-12-20T21:27:29",
+            "syncedAt": "20/12/2026 21:49",
+            "apiOkAt": "2026-12-20T21:49:55",
             "publicCheck": {
               "followers": 57,
               "likes": null,
               "posts": 18,
               "views": null,
-              "checkedAt": "20/12/2026 21:27"
+              "checkedAt": "20/12/2026 21:50"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "20/12/2026 21:27",
-            "apiOkAt": "2026-12-20T21:27:29",
+            "syncedAt": "20/12/2026 21:49",
+            "apiOkAt": "2026-12-20T21:49:55",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "20/12/2026 21:27"
+              "checkedAt": "20/12/2026 21:50"
             }
           }
         }
@@ -332,7 +332,7 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "20/12/2026 às 21:27",
+        "collectedAt": "20/12/2026 às 21:49",
         "totals": {
           "followers": 40,
           "views": 25933,
@@ -410,8 +410,8 @@
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
               }
             ],
-            "syncedAt": "20/12/2026 21:27",
-            "apiOkAt": "2026-12-20T21:27:29"
+            "syncedAt": "20/12/2026 21:49",
+            "apiOkAt": "2026-12-20T21:49:55"
           },
           "instagram": {
             "platform": "instagram",
@@ -481,14 +481,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "20/12/2026 21:27",
-            "apiOkAt": "2026-12-20T21:27:29",
+            "syncedAt": "20/12/2026 21:49",
+            "apiOkAt": "2026-12-20T21:49:55",
             "publicCheck": {
               "followers": 4,
               "likes": null,
               "posts": 11,
               "views": null,
-              "checkedAt": "20/12/2026 21:27"
+              "checkedAt": "20/12/2026 21:50"
             }
           },
           "tiktok": {
@@ -535,14 +535,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "20/12/2026 21:27",
-            "apiOkAt": "2026-12-20T21:27:29",
+            "syncedAt": "20/12/2026 21:49",
+            "apiOkAt": "2026-12-20T21:49:55",
             "publicCheck": {
               "followers": 2,
               "likes": 42,
               "posts": 3,
               "views": null,
-              "checkedAt": "20/12/2026 21:27"
+              "checkedAt": "20/12/2026 21:50"
             }
           }
         }
@@ -600,7 +600,7 @@
       "queueTotal": 21,
       "queueLabel": "9/21 dez (1/dia)",
       "social": {
-        "collectedAt": "20/12/2026 às 21:27",
+        "collectedAt": "20/12/2026 às 21:49",
         "totals": {
           "followers": 12,
           "views": 2327,
@@ -685,8 +685,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "20/12/2026 21:27",
-            "apiOkAt": "2026-12-20T21:27:29"
+            "syncedAt": "20/12/2026 21:49",
+            "apiOkAt": "2026-12-20T21:49:55"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -712,8 +712,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "20/12/2026 21:27",
-            "apiOkAt": "2026-12-20T21:27:29"
+            "syncedAt": "20/12/2026 21:49",
+            "apiOkAt": "2026-12-20T21:49:55"
           }
         }
       },
