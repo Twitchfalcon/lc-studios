@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-22T15:50:44",
-  "updatedAtLabel": "22/12/2026 às 15:50",
+  "updatedAt": "2026-12-22T16:20:26",
+  "updatedAtLabel": "22/12/2026 às 16:20",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-22T16:19:19",
-    "nextSyncLabel": "16:19",
+    "nextSyncAt": "2026-12-22T16:49:49",
+    "nextSyncLabel": "16:49",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 67103,
-    "followers": 233,
-    "likes": 2830,
+    "views": 67294,
+    "followers": 234,
+    "likes": 2838,
     "comments": 27,
     "onlineApis": 10
   },
@@ -39,11 +39,11 @@
       "queueLabel": "37/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "22/12/2026 às 15:49",
+        "collectedAt": "22/12/2026 às 16:19",
         "totals": {
-          "followers": 149,
-          "views": 25060,
-          "likes": 1272,
+          "followers": 150,
+          "views": 25191,
+          "likes": 1278,
           "comments": 11,
           "posts": 66,
           "onlineCount": 3,
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "22/12/2026 15:49",
-            "apiOkAt": "2026-12-22T15:50:12"
+            "syncedAt": "22/12/2026 16:19",
+            "apiOkAt": "2026-12-22T16:20:00"
           },
           "instagram": {
             "platform": "instagram",
@@ -126,9 +126,9 @@
             "statusLabel": "API Online",
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
-            "followers": 100,
-            "views": 14985,
-            "likes": 826,
+            "followers": 101,
+            "views": 15116,
+            "likes": 832,
             "comments": 5,
             "posts": 20,
             "topContent": [
@@ -136,7 +136,7 @@
                 "id": "17977749147194086",
                 "title": "🗺️ 1. Guerra Russo-Japonesa (1904-1905)",
                 "publishedAt": "2026-12-21",
-                "views": 1669,
+                "views": 1670,
                 "likes": 110,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhNbderS8Zr/"
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "22/12/2026 15:49",
-            "apiOkAt": "2026-12-22T15:50:12",
+            "syncedAt": "22/12/2026 16:19",
+            "apiOkAt": "2026-12-22T16:20:00",
             "publicCheck": {
               "followers": 86,
               "likes": null,
               "posts": 20,
               "views": null,
-              "checkedAt": "22/12/2026 15:50"
+              "checkedAt": "22/12/2026 16:20"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "22/12/2026 15:49",
-            "apiOkAt": "2026-12-22T15:50:12",
+            "syncedAt": "22/12/2026 16:19",
+            "apiOkAt": "2026-12-22T16:20:00",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "22/12/2026 15:50"
+              "checkedAt": "22/12/2026 16:20"
             }
           }
         }
@@ -332,7 +332,7 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "22/12/2026 às 15:50",
+        "collectedAt": "22/12/2026 às 16:19",
         "totals": {
           "followers": 47,
           "views": 29406,
@@ -410,8 +410,8 @@
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
               }
             ],
-            "syncedAt": "22/12/2026 15:49",
-            "apiOkAt": "2026-12-22T15:50:12"
+            "syncedAt": "22/12/2026 16:19",
+            "apiOkAt": "2026-12-22T16:20:00"
           },
           "instagram": {
             "platform": "instagram",
@@ -481,14 +481,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "22/12/2026 15:49",
-            "apiOkAt": "2026-12-22T15:50:12",
+            "syncedAt": "22/12/2026 16:19",
+            "apiOkAt": "2026-12-22T16:20:00",
             "publicCheck": {
               "followers": 4,
               "likes": null,
               "posts": 13,
               "views": null,
-              "checkedAt": "22/12/2026 15:50"
+              "checkedAt": "22/12/2026 16:20"
             }
           },
           "tiktok": {
@@ -535,14 +535,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "22/12/2026 15:50",
-            "apiOkAt": "2026-12-22T15:50:12",
+            "syncedAt": "22/12/2026 16:19",
+            "apiOkAt": "2026-12-22T16:20:00",
             "publicCheck": {
               "followers": 2,
               "likes": 43,
               "posts": 3,
               "views": null,
-              "checkedAt": "22/12/2026 15:50"
+              "checkedAt": "22/12/2026 16:20"
             }
           }
         }
@@ -600,7 +600,7 @@
       "queueTotal": 21,
       "queueLabel": "11/21 dez (1/dia)",
       "social": {
-        "collectedAt": "22/12/2026 às 15:50",
+        "collectedAt": "22/12/2026 às 16:19",
         "totals": {
           "followers": 35,
           "views": 12416,
@@ -678,8 +678,8 @@
                 "url": "https://www.youtube.com/watch?v=zy6Dcr9huBM"
               }
             ],
-            "syncedAt": "22/12/2026 15:50",
-            "apiOkAt": "2026-12-22T15:50:12"
+            "syncedAt": "22/12/2026 16:19",
+            "apiOkAt": "2026-12-22T16:20:00"
           },
           "instagram": {
             "platform": "instagram",
@@ -749,8 +749,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "22/12/2026 15:50",
-            "apiOkAt": "2026-12-22T15:50:12"
+            "syncedAt": "22/12/2026 16:19",
+            "apiOkAt": "2026-12-22T16:20:00"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -776,8 +776,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "22/12/2026 15:50",
-            "apiOkAt": "2026-12-22T15:50:12"
+            "syncedAt": "22/12/2026 16:19",
+            "apiOkAt": "2026-12-22T16:20:00"
           }
         }
       },
@@ -834,11 +834,11 @@
       "queueTotal": 48,
       "queueLabel": "3 pastas · 48 clipes",
       "social": {
-        "collectedAt": "22/12/2026 às 15:50",
+        "collectedAt": "22/12/2026 às 16:20",
         "totals": {
           "followers": 2,
-          "views": 221,
-          "likes": 6,
+          "views": 281,
+          "likes": 8,
           "comments": 0,
           "posts": 1,
           "onlineCount": 1,
@@ -852,8 +852,8 @@
             "accountName": "Poltrona Nove",
             "handle": "@poltronanove",
             "followers": 2,
-            "views": 221,
-            "likes": 6,
+            "views": 281,
+            "likes": 8,
             "comments": 0,
             "posts": 1,
             "topContent": [
@@ -861,14 +861,14 @@
                 "id": "pjQu1q5NYLs",
                 "title": "O Justiceiro pergunta a Deus onde está a justiça #shorts  #ojusticeiro  #frankcastle",
                 "publishedAt": "2026-12-22",
-                "views": 221,
-                "likes": 6,
+                "views": 281,
+                "likes": 8,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=pjQu1q5NYLs"
               }
             ],
-            "syncedAt": "22/12/2026 15:50",
-            "apiOkAt": "2026-12-22T15:50:12"
+            "syncedAt": "22/12/2026 16:20",
+            "apiOkAt": "2026-12-22T16:20:00"
           },
           "instagram": {
             "platform": "instagram",
