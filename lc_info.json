@@ -1,23 +1,25 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-22T13:08:38",
-  "updatedAtLabel": "22/12/2026 às 13:08",
+  "updatedAt": "2026-12-22T13:20:22",
+  "updatedAtLabel": "22/12/2026 às 13:20",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-22T13:38:38",
-    "nextSyncLabel": "13:38"
+    "nextSyncAt": "2026-12-22T13:49:49",
+    "nextSyncLabel": "13:49",
+    "lastTrigger": "agendado",
+    "onDemand": true
   },
   "infra": {
     "supabaseRef": "conectado",
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 66125,
+    "views": 66228,
     "followers": 225,
-    "likes": 2784,
+    "likes": 2787,
     "comments": 26,
     "onlineApis": 10
   },
@@ -37,11 +39,11 @@
       "queueLabel": "37/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "22/12/2026 às 13:08",
+        "collectedAt": "22/12/2026 às 13:19",
         "totals": {
           "followers": 141,
-          "views": 24309,
-          "likes": 1231,
+          "views": 24362,
+          "likes": 1232,
           "comments": 10,
           "posts": 66,
           "onlineCount": 3,
@@ -55,7 +57,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 31,
-            "views": 8219,
+            "views": 8239,
             "likes": 304,
             "comments": 0,
             "posts": 37,
@@ -73,7 +75,7 @@
                 "id": "cwMkwpzrxNY",
                 "title": "Guerra do Golfo (1990-1991) #shorts #GuerraDoGolfo #Historia",
                 "publishedAt": "2026-12-22",
-                "views": 909,
+                "views": 929,
                 "likes": 25,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=cwMkwpzrxNY"
@@ -115,7 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "22/12/2026 13:08"
+            "syncedAt": "22/12/2026 13:19",
+            "apiOkAt": "2026-12-22T13:19:56"
           },
           "instagram": {
             "platform": "instagram",
@@ -124,8 +127,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 94,
-            "views": 14436,
-            "likes": 785,
+            "views": 14469,
+            "likes": 786,
             "comments": 4,
             "posts": 20,
             "topContent": [
@@ -185,7 +188,15 @@
               }
             ],
             "note": "",
-            "syncedAt": "22/12/2026 13:08"
+            "syncedAt": "22/12/2026 13:19",
+            "apiOkAt": "2026-12-22T13:19:56",
+            "publicCheck": {
+              "followers": 86,
+              "likes": null,
+              "posts": 20,
+              "views": null,
+              "checkedAt": "22/12/2026 13:20"
+            }
           },
           "tiktok": {
             "platform": "tiktok",
@@ -261,7 +272,15 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "22/12/2026 13:08"
+            "syncedAt": "22/12/2026 13:19",
+            "apiOkAt": "2026-12-22T13:19:56",
+            "publicCheck": {
+              "followers": 16,
+              "likes": 142,
+              "posts": 9,
+              "views": null,
+              "checkedAt": "22/12/2026 13:20"
+            }
           }
         }
       },
@@ -313,10 +332,10 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "22/12/2026 às 13:08",
+        "collectedAt": "22/12/2026 às 13:19",
         "totals": {
           "followers": 47,
-          "views": 29395,
+          "views": 29398,
           "likes": 1135,
           "comments": 13,
           "posts": 29,
@@ -331,7 +350,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 41,
-            "views": 18416,
+            "views": 18419,
             "likes": 437,
             "comments": 8,
             "posts": 13,
@@ -391,7 +410,8 @@
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
               }
             ],
-            "syncedAt": "22/12/2026 13:08"
+            "syncedAt": "22/12/2026 13:19",
+            "apiOkAt": "2026-12-22T13:19:56"
           },
           "instagram": {
             "platform": "instagram",
@@ -461,7 +481,15 @@
               }
             ],
             "note": "",
-            "syncedAt": "22/12/2026 13:08"
+            "syncedAt": "22/12/2026 13:19",
+            "apiOkAt": "2026-12-22T13:19:56",
+            "publicCheck": {
+              "followers": 4,
+              "likes": null,
+              "posts": 13,
+              "views": null,
+              "checkedAt": "22/12/2026 13:20"
+            }
           },
           "tiktok": {
             "platform": "tiktok",
@@ -507,7 +535,15 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "22/12/2026 13:08"
+            "syncedAt": "22/12/2026 13:19",
+            "apiOkAt": "2026-12-22T13:19:56",
+            "publicCheck": {
+              "followers": 2,
+              "likes": 43,
+              "posts": 3,
+              "views": null,
+              "checkedAt": "22/12/2026 13:20"
+            }
           }
         }
       },
@@ -564,7 +600,7 @@
       "queueTotal": 21,
       "queueLabel": "11/21 dez (1/dia)",
       "social": {
-        "collectedAt": "22/12/2026 às 13:08",
+        "collectedAt": "22/12/2026 às 13:19",
         "totals": {
           "followers": 35,
           "views": 12402,
@@ -642,7 +678,8 @@
                 "url": "https://www.youtube.com/watch?v=zy6Dcr9huBM"
               }
             ],
-            "syncedAt": "22/12/2026 13:08"
+            "syncedAt": "22/12/2026 13:19",
+            "apiOkAt": "2026-12-22T13:19:56"
           },
           "instagram": {
             "platform": "instagram",
@@ -712,7 +749,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "22/12/2026 13:08"
+            "syncedAt": "22/12/2026 13:19",
+            "apiOkAt": "2026-12-22T13:19:56"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -738,7 +776,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "22/12/2026 13:08"
+            "syncedAt": "22/12/2026 13:19",
+            "apiOkAt": "2026-12-22T13:19:56"
           }
         }
       },
@@ -795,11 +834,11 @@
       "queueTotal": 48,
       "queueLabel": "3 pastas · 48 clipes",
       "social": {
-        "collectedAt": "22/12/2026 às 13:08",
+        "collectedAt": "22/12/2026 às 13:19",
         "totals": {
           "followers": 2,
-          "views": 19,
-          "likes": 1,
+          "views": 66,
+          "likes": 3,
           "comments": 0,
           "posts": 1,
           "onlineCount": 1,
@@ -813,8 +852,8 @@
             "accountName": "Poltrona Nove",
             "handle": "@poltronanove",
             "followers": 2,
-            "views": 19,
-            "likes": 1,
+            "views": 66,
+            "likes": 3,
             "comments": 0,
             "posts": 1,
             "topContent": [
@@ -822,13 +861,14 @@
                 "id": "pjQu1q5NYLs",
                 "title": "O Justiceiro pergunta a Deus onde está a justiça #shorts  #ojusticeiro  #frankcastle",
                 "publishedAt": "2026-12-22",
-                "views": 19,
-                "likes": 1,
+                "views": 66,
+                "likes": 3,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=pjQu1q5NYLs"
               }
             ],
-            "syncedAt": "22/12/2026 13:08"
+            "syncedAt": "22/12/2026 13:19",
+            "apiOkAt": "2026-12-22T13:19:56"
           },
           "instagram": {
             "platform": "instagram",
