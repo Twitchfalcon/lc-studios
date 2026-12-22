@@ -1,0 +1,2410 @@
+{
+  "id": "guerra_do_golfo",
+  "title": "Guerra do Golfo (1990-1991)",
+  "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+  "duration": 104.25,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitles": {
+    "enabled": true
+  },
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#F5F0E4",
+    "land": "#E3DAC4",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "Agosto de 1990. Em Bagdá, Saddam Hussein acusava o vizinho de roubar seu petróleo. Na madrugada do dia 2, seus tanques desceram para o sul, passaram por Basra e tomaram o Kuwait em poucas horas. Para Saddam, era uma disputa de fronteira. Para o mundo, era uma crise global: um ditador sentado sobre um quinto do petróleo do planeta, com tanques na porta da Arábia Saudita. Dali, a ameaça olhou para o sul. Riad pediu socorro, e os Estados Unidos reuniram 35 países. Pelo Estreito de Ormuz, porta-aviões subiram até Dhahran; pelo Mar Vermelho, tropas desembarcaram em Jeddah. Até Egito e Síria entraram. Era o Escudo do Deserto. Em 17 de janeiro de 1991, o escudo virou tempestade. Das bases sauditas, caças voaram para o norte e incendiaram o céu de Bagdá. Do oeste iraquiano, Saddam revidou: mísseis Scud cruzaram a Jordânia e caíram sobre Israel. Em 24 de fevereiro, de volta à fronteira saudita, a armadilha começou a se fechar. Perto de Rafha, blindados avançaram pelo deserto iraquiano e giraram para leste, rumo a Basra. Ao mesmo tempo, outra coluna cruzou o Kuwait direto para a capital. Na Cidade do Kuwait, os iraquianos fugiram para o norte pela estrada de Basra, que virou a Rodovia da Morte. Para trás, deixaram mais de seiscentos poços de petróleo em chamas. Em 28 de fevereiro, veio o cessar-fogo. O Kuwait estava livre, mas Saddam seguiu no poder em Bagdá, e as tropas americanas ficaram no Golfo. Doze anos depois, elas voltariam. A guerra terrestre durou cem horas; suas consequências, décadas. Siga o canal para mais grandes guerras explicadas no mapa.",
+    "provider": "elevenlabs",
+    "voice": "RJeuT9DsnIXyxLZG6HuV",
+    "voiceName": "Brian - Clear, Natural & Educational",
+    "model": "eleven_v4",
+    "language": "pt",
+    "speed": 1.06,
+    "stability": 0.48,
+    "similarity": 0.8,
+    "style": 0.18,
+    "rate": "+6%",
+    "pitch": "-2Hz",
+    "leadIn": 0.65,
+    "autoDuration": true,
+    "segments": [
+      {
+        "id": "cap1_estopim",
+        "start": 0.65,
+        "rate": "+6%",
+        "text": "Agosto de 1990. Em Bagdá, Saddam Hussein acusava o vizinho de roubar seu petróleo. Na madrugada do dia 2, seus tanques desceram para o sul, passaram por Basra e tomaram o Kuwait em poucas horas."
+      },
+      {
+        "id": "cap2_virada",
+        "gapBefore": 0.55,
+        "rate": "+6%",
+        "text": "Para Saddam, era uma disputa de fronteira. Para o mundo, era uma crise global: um ditador sentado sobre um quinto do petróleo do planeta, com tanques na porta da Arábia Saudita."
+      },
+      {
+        "id": "cap3_escudo",
+        "gapBefore": 0.55,
+        "rate": "+6%",
+        "text": "Dali, a ameaça olhou para o sul. Riad pediu socorro, e os Estados Unidos reuniram 35 países. Pelo Estreito de Ormuz, porta-aviões subiram até Dhahran; pelo Mar Vermelho, tropas desembarcaram em Jeddah. Até Egito e Síria entraram. Era o Escudo do Deserto."
+      },
+      {
+        "id": "cap4_tempestade",
+        "gapBefore": 0.55,
+        "rate": "+6%",
+        "text": "Em 17 de janeiro de 1991, o escudo virou tempestade. Das bases sauditas, caças voaram para o norte e incendiaram o céu de Bagdá. Do oeste iraquiano, Saddam revidou: mísseis Scud cruzaram a Jordânia e caíram sobre Israel."
+      },
+      {
+        "id": "cap5_ofensiva",
+        "gapBefore": 0.55,
+        "rate": "+6%",
+        "text": "Em 24 de fevereiro, de volta à fronteira saudita, a armadilha começou a se fechar. Perto de Rafha, blindados avançaram pelo deserto iraquiano e giraram para leste, rumo a Basra. Ao mesmo tempo, outra coluna cruzou o Kuwait direto para a capital."
+      },
+      {
+        "id": "cap6_impacto",
+        "gapBefore": 0.55,
+        "rate": "+6%",
+        "text": "Na Cidade do Kuwait, os iraquianos fugiram para o norte pela estrada de Basra, que virou a Rodovia da Morte. Para trás, deixaram mais de seiscentos poços de petróleo em chamas."
+      },
+      {
+        "id": "cap7_conclusao",
+        "gapBefore": 0.6,
+        "rate": "+6%",
+        "text": "Em 28 de fevereiro, veio o cessar-fogo. O Kuwait estava livre, mas Saddam seguiu no poder em Bagdá, e as tropas americanas ficaram no Golfo. Doze anos depois, elas voltariam. A guerra terrestre durou cem horas; suas consequências, décadas. Siga o canal para mais grandes guerras explicadas no mapa."
+      }
+    ],
+    "audioFile": "assets/audio/guerra_do_golfo_narration.mp3",
+    "mixAudioFile": "assets/audio/guerra_do_golfo_mix.mp3",
+    "voiceEnd": 101.103,
+    "wordTimings": [
+      {
+        "word": "Agosto",
+        "start": 0.65,
+        "end": 1.103
+      },
+      {
+        "word": "de",
+        "start": 1.178,
+        "end": 1.254
+      },
+      {
+        "word": "1990",
+        "start": 1.405,
+        "end": 3.065
+      },
+      {
+        "word": "Em",
+        "start": 3.103,
+        "end": 3.141
+      },
+      {
+        "word": "Bagdá",
+        "start": 3.216,
+        "end": 3.82
+      },
+      {
+        "word": "Saddam",
+        "start": 3.895,
+        "end": 4.122
+      },
+      {
+        "word": "Hussein",
+        "start": 4.197,
+        "end": 4.499
+      },
+      {
+        "word": "acusava",
+        "start": 4.65,
+        "end": 4.952
+      },
+      {
+        "word": "o",
+        "start": 4.99,
+        "end": 5.027
+      },
+      {
+        "word": "vizinho",
+        "start": 5.141,
+        "end": 5.48
+      },
+      {
+        "word": "de",
+        "start": 5.518,
+        "end": 5.556
+      },
+      {
+        "word": "roubar",
+        "start": 5.631,
+        "end": 5.933
+      },
+      {
+        "word": "seu",
+        "start": 6.008,
+        "end": 6.122
+      },
+      {
+        "word": "petróleo",
+        "start": 6.159,
+        "end": 6.99
+      },
+      {
+        "word": "Na",
+        "start": 7.027,
+        "end": 7.065
+      },
+      {
+        "word": "madrugada",
+        "start": 7.141,
+        "end": 7.593
+      },
+      {
+        "word": "do",
+        "start": 7.631,
+        "end": 7.669
+      },
+      {
+        "word": "dia",
+        "start": 7.744,
+        "end": 7.895
+      },
+      {
+        "word": "2",
+        "start": 7.971,
+        "end": 8.424
+      },
+      {
+        "word": "seus",
+        "start": 8.499,
+        "end": 8.65
+      },
+      {
+        "word": "tanques",
+        "start": 8.725,
+        "end": 9.027
+      },
+      {
+        "word": "desceram",
+        "start": 9.141,
+        "end": 9.405
+      },
+      {
+        "word": "para",
+        "start": 9.48,
+        "end": 9.556
+      },
+      {
+        "word": "o",
+        "start": 9.593,
+        "end": 9.631
+      },
+      {
+        "word": "sul",
+        "start": 9.707,
+        "end": 10.159
+      },
+      {
+        "word": "passaram",
+        "start": 10.273,
+        "end": 10.612
+      },
+      {
+        "word": "por",
+        "start": 10.65,
+        "end": 10.688
+      },
+      {
+        "word": "Basra",
+        "start": 10.763,
+        "end": 11.141
+      },
+      {
+        "word": "e",
+        "start": 11.292,
+        "end": 11.367
+      },
+      {
+        "word": "tomaram",
+        "start": 11.442,
+        "end": 11.744
+      },
+      {
+        "word": "o",
+        "start": 11.782,
+        "end": 11.82
+      },
+      {
+        "word": "Kuwait",
+        "start": 11.895,
+        "end": 12.273
+      },
+      {
+        "word": "em",
+        "start": 12.386,
+        "end": 12.499
+      },
+      {
+        "word": "poucas",
+        "start": 12.525,
+        "end": 12.801
+      },
+      {
+        "word": "horas",
+        "start": 12.876,
+        "end": 13.405
+      },
+      {
+        "word": "Para",
+        "start": 13.631,
+        "end": 13.707
+      },
+      {
+        "word": "Saddam",
+        "start": 13.782,
+        "end": 14.386
+      },
+      {
+        "word": "era",
+        "start": 14.461,
+        "end": 14.537
+      },
+      {
+        "word": "uma",
+        "start": 14.575,
+        "end": 14.612
+      },
+      {
+        "word": "disputa",
+        "start": 14.688,
+        "end": 15.027
+      },
+      {
+        "word": "de",
+        "start": 15.065,
+        "end": 15.141
+      },
+      {
+        "word": "fronteira",
+        "start": 15.254,
+        "end": 16.046
+      },
+      {
+        "word": "Para",
+        "start": 16.122,
+        "end": 16.197
+      },
+      {
+        "word": "o",
+        "start": 16.235,
+        "end": 16.273
+      },
+      {
+        "word": "mundo",
+        "start": 16.348,
+        "end": 16.876
+      },
+      {
+        "word": "era",
+        "start": 16.952,
+        "end": 17.027
+      },
+      {
+        "word": "uma",
+        "start": 17.103,
+        "end": 17.178
+      },
+      {
+        "word": "crise",
+        "start": 17.254,
+        "end": 17.556
+      },
+      {
+        "word": "global",
+        "start": 17.631,
+        "end": 18.461
+      },
+      {
+        "word": "um",
+        "start": 18.499,
+        "end": 18.537
+      },
+      {
+        "word": "ditador",
+        "start": 18.612,
+        "end": 19.065
+      },
+      {
+        "word": "sentado",
+        "start": 19.141,
+        "end": 19.593
+      },
+      {
+        "word": "sobre",
+        "start": 19.669,
+        "end": 19.82
+      },
+      {
+        "word": "um",
+        "start": 19.895,
+        "end": 19.971
+      },
+      {
+        "word": "quinto",
+        "start": 20.122,
+        "end": 20.348
+      },
+      {
+        "word": "do",
+        "start": 20.424,
+        "end": 20.461
+      },
+      {
+        "word": "petróleo",
+        "start": 20.499,
+        "end": 20.952
+      },
+      {
+        "word": "do",
+        "start": 20.99,
+        "end": 21.027
+      },
+      {
+        "word": "planeta",
+        "start": 21.141,
+        "end": 21.707
+      },
+      {
+        "word": "com",
+        "start": 21.782,
+        "end": 21.858
+      },
+      {
+        "word": "tanques",
+        "start": 22.008,
+        "end": 22.31
+      },
+      {
+        "word": "na",
+        "start": 22.386,
+        "end": 22.461
+      },
+      {
+        "word": "porta",
+        "start": 22.612,
+        "end": 22.876
+      },
+      {
+        "word": "da",
+        "start": 22.914,
+        "end": 22.952
+      },
+      {
+        "word": "Arábia",
+        "start": 22.99,
+        "end": 23.216
+      },
+      {
+        "word": "Saudita",
+        "start": 23.292,
+        "end": 23.82
+      },
+      {
+        "word": "Dali",
+        "start": 24.197,
+        "end": 24.801
+      },
+      {
+        "word": "a",
+        "start": 24.876,
+        "end": 24.914
+      },
+      {
+        "word": "ameaça",
+        "start": 24.952,
+        "end": 25.405
+      },
+      {
+        "word": "olhou",
+        "start": 25.48,
+        "end": 25.707
+      },
+      {
+        "word": "para",
+        "start": 25.782,
+        "end": 25.858
+      },
+      {
+        "word": "o",
+        "start": 25.895,
+        "end": 25.933
+      },
+      {
+        "word": "sul",
+        "start": 26.008,
+        "end": 26.424
+      },
+      {
+        "word": "Riad",
+        "start": 26.612,
+        "end": 26.99
+      },
+      {
+        "word": "pediu",
+        "start": 27.065,
+        "end": 27.292
+      },
+      {
+        "word": "socorro",
+        "start": 27.367,
+        "end": 28.046
+      },
+      {
+        "word": "e",
+        "start": 28.084,
+        "end": 28.122
+      },
+      {
+        "word": "os",
+        "start": 28.159,
+        "end": 28.197
+      },
+      {
+        "word": "Estados",
+        "start": 28.273,
+        "end": 28.575
+      },
+      {
+        "word": "Unidos",
+        "start": 28.65,
+        "end": 28.952
+      },
+      {
+        "word": "reuniram",
+        "start": 29.027,
+        "end": 29.405
+      },
+      {
+        "word": "35",
+        "start": 29.556,
+        "end": 29.782
+      },
+      {
+        "word": "países",
+        "start": 29.858,
+        "end": 30.876
+      },
+      {
+        "word": "Pelo",
+        "start": 31.065,
+        "end": 31.216
+      },
+      {
+        "word": "Estreito",
+        "start": 31.292,
+        "end": 31.593
+      },
+      {
+        "word": "de",
+        "start": 31.631,
+        "end": 31.669
+      },
+      {
+        "word": "Ormuz",
+        "start": 31.782,
+        "end": 32.273
+      },
+      {
+        "word": "porta-aviões",
+        "start": 32.386,
+        "end": 32.876
+      },
+      {
+        "word": "subiram",
+        "start": 32.952,
+        "end": 33.329
+      },
+      {
+        "word": "até",
+        "start": 33.405,
+        "end": 33.518
+      },
+      {
+        "word": "Dhahran",
+        "start": 33.556,
+        "end": 34.235
+      },
+      {
+        "word": "pelo",
+        "start": 34.273,
+        "end": 34.386
+      },
+      {
+        "word": "Mar",
+        "start": 34.461,
+        "end": 34.537
+      },
+      {
+        "word": "Vermelho",
+        "start": 34.612,
+        "end": 35.292
+      },
+      {
+        "word": "tropas",
+        "start": 35.367,
+        "end": 35.669
+      },
+      {
+        "word": "desembarcaram",
+        "start": 35.744,
+        "end": 36.348
+      },
+      {
+        "word": "em",
+        "start": 36.386,
+        "end": 36.424
+      },
+      {
+        "word": "Jeddah",
+        "start": 36.461,
+        "end": 36.876
+      },
+      {
+        "word": "Até",
+        "start": 37.178,
+        "end": 37.48
+      },
+      {
+        "word": "Egito",
+        "start": 37.593,
+        "end": 37.933
+      },
+      {
+        "word": "e",
+        "start": 37.971,
+        "end": 38.008
+      },
+      {
+        "word": "Síria",
+        "start": 38.159,
+        "end": 38.386
+      },
+      {
+        "word": "entraram",
+        "start": 38.499,
+        "end": 38.914
+      },
+      {
+        "word": "Era",
+        "start": 39.216,
+        "end": 39.367
+      },
+      {
+        "word": "o",
+        "start": 39.405,
+        "end": 39.442
+      },
+      {
+        "word": "Escudo",
+        "start": 39.593,
+        "end": 39.971
+      },
+      {
+        "word": "do",
+        "start": 40.046,
+        "end": 40.084
+      },
+      {
+        "word": "Deserto",
+        "start": 40.122,
+        "end": 40.725
+      },
+      {
+        "word": "Em",
+        "start": 41.103,
+        "end": 41.178
+      },
+      {
+        "word": "17",
+        "start": 41.254,
+        "end": 41.631
+      },
+      {
+        "word": "de",
+        "start": 41.782,
+        "end": 41.82
+      },
+      {
+        "word": "janeiro",
+        "start": 41.858,
+        "end": 42.159
+      },
+      {
+        "word": "de",
+        "start": 42.235,
+        "end": 42.31
+      },
+      {
+        "word": "1991",
+        "start": 42.386,
+        "end": 44.046
+      },
+      {
+        "word": "o",
+        "start": 44.084,
+        "end": 44.122
+      },
+      {
+        "word": "escudo",
+        "start": 44.235,
+        "end": 44.575
+      },
+      {
+        "word": "virou",
+        "start": 44.65,
+        "end": 44.801
+      },
+      {
+        "word": "tempestade",
+        "start": 44.952,
+        "end": 45.707
+      },
+      {
+        "word": "Das",
+        "start": 46.084,
+        "end": 46.235
+      },
+      {
+        "word": "bases",
+        "start": 46.31,
+        "end": 46.537
+      },
+      {
+        "word": "sauditas",
+        "start": 46.575,
+        "end": 47.292
+      },
+      {
+        "word": "caças",
+        "start": 47.405,
+        "end": 47.669
+      },
+      {
+        "word": "voaram",
+        "start": 47.744,
+        "end": 48.046
+      },
+      {
+        "word": "para",
+        "start": 48.122,
+        "end": 48.197
+      },
+      {
+        "word": "o",
+        "start": 48.223,
+        "end": 48.247
+      },
+      {
+        "word": "norte",
+        "start": 48.273,
+        "end": 48.65
+      },
+      {
+        "word": "e",
+        "start": 48.725,
+        "end": 48.801
+      },
+      {
+        "word": "incendiaram",
+        "start": 48.914,
+        "end": 49.48
+      },
+      {
+        "word": "o",
+        "start": 49.556,
+        "end": 49.631
+      },
+      {
+        "word": "céu",
+        "start": 49.707,
+        "end": 49.858
+      },
+      {
+        "word": "de",
+        "start": 49.933,
+        "end": 50.008
+      },
+      {
+        "word": "Bagdá",
+        "start": 50.084,
+        "end": 50.575
+      },
+      {
+        "word": "Do",
+        "start": 50.763,
+        "end": 50.914
+      },
+      {
+        "word": "oeste",
+        "start": 50.952,
+        "end": 51.216
+      },
+      {
+        "word": "iraquiano",
+        "start": 51.292,
+        "end": 51.895
+      },
+      {
+        "word": "Saddam",
+        "start": 51.971,
+        "end": 52.273
+      },
+      {
+        "word": "revidou",
+        "start": 52.348,
+        "end": 53.027
+      },
+      {
+        "word": "mísseis",
+        "start": 53.103,
+        "end": 53.405
+      },
+      {
+        "word": "Scud",
+        "start": 53.48,
+        "end": 53.933
+      },
+      {
+        "word": "cruzaram",
+        "start": 53.971,
+        "end": 54.386
+      },
+      {
+        "word": "a",
+        "start": 54.424,
+        "end": 54.461
+      },
+      {
+        "word": "Jordânia",
+        "start": 54.537,
+        "end": 54.99
+      },
+      {
+        "word": "e",
+        "start": 55.141,
+        "end": 55.216
+      },
+      {
+        "word": "caíram",
+        "start": 55.292,
+        "end": 55.669
+      },
+      {
+        "word": "sobre",
+        "start": 55.744,
+        "end": 55.895
+      },
+      {
+        "word": "Israel",
+        "start": 56.122,
+        "end": 56.537
+      },
+      {
+        "word": "Em",
+        "start": 56.725,
+        "end": 56.876
+      },
+      {
+        "word": "24",
+        "start": 56.914,
+        "end": 57.027
+      },
+      {
+        "word": "de",
+        "start": 57.103,
+        "end": 57.556
+      },
+      {
+        "word": "fevereiro",
+        "start": 57.631,
+        "end": 58.235
+      },
+      {
+        "word": "de",
+        "start": 58.31,
+        "end": 58.386
+      },
+      {
+        "word": "volta",
+        "start": 58.461,
+        "end": 58.65
+      },
+      {
+        "word": "à",
+        "start": 58.688,
+        "end": 58.725
+      },
+      {
+        "word": "fronteira",
+        "start": 58.763,
+        "end": 59.065
+      },
+      {
+        "word": "saudita",
+        "start": 59.141,
+        "end": 59.82
+      },
+      {
+        "word": "a",
+        "start": 59.895,
+        "end": 59.933
+      },
+      {
+        "word": "armadilha",
+        "start": 59.971,
+        "end": 60.424
+      },
+      {
+        "word": "começou",
+        "start": 60.499,
+        "end": 60.952
+      },
+      {
+        "word": "a",
+        "start": 60.99,
+        "end": 61.027
+      },
+      {
+        "word": "se",
+        "start": 61.065,
+        "end": 61.103
+      },
+      {
+        "word": "fechar",
+        "start": 61.178,
+        "end": 61.744
+      },
+      {
+        "word": "Perto",
+        "start": 61.933,
+        "end": 62.159
+      },
+      {
+        "word": "de",
+        "start": 62.235,
+        "end": 62.273
+      },
+      {
+        "word": "Rafha",
+        "start": 62.31,
+        "end": 62.839
+      },
+      {
+        "word": "blindados",
+        "start": 62.914,
+        "end": 63.367
+      },
+      {
+        "word": "avançaram",
+        "start": 63.442,
+        "end": 63.895
+      },
+      {
+        "word": "pelo",
+        "start": 63.971,
+        "end": 64.122
+      },
+      {
+        "word": "deserto",
+        "start": 64.197,
+        "end": 64.499
+      },
+      {
+        "word": "iraquiano",
+        "start": 64.575,
+        "end": 65.027
+      },
+      {
+        "word": "e",
+        "start": 65.178,
+        "end": 65.216
+      },
+      {
+        "word": "giraram",
+        "start": 65.254,
+        "end": 65.631
+      },
+      {
+        "word": "para",
+        "start": 65.707,
+        "end": 65.782
+      },
+      {
+        "word": "leste",
+        "start": 65.858,
+        "end": 66.386
+      },
+      {
+        "word": "rumo",
+        "start": 66.461,
+        "end": 66.65
+      },
+      {
+        "word": "a",
+        "start": 66.688,
+        "end": 66.763
+      },
+      {
+        "word": "Basra",
+        "start": 66.876,
+        "end": 67.329
+      },
+      {
+        "word": "Ao",
+        "start": 67.518,
+        "end": 67.593
+      },
+      {
+        "word": "mesmo",
+        "start": 67.669,
+        "end": 67.82
+      },
+      {
+        "word": "tempo",
+        "start": 67.895,
+        "end": 68.424
+      },
+      {
+        "word": "outra",
+        "start": 68.499,
+        "end": 68.725
+      },
+      {
+        "word": "coluna",
+        "start": 68.801,
+        "end": 69.103
+      },
+      {
+        "word": "cruzou",
+        "start": 69.178,
+        "end": 69.48
+      },
+      {
+        "word": "o",
+        "start": 69.518,
+        "end": 69.556
+      },
+      {
+        "word": "Kuwait",
+        "start": 69.631,
+        "end": 70.008
+      },
+      {
+        "word": "direto",
+        "start": 70.084,
+        "end": 70.461
+      },
+      {
+        "word": "para",
+        "start": 70.537,
+        "end": 70.612
+      },
+      {
+        "word": "a",
+        "start": 70.65,
+        "end": 70.688
+      },
+      {
+        "word": "capital",
+        "start": 70.763,
+        "end": 71.329
+      },
+      {
+        "word": "Na",
+        "start": 71.518,
+        "end": 71.593
+      },
+      {
+        "word": "Cidade",
+        "start": 71.631,
+        "end": 71.895
+      },
+      {
+        "word": "do",
+        "start": 71.971,
+        "end": 72.008
+      },
+      {
+        "word": "Kuwait",
+        "start": 72.046,
+        "end": 72.575
+      },
+      {
+        "word": "os",
+        "start": 72.65,
+        "end": 72.725
+      },
+      {
+        "word": "iraquianos",
+        "start": 72.801,
+        "end": 73.178
+      },
+      {
+        "word": "fugiram",
+        "start": 73.254,
+        "end": 73.631
+      },
+      {
+        "word": "para",
+        "start": 73.707,
+        "end": 73.782
+      },
+      {
+        "word": "o",
+        "start": 73.82,
+        "end": 73.858
+      },
+      {
+        "word": "norte",
+        "start": 73.895,
+        "end": 74.159
+      },
+      {
+        "word": "pela",
+        "start": 74.197,
+        "end": 74.31
+      },
+      {
+        "word": "estrada",
+        "start": 74.386,
+        "end": 74.688
+      },
+      {
+        "word": "de",
+        "start": 74.763,
+        "end": 74.839
+      },
+      {
+        "word": "Basra",
+        "start": 74.914,
+        "end": 75.442
+      },
+      {
+        "word": "que",
+        "start": 75.48,
+        "end": 75.518
+      },
+      {
+        "word": "virou",
+        "start": 75.593,
+        "end": 75.82
+      },
+      {
+        "word": "a",
+        "start": 75.858,
+        "end": 75.895
+      },
+      {
+        "word": "Rodovia",
+        "start": 75.971,
+        "end": 76.499
+      },
+      {
+        "word": "da",
+        "start": 76.537,
+        "end": 76.575
+      },
+      {
+        "word": "Morte",
+        "start": 76.725,
+        "end": 77.254
+      },
+      {
+        "word": "Para",
+        "start": 77.405,
+        "end": 77.631
+      },
+      {
+        "word": "trás",
+        "start": 77.707,
+        "end": 78.159
+      },
+      {
+        "word": "deixaram",
+        "start": 78.235,
+        "end": 78.612
+      },
+      {
+        "word": "mais",
+        "start": 78.688,
+        "end": 78.839
+      },
+      {
+        "word": "de",
+        "start": 78.914,
+        "end": 78.99
+      },
+      {
+        "word": "seiscentos",
+        "start": 79.065,
+        "end": 79.669
+      },
+      {
+        "word": "poços",
+        "start": 79.82,
+        "end": 80.122
+      },
+      {
+        "word": "de",
+        "start": 80.197,
+        "end": 80.235
+      },
+      {
+        "word": "petróleo",
+        "start": 80.273,
+        "end": 80.725
+      },
+      {
+        "word": "em",
+        "start": 80.763,
+        "end": 80.801
+      },
+      {
+        "word": "chamas",
+        "start": 80.876,
+        "end": 81.518
+      },
+      {
+        "word": "Em",
+        "start": 81.707,
+        "end": 81.858
+      },
+      {
+        "word": "28",
+        "start": 81.933,
+        "end": 82.31
+      },
+      {
+        "word": "de",
+        "start": 82.386,
+        "end": 82.424
+      },
+      {
+        "word": "fevereiro",
+        "start": 82.461,
+        "end": 83.216
+      },
+      {
+        "word": "veio",
+        "start": 83.292,
+        "end": 83.518
+      },
+      {
+        "word": "o",
+        "start": 83.556,
+        "end": 83.593
+      },
+      {
+        "word": "cessar-fogo",
+        "start": 83.707,
+        "end": 84.65
+      },
+      {
+        "word": "O",
+        "start": 84.688,
+        "end": 84.725
+      },
+      {
+        "word": "Kuwait",
+        "start": 84.801,
+        "end": 85.103
+      },
+      {
+        "word": "estava",
+        "start": 85.178,
+        "end": 85.405
+      },
+      {
+        "word": "livre",
+        "start": 85.48,
+        "end": 86.008
+      },
+      {
+        "word": "mas",
+        "start": 86.084,
+        "end": 86.159
+      },
+      {
+        "word": "Saddam",
+        "start": 86.235,
+        "end": 86.612
+      },
+      {
+        "word": "seguiu",
+        "start": 86.725,
+        "end": 86.99
+      },
+      {
+        "word": "no",
+        "start": 87.027,
+        "end": 87.065
+      },
+      {
+        "word": "poder",
+        "start": 87.141,
+        "end": 87.442
+      },
+      {
+        "word": "em",
+        "start": 87.48,
+        "end": 87.518
+      },
+      {
+        "word": "Bagdá",
+        "start": 87.593,
+        "end": 88.197
+      },
+      {
+        "word": "e",
+        "start": 88.273,
+        "end": 88.31
+      },
+      {
+        "word": "as",
+        "start": 88.348,
+        "end": 88.424
+      },
+      {
+        "word": "tropas",
+        "start": 88.499,
+        "end": 88.725
+      },
+      {
+        "word": "americanas",
+        "start": 88.801,
+        "end": 89.405
+      },
+      {
+        "word": "ficaram",
+        "start": 89.518,
+        "end": 89.858
+      },
+      {
+        "word": "no",
+        "start": 89.895,
+        "end": 89.933
+      },
+      {
+        "word": "Golfo",
+        "start": 90.008,
+        "end": 90.688
+      },
+      {
+        "word": "Doze",
+        "start": 90.763,
+        "end": 90.99
+      },
+      {
+        "word": "anos",
+        "start": 91.065,
+        "end": 91.292
+      },
+      {
+        "word": "depois",
+        "start": 91.367,
+        "end": 92.046
+      },
+      {
+        "word": "elas",
+        "start": 92.159,
+        "end": 92.273
+      },
+      {
+        "word": "voltariam",
+        "start": 92.348,
+        "end": 93.254
+      },
+      {
+        "word": "A",
+        "start": 93.292,
+        "end": 93.329
+      },
+      {
+        "word": "guerra",
+        "start": 93.405,
+        "end": 93.556
+      },
+      {
+        "word": "terrestre",
+        "start": 93.631,
+        "end": 94.159
+      },
+      {
+        "word": "durou",
+        "start": 94.235,
+        "end": 94.537
+      },
+      {
+        "word": "cem",
+        "start": 94.612,
+        "end": 94.763
+      },
+      {
+        "word": "horas",
+        "start": 94.839,
+        "end": 95.518
+      },
+      {
+        "word": "suas",
+        "start": 95.593,
+        "end": 95.744
+      },
+      {
+        "word": "consequências",
+        "start": 95.82,
+        "end": 96.876
+      },
+      {
+        "word": "décadas",
+        "start": 96.914,
+        "end": 97.707
+      },
+      {
+        "word": "Siga",
+        "start": 97.933,
+        "end": 98.159
+      },
+      {
+        "word": "o",
+        "start": 98.197,
+        "end": 98.235
+      },
+      {
+        "word": "canal",
+        "start": 98.31,
+        "end": 98.537
+      },
+      {
+        "word": "para",
+        "start": 98.612,
+        "end": 98.839
+      },
+      {
+        "word": "mais",
+        "start": 98.876,
+        "end": 99.141
+      },
+      {
+        "word": "grandes",
+        "start": 99.254,
+        "end": 99.518
+      },
+      {
+        "word": "guerras",
+        "start": 99.593,
+        "end": 99.895
+      },
+      {
+        "word": "explicadas",
+        "start": 99.971,
+        "end": 100.499
+      },
+      {
+        "word": "no",
+        "start": 100.537,
+        "end": 100.575
+      },
+      {
+        "word": "mapa",
+        "start": 100.688,
+        "end": 101.178
+      }
+    ],
+    "segmentBounds": [
+      {
+        "id": "cap1_estopim",
+        "start": 0.65,
+        "speechStart": 0.65,
+        "speechEnd": 13.405,
+        "end": 13.545
+      },
+      {
+        "id": "cap2_virada",
+        "start": 13.551,
+        "speechStart": 13.631,
+        "speechEnd": 23.82,
+        "end": 23.96
+      },
+      {
+        "id": "cap3_escudo",
+        "start": 24.117,
+        "speechStart": 24.197,
+        "speechEnd": 40.725,
+        "end": 40.865
+      },
+      {
+        "id": "cap4_tempestade",
+        "start": 41.023,
+        "speechStart": 41.103,
+        "speechEnd": 56.537,
+        "end": 56.677
+      },
+      {
+        "id": "cap5_ofensiva",
+        "start": 56.677,
+        "speechStart": 56.725,
+        "speechEnd": 71.329,
+        "end": 71.469
+      },
+      {
+        "id": "cap6_impacto",
+        "start": 71.469,
+        "speechStart": 71.518,
+        "speechEnd": 81.518,
+        "end": 81.658
+      },
+      {
+        "id": "cap7_conclusao",
+        "start": 81.658,
+        "speechStart": 81.707,
+        "speechEnd": 101.178,
+        "end": 101.318
+      }
+    ]
+  },
+  "assets": {
+    "portraitCutout": "assets/saddam_hussein_cutout.png",
+    "portraitScale": 0.78,
+    "documentStamp": "ONU · RES. 678",
+    "documentTitle": "Resolução 678 da ONU",
+    "documentExcerpt": "Autoriza os Estados-membros a usar todos os meios necessários caso o Iraque não se retire completamente do Kuwait até 15 de janeiro de 1991.",
+    "documentMeta": "Nova York · 29 de novembro de 1990"
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 13.55,
+      "atlasHeader": "ATLAS DO GOLFO PÉRSICO · 1990",
+      "regionLabel": "IRAQUE · KUWAIT",
+      "coordinates": "29°22′N 47°59′E",
+      "bigYear": "1990",
+      "yearAppearAt": 1.41,
+      "caption": "2 de agosto: o Iraque invade o Kuwait",
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "02 AGO 1990",
+          "headline": "INVASÃO DO KUWAIT",
+          "sub": "Tanques iraquianos tomam a capital em poucas horas",
+          "at": "cap1_estopim",
+          "phase": [
+            0.2,
+            0.94
+          ],
+          "x": 540,
+          "y": 385,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "start": 13.55,
+      "end": 24.12,
+      "initialTag": "O PRETEXTO",
+      "initialName": "DISPUTA DE FRONTEIRA",
+      "finalName": "CRISE GLOBAL",
+      "transformAt": 17.1,
+      "highlightAt": 17.63,
+      "roleTag": "SADDAM HUSSEIN · PRESIDENTE DO IRAQUE"
+    },
+    "act3": {
+      "start": 24.12,
+      "end": 104.25,
+      "mapHeader": "GOLFO PÉRSICO · 1990–1991",
+      "mapTitle": "A GUERRA DO GOLFO",
+      "legendAttacker": "Iraque",
+      "legendTerritory": "Alvos e áreas ocupadas",
+      "legendRoutes": "Ofensivas terrestres",
+      "legendDashed": "Reforços navais, ataques aéreos e mísseis",
+      "endCardAt": 93.4,
+      "holdSeconds": 2.6,
+      "finalTitle": "100 HORAS, DÉCADAS DE CONSEQUÊNCIAS",
+      "finalSubtitle": "Kuwait libertado · Consequências por décadas",
+      "endDocStamp": "ONU · RES. 687",
+      "endDocTitle": "Termos do cessar-fogo",
+      "endDocExcerpt": "O Iraque deverá aceitar a destruição, remoção ou neutralização de suas armas químicas e biológicas e de seus mísseis com alcance superior a 150 km.",
+      "endDocMeta": "Nova York · 3 de abril de 1991",
+      "yearStart": 1990,
+      "yearEnd": 1991,
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "AGO 1990 · OPERAÇÃO",
+          "headline": "ESCUDO DO DESERTO",
+          "sub": "Coalizão de 35 países se reúne na Arábia Saudita",
+          "at": "cap3_escudo",
+          "phase": [
+            0.3,
+            0.98
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        },
+        {
+          "style": "note",
+          "kicker": "17 JAN 1991",
+          "headline": "TEMPESTADE NO DESERTO",
+          "sub": "Mais de 100 mil missões aéreas em 42 dias",
+          "at": "cap4_tempestade",
+          "phase": [
+            0.15,
+            0.62
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": 0.012
+        },
+        {
+          "style": "note",
+          "kicker": "24 FEV 1991",
+          "headline": "O GANCHO DE ESQUERDA",
+          "sub": "Blindados contornam o Kuwait pelo deserto iraquiano",
+          "at": "cap5_ofensiva",
+          "phase": [
+            0.35,
+            0.78
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        },
+        {
+          "style": "stat",
+          "kicker": "KUWAIT · FEV 1991",
+          "headline": "+600 POÇOS EM CHAMAS",
+          "sub": "Fumaça negra cobriu o Golfo por meses",
+          "at": "cap6_impacto",
+          "phase": [
+            0.68,
+            1.0
+          ],
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        },
+        {
+          "style": "note",
+          "kicker": "1991 → 2003",
+          "headline": "DOZE ANOS DEPOIS",
+          "sub": "EUA invadem o Iraque e derrubam Saddam",
+          "at": "cap7_conclusao",
+          "phase": [
+            0.44,
+            0.6
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        }
+      ]
+    }
+  },
+  "map": {
+    "focusCountry": "Kuwait",
+    "projection": {
+      "minLon": 30,
+      "maxLon": 58,
+      "minLat": 18,
+      "maxLat": 38
+    },
+    "focusPoint": {
+      "lon": 47.98,
+      "lat": 29.37
+    },
+    "camera": {
+      "startLon": 44.36,
+      "startLat": 33.31,
+      "startZoom": 4.2,
+      "focusZoom": 2.4,
+      "act3StartLon": 47.6,
+      "act3StartLat": 28.6,
+      "act3StartZoom": 1.3,
+      "endLon": 44.0,
+      "endLat": 29.0,
+      "endZoom": 0.6
+    },
+    "geoJourney": [
+      "Bagdá",
+      "Basra",
+      "Cidade do Kuwait",
+      "Riad",
+      "Estreito de Ormuz",
+      "Dhahran",
+      "Mar Vermelho / Jeddah",
+      "Egito e Síria",
+      "Bagdá (bombardeio)",
+      "Oeste do Iraque",
+      "Israel",
+      "Rafha",
+      "Deserto iraquiano rumo a Basra",
+      "Cidade do Kuwait",
+      "Rodovia da Morte até Basra",
+      "Golfo Pérsico (visão geral)"
+    ],
+    "mountainBelts": [
+      {
+        "lon": 48.5,
+        "lat": 32.0,
+        "rx": 110,
+        "ry": 22,
+        "rot": -0.6,
+        "label": "Montes Zagros"
+      },
+      {
+        "lon": 36.5,
+        "lat": 37.4,
+        "rx": 70,
+        "ry": 14,
+        "rot": 0.1,
+        "label": "Montes Tauro"
+      },
+      {
+        "lon": 40.5,
+        "lat": 22.5,
+        "rx": 90,
+        "ry": 14,
+        "rot": -1.0,
+        "label": "Montes Hejaz"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "Golfo Pérsico",
+        "lon": 51.3,
+        "lat": 27.4,
+        "size": 16,
+        "italic": true
+      },
+      {
+        "text": "Mar Vermelho",
+        "lon": 38.2,
+        "lat": 21.2,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "Mar Mediterrâneo",
+        "lon": 32.5,
+        "lat": 34.0,
+        "size": 15,
+        "italic": true
+      },
+      {
+        "text": "Estreito de Ormuz",
+        "lon": 56.2,
+        "lat": 26.9,
+        "size": 12,
+        "italic": true
+      },
+      {
+        "text": "Rio Eufrates",
+        "lon": 42.6,
+        "lat": 34.0,
+        "size": 12,
+        "italic": true
+      },
+      {
+        "text": "Rio Tigre",
+        "lon": 45.8,
+        "lat": 33.2,
+        "size": 12,
+        "italic": true
+      },
+      {
+        "text": "Deserto Arábico",
+        "lon": 45.0,
+        "lat": 23.5,
+        "size": 14,
+        "italic": false
+      },
+      {
+        "text": "Deserto Sírio",
+        "lon": 39.5,
+        "lat": 31.5,
+        "size": 13,
+        "italic": false
+      }
+    ],
+    "territories": [
+      {
+        "id": "t_iraque",
+        "label": "Iraque",
+        "year": "1990",
+        "role": "attacker",
+        "revealDir": "fade",
+        "countries": [
+          "Iraq"
+        ],
+        "at": "cap1_estopim",
+        "phase": [
+          0.08,
+          0.4
+        ]
+      },
+      {
+        "id": "t_kuwait_invadido",
+        "label": "Kuwait ocupado",
+        "year": "1990",
+        "role": "attacked",
+        "revealDir": "south",
+        "countries": [
+          "Kuwait"
+        ],
+        "at": "cap1_estopim",
+        "phase": [
+          0.82,
+          1.0
+        ]
+      },
+      {
+        "id": "t_arabia_saudita",
+        "label": "Arábia Saudita",
+        "year": "1990",
+        "role": "allied",
+        "revealDir": "fade",
+        "countries": [
+          "Saudi Arabia"
+        ],
+        "at": "cap3_escudo",
+        "phase": [
+          0.15,
+          0.42
+        ]
+      },
+      {
+        "id": "t_golfo_coalizao",
+        "label": "Aliados do Golfo",
+        "year": "1990",
+        "role": "allied",
+        "revealDir": "west",
+        "countries": [
+          "Qatar",
+          "Bahrain",
+          "United Arab Emirates",
+          "Oman"
+        ],
+        "at": "cap3_escudo",
+        "phase": [
+          0.5,
+          0.7
+        ]
+      },
+      {
+        "id": "t_egito_siria",
+        "label": "Egito e Síria",
+        "year": "1990",
+        "role": "allied",
+        "revealDir": "fade",
+        "countries": [
+          "Egypt",
+          "Syria"
+        ],
+        "at": "cap3_escudo",
+        "phase": [
+          0.82,
+          0.98
+        ]
+      },
+      {
+        "id": "t_israel",
+        "label": "Israel · Scuds",
+        "year": "1991",
+        "role": "attacked",
+        "revealDir": "west",
+        "countries": [
+          "Israel"
+        ],
+        "at": "cap4_tempestade",
+        "phase": [
+          0.9,
+          1.0
+        ]
+      },
+      {
+        "id": "t_kuwait_libertado",
+        "label": "Kuwait libertado",
+        "year": "1991",
+        "role": "allied",
+        "revealDir": "north",
+        "countries": [
+          "Kuwait"
+        ],
+        "at": "cap5_ofensiva",
+        "phase": [
+          0.9,
+          1.0
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "r_invasao",
+        "label": "Invasão iraquiana",
+        "style": "solid",
+        "points": [
+          [
+            44.36,
+            33.31
+          ],
+          [
+            45.2,
+            32.5
+          ],
+          [
+            46.2,
+            31.6
+          ],
+          [
+            47.2,
+            30.9
+          ],
+          [
+            47.7,
+            30.45
+          ],
+          [
+            47.85,
+            29.9
+          ],
+          [
+            47.98,
+            29.37
+          ]
+        ],
+        "at": "cap1_estopim",
+        "phase": [
+          0.55,
+          0.9
+        ]
+      },
+      {
+        "id": "r_ormuz",
+        "label": "Frota pelo Golfo",
+        "style": "dashed",
+        "points": [
+          [
+            56.8,
+            25.9
+          ],
+          [
+            55.6,
+            26.4
+          ],
+          [
+            54.2,
+            26.5
+          ],
+          [
+            52.6,
+            26.8
+          ],
+          [
+            51.2,
+            26.7
+          ],
+          [
+            50.15,
+            26.35
+          ]
+        ],
+        "at": "cap3_escudo",
+        "phase": [
+          0.45,
+          0.6
+        ]
+      },
+      {
+        "id": "r_mar_vermelho",
+        "label": "Tropas pelo Mar Vermelho",
+        "style": "dashed",
+        "points": [
+          [
+            32.6,
+            29.9
+          ],
+          [
+            33.6,
+            28.0
+          ],
+          [
+            35.2,
+            26.3
+          ],
+          [
+            36.9,
+            24.2
+          ],
+          [
+            38.3,
+            22.6
+          ],
+          [
+            39.17,
+            21.5
+          ]
+        ],
+        "at": "cap3_escudo",
+        "phase": [
+          0.64,
+          0.79
+        ]
+      },
+      {
+        "id": "r_bombardeio",
+        "label": "Campanha aérea",
+        "style": "dashed",
+        "points": [
+          [
+            46.72,
+            24.71
+          ],
+          [
+            46.4,
+            26.5
+          ],
+          [
+            45.9,
+            28.5
+          ],
+          [
+            45.3,
+            30.5
+          ],
+          [
+            44.8,
+            32.0
+          ],
+          [
+            44.36,
+            33.31
+          ]
+        ],
+        "at": "cap4_tempestade",
+        "phase": [
+          0.3,
+          0.62
+        ]
+      },
+      {
+        "id": "r_scuds",
+        "label": "Mísseis Scud",
+        "style": "dashed",
+        "points": [
+          [
+            41.2,
+            33.4
+          ],
+          [
+            39.5,
+            33.0
+          ],
+          [
+            37.8,
+            32.4
+          ],
+          [
+            35.9,
+            32.2
+          ],
+          [
+            34.78,
+            32.08
+          ]
+        ],
+        "at": "cap4_tempestade",
+        "phase": [
+          0.75,
+          0.95
+        ]
+      },
+      {
+        "id": "r_gancho",
+        "label": "Gancho de esquerda",
+        "style": "solid",
+        "points": [
+          [
+            43.5,
+            29.63
+          ],
+          [
+            43.7,
+            30.3
+          ],
+          [
+            44.3,
+            30.85
+          ],
+          [
+            45.2,
+            31.05
+          ],
+          [
+            46.26,
+            31.04
+          ],
+          [
+            47.1,
+            30.75
+          ],
+          [
+            47.7,
+            30.55
+          ]
+        ],
+        "at": "cap5_ofensiva",
+        "phase": [
+          0.38,
+          0.75
+        ]
+      },
+      {
+        "id": "r_libertacao",
+        "label": "Libertação do Kuwait",
+        "style": "solid",
+        "points": [
+          [
+            48.4,
+            28.4
+          ],
+          [
+            48.25,
+            28.75
+          ],
+          [
+            48.1,
+            29.05
+          ],
+          [
+            47.98,
+            29.37
+          ]
+        ],
+        "at": "cap5_ofensiva",
+        "phase": [
+          0.8,
+          0.96
+        ]
+      },
+      {
+        "id": "r_retirada",
+        "label": "Rodovia da Morte",
+        "style": "dashed",
+        "points": [
+          [
+            47.98,
+            29.37
+          ],
+          [
+            47.72,
+            29.6
+          ],
+          [
+            47.65,
+            29.95
+          ],
+          [
+            47.72,
+            30.25
+          ],
+          [
+            47.78,
+            30.51
+          ]
+        ],
+        "at": "cap6_impacto",
+        "phase": [
+          0.25,
+          0.58
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "Bagdá",
+        "lon": 44.36,
+        "lat": 33.31,
+        "major": true,
+        "at": "cap1_estopim",
+        "phase": 0.12
+      },
+      {
+        "name": "Basra",
+        "lon": 47.78,
+        "lat": 30.51,
+        "major": false,
+        "at": "cap1_estopim",
+        "phase": 0.78
+      },
+      {
+        "name": "Cidade do Kuwait",
+        "lon": 47.98,
+        "lat": 29.37,
+        "major": true,
+        "at": "cap1_estopim",
+        "phase": 0.88
+      },
+      {
+        "name": "Riad",
+        "lon": 46.72,
+        "lat": 24.71,
+        "major": true,
+        "at": "cap3_escudo",
+        "phase": 0.18
+      },
+      {
+        "name": "Dhahran",
+        "lon": 50.1,
+        "lat": 26.29,
+        "major": false,
+        "at": "cap3_escudo",
+        "phase": 0.58
+      },
+      {
+        "name": "Jeddah",
+        "lon": 39.17,
+        "lat": 21.5,
+        "major": false,
+        "at": "cap3_escudo",
+        "phase": 0.77
+      },
+      {
+        "name": "Tel Aviv",
+        "lon": 34.78,
+        "lat": 32.08,
+        "major": false,
+        "at": "cap4_tempestade",
+        "phase": 0.94
+      },
+      {
+        "name": "Rafha",
+        "lon": 43.5,
+        "lat": 29.63,
+        "major": false,
+        "at": "cap5_ofensiva",
+        "phase": 0.42
+      }
+    ],
+    "cameraWaypoints": [
+      {
+        "at": "cap3_escudo",
+        "phase": 0.0,
+        "lon": 47.6,
+        "lat": 28.6,
+        "zoom": 1.3
+      },
+      {
+        "at": "cap3_escudo",
+        "phase": 0.45,
+        "lon": 49.8,
+        "lat": 25.8,
+        "zoom": 1.0
+      },
+      {
+        "at": "cap3_escudo",
+        "phase": 0.85,
+        "lon": 40.8,
+        "lat": 27.0,
+        "zoom": 0.8
+      },
+      {
+        "at": "cap4_tempestade",
+        "phase": 0.15,
+        "lon": 45.6,
+        "lat": 27.0,
+        "zoom": 0.85
+      },
+      {
+        "followRoute": "r_bombardeio",
+        "zoom": 0.85
+      },
+      {
+        "followRoute": "r_scuds",
+        "zoom": 0.8
+      },
+      {
+        "at": "cap5_ofensiva",
+        "phase": 0.12,
+        "lon": 43.9,
+        "lat": 29.9,
+        "zoom": 0.95
+      },
+      {
+        "followRoute": "r_gancho",
+        "zoom": 0.98
+      },
+      {
+        "at": "cap5_ofensiva",
+        "phase": 0.9,
+        "lon": 47.7,
+        "lat": 29.5,
+        "zoom": 1.05
+      },
+      {
+        "followRoute": "r_retirada",
+        "zoom": 1.05
+      },
+      {
+        "at": "cap6_impacto",
+        "phase": 0.75,
+        "lon": 44.5,
+        "lat": 28.6,
+        "zoom": 0.62
+      },
+      {
+        "at": "cap7_conclusao",
+        "phase": 0.3,
+        "lon": 44.0,
+        "lat": 29.0,
+        "zoom": 0.6
+      }
+    ],
+    "dataFile": "maps_world.js",
+    "homelandPolygon": [
+      [
+        46.5,
+        30.1
+      ],
+      [
+        48.5,
+        30.1
+      ],
+      [
+        48.5,
+        28.5
+      ],
+      [
+        46.5,
+        28.5
+      ]
+    ]
+  },
+  "sfxCues": [
+    {
+      "time": 0.55,
+      "type": "paper_slide",
+      "gain": 0.45
+    },
+    {
+      "time": 1.41,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 13.55,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 17.1,
+      "type": "pen_scratch",
+      "gain": 0.46
+    },
+    {
+      "time": 17.63,
+      "type": "highlighter_swipe",
+      "gain": 0.62
+    },
+    {
+      "time": 24.12,
+      "type": "camera_whoosh",
+      "gain": 0.52
+    },
+    {
+      "time": 29.16,
+      "type": "stamp_tick",
+      "gain": 0.48
+    },
+    {
+      "time": 31.1,
+      "type": "pen_scratch",
+      "gain": 0.42
+    },
+    {
+      "time": 34.3,
+      "type": "pen_scratch",
+      "gain": 0.42
+    },
+    {
+      "time": 41.02,
+      "type": "camera_whoosh",
+      "gain": 0.48
+    },
+    {
+      "time": 43.42,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 45.73,
+      "type": "pen_scratch",
+      "gain": 0.45
+    },
+    {
+      "time": 52.67,
+      "type": "pen_scratch",
+      "gain": 0.45
+    },
+    {
+      "time": 56.68,
+      "type": "camera_whoosh",
+      "gain": 0.48
+    },
+    {
+      "time": 61.84,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 62.28,
+      "type": "pen_scratch",
+      "gain": 0.45
+    },
+    {
+      "time": 71.47,
+      "type": "camera_whoosh",
+      "gain": 0.46
+    },
+    {
+      "time": 74.02,
+      "type": "pen_scratch",
+      "gain": 0.45
+    },
+    {
+      "time": 78.32,
+      "type": "stamp_tick",
+      "gain": 0.56
+    },
+    {
+      "time": 81.66,
+      "type": "camera_whoosh",
+      "gain": 0.46
+    },
+    {
+      "time": 90.28,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 93.4,
+      "type": "paper_slide",
+      "gain": 0.55
+    }
+  ]
+}

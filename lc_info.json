@@ -1,16 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-22T08:20:13",
-  "updatedAtLabel": "22/12/2026 às 08:20",
+  "updatedAt": "2026-12-22T08:21:15",
+  "updatedAtLabel": "22/12/2026 às 08:21",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-22T08:49:49",
-    "nextSyncLabel": "08:49",
-    "lastTrigger": "agendado",
-    "onDemand": true
+    "nextSyncAt": "2026-12-22T08:51:15",
+    "nextSyncLabel": "08:51"
   },
   "infra": {
     "supabaseRef": "conectado",
@@ -32,14 +30,14 @@
       "style": "Editorial Vox · Mapas Reais 2.5D",
       "format": "9:16 Full HD · 30fps",
       "voiceSystem": "PT-BR Neural (Antonio) + Trilha & SFX",
-      "videosReady": 40,
-      "totalDurationSec": 4349.6,
+      "videosReady": 41,
+      "totalDurationSec": 4453.8,
       "queueDone": 37,
       "queueTotal": 50,
       "queueLabel": "37/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "22/12/2026 às 08:19",
+        "collectedAt": "22/12/2026 às 08:20",
         "totals": {
           "followers": 127,
           "views": 22884,
@@ -117,8 +115,7 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "22/12/2026 08:19",
-            "apiOkAt": "2026-12-22T08:19:50"
+            "syncedAt": "22/12/2026 08:20"
           },
           "instagram": {
             "platform": "instagram",
@@ -188,15 +185,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "22/12/2026 08:19",
-            "apiOkAt": "2026-12-22T08:19:50",
-            "publicCheck": {
-              "followers": 77,
-              "likes": null,
-              "posts": 19,
-              "views": null,
-              "checkedAt": "22/12/2026 08:20"
-            }
+            "syncedAt": "22/12/2026 08:20"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -272,19 +261,17 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "22/12/2026 08:19",
-            "apiOkAt": "2026-12-22T08:19:50",
-            "publicCheck": {
-              "followers": 16,
-              "likes": 142,
-              "posts": 9,
-              "views": null,
-              "checkedAt": "22/12/2026 08:20"
-            }
+            "syncedAt": "22/12/2026 08:20"
           }
         }
       },
       "recentEpisodes": [
+        {
+          "id": "guerra_do_golfo",
+          "title": "Guerra do Golfo (1990-1991)",
+          "duration": 104.25,
+          "sizeLabel": "129.24 MB"
+        },
         {
           "id": "guerra_russo_japonesa",
           "title": "Guerra Russo-Japonesa (1904-1905)",
@@ -308,12 +295,6 @@
           "title": "Guerra da Crimeia (1853-1856)",
           "duration": 134.72,
           "sizeLabel": "150.21 MB"
-        },
-        {
-          "id": "guerra_dos_sete_anos",
-          "title": "Guerra dos Sete Anos (1756-1763)",
-          "duration": 135.56,
-          "sizeLabel": "101.91 MB"
         }
       ]
     },
@@ -332,7 +313,7 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "22/12/2026 às 08:19",
+        "collectedAt": "22/12/2026 às 08:21",
         "totals": {
           "followers": 45,
           "views": 27957,
@@ -410,8 +391,7 @@
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
               }
             ],
-            "syncedAt": "22/12/2026 08:19",
-            "apiOkAt": "2026-12-22T08:19:50"
+            "syncedAt": "22/12/2026 08:21"
           },
           "instagram": {
             "platform": "instagram",
@@ -481,15 +461,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "22/12/2026 08:19",
-            "apiOkAt": "2026-12-22T08:19:50",
-            "publicCheck": {
-              "followers": 4,
-              "likes": null,
-              "posts": 12,
-              "views": null,
-              "checkedAt": "22/12/2026 08:20"
-            }
+            "syncedAt": "22/12/2026 08:21"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -535,15 +507,7 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "22/12/2026 08:19",
-            "apiOkAt": "2026-12-22T08:19:50",
-            "publicCheck": {
-              "followers": 2,
-              "likes": 43,
-              "posts": 3,
-              "views": null,
-              "checkedAt": "22/12/2026 08:20"
-            }
+            "syncedAt": "22/12/2026 08:21"
           }
         }
       },
@@ -594,13 +558,13 @@
       "format": "9:16 Full HD · 30fps",
       "voiceSystem": "ElevenLabs · Muhammad (PT-BR · x1.08)",
       "voiceShort": "Muhammad",
-      "videosReady": 10,
-      "totalDurationSec": 918.4,
-      "queueDone": 10,
+      "videosReady": 11,
+      "totalDurationSec": 1109.7,
+      "queueDone": 11,
       "queueTotal": 21,
-      "queueLabel": "10/21 dez (1/dia)",
+      "queueLabel": "11/21 dez (1/dia)",
       "social": {
-        "collectedAt": "22/12/2026 às 08:19",
+        "collectedAt": "22/12/2026 às 08:21",
         "totals": {
           "followers": 35,
           "views": 12349,
@@ -678,8 +642,7 @@
                 "url": "https://www.youtube.com/watch?v=zy6Dcr9huBM"
               }
             ],
-            "syncedAt": "22/12/2026 08:19",
-            "apiOkAt": "2026-12-22T08:19:50"
+            "syncedAt": "22/12/2026 08:21"
           },
           "instagram": {
             "platform": "instagram",
@@ -749,8 +712,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "22/12/2026 08:19",
-            "apiOkAt": "2026-12-22T08:19:50"
+            "syncedAt": "22/12/2026 08:21"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -776,12 +738,18 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "22/12/2026 08:19",
-            "apiOkAt": "2026-12-22T08:19:50"
+            "syncedAt": "22/12/2026 08:21"
           }
         }
       },
       "recentEpisodes": [
+        {
+          "id": "ep11-custo-de-troca",
+          "title": "Por que 1 notificação pode custar 23 min de foco #fatosnalousa #shorts",
+          "duration": 191.3,
+          "sizeLabel": "62.93 MB",
+          "qualityBadge": "Piloto Lousa PASS"
+        },
         {
           "id": "ep10-efeito-1-por-cento",
           "title": "Quanto vale melhorar 1% ao dia em 1 ano? #shorts #fatosnalousa",
@@ -808,13 +776,6 @@
           "title": "Regra 80/20: por que poucas ações rendem quase tudo #shorts #pareto #fatosnalousa",
           "duration": 78.43,
           "sizeLabel": "27.25 MB",
-          "qualityBadge": "Piloto Lousa PASS"
-        },
-        {
-          "id": "ep06-escala-5x2",
-          "title": "Nova Escala 5x2: o que muda no trabalho e no salário? #shorts #escala5x2 #fatosnalousa",
-          "duration": 152.83,
-          "sizeLabel": "51.49 MB",
           "qualityBadge": "Piloto Lousa PASS"
         }
       ]
