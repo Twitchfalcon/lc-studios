@@ -1,21 +1,23 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-22T08:21:15",
-  "updatedAtLabel": "22/12/2026 às 08:21",
+  "updatedAt": "2026-12-22T08:50:30",
+  "updatedAtLabel": "22/12/2026 às 08:50",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-22T08:51:15",
-    "nextSyncLabel": "08:51"
+    "nextSyncAt": "2026-12-22T09:19:19",
+    "nextSyncLabel": "09:19",
+    "lastTrigger": "agendado",
+    "onDemand": true
   },
   "infra": {
     "supabaseRef": "conectado",
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 63190,
+    "views": 63192,
     "followers": 207,
     "likes": 2687,
     "comments": 26,
@@ -37,10 +39,10 @@
       "queueLabel": "37/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "22/12/2026 às 08:20",
+        "collectedAt": "22/12/2026 às 08:49",
         "totals": {
           "followers": 127,
-          "views": 22884,
+          "views": 22886,
           "likes": 1176,
           "comments": 10,
           "posts": 64,
@@ -115,7 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "22/12/2026 08:20"
+            "syncedAt": "22/12/2026 08:49",
+            "apiOkAt": "2026-12-22T08:50:05"
           },
           "instagram": {
             "platform": "instagram",
@@ -124,7 +127,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 86,
-            "views": 13928,
+            "views": 13930,
             "likes": 755,
             "comments": 4,
             "posts": 19,
@@ -133,7 +136,7 @@
                 "id": "17977749147194086",
                 "title": "🗺️ 1. Guerra Russo-Japonesa (1904-1905)",
                 "publishedAt": "2026-12-21",
-                "views": 1645,
+                "views": 1646,
                 "likes": 110,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhNbderS8Zr/"
@@ -160,7 +163,7 @@
                 "id": "18095659217245765",
                 "title": "Em julho de 1870, um telegrama editado por Otto von Bismarck transformou uma crise diplomá",
                 "publishedAt": "2026-12-20",
-                "views": 1317,
+                "views": 1318,
                 "likes": 72,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhK8ScFATKJ/"
@@ -185,7 +188,15 @@
               }
             ],
             "note": "",
-            "syncedAt": "22/12/2026 08:20"
+            "syncedAt": "22/12/2026 08:49",
+            "apiOkAt": "2026-12-22T08:50:05",
+            "publicCheck": {
+              "followers": 77,
+              "likes": null,
+              "posts": 19,
+              "views": null,
+              "checkedAt": "22/12/2026 08:50"
+            }
           },
           "tiktok": {
             "platform": "tiktok",
@@ -261,7 +272,15 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "22/12/2026 08:20"
+            "syncedAt": "22/12/2026 08:49",
+            "apiOkAt": "2026-12-22T08:50:05",
+            "publicCheck": {
+              "followers": 16,
+              "likes": 142,
+              "posts": 9,
+              "views": null,
+              "checkedAt": "22/12/2026 08:50"
+            }
           }
         }
       },
@@ -313,7 +332,7 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "22/12/2026 às 08:21",
+        "collectedAt": "22/12/2026 às 08:49",
         "totals": {
           "followers": 45,
           "views": 27957,
@@ -391,7 +410,8 @@
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
               }
             ],
-            "syncedAt": "22/12/2026 08:21"
+            "syncedAt": "22/12/2026 08:49",
+            "apiOkAt": "2026-12-22T08:50:05"
           },
           "instagram": {
             "platform": "instagram",
@@ -461,7 +481,15 @@
               }
             ],
             "note": "",
-            "syncedAt": "22/12/2026 08:21"
+            "syncedAt": "22/12/2026 08:49",
+            "apiOkAt": "2026-12-22T08:50:05",
+            "publicCheck": {
+              "followers": 4,
+              "likes": null,
+              "posts": 12,
+              "views": null,
+              "checkedAt": "22/12/2026 08:50"
+            }
           },
           "tiktok": {
             "platform": "tiktok",
@@ -507,7 +535,15 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "22/12/2026 08:21"
+            "syncedAt": "22/12/2026 08:49",
+            "apiOkAt": "2026-12-22T08:50:05",
+            "publicCheck": {
+              "followers": 2,
+              "likes": 43,
+              "posts": 3,
+              "views": null,
+              "checkedAt": "22/12/2026 08:50"
+            }
           }
         }
       },
@@ -564,7 +600,7 @@
       "queueTotal": 21,
       "queueLabel": "11/21 dez (1/dia)",
       "social": {
-        "collectedAt": "22/12/2026 às 08:21",
+        "collectedAt": "22/12/2026 às 08:50",
         "totals": {
           "followers": 35,
           "views": 12349,
@@ -642,7 +678,8 @@
                 "url": "https://www.youtube.com/watch?v=zy6Dcr9huBM"
               }
             ],
-            "syncedAt": "22/12/2026 08:21"
+            "syncedAt": "22/12/2026 08:49",
+            "apiOkAt": "2026-12-22T08:50:05"
           },
           "instagram": {
             "platform": "instagram",
@@ -712,7 +749,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "22/12/2026 08:21"
+            "syncedAt": "22/12/2026 08:50",
+            "apiOkAt": "2026-12-22T08:50:05"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -738,7 +776,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "22/12/2026 08:21"
+            "syncedAt": "22/12/2026 08:50",
+            "apiOkAt": "2026-12-22T08:50:05"
           }
         }
       },
