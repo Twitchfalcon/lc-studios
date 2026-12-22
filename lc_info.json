@@ -1,25 +1,23 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-22T08:50:30",
-  "updatedAtLabel": "22/12/2026 às 08:50",
+  "updatedAt": "2026-12-22T09:06:32",
+  "updatedAtLabel": "22/12/2026 às 09:06",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-22T09:19:19",
-    "nextSyncLabel": "09:19",
-    "lastTrigger": "agendado",
-    "onDemand": true
+    "nextSyncAt": "2026-12-22T09:36:32",
+    "nextSyncLabel": "09:36"
   },
   "infra": {
     "supabaseRef": "conectado",
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 63192,
+    "views": 63216,
     "followers": 207,
-    "likes": 2687,
+    "likes": 2689,
     "comments": 26,
     "onlineApis": 9
   },
@@ -39,13 +37,13 @@
       "queueLabel": "37/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "22/12/2026 às 08:49",
+        "collectedAt": "22/12/2026 às 09:06",
         "totals": {
           "followers": 127,
-          "views": 22886,
-          "likes": 1176,
+          "views": 22899,
+          "likes": 1179,
           "comments": 10,
-          "posts": 64,
+          "posts": 66,
           "onlineCount": 3,
           "publicCount": 0
         },
@@ -57,10 +55,10 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 25,
-            "views": 7302,
-            "likes": 279,
+            "views": 7310,
+            "likes": 280,
             "comments": 0,
-            "posts": 36,
+            "posts": 37,
             "topContent": [
               {
                 "id": "UKFdnnggwxI",
@@ -117,8 +115,7 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "22/12/2026 08:49",
-            "apiOkAt": "2026-12-22T08:50:05"
+            "syncedAt": "22/12/2026 09:05"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,17 +124,17 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 86,
-            "views": 13930,
-            "likes": 755,
+            "views": 13935,
+            "likes": 757,
             "comments": 4,
-            "posts": 19,
+            "posts": 20,
             "topContent": [
               {
                 "id": "17977749147194086",
                 "title": "🗺️ 1. Guerra Russo-Japonesa (1904-1905)",
                 "publishedAt": "2026-12-21",
-                "views": 1646,
-                "likes": 110,
+                "views": 1651,
+                "likes": 111,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhNbderS8Zr/"
               },
@@ -188,15 +185,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "22/12/2026 08:49",
-            "apiOkAt": "2026-12-22T08:50:05",
-            "publicCheck": {
-              "followers": 77,
-              "likes": null,
-              "posts": 19,
-              "views": null,
-              "checkedAt": "22/12/2026 08:50"
-            }
+            "syncedAt": "22/12/2026 09:06"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -272,15 +261,7 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "22/12/2026 08:49",
-            "apiOkAt": "2026-12-22T08:50:05",
-            "publicCheck": {
-              "followers": 16,
-              "likes": 142,
-              "posts": 9,
-              "views": null,
-              "checkedAt": "22/12/2026 08:50"
-            }
+            "syncedAt": "22/12/2026 09:06"
           }
         }
       },
@@ -332,13 +313,13 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "22/12/2026 às 08:49",
+        "collectedAt": "22/12/2026 às 09:06",
         "totals": {
           "followers": 45,
           "views": 27957,
           "likes": 1097,
           "comments": 13,
-          "posts": 27,
+          "posts": 29,
           "onlineCount": 3,
           "publicCount": 0
         },
@@ -353,7 +334,7 @@
             "views": 17162,
             "likes": 415,
             "comments": 8,
-            "posts": 12,
+            "posts": 13,
             "topContent": [
               {
                 "id": "s8Upoo8gkQw",
@@ -410,8 +391,7 @@
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
               }
             ],
-            "syncedAt": "22/12/2026 08:49",
-            "apiOkAt": "2026-12-22T08:50:05"
+            "syncedAt": "22/12/2026 09:06"
           },
           "instagram": {
             "platform": "instagram",
@@ -423,7 +403,7 @@
             "views": 9869,
             "likes": 639,
             "comments": 2,
-            "posts": 12,
+            "posts": 13,
             "topContent": [
               {
                 "id": "18100556888134496",
@@ -481,15 +461,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "22/12/2026 08:49",
-            "apiOkAt": "2026-12-22T08:50:05",
-            "publicCheck": {
-              "followers": 4,
-              "likes": null,
-              "posts": 12,
-              "views": null,
-              "checkedAt": "22/12/2026 08:50"
-            }
+            "syncedAt": "22/12/2026 09:06"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -535,15 +507,7 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "22/12/2026 08:49",
-            "apiOkAt": "2026-12-22T08:50:05",
-            "publicCheck": {
-              "followers": 2,
-              "likes": 43,
-              "posts": 3,
-              "views": null,
-              "checkedAt": "22/12/2026 08:50"
-            }
+            "syncedAt": "22/12/2026 09:06"
           }
         }
       },
@@ -600,13 +564,13 @@
       "queueTotal": 21,
       "queueLabel": "11/21 dez (1/dia)",
       "social": {
-        "collectedAt": "22/12/2026 às 08:50",
+        "collectedAt": "22/12/2026 às 09:06",
         "totals": {
           "followers": 35,
-          "views": 12349,
-          "likes": 414,
+          "views": 12360,
+          "likes": 413,
           "comments": 3,
-          "posts": 19,
+          "posts": 21,
           "onlineCount": 3,
           "publicCount": 0
         },
@@ -618,10 +582,10 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 23,
-            "views": 8769,
-            "likes": 238,
+            "views": 8779,
+            "likes": 237,
             "comments": 3,
-            "posts": 9,
+            "posts": 10,
             "topContent": [
               {
                 "id": "zCBhk4SPGaQ",
@@ -663,8 +627,8 @@
                 "id": "hUSuLJRkgnw",
                 "title": "Quanto vale melhorar 1% ao dia em 1 ano? #shorts #fatosnalousa",
                 "publishedAt": "2026-12-21",
-                "views": 1092,
-                "likes": 28,
+                "views": 1102,
+                "likes": 27,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=hUSuLJRkgnw"
               },
@@ -678,8 +642,7 @@
                 "url": "https://www.youtube.com/watch?v=zy6Dcr9huBM"
               }
             ],
-            "syncedAt": "22/12/2026 08:49",
-            "apiOkAt": "2026-12-22T08:50:05"
+            "syncedAt": "22/12/2026 09:06"
           },
           "instagram": {
             "platform": "instagram",
@@ -688,10 +651,10 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 10,
-            "views": 3576,
+            "views": 3577,
             "likes": 173,
             "comments": 0,
-            "posts": 9,
+            "posts": 10,
             "topContent": [
               {
                 "id": "18139125103783183",
@@ -706,7 +669,7 @@
                 "id": "17892502455624499",
                 "title": "🖍️ Quanto vale melhorar 1% ao dia em 1 ano?",
                 "publishedAt": "2026-12-21",
-                "views": 1234,
+                "views": 1235,
                 "likes": 62,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhNbcNeT4TN/"
@@ -749,8 +712,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "22/12/2026 08:50",
-            "apiOkAt": "2026-12-22T08:50:05"
+            "syncedAt": "22/12/2026 09:06"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -776,8 +738,7 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "22/12/2026 08:50",
-            "apiOkAt": "2026-12-22T08:50:05"
+            "syncedAt": "22/12/2026 09:06"
           }
         }
       },
