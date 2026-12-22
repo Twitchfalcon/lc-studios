@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-22T13:20:22",
-  "updatedAtLabel": "22/12/2026 às 13:20",
+  "updatedAt": "2026-12-22T14:48:49",
+  "updatedAtLabel": "22/12/2026 às 14:48",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-22T13:49:49",
-    "nextSyncLabel": "13:49",
+    "nextSyncAt": "2026-12-22T14:49:49",
+    "nextSyncLabel": "14:49",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 66228,
-    "followers": 225,
-    "likes": 2787,
+    "views": 66741,
+    "followers": 228,
+    "likes": 2810,
     "comments": 26,
     "onlineApis": 10
   },
@@ -39,11 +39,11 @@
       "queueLabel": "37/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "22/12/2026 às 13:19",
+        "collectedAt": "22/12/2026 às 14:48",
         "totals": {
-          "followers": 141,
-          "views": 24362,
-          "likes": 1232,
+          "followers": 144,
+          "views": 24782,
+          "likes": 1252,
           "comments": 10,
           "posts": 66,
           "onlineCount": 3,
@@ -57,11 +57,20 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 31,
-            "views": 8239,
+            "views": 8416,
             "likes": 304,
             "comments": 0,
             "posts": 37,
             "topContent": [
+              {
+                "id": "cwMkwpzrxNY",
+                "title": "Guerra do Golfo (1990-1991) #shorts #GuerraDoGolfo #Historia",
+                "publishedAt": "2026-12-22",
+                "views": 1091,
+                "likes": 25,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=cwMkwpzrxNY"
+              },
               {
                 "id": "UKFdnnggwxI",
                 "title": "Como surgiu o Império Português",
@@ -70,15 +79,6 @@
                 "likes": 12,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=UKFdnnggwxI"
-              },
-              {
-                "id": "cwMkwpzrxNY",
-                "title": "Guerra do Golfo (1990-1991) #shorts #GuerraDoGolfo #Historia",
-                "publishedAt": "2026-12-22",
-                "views": 929,
-                "likes": 25,
-                "comments": 0,
-                "url": "https://www.youtube.com/watch?v=cwMkwpzrxNY"
               },
               {
                 "id": "wwCfsng_zIo",
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "22/12/2026 13:19",
-            "apiOkAt": "2026-12-22T13:19:56"
+            "syncedAt": "22/12/2026 14:47",
+            "apiOkAt": "2026-12-22T14:48:25"
           },
           "instagram": {
             "platform": "instagram",
@@ -126,9 +126,9 @@
             "statusLabel": "API Online",
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
-            "followers": 94,
-            "views": 14469,
-            "likes": 786,
+            "followers": 97,
+            "views": 14711,
+            "likes": 806,
             "comments": 4,
             "posts": 20,
             "topContent": [
@@ -136,7 +136,7 @@
                 "id": "17977749147194086",
                 "title": "🗺️ 1. Guerra Russo-Japonesa (1904-1905)",
                 "publishedAt": "2026-12-21",
-                "views": 1662,
+                "views": 1666,
                 "likes": 110,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhNbderS8Zr/"
@@ -145,8 +145,8 @@
                 "id": "18197380183395122",
                 "title": "📍 No início do século XIII, as estepes da Mongólia eram fragmentadas por tribos nômades em",
                 "publishedAt": "2026-12-05",
-                "views": 1452,
-                "likes": 92,
+                "views": 1458,
+                "likes": 93,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DgjSPnuBRZR/"
               },
@@ -154,7 +154,7 @@
                 "id": "17897978889436210",
                 "title": "📍 Em 1803, a Europa mergulhou em doze anos de conflitos que mudaram para sempre o mapa do ",
                 "publishedAt": "2026-12-05",
-                "views": 1334,
+                "views": 1335,
                 "likes": 72,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DgkmefOPZSJ/"
@@ -163,8 +163,8 @@
                 "id": "18095659217245765",
                 "title": "Em julho de 1870, um telegrama editado por Otto von Bismarck transformou uma crise diplomá",
                 "publishedAt": "2026-12-20",
-                "views": 1319,
-                "likes": 72,
+                "views": 1323,
+                "likes": 73,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhK8ScFATKJ/"
               },
@@ -172,7 +172,7 @@
                 "id": "18020025089987513",
                 "title": "📍 A maior ilha do mundo fica na América do Norte, mas faz parte de um pequeno reino europe",
                 "publishedAt": "2026-12-12",
-                "views": 1303,
+                "views": 1305,
                 "likes": 60,
                 "comments": 4,
                 "url": "https://www.instagram.com/reel/Dg2o1bePidh/"
@@ -181,21 +181,21 @@
                 "id": "18384552667214311",
                 "title": "Em 334 a.C., um jovem rei macedônio de apenas 22 anos cruzou o Estreito de Dardanelos à fr",
                 "publishedAt": "2026-12-06",
-                "views": 1210,
+                "views": 1211,
                 "likes": 70,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DgnJEvmADnO/"
               }
             ],
             "note": "",
-            "syncedAt": "22/12/2026 13:19",
-            "apiOkAt": "2026-12-22T13:19:56",
+            "syncedAt": "22/12/2026 14:48",
+            "apiOkAt": "2026-12-22T14:48:25",
             "publicCheck": {
               "followers": 86,
               "likes": null,
               "posts": 20,
               "views": null,
-              "checkedAt": "22/12/2026 13:20"
+              "checkedAt": "22/12/2026 14:48"
             }
           },
           "tiktok": {
@@ -205,7 +205,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 16,
-            "views": 1654,
+            "views": 1655,
             "likes": 142,
             "comments": 6,
             "shares": 1,
@@ -265,21 +265,21 @@
                 "id": "7716542859003923719",
                 "title": "Em 1337, a disputa pela coroa francesa e por territórios estratégicos como a Aquitânia e F",
                 "publishedAt": "2026-12-07",
-                "views": 154,
+                "views": 155,
                 "likes": 18,
                 "comments": 0,
                 "shares": 1,
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "22/12/2026 13:19",
-            "apiOkAt": "2026-12-22T13:19:56",
+            "syncedAt": "22/12/2026 14:48",
+            "apiOkAt": "2026-12-22T14:48:25",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "22/12/2026 13:20"
+              "checkedAt": "22/12/2026 14:48"
             }
           }
         }
@@ -332,11 +332,11 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "22/12/2026 às 13:19",
+        "collectedAt": "22/12/2026 às 14:48",
         "totals": {
           "followers": 47,
-          "views": 29398,
-          "likes": 1135,
+          "views": 29406,
+          "likes": 1136,
           "comments": 13,
           "posts": 29,
           "onlineCount": 3,
@@ -350,8 +350,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 41,
-            "views": 18419,
-            "likes": 437,
+            "views": 18427,
+            "likes": 438,
             "comments": 8,
             "posts": 13,
             "topContent": [
@@ -410,8 +410,8 @@
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
               }
             ],
-            "syncedAt": "22/12/2026 13:19",
-            "apiOkAt": "2026-12-22T13:19:56"
+            "syncedAt": "22/12/2026 14:48",
+            "apiOkAt": "2026-12-22T14:48:25"
           },
           "instagram": {
             "platform": "instagram",
@@ -481,14 +481,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "22/12/2026 13:19",
-            "apiOkAt": "2026-12-22T13:19:56",
+            "syncedAt": "22/12/2026 14:48",
+            "apiOkAt": "2026-12-22T14:48:25",
             "publicCheck": {
               "followers": 4,
               "likes": null,
               "posts": 13,
               "views": null,
-              "checkedAt": "22/12/2026 13:20"
+              "checkedAt": "22/12/2026 14:48"
             }
           },
           "tiktok": {
@@ -535,14 +535,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "22/12/2026 13:19",
-            "apiOkAt": "2026-12-22T13:19:56",
+            "syncedAt": "22/12/2026 14:48",
+            "apiOkAt": "2026-12-22T14:48:25",
             "publicCheck": {
               "followers": 2,
               "likes": 43,
               "posts": 3,
               "views": null,
-              "checkedAt": "22/12/2026 13:20"
+              "checkedAt": "22/12/2026 14:48"
             }
           }
         }
@@ -600,10 +600,10 @@
       "queueTotal": 21,
       "queueLabel": "11/21 dez (1/dia)",
       "social": {
-        "collectedAt": "22/12/2026 às 13:19",
+        "collectedAt": "22/12/2026 às 14:48",
         "totals": {
           "followers": 35,
-          "views": 12402,
+          "views": 12409,
           "likes": 417,
           "comments": 3,
           "posts": 21,
@@ -618,7 +618,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 23,
-            "views": 8813,
+            "views": 8820,
             "likes": 237,
             "comments": 3,
             "posts": 10,
@@ -645,7 +645,7 @@
                 "id": "CBXdMLajjeE",
                 "title": "Por que ter 20 opções paralisa você? #shorts #fatosnalousa #psicologia",
                 "publishedAt": "2026-12-19",
-                "views": 1231,
+                "views": 1234,
                 "likes": 30,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=CBXdMLajjeE"
@@ -672,14 +672,14 @@
                 "id": "zy6Dcr9huBM",
                 "title": "Como aprender qualquer tema em 4 passos (Técnica Feynman) #shorts #fatosnalousa",
                 "publishedAt": "2026-12-20",
-                "views": 726,
+                "views": 729,
                 "likes": 22,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=zy6Dcr9huBM"
               }
             ],
-            "syncedAt": "22/12/2026 13:19",
-            "apiOkAt": "2026-12-22T13:19:56"
+            "syncedAt": "22/12/2026 14:48",
+            "apiOkAt": "2026-12-22T14:48:25"
           },
           "instagram": {
             "platform": "instagram",
@@ -749,8 +749,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "22/12/2026 13:19",
-            "apiOkAt": "2026-12-22T13:19:56"
+            "syncedAt": "22/12/2026 14:48",
+            "apiOkAt": "2026-12-22T14:48:25"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -776,8 +776,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "22/12/2026 13:19",
-            "apiOkAt": "2026-12-22T13:19:56"
+            "syncedAt": "22/12/2026 14:48",
+            "apiOkAt": "2026-12-22T14:48:25"
           }
         }
       },
@@ -834,11 +834,11 @@
       "queueTotal": 48,
       "queueLabel": "3 pastas · 48 clipes",
       "social": {
-        "collectedAt": "22/12/2026 às 13:19",
+        "collectedAt": "22/12/2026 às 14:48",
         "totals": {
           "followers": 2,
-          "views": 66,
-          "likes": 3,
+          "views": 144,
+          "likes": 5,
           "comments": 0,
           "posts": 1,
           "onlineCount": 1,
@@ -852,8 +852,8 @@
             "accountName": "Poltrona Nove",
             "handle": "@poltronanove",
             "followers": 2,
-            "views": 66,
-            "likes": 3,
+            "views": 144,
+            "likes": 5,
             "comments": 0,
             "posts": 1,
             "topContent": [
@@ -861,14 +861,14 @@
                 "id": "pjQu1q5NYLs",
                 "title": "O Justiceiro pergunta a Deus onde está a justiça #shorts  #ojusticeiro  #frankcastle",
                 "publishedAt": "2026-12-22",
-                "views": 66,
-                "likes": 3,
+                "views": 144,
+                "likes": 5,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=pjQu1q5NYLs"
               }
             ],
-            "syncedAt": "22/12/2026 13:19",
-            "apiOkAt": "2026-12-22T13:19:56"
+            "syncedAt": "22/12/2026 14:48",
+            "apiOkAt": "2026-12-22T14:48:25"
           },
           "instagram": {
             "platform": "instagram",
