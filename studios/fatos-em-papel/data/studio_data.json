@@ -1985,6 +1985,158 @@
         "url": "https://www.youtube.com/watch?v=fNmEms5SnOs",
         "embed": "https://www.youtube-nocookie.com/embed/fNmEms5SnOs"
       }
+    },
+    {
+      "id": "ep13-por-que-o-pisca-pisca-antigo-apagava-inteiro-quando-uma-lamp",
+      "number": 13,
+      "slug": "por-que-o-pisca-pisca-antigo-apagava-inteiro-quando-uma-lamp",
+      "title": "Por que o pisca-pisca antigo apagava inteiro quando uma lâmpada queimava?",
+      "date": "2026-12-22",
+      "status": "published_ready",
+      "format": "papel",
+      "duration_s": 124.4,
+      "resolution": "1080x1920 @ 30fps",
+      "size_mb": 179.7,
+      "video_url": null,
+      "thumb16x9": {
+        "url": "/assets/thumbs/ep13_por_que_o_pisca_pisca_antigo_apagava_inteiro_quando_uma_lamp_thumb_16x9.png",
+        "name": "ep13_por_que_o_pisca_pisca_antigo_apagava_inteiro_quando_uma_lamp_thumb_16x9.png",
+        "sizeLabel": "615 KB"
+      },
+      "thumb9x16": {
+        "url": "/assets/thumbs/ep13_por_que_o_pisca_pisca_antigo_apagava_inteiro_quando_uma_lamp_thumb_9x16.png",
+        "name": "ep13_por_que_o_pisca_pisca_antigo_apagava_inteiro_quando_uma_lamp_thumb_9x16.png",
+        "sizeLabel": "1.4 MB"
+      },
+      "qaSheet": {
+        "url": "/assets/thumbs/ep13_por_que_o_pisca_pisca_antigo_apagava_inteiro_quando_uma_lamp_qa_sheet.jpg",
+        "name": "ep13_por_que_o_pisca_pisca_antigo_apagava_inteiro_quando_uma_lamp_qa_sheet.jpg",
+        "sizeLabel": "978 KB"
+      },
+      "audioMix": {
+        "url": "/assets/audio/ep13_por_que_o_pisca_pisca_antigo_apagava_inteiro_quando_uma_lamp_mix.mp3",
+        "name": "ep13_por_que_o_pisca_pisca_antigo_apagava_inteiro_quando_uma_lamp_mix.mp3",
+        "sizeLabel": "2.4 MB"
+      },
+      "frames": [
+        {
+          "t": "0:00",
+          "label": "01 · 0:00",
+          "src": "/assets/frames/ep13_por_que_o_pisca_pisca_antigo_apagava_inteiro_quando_uma_lamp_01.jpg"
+        },
+        {
+          "t": "0:23",
+          "label": "02 · 0:23",
+          "src": "/assets/frames/ep13_por_que_o_pisca_pisca_antigo_apagava_inteiro_quando_uma_lamp_02.jpg"
+        },
+        {
+          "t": "0:43",
+          "label": "03 · 0:43",
+          "src": "/assets/frames/ep13_por_que_o_pisca_pisca_antigo_apagava_inteiro_quando_uma_lamp_03.jpg"
+        },
+        {
+          "t": "0:59",
+          "label": "04 · 0:59",
+          "src": "/assets/frames/ep13_por_que_o_pisca_pisca_antigo_apagava_inteiro_quando_uma_lamp_04.jpg"
+        },
+        {
+          "t": "1:17",
+          "label": "05 · 1:17",
+          "src": "/assets/frames/ep13_por_que_o_pisca_pisca_antigo_apagava_inteiro_quando_uma_lamp_05.jpg"
+        },
+        {
+          "t": "1:38",
+          "label": "06 · 1:38",
+          "src": "/assets/frames/ep13_por_que_o_pisca_pisca_antigo_apagava_inteiro_quando_uma_lamp_06.jpg"
+        },
+        {
+          "t": "2:03",
+          "label": "07 · 2:03",
+          "src": "/assets/frames/ep13_por_que_o_pisca_pisca_antigo_apagava_inteiro_quando_uma_lamp_07.jpg"
+        }
+      ],
+      "cover_timestamps": [
+        "0:00",
+        "0:59"
+      ],
+      "script": "Noite de Natal, com a árvore montada no canto da sala. Você liga o pisca-pisca na tomada e nenhuma luzinha acende. E a culpada era uma lampadinha só, queimada lá no meio do fio. Mas como uma única lâmpada apagava todas as outras?\n\nA resposta está no jeito que elas davam as mãos.\n\nNo pisca-pisca antigo, as lâmpadas eram ligadas em série. Pensa numa fila de crianças de mãos dadas. A eletricidade sai da tomada, entra na primeira, passa para a mão da segunda, depois da terceira, e vai assim até o fim da fila, antes de voltar. É um caminho só, sem nenhum desvio.\n\nDentro de cada lâmpada tem um fiozinho bem fino, o filamento. É ele que esquenta e brilha. Quando a lâmpada queima, esse fiozinho arrebenta. É como se uma criança soltasse a mão. A corrente chega ali e não tem por onde seguir. Então ela para na fila inteira, e todas apagam juntas, até as que estavam perfeitas. E começava a caça à lâmpada culpada.\n\nMas os pisca-piscas mais novos acharam duas saídas.\n\nA primeira foi um desvio escondido dentro da lâmpada. Embaixo do filamento fica outro fiozinho enrolado, coberto por uma capa que não deixa a corrente passar. Quando o filamento queima, o calor derrete essa capa, e o fio de baixo vira uma ponte. É como se a criança que soltou a mão deixasse uma corda no lugar dela. A fila continua acesa.\n\nA outra saída foi abrir mais caminhos. Em vez de uma fila só, o fio ganha várias filas menores, lado a lado. Isso é a ligação em paralelo. Se uma lâmpada falha, só a filinha dela sente, e as outras continuam brilhando.\n\nE o pisca-pisca de LED também usa essas filinhas. E quando um LED queima, quase sempre ele deixa a corrente passar direto, e faz sozinho o papel do desvio.\n\nTudo isso começou num dia como hoje. Em vinte e dois de dezembro de mil oitocentos e oitenta e dois, um executivo da empresa de Thomas Edison acendeu a primeira árvore com luzes elétricas: oitenta lampadinhas, vermelhas, brancas e azuis.",
+      "words": 350,
+      "caption": "Uma lampadinha queimada apagava o pisca-pisca inteiro. Mas por quê?\n\nNo pisca-pisca antigo, as lâmpadas eram ligadas em série: a eletricidade sai da tomada, passa por uma lâmpada de cada vez, como uma fila de crianças de mãos dadas, e volta, num caminho só. Dentro de cada lâmpada tem um fio bem fino, o filamento, que esquenta e brilha. Quando a lâmpada queima, esse fio arrebenta, a corrente não tem por onde seguir e a fila inteira apaga, até as lâmpadas perfeitas. Os pisca-piscas mais novos acharam duas saídas. A primeira é um desvio escondido dentro da lâmpada: um fiozinho enrolado embaixo do filamento, coberto por uma capa que não deixa a corrente passar; quando o filamento queima, o calor derrete a capa e esse fio vira uma ponte, mantendo as outras acesas. A segunda é abrir mais caminhos: várias filas menores ligadas em paralelo, e quando uma lâmpada falha, só a filinha dela apaga. O pisca-pisca de LED usa essas mesmas filinhas, e quando um LED queima, quase sempre deixa a corrente passar direto, fazendo o papel do desvio. E tudo começou em 22 de dezembro de 1882, quando Edward H. Johnson, executivo da empresa de Thomas Edison, acendeu a primeira árvore com 80 lâmpadas elétricas vermelhas, brancas e azuis. Fontes: U.S. Department of Energy, How Do Holiday Lights Work? / BBC Bitesize, Series and parallel circuits / Patente US4727449A, Filament bypass circuit / Guinness World Records, First electric Christmas tree lights / History.com, The First Electric Christmas Tree Lights.\n\nCurtiu descobrir como funciona por dentro? Inscreva-se e comente qual curiosidade você quer ver no próximo vídeo!\n\n#curiosidades #natal #piscapisca #eletricidade #ciencia #shorts",
+      "hooks": [
+        {
+          "text": "Noite de Natal, árvore montada. Você liga o pisca-pisca e nenhuma luzinha acende.",
+          "chosen": true,
+          "used": true
+        },
+        {
+          "text": "Uma lampadinha queimada apagava o pisca-pisca inteiro. Mas por quê?",
+          "chosen": true,
+          "used": false
+        },
+        {
+          "text": "O pisca-pisca antigo funcionava como uma fila de crianças de mãos dadas.",
+          "chosen": true,
+          "used": false
+        },
+        {
+          "text": "Todo Natal era a mesma coisa: o pisca-pisca não acendia e ninguém sabia qual lâmpada era a culpada.",
+          "chosen": false,
+          "used": false
+        },
+        {
+          "text": "Se uma lâmpada queimava, as outras quarenta e nove apagavam junto. Tinha um motivo.",
+          "chosen": false,
+          "used": false
+        },
+        {
+          "text": "O pisca-pisca de hoje esconde um fiozinho que o antigo não tinha.",
+          "chosen": false,
+          "used": false
+        },
+        {
+          "text": "Por que o pisca-pisca novo continua aceso quando uma lâmpada queima?",
+          "chosen": false,
+          "used": false
+        },
+        {
+          "text": "Dentro de cada lampadinha de Natal tem uma ponte escondida.",
+          "chosen": false,
+          "used": false
+        },
+        {
+          "text": "Hoje faz cento e quarenta e quatro anos que acenderam a primeira árvore com luz elétrica.",
+          "chosen": false,
+          "used": false
+        },
+        {
+          "text": "Uma lâmpada solta a mão e a fila inteira fica no escuro.",
+          "chosen": false,
+          "used": false
+        }
+      ],
+      "sources": [
+        "Lâmpadas ligadas em série: a eletricidade passa de uma luz para a outra num caminho só e volta à fonte | U.S. Department of Energy, \"How Do Holiday Lights Work?\" (2015) https://www.energy.gov/articles/how-do-holiday-lights-work",
+        "Quando um filamento queima, o circuito abre e todas as luzes apagam | U.S. Department of Energy, \"How Do Holiday Lights Work?\" https://www.energy.gov/articles/how-do-holiday-lights-work ; patente US4727449A \"Filament bypass circuit\" https://patents.google.com/patent/US4727449",
+        "O filamento é o fio fino que esquenta e brilha; quando queima, ele se rompe | U.S. Department of Energy, \"How Do Holiday Lights Work?\" (filament \"blows\" → open circuit)",
+        "Em série, se uma lâmpada quebra, as outras apagam; em paralelo, os outros ramos continuam funcionando | BBC Bitesize, Series and parallel circuits https://www.bbc.co.uk/bitesize/guides/zqxb4qt/revision/2",
+        "Desvio (shunt): fio enrolado embaixo do filamento, coberto por substância isolante; o calor da queima derrete a capa e o fio passa a conduzir, mantendo as outras acesas | U.S. Department of Energy, \"How Do Holiday Lights Work?\"",
+        "Pisca-piscas atuais: vários trechos em série ligados em paralelo | U.S. Department of Energy, \"How Do Holiday Lights Work?\" (\"holiday lights are both in series and in parallel\")",
+        "LED usa a mesma ligação série-paralelo; quando falha, normalmente entra em curto e faz o papel do desvio | U.S. Department of Energy, \"How Do Holiday Lights Work?\" (atualização sobre LED)",
+        "22 de dezembro de 1882: Edward H. Johnson, vice-presidente da Edison Electric Light Company, acendeu a primeira árvore com luzes elétricas, 80 lâmpadas vermelhas, brancas e azuis | Guinness World Records, \"First electric Christmas tree lights\" https://www.guinnessworldrecords.com/world-records/720033-first-electric-christmas-tree-lights ; History.com, \"The First Electric Christmas Tree Lights\" https://www.history.com/articles/electric-christmas-tree-lights"
+      ],
+      "defaultThumb": {
+        "line1": "POR QUE O PISCA-PISCA ANTIGO APAGAVA INTEIRO QUANDO UMA LÂMPADA QUEIMAVA?",
+        "line2": "",
+        "tag": "FATOS EM PAPEL",
+        "theme": "day",
+        "mood": "wow"
+      },
+      "video_url_local": "/assets/videos/por-que-o-pisca-pisca-antigo-apagava-inteiro-quando-uma-lamp.mp4",
+      "youtube": {
+        "id": "XHw1ilR7LRI",
+        "url": "https://www.youtube.com/watch?v=XHw1ilR7LRI",
+        "embed": "https://www.youtube-nocookie.com/embed/XHw1ilR7LRI"
+      }
     }
   ],
   "backlog": [
@@ -2244,7 +2396,7 @@
       "pillar": "Dia a Dia",
       "topic": "Por que o pisca-pisca antigo apagava inteiro quando uma lâmpada queimava?",
       "ytTitle": "Por que o pisca-pisca apagava inteiro?",
-      "status": "PENDENTE"
+      "status": "PRODUZIDO"
     },
     {
       "id": "cal-14",
