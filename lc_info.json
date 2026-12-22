@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-22T16:20:26",
-  "updatedAtLabel": "22/12/2026 às 16:20",
+  "updatedAt": "2026-12-22T16:50:21",
+  "updatedAtLabel": "22/12/2026 às 16:50",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-22T16:49:49",
-    "nextSyncLabel": "16:49",
+    "nextSyncAt": "2026-12-22T17:19:19",
+    "nextSyncLabel": "17:19",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 67294,
-    "followers": 234,
-    "likes": 2838,
+    "views": 67507,
+    "followers": 236,
+    "likes": 2856,
     "comments": 27,
     "onlineApis": 10
   },
@@ -39,11 +39,11 @@
       "queueLabel": "37/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "22/12/2026 às 16:19",
+        "collectedAt": "22/12/2026 às 16:49",
         "totals": {
-          "followers": 150,
-          "views": 25191,
-          "likes": 1278,
+          "followers": 152,
+          "views": 25394,
+          "likes": 1296,
           "comments": 11,
           "posts": 66,
           "onlineCount": 3,
@@ -57,8 +57,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 33,
-            "views": 8420,
-            "likes": 304,
+            "views": 8451,
+            "likes": 305,
             "comments": 0,
             "posts": 37,
             "topContent": [
@@ -66,8 +66,8 @@
                 "id": "cwMkwpzrxNY",
                 "title": "Guerra do Golfo (1990-1991) #shorts #GuerraDoGolfo #Historia",
                 "publishedAt": "2026-12-22",
-                "views": 1094,
-                "likes": 25,
+                "views": 1125,
+                "likes": 26,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=cwMkwpzrxNY"
               },
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "22/12/2026 16:19",
-            "apiOkAt": "2026-12-22T16:20:00"
+            "syncedAt": "22/12/2026 16:49",
+            "apiOkAt": "2026-12-22T16:49:55"
           },
           "instagram": {
             "platform": "instagram",
@@ -126,9 +126,9 @@
             "statusLabel": "API Online",
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
-            "followers": 101,
-            "views": 15116,
-            "likes": 832,
+            "followers": 103,
+            "views": 15287,
+            "likes": 849,
             "comments": 5,
             "posts": 20,
             "topContent": [
@@ -136,7 +136,7 @@
                 "id": "17977749147194086",
                 "title": "🗺️ 1. Guerra Russo-Japonesa (1904-1905)",
                 "publishedAt": "2026-12-21",
-                "views": 1670,
+                "views": 1672,
                 "likes": 110,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhNbderS8Zr/"
@@ -178,24 +178,24 @@
                 "url": "https://www.instagram.com/reel/Dg2o1bePidh/"
               },
               {
-                "id": "18384552667214311",
-                "title": "Em 334 a.C., um jovem rei macedônio de apenas 22 anos cruzou o Estreito de Dardanelos à fr",
-                "publishedAt": "2026-12-06",
-                "views": 1212,
-                "likes": 70,
-                "comments": 0,
-                "url": "https://www.instagram.com/reel/DgnJEvmADnO/"
+                "id": "18114841190653230",
+                "title": "🗺️ Guerra do Golfo (1990-1991)",
+                "publishedAt": "2026-12-22",
+                "views": 1244,
+                "likes": 89,
+                "comments": 1,
+                "url": "https://www.instagram.com/reel/DhQASmigCg7/"
               }
             ],
             "note": "",
-            "syncedAt": "22/12/2026 16:19",
-            "apiOkAt": "2026-12-22T16:20:00",
+            "syncedAt": "22/12/2026 16:49",
+            "apiOkAt": "2026-12-22T16:49:55",
             "publicCheck": {
               "followers": 86,
               "likes": null,
               "posts": 20,
               "views": null,
-              "checkedAt": "22/12/2026 16:20"
+              "checkedAt": "22/12/2026 16:50"
             }
           },
           "tiktok": {
@@ -205,7 +205,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 16,
-            "views": 1655,
+            "views": 1656,
             "likes": 142,
             "comments": 6,
             "shares": 1,
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "22/12/2026 16:19",
-            "apiOkAt": "2026-12-22T16:20:00",
+            "syncedAt": "22/12/2026 16:49",
+            "apiOkAt": "2026-12-22T16:49:55",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "22/12/2026 16:20"
+              "checkedAt": "22/12/2026 16:50"
             }
           }
         }
@@ -332,10 +332,10 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "22/12/2026 às 16:19",
+        "collectedAt": "22/12/2026 às 16:49",
         "totals": {
           "followers": 47,
-          "views": 29406,
+          "views": 29408,
           "likes": 1135,
           "comments": 13,
           "posts": 29,
@@ -350,7 +350,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 41,
-            "views": 18427,
+            "views": 18429,
             "likes": 438,
             "comments": 8,
             "posts": 13,
@@ -410,8 +410,8 @@
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
               }
             ],
-            "syncedAt": "22/12/2026 16:19",
-            "apiOkAt": "2026-12-22T16:20:00"
+            "syncedAt": "22/12/2026 16:49",
+            "apiOkAt": "2026-12-22T16:49:55"
           },
           "instagram": {
             "platform": "instagram",
@@ -481,14 +481,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "22/12/2026 16:19",
-            "apiOkAt": "2026-12-22T16:20:00",
+            "syncedAt": "22/12/2026 16:49",
+            "apiOkAt": "2026-12-22T16:49:55",
             "publicCheck": {
               "followers": 4,
               "likes": null,
               "posts": 13,
               "views": null,
-              "checkedAt": "22/12/2026 16:20"
+              "checkedAt": "22/12/2026 16:50"
             }
           },
           "tiktok": {
@@ -535,14 +535,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "22/12/2026 16:19",
-            "apiOkAt": "2026-12-22T16:20:00",
+            "syncedAt": "22/12/2026 16:49",
+            "apiOkAt": "2026-12-22T16:49:55",
             "publicCheck": {
               "followers": 2,
               "likes": 43,
               "posts": 3,
               "views": null,
-              "checkedAt": "22/12/2026 16:20"
+              "checkedAt": "22/12/2026 16:50"
             }
           }
         }
@@ -600,10 +600,10 @@
       "queueTotal": 21,
       "queueLabel": "11/21 dez (1/dia)",
       "social": {
-        "collectedAt": "22/12/2026 às 16:19",
+        "collectedAt": "22/12/2026 às 16:49",
         "totals": {
           "followers": 35,
-          "views": 12416,
+          "views": 12417,
           "likes": 417,
           "comments": 3,
           "posts": 21,
@@ -618,7 +618,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 23,
-            "views": 8827,
+            "views": 8828,
             "likes": 237,
             "comments": 3,
             "posts": 10,
@@ -672,14 +672,14 @@
                 "id": "zy6Dcr9huBM",
                 "title": "Como aprender qualquer tema em 4 passos (Técnica Feynman) #shorts #fatosnalousa",
                 "publishedAt": "2026-12-20",
-                "views": 729,
+                "views": 730,
                 "likes": 22,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=zy6Dcr9huBM"
               }
             ],
-            "syncedAt": "22/12/2026 16:19",
-            "apiOkAt": "2026-12-22T16:20:00"
+            "syncedAt": "22/12/2026 16:49",
+            "apiOkAt": "2026-12-22T16:49:55"
           },
           "instagram": {
             "platform": "instagram",
@@ -749,8 +749,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "22/12/2026 16:19",
-            "apiOkAt": "2026-12-22T16:20:00"
+            "syncedAt": "22/12/2026 16:49",
+            "apiOkAt": "2026-12-22T16:49:55"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -776,8 +776,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "22/12/2026 16:19",
-            "apiOkAt": "2026-12-22T16:20:00"
+            "syncedAt": "22/12/2026 16:49",
+            "apiOkAt": "2026-12-22T16:49:55"
           }
         }
       },
@@ -834,10 +834,10 @@
       "queueTotal": 48,
       "queueLabel": "3 pastas · 48 clipes",
       "social": {
-        "collectedAt": "22/12/2026 às 16:20",
+        "collectedAt": "22/12/2026 às 16:49",
         "totals": {
           "followers": 2,
-          "views": 281,
+          "views": 288,
           "likes": 8,
           "comments": 0,
           "posts": 1,
@@ -852,7 +852,7 @@
             "accountName": "Poltrona Nove",
             "handle": "@poltronanove",
             "followers": 2,
-            "views": 281,
+            "views": 288,
             "likes": 8,
             "comments": 0,
             "posts": 1,
@@ -861,14 +861,14 @@
                 "id": "pjQu1q5NYLs",
                 "title": "O Justiceiro pergunta a Deus onde está a justiça #shorts  #ojusticeiro  #frankcastle",
                 "publishedAt": "2026-12-22",
-                "views": 281,
+                "views": 288,
                 "likes": 8,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=pjQu1q5NYLs"
               }
             ],
-            "syncedAt": "22/12/2026 16:20",
-            "apiOkAt": "2026-12-22T16:20:00"
+            "syncedAt": "22/12/2026 16:49",
+            "apiOkAt": "2026-12-22T16:49:55"
           },
           "instagram": {
             "platform": "instagram",
