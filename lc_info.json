@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-22T09:20:15",
-  "updatedAtLabel": "22/12/2026 às 09:20",
+  "updatedAt": "2026-12-22T09:50:13",
+  "updatedAtLabel": "22/12/2026 às 09:50",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-22T09:49:49",
-    "nextSyncLabel": "09:49",
+    "nextSyncAt": "2026-12-22T10:19:19",
+    "nextSyncLabel": "10:19",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 63396,
-    "followers": 207,
-    "likes": 2689,
+    "views": 63936,
+    "followers": 211,
+    "likes": 2721,
     "comments": 26,
     "onlineApis": 9
   },
@@ -39,11 +39,11 @@
       "queueLabel": "37/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "22/12/2026 às 09:19",
+        "collectedAt": "22/12/2026 às 09:49",
         "totals": {
-          "followers": 127,
-          "views": 23004,
-          "likes": 1179,
+          "followers": 129,
+          "views": 23321,
+          "likes": 1191,
           "comments": 10,
           "posts": 66,
           "onlineCount": 3,
@@ -56,9 +56,9 @@
             "statusLabel": "API Online",
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
-            "followers": 25,
-            "views": 7413,
-            "likes": 280,
+            "followers": 27,
+            "views": 7646,
+            "likes": 285,
             "comments": 0,
             "posts": 37,
             "topContent": [
@@ -99,6 +99,15 @@
                 "url": "https://www.youtube.com/watch?v=x8ZeIDHo1g0"
               },
               {
+                "id": "cwMkwpzrxNY",
+                "title": "Guerra do Golfo (1990-1991) #shorts #GuerraDoGolfo #Historia",
+                "publishedAt": "2026-12-22",
+                "views": 344,
+                "likes": 6,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=cwMkwpzrxNY"
+              },
+              {
                 "id": "rT9Ya3xyYBY",
                 "title": "Primeira Guerra Mundial (1914-1918) #curiosidades #guerra #primeiraguerramundial",
                 "publishedAt": "2026-12-04",
@@ -106,19 +115,10 @@
                 "likes": 12,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=rT9Ya3xyYBY"
-              },
-              {
-                "id": "pTXiKO31Vi4",
-                "title": "Como surgiu o Império Romano",
-                "publishedAt": "2026-12-06",
-                "views": 343,
-                "likes": 21,
-                "comments": 0,
-                "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "22/12/2026 09:19",
-            "apiOkAt": "2026-12-22T09:19:48"
+            "syncedAt": "22/12/2026 09:49",
+            "apiOkAt": "2026-12-22T09:49:49"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,8 +127,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 86,
-            "views": 13937,
-            "likes": 757,
+            "views": 14021,
+            "likes": 764,
             "comments": 4,
             "posts": 20,
             "topContent": [
@@ -136,7 +136,7 @@
                 "id": "17977749147194086",
                 "title": "🗺️ 1. Guerra Russo-Japonesa (1904-1905)",
                 "publishedAt": "2026-12-21",
-                "views": 1651,
+                "views": 1652,
                 "likes": 111,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhNbderS8Zr/"
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "22/12/2026 09:19",
-            "apiOkAt": "2026-12-22T09:19:48",
+            "syncedAt": "22/12/2026 09:49",
+            "apiOkAt": "2026-12-22T09:49:49",
             "publicCheck": {
               "followers": 77,
               "likes": null,
               "posts": 20,
               "views": null,
-              "checkedAt": "22/12/2026 09:20"
+              "checkedAt": "22/12/2026 09:50"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "22/12/2026 09:19",
-            "apiOkAt": "2026-12-22T09:19:48",
+            "syncedAt": "22/12/2026 09:49",
+            "apiOkAt": "2026-12-22T09:49:49",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "22/12/2026 09:20"
+              "checkedAt": "22/12/2026 09:50"
             }
           }
         }
@@ -332,11 +332,11 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "22/12/2026 às 09:19",
+        "collectedAt": "22/12/2026 às 09:49",
         "totals": {
-          "followers": 45,
-          "views": 28031,
-          "likes": 1097,
+          "followers": 47,
+          "views": 28249,
+          "likes": 1113,
           "comments": 13,
           "posts": 29,
           "onlineCount": 3,
@@ -349,9 +349,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
-            "followers": 39,
-            "views": 17235,
-            "likes": 415,
+            "followers": 41,
+            "views": 17447,
+            "likes": 427,
             "comments": 8,
             "posts": 13,
             "topContent": [
@@ -410,8 +410,8 @@
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
               }
             ],
-            "syncedAt": "22/12/2026 09:19",
-            "apiOkAt": "2026-12-22T09:19:48"
+            "syncedAt": "22/12/2026 09:49",
+            "apiOkAt": "2026-12-22T09:49:49"
           },
           "instagram": {
             "platform": "instagram",
@@ -420,8 +420,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 4,
-            "views": 9870,
-            "likes": 639,
+            "views": 9876,
+            "likes": 643,
             "comments": 2,
             "posts": 13,
             "topContent": [
@@ -481,14 +481,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "22/12/2026 09:19",
-            "apiOkAt": "2026-12-22T09:19:48",
+            "syncedAt": "22/12/2026 09:49",
+            "apiOkAt": "2026-12-22T09:49:49",
             "publicCheck": {
               "followers": 4,
               "likes": null,
               "posts": 13,
               "views": null,
-              "checkedAt": "22/12/2026 09:20"
+              "checkedAt": "22/12/2026 09:50"
             }
           },
           "tiktok": {
@@ -535,14 +535,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "22/12/2026 09:19",
-            "apiOkAt": "2026-12-22T09:19:48",
+            "syncedAt": "22/12/2026 09:49",
+            "apiOkAt": "2026-12-22T09:49:49",
             "publicCheck": {
               "followers": 2,
               "likes": 43,
               "posts": 3,
               "views": null,
-              "checkedAt": "22/12/2026 09:20"
+              "checkedAt": "22/12/2026 09:50"
             }
           }
         }
@@ -600,11 +600,11 @@
       "queueTotal": 21,
       "queueLabel": "11/21 dez (1/dia)",
       "social": {
-        "collectedAt": "22/12/2026 às 09:19",
+        "collectedAt": "22/12/2026 às 09:49",
         "totals": {
           "followers": 35,
-          "views": 12361,
-          "likes": 413,
+          "views": 12366,
+          "likes": 417,
           "comments": 3,
           "posts": 21,
           "onlineCount": 3,
@@ -678,8 +678,8 @@
                 "url": "https://www.youtube.com/watch?v=zy6Dcr9huBM"
               }
             ],
-            "syncedAt": "22/12/2026 09:19",
-            "apiOkAt": "2026-12-22T09:19:48"
+            "syncedAt": "22/12/2026 09:49",
+            "apiOkAt": "2026-12-22T09:49:49"
           },
           "instagram": {
             "platform": "instagram",
@@ -688,8 +688,8 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 10,
-            "views": 3578,
-            "likes": 173,
+            "views": 3583,
+            "likes": 177,
             "comments": 0,
             "posts": 10,
             "topContent": [
@@ -706,7 +706,7 @@
                 "id": "17892502455624499",
                 "title": "🖍️ Quanto vale melhorar 1% ao dia em 1 ano?",
                 "publishedAt": "2026-12-21",
-                "views": 1235,
+                "views": 1236,
                 "likes": 62,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhNbcNeT4TN/"
@@ -749,8 +749,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "22/12/2026 09:19",
-            "apiOkAt": "2026-12-22T09:19:48"
+            "syncedAt": "22/12/2026 09:49",
+            "apiOkAt": "2026-12-22T09:49:49"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -776,8 +776,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "22/12/2026 09:19",
-            "apiOkAt": "2026-12-22T09:19:48"
+            "syncedAt": "22/12/2026 09:49",
+            "apiOkAt": "2026-12-22T09:49:49"
           }
         }
       },
