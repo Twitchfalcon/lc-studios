@@ -1,0 +1,2955 @@
+{
+  "id": "guerra_do_yom_kippur",
+  "title": "Guerra do Yom Kippur (1973)",
+  "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+  "duration": 138.59,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitles": {
+    "enabled": true
+  },
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#F5F0E4",
+    "land": "#E3DAC4",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "Seis de outubro de 1973, duas da tarde. Em Israel, o país jejuava em silêncio: era Yom Kippur, o dia mais sagrado do calendário judaico. Mas, às margens do Canal de Suez, milhares de soldados egípcios esperavam um sinal. Esse sinal viria do Cairo, de Anwar Sadat. Seis anos antes, na Guerra dos Seis Dias, o Egito tinha perdido todo o Sinai. Parecia uma guerra de vingança. Mas Sadat queria outra coisa: um golpe curto, capaz de quebrar o impasse e obrigar o mundo a negociar. Do Cairo, a ordem correu até o canal. Às duas e cinco, a artilharia rugiu, botes cruzaram a água e jatos d'água de alta pressão abriram rombos nas muralhas de areia da Linha Bar-Lev. Em poucas horas, os egípcios avançaram sobre o Sinai e firmaram uma faixa de terra na margem leste, protegida por mísseis antitanque. No mesmo instante, mais de quatrocentos quilômetros ao norte, a Síria lançou mais de mil tanques sobre as Colinas de Golã. Os blindados desceram rumo ao Mar da Galileia, e por dois dias o norte de Israel esteve por um fio. Então os reservistas chegaram, seguraram a linha e empurraram os sírios de volta, até quarenta quilômetros de Damasco. Com o norte seguro, Israel virou para o sul, de volta ao canal. Na noite de quinze de outubro, as tropas de Ariel Sharon acharam uma brecha entre dois exércitos egípcios e cruzaram a água perto do Grande Lago Amargo. Dali, os tanques desceram rumo à cidade de Suez e cercaram o Terceiro Exército egípcio no deserto. Do canal, a guerra se espalhou pelo mundo. Os Estados Unidos abriram uma ponte aérea para Israel, a União Soviética abasteceu Egito e Síria, e as duas superpotências chegaram perto do confronto direto. Os produtores árabes de petróleo responderam com um embargo que ajudou a quadruplicar o preço do barril. Em dezenove dias, mais de dez mil soldados morreram. Em vinte e cinco de outubro, o cessar-fogo da ONU calou as armas. Israel terminou a guerra mais perto do Cairo e de Damasco, mas Sadat conquistou o que buscava: uma mesa de negociação. Cinco anos depois veio Camp David, e em 1982 o Sinai voltou ao Egito. Assim terminou a Guerra do Yom Kippur: a última guerra entre Egito e Israel, e o começo da paz entre os dois. Siga o canal para mais grandes guerras explicadas no mapa.",
+    "provider": "elevenlabs",
+    "voice": "RJeuT9DsnIXyxLZG6HuV",
+    "voiceName": "Brian - Clear, Natural & Educational",
+    "model": "eleven_v4",
+    "language": "pt",
+    "speed": 1.06,
+    "stability": 0.48,
+    "similarity": 0.8,
+    "style": 0.18,
+    "rate": "+6%",
+    "pitch": "-2Hz",
+    "leadIn": 0.65,
+    "autoDuration": true,
+    "segments": [
+      {
+        "id": "cap1_estopim",
+        "rate": "+6%",
+        "text": "Seis de outubro de 1973, duas da tarde. Em Israel, o país jejuava em silêncio: era Yom Kippur, o dia mais sagrado do calendário judaico. Mas, às margens do Canal de Suez, milhares de soldados egípcios esperavam um sinal.",
+        "start": 0.65
+      },
+      {
+        "id": "cap2_virada",
+        "rate": "+6%",
+        "text": "Esse sinal viria do Cairo, de Anwar Sadat. Seis anos antes, na Guerra dos Seis Dias, o Egito tinha perdido todo o Sinai. Parecia uma guerra de vingança. Mas Sadat queria outra coisa: um golpe curto, capaz de quebrar o impasse e obrigar o mundo a negociar.",
+        "gapBefore": 0.55
+      },
+      {
+        "id": "cap3_travessia",
+        "rate": "+6%",
+        "text": "Do Cairo, a ordem correu até o canal. Às duas e cinco, a artilharia rugiu, botes cruzaram a água e jatos d'água de alta pressão abriram rombos nas muralhas de areia da Linha Bar-Lev. Em poucas horas, os egípcios avançaram sobre o Sinai e firmaram uma faixa de terra na margem leste, protegida por mísseis antitanque.",
+        "gapBefore": 0.5
+      },
+      {
+        "id": "cap4_golan",
+        "rate": "+6%",
+        "text": "No mesmo instante, mais de quatrocentos quilômetros ao norte, a Síria lançou mais de mil tanques sobre as Colinas de Golã. Os blindados desceram rumo ao Mar da Galileia, e por dois dias o norte de Israel esteve por um fio. Então os reservistas chegaram, seguraram a linha e empurraram os sírios de volta, até quarenta quilômetros de Damasco.",
+        "gapBefore": 0.5
+      },
+      {
+        "id": "cap5_contraofensiva",
+        "rate": "+6%",
+        "text": "Com o norte seguro, Israel virou para o sul, de volta ao canal. Na noite de quinze de outubro, as tropas de Ariel Sharon acharam uma brecha entre dois exércitos egípcios e cruzaram a água perto do Grande Lago Amargo. Dali, os tanques desceram rumo à cidade de Suez e cercaram o Terceiro Exército egípcio no deserto.",
+        "gapBefore": 0.5
+      },
+      {
+        "id": "cap6_impacto",
+        "rate": "+6%",
+        "text": "Do canal, a guerra se espalhou pelo mundo. Os Estados Unidos abriram uma ponte aérea para Israel, a União Soviética abasteceu Egito e Síria, e as duas superpotências chegaram perto do confronto direto. Os produtores árabes de petróleo responderam com um embargo que ajudou a quadruplicar o preço do barril. Em dezenove dias, mais de dez mil soldados morreram.",
+        "gapBefore": 0.5
+      },
+      {
+        "id": "cap7_conclusao",
+        "rate": "+6%",
+        "text": "Em vinte e cinco de outubro, o cessar-fogo da ONU calou as armas. Israel terminou a guerra mais perto do Cairo e de Damasco, mas Sadat conquistou o que buscava: uma mesa de negociação. Cinco anos depois veio Camp David, e em 1982 o Sinai voltou ao Egito. Assim terminou a Guerra do Yom Kippur: a última guerra entre Egito e Israel, e o começo da paz entre os dois. Siga o canal para mais grandes guerras explicadas no mapa.",
+        "gapBefore": 0.55
+      }
+    ],
+    "audioFile": "assets/audio/guerra_do_yom_kippur_narration.mp3",
+    "mixAudioFile": "assets/audio/guerra_do_yom_kippur_mix.mp3",
+    "voiceEnd": 135.442,
+    "wordTimings": [
+      {
+        "word": "Seis",
+        "start": 0.65,
+        "end": 0.952
+      },
+      {
+        "word": "de",
+        "start": 1.027,
+        "end": 1.065
+      },
+      {
+        "word": "outubro",
+        "start": 1.103,
+        "end": 1.48
+      },
+      {
+        "word": "de",
+        "start": 1.556,
+        "end": 1.631
+      },
+      {
+        "word": "1973",
+        "start": 1.707,
+        "end": 3.669
+      },
+      {
+        "word": "duas",
+        "start": 3.744,
+        "end": 3.895
+      },
+      {
+        "word": "da",
+        "start": 3.971,
+        "end": 4.046
+      },
+      {
+        "word": "tarde",
+        "start": 4.122,
+        "end": 4.688
+      },
+      {
+        "word": "Em",
+        "start": 4.952,
+        "end": 5.027
+      },
+      {
+        "word": "Israel",
+        "start": 5.292,
+        "end": 5.782
+      },
+      {
+        "word": "o",
+        "start": 5.82,
+        "end": 5.858
+      },
+      {
+        "word": "país",
+        "start": 5.933,
+        "end": 6.159
+      },
+      {
+        "word": "jejuava",
+        "start": 6.235,
+        "end": 6.688
+      },
+      {
+        "word": "em",
+        "start": 6.763,
+        "end": 6.839
+      },
+      {
+        "word": "silêncio",
+        "start": 6.914,
+        "end": 7.744
+      },
+      {
+        "word": "era",
+        "start": 7.858,
+        "end": 7.971
+      },
+      {
+        "word": "Yom",
+        "start": 8.008,
+        "end": 8.197
+      },
+      {
+        "word": "Kippur",
+        "start": 8.273,
+        "end": 8.952
+      },
+      {
+        "word": "o",
+        "start": 8.99,
+        "end": 9.027
+      },
+      {
+        "word": "dia",
+        "start": 9.103,
+        "end": 9.329
+      },
+      {
+        "word": "mais",
+        "start": 9.405,
+        "end": 9.556
+      },
+      {
+        "word": "sagrado",
+        "start": 9.631,
+        "end": 10.084
+      },
+      {
+        "word": "do",
+        "start": 10.122,
+        "end": 10.159
+      },
+      {
+        "word": "calendário",
+        "start": 10.235,
+        "end": 10.612
+      },
+      {
+        "word": "judaico",
+        "start": 10.688,
+        "end": 11.518
+      },
+      {
+        "word": "Mas",
+        "start": 11.593,
+        "end": 12.046
+      },
+      {
+        "word": "às",
+        "start": 12.122,
+        "end": 12.235
+      },
+      {
+        "word": "margens",
+        "start": 12.273,
+        "end": 12.575
+      },
+      {
+        "word": "do",
+        "start": 12.65,
+        "end": 12.725
+      },
+      {
+        "word": "Canal",
+        "start": 12.801,
+        "end": 12.952
+      },
+      {
+        "word": "de",
+        "start": 12.99,
+        "end": 13.027
+      },
+      {
+        "word": "Suez",
+        "start": 13.103,
+        "end": 13.707
+      },
+      {
+        "word": "milhares",
+        "start": 13.782,
+        "end": 14.235
+      },
+      {
+        "word": "de",
+        "start": 14.31,
+        "end": 14.348
+      },
+      {
+        "word": "soldados",
+        "start": 14.386,
+        "end": 14.839
+      },
+      {
+        "word": "egípcios",
+        "start": 14.914,
+        "end": 15.367
+      },
+      {
+        "word": "esperavam",
+        "start": 15.442,
+        "end": 15.895
+      },
+      {
+        "word": "um",
+        "start": 15.971,
+        "end": 16.046
+      },
+      {
+        "word": "sinal",
+        "start": 16.084,
+        "end": 16.65
+      },
+      {
+        "word": "Esse",
+        "start": 16.876,
+        "end": 17.027
+      },
+      {
+        "word": "sinal",
+        "start": 17.065,
+        "end": 17.405
+      },
+      {
+        "word": "viria",
+        "start": 17.48,
+        "end": 17.707
+      },
+      {
+        "word": "do",
+        "start": 17.744,
+        "end": 17.782
+      },
+      {
+        "word": "Cairo",
+        "start": 17.858,
+        "end": 18.461
+      },
+      {
+        "word": "de",
+        "start": 18.537,
+        "end": 18.612
+      },
+      {
+        "word": "Anwar",
+        "start": 18.688,
+        "end": 18.99
+      },
+      {
+        "word": "Sadat",
+        "start": 19.103,
+        "end": 19.782
+      },
+      {
+        "word": "Seis",
+        "start": 20.046,
+        "end": 20.197
+      },
+      {
+        "word": "anos",
+        "start": 20.273,
+        "end": 20.499
+      },
+      {
+        "word": "antes",
+        "start": 20.575,
+        "end": 20.952
+      },
+      {
+        "word": "na",
+        "start": 20.99,
+        "end": 21.027
+      },
+      {
+        "word": "Guerra",
+        "start": 21.178,
+        "end": 21.329
+      },
+      {
+        "word": "dos",
+        "start": 21.405,
+        "end": 21.48
+      },
+      {
+        "word": "Seis",
+        "start": 21.518,
+        "end": 21.707
+      },
+      {
+        "word": "Dias",
+        "start": 21.782,
+        "end": 22.31
+      },
+      {
+        "word": "o",
+        "start": 22.348,
+        "end": 22.386
+      },
+      {
+        "word": "Egito",
+        "start": 22.461,
+        "end": 22.763
+      },
+      {
+        "word": "tinha",
+        "start": 22.801,
+        "end": 22.99
+      },
+      {
+        "word": "perdido",
+        "start": 23.065,
+        "end": 23.367
+      },
+      {
+        "word": "todo",
+        "start": 23.593,
+        "end": 23.82
+      },
+      {
+        "word": "o",
+        "start": 23.858,
+        "end": 23.895
+      },
+      {
+        "word": "Sinai",
+        "start": 23.971,
+        "end": 24.499
+      },
+      {
+        "word": "Parecia",
+        "start": 24.65,
+        "end": 25.027
+      },
+      {
+        "word": "uma",
+        "start": 25.103,
+        "end": 25.178
+      },
+      {
+        "word": "guerra",
+        "start": 25.254,
+        "end": 25.405
+      },
+      {
+        "word": "de",
+        "start": 25.48,
+        "end": 25.556
+      },
+      {
+        "word": "vingança",
+        "start": 25.669,
+        "end": 26.159
+      },
+      {
+        "word": "Mas",
+        "start": 26.461,
+        "end": 26.612
+      },
+      {
+        "word": "Sadat",
+        "start": 26.725,
+        "end": 27.065
+      },
+      {
+        "word": "queria",
+        "start": 27.141,
+        "end": 27.367
+      },
+      {
+        "word": "outra",
+        "start": 27.442,
+        "end": 27.593
+      },
+      {
+        "word": "coisa",
+        "start": 27.669,
+        "end": 28.348
+      },
+      {
+        "word": "um",
+        "start": 28.386,
+        "end": 28.424
+      },
+      {
+        "word": "golpe",
+        "start": 28.499,
+        "end": 28.725
+      },
+      {
+        "word": "curto",
+        "start": 28.876,
+        "end": 29.405
+      },
+      {
+        "word": "capaz",
+        "start": 29.518,
+        "end": 29.707
+      },
+      {
+        "word": "de",
+        "start": 29.782,
+        "end": 29.858
+      },
+      {
+        "word": "quebrar",
+        "start": 29.933,
+        "end": 30.235
+      },
+      {
+        "word": "o",
+        "start": 30.273,
+        "end": 30.31
+      },
+      {
+        "word": "impasse",
+        "start": 30.424,
+        "end": 30.839
+      },
+      {
+        "word": "e",
+        "start": 30.914,
+        "end": 30.99
+      },
+      {
+        "word": "obrigar",
+        "start": 31.065,
+        "end": 31.442
+      },
+      {
+        "word": "o",
+        "start": 31.48,
+        "end": 31.518
+      },
+      {
+        "word": "mundo",
+        "start": 31.593,
+        "end": 31.744
+      },
+      {
+        "word": "a",
+        "start": 31.82,
+        "end": 31.87
+      },
+      {
+        "word": "negociar",
+        "start": 31.921,
+        "end": 32.65
+      },
+      {
+        "word": "Do",
+        "start": 32.876,
+        "end": 32.952
+      },
+      {
+        "word": "Cairo",
+        "start": 33.027,
+        "end": 33.556
+      },
+      {
+        "word": "a",
+        "start": 33.593,
+        "end": 33.631
+      },
+      {
+        "word": "ordem",
+        "start": 33.707,
+        "end": 34.008
+      },
+      {
+        "word": "correu",
+        "start": 34.084,
+        "end": 34.386
+      },
+      {
+        "word": "até",
+        "start": 34.461,
+        "end": 34.562
+      },
+      {
+        "word": "o",
+        "start": 34.587,
+        "end": 34.612
+      },
+      {
+        "word": "canal",
+        "start": 34.688,
+        "end": 35.178
+      },
+      {
+        "word": "Às",
+        "start": 35.367,
+        "end": 35.556
+      },
+      {
+        "word": "duas",
+        "start": 35.593,
+        "end": 35.744
+      },
+      {
+        "word": "e",
+        "start": 35.82,
+        "end": 35.895
+      },
+      {
+        "word": "cinco",
+        "start": 35.971,
+        "end": 36.424
+      },
+      {
+        "word": "a",
+        "start": 36.461,
+        "end": 36.499
+      },
+      {
+        "word": "artilharia",
+        "start": 36.575,
+        "end": 37.027
+      },
+      {
+        "word": "rugiu",
+        "start": 37.141,
+        "end": 37.707
+      },
+      {
+        "word": "botes",
+        "start": 37.782,
+        "end": 38.084
+      },
+      {
+        "word": "cruzaram",
+        "start": 38.159,
+        "end": 38.537
+      },
+      {
+        "word": "a",
+        "start": 38.612,
+        "end": 38.688
+      },
+      {
+        "word": "água",
+        "start": 38.801,
+        "end": 38.99
+      },
+      {
+        "word": "e",
+        "start": 39.141,
+        "end": 39.216
+      },
+      {
+        "word": "jatos",
+        "start": 39.292,
+        "end": 39.593
+      },
+      {
+        "word": "d'água",
+        "start": 39.669,
+        "end": 39.895
+      },
+      {
+        "word": "de",
+        "start": 39.971,
+        "end": 40.008
+      },
+      {
+        "word": "alta",
+        "start": 40.046,
+        "end": 40.197
+      },
+      {
+        "word": "pressão",
+        "start": 40.273,
+        "end": 40.65
+      },
+      {
+        "word": "abriram",
+        "start": 40.725,
+        "end": 41.103
+      },
+      {
+        "word": "rombos",
+        "start": 41.216,
+        "end": 41.48
+      },
+      {
+        "word": "nas",
+        "start": 41.556,
+        "end": 41.631
+      },
+      {
+        "word": "muralhas",
+        "start": 41.707,
+        "end": 42.008
+      },
+      {
+        "word": "de",
+        "start": 42.084,
+        "end": 42.122
+      },
+      {
+        "word": "areia",
+        "start": 42.159,
+        "end": 42.461
+      },
+      {
+        "word": "da",
+        "start": 42.537,
+        "end": 42.612
+      },
+      {
+        "word": "Linha",
+        "start": 42.65,
+        "end": 42.839
+      },
+      {
+        "word": "Bar-Lev",
+        "start": 42.914,
+        "end": 43.744
+      },
+      {
+        "word": "Em",
+        "start": 43.858,
+        "end": 43.971
+      },
+      {
+        "word": "poucas",
+        "start": 43.996,
+        "end": 44.273
+      },
+      {
+        "word": "horas",
+        "start": 44.348,
+        "end": 44.801
+      },
+      {
+        "word": "os",
+        "start": 44.876,
+        "end": 44.952
+      },
+      {
+        "word": "egípcios",
+        "start": 45.027,
+        "end": 45.405
+      },
+      {
+        "word": "avançaram",
+        "start": 45.518,
+        "end": 46.008
+      },
+      {
+        "word": "sobre",
+        "start": 46.058,
+        "end": 46.159
+      },
+      {
+        "word": "o",
+        "start": 46.197,
+        "end": 46.235
+      },
+      {
+        "word": "Sinai",
+        "start": 46.31,
+        "end": 46.612
+      },
+      {
+        "word": "e",
+        "start": 46.763,
+        "end": 46.839
+      },
+      {
+        "word": "firmaram",
+        "start": 46.914,
+        "end": 47.216
+      },
+      {
+        "word": "uma",
+        "start": 47.292,
+        "end": 47.367
+      },
+      {
+        "word": "faixa",
+        "start": 47.518,
+        "end": 47.744
+      },
+      {
+        "word": "de",
+        "start": 47.82,
+        "end": 47.895
+      },
+      {
+        "word": "terra",
+        "start": 47.971,
+        "end": 48.197
+      },
+      {
+        "word": "na",
+        "start": 48.273,
+        "end": 48.348
+      },
+      {
+        "word": "margem",
+        "start": 48.398,
+        "end": 48.65
+      },
+      {
+        "word": "leste",
+        "start": 48.725,
+        "end": 49.178
+      },
+      {
+        "word": "protegida",
+        "start": 49.254,
+        "end": 49.707
+      },
+      {
+        "word": "por",
+        "start": 49.782,
+        "end": 49.933
+      },
+      {
+        "word": "mísseis",
+        "start": 49.971,
+        "end": 50.235
+      },
+      {
+        "word": "antitanque",
+        "start": 50.31,
+        "end": 51.216
+      },
+      {
+        "word": "No",
+        "start": 51.292,
+        "end": 51.367
+      },
+      {
+        "word": "mesmo",
+        "start": 51.442,
+        "end": 51.593
+      },
+      {
+        "word": "instante",
+        "start": 51.782,
+        "end": 52.273
+      },
+      {
+        "word": "mais",
+        "start": 52.31,
+        "end": 52.424
+      },
+      {
+        "word": "de",
+        "start": 52.499,
+        "end": 52.575
+      },
+      {
+        "word": "quatrocentos",
+        "start": 52.612,
+        "end": 53.178
+      },
+      {
+        "word": "quilômetros",
+        "start": 53.254,
+        "end": 53.707
+      },
+      {
+        "word": "ao",
+        "start": 53.744,
+        "end": 53.782
+      },
+      {
+        "word": "norte",
+        "start": 53.858,
+        "end": 54.386
+      },
+      {
+        "word": "a",
+        "start": 54.424,
+        "end": 54.461
+      },
+      {
+        "word": "Síria",
+        "start": 54.612,
+        "end": 54.839
+      },
+      {
+        "word": "lançou",
+        "start": 54.914,
+        "end": 55.216
+      },
+      {
+        "word": "mais",
+        "start": 55.254,
+        "end": 55.367
+      },
+      {
+        "word": "de",
+        "start": 55.442,
+        "end": 55.669
+      },
+      {
+        "word": "mil",
+        "start": 55.744,
+        "end": 55.82
+      },
+      {
+        "word": "tanques",
+        "start": 55.971,
+        "end": 56.273
+      },
+      {
+        "word": "sobre",
+        "start": 56.31,
+        "end": 56.424
+      },
+      {
+        "word": "as",
+        "start": 56.499,
+        "end": 56.575
+      },
+      {
+        "word": "Colinas",
+        "start": 56.65,
+        "end": 56.952
+      },
+      {
+        "word": "de",
+        "start": 56.99,
+        "end": 57.027
+      },
+      {
+        "word": "Golã",
+        "start": 57.065,
+        "end": 57.631
+      },
+      {
+        "word": "Os",
+        "start": 57.707,
+        "end": 57.782
+      },
+      {
+        "word": "blindados",
+        "start": 57.933,
+        "end": 58.31
+      },
+      {
+        "word": "desceram",
+        "start": 58.424,
+        "end": 58.763
+      },
+      {
+        "word": "rumo",
+        "start": 58.839,
+        "end": 59.04
+      },
+      {
+        "word": "ao",
+        "start": 59.091,
+        "end": 59.141
+      },
+      {
+        "word": "Mar",
+        "start": 59.216,
+        "end": 59.292
+      },
+      {
+        "word": "da",
+        "start": 59.329,
+        "end": 59.367
+      },
+      {
+        "word": "Galileia",
+        "start": 59.442,
+        "end": 60.122
+      },
+      {
+        "word": "e",
+        "start": 60.197,
+        "end": 60.273
+      },
+      {
+        "word": "por",
+        "start": 60.386,
+        "end": 60.499
+      },
+      {
+        "word": "dois",
+        "start": 60.537,
+        "end": 60.725
+      },
+      {
+        "word": "dias",
+        "start": 60.801,
+        "end": 61.103
+      },
+      {
+        "word": "o",
+        "start": 61.178,
+        "end": 61.254
+      },
+      {
+        "word": "norte",
+        "start": 61.329,
+        "end": 61.48
+      },
+      {
+        "word": "de",
+        "start": 61.556,
+        "end": 61.593
+      },
+      {
+        "word": "Israel",
+        "start": 61.631,
+        "end": 62.084
+      },
+      {
+        "word": "esteve",
+        "start": 62.197,
+        "end": 62.537
+      },
+      {
+        "word": "por",
+        "start": 62.575,
+        "end": 62.612
+      },
+      {
+        "word": "um",
+        "start": 62.688,
+        "end": 62.839
+      },
+      {
+        "word": "fio",
+        "start": 62.914,
+        "end": 63.518
+      },
+      {
+        "word": "Então",
+        "start": 63.669,
+        "end": 63.895
+      },
+      {
+        "word": "os",
+        "start": 63.971,
+        "end": 64.046
+      },
+      {
+        "word": "reservistas",
+        "start": 64.122,
+        "end": 64.65
+      },
+      {
+        "word": "chegaram",
+        "start": 64.688,
+        "end": 65.329
+      },
+      {
+        "word": "seguraram",
+        "start": 65.405,
+        "end": 65.858
+      },
+      {
+        "word": "a",
+        "start": 65.895,
+        "end": 65.933
+      },
+      {
+        "word": "linha",
+        "start": 66.084,
+        "end": 66.235
+      },
+      {
+        "word": "e",
+        "start": 66.461,
+        "end": 66.537
+      },
+      {
+        "word": "empurraram",
+        "start": 66.65,
+        "end": 67.141
+      },
+      {
+        "word": "os",
+        "start": 67.216,
+        "end": 67.292
+      },
+      {
+        "word": "sírios",
+        "start": 67.329,
+        "end": 67.593
+      },
+      {
+        "word": "de",
+        "start": 67.669,
+        "end": 67.744
+      },
+      {
+        "word": "volta",
+        "start": 67.858,
+        "end": 68.273
+      },
+      {
+        "word": "até",
+        "start": 68.348,
+        "end": 68.575
+      },
+      {
+        "word": "quarenta",
+        "start": 68.65,
+        "end": 69.027
+      },
+      {
+        "word": "quilômetros",
+        "start": 69.103,
+        "end": 69.556
+      },
+      {
+        "word": "de",
+        "start": 69.593,
+        "end": 69.631
+      },
+      {
+        "word": "Damasco",
+        "start": 69.707,
+        "end": 70.461
+      },
+      {
+        "word": "Com",
+        "start": 70.537,
+        "end": 70.612
+      },
+      {
+        "word": "o",
+        "start": 70.65,
+        "end": 70.688
+      },
+      {
+        "word": "norte",
+        "start": 70.725,
+        "end": 70.914
+      },
+      {
+        "word": "seguro",
+        "start": 70.99,
+        "end": 71.669
+      },
+      {
+        "word": "Israel",
+        "start": 71.895,
+        "end": 72.122
+      },
+      {
+        "word": "virou",
+        "start": 72.197,
+        "end": 72.348
+      },
+      {
+        "word": "para",
+        "start": 72.424,
+        "end": 72.499
+      },
+      {
+        "word": "o",
+        "start": 72.575,
+        "end": 72.65
+      },
+      {
+        "word": "sul",
+        "start": 72.688,
+        "end": 73.103
+      },
+      {
+        "word": "de",
+        "start": 73.178,
+        "end": 73.254
+      },
+      {
+        "word": "volta",
+        "start": 73.405,
+        "end": 73.631
+      },
+      {
+        "word": "ao",
+        "start": 73.669,
+        "end": 73.707
+      },
+      {
+        "word": "canal",
+        "start": 73.782,
+        "end": 74.386
+      },
+      {
+        "word": "Na",
+        "start": 74.461,
+        "end": 74.537
+      },
+      {
+        "word": "noite",
+        "start": 74.575,
+        "end": 74.763
+      },
+      {
+        "word": "de",
+        "start": 74.839,
+        "end": 74.914
+      },
+      {
+        "word": "quinze",
+        "start": 74.99,
+        "end": 75.141
+      },
+      {
+        "word": "de",
+        "start": 75.216,
+        "end": 75.254
+      },
+      {
+        "word": "outubro",
+        "start": 75.292,
+        "end": 75.895
+      },
+      {
+        "word": "as",
+        "start": 75.971,
+        "end": 76.046
+      },
+      {
+        "word": "tropas",
+        "start": 76.122,
+        "end": 76.348
+      },
+      {
+        "word": "de",
+        "start": 76.424,
+        "end": 76.499
+      },
+      {
+        "word": "Ariel",
+        "start": 76.575,
+        "end": 76.725
+      },
+      {
+        "word": "Sharon",
+        "start": 76.801,
+        "end": 77.178
+      },
+      {
+        "word": "acharam",
+        "start": 77.292,
+        "end": 77.556
+      },
+      {
+        "word": "uma",
+        "start": 77.631,
+        "end": 77.782
+      },
+      {
+        "word": "brecha",
+        "start": 77.858,
+        "end": 78.159
+      },
+      {
+        "word": "entre",
+        "start": 78.273,
+        "end": 78.386
+      },
+      {
+        "word": "dois",
+        "start": 78.461,
+        "end": 78.688
+      },
+      {
+        "word": "exércitos",
+        "start": 78.763,
+        "end": 79.216
+      },
+      {
+        "word": "egípcios",
+        "start": 79.292,
+        "end": 79.744
+      },
+      {
+        "word": "e",
+        "start": 79.895,
+        "end": 80.046
+      },
+      {
+        "word": "cruzaram",
+        "start": 80.122,
+        "end": 80.499
+      },
+      {
+        "word": "a",
+        "start": 80.537,
+        "end": 80.575
+      },
+      {
+        "word": "água",
+        "start": 80.65,
+        "end": 80.952
+      },
+      {
+        "word": "perto",
+        "start": 80.99,
+        "end": 81.254
+      },
+      {
+        "word": "do",
+        "start": 81.329,
+        "end": 81.405
+      },
+      {
+        "word": "Grande",
+        "start": 81.442,
+        "end": 81.631
+      },
+      {
+        "word": "Lago",
+        "start": 81.707,
+        "end": 81.933
+      },
+      {
+        "word": "Amargo",
+        "start": 82.008,
+        "end": 82.688
+      },
+      {
+        "word": "Dali",
+        "start": 82.763,
+        "end": 83.292
+      },
+      {
+        "word": "os",
+        "start": 83.367,
+        "end": 83.442
+      },
+      {
+        "word": "tanques",
+        "start": 83.518,
+        "end": 83.82
+      },
+      {
+        "word": "desceram",
+        "start": 83.933,
+        "end": 84.273
+      },
+      {
+        "word": "rumo",
+        "start": 84.348,
+        "end": 84.525
+      },
+      {
+        "word": "à",
+        "start": 84.549,
+        "end": 84.575
+      },
+      {
+        "word": "cidade",
+        "start": 84.65,
+        "end": 84.952
+      },
+      {
+        "word": "de",
+        "start": 84.99,
+        "end": 85.027
+      },
+      {
+        "word": "Suez",
+        "start": 85.103,
+        "end": 85.48
+      },
+      {
+        "word": "e",
+        "start": 85.631,
+        "end": 85.707
+      },
+      {
+        "word": "cercaram",
+        "start": 85.782,
+        "end": 86.235
+      },
+      {
+        "word": "o",
+        "start": 86.273,
+        "end": 86.31
+      },
+      {
+        "word": "Terceiro",
+        "start": 86.386,
+        "end": 86.763
+      },
+      {
+        "word": "Exército",
+        "start": 86.839,
+        "end": 87.292
+      },
+      {
+        "word": "egípcio",
+        "start": 87.367,
+        "end": 87.669
+      },
+      {
+        "word": "no",
+        "start": 87.744,
+        "end": 87.82
+      },
+      {
+        "word": "deserto",
+        "start": 87.895,
+        "end": 88.65
+      },
+      {
+        "word": "Do",
+        "start": 88.725,
+        "end": 88.801
+      },
+      {
+        "word": "canal",
+        "start": 88.876,
+        "end": 89.405
+      },
+      {
+        "word": "a",
+        "start": 89.442,
+        "end": 89.48
+      },
+      {
+        "word": "guerra",
+        "start": 89.556,
+        "end": 89.782
+      },
+      {
+        "word": "se",
+        "start": 89.858,
+        "end": 89.933
+      },
+      {
+        "word": "espalhou",
+        "start": 89.971,
+        "end": 90.386
+      },
+      {
+        "word": "pelo",
+        "start": 90.436,
+        "end": 90.537
+      },
+      {
+        "word": "mundo",
+        "start": 90.612,
+        "end": 91.065
+      },
+      {
+        "word": "Os",
+        "start": 91.216,
+        "end": 91.292
+      },
+      {
+        "word": "Estados",
+        "start": 91.367,
+        "end": 91.669
+      },
+      {
+        "word": "Unidos",
+        "start": 91.744,
+        "end": 92.046
+      },
+      {
+        "word": "abriram",
+        "start": 92.122,
+        "end": 92.424
+      },
+      {
+        "word": "uma",
+        "start": 92.499,
+        "end": 92.575
+      },
+      {
+        "word": "ponte",
+        "start": 92.65,
+        "end": 92.876
+      },
+      {
+        "word": "aérea",
+        "start": 92.952,
+        "end": 93.178
+      },
+      {
+        "word": "para",
+        "start": 93.254,
+        "end": 93.329
+      },
+      {
+        "word": "Israel",
+        "start": 93.405,
+        "end": 94.008
+      },
+      {
+        "word": "a",
+        "start": 94.084,
+        "end": 94.122
+      },
+      {
+        "word": "União",
+        "start": 94.159,
+        "end": 94.31
+      },
+      {
+        "word": "Soviética",
+        "start": 94.386,
+        "end": 94.914
+      },
+      {
+        "word": "abasteceu",
+        "start": 94.952,
+        "end": 95.442
+      },
+      {
+        "word": "Egito",
+        "start": 95.518,
+        "end": 95.895
+      },
+      {
+        "word": "e",
+        "start": 95.945,
+        "end": 95.996
+      },
+      {
+        "word": "Síria",
+        "start": 96.046,
+        "end": 96.575
+      },
+      {
+        "word": "e",
+        "start": 96.612,
+        "end": 96.65
+      },
+      {
+        "word": "as",
+        "start": 96.725,
+        "end": 96.801
+      },
+      {
+        "word": "duas",
+        "start": 96.876,
+        "end": 97.027
+      },
+      {
+        "word": "superpotências",
+        "start": 97.103,
+        "end": 97.858
+      },
+      {
+        "word": "chegaram",
+        "start": 97.895,
+        "end": 98.235
+      },
+      {
+        "word": "perto",
+        "start": 98.31,
+        "end": 98.537
+      },
+      {
+        "word": "do",
+        "start": 98.612,
+        "end": 98.688
+      },
+      {
+        "word": "confronto",
+        "start": 98.763,
+        "end": 99.141
+      },
+      {
+        "word": "direto",
+        "start": 99.254,
+        "end": 99.744
+      },
+      {
+        "word": "Os",
+        "start": 99.895,
+        "end": 99.971
+      },
+      {
+        "word": "produtores",
+        "start": 100.046,
+        "end": 100.499
+      },
+      {
+        "word": "árabes",
+        "start": 100.575,
+        "end": 100.876
+      },
+      {
+        "word": "de",
+        "start": 100.914,
+        "end": 100.952
+      },
+      {
+        "word": "petróleo",
+        "start": 101.027,
+        "end": 101.48
+      },
+      {
+        "word": "responderam",
+        "start": 101.556,
+        "end": 102.008
+      },
+      {
+        "word": "com",
+        "start": 102.084,
+        "end": 102.159
+      },
+      {
+        "word": "um",
+        "start": 102.197,
+        "end": 102.235
+      },
+      {
+        "word": "embargo",
+        "start": 102.31,
+        "end": 102.763
+      },
+      {
+        "word": "que",
+        "start": 102.801,
+        "end": 102.839
+      },
+      {
+        "word": "ajudou",
+        "start": 102.914,
+        "end": 103.141
+      },
+      {
+        "word": "a",
+        "start": 103.216,
+        "end": 103.292
+      },
+      {
+        "word": "quadruplicar",
+        "start": 103.367,
+        "end": 104.046
+      },
+      {
+        "word": "o",
+        "start": 104.122,
+        "end": 104.197
+      },
+      {
+        "word": "preço",
+        "start": 104.273,
+        "end": 104.424
+      },
+      {
+        "word": "do",
+        "start": 104.499,
+        "end": 104.537
+      },
+      {
+        "word": "barril",
+        "start": 104.575,
+        "end": 105.065
+      },
+      {
+        "word": "Em",
+        "start": 105.254,
+        "end": 105.405
+      },
+      {
+        "word": "dezenove",
+        "start": 105.442,
+        "end": 105.858
+      },
+      {
+        "word": "dias",
+        "start": 105.933,
+        "end": 106.537
+      },
+      {
+        "word": "mais",
+        "start": 106.612,
+        "end": 106.763
+      },
+      {
+        "word": "de",
+        "start": 106.839,
+        "end": 106.914
+      },
+      {
+        "word": "dez",
+        "start": 107.065,
+        "end": 107.292
+      },
+      {
+        "word": "mil",
+        "start": 107.442,
+        "end": 107.518
+      },
+      {
+        "word": "soldados",
+        "start": 107.593,
+        "end": 108.046
+      },
+      {
+        "word": "morreram",
+        "start": 108.122,
+        "end": 108.876
+      },
+      {
+        "word": "Em",
+        "start": 108.952,
+        "end": 109.027
+      },
+      {
+        "word": "vinte",
+        "start": 109.103,
+        "end": 109.254
+      },
+      {
+        "word": "e",
+        "start": 109.292,
+        "end": 109.329
+      },
+      {
+        "word": "cinco",
+        "start": 109.405,
+        "end": 109.518
+      },
+      {
+        "word": "de",
+        "start": 109.556,
+        "end": 109.631
+      },
+      {
+        "word": "outubro",
+        "start": 109.707,
+        "end": 110.235
+      },
+      {
+        "word": "o",
+        "start": 110.31,
+        "end": 110.348
+      },
+      {
+        "word": "cessar-fogo",
+        "start": 110.386,
+        "end": 110.99
+      },
+      {
+        "word": "da",
+        "start": 111.065,
+        "end": 111.141
+      },
+      {
+        "word": "ONU",
+        "start": 111.216,
+        "end": 111.442
+      },
+      {
+        "word": "calou",
+        "start": 111.556,
+        "end": 111.744
+      },
+      {
+        "word": "as",
+        "start": 111.82,
+        "end": 111.895
+      },
+      {
+        "word": "armas",
+        "start": 111.971,
+        "end": 112.499
+      },
+      {
+        "word": "Israel",
+        "start": 112.65,
+        "end": 113.103
+      },
+      {
+        "word": "terminou",
+        "start": 113.254,
+        "end": 113.48
+      },
+      {
+        "word": "a",
+        "start": 113.518,
+        "end": 113.556
+      },
+      {
+        "word": "guerra",
+        "start": 113.631,
+        "end": 113.858
+      },
+      {
+        "word": "mais",
+        "start": 113.933,
+        "end": 114.235
+      },
+      {
+        "word": "perto",
+        "start": 114.273,
+        "end": 114.537
+      },
+      {
+        "word": "do",
+        "start": 114.575,
+        "end": 114.612
+      },
+      {
+        "word": "Cairo",
+        "start": 114.688,
+        "end": 114.99
+      },
+      {
+        "word": "e",
+        "start": 115.027,
+        "end": 115.065
+      },
+      {
+        "word": "de",
+        "start": 115.103,
+        "end": 115.141
+      },
+      {
+        "word": "Damasco",
+        "start": 115.178,
+        "end": 115.895
+      },
+      {
+        "word": "mas",
+        "start": 115.971,
+        "end": 116.046
+      },
+      {
+        "word": "Sadat",
+        "start": 116.122,
+        "end": 116.499
+      },
+      {
+        "word": "conquistou",
+        "start": 116.575,
+        "end": 117.027
+      },
+      {
+        "word": "o",
+        "start": 117.065,
+        "end": 117.103
+      },
+      {
+        "word": "que",
+        "start": 117.141,
+        "end": 117.178
+      },
+      {
+        "word": "buscava",
+        "start": 117.254,
+        "end": 118.008
+      },
+      {
+        "word": "uma",
+        "start": 118.122,
+        "end": 118.235
+      },
+      {
+        "word": "mesa",
+        "start": 118.31,
+        "end": 118.575
+      },
+      {
+        "word": "de",
+        "start": 118.612,
+        "end": 118.688
+      },
+      {
+        "word": "negociação",
+        "start": 118.763,
+        "end": 119.669
+      },
+      {
+        "word": "Cinco",
+        "start": 119.744,
+        "end": 119.971
+      },
+      {
+        "word": "anos",
+        "start": 120.046,
+        "end": 120.197
+      },
+      {
+        "word": "depois",
+        "start": 120.273,
+        "end": 120.65
+      },
+      {
+        "word": "veio",
+        "start": 120.801,
+        "end": 121.027
+      },
+      {
+        "word": "Camp",
+        "start": 121.103,
+        "end": 121.254
+      },
+      {
+        "word": "David",
+        "start": 121.329,
+        "end": 122.008
+      },
+      {
+        "word": "e",
+        "start": 122.046,
+        "end": 122.084
+      },
+      {
+        "word": "em",
+        "start": 122.159,
+        "end": 122.235
+      },
+      {
+        "word": "1982",
+        "start": 122.31,
+        "end": 123.593
+      },
+      {
+        "word": "o",
+        "start": 123.971,
+        "end": 124.046
+      },
+      {
+        "word": "Sinai",
+        "start": 124.122,
+        "end": 124.424
+      },
+      {
+        "word": "voltou",
+        "start": 124.499,
+        "end": 124.876
+      },
+      {
+        "word": "ao",
+        "start": 124.952,
+        "end": 125.027
+      },
+      {
+        "word": "Egito",
+        "start": 125.065,
+        "end": 125.782
+      },
+      {
+        "word": "Assim",
+        "start": 125.895,
+        "end": 126.159
+      },
+      {
+        "word": "terminou",
+        "start": 126.235,
+        "end": 126.612
+      },
+      {
+        "word": "a",
+        "start": 126.65,
+        "end": 126.688
+      },
+      {
+        "word": "Guerra",
+        "start": 126.763,
+        "end": 126.99
+      },
+      {
+        "word": "do",
+        "start": 127.065,
+        "end": 127.141
+      },
+      {
+        "word": "Yom",
+        "start": 127.216,
+        "end": 127.367
+      },
+      {
+        "word": "Kippur",
+        "start": 127.442,
+        "end": 128.122
+      },
+      {
+        "word": "a",
+        "start": 128.159,
+        "end": 128.197
+      },
+      {
+        "word": "última",
+        "start": 128.348,
+        "end": 128.65
+      },
+      {
+        "word": "guerra",
+        "start": 128.725,
+        "end": 128.952
+      },
+      {
+        "word": "entre",
+        "start": 129.065,
+        "end": 129.178
+      },
+      {
+        "word": "Egito",
+        "start": 129.254,
+        "end": 129.556
+      },
+      {
+        "word": "e",
+        "start": 129.581,
+        "end": 129.606
+      },
+      {
+        "word": "Israel",
+        "start": 129.631,
+        "end": 130.31
+      },
+      {
+        "word": "e",
+        "start": 130.348,
+        "end": 130.386
+      },
+      {
+        "word": "o",
+        "start": 130.424,
+        "end": 130.461
+      },
+      {
+        "word": "começo",
+        "start": 130.612,
+        "end": 130.914
+      },
+      {
+        "word": "da",
+        "start": 131.027,
+        "end": 131.141
+      },
+      {
+        "word": "paz",
+        "start": 131.178,
+        "end": 131.367
+      },
+      {
+        "word": "entre",
+        "start": 131.442,
+        "end": 131.518
+      },
+      {
+        "word": "os",
+        "start": 131.593,
+        "end": 131.669
+      },
+      {
+        "word": "dois",
+        "start": 131.707,
+        "end": 132.348
+      },
+      {
+        "word": "Siga",
+        "start": 132.424,
+        "end": 132.575
+      },
+      {
+        "word": "o",
+        "start": 132.612,
+        "end": 132.65
+      },
+      {
+        "word": "canal",
+        "start": 132.725,
+        "end": 133.027
+      },
+      {
+        "word": "para",
+        "start": 133.141,
+        "end": 133.254
+      },
+      {
+        "word": "mais",
+        "start": 133.292,
+        "end": 133.556
+      },
+      {
+        "word": "grandes",
+        "start": 133.669,
+        "end": 133.933
+      },
+      {
+        "word": "guerras",
+        "start": 133.971,
+        "end": 134.235
+      },
+      {
+        "word": "explicadas",
+        "start": 134.31,
+        "end": 134.839
+      },
+      {
+        "word": "no",
+        "start": 134.914,
+        "end": 134.99
+      },
+      {
+        "word": "mapa",
+        "start": 135.103,
+        "end": 135.518
+      }
+    ],
+    "segmentBounds": [
+      {
+        "id": "cap1_estopim",
+        "start": 0.65,
+        "speechStart": 0.65,
+        "speechEnd": 16.65,
+        "end": 16.79
+      },
+      {
+        "id": "cap2_virada",
+        "start": 16.796,
+        "speechStart": 16.876,
+        "speechEnd": 32.65,
+        "end": 32.79
+      },
+      {
+        "id": "cap3_travessia",
+        "start": 32.796,
+        "speechStart": 32.876,
+        "speechEnd": 51.216,
+        "end": 51.356
+      },
+      {
+        "id": "cap4_golan",
+        "start": 51.356,
+        "speechStart": 51.292,
+        "speechEnd": 70.461,
+        "end": 70.601
+      },
+      {
+        "id": "cap5_contraofensiva",
+        "start": 70.601,
+        "speechStart": 70.537,
+        "speechEnd": 88.65,
+        "end": 88.79
+      },
+      {
+        "id": "cap6_impacto",
+        "start": 88.79,
+        "speechStart": 88.725,
+        "speechEnd": 108.876,
+        "end": 109.016
+      },
+      {
+        "id": "cap7_conclusao",
+        "start": 109.016,
+        "speechStart": 108.952,
+        "speechEnd": 135.518,
+        "end": 135.658
+      }
+    ]
+  },
+  "assets": {
+    "portraitCutout": "assets/anwar_sadat_cutout.png",
+    "portraitScale": 0.78,
+    "documentStamp": "ULTRASSECRETO",
+    "documentTitle": "Operação Badr",
+    "documentExcerpt": "Cruzar o Canal de Suez, romper a Linha Bar-Lev e manter a margem leste sob o guarda-chuva dos mísseis.",
+    "documentMeta": "Estado-Maior Egípcio · Cairo · Outubro de 1973"
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 16.8,
+      "atlasHeader": "ATLAS DO ORIENTE MÉDIO · 1973",
+      "regionLabel": "CANAL DE SUEZ",
+      "coordinates": "30°35′N · 32°20′E",
+      "bigYear": "1973",
+      "yearAppearAt": 1.71,
+      "caption": "6 de outubro, 14h — Yom Kippur, o Dia do Perdão",
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "ESTOPIM",
+          "headline": "ATAQUE NO DIA DO PERDÃO",
+          "sub": "Egito e Síria atacam Israel ao mesmo tempo, em duas frentes",
+          "at": "cap1_estopim",
+          "phase": [
+            0.22,
+            0.94
+          ],
+          "x": 540,
+          "y": 385,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "start": 16.8,
+      "end": 32.8,
+      "initialTag": "O QUE PARECIA",
+      "initialName": "GUERRA DE VINGANÇA",
+      "finalName": "GUERRA PARA NEGOCIAR",
+      "transformAt": 26.46,
+      "highlightAt": 27.67,
+      "roleTag": "ANWAR SADAT · PRESIDENTE DO EGITO"
+    },
+    "act3": {
+      "start": 32.8,
+      "end": 138.59,
+      "mapHeader": "OUTUBRO DE 1973 · DUAS FRENTES",
+      "mapTitle": "A GUERRA DO YOM KIPPUR",
+      "legendAttacker": "Egito e Síria",
+      "legendTerritory": "Terreno tomado",
+      "legendRoutes": "Ofensivas",
+      "legendDashed": "Pontes aéreas (EUA e URSS)",
+      "endCardAt": 125.89,
+      "holdSeconds": 2.6,
+      "finalTitle": "DA GUERRA À PAZ",
+      "finalSubtitle": "Yom Kippur abriu o caminho para Camp David",
+      "endDocStamp": "ONU · RES. 338",
+      "endDocTitle": "Cessar-fogo no Oriente Médio",
+      "endDocExcerpt": "Pede às partes que cessem todo o fogo e iniciem negociações para uma paz justa e duradoura.",
+      "endDocMeta": "ONU · 22 de outubro de 1973",
+      "yearStart": 1973,
+      "yearEnd": 1973,
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "6 DE OUTUBRO",
+          "headline": "A LINHA BAR-LEV CAI",
+          "sub": "Jatos d'água abrem as muralhas de areia israelenses no canal",
+          "at": "cap3_travessia",
+          "phase": [
+            0.22,
+            0.62
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        },
+        {
+          "style": "note",
+          "kicker": "FRENTE NORTE",
+          "headline": "MAIS DE MIL TANQUES SÍRIOS",
+          "sub": "Por dois dias, Golã quase cai",
+          "at": "cap4_golan",
+          "phase": [
+            0.12,
+            0.5
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": 0.012
+        },
+        {
+          "style": "note",
+          "kicker": "15–16 DE OUTUBRO",
+          "headline": "ISRAEL CRUZA O CANAL",
+          "sub": "Sharon passa pela brecha perto do Grande Lago Amargo",
+          "at": "cap5_contraofensiva",
+          "phase": [
+            0.28,
+            0.66
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        },
+        {
+          "style": "note",
+          "kicker": "ARMA ECONÔMICA",
+          "headline": "EMBARGO DO PETRÓLEO",
+          "sub": "O preço do barril quadruplica até 1974",
+          "at": "cap6_impacto",
+          "phase": [
+            0.5,
+            0.75
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": 0.012
+        },
+        {
+          "style": "stat",
+          "kicker": "EM 19 DIAS",
+          "headline": "+10 MIL MORTOS",
+          "sub": "Cerca de 2.700 israelenses; entre 8 e 18 mil egípcios e sírios",
+          "at": "cap6_impacto",
+          "phase": [
+            0.78,
+            1.0
+          ],
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        },
+        {
+          "style": "note",
+          "kicker": "1978 · 1979 · 1982",
+          "headline": "CAMP DAVID",
+          "sub": "Acordo de paz e devolução do Sinai ao Egito",
+          "at": "cap7_conclusao",
+          "phase": [
+            0.45,
+            0.78
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": 0.012
+        }
+      ]
+    }
+  },
+  "map": {
+    "focusCountry": "Egypt",
+    "projection": {
+      "minLon": 25,
+      "maxLon": 41,
+      "minLat": 26,
+      "maxLat": 37.5
+    },
+    "focusPoint": {
+      "lon": 32.35,
+      "lat": 30.55
+    },
+    "camera": {
+      "startLon": 32.4,
+      "startLat": 30.55,
+      "startZoom": 4.2,
+      "focusZoom": 2.4,
+      "act3StartLon": 32.35,
+      "act3StartLat": 30.5,
+      "act3StartZoom": 1.7,
+      "endLon": 33.6,
+      "endLat": 31.3,
+      "endZoom": 0.82
+    },
+    "geoJourney": [
+      "Cairo",
+      "Canal de Suez",
+      "Linha Bar-Lev",
+      "Península do Sinai",
+      "Colinas de Golã",
+      "Mar da Galileia",
+      "Damasco",
+      "Grande Lago Amargo",
+      "Cidade de Suez",
+      "Oriente Médio inteiro"
+    ],
+    "mountainBelts": [
+      {
+        "lon": 33.95,
+        "lat": 28.6,
+        "rx": 55,
+        "ry": 28,
+        "rot": -0.5,
+        "label": "Montes do Sinai"
+      },
+      {
+        "lon": 35.95,
+        "lat": 33.55,
+        "rx": 40,
+        "ry": 14,
+        "rot": 0.7,
+        "label": "Monte Hermon"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "Mar Mediterrâneo",
+        "lon": 30.6,
+        "lat": 32.7,
+        "size": 18,
+        "italic": true
+      },
+      {
+        "text": "Canal de Suez",
+        "lon": 32.05,
+        "lat": 30.95,
+        "size": 13,
+        "italic": true
+      },
+      {
+        "text": "Grande Lago Amargo",
+        "lon": 32.05,
+        "lat": 30.3,
+        "size": 11,
+        "italic": true
+      },
+      {
+        "text": "Golfo de Suez",
+        "lon": 32.75,
+        "lat": 28.9,
+        "size": 12,
+        "italic": true
+      },
+      {
+        "text": "Península do Sinai",
+        "lon": 33.7,
+        "lat": 30.0,
+        "size": 15,
+        "italic": false
+      },
+      {
+        "text": "Golfo de Ácaba",
+        "lon": 34.75,
+        "lat": 28.7,
+        "size": 11,
+        "italic": true
+      },
+      {
+        "text": "Mar Morto",
+        "lon": 35.75,
+        "lat": 31.5,
+        "size": 11,
+        "italic": true
+      },
+      {
+        "text": "Mar da Galileia",
+        "lon": 35.25,
+        "lat": 32.75,
+        "size": 11,
+        "italic": true
+      },
+      {
+        "text": "Colinas de Golã",
+        "lon": 35.95,
+        "lat": 32.95,
+        "size": 13,
+        "italic": false
+      }
+    ],
+    "territories": [
+      {
+        "id": "t_egito",
+        "label": "Egito",
+        "year": "1973",
+        "role": "attacker",
+        "revealDir": "fade",
+        "countries": [
+          "Egypt"
+        ],
+        "at": "cap3_travessia",
+        "phase": [
+          0.0,
+          0.2
+        ],
+        "clipBounds": {
+          "minLon": 24.7,
+          "maxLon": 32.35,
+          "minLat": 21.99,
+          "maxLat": 31.62
+        }
+      },
+      {
+        "id": "t_israel",
+        "label": "Israel",
+        "year": "1973",
+        "role": "allied",
+        "revealDir": "fade",
+        "countries": [
+          "Israel"
+        ],
+        "at": "cap3_travessia",
+        "phase": [
+          0.05,
+          0.25
+        ]
+      },
+      {
+        "id": "t_cabeca_ponte",
+        "label": "Cabeça de ponte egípcia",
+        "year": "6–7 out.",
+        "role": "attacked",
+        "revealDir": "east",
+        "countries": [
+          "Egypt"
+        ],
+        "clipBounds": {
+          "minLon": 32.3,
+          "maxLon": 32.75,
+          "minLat": 29.9,
+          "maxLat": 31.25
+        },
+        "at": "cap3_travessia",
+        "phase": [
+          0.5,
+          0.8
+        ]
+      },
+      {
+        "id": "t_siria",
+        "label": "Síria",
+        "year": "1973",
+        "role": "attacker",
+        "revealDir": "fade",
+        "countries": [
+          "Syria"
+        ],
+        "at": "cap4_golan",
+        "phase": [
+          0.05,
+          0.22
+        ]
+      },
+      {
+        "id": "t_saliente_golan",
+        "label": "Avanço israelense",
+        "year": "11–14 out.",
+        "role": "attacked",
+        "revealDir": "east",
+        "countries": [
+          "Syria"
+        ],
+        "clipBounds": {
+          "minLon": 35.85,
+          "maxLon": 36.25,
+          "minLat": 33.0,
+          "maxLat": 33.4
+        },
+        "at": "cap4_golan",
+        "phase": [
+          0.74,
+          0.98
+        ]
+      },
+      {
+        "id": "t_bolsao_suez",
+        "label": "Terceiro Exército cercado",
+        "year": "22–24 out.",
+        "role": "attacked",
+        "revealDir": "south",
+        "countries": [
+          "Egypt"
+        ],
+        "clipBounds": {
+          "minLon": 32.2,
+          "maxLon": 32.7,
+          "minLat": 29.6,
+          "maxLat": 30.35
+        },
+        "at": "cap5_contraofensiva",
+        "phase": [
+          0.72,
+          0.98
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "r_travessia_egito",
+        "label": "Travessia egípcia",
+        "style": "solid",
+        "points": [
+          [
+            31.9,
+            30.4
+          ],
+          [
+            32.1,
+            30.48
+          ],
+          [
+            32.3,
+            30.55
+          ],
+          [
+            32.5,
+            30.56
+          ],
+          [
+            32.72,
+            30.52
+          ],
+          [
+            32.95,
+            30.47
+          ]
+        ],
+        "at": "cap3_travessia",
+        "phase": [
+          0.3,
+          0.72
+        ]
+      },
+      {
+        "id": "r_ataque_siria",
+        "label": "Ofensiva síria",
+        "style": "solid",
+        "points": [
+          [
+            36.29,
+            33.51
+          ],
+          [
+            36.15,
+            33.38
+          ],
+          [
+            36.0,
+            33.22
+          ],
+          [
+            35.88,
+            33.08
+          ],
+          [
+            35.78,
+            32.95
+          ],
+          [
+            35.68,
+            32.85
+          ]
+        ],
+        "at": "cap4_golan",
+        "phase": [
+          0.1,
+          0.42
+        ]
+      },
+      {
+        "id": "r_contra_golan",
+        "label": "Contra-ataque israelense",
+        "style": "solid",
+        "points": [
+          [
+            35.68,
+            32.98
+          ],
+          [
+            35.8,
+            33.08
+          ],
+          [
+            35.93,
+            33.17
+          ],
+          [
+            36.05,
+            33.25
+          ],
+          [
+            36.15,
+            33.32
+          ]
+        ],
+        "at": "cap4_golan",
+        "phase": [
+          0.6,
+          0.92
+        ]
+      },
+      {
+        "id": "r_travessia_israel",
+        "label": "Travessia de Sharon",
+        "style": "solid",
+        "points": [
+          [
+            33.2,
+            30.75
+          ],
+          [
+            32.95,
+            30.6
+          ],
+          [
+            32.65,
+            30.48
+          ],
+          [
+            32.4,
+            30.43
+          ],
+          [
+            32.3,
+            30.3
+          ],
+          [
+            32.33,
+            30.15
+          ],
+          [
+            32.42,
+            30.03
+          ],
+          [
+            32.52,
+            29.98
+          ]
+        ],
+        "at": "cap5_contraofensiva",
+        "phase": [
+          0.25,
+          0.82
+        ]
+      },
+      {
+        "id": "r_ponte_eua",
+        "label": "Ponte aérea dos EUA",
+        "style": "dashed",
+        "points": [
+          [
+            25.5,
+            34.6
+          ],
+          [
+            28.5,
+            34.1
+          ],
+          [
+            31.5,
+            33.3
+          ],
+          [
+            33.6,
+            32.5
+          ],
+          [
+            34.88,
+            32.0
+          ]
+        ],
+        "at": "cap6_impacto",
+        "phase": [
+          0.12,
+          0.36
+        ]
+      },
+      {
+        "id": "r_ponte_urss",
+        "label": "Ponte aérea soviética",
+        "style": "dashed",
+        "points": [
+          [
+            33.5,
+            37.4
+          ],
+          [
+            34.6,
+            36.3
+          ],
+          [
+            35.6,
+            35.0
+          ],
+          [
+            36.29,
+            33.51
+          ]
+        ],
+        "at": "cap6_impacto",
+        "phase": [
+          0.24,
+          0.48
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "Cairo",
+        "lon": 31.24,
+        "lat": 30.04,
+        "major": true,
+        "at": "cap3_travessia",
+        "phase": 0.05
+      },
+      {
+        "name": "Ismailia",
+        "lon": 32.27,
+        "lat": 30.6,
+        "major": false,
+        "at": "cap3_travessia",
+        "phase": 0.25
+      },
+      {
+        "name": "Quneitra",
+        "lon": 35.82,
+        "lat": 33.12,
+        "major": false,
+        "at": "cap4_golan",
+        "phase": 0.18
+      },
+      {
+        "name": "Damasco",
+        "lon": 36.29,
+        "lat": 33.51,
+        "major": true,
+        "at": "cap4_golan",
+        "phase": 0.82
+      },
+      {
+        "name": "Suez",
+        "lon": 32.55,
+        "lat": 29.97,
+        "major": false,
+        "at": "cap5_contraofensiva",
+        "phase": 0.62
+      },
+      {
+        "name": "Tel Aviv",
+        "lon": 34.78,
+        "lat": 32.08,
+        "major": true,
+        "at": "cap6_impacto",
+        "phase": 0.2
+      }
+    ],
+    "cameraWaypoints": [
+      {
+        "at": "cap3_travessia",
+        "phase": 0.0,
+        "lon": 32.35,
+        "lat": 30.5,
+        "zoom": 1.7
+      },
+      {
+        "followRoute": "r_travessia_egito",
+        "zoom": 1.6
+      },
+      {
+        "at": "cap4_golan",
+        "phase": 0.08,
+        "lon": 34.2,
+        "lat": 31.9,
+        "zoom": 1.35
+      },
+      {
+        "followRoute": "r_ataque_siria",
+        "zoom": 1.4
+      },
+      {
+        "followRoute": "r_contra_golan",
+        "zoom": 1.4
+      },
+      {
+        "at": "cap5_contraofensiva",
+        "phase": 0.12,
+        "lon": 33.6,
+        "lat": 31.0,
+        "zoom": 1.25
+      },
+      {
+        "followRoute": "r_travessia_israel",
+        "zoom": 1.3
+      },
+      {
+        "at": "cap6_impacto",
+        "phase": 0.15,
+        "lon": 33.4,
+        "lat": 31.6,
+        "zoom": 1.0
+      },
+      {
+        "at": "cap6_impacto",
+        "phase": 0.5,
+        "lon": 33.5,
+        "lat": 32.0,
+        "zoom": 0.75
+      },
+      {
+        "at": "cap7_conclusao",
+        "phase": 0.3,
+        "lon": 33.6,
+        "lat": 31.3,
+        "zoom": 0.82
+      }
+    ],
+    "dataFile": "maps_world.js",
+    "homelandPolygon": [
+      [
+        32.1,
+        31.3
+      ],
+      [
+        32.7,
+        31.3
+      ],
+      [
+        32.7,
+        29.8
+      ],
+      [
+        32.1,
+        29.8
+      ]
+    ]
+  },
+  "sfxCues": [
+    {
+      "time": 0.55,
+      "type": "paper_slide",
+      "gain": 0.45
+    },
+    {
+      "time": 1.71,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 16.75,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 26.46,
+      "type": "pen_scratch",
+      "gain": 0.46
+    },
+    {
+      "time": 27.67,
+      "type": "highlighter_swipe",
+      "gain": 0.62
+    },
+    {
+      "time": 32.8,
+      "type": "camera_whoosh",
+      "gain": 0.52
+    },
+    {
+      "time": 36.91,
+      "type": "stamp_tick",
+      "gain": 0.48
+    },
+    {
+      "time": 38.38,
+      "type": "pen_scratch",
+      "gain": 0.44
+    },
+    {
+      "time": 51.36,
+      "type": "camera_whoosh",
+      "gain": 0.48
+    },
+    {
+      "time": 53.59,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 62.79,
+      "type": "pen_scratch",
+      "gain": 0.45
+    },
+    {
+      "time": 70.6,
+      "type": "camera_whoosh",
+      "gain": 0.48
+    },
+    {
+      "time": 75.61,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 76.33,
+      "type": "pen_scratch",
+      "gain": 0.45
+    },
+    {
+      "time": 88.79,
+      "type": "camera_whoosh",
+      "gain": 0.46
+    },
+    {
+      "time": 98.8,
+      "type": "stamp_tick",
+      "gain": 0.52
+    },
+    {
+      "time": 104.44,
+      "type": "stamp_tick",
+      "gain": 0.56
+    },
+    {
+      "time": 109.02,
+      "type": "camera_whoosh",
+      "gain": 0.44
+    },
+    {
+      "time": 120.91,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 125.89,
+      "type": "paper_slide",
+      "gain": 0.55
+    }
+  ]
+}

@@ -141,6 +141,90 @@
   },
   "episodes": [
     {
+      "id": "ep12-efeito-digito-esquerda",
+      "number": 12,
+      "slug": "efeito-digito-esquerda",
+      "title": "O truque psicológico do R$ 9,90 #fatosnalousa #shorts",
+      "date": "2026-12-23",
+      "status": "publicado",
+      "format": "pizarra-blanca",
+      "duration_s": 124.07,
+      "words": 382,
+      "resolution": "1080x1920 @ 30fps",
+      "size_mb": 41.2,
+      "video_url": null,
+      "video_url_local": null,
+      "audioMix": {
+        "url": "/assets/audio/ep12_efeito_digito_esquerda_vo.mp3",
+        "name": "ep12_efeito_digito_esquerda_vo.mp3",
+        "sizeLabel": "2876 KB"
+      },
+      "thumb16x9": {
+        "url": "/assets/thumbs/ep12_efeito_digito_esquerda_thumb_16x9.png",
+        "name": "ep12_efeito_digito_esquerda_thumb_16x9.png",
+        "sizeLabel": "302 KB"
+      },
+      "thumb9x16": {
+        "url": "/assets/thumbs/ep12_efeito_digito_esquerda_thumb_9x16.png",
+        "name": "ep12_efeito_digito_esquerda_thumb_9x16.png",
+        "sizeLabel": "571 KB"
+      },
+      "qaSheet": {
+        "url": "/assets/thumbs/ep12_efeito_digito_esquerda_qa_sheet.jpg",
+        "name": "ep12_efeito_digito_esquerda_qa_sheet.jpg",
+        "sizeLabel": "50 KB"
+      },
+      "defaultThumb": {
+        "line1": "POR QUE R$ 9,90",
+        "line2": "ENGANA SEU CÉREBRO?",
+        "tag": "Fatos na Lousa",
+        "accent": "red"
+      },
+      "frames": [
+        {
+          "t": "0:12",
+          "label": "01 · Gancho: US$ 34 → US$ 39 vendeu mais",
+          "src": "/assets/frames/ep12_01_gancho.jpg"
+        },
+        {
+          "t": "0:40",
+          "label": "02 · Leitura esquerda→direita e balança",
+          "src": "/assets/frames/ep12_02_leitura.jpg"
+        },
+        {
+          "t": "1:02",
+          "label": "03 · Efeito do dígito à esquerda (2,99 vs 3,59)",
+          "src": "/assets/frames/ep12_03_efeito.jpg"
+        },
+        {
+          "t": "1:22",
+          "label": "04 · Odômetro 20.010 e degraus nos leilões",
+          "src": "/assets/frames/ep12_04_carros.jpg"
+        },
+        {
+          "t": "1:49",
+          "label": "05 · Economia de energia, promoção e Brasil ,90",
+          "src": "/assets/frames/ep12_05_mecanismo.jpg"
+        },
+        {
+          "t": "2:02",
+          "label": "06 · Arredondar para R$ 10 e CTA",
+          "src": "/assets/frames/ep12_06_virada.jpg"
+        }
+      ],
+      "script": "Uma empresa americana de catálogo subiu o preço de uma roupa de trinta e quatro para trinta e nove dólares. E, mesmo cobrando mais caro, vendeu mais. Como isso aconteceu?\n\nO experimento, com catálogos de moda feminina, saiu em dois mil e três. O preço terminado em nove ganhou até da versão mais barata. A explicação começa num hábito que você tem desde que aprendeu a ler.\n\nA gente lê da esquerda para a direita. Quando bate o olho em nove reais e noventa centavos, o primeiro número que entra é o nove. O cérebro ancora ali antes de chegar nos centavos. Dez reais começa com outro algarismo e parece pertencer a outra faixa de preço. A diferença real é de dez centavos. A sensação é de quase um real inteiro.\n\nOs pesquisadores chamam isso de efeito do dígito à esquerda. Em dois mil e cinco, Manoj Thomas e Vicki Morwitz publicaram estudos mostrando que a gente julga a distância entre dois preços olhando primeiro para o algarismo da esquerda. Pense em dois e noventa e nove contra três. Um centavo, e parece muito. Agora três e cinquenta e nove contra três e sessenta. O mesmo centavo, e ninguém liga.\n\nE aparece longe do supermercado. Um estudo com milhões de leilões de carros usados nos Estados Unidos encontrou quedas bruscas de preço sempre que o odômetro cruzava uma marca redonda, como dez mil ou vinte mil milhas. Um carro com dezenove mil novecentas e noventa milhas valia mais do que um com vinte mil e dez. Quase o mesmo carro, preços diferentes.\n\nPor que funciona tão bem? Comparar preços dá trabalho. O cérebro economiza energia, lê o começo e segue em frente. Quase sempre, esse atalho ajuda. No caixa, ele trabalha para quem escreveu a etiqueta.\n\nE tem um detalhe curioso. O final nove também passa a ideia de promoção, mesmo quando nenhum desconto existe. Por isso tanta loja brasileira usa o noventa no fim do preço. E o efeito perde força quando você para um segundo e arredonda de cabeça.\n\nQuando você olhar para nove e noventa, experimente ler como dez. O número continua o mesmo, mas agora quem decide é você.\n\nSe você curte descobrir os truques escondidos no dia a dia, segue o Fatos na Lousa. Amanhã tem mais.",
+      "caption": "Por que R$ 9,90 parece muito mais barato do que R$ 10,00, mesmo com só 10 centavos de diferença? Neste vídeo do Fatos na Lousa, desenhamos na lousa o efeito do dígito à esquerda:\n\n• Experimento de catálogo (2003): Eric Anderson e Duncan Simester testaram o mesmo vestido em catálogos de moda feminina a US$ 34, US$ 39 e US$ 44. A versão a US$ 39 vendeu cerca de um terço a mais que a de US$ 34, mostrando a força do final 9.\n• Leitura da esquerda para a direita (2005): Manoj Thomas e Vicki Morwitz mostraram que o cérebro começa a codificar a grandeza do preço pelo primeiro dígito antes de terminar a leitura. Por isso 2,99 vs 3,00 parece um salto bem maior do que 3,59 vs 3,60.\n• Leilões de carros usados (2012): Nicola Lacetera, Devin Pope e Justin Sydnor analisaram mais de 22 milhões de leilões nos Estados Unidos e encontraram quedas bruscas de preço sempre que o odômetro cruzava marcos redondos de 10 mil ou 20 mil milhas (como 19.990 vs 20.010 milhas).\n• Economia de energia e sinal de promoção: comparar números dá trabalho cognitivo, e finais em 9 também passam a impressão de oferta mesmo sem desconto real (Schindler & Kibarian, 1996). Arredondar mentalmente para o número cheio reduz o viés.\n\nConteúdo informativo e educativo.\n\nFontes consultadas:\n• Anderson, E. T., & Simester, D. I. (2003). \"Effects of $9 Price Endings on Retail Sales: Evidence from Field Experiments\", Quantitative Marketing and Economics, 1(1), 93–110. doi:10.1023/A:1023581927405\n• Thomas, M., & Morwitz, V. (2005). \"Penny Wise and Pound Foolish: The Left-Digit Effect in Price Cognition\", Journal of Consumer Research, 32(1), 54–64.\n• Lacetera, N., Pope, D. G., & Sydnor, J. R. (2012). \"Heuristic Thinking and Limited Attention in the Car Market\", American Economic Review, 102(5), 2206–2236.\n• Schindler, R. M., & Kibarian, T. M. (1996). \"Increased Consumer Sales Response Through Use of 99-Ending Prices\", Journal of Retailing, 72(2), 187–199.\n• Manning, K. C., & Sprott, D. E. (2009). \"Price Endings, Left-Digit Effects, and Choice\", Journal of Consumer Research, 36(2), 328–335.\n• Sokolova, T., Seenivasan, S., & Thomas, M. (2020). \"The Left-Digit Bias: When and Why Are Consumers Penny Wise and Pound Foolish?\", Journal of Marketing Research, 57(4), 771–788.\n\nSiga o Fatos na Lousa para ver mais truques da mente explicados direto no traço!",
+      "youtube": {
+        "id": "qvrFSifsvSA",
+        "url": "https://www.youtube.com/watch?v=qvrFSifsvSA",
+        "embed": "https://www.youtube-nocookie.com/embed/qvrFSifsvSA"
+      },
+      "instagram": {
+        "media_id": "18120272225027741",
+        "url": "https://www.instagram.com/reel/DhSoxcGt7C2/"
+      }
+    },
+    {
       "id": "ep11-custo-de-troca",
       "number": 11,
       "slug": "custo-de-troca",
@@ -1168,7 +1252,7 @@
       "topic": "Efeito do Dígito à Esquerda: por que o cérebro cai no preço R$ 9,90",
       "ytTitle": "O truque psicológico do R$ 9,90",
       "diagram": "R$ 10,00 vs R$ 9,90 com lupa gigante no dígito 9 em vermelho",
-      "status": "PENDENTE"
+      "status": "POSTADO"
     },
     {
       "id": "fnl-12",
@@ -1327,6 +1411,30 @@
     }
   ],
   "thumbnails": [
+    {
+      "file": "ep12_efeito_digito_esquerda_qa_sheet.jpg",
+      "url": "/assets/thumbs/ep12_efeito_digito_esquerda_qa_sheet.jpg",
+      "fmt": "qa",
+      "episodeId": "ep12-efeito-digito-esquerda",
+      "label": "EP #12 · Prancha QA (12 Quadros)",
+      "sizeLabel": "50 KB"
+    },
+    {
+      "file": "ep12_efeito_digito_esquerda_thumb_16x9.png",
+      "url": "/assets/thumbs/ep12_efeito_digito_esquerda_thumb_16x9.png",
+      "fmt": "16x9",
+      "episodeId": "ep12-efeito-digito-esquerda",
+      "label": "EP #12 · Thumbnail 16:9 (R$ 9,90)",
+      "sizeLabel": "302 KB"
+    },
+    {
+      "file": "ep12_efeito_digito_esquerda_thumb_9x16.png",
+      "url": "/assets/thumbs/ep12_efeito_digito_esquerda_thumb_9x16.png",
+      "fmt": "9x16",
+      "episodeId": "ep12-efeito-digito-esquerda",
+      "label": "EP #12 · Capa 9:16 (R$ 9,90)",
+      "sizeLabel": "571 KB"
+    },
     {
       "file": "ep10_efeito_1_por_cento_qa_sheet.jpg",
       "url": "/assets/thumbs/ep10_efeito_1_por_cento_qa_sheet.jpg",
