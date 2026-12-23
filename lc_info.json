@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-23T14:50:19",
-  "updatedAtLabel": "23/12/2026 às 14:50",
+  "updatedAt": "2026-12-23T15:20:18",
+  "updatedAtLabel": "23/12/2026 às 15:20",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-23T15:19:19",
-    "nextSyncLabel": "15:19",
+    "nextSyncAt": "2026-12-23T15:49:49",
+    "nextSyncLabel": "15:49",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 70504,
+    "views": 70552,
     "followers": 261,
-    "likes": 3007,
+    "likes": 3012,
     "comments": 29,
     "onlineApis": 12
   },
@@ -39,11 +39,11 @@
       "queueLabel": "38/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "23/12/2026 às 14:49",
+        "collectedAt": "23/12/2026 às 15:19",
         "totals": {
           "followers": 162,
-          "views": 25981,
-          "likes": 1331,
+          "views": 26013,
+          "likes": 1333,
           "comments": 12,
           "posts": 68,
           "onlineCount": 3,
@@ -57,7 +57,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 37,
-            "views": 8839,
+            "views": 8862,
             "likes": 316,
             "comments": 1,
             "posts": 38,
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "23/12/2026 14:49",
-            "apiOkAt": "2026-12-23T14:49:54"
+            "syncedAt": "23/12/2026 15:19",
+            "apiOkAt": "2026-12-23T15:19:54"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,8 +127,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 109,
-            "views": 15486,
-            "likes": 873,
+            "views": 15495,
+            "likes": 875,
             "comments": 5,
             "posts": 21,
             "topContent": [
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "23/12/2026 14:49",
-            "apiOkAt": "2026-12-23T14:49:54",
+            "syncedAt": "23/12/2026 15:19",
+            "apiOkAt": "2026-12-23T15:19:54",
             "publicCheck": {
               "followers": 105,
               "likes": null,
               "posts": 21,
               "views": null,
-              "checkedAt": "23/12/2026 14:50"
+              "checkedAt": "23/12/2026 15:20"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "23/12/2026 14:49",
-            "apiOkAt": "2026-12-23T14:49:54",
+            "syncedAt": "23/12/2026 15:19",
+            "apiOkAt": "2026-12-23T15:19:54",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "23/12/2026 14:50"
+              "checkedAt": "23/12/2026 15:20"
             }
           }
         }
@@ -332,11 +332,11 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "23/12/2026 às 14:49",
+        "collectedAt": "23/12/2026 às 15:19",
         "totals": {
           "followers": 55,
-          "views": 31443,
-          "likes": 1214,
+          "views": 31457,
+          "likes": 1216,
           "comments": 13,
           "posts": 31,
           "onlineCount": 3,
@@ -350,7 +350,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 48,
-            "views": 19849,
+            "views": 19850,
             "likes": 465,
             "comments": 8,
             "posts": 14,
@@ -386,7 +386,7 @@
                 "id": "UsMH8QPBoiU",
                 "title": "Por que o soluço acontece? #shorts #curiosidades #soluco #corpohumano #ciencia #saude",
                 "publishedAt": "2026-12-23",
-                "views": 1356,
+                "views": 1357,
                 "likes": 27,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=UsMH8QPBoiU"
@@ -410,8 +410,8 @@
                 "url": "https://www.youtube.com/watch?v=LM1KJs5HLVw"
               }
             ],
-            "syncedAt": "23/12/2026 14:49",
-            "apiOkAt": "2026-12-23T14:49:54"
+            "syncedAt": "23/12/2026 15:19",
+            "apiOkAt": "2026-12-23T15:19:54"
           },
           "instagram": {
             "platform": "instagram",
@@ -420,8 +420,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 5,
-            "views": 10668,
-            "likes": 706,
+            "views": 10681,
+            "likes": 708,
             "comments": 2,
             "posts": 14,
             "topContent": [
@@ -481,14 +481,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "23/12/2026 14:49",
-            "apiOkAt": "2026-12-23T14:49:54",
+            "syncedAt": "23/12/2026 15:19",
+            "apiOkAt": "2026-12-23T15:19:54",
             "publicCheck": {
               "followers": 5,
               "likes": null,
               "posts": 14,
               "views": null,
-              "checkedAt": "23/12/2026 14:50"
+              "checkedAt": "23/12/2026 15:20"
             }
           },
           "tiktok": {
@@ -535,14 +535,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "23/12/2026 14:49",
-            "apiOkAt": "2026-12-23T14:49:54",
+            "syncedAt": "23/12/2026 15:19",
+            "apiOkAt": "2026-12-23T15:19:54",
             "publicCheck": {
               "followers": 2,
               "likes": 43,
               "posts": 3,
               "views": null,
-              "checkedAt": "23/12/2026 14:50"
+              "checkedAt": "23/12/2026 15:20"
             }
           }
         }
@@ -600,7 +600,7 @@
       "queueTotal": 21,
       "queueLabel": "12/21 dez (1/dia)",
       "social": {
-        "collectedAt": "23/12/2026 às 14:49",
+        "collectedAt": "23/12/2026 às 15:19",
         "totals": {
           "followers": 37,
           "views": 12699,
@@ -678,8 +678,8 @@
                 "url": "https://www.youtube.com/watch?v=zy6Dcr9huBM"
               }
             ],
-            "syncedAt": "23/12/2026 14:49",
-            "apiOkAt": "2026-12-23T14:49:54"
+            "syncedAt": "23/12/2026 15:19",
+            "apiOkAt": "2026-12-23T15:19:54"
           },
           "instagram": {
             "platform": "instagram",
@@ -749,8 +749,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "23/12/2026 14:49",
-            "apiOkAt": "2026-12-23T14:49:54"
+            "syncedAt": "23/12/2026 15:19",
+            "apiOkAt": "2026-12-23T15:19:54"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -776,8 +776,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "23/12/2026 14:49",
-            "apiOkAt": "2026-12-23T14:49:54"
+            "syncedAt": "23/12/2026 15:19",
+            "apiOkAt": "2026-12-23T15:19:54"
           }
         }
       },
@@ -834,13 +834,13 @@
       "queueTotal": 90,
       "queueLabel": "5 pastas · 90 clipes",
       "social": {
-        "collectedAt": "23/12/2026 às 14:49",
+        "collectedAt": "23/12/2026 às 15:19",
         "totals": {
           "followers": 7,
-          "views": 381,
-          "likes": 20,
+          "views": 383,
+          "likes": 21,
           "comments": 1,
-          "posts": 5,
+          "posts": 7,
           "onlineCount": 3,
           "publicCount": 0
         },
@@ -855,7 +855,7 @@
             "views": 363,
             "likes": 9,
             "comments": 0,
-            "posts": 2,
+            "posts": 3,
             "topContent": [
               {
                 "id": "pjQu1q5NYLs",
@@ -867,6 +867,15 @@
                 "url": "https://www.youtube.com/watch?v=pjQu1q5NYLs"
               },
               {
+                "id": "vPl7_U5Di5M",
+                "title": "Ele pegou a filha do capitão | Anjos da Lei 2 #shorts #anjosdalei2 #comedia",
+                "publishedAt": "2026-12-23",
+                "views": 0,
+                "likes": 0,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=vPl7_U5Di5M"
+              },
+              {
                 "id": "2b0zBnydVfQ",
                 "title": "A história mais fria sobre a chefe da Yakuza #shorts #ojusticeiro #yakuza",
                 "publishedAt": "2026-12-23",
@@ -876,8 +885,8 @@
                 "url": "https://www.youtube.com/watch?v=2b0zBnydVfQ"
               }
             ],
-            "syncedAt": "23/12/2026 14:49",
-            "apiOkAt": "2026-12-23T14:49:54"
+            "syncedAt": "23/12/2026 15:19",
+            "apiOkAt": "2026-12-23T15:19:54"
           },
           "instagram": {
             "platform": "instagram",
@@ -886,10 +895,10 @@
             "accountName": "Poltrona Nove",
             "handle": "@poltronanove",
             "followers": 4,
-            "views": 17,
-            "likes": 10,
+            "views": 19,
+            "likes": 11,
             "comments": 0,
-            "posts": 2,
+            "posts": 3,
             "topContent": [
               {
                 "id": "18347867239279311",
@@ -908,11 +917,20 @@
                 "likes": 5,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhSuoZ0hAlM/"
+              },
+              {
+                "id": "18127834720820698",
+                "title": "🎬 Ele pegou a filha do capitão | Anjos da Lei 2",
+                "publishedAt": "2026-12-23",
+                "views": 2,
+                "likes": 1,
+                "comments": 0,
+                "url": "https://www.instagram.com/reel/DhTOXQQg_zb/"
               }
             ],
             "note": "",
-            "syncedAt": "23/12/2026 14:49",
-            "apiOkAt": "2026-12-23T14:49:54"
+            "syncedAt": "23/12/2026 15:19",
+            "apiOkAt": "2026-12-23T15:19:54"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -938,8 +956,8 @@
                 "url": "https://www.tiktok.com/@poltronanove/video/7722246801461447954"
               }
             ],
-            "syncedAt": "23/12/2026 14:49",
-            "apiOkAt": "2026-12-23T14:49:54"
+            "syncedAt": "23/12/2026 15:19",
+            "apiOkAt": "2026-12-23T15:19:54"
           }
         }
       },
