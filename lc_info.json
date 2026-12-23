@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-23T16:20:31",
-  "updatedAtLabel": "23/12/2026 às 16:20",
+  "updatedAt": "2026-12-23T16:50:22",
+  "updatedAtLabel": "23/12/2026 às 16:50",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-23T16:49:49",
-    "nextSyncLabel": "16:49",
+    "nextSyncAt": "2026-12-23T17:19:19",
+    "nextSyncLabel": "17:19",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 70656,
+    "views": 70678,
     "followers": 261,
-    "likes": 3021,
+    "likes": 3023,
     "comments": 29,
     "onlineApis": 12
   },
@@ -39,11 +39,11 @@
       "queueLabel": "38/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "23/12/2026 às 16:19",
+        "collectedAt": "23/12/2026 às 16:49",
         "totals": {
           "followers": 162,
-          "views": 26060,
-          "likes": 1336,
+          "views": 26073,
+          "likes": 1337,
           "comments": 12,
           "posts": 68,
           "onlineCount": 3,
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "23/12/2026 16:19",
-            "apiOkAt": "2026-12-23T16:20:08"
+            "syncedAt": "23/12/2026 16:49",
+            "apiOkAt": "2026-12-23T16:49:57"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,8 +127,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 109,
-            "views": 15529,
-            "likes": 878,
+            "views": 15542,
+            "likes": 879,
             "comments": 5,
             "posts": 21,
             "topContent": [
@@ -154,7 +154,7 @@
                 "id": "18114841190653230",
                 "title": "🗺️ Guerra do Golfo (1990-1991)",
                 "publishedAt": "2026-12-22",
-                "views": 1343,
+                "views": 1346,
                 "likes": 98,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/DhQASmigCg7/"
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "23/12/2026 16:19",
-            "apiOkAt": "2026-12-23T16:20:08",
+            "syncedAt": "23/12/2026 16:49",
+            "apiOkAt": "2026-12-23T16:49:57",
             "publicCheck": {
               "followers": 105,
               "likes": null,
               "posts": 21,
               "views": null,
-              "checkedAt": "23/12/2026 16:20"
+              "checkedAt": "23/12/2026 16:50"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "23/12/2026 16:19",
-            "apiOkAt": "2026-12-23T16:20:08",
+            "syncedAt": "23/12/2026 16:49",
+            "apiOkAt": "2026-12-23T16:49:57",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "23/12/2026 16:20"
+              "checkedAt": "23/12/2026 16:50"
             }
           }
         }
@@ -332,11 +332,11 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "23/12/2026 às 16:19",
+        "collectedAt": "23/12/2026 às 16:49",
         "totals": {
           "followers": 55,
-          "views": 31469,
-          "likes": 1218,
+          "views": 31478,
+          "likes": 1219,
           "comments": 13,
           "posts": 31,
           "onlineCount": 3,
@@ -350,7 +350,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 48,
-            "views": 19850,
+            "views": 19851,
             "likes": 465,
             "comments": 8,
             "posts": 14,
@@ -395,7 +395,7 @@
                 "id": "o7acUerslng",
                 "title": "Por que o dedo enruga na água?",
                 "publishedAt": "2026-12-12",
-                "views": 1325,
+                "views": 1326,
                 "likes": 44,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=o7acUerslng"
@@ -410,8 +410,8 @@
                 "url": "https://www.youtube.com/watch?v=LM1KJs5HLVw"
               }
             ],
-            "syncedAt": "23/12/2026 16:19",
-            "apiOkAt": "2026-12-23T16:20:08"
+            "syncedAt": "23/12/2026 16:49",
+            "apiOkAt": "2026-12-23T16:49:57"
           },
           "instagram": {
             "platform": "instagram",
@@ -420,8 +420,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 5,
-            "views": 10693,
-            "likes": 710,
+            "views": 10701,
+            "likes": 711,
             "comments": 2,
             "posts": 14,
             "topContent": [
@@ -481,14 +481,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "23/12/2026 16:19",
-            "apiOkAt": "2026-12-23T16:20:08",
+            "syncedAt": "23/12/2026 16:49",
+            "apiOkAt": "2026-12-23T16:49:57",
             "publicCheck": {
               "followers": 5,
               "likes": null,
               "posts": 14,
               "views": null,
-              "checkedAt": "23/12/2026 16:20"
+              "checkedAt": "23/12/2026 16:50"
             }
           },
           "tiktok": {
@@ -535,14 +535,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "23/12/2026 16:19",
-            "apiOkAt": "2026-12-23T16:20:08",
+            "syncedAt": "23/12/2026 16:49",
+            "apiOkAt": "2026-12-23T16:49:57",
             "publicCheck": {
               "followers": 2,
               "likes": 43,
               "posts": 3,
               "views": null,
-              "checkedAt": "23/12/2026 16:20"
+              "checkedAt": "23/12/2026 16:50"
             }
           }
         }
@@ -600,7 +600,7 @@
       "queueTotal": 21,
       "queueLabel": "12/21 dez (1/dia)",
       "social": {
-        "collectedAt": "23/12/2026 às 16:20",
+        "collectedAt": "23/12/2026 às 16:49",
         "totals": {
           "followers": 37,
           "views": 12733,
@@ -678,8 +678,8 @@
                 "url": "https://www.youtube.com/watch?v=zy6Dcr9huBM"
               }
             ],
-            "syncedAt": "23/12/2026 16:19",
-            "apiOkAt": "2026-12-23T16:20:08"
+            "syncedAt": "23/12/2026 16:49",
+            "apiOkAt": "2026-12-23T16:49:57"
           },
           "instagram": {
             "platform": "instagram",
@@ -749,8 +749,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "23/12/2026 16:20",
-            "apiOkAt": "2026-12-23T16:20:08"
+            "syncedAt": "23/12/2026 16:49",
+            "apiOkAt": "2026-12-23T16:49:57"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -776,8 +776,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "23/12/2026 16:20",
-            "apiOkAt": "2026-12-23T16:20:08"
+            "syncedAt": "23/12/2026 16:49",
+            "apiOkAt": "2026-12-23T16:49:57"
           }
         }
       },
@@ -834,7 +834,7 @@
       "queueTotal": 90,
       "queueLabel": "5 pastas · 90 clipes",
       "social": {
-        "collectedAt": "23/12/2026 às 16:20",
+        "collectedAt": "23/12/2026 às 16:49",
         "totals": {
           "followers": 7,
           "views": 394,
@@ -885,8 +885,8 @@
                 "url": "https://www.youtube.com/watch?v=2b0zBnydVfQ"
               }
             ],
-            "syncedAt": "23/12/2026 16:20",
-            "apiOkAt": "2026-12-23T16:20:08"
+            "syncedAt": "23/12/2026 16:49",
+            "apiOkAt": "2026-12-23T16:49:57"
           },
           "instagram": {
             "platform": "instagram",
@@ -929,8 +929,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "23/12/2026 16:20",
-            "apiOkAt": "2026-12-23T16:20:08"
+            "syncedAt": "23/12/2026 16:49",
+            "apiOkAt": "2026-12-23T16:49:57"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -956,8 +956,8 @@
                 "url": "https://www.tiktok.com/@poltronanove/video/7722246801461447954"
               }
             ],
-            "syncedAt": "23/12/2026 16:20",
-            "apiOkAt": "2026-12-23T16:20:08"
+            "syncedAt": "23/12/2026 16:49",
+            "apiOkAt": "2026-12-23T16:49:57"
           }
         }
       },
