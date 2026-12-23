@@ -1,15 +1,15 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-22T23:49:39",
-  "updatedAtLabel": "22/12/2026 às 23:49",
+  "updatedAt": "2026-12-23T07:52:59",
+  "updatedAtLabel": "23/12/2026 às 07:52",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-23T00:19:19",
-    "nextSyncLabel": "00:19",
-    "lastTrigger": "botao",
+    "nextSyncAt": "2026-12-23T08:19:19",
+    "nextSyncLabel": "08:19",
+    "lastTrigger": "agendado",
     "onDemand": true
   },
   "infra": {
@@ -17,9 +17,9 @@
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 67831,
-    "followers": 244,
-    "likes": 2873,
+    "views": 68037,
+    "followers": 248,
+    "likes": 2881,
     "comments": 28,
     "onlineApis": 12
   },
@@ -39,11 +39,11 @@
       "queueLabel": "37/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "22/12/2026 às 23:48",
+        "collectedAt": "23/12/2026 às 07:52",
         "totals": {
-          "followers": 154,
-          "views": 25604,
-          "likes": 1304,
+          "followers": 156,
+          "views": 25699,
+          "likes": 1309,
           "comments": 11,
           "posts": 66,
           "onlineCount": 3,
@@ -57,8 +57,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 34,
-            "views": 8580,
-            "likes": 307,
+            "views": 8661,
+            "likes": 309,
             "comments": 0,
             "posts": 37,
             "topContent": [
@@ -66,8 +66,8 @@
                 "id": "cwMkwpzrxNY",
                 "title": "Guerra do Golfo (1990-1991) #shorts #GuerraDoGolfo #Historia",
                 "publishedAt": "2026-12-22",
-                "views": 1237,
-                "likes": 28,
+                "views": 1310,
+                "likes": 30,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=cwMkwpzrxNY"
               },
@@ -75,7 +75,7 @@
                 "id": "UKFdnnggwxI",
                 "title": "Como surgiu o Império Português",
                 "publishedAt": "2026-12-11",
-                "views": 1014,
+                "views": 1015,
                 "likes": 12,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=UKFdnnggwxI"
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "22/12/2026 23:48",
-            "apiOkAt": "2026-12-22T23:49:15"
+            "syncedAt": "23/12/2026 07:51",
+            "apiOkAt": "2026-12-23T07:52:35"
           },
           "instagram": {
             "platform": "instagram",
@@ -126,9 +126,9 @@
             "statusLabel": "API Online",
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
-            "followers": 104,
-            "views": 15368,
-            "likes": 855,
+            "followers": 106,
+            "views": 15382,
+            "likes": 858,
             "comments": 5,
             "posts": 20,
             "topContent": [
@@ -160,22 +160,22 @@
                 "url": "https://www.instagram.com/reel/DgkmefOPZSJ/"
               },
               {
-                "id": "18095659217245765",
-                "title": "Em julho de 1870, um telegrama editado por Otto von Bismarck transformou uma crise diplomá",
-                "publishedAt": "2026-12-20",
-                "views": 1325,
-                "likes": 73,
-                "comments": 0,
-                "url": "https://www.instagram.com/reel/DhK8ScFATKJ/"
-              },
-              {
                 "id": "18114841190653230",
                 "title": "🗺️ Guerra do Golfo (1990-1991)",
                 "publishedAt": "2026-12-22",
-                "views": 1318,
-                "likes": 95,
+                "views": 1331,
+                "likes": 98,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/DhQASmigCg7/"
+              },
+              {
+                "id": "18095659217245765",
+                "title": "Em julho de 1870, um telegrama editado por Otto von Bismarck transformou uma crise diplomá",
+                "publishedAt": "2026-12-20",
+                "views": 1326,
+                "likes": 73,
+                "comments": 0,
+                "url": "https://www.instagram.com/reel/DhK8ScFATKJ/"
               },
               {
                 "id": "18020025089987513",
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "22/12/2026 23:48",
-            "apiOkAt": "2026-12-22T23:49:15",
+            "syncedAt": "23/12/2026 07:52",
+            "apiOkAt": "2026-12-23T07:52:35",
             "publicCheck": {
               "followers": 86,
               "likes": null,
               "posts": 20,
               "views": null,
-              "checkedAt": "22/12/2026 23:49"
+              "checkedAt": "23/12/2026 07:52"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "22/12/2026 23:48",
-            "apiOkAt": "2026-12-22T23:49:15",
+            "syncedAt": "23/12/2026 07:52",
+            "apiOkAt": "2026-12-23T07:52:35",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "22/12/2026 23:49"
+              "checkedAt": "23/12/2026 07:52"
             }
           }
         }
@@ -332,11 +332,11 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "22/12/2026 às 23:49",
+        "collectedAt": "23/12/2026 às 07:52",
         "totals": {
-          "followers": 47,
-          "views": 29440,
-          "likes": 1134,
+          "followers": 48,
+          "views": 29469,
+          "likes": 1135,
           "comments": 13,
           "posts": 29,
           "onlineCount": 3,
@@ -350,7 +350,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 41,
-            "views": 18460,
+            "views": 18488,
             "likes": 438,
             "comments": 8,
             "posts": 13,
@@ -410,8 +410,8 @@
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
               }
             ],
-            "syncedAt": "22/12/2026 23:48",
-            "apiOkAt": "2026-12-22T23:49:15"
+            "syncedAt": "23/12/2026 07:52",
+            "apiOkAt": "2026-12-23T07:52:35"
           },
           "instagram": {
             "platform": "instagram",
@@ -419,9 +419,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
-            "followers": 4,
-            "views": 10054,
-            "likes": 653,
+            "followers": 5,
+            "views": 10055,
+            "likes": 654,
             "comments": 2,
             "posts": 13,
             "topContent": [
@@ -481,14 +481,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "22/12/2026 23:49",
-            "apiOkAt": "2026-12-22T23:49:15",
+            "syncedAt": "23/12/2026 07:52",
+            "apiOkAt": "2026-12-23T07:52:35",
             "publicCheck": {
               "followers": 4,
               "likes": null,
               "posts": 13,
               "views": null,
-              "checkedAt": "22/12/2026 23:49"
+              "checkedAt": "23/12/2026 07:52"
             }
           },
           "tiktok": {
@@ -535,14 +535,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "22/12/2026 23:49",
-            "apiOkAt": "2026-12-22T23:49:15",
+            "syncedAt": "23/12/2026 07:52",
+            "apiOkAt": "2026-12-23T07:52:35",
             "publicCheck": {
               "followers": 2,
               "likes": 43,
               "posts": 3,
               "views": null,
-              "checkedAt": "22/12/2026 23:49"
+              "checkedAt": "23/12/2026 07:52"
             }
           }
         }
@@ -600,11 +600,11 @@
       "queueTotal": 21,
       "queueLabel": "11/21 dez (1/dia)",
       "social": {
-        "collectedAt": "22/12/2026 às 23:49",
+        "collectedAt": "23/12/2026 às 07:52",
         "totals": {
-          "followers": 36,
-          "views": 12421,
-          "likes": 420,
+          "followers": 37,
+          "views": 12498,
+          "likes": 422,
           "comments": 3,
           "posts": 21,
           "onlineCount": 3,
@@ -618,7 +618,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 24,
-            "views": 8832,
+            "views": 8907,
             "likes": 240,
             "comments": 3,
             "posts": 10,
@@ -645,7 +645,7 @@
                 "id": "CBXdMLajjeE",
                 "title": "Por que ter 20 opções paralisa você? #shorts #fatosnalousa #psicologia",
                 "publishedAt": "2026-12-19",
-                "views": 1236,
+                "views": 1237,
                 "likes": 30,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=CBXdMLajjeE"
@@ -663,7 +663,7 @@
                 "id": "hUSuLJRkgnw",
                 "title": "Quanto vale melhorar 1% ao dia em 1 ano? #shorts #fatosnalousa",
                 "publishedAt": "2026-12-21",
-                "views": 1139,
+                "views": 1206,
                 "likes": 30,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=hUSuLJRkgnw"
@@ -672,14 +672,14 @@
                 "id": "zy6Dcr9huBM",
                 "title": "Como aprender qualquer tema em 4 passos (Técnica Feynman) #shorts #fatosnalousa",
                 "publishedAt": "2026-12-20",
-                "views": 730,
+                "views": 734,
                 "likes": 22,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=zy6Dcr9huBM"
               }
             ],
-            "syncedAt": "22/12/2026 23:49",
-            "apiOkAt": "2026-12-22T23:49:15"
+            "syncedAt": "23/12/2026 07:52",
+            "apiOkAt": "2026-12-23T07:52:35"
           },
           "instagram": {
             "platform": "instagram",
@@ -687,9 +687,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 10,
-            "views": 3585,
-            "likes": 177,
+            "followers": 11,
+            "views": 3587,
+            "likes": 179,
             "comments": 0,
             "posts": 10,
             "topContent": [
@@ -706,8 +706,8 @@
                 "id": "17892502455624499",
                 "title": "🖍️ Quanto vale melhorar 1% ao dia em 1 ano?",
                 "publishedAt": "2026-12-21",
-                "views": 1238,
-                "likes": 62,
+                "views": 1239,
+                "likes": 63,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhNbcNeT4TN/"
               },
@@ -749,8 +749,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "22/12/2026 23:49",
-            "apiOkAt": "2026-12-22T23:49:15"
+            "syncedAt": "23/12/2026 07:52",
+            "apiOkAt": "2026-12-23T07:52:35"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -776,8 +776,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "22/12/2026 23:49",
-            "apiOkAt": "2026-12-22T23:49:15"
+            "syncedAt": "23/12/2026 07:52",
+            "apiOkAt": "2026-12-23T07:52:35"
           }
         }
       },
@@ -834,10 +834,10 @@
       "queueTotal": 48,
       "queueLabel": "3 pastas · 48 clipes",
       "social": {
-        "collectedAt": "22/12/2026 às 23:49",
+        "collectedAt": "23/12/2026 às 07:52",
         "totals": {
           "followers": 7,
-          "views": 366,
+          "views": 371,
           "likes": 15,
           "comments": 1,
           "posts": 3,
@@ -852,7 +852,7 @@
             "accountName": "Poltrona Nove",
             "handle": "@poltronanove",
             "followers": 2,
-            "views": 358,
+            "views": 363,
             "likes": 9,
             "comments": 0,
             "posts": 1,
@@ -861,14 +861,14 @@
                 "id": "pjQu1q5NYLs",
                 "title": "O Justiceiro pergunta a Deus onde está a justiça #shorts  #ojusticeiro  #frankcastle",
                 "publishedAt": "2026-12-22",
-                "views": 358,
+                "views": 363,
                 "likes": 9,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=pjQu1q5NYLs"
               }
             ],
-            "syncedAt": "22/12/2026 23:49",
-            "apiOkAt": "2026-12-22T23:49:15"
+            "syncedAt": "23/12/2026 07:52",
+            "apiOkAt": "2026-12-23T07:52:35"
           },
           "instagram": {
             "platform": "instagram",
@@ -893,8 +893,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "22/12/2026 23:49",
-            "apiOkAt": "2026-12-22T23:49:15"
+            "syncedAt": "23/12/2026 07:52",
+            "apiOkAt": "2026-12-23T07:52:35"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -920,8 +920,8 @@
                 "url": "https://www.tiktok.com/@poltronanove/video/7722246801461447954"
               }
             ],
-            "syncedAt": "22/12/2026 23:49",
-            "apiOkAt": "2026-12-22T23:49:15"
+            "syncedAt": "23/12/2026 07:52",
+            "apiOkAt": "2026-12-23T07:52:35"
           }
         }
       },
