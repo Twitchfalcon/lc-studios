@@ -30,7 +30,14 @@
       "projectFile": "projects/guerra_do_yom_kippur.json",
       "projectUrl": "/studio/projects/guerra_do_yom_kippur.json",
       "editorUrl": "/studio/index.html?project=projects/guerra_do_yom_kippur.json",
-      "mp4": null,
+      "mp4": {
+        "name": "guerra_do_yom_kippur_9x16.mp4",
+        "url": null,
+        "sizeBytes": 130862280,
+        "sizeLabel": "124.80 MB",
+        "mtime": 1798029455,
+        "onSite": false
+      },
       "thumb16x9": {
         "name": "guerra_do_yom_kippur_thumb_16x9.png",
         "url": "/output/guerra_do_yom_kippur_thumb_16x9.png",
@@ -48,9 +55,9 @@
       "qaSheet": {
         "name": "qa_guerra_do_yom_kippur.png",
         "url": "/output/qa_guerra_do_yom_kippur.png",
-        "sizeBytes": 1611649,
-        "sizeLabel": "1.54 MB",
-        "mtime": 1798028661
+        "sizeBytes": 1570300,
+        "sizeLabel": "1.50 MB",
+        "mtime": 1798029386
       },
       "portrait": {
         "name": "anwar_sadat_cutout.png",
@@ -2262,9 +2269,9 @@
       "qaSheet": {
         "name": "qa_guerra_do_yom_kippur.png",
         "url": "/output/qa_guerra_do_yom_kippur.png",
-        "sizeBytes": 1611649,
-        "sizeLabel": "1.54 MB",
-        "mtime": 1798028661
+        "sizeBytes": 1570300,
+        "sizeLabel": "1.50 MB",
+        "mtime": 1798029386
       },
       "portrait": {
         "name": "gustavus_portrait_cutout.png",
@@ -3555,7 +3562,7 @@
         "date": "23/12/2026",
         "playlist": "Grandes Guerras",
         "topic": "Guerra do Yom Kippur",
-        "status": "PENDENTE"
+        "status": "PRODUZIDO"
       },
       {
         "date": "23/12/2026",
