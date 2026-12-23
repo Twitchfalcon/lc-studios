@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-22T20:50:15",
-  "updatedAtLabel": "22/12/2026 às 20:50",
+  "updatedAt": "2026-12-22T21:20:21",
+  "updatedAtLabel": "22/12/2026 às 21:20",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-22T21:19:19",
-    "nextSyncLabel": "21:19",
+    "nextSyncAt": "2026-12-22T21:49:49",
+    "nextSyncLabel": "21:49",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 67744,
+    "views": 67781,
     "followers": 238,
-    "likes": 2863,
+    "likes": 2866,
     "comments": 27,
     "onlineApis": 10
   },
@@ -39,11 +39,11 @@
       "queueLabel": "37/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "22/12/2026 às 20:49",
+        "collectedAt": "22/12/2026 às 21:19",
         "totals": {
           "followers": 154,
-          "views": 25545,
-          "likes": 1302,
+          "views": 25578,
+          "likes": 1304,
           "comments": 11,
           "posts": 66,
           "onlineCount": 3,
@@ -57,8 +57,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 34,
-            "views": 8537,
-            "likes": 306,
+            "views": 8567,
+            "likes": 307,
             "comments": 0,
             "posts": 37,
             "topContent": [
@@ -66,8 +66,8 @@
                 "id": "cwMkwpzrxNY",
                 "title": "Guerra do Golfo (1990-1991) #shorts #GuerraDoGolfo #Historia",
                 "publishedAt": "2026-12-22",
-                "views": 1196,
-                "likes": 27,
+                "views": 1226,
+                "likes": 28,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=cwMkwpzrxNY"
               },
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "22/12/2026 20:49",
-            "apiOkAt": "2026-12-22T20:49:49"
+            "syncedAt": "22/12/2026 21:19",
+            "apiOkAt": "2026-12-22T21:19:56"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,8 +127,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 104,
-            "views": 15352,
-            "likes": 854,
+            "views": 15355,
+            "likes": 855,
             "comments": 5,
             "posts": 20,
             "topContent": [
@@ -169,6 +169,15 @@
                 "url": "https://www.instagram.com/reel/DhK8ScFATKJ/"
               },
               {
+                "id": "18114841190653230",
+                "title": "🗺️ Guerra do Golfo (1990-1991)",
+                "publishedAt": "2026-12-22",
+                "views": 1307,
+                "likes": 95,
+                "comments": 1,
+                "url": "https://www.instagram.com/reel/DhQASmigCg7/"
+              },
+              {
                 "id": "18020025089987513",
                 "title": "📍 A maior ilha do mundo fica na América do Norte, mas faz parte de um pequeno reino europe",
                 "publishedAt": "2026-12-12",
@@ -176,26 +185,17 @@
                 "likes": 60,
                 "comments": 4,
                 "url": "https://www.instagram.com/reel/Dg2o1bePidh/"
-              },
-              {
-                "id": "18114841190653230",
-                "title": "🗺️ Guerra do Golfo (1990-1991)",
-                "publishedAt": "2026-12-22",
-                "views": 1304,
-                "likes": 94,
-                "comments": 1,
-                "url": "https://www.instagram.com/reel/DhQASmigCg7/"
               }
             ],
             "note": "",
-            "syncedAt": "22/12/2026 20:49",
-            "apiOkAt": "2026-12-22T20:49:49",
+            "syncedAt": "22/12/2026 21:19",
+            "apiOkAt": "2026-12-22T21:19:56",
             "publicCheck": {
               "followers": 86,
               "likes": null,
               "posts": 20,
               "views": null,
-              "checkedAt": "22/12/2026 20:50"
+              "checkedAt": "22/12/2026 21:20"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "22/12/2026 20:49",
-            "apiOkAt": "2026-12-22T20:49:49",
+            "syncedAt": "22/12/2026 21:19",
+            "apiOkAt": "2026-12-22T21:19:56",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "22/12/2026 20:50"
+              "checkedAt": "22/12/2026 21:20"
             }
           }
         }
@@ -332,11 +332,11 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "22/12/2026 às 20:49",
+        "collectedAt": "22/12/2026 às 21:19",
         "totals": {
           "followers": 47,
-          "views": 29426,
-          "likes": 1135,
+          "views": 29430,
+          "likes": 1136,
           "comments": 13,
           "posts": 29,
           "onlineCount": 3,
@@ -350,8 +350,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 41,
-            "views": 18447,
-            "likes": 438,
+            "views": 18451,
+            "likes": 439,
             "comments": 8,
             "posts": 13,
             "topContent": [
@@ -410,8 +410,8 @@
                 "url": "https://www.youtube.com/watch?v=BSIHeAtjvBU"
               }
             ],
-            "syncedAt": "22/12/2026 20:49",
-            "apiOkAt": "2026-12-22T20:49:49"
+            "syncedAt": "22/12/2026 21:19",
+            "apiOkAt": "2026-12-22T21:19:56"
           },
           "instagram": {
             "platform": "instagram",
@@ -481,14 +481,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "22/12/2026 20:49",
-            "apiOkAt": "2026-12-22T20:49:49",
+            "syncedAt": "22/12/2026 21:19",
+            "apiOkAt": "2026-12-22T21:19:56",
             "publicCheck": {
               "followers": 4,
               "likes": null,
               "posts": 13,
               "views": null,
-              "checkedAt": "22/12/2026 20:50"
+              "checkedAt": "22/12/2026 21:20"
             }
           },
           "tiktok": {
@@ -535,14 +535,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "22/12/2026 20:49",
-            "apiOkAt": "2026-12-22T20:49:49",
+            "syncedAt": "22/12/2026 21:19",
+            "apiOkAt": "2026-12-22T21:19:56",
             "publicCheck": {
               "followers": 2,
               "likes": 43,
               "posts": 3,
               "views": null,
-              "checkedAt": "22/12/2026 20:50"
+              "checkedAt": "22/12/2026 21:20"
             }
           }
         }
@@ -600,7 +600,7 @@
       "queueTotal": 21,
       "queueLabel": "11/21 dez (1/dia)",
       "social": {
-        "collectedAt": "22/12/2026 às 20:49",
+        "collectedAt": "22/12/2026 às 21:19",
         "totals": {
           "followers": 35,
           "views": 12420,
@@ -678,8 +678,8 @@
                 "url": "https://www.youtube.com/watch?v=zy6Dcr9huBM"
               }
             ],
-            "syncedAt": "22/12/2026 20:49",
-            "apiOkAt": "2026-12-22T20:49:49"
+            "syncedAt": "22/12/2026 21:19",
+            "apiOkAt": "2026-12-22T21:19:56"
           },
           "instagram": {
             "platform": "instagram",
@@ -749,8 +749,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "22/12/2026 20:49",
-            "apiOkAt": "2026-12-22T20:49:49"
+            "syncedAt": "22/12/2026 21:19",
+            "apiOkAt": "2026-12-22T21:19:56"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -776,8 +776,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "22/12/2026 20:49",
-            "apiOkAt": "2026-12-22T20:49:49"
+            "syncedAt": "22/12/2026 21:19",
+            "apiOkAt": "2026-12-22T21:19:56"
           }
         }
       },
@@ -834,7 +834,7 @@
       "queueTotal": 48,
       "queueLabel": "3 pastas · 48 clipes",
       "social": {
-        "collectedAt": "22/12/2026 às 20:49",
+        "collectedAt": "22/12/2026 às 21:19",
         "totals": {
           "followers": 2,
           "views": 353,
@@ -867,8 +867,8 @@
                 "url": "https://www.youtube.com/watch?v=pjQu1q5NYLs"
               }
             ],
-            "syncedAt": "22/12/2026 20:49",
-            "apiOkAt": "2026-12-22T20:49:49"
+            "syncedAt": "22/12/2026 21:19",
+            "apiOkAt": "2026-12-22T21:19:56"
           },
           "instagram": {
             "platform": "instagram",
@@ -878,9 +878,9 @@
           },
           "tiktok": {
             "platform": "tiktok",
-            "status": "not_configured",
-            "statusLabel": "Não conectado",
-            "note": "Sem credenciais TikTok nesta pasta de canal."
+            "status": "error",
+            "statusLabel": "Erro na API",
+            "note": "HTTP 401: {\"data\":{},\"error\":{\"code\":\"scope_not_authorized\",\"message\":\"The user did not authorize the scope required for completing this request.\",\"log_id\":\"2026122308200882FB0460383A6F3F7A56\"}}"
           }
         }
       },
