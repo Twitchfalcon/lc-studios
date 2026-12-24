@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-24T10:50:22",
-  "updatedAtLabel": "24/12/2026 às 10:50",
+  "updatedAt": "2026-12-24T11:20:24",
+  "updatedAtLabel": "24/12/2026 às 11:20",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-24T11:19:19",
-    "nextSyncLabel": "11:19",
+    "nextSyncAt": "2026-12-24T11:49:49",
+    "nextSyncLabel": "11:49",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 72538,
+    "views": 72628,
     "followers": 283,
-    "likes": 3147,
+    "likes": 3151,
     "comments": 29,
     "onlineApis": 12
   },
@@ -39,11 +39,11 @@
       "queueLabel": "39/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "24/12/2026 às 10:49",
+        "collectedAt": "24/12/2026 às 11:19",
         "totals": {
           "followers": 182,
-          "views": 26697,
-          "likes": 1372,
+          "views": 26739,
+          "likes": 1373,
           "comments": 12,
           "posts": 70,
           "onlineCount": 3,
@@ -57,7 +57,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 37,
-            "views": 9056,
+            "views": 9062,
             "likes": 319,
             "comments": 1,
             "posts": 39,
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=qmOu90BsQrk"
               }
             ],
-            "syncedAt": "24/12/2026 10:49",
-            "apiOkAt": "2026-12-24T10:49:57"
+            "syncedAt": "24/12/2026 11:19",
+            "apiOkAt": "2026-12-24T11:19:58"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,8 +127,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 129,
-            "views": 15983,
-            "likes": 911,
+            "views": 16019,
+            "likes": 912,
             "comments": 5,
             "posts": 22,
             "topContent": [
@@ -136,7 +136,7 @@
                 "id": "17977749147194086",
                 "title": "🗺️ 1. Guerra Russo-Japonesa (1904-1905)",
                 "publishedAt": "2026-12-21",
-                "views": 1682,
+                "views": 1683,
                 "likes": 112,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhNbderS8Zr/"
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "24/12/2026 10:49",
-            "apiOkAt": "2026-12-24T10:49:57",
+            "syncedAt": "24/12/2026 11:19",
+            "apiOkAt": "2026-12-24T11:19:58",
             "publicCheck": {
               "followers": 105,
               "likes": null,
               "posts": 22,
               "views": null,
-              "checkedAt": "24/12/2026 10:50"
+              "checkedAt": "24/12/2026 11:20"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "24/12/2026 10:49",
-            "apiOkAt": "2026-12-24T10:49:57",
+            "syncedAt": "24/12/2026 11:19",
+            "apiOkAt": "2026-12-24T11:19:58",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "24/12/2026 10:50"
+              "checkedAt": "24/12/2026 11:20"
             }
           }
         }
@@ -332,11 +332,11 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "24/12/2026 às 10:49",
+        "collectedAt": "24/12/2026 às 11:19",
         "totals": {
           "followers": 57,
-          "views": 32368,
-          "likes": 1290,
+          "views": 32370,
+          "likes": 1289,
           "comments": 13,
           "posts": 33,
           "onlineCount": 3,
@@ -410,8 +410,8 @@
                 "url": "https://www.youtube.com/watch?v=LM1KJs5HLVw"
               }
             ],
-            "syncedAt": "24/12/2026 10:49",
-            "apiOkAt": "2026-12-24T10:49:57"
+            "syncedAt": "24/12/2026 11:19",
+            "apiOkAt": "2026-12-24T11:19:58"
           },
           "instagram": {
             "platform": "instagram",
@@ -420,8 +420,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 6,
-            "views": 11132,
-            "likes": 760,
+            "views": 11134,
+            "likes": 759,
             "comments": 2,
             "posts": 15,
             "topContent": [
@@ -475,20 +475,20 @@
                 "title": "📄 Por que o céu é azul se a luz do Sol é branca?",
                 "publishedAt": "2026-12-19",
                 "views": 1269,
-                "likes": 115,
+                "likes": 114,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/DhITlkCoCAI/"
               }
             ],
             "note": "",
-            "syncedAt": "24/12/2026 10:49",
-            "apiOkAt": "2026-12-24T10:49:57",
+            "syncedAt": "24/12/2026 11:19",
+            "apiOkAt": "2026-12-24T11:19:58",
             "publicCheck": {
               "followers": 5,
               "likes": null,
               "posts": 15,
               "views": null,
-              "checkedAt": "24/12/2026 10:50"
+              "checkedAt": "24/12/2026 11:20"
             }
           },
           "tiktok": {
@@ -535,14 +535,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "24/12/2026 10:49",
-            "apiOkAt": "2026-12-24T10:49:57",
+            "syncedAt": "24/12/2026 11:19",
+            "apiOkAt": "2026-12-24T11:19:58",
             "publicCheck": {
               "followers": 2,
               "likes": 43,
               "posts": 3,
               "views": null,
-              "checkedAt": "24/12/2026 10:50"
+              "checkedAt": "24/12/2026 11:20"
             }
           }
         }
@@ -600,11 +600,11 @@
       "queueTotal": 21,
       "queueLabel": "13/21 dez (1/dia)",
       "social": {
-        "collectedAt": "24/12/2026 às 10:49",
+        "collectedAt": "24/12/2026 às 11:19",
         "totals": {
           "followers": 37,
-          "views": 13074,
-          "likes": 458,
+          "views": 13120,
+          "likes": 462,
           "comments": 3,
           "posts": 25,
           "onlineCount": 3,
@@ -618,8 +618,8 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 24,
-            "views": 9202,
-            "likes": 249,
+            "views": 9226,
+            "likes": 251,
             "comments": 3,
             "posts": 12,
             "topContent": [
@@ -678,8 +678,8 @@
                 "url": "https://www.youtube.com/watch?v=zy6Dcr9huBM"
               }
             ],
-            "syncedAt": "24/12/2026 10:49",
-            "apiOkAt": "2026-12-24T10:49:57"
+            "syncedAt": "24/12/2026 11:19",
+            "apiOkAt": "2026-12-24T11:19:58"
           },
           "instagram": {
             "platform": "instagram",
@@ -688,8 +688,8 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 11,
-            "views": 3868,
-            "likes": 206,
+            "views": 3890,
+            "likes": 208,
             "comments": 0,
             "posts": 12,
             "topContent": [
@@ -739,18 +739,18 @@
                 "url": "https://www.instagram.com/reel/Dg5HnhqhQed/"
               },
               {
-                "id": "18237743107325979",
-                "title": "🖍️ A conta de 2 segundos dos juros compostos",
-                "publishedAt": "2026-12-15",
-                "views": 150,
-                "likes": 10,
+                "id": "17894611077468830",
+                "title": "🖍️ O erro invisível do viés da sobrevivência",
+                "publishedAt": "2026-12-24",
+                "views": 158,
+                "likes": 12,
                 "comments": 0,
-                "url": "https://www.instagram.com/reel/Dg-3QMltzFr/"
+                "url": "https://www.instagram.com/reel/DhVJ2jaN0Lb/"
               }
             ],
             "note": "",
-            "syncedAt": "24/12/2026 10:49",
-            "apiOkAt": "2026-12-24T10:49:57"
+            "syncedAt": "24/12/2026 11:19",
+            "apiOkAt": "2026-12-24T11:19:58"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -776,8 +776,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "24/12/2026 10:49",
-            "apiOkAt": "2026-12-24T10:49:57"
+            "syncedAt": "24/12/2026 11:19",
+            "apiOkAt": "2026-12-24T11:19:58"
           }
         }
       },
@@ -834,7 +834,7 @@
       "queueTotal": 90,
       "queueLabel": "5 pastas · 90 clipes",
       "social": {
-        "collectedAt": "24/12/2026 às 10:49",
+        "collectedAt": "24/12/2026 às 11:19",
         "totals": {
           "followers": 7,
           "views": 399,
@@ -894,8 +894,8 @@
                 "url": "https://www.youtube.com/watch?v=2b0zBnydVfQ"
               }
             ],
-            "syncedAt": "24/12/2026 10:49",
-            "apiOkAt": "2026-12-24T10:49:57"
+            "syncedAt": "24/12/2026 11:19",
+            "apiOkAt": "2026-12-24T11:19:58"
           },
           "instagram": {
             "platform": "instagram",
@@ -947,8 +947,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "24/12/2026 10:49",
-            "apiOkAt": "2026-12-24T10:49:57"
+            "syncedAt": "24/12/2026 11:19",
+            "apiOkAt": "2026-12-24T11:19:58"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -974,8 +974,8 @@
                 "url": "https://www.tiktok.com/@poltronanove/video/7722246801461447954"
               }
             ],
-            "syncedAt": "24/12/2026 10:49",
-            "apiOkAt": "2026-12-24T10:49:57"
+            "syncedAt": "24/12/2026 11:19",
+            "apiOkAt": "2026-12-24T11:19:58"
           }
         }
       },
