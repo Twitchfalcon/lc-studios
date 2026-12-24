@@ -1,16 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-24T08:20:34",
-  "updatedAtLabel": "24/12/2026 às 08:20",
+  "updatedAt": "2026-12-24T08:21:33",
+  "updatedAtLabel": "24/12/2026 às 08:21",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-24T08:49:49",
-    "nextSyncLabel": "08:49",
-    "lastTrigger": "agendado",
-    "onDemand": true
+    "nextSyncAt": "2026-12-24T08:51:33",
+    "nextSyncLabel": "08:51"
   },
   "infra": {
     "supabaseRef": "conectado",
@@ -32,14 +30,14 @@
       "style": "Editorial Vox · Mapas Reais 2.5D",
       "format": "9:16 Full HD · 30fps",
       "voiceSystem": "PT-BR Neural (Antonio) + Trilha & SFX",
-      "videosReady": 42,
-      "totalDurationSec": 4592.4,
+      "videosReady": 43,
+      "totalDurationSec": 4735.7,
       "queueDone": 39,
       "queueTotal": 50,
       "queueLabel": "39/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "24/12/2026 às 08:19",
+        "collectedAt": "24/12/2026 às 08:21",
         "totals": {
           "followers": 180,
           "views": 27167,
@@ -117,8 +115,7 @@
                 "url": "https://www.youtube.com/watch?v=qmOu90BsQrk"
               }
             ],
-            "syncedAt": "24/12/2026 08:19",
-            "apiOkAt": "2026-12-24T08:20:09"
+            "syncedAt": "24/12/2026 08:20"
           },
           "instagram": {
             "platform": "instagram",
@@ -188,15 +185,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "24/12/2026 08:19",
-            "apiOkAt": "2026-12-24T08:20:09",
-            "publicCheck": {
-              "followers": 105,
-              "likes": null,
-              "posts": 21,
-              "views": null,
-              "checkedAt": "24/12/2026 08:20"
-            }
+            "syncedAt": "24/12/2026 08:21"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -272,19 +261,17 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "24/12/2026 08:19",
-            "apiOkAt": "2026-12-24T08:20:09",
-            "publicCheck": {
-              "followers": 16,
-              "likes": 142,
-              "posts": 9,
-              "views": null,
-              "checkedAt": "24/12/2026 08:20"
-            }
+            "syncedAt": "24/12/2026 08:21"
           }
         }
       },
       "recentEpisodes": [
+        {
+          "id": "guerra_do_peloponeso",
+          "title": "Guerra do Peloponeso (431-404 a.C.)",
+          "duration": 143.27,
+          "sizeLabel": "109.72 MB"
+        },
         {
           "id": "guerra_do_yom_kippur",
           "title": "Guerra do Yom Kippur (1973)",
@@ -308,12 +295,6 @@
           "title": "Guerra Franco-Prussiana (1870-1871)",
           "duration": 108.18,
           "sizeLabel": "107.65 MB"
-        },
-        {
-          "id": "guerra_civil_americana",
-          "title": "Guerra Civil Americana (1861-1865)",
-          "duration": 167.12,
-          "sizeLabel": "223.17 MB"
         }
       ]
     },
@@ -332,7 +313,7 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "24/12/2026 às 08:19",
+        "collectedAt": "24/12/2026 às 08:21",
         "totals": {
           "followers": 55,
           "views": 31906,
@@ -410,8 +391,7 @@
                 "url": "https://www.youtube.com/watch?v=LM1KJs5HLVw"
               }
             ],
-            "syncedAt": "24/12/2026 08:19",
-            "apiOkAt": "2026-12-24T08:20:09"
+            "syncedAt": "24/12/2026 08:21"
           },
           "instagram": {
             "platform": "instagram",
@@ -481,15 +461,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "24/12/2026 08:19",
-            "apiOkAt": "2026-12-24T08:20:09",
-            "publicCheck": {
-              "followers": 5,
-              "likes": null,
-              "posts": 14,
-              "views": null,
-              "checkedAt": "24/12/2026 08:20"
-            }
+            "syncedAt": "24/12/2026 08:21"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -535,15 +507,7 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "24/12/2026 08:19",
-            "apiOkAt": "2026-12-24T08:20:09",
-            "publicCheck": {
-              "followers": 2,
-              "likes": 43,
-              "posts": 3,
-              "views": null,
-              "checkedAt": "24/12/2026 08:20"
-            }
+            "syncedAt": "24/12/2026 08:21"
           }
         }
       },
@@ -594,13 +558,13 @@
       "format": "9:16 Full HD · 30fps",
       "voiceSystem": "ElevenLabs · Muhammad (PT-BR · x1.08)",
       "voiceShort": "Muhammad",
-      "videosReady": 12,
-      "totalDurationSec": 1233.7,
-      "queueDone": 12,
+      "videosReady": 13,
+      "totalDurationSec": 1353.2,
+      "queueDone": 13,
       "queueTotal": 21,
-      "queueLabel": "12/21 dez (1/dia)",
+      "queueLabel": "13/21 dez (1/dia)",
       "social": {
-        "collectedAt": "24/12/2026 às 08:20",
+        "collectedAt": "24/12/2026 às 08:21",
         "totals": {
           "followers": 37,
           "views": 12921,
@@ -678,8 +642,7 @@
                 "url": "https://www.youtube.com/watch?v=zy6Dcr9huBM"
               }
             ],
-            "syncedAt": "24/12/2026 08:19",
-            "apiOkAt": "2026-12-24T08:20:09"
+            "syncedAt": "24/12/2026 08:21"
           },
           "instagram": {
             "platform": "instagram",
@@ -749,8 +712,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "24/12/2026 08:20",
-            "apiOkAt": "2026-12-24T08:20:09"
+            "syncedAt": "24/12/2026 08:21"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -776,12 +738,18 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "24/12/2026 08:20",
-            "apiOkAt": "2026-12-24T08:20:09"
+            "syncedAt": "24/12/2026 08:21"
           }
         }
       },
       "recentEpisodes": [
+        {
+          "id": "ep13-vies-da-sobrevivencia",
+          "title": "O erro invisível do viés da sobrevivência #fatosnalousa #shorts",
+          "duration": 119.5,
+          "sizeLabel": "38.26 MB",
+          "qualityBadge": "Piloto Lousa PASS"
+        },
         {
           "id": "ep12-efeito-digito-esquerda",
           "title": "O truque psicológico do R$ 9,90 #fatosnalousa #shorts",
@@ -809,13 +777,6 @@
           "duration": 76.93,
           "sizeLabel": "25.6 MB",
           "qualityBadge": "Piloto Lousa PASS"
-        },
-        {
-          "id": "ep08-paradoxo-da-escolha",
-          "title": "Por que ter 20 opções paralisa você? #shorts #fatosnalousa #psicologia",
-          "duration": 82.07,
-          "sizeLabel": "29.06 MB",
-          "qualityBadge": "Piloto Lousa PASS"
         }
       ]
     },
@@ -834,7 +795,7 @@
       "queueTotal": 90,
       "queueLabel": "5 pastas · 90 clipes",
       "social": {
-        "collectedAt": "24/12/2026 às 08:20",
+        "collectedAt": "24/12/2026 às 08:21",
         "totals": {
           "followers": 7,
           "views": 396,
@@ -885,8 +846,7 @@
                 "url": "https://www.youtube.com/watch?v=2b0zBnydVfQ"
               }
             ],
-            "syncedAt": "24/12/2026 08:20",
-            "apiOkAt": "2026-12-24T08:20:09"
+            "syncedAt": "24/12/2026 08:21"
           },
           "instagram": {
             "platform": "instagram",
@@ -929,8 +889,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "24/12/2026 08:20",
-            "apiOkAt": "2026-12-24T08:20:09"
+            "syncedAt": "24/12/2026 08:21"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -956,8 +915,7 @@
                 "url": "https://www.tiktok.com/@poltronanove/video/7722246801461447954"
               }
             ],
-            "syncedAt": "24/12/2026 08:20",
-            "apiOkAt": "2026-12-24T08:20:09"
+            "syncedAt": "24/12/2026 08:21"
           }
         }
       },

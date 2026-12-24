@@ -1,0 +1,2914 @@
+{
+  "id": "guerra_do_peloponeso",
+  "title": "Guerra do Peloponeso (431-404 a.C.)",
+  "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+  "duration": 143.27,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitles": {
+    "enabled": true
+  },
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#F5F0E4",
+    "land": "#E3DAC4",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "Em 431 antes de Cristo, a Grécia era um mosaico de cidades rivais. No centro, Atenas, rica e democrática, comandava a Liga de Delos e um império de ilhas espalhado pelo Mar Egeu. Ao sul, no Peloponeso, Esparta e seus aliados viam esse poder crescer com medo. Quando Atenas pressionou Corinto e Mégara, o exército espartano marchou para o norte e invadiu a Ática. Dentro das muralhas de Atenas, Péricles tinha um plano ousado: abandonar os campos, proteger a cidade com as Longas Muralhas até o porto do Pireu e vencer pelo mar. Não era só uma briga entre cidades gregas. Era terra contra mar. Mas em 430, a peste se espalhou pelo porto lotado, matou cerca de um quarto dos atenienses e levou o próprio Péricles. Do Pireu, a frota ateniense contornou o Peloponeso e desceu até Pilos, na costa oeste. Em 425, cercou cerca de quatrocentos soldados espartanos na ilha de Esfactéria, e quase trezentos se renderam. A Grécia ficou chocada. Quatro anos depois, a Paz de Nícias congelou a guerra, mas ninguém confiava nela. Daquela mesma costa, em 415, Atenas apontou a frota para o oeste. Mais de cem trirremes cruzaram o Mar Jônico rumo à Sicília para tomar Siracusa. O cerco virou armadilha. Em 413, a esquadra foi destruída dentro do porto, e milhares de atenienses morreram nas pedreiras da cidade. Enquanto isso, de volta à Grécia, Esparta ocupou Decéleia, a poucos quilômetros de Atenas, e o ouro da Pérsia pagou uma nova frota espartana. Com ela, o almirante Lisandro subiu pelo Egeu até o Helesponto, a rota do trigo ateniense. Em 405, em Egospótamos, capturou quase toda a frota de Atenas na praia. Dali, Lisandro desceu pelo Egeu e fechou o Pireu. Cercada por terra e por mar, Atenas passou fome durante meses. Vinte e sete anos de guerra tinham esvaziado campos, frotas e cidades em toda a Grécia. Em 404, Atenas se rendeu. As Longas Muralhas foram derrubadas ao som de flautas, e Esparta assumiu o comando da Grécia. Mas a vitória durou pouco: as cidades saíram tão exaustas que, décadas depois, a Macedônia, ao norte, dominaria a Grécia. Assim terminou a era de ouro de Atenas, destruída por uma guerra entre gregos. Siga o canal para mais grandes guerras explicadas no mapa.",
+    "provider": "elevenlabs",
+    "voice": "RJeuT9DsnIXyxLZG6HuV",
+    "voiceName": "Brian - Clear, Natural & Educational",
+    "model": "eleven_v4",
+    "language": "pt",
+    "speed": 1.06,
+    "stability": 0.48,
+    "similarity": 0.8,
+    "style": 0.18,
+    "rate": "+6%",
+    "pitch": "-2Hz",
+    "leadIn": 0.65,
+    "autoDuration": true,
+    "segments": [
+      {
+        "id": "cap1_estopim",
+        "start": 0.65,
+        "rate": "+0%",
+        "text": "Em 431 antes de Cristo, a Grécia era um mosaico de cidades rivais. No centro, Atenas, rica e democrática, comandava a Liga de Delos e um império de ilhas espalhado pelo Mar Egeu. Ao sul, no Peloponeso, Esparta e seus aliados viam esse poder crescer com medo. Quando Atenas pressionou Corinto e Mégara, o exército espartano marchou para o norte e invadiu a Ática."
+      },
+      {
+        "id": "cap2_virada",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Dentro das muralhas de Atenas, Péricles tinha um plano ousado: abandonar os campos, proteger a cidade com as Longas Muralhas até o porto do Pireu e vencer pelo mar. Não era só uma briga entre cidades gregas. Era terra contra mar. Mas em 430, a peste se espalhou pelo porto lotado, matou cerca de um quarto dos atenienses e levou o próprio Péricles."
+      },
+      {
+        "id": "cap3_pilos",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Do Pireu, a frota ateniense contornou o Peloponeso e desceu até Pilos, na costa oeste. Em 425, cercou cerca de quatrocentos soldados espartanos na ilha de Esfactéria, e quase trezentos se renderam. A Grécia ficou chocada. Quatro anos depois, a Paz de Nícias congelou a guerra, mas ninguém confiava nela."
+      },
+      {
+        "id": "cap4_sicilia",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Daquela mesma costa, em 415, Atenas apontou a frota para o oeste. Mais de cem trirremes cruzaram o Mar Jônico rumo à Sicília para tomar Siracusa. O cerco virou armadilha. Em 413, a esquadra foi destruída dentro do porto, e milhares de atenienses morreram nas pedreiras da cidade."
+      },
+      {
+        "id": "cap5_egospotamos",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Enquanto isso, de volta à Grécia, Esparta ocupou Decéleia, a poucos quilômetros de Atenas, e o ouro da Pérsia pagou uma nova frota espartana. Com ela, o almirante Lisandro subiu pelo Egeu até o Helesponto, a rota do trigo ateniense. Em 405, em Egospótamos, capturou quase toda a frota de Atenas na praia."
+      },
+      {
+        "id": "cap6_impacto",
+        "gapBefore": 0.5,
+        "rate": "+0%",
+        "text": "Dali, Lisandro desceu pelo Egeu e fechou o Pireu. Cercada por terra e por mar, Atenas passou fome durante meses. Vinte e sete anos de guerra tinham esvaziado campos, frotas e cidades em toda a Grécia."
+      },
+      {
+        "id": "cap7_conclusao",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Em 404, Atenas se rendeu. As Longas Muralhas foram derrubadas ao som de flautas, e Esparta assumiu o comando da Grécia. Mas a vitória durou pouco: as cidades saíram tão exaustas que, décadas depois, a Macedônia, ao norte, dominaria a Grécia. Assim terminou a era de ouro de Atenas, destruída por uma guerra entre gregos. Siga o canal para mais grandes guerras explicadas no mapa."
+      }
+    ],
+    "audioFile": "assets/audio/guerra_do_peloponeso_narration.mp3",
+    "mixAudioFile": "assets/audio/guerra_do_peloponeso_mix.mp3",
+    "voiceEnd": 140.116,
+    "wordTimings": [
+      {
+        "word": "Em",
+        "start": 0.65,
+        "end": 0.801
+      },
+      {
+        "word": "431",
+        "start": 0.839,
+        "end": 1.329
+      },
+      {
+        "word": "antes",
+        "start": 1.405,
+        "end": 2.235
+      },
+      {
+        "word": "de",
+        "start": 2.273,
+        "end": 2.31
+      },
+      {
+        "word": "Cristo",
+        "start": 2.386,
+        "end": 2.99
+      },
+      {
+        "word": "a",
+        "start": 3.027,
+        "end": 3.065
+      },
+      {
+        "word": "Grécia",
+        "start": 3.141,
+        "end": 3.518
+      },
+      {
+        "word": "era",
+        "start": 3.669,
+        "end": 3.744
+      },
+      {
+        "word": "um",
+        "start": 3.782,
+        "end": 3.82
+      },
+      {
+        "word": "mosaico",
+        "start": 3.895,
+        "end": 4.424
+      },
+      {
+        "word": "de",
+        "start": 4.461,
+        "end": 4.499
+      },
+      {
+        "word": "cidades",
+        "start": 4.537,
+        "end": 4.952
+      },
+      {
+        "word": "rivais",
+        "start": 5.027,
+        "end": 5.669
+      },
+      {
+        "word": "No",
+        "start": 5.858,
+        "end": 5.933
+      },
+      {
+        "word": "centro",
+        "start": 6.008,
+        "end": 6.537
+      },
+      {
+        "word": "Atenas",
+        "start": 6.65,
+        "end": 7.292
+      },
+      {
+        "word": "rica",
+        "start": 7.367,
+        "end": 7.669
+      },
+      {
+        "word": "e",
+        "start": 7.707,
+        "end": 7.744
+      },
+      {
+        "word": "democrática",
+        "start": 7.82,
+        "end": 8.575
+      },
+      {
+        "word": "comandava",
+        "start": 8.65,
+        "end": 9.103
+      },
+      {
+        "word": "a",
+        "start": 9.141,
+        "end": 9.178
+      },
+      {
+        "word": "Liga",
+        "start": 9.254,
+        "end": 9.405
+      },
+      {
+        "word": "de",
+        "start": 9.48,
+        "end": 9.556
+      },
+      {
+        "word": "Delos",
+        "start": 9.631,
+        "end": 10.008
+      },
+      {
+        "word": "e",
+        "start": 10.084,
+        "end": 10.159
+      },
+      {
+        "word": "um",
+        "start": 10.197,
+        "end": 10.235
+      },
+      {
+        "word": "império",
+        "start": 10.31,
+        "end": 10.688
+      },
+      {
+        "word": "de",
+        "start": 10.763,
+        "end": 10.839
+      },
+      {
+        "word": "ilhas",
+        "start": 10.914,
+        "end": 11.141
+      },
+      {
+        "word": "espalhado",
+        "start": 11.216,
+        "end": 11.744
+      },
+      {
+        "word": "pelo",
+        "start": 11.82,
+        "end": 11.971
+      },
+      {
+        "word": "Mar",
+        "start": 12.046,
+        "end": 12.122
+      },
+      {
+        "word": "Egeu",
+        "start": 12.197,
+        "end": 12.876
+      },
+      {
+        "word": "Ao",
+        "start": 12.952,
+        "end": 13.027
+      },
+      {
+        "word": "sul",
+        "start": 13.103,
+        "end": 13.48
+      },
+      {
+        "word": "no",
+        "start": 13.518,
+        "end": 13.556
+      },
+      {
+        "word": "Peloponeso",
+        "start": 13.631,
+        "end": 14.386
+      },
+      {
+        "word": "Esparta",
+        "start": 14.461,
+        "end": 14.914
+      },
+      {
+        "word": "e",
+        "start": 14.952,
+        "end": 14.99
+      },
+      {
+        "word": "seus",
+        "start": 15.027,
+        "end": 15.141
+      },
+      {
+        "word": "aliados",
+        "start": 15.216,
+        "end": 15.669
+      },
+      {
+        "word": "viam",
+        "start": 15.744,
+        "end": 15.971
+      },
+      {
+        "word": "esse",
+        "start": 16.046,
+        "end": 16.122
+      },
+      {
+        "word": "poder",
+        "start": 16.197,
+        "end": 16.424
+      },
+      {
+        "word": "crescer",
+        "start": 16.499,
+        "end": 16.876
+      },
+      {
+        "word": "com",
+        "start": 16.952,
+        "end": 17.103
+      },
+      {
+        "word": "medo",
+        "start": 17.178,
+        "end": 17.669
+      },
+      {
+        "word": "Quando",
+        "start": 17.858,
+        "end": 18.008
+      },
+      {
+        "word": "Atenas",
+        "start": 18.084,
+        "end": 18.386
+      },
+      {
+        "word": "pressionou",
+        "start": 18.537,
+        "end": 18.763
+      },
+      {
+        "word": "Corinto",
+        "start": 18.839,
+        "end": 19.292
+      },
+      {
+        "word": "e",
+        "start": 19.317,
+        "end": 19.342
+      },
+      {
+        "word": "Mégara",
+        "start": 19.367,
+        "end": 19.971
+      },
+      {
+        "word": "o",
+        "start": 20.008,
+        "end": 20.046
+      },
+      {
+        "word": "exército",
+        "start": 20.122,
+        "end": 20.499
+      },
+      {
+        "word": "espartano",
+        "start": 20.575,
+        "end": 21.027
+      },
+      {
+        "word": "marchou",
+        "start": 21.103,
+        "end": 21.405
+      },
+      {
+        "word": "para",
+        "start": 21.48,
+        "end": 21.556
+      },
+      {
+        "word": "o",
+        "start": 21.631,
+        "end": 21.669
+      },
+      {
+        "word": "norte",
+        "start": 21.707,
+        "end": 22.008
+      },
+      {
+        "word": "e",
+        "start": 22.159,
+        "end": 22.235
+      },
+      {
+        "word": "invadiu",
+        "start": 22.31,
+        "end": 22.763
+      },
+      {
+        "word": "a",
+        "start": 22.801,
+        "end": 22.839
+      },
+      {
+        "word": "Ática",
+        "start": 22.914,
+        "end": 23.518
+      },
+      {
+        "word": "Dentro",
+        "start": 23.744,
+        "end": 23.971
+      },
+      {
+        "word": "das",
+        "start": 24.046,
+        "end": 24.122
+      },
+      {
+        "word": "muralhas",
+        "start": 24.197,
+        "end": 24.499
+      },
+      {
+        "word": "de",
+        "start": 24.575,
+        "end": 24.625
+      },
+      {
+        "word": "Atenas",
+        "start": 24.675,
+        "end": 25.329
+      },
+      {
+        "word": "Péricles",
+        "start": 25.367,
+        "end": 25.782
+      },
+      {
+        "word": "tinha",
+        "start": 25.858,
+        "end": 25.933
+      },
+      {
+        "word": "um",
+        "start": 26.008,
+        "end": 26.084
+      },
+      {
+        "word": "plano",
+        "start": 26.122,
+        "end": 26.31
+      },
+      {
+        "word": "ousado",
+        "start": 26.461,
+        "end": 27.141
+      },
+      {
+        "word": "abandonar",
+        "start": 27.216,
+        "end": 27.669
+      },
+      {
+        "word": "os",
+        "start": 27.707,
+        "end": 27.744
+      },
+      {
+        "word": "campos",
+        "start": 27.82,
+        "end": 28.424
+      },
+      {
+        "word": "proteger",
+        "start": 28.499,
+        "end": 28.876
+      },
+      {
+        "word": "a",
+        "start": 28.914,
+        "end": 28.952
+      },
+      {
+        "word": "cidade",
+        "start": 29.027,
+        "end": 29.329
+      },
+      {
+        "word": "com",
+        "start": 29.405,
+        "end": 29.48
+      },
+      {
+        "word": "as",
+        "start": 29.556,
+        "end": 29.631
+      },
+      {
+        "word": "Longas",
+        "start": 29.707,
+        "end": 29.933
+      },
+      {
+        "word": "Muralhas",
+        "start": 30.008,
+        "end": 30.386
+      },
+      {
+        "word": "até",
+        "start": 30.461,
+        "end": 30.763
+      },
+      {
+        "word": "o",
+        "start": 30.801,
+        "end": 30.839
+      },
+      {
+        "word": "porto",
+        "start": 30.914,
+        "end": 31.141
+      },
+      {
+        "word": "do",
+        "start": 31.178,
+        "end": 31.216
+      },
+      {
+        "word": "Pireu",
+        "start": 31.292,
+        "end": 31.593
+      },
+      {
+        "word": "e",
+        "start": 31.82,
+        "end": 31.895
+      },
+      {
+        "word": "vencer",
+        "start": 31.971,
+        "end": 32.424
+      },
+      {
+        "word": "pelo",
+        "start": 32.499,
+        "end": 32.65
+      },
+      {
+        "word": "mar",
+        "start": 32.725,
+        "end": 33.141
+      },
+      {
+        "word": "Não",
+        "start": 33.329,
+        "end": 33.405
+      },
+      {
+        "word": "era",
+        "start": 33.48,
+        "end": 33.631
+      },
+      {
+        "word": "só",
+        "start": 33.669,
+        "end": 33.744
+      },
+      {
+        "word": "uma",
+        "start": 33.782,
+        "end": 33.933
+      },
+      {
+        "word": "briga",
+        "start": 34.008,
+        "end": 34.235
+      },
+      {
+        "word": "entre",
+        "start": 34.31,
+        "end": 34.386
+      },
+      {
+        "word": "cidades",
+        "start": 34.461,
+        "end": 34.839
+      },
+      {
+        "word": "gregas",
+        "start": 34.914,
+        "end": 35.367
+      },
+      {
+        "word": "Era",
+        "start": 35.593,
+        "end": 35.744
+      },
+      {
+        "word": "terra",
+        "start": 35.971,
+        "end": 36.273
+      },
+      {
+        "word": "contra",
+        "start": 36.424,
+        "end": 36.65
+      },
+      {
+        "word": "mar",
+        "start": 36.801,
+        "end": 37.292
+      },
+      {
+        "word": "Mas",
+        "start": 37.48,
+        "end": 37.556
+      },
+      {
+        "word": "em",
+        "start": 37.631,
+        "end": 37.707
+      },
+      {
+        "word": "430",
+        "start": 37.744,
+        "end": 38.99
+      },
+      {
+        "word": "a",
+        "start": 39.027,
+        "end": 39.065
+      },
+      {
+        "word": "peste",
+        "start": 39.216,
+        "end": 39.518
+      },
+      {
+        "word": "se",
+        "start": 39.556,
+        "end": 39.593
+      },
+      {
+        "word": "espalhou",
+        "start": 39.669,
+        "end": 40.046
+      },
+      {
+        "word": "pelo",
+        "start": 40.084,
+        "end": 40.197
+      },
+      {
+        "word": "porto",
+        "start": 40.348,
+        "end": 40.575
+      },
+      {
+        "word": "lotado",
+        "start": 40.688,
+        "end": 41.254
+      },
+      {
+        "word": "matou",
+        "start": 41.367,
+        "end": 41.556
+      },
+      {
+        "word": "cerca",
+        "start": 41.631,
+        "end": 41.858
+      },
+      {
+        "word": "de",
+        "start": 41.933,
+        "end": 41.971
+      },
+      {
+        "word": "um",
+        "start": 42.008,
+        "end": 42.084
+      },
+      {
+        "word": "quarto",
+        "start": 42.159,
+        "end": 42.461
+      },
+      {
+        "word": "dos",
+        "start": 42.537,
+        "end": 42.612
+      },
+      {
+        "word": "atenienses",
+        "start": 42.688,
+        "end": 43.367
+      },
+      {
+        "word": "e",
+        "start": 43.593,
+        "end": 43.669
+      },
+      {
+        "word": "levou",
+        "start": 43.782,
+        "end": 43.971
+      },
+      {
+        "word": "o",
+        "start": 44.046,
+        "end": 44.122
+      },
+      {
+        "word": "próprio",
+        "start": 44.197,
+        "end": 44.424
+      },
+      {
+        "word": "Péricles",
+        "start": 44.499,
+        "end": 45.254
+      },
+      {
+        "word": "Do",
+        "start": 45.48,
+        "end": 45.556
+      },
+      {
+        "word": "Pireu",
+        "start": 45.593,
+        "end": 46.159
+      },
+      {
+        "word": "a",
+        "start": 46.197,
+        "end": 46.235
+      },
+      {
+        "word": "frota",
+        "start": 46.31,
+        "end": 46.537
+      },
+      {
+        "word": "ateniense",
+        "start": 46.65,
+        "end": 47.065
+      },
+      {
+        "word": "contornou",
+        "start": 47.178,
+        "end": 47.593
+      },
+      {
+        "word": "o",
+        "start": 47.619,
+        "end": 47.643
+      },
+      {
+        "word": "Peloponeso",
+        "start": 47.669,
+        "end": 48.273
+      },
+      {
+        "word": "e",
+        "start": 48.424,
+        "end": 48.499
+      },
+      {
+        "word": "desceu",
+        "start": 48.575,
+        "end": 48.801
+      },
+      {
+        "word": "até",
+        "start": 48.876,
+        "end": 49.027
+      },
+      {
+        "word": "Pilos",
+        "start": 49.103,
+        "end": 49.556
+      },
+      {
+        "word": "na",
+        "start": 49.593,
+        "end": 49.631
+      },
+      {
+        "word": "costa",
+        "start": 49.707,
+        "end": 49.971
+      },
+      {
+        "word": "oeste",
+        "start": 50.008,
+        "end": 50.537
+      },
+      {
+        "word": "Em",
+        "start": 50.688,
+        "end": 50.839
+      },
+      {
+        "word": "425",
+        "start": 50.876,
+        "end": 52.273
+      },
+      {
+        "word": "cercou",
+        "start": 52.31,
+        "end": 52.65
+      },
+      {
+        "word": "cerca",
+        "start": 52.725,
+        "end": 52.952
+      },
+      {
+        "word": "de",
+        "start": 53.027,
+        "end": 53.103
+      },
+      {
+        "word": "quatrocentos",
+        "start": 53.141,
+        "end": 53.707
+      },
+      {
+        "word": "soldados",
+        "start": 53.782,
+        "end": 54.159
+      },
+      {
+        "word": "espartanos",
+        "start": 54.235,
+        "end": 54.839
+      },
+      {
+        "word": "na",
+        "start": 54.914,
+        "end": 54.99
+      },
+      {
+        "word": "ilha",
+        "start": 55.065,
+        "end": 55.141
+      },
+      {
+        "word": "de",
+        "start": 55.216,
+        "end": 55.254
+      },
+      {
+        "word": "Esfactéria",
+        "start": 55.292,
+        "end": 56.122
+      },
+      {
+        "word": "e",
+        "start": 56.197,
+        "end": 56.273
+      },
+      {
+        "word": "quase",
+        "start": 56.31,
+        "end": 56.499
+      },
+      {
+        "word": "trezentos",
+        "start": 56.65,
+        "end": 57.178
+      },
+      {
+        "word": "se",
+        "start": 57.254,
+        "end": 57.329
+      },
+      {
+        "word": "renderam",
+        "start": 57.518,
+        "end": 57.971
+      },
+      {
+        "word": "A",
+        "start": 58.159,
+        "end": 58.235
+      },
+      {
+        "word": "Grécia",
+        "start": 58.386,
+        "end": 58.688
+      },
+      {
+        "word": "ficou",
+        "start": 58.763,
+        "end": 58.99
+      },
+      {
+        "word": "chocada",
+        "start": 59.141,
+        "end": 59.933
+      },
+      {
+        "word": "Quatro",
+        "start": 60.122,
+        "end": 60.348
+      },
+      {
+        "word": "anos",
+        "start": 60.424,
+        "end": 60.575
+      },
+      {
+        "word": "depois",
+        "start": 60.65,
+        "end": 61.254
+      },
+      {
+        "word": "a",
+        "start": 61.329,
+        "end": 61.405
+      },
+      {
+        "word": "Paz",
+        "start": 61.48,
+        "end": 61.631
+      },
+      {
+        "word": "de",
+        "start": 61.707,
+        "end": 61.782
+      },
+      {
+        "word": "Nícias",
+        "start": 61.82,
+        "end": 62.159
+      },
+      {
+        "word": "congelou",
+        "start": 62.235,
+        "end": 62.688
+      },
+      {
+        "word": "a",
+        "start": 62.725,
+        "end": 62.763
+      },
+      {
+        "word": "guerra",
+        "start": 62.839,
+        "end": 63.367
+      },
+      {
+        "word": "mas",
+        "start": 63.442,
+        "end": 63.593
+      },
+      {
+        "word": "ninguém",
+        "start": 63.669,
+        "end": 64.046
+      },
+      {
+        "word": "confiava",
+        "start": 64.159,
+        "end": 64.499
+      },
+      {
+        "word": "nela",
+        "start": 64.612,
+        "end": 64.99
+      },
+      {
+        "word": "Daquela",
+        "start": 65.178,
+        "end": 65.48
+      },
+      {
+        "word": "mesma",
+        "start": 65.556,
+        "end": 65.858
+      },
+      {
+        "word": "costa",
+        "start": 65.933,
+        "end": 66.273
+      },
+      {
+        "word": "em",
+        "start": 66.292,
+        "end": 66.31
+      },
+      {
+        "word": "415",
+        "start": 66.386,
+        "end": 67.593
+      },
+      {
+        "word": "Atenas",
+        "start": 67.707,
+        "end": 67.971
+      },
+      {
+        "word": "apontou",
+        "start": 68.046,
+        "end": 68.348
+      },
+      {
+        "word": "a",
+        "start": 68.424,
+        "end": 68.499
+      },
+      {
+        "word": "frota",
+        "start": 68.537,
+        "end": 68.801
+      },
+      {
+        "word": "para",
+        "start": 68.876,
+        "end": 68.952
+      },
+      {
+        "word": "o",
+        "start": 68.99,
+        "end": 69.027
+      },
+      {
+        "word": "oeste",
+        "start": 69.103,
+        "end": 69.707
+      },
+      {
+        "word": "Mais",
+        "start": 69.858,
+        "end": 70.084
+      },
+      {
+        "word": "de",
+        "start": 70.159,
+        "end": 70.31
+      },
+      {
+        "word": "cem",
+        "start": 70.386,
+        "end": 70.537
+      },
+      {
+        "word": "trirremes",
+        "start": 70.612,
+        "end": 71.141
+      },
+      {
+        "word": "cruzaram",
+        "start": 71.178,
+        "end": 71.669
+      },
+      {
+        "word": "o",
+        "start": 71.694,
+        "end": 71.719
+      },
+      {
+        "word": "Mar",
+        "start": 71.744,
+        "end": 71.895
+      },
+      {
+        "word": "Jônico",
+        "start": 71.971,
+        "end": 72.348
+      },
+      {
+        "word": "rumo",
+        "start": 72.424,
+        "end": 72.6
+      },
+      {
+        "word": "à",
+        "start": 72.625,
+        "end": 72.65
+      },
+      {
+        "word": "Sicília",
+        "start": 72.688,
+        "end": 73.178
+      },
+      {
+        "word": "para",
+        "start": 73.254,
+        "end": 73.405
+      },
+      {
+        "word": "tomar",
+        "start": 73.48,
+        "end": 73.707
+      },
+      {
+        "word": "Siracusa",
+        "start": 73.782,
+        "end": 74.537
+      },
+      {
+        "word": "O",
+        "start": 74.688,
+        "end": 74.763
+      },
+      {
+        "word": "cerco",
+        "start": 74.914,
+        "end": 75.292
+      },
+      {
+        "word": "virou",
+        "start": 75.367,
+        "end": 75.518
+      },
+      {
+        "word": "armadilha",
+        "start": 75.593,
+        "end": 76.348
+      },
+      {
+        "word": "Em",
+        "start": 76.499,
+        "end": 76.65
+      },
+      {
+        "word": "413",
+        "start": 76.688,
+        "end": 77.858
+      },
+      {
+        "word": "a",
+        "start": 77.883,
+        "end": 77.908
+      },
+      {
+        "word": "esquadra",
+        "start": 77.933,
+        "end": 78.31
+      },
+      {
+        "word": "foi",
+        "start": 78.386,
+        "end": 78.499
+      },
+      {
+        "word": "destruída",
+        "start": 78.537,
+        "end": 79.141
+      },
+      {
+        "word": "dentro",
+        "start": 79.292,
+        "end": 79.518
+      },
+      {
+        "word": "do",
+        "start": 79.593,
+        "end": 79.669
+      },
+      {
+        "word": "porto",
+        "start": 79.744,
+        "end": 80.273
+      },
+      {
+        "word": "e",
+        "start": 80.31,
+        "end": 80.348
+      },
+      {
+        "word": "milhares",
+        "start": 80.461,
+        "end": 80.876
+      },
+      {
+        "word": "de",
+        "start": 80.952,
+        "end": 81.027
+      },
+      {
+        "word": "atenienses",
+        "start": 81.103,
+        "end": 81.556
+      },
+      {
+        "word": "morreram",
+        "start": 81.631,
+        "end": 82.084
+      },
+      {
+        "word": "nas",
+        "start": 82.159,
+        "end": 82.235
+      },
+      {
+        "word": "pedreiras",
+        "start": 82.348,
+        "end": 82.688
+      },
+      {
+        "word": "da",
+        "start": 82.763,
+        "end": 82.801
+      },
+      {
+        "word": "cidade",
+        "start": 82.839,
+        "end": 83.48
+      },
+      {
+        "word": "Enquanto",
+        "start": 83.669,
+        "end": 84.046
+      },
+      {
+        "word": "isso",
+        "start": 84.122,
+        "end": 84.499
+      },
+      {
+        "word": "de",
+        "start": 84.575,
+        "end": 84.65
+      },
+      {
+        "word": "volta",
+        "start": 84.725,
+        "end": 84.952
+      },
+      {
+        "word": "à",
+        "start": 84.99,
+        "end": 85.027
+      },
+      {
+        "word": "Grécia",
+        "start": 85.103,
+        "end": 85.631
+      },
+      {
+        "word": "Esparta",
+        "start": 85.744,
+        "end": 86.084
+      },
+      {
+        "word": "ocupou",
+        "start": 86.197,
+        "end": 86.461
+      },
+      {
+        "word": "Decéleia",
+        "start": 86.612,
+        "end": 87.141
+      },
+      {
+        "word": "a",
+        "start": 87.254,
+        "end": 87.367
+      },
+      {
+        "word": "poucos",
+        "start": 87.417,
+        "end": 87.669
+      },
+      {
+        "word": "quilômetros",
+        "start": 87.744,
+        "end": 88.122
+      },
+      {
+        "word": "de",
+        "start": 88.159,
+        "end": 88.197
+      },
+      {
+        "word": "Atenas",
+        "start": 88.273,
+        "end": 88.876
+      },
+      {
+        "word": "e",
+        "start": 88.952,
+        "end": 88.99
+      },
+      {
+        "word": "o",
+        "start": 89.027,
+        "end": 89.103
+      },
+      {
+        "word": "ouro",
+        "start": 89.178,
+        "end": 89.405
+      },
+      {
+        "word": "da",
+        "start": 89.442,
+        "end": 89.48
+      },
+      {
+        "word": "Pérsia",
+        "start": 89.556,
+        "end": 89.933
+      },
+      {
+        "word": "pagou",
+        "start": 90.008,
+        "end": 90.235
+      },
+      {
+        "word": "uma",
+        "start": 90.31,
+        "end": 90.386
+      },
+      {
+        "word": "nova",
+        "start": 90.537,
+        "end": 90.763
+      },
+      {
+        "word": "frota",
+        "start": 90.914,
+        "end": 91.141
+      },
+      {
+        "word": "espartana",
+        "start": 91.216,
+        "end": 91.744
+      },
+      {
+        "word": "Com",
+        "start": 92.046,
+        "end": 92.197
+      },
+      {
+        "word": "ela",
+        "start": 92.31,
+        "end": 92.575
+      },
+      {
+        "word": "o",
+        "start": 92.65,
+        "end": 92.688
+      },
+      {
+        "word": "almirante",
+        "start": 92.725,
+        "end": 93.103
+      },
+      {
+        "word": "Lisandro",
+        "start": 93.141,
+        "end": 93.556
+      },
+      {
+        "word": "subiu",
+        "start": 93.631,
+        "end": 93.933
+      },
+      {
+        "word": "pelo",
+        "start": 94.008,
+        "end": 94.159
+      },
+      {
+        "word": "Egeu",
+        "start": 94.235,
+        "end": 94.537
+      },
+      {
+        "word": "até",
+        "start": 94.65,
+        "end": 94.801
+      },
+      {
+        "word": "o",
+        "start": 94.839,
+        "end": 94.876
+      },
+      {
+        "word": "Helesponto",
+        "start": 94.914,
+        "end": 95.669
+      },
+      {
+        "word": "a",
+        "start": 95.744,
+        "end": 95.82
+      },
+      {
+        "word": "rota",
+        "start": 95.895,
+        "end": 96.197
+      },
+      {
+        "word": "do",
+        "start": 96.235,
+        "end": 96.273
+      },
+      {
+        "word": "trigo",
+        "start": 96.424,
+        "end": 96.575
+      },
+      {
+        "word": "ateniense",
+        "start": 96.65,
+        "end": 97.405
+      },
+      {
+        "word": "Em",
+        "start": 97.556,
+        "end": 97.631
+      },
+      {
+        "word": "405",
+        "start": 97.669,
+        "end": 98.839
+      },
+      {
+        "word": "em",
+        "start": 98.914,
+        "end": 98.99
+      },
+      {
+        "word": "Egospótamos",
+        "start": 99.027,
+        "end": 99.971
+      },
+      {
+        "word": "capturou",
+        "start": 100.084,
+        "end": 100.424
+      },
+      {
+        "word": "quase",
+        "start": 100.499,
+        "end": 100.725
+      },
+      {
+        "word": "toda",
+        "start": 100.952,
+        "end": 101.103
+      },
+      {
+        "word": "a",
+        "start": 101.178,
+        "end": 101.254
+      },
+      {
+        "word": "frota",
+        "start": 101.292,
+        "end": 101.556
+      },
+      {
+        "word": "de",
+        "start": 101.593,
+        "end": 101.631
+      },
+      {
+        "word": "Atenas",
+        "start": 101.707,
+        "end": 102.008
+      },
+      {
+        "word": "na",
+        "start": 102.046,
+        "end": 102.084
+      },
+      {
+        "word": "praia",
+        "start": 102.159,
+        "end": 102.612
+      },
+      {
+        "word": "Dali",
+        "start": 102.763,
+        "end": 103.216
+      },
+      {
+        "word": "Lisandro",
+        "start": 103.292,
+        "end": 103.669
+      },
+      {
+        "word": "desceu",
+        "start": 103.744,
+        "end": 104.046
+      },
+      {
+        "word": "pelo",
+        "start": 104.122,
+        "end": 104.273
+      },
+      {
+        "word": "Egeu",
+        "start": 104.31,
+        "end": 104.65
+      },
+      {
+        "word": "e",
+        "start": 104.801,
+        "end": 104.876
+      },
+      {
+        "word": "fechou",
+        "start": 104.952,
+        "end": 105.329
+      },
+      {
+        "word": "o",
+        "start": 105.367,
+        "end": 105.405
+      },
+      {
+        "word": "Pireu",
+        "start": 105.442,
+        "end": 105.971
+      },
+      {
+        "word": "Cercada",
+        "start": 106.159,
+        "end": 106.612
+      },
+      {
+        "word": "por",
+        "start": 106.688,
+        "end": 106.763
+      },
+      {
+        "word": "terra",
+        "start": 106.914,
+        "end": 107.141
+      },
+      {
+        "word": "e",
+        "start": 107.178,
+        "end": 107.216
+      },
+      {
+        "word": "por",
+        "start": 107.292,
+        "end": 107.367
+      },
+      {
+        "word": "mar",
+        "start": 107.442,
+        "end": 107.895
+      },
+      {
+        "word": "Atenas",
+        "start": 107.971,
+        "end": 108.348
+      },
+      {
+        "word": "passou",
+        "start": 108.424,
+        "end": 108.65
+      },
+      {
+        "word": "fome",
+        "start": 108.725,
+        "end": 109.027
+      },
+      {
+        "word": "durante",
+        "start": 109.103,
+        "end": 109.329
+      },
+      {
+        "word": "meses",
+        "start": 109.48,
+        "end": 110.235
+      },
+      {
+        "word": "Vinte",
+        "start": 110.461,
+        "end": 110.688
+      },
+      {
+        "word": "e",
+        "start": 110.738,
+        "end": 110.789
+      },
+      {
+        "word": "sete",
+        "start": 110.839,
+        "end": 111.065
+      },
+      {
+        "word": "anos",
+        "start": 111.141,
+        "end": 111.292
+      },
+      {
+        "word": "de",
+        "start": 111.367,
+        "end": 111.405
+      },
+      {
+        "word": "guerra",
+        "start": 111.442,
+        "end": 111.744
+      },
+      {
+        "word": "tinham",
+        "start": 111.82,
+        "end": 111.971
+      },
+      {
+        "word": "esvaziado",
+        "start": 112.046,
+        "end": 112.575
+      },
+      {
+        "word": "campos",
+        "start": 112.65,
+        "end": 113.329
+      },
+      {
+        "word": "frotas",
+        "start": 113.367,
+        "end": 113.782
+      },
+      {
+        "word": "e",
+        "start": 113.808,
+        "end": 113.832
+      },
+      {
+        "word": "cidades",
+        "start": 113.858,
+        "end": 114.386
+      },
+      {
+        "word": "em",
+        "start": 114.499,
+        "end": 114.612
+      },
+      {
+        "word": "toda",
+        "start": 114.688,
+        "end": 114.914
+      },
+      {
+        "word": "a",
+        "start": 114.94,
+        "end": 114.964
+      },
+      {
+        "word": "Grécia",
+        "start": 114.99,
+        "end": 115.593
+      },
+      {
+        "word": "Em",
+        "start": 115.744,
+        "end": 115.895
+      },
+      {
+        "word": "404",
+        "start": 115.933,
+        "end": 117.103
+      },
+      {
+        "word": "Atenas",
+        "start": 117.216,
+        "end": 117.556
+      },
+      {
+        "word": "se",
+        "start": 117.631,
+        "end": 117.707
+      },
+      {
+        "word": "rendeu",
+        "start": 117.82,
+        "end": 118.235
+      },
+      {
+        "word": "As",
+        "start": 118.386,
+        "end": 118.537
+      },
+      {
+        "word": "Longas",
+        "start": 118.612,
+        "end": 118.839
+      },
+      {
+        "word": "Muralhas",
+        "start": 118.914,
+        "end": 119.292
+      },
+      {
+        "word": "foram",
+        "start": 119.367,
+        "end": 119.518
+      },
+      {
+        "word": "derrubadas",
+        "start": 119.568,
+        "end": 120.046
+      },
+      {
+        "word": "ao",
+        "start": 120.122,
+        "end": 120.197
+      },
+      {
+        "word": "som",
+        "start": 120.273,
+        "end": 120.424
+      },
+      {
+        "word": "de",
+        "start": 120.461,
+        "end": 120.499
+      },
+      {
+        "word": "flautas",
+        "start": 120.65,
+        "end": 121.405
+      },
+      {
+        "word": "e",
+        "start": 121.442,
+        "end": 121.48
+      },
+      {
+        "word": "Esparta",
+        "start": 121.631,
+        "end": 122.084
+      },
+      {
+        "word": "assumiu",
+        "start": 122.235,
+        "end": 122.612
+      },
+      {
+        "word": "o",
+        "start": 122.688,
+        "end": 122.763
+      },
+      {
+        "word": "comando",
+        "start": 122.839,
+        "end": 123.065
+      },
+      {
+        "word": "da",
+        "start": 123.141,
+        "end": 123.216
+      },
+      {
+        "word": "Grécia",
+        "start": 123.292,
+        "end": 123.669
+      },
+      {
+        "word": "Mas",
+        "start": 123.971,
+        "end": 124.046
+      },
+      {
+        "word": "a",
+        "start": 124.122,
+        "end": 124.159
+      },
+      {
+        "word": "vitória",
+        "start": 124.197,
+        "end": 124.575
+      },
+      {
+        "word": "durou",
+        "start": 124.65,
+        "end": 124.876
+      },
+      {
+        "word": "pouco",
+        "start": 124.914,
+        "end": 125.48
+      },
+      {
+        "word": "as",
+        "start": 125.518,
+        "end": 125.556
+      },
+      {
+        "word": "cidades",
+        "start": 125.593,
+        "end": 126.008
+      },
+      {
+        "word": "saíram",
+        "start": 126.084,
+        "end": 126.461
+      },
+      {
+        "word": "tão",
+        "start": 126.511,
+        "end": 126.612
+      },
+      {
+        "word": "exaustas",
+        "start": 126.725,
+        "end": 127.292
+      },
+      {
+        "word": "que",
+        "start": 127.442,
+        "end": 127.669
+      },
+      {
+        "word": "décadas",
+        "start": 127.707,
+        "end": 128.046
+      },
+      {
+        "word": "depois",
+        "start": 128.122,
+        "end": 128.725
+      },
+      {
+        "word": "a",
+        "start": 128.801,
+        "end": 128.839
+      },
+      {
+        "word": "Macedônia",
+        "start": 128.876,
+        "end": 129.556
+      },
+      {
+        "word": "ao",
+        "start": 129.631,
+        "end": 129.707
+      },
+      {
+        "word": "norte",
+        "start": 129.782,
+        "end": 130.31
+      },
+      {
+        "word": "dominaria",
+        "start": 130.386,
+        "end": 130.914
+      },
+      {
+        "word": "a",
+        "start": 130.94,
+        "end": 130.964
+      },
+      {
+        "word": "Grécia",
+        "start": 130.99,
+        "end": 131.442
+      },
+      {
+        "word": "Assim",
+        "start": 131.744,
+        "end": 132.122
+      },
+      {
+        "word": "terminou",
+        "start": 132.197,
+        "end": 132.65
+      },
+      {
+        "word": "a",
+        "start": 132.688,
+        "end": 132.725
+      },
+      {
+        "word": "era",
+        "start": 132.801,
+        "end": 132.952
+      },
+      {
+        "word": "de",
+        "start": 133.027,
+        "end": 133.103
+      },
+      {
+        "word": "ouro",
+        "start": 133.178,
+        "end": 133.405
+      },
+      {
+        "word": "de",
+        "start": 133.442,
+        "end": 133.48
+      },
+      {
+        "word": "Atenas",
+        "start": 133.556,
+        "end": 134.31
+      },
+      {
+        "word": "destruída",
+        "start": 134.386,
+        "end": 134.99
+      },
+      {
+        "word": "por",
+        "start": 135.065,
+        "end": 135.141
+      },
+      {
+        "word": "uma",
+        "start": 135.216,
+        "end": 135.292
+      },
+      {
+        "word": "guerra",
+        "start": 135.442,
+        "end": 135.669
+      },
+      {
+        "word": "entre",
+        "start": 135.744,
+        "end": 135.895
+      },
+      {
+        "word": "gregos",
+        "start": 135.971,
+        "end": 136.688
+      },
+      {
+        "word": "Siga",
+        "start": 136.952,
+        "end": 137.178
+      },
+      {
+        "word": "o",
+        "start": 137.216,
+        "end": 137.254
+      },
+      {
+        "word": "canal",
+        "start": 137.329,
+        "end": 137.556
+      },
+      {
+        "word": "para",
+        "start": 137.669,
+        "end": 137.782
+      },
+      {
+        "word": "mais",
+        "start": 137.858,
+        "end": 138.084
+      },
+      {
+        "word": "grandes",
+        "start": 138.159,
+        "end": 138.461
+      },
+      {
+        "word": "guerras",
+        "start": 138.537,
+        "end": 138.839
+      },
+      {
+        "word": "explicadas",
+        "start": 138.914,
+        "end": 139.442
+      },
+      {
+        "word": "no",
+        "start": 139.48,
+        "end": 139.518
+      },
+      {
+        "word": "mapa",
+        "start": 139.593,
+        "end": 140.197
+      }
+    ],
+    "segmentBounds": [
+      {
+        "id": "cap1_estopim",
+        "start": 0.65,
+        "speechStart": 0.65,
+        "speechEnd": 23.518,
+        "end": 23.658
+      },
+      {
+        "id": "cap2_virada",
+        "start": 23.664,
+        "speechStart": 23.744,
+        "speechEnd": 45.254,
+        "end": 45.394
+      },
+      {
+        "id": "cap3_pilos",
+        "start": 45.4,
+        "speechStart": 45.48,
+        "speechEnd": 64.99,
+        "end": 65.13
+      },
+      {
+        "id": "cap4_sicilia",
+        "start": 65.13,
+        "speechStart": 65.178,
+        "speechEnd": 83.48,
+        "end": 83.62
+      },
+      {
+        "id": "cap5_egospotamos",
+        "start": 83.62,
+        "speechStart": 83.669,
+        "speechEnd": 102.612,
+        "end": 102.752
+      },
+      {
+        "id": "cap6_impacto",
+        "start": 102.752,
+        "speechStart": 102.763,
+        "speechEnd": 115.593,
+        "end": 115.733
+      },
+      {
+        "id": "cap7_conclusao",
+        "start": 115.733,
+        "speechStart": 115.744,
+        "speechEnd": 140.197,
+        "end": 140.337
+      }
+    ]
+  },
+  "assets": {
+    "portraitCutout": "assets/pericles_cutout.png",
+    "portraitScale": 0.78,
+    "documentStamp": "TUCÍDIDES",
+    "documentTitle": "História da Guerra do Peloponeso",
+    "documentExcerpt": "A causa mais verdadeira, embora a menos declarada, foi o crescimento do poder de Atenas e o medo que isso provocou em Esparta.",
+    "documentMeta": "Livro I, 23 · c. 400 a.C. · Atenas"
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 23.66,
+      "atlasHeader": "ATLAS DA GRÉCIA CLÁSSICA",
+      "regionLabel": "GRÉCIA ANTIGA",
+      "coordinates": "37°58′N · 23°43′E",
+      "bigYear": "431 a.C.",
+      "yearAppearAt": 0.84,
+      "caption": "Atenas no Mar Egeu contra Esparta no Peloponeso.",
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "431 a.C.",
+          "headline": "Atenas × Esparta",
+          "sub": "Liga de Delos contra Liga do Peloponeso",
+          "at": "cap1_estopim",
+          "phase": [
+            0.22,
+            0.94
+          ],
+          "x": 540,
+          "y": 385,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "start": 23.66,
+      "end": 45.4,
+      "initialTag": "PARECIA",
+      "initialName": "BRIGA ENTRE GREGOS",
+      "finalName": "TERRA CONTRA MAR",
+      "transformAt": 35.59,
+      "highlightAt": 36.25,
+      "roleTag": "PÉRICLES · ESTRATEGO DE ATENAS"
+    },
+    "act3": {
+      "start": 45.4,
+      "end": 143.27,
+      "mapHeader": "TEATRO DE GUERRA · 431–404 a.C.",
+      "mapTitle": "A Guerra do Peloponeso",
+      "legendAttacker": "Esparta e aliados",
+      "legendTerritory": "Zonas atacadas / devastadas",
+      "legendRoutes": "Campanhas principais",
+      "legendDashed": "Ouro persa / frota de Lisandro",
+      "endCardAt": 131.74,
+      "holdSeconds": 2.6,
+      "finalTitle": "O FIM DA ERA DE OURO",
+      "finalSubtitle": "Atenas se rende em 404 a.C. e a Grécia sai exausta",
+      "endDocStamp": "RENDIÇÃO",
+      "endDocTitle": "Termos de Paz de 404 a.C.",
+      "endDocExcerpt": "Derrubar as Longas Muralhas e as do Pireu, entregar a frota e seguir Esparta por terra e por mar.",
+      "endDocMeta": "Xenofonte, Helênicas II, 2 · Atenas",
+      "yearStart": -431,
+      "yearEnd": -404,
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "425 a.C.",
+          "headline": "Esfactéria",
+          "sub": "Espartanos se rendem — algo impensável",
+          "at": "cap3_pilos",
+          "phase": [
+            0.4,
+            0.85
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        },
+        {
+          "style": "note",
+          "kicker": "415–413 a.C.",
+          "headline": "Expedição à Sicília",
+          "sub": "A maior frota de Atenas é destruída em Siracusa",
+          "at": "cap4_sicilia",
+          "phase": [
+            0.45,
+            0.95
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": 0.012
+        },
+        {
+          "style": "note",
+          "kicker": "405 a.C.",
+          "headline": "Egospótamos",
+          "sub": "~170 navios atenienses capturados",
+          "at": "cap5_egospotamos",
+          "phase": [
+            0.7,
+            1.0
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        },
+        {
+          "style": "stat",
+          "kicker": "431–404 a.C.",
+          "headline": "27 ANOS DE GUERRA",
+          "sub": "Atenas perde frota, império e muralhas",
+          "at": "cap6_impacto",
+          "phase": [
+            0.5,
+            1.0
+          ],
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        }
+      ]
+    }
+  },
+  "map": {
+    "focusCountry": "Greece",
+    "projection": {
+      "minLon": 12,
+      "maxLon": 29,
+      "minLat": 34.5,
+      "maxLat": 42
+    },
+    "focusPoint": {
+      "lon": 23.0,
+      "lat": 37.6
+    },
+    "camera": {
+      "startLon": 23.7,
+      "startLat": 38.0,
+      "startZoom": 4.2,
+      "focusZoom": 2.4,
+      "act3StartLon": 23.6,
+      "act3StartLat": 37.9,
+      "act3StartZoom": 1.4,
+      "endLon": 23.0,
+      "endLat": 38.8,
+      "endZoom": 0.6
+    },
+    "geoJourney": [
+      "Atenas",
+      "Mar Egeu",
+      "Esparta",
+      "Corinto e Mégara",
+      "Ática",
+      "Pireu",
+      "Cabo Maleia",
+      "Pilos",
+      "Mar Jônico",
+      "Siracusa",
+      "Decéleia",
+      "Helesponto",
+      "Egospótamos",
+      "Pireu",
+      "Atenas",
+      "Macedônia"
+    ],
+    "mountainBelts": [
+      {
+        "lon": 21.3,
+        "lat": 39.6,
+        "rx": 40,
+        "ry": 110,
+        "rot": -0.35,
+        "label": "Montes Pindo"
+      },
+      {
+        "lon": 22.35,
+        "lat": 36.95,
+        "rx": 18,
+        "ry": 55,
+        "rot": 0.0,
+        "label": "Taigeto"
+      },
+      {
+        "lon": 22.3,
+        "lat": 37.65,
+        "rx": 45,
+        "ry": 30,
+        "rot": 0.0,
+        "label": "Arcádia"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "MAR EGEU",
+        "lon": 25.0,
+        "lat": 38.9,
+        "size": 17,
+        "italic": true
+      },
+      {
+        "text": "MAR JÔNICO",
+        "lon": 18.8,
+        "lat": 37.8,
+        "size": 17,
+        "italic": true
+      },
+      {
+        "text": "Helesponto",
+        "lon": 26.5,
+        "lat": 40.55,
+        "size": 12,
+        "italic": true
+      },
+      {
+        "text": "PELOPONESO",
+        "lon": 22.0,
+        "lat": 37.45,
+        "size": 13,
+        "italic": false
+      },
+      {
+        "text": "ÁTICA",
+        "lon": 23.9,
+        "lat": 38.3,
+        "size": 12,
+        "italic": false
+      },
+      {
+        "text": "SICÍLIA",
+        "lon": 14.2,
+        "lat": 37.55,
+        "size": 13,
+        "italic": false
+      },
+      {
+        "text": "Mar Mediterrâneo",
+        "lon": 19.5,
+        "lat": 35.4,
+        "size": 14,
+        "italic": true
+      }
+    ],
+    "territories": [
+      {
+        "id": "t_atenas",
+        "label": "Atenas",
+        "year": "431 a.C.",
+        "role": "allied",
+        "revealDir": "fade",
+        "countries": [
+          "Greece"
+        ],
+        "clipBounds": {
+          "minLon": 23.1,
+          "maxLon": 24.2,
+          "minLat": 37.6,
+          "maxLat": 38.4
+        },
+        "at": "cap1_estopim",
+        "phase": [
+          0.1,
+          0.3
+        ]
+      },
+      {
+        "id": "t_liga_delos",
+        "label": "Liga de Delos",
+        "year": "431 a.C.",
+        "role": "allied",
+        "revealDir": "east",
+        "countries": [
+          "Turkey"
+        ],
+        "clipBounds": {
+          "minLon": 25.8,
+          "maxLon": 28.4,
+          "minLat": 36.6,
+          "maxLat": 40.5
+        },
+        "at": "cap1_estopim",
+        "phase": [
+          0.2,
+          0.42
+        ]
+      },
+      {
+        "id": "t_esparta",
+        "label": "Esparta e Liga do Peloponeso",
+        "year": "431 a.C.",
+        "role": "attacker",
+        "revealDir": "north",
+        "countries": [
+          "Greece"
+        ],
+        "clipBounds": {
+          "minLon": 21.0,
+          "maxLon": 23.25,
+          "minLat": 36.3,
+          "maxLat": 38.05
+        },
+        "at": "cap1_estopim",
+        "phase": [
+          0.42,
+          0.62
+        ]
+      },
+      {
+        "id": "t_atica_invadida",
+        "label": "Ática invadida",
+        "year": "431 a.C.",
+        "role": "attacked",
+        "revealDir": "east",
+        "countries": [
+          "Greece"
+        ],
+        "clipBounds": {
+          "minLon": 23.25,
+          "maxLon": 24.1,
+          "minLat": 37.65,
+          "maxLat": 38.35
+        },
+        "at": "cap1_estopim",
+        "phase": [
+          0.86,
+          1.0
+        ]
+      },
+      {
+        "id": "t_sicilia",
+        "label": "Siracusa e Sicília",
+        "year": "415–413 a.C.",
+        "role": "attacked",
+        "revealDir": "west",
+        "countries": [
+          "Italy"
+        ],
+        "clipBounds": {
+          "minLon": 12.3,
+          "maxLon": 15.7,
+          "minLat": 36.6,
+          "maxLat": 38.35
+        },
+        "at": "cap4_sicilia",
+        "phase": [
+          0.45,
+          0.75
+        ]
+      },
+      {
+        "id": "t_grecia_exausta",
+        "label": "Grécia exaurida",
+        "year": "404 a.C.",
+        "role": "attacked",
+        "revealDir": "fade",
+        "countries": [
+          "Greece"
+        ],
+        "at": "cap6_impacto",
+        "phase": [
+          0.55,
+          0.95
+        ]
+      },
+      {
+        "id": "t_macedonia",
+        "label": "Macedônia",
+        "year": "séc. IV a.C.",
+        "role": "attacker",
+        "revealDir": "south",
+        "countries": [
+          "Greece"
+        ],
+        "clipBounds": {
+          "minLon": 21.0,
+          "maxLon": 24.5,
+          "minLat": 40.0,
+          "maxLat": 41.1
+        },
+        "at": "cap7_conclusao",
+        "phase": [
+          0.48,
+          0.65
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "r_invasao_atica",
+        "label": "Invasão espartana",
+        "style": "solid",
+        "points": [
+          [
+            22.43,
+            37.07
+          ],
+          [
+            22.35,
+            37.5
+          ],
+          [
+            22.7,
+            37.8
+          ],
+          [
+            22.95,
+            37.93
+          ],
+          [
+            23.35,
+            38.02
+          ],
+          [
+            23.7,
+            38.1
+          ]
+        ],
+        "at": "cap1_estopim",
+        "phase": [
+          0.72,
+          0.95
+        ]
+      },
+      {
+        "id": "r_pilos",
+        "label": "Frota de Atenas a Pilos",
+        "style": "solid",
+        "points": [
+          [
+            23.64,
+            37.94
+          ],
+          [
+            23.45,
+            37.55
+          ],
+          [
+            23.2,
+            37.0
+          ],
+          [
+            23.2,
+            36.45
+          ],
+          [
+            22.5,
+            36.3
+          ],
+          [
+            21.9,
+            36.6
+          ],
+          [
+            21.66,
+            36.93
+          ]
+        ],
+        "at": "cap3_pilos",
+        "phase": [
+          0.05,
+          0.4
+        ]
+      },
+      {
+        "id": "r_sicilia",
+        "label": "Expedição à Sicília",
+        "style": "solid",
+        "points": [
+          [
+            21.6,
+            37.0
+          ],
+          [
+            20.8,
+            37.6
+          ],
+          [
+            19.9,
+            38.3
+          ],
+          [
+            18.2,
+            38.3
+          ],
+          [
+            17.0,
+            37.8
+          ],
+          [
+            15.65,
+            37.4
+          ],
+          [
+            15.29,
+            37.08
+          ]
+        ],
+        "at": "cap4_sicilia",
+        "phase": [
+          0.08,
+          0.45
+        ]
+      },
+      {
+        "id": "r_ouro_persa",
+        "label": "Ouro persa",
+        "style": "dashed",
+        "points": [
+          [
+            28.04,
+            38.49
+          ],
+          [
+            27.4,
+            38.2
+          ],
+          [
+            26.5,
+            38.3
+          ],
+          [
+            25.6,
+            38.9
+          ]
+        ],
+        "at": "cap5_egospotamos",
+        "phase": [
+          0.3,
+          0.48
+        ]
+      },
+      {
+        "id": "r_frota_lisandro",
+        "label": "Frota de Lisandro",
+        "style": "dashed",
+        "points": [
+          [
+            23.9,
+            37.7
+          ],
+          [
+            24.8,
+            38.2
+          ],
+          [
+            25.6,
+            38.9
+          ],
+          [
+            26.0,
+            39.6
+          ],
+          [
+            26.2,
+            40.05
+          ],
+          [
+            26.6,
+            40.3
+          ]
+        ],
+        "at": "cap5_egospotamos",
+        "phase": [
+          0.45,
+          0.8
+        ]
+      },
+      {
+        "id": "r_bloqueio",
+        "label": "Bloqueio do Pireu",
+        "style": "solid",
+        "points": [
+          [
+            26.6,
+            40.3
+          ],
+          [
+            26.0,
+            39.9
+          ],
+          [
+            25.2,
+            39.2
+          ],
+          [
+            24.6,
+            38.4
+          ],
+          [
+            24.3,
+            37.75
+          ],
+          [
+            23.9,
+            37.65
+          ],
+          [
+            23.64,
+            37.9
+          ]
+        ],
+        "at": "cap6_impacto",
+        "phase": [
+          0.02,
+          0.4
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "Atenas",
+        "lon": 23.73,
+        "lat": 37.98,
+        "major": true,
+        "at": "cap1_estopim",
+        "phase": 0.1
+      },
+      {
+        "name": "Esparta",
+        "lon": 22.43,
+        "lat": 37.07,
+        "major": true,
+        "at": "cap1_estopim",
+        "phase": 0.42
+      },
+      {
+        "name": "Corinto",
+        "lon": 22.93,
+        "lat": 37.94,
+        "major": false,
+        "at": "cap1_estopim",
+        "phase": 0.66
+      },
+      {
+        "name": "Mégara",
+        "lon": 23.34,
+        "lat": 38.0,
+        "major": false,
+        "at": "cap1_estopim",
+        "phase": 0.68
+      },
+      {
+        "name": "Pireu",
+        "lon": 23.64,
+        "lat": 37.94,
+        "major": false,
+        "at": "cap2_virada",
+        "phase": 0.3
+      },
+      {
+        "name": "Pilos",
+        "lon": 21.66,
+        "lat": 36.91,
+        "major": false,
+        "at": "cap3_pilos",
+        "phase": 0.35
+      },
+      {
+        "name": "Siracusa",
+        "lon": 15.29,
+        "lat": 37.08,
+        "major": true,
+        "at": "cap4_sicilia",
+        "phase": 0.38
+      },
+      {
+        "name": "Decéleia",
+        "lon": 23.78,
+        "lat": 38.17,
+        "major": false,
+        "at": "cap5_egospotamos",
+        "phase": 0.12
+      },
+      {
+        "name": "Egospótamos",
+        "lon": 26.6,
+        "lat": 40.3,
+        "major": false,
+        "at": "cap5_egospotamos",
+        "phase": 0.82
+      },
+      {
+        "name": "Pela",
+        "lon": 22.52,
+        "lat": 40.76,
+        "major": false,
+        "at": "cap7_conclusao",
+        "phase": 0.62
+      }
+    ],
+    "cameraWaypoints": [
+      {
+        "at": "cap3_pilos",
+        "phase": 0.0,
+        "lon": 23.6,
+        "lat": 37.9,
+        "zoom": 1.4
+      },
+      {
+        "followRoute": "r_pilos",
+        "zoom": 1.3
+      },
+      {
+        "at": "cap3_pilos",
+        "phase": 0.85,
+        "lon": 22.0,
+        "lat": 37.0,
+        "zoom": 1.25
+      },
+      {
+        "at": "cap4_sicilia",
+        "phase": 0.08,
+        "lon": 21.0,
+        "lat": 37.3,
+        "zoom": 1.1
+      },
+      {
+        "followRoute": "r_sicilia",
+        "zoom": 1.0
+      },
+      {
+        "at": "cap4_sicilia",
+        "phase": 0.8,
+        "lon": 15.8,
+        "lat": 37.3,
+        "zoom": 1.0
+      },
+      {
+        "at": "cap5_egospotamos",
+        "phase": 0.15,
+        "lon": 22.6,
+        "lat": 38.0,
+        "zoom": 0.85
+      },
+      {
+        "followRoute": "r_frota_lisandro",
+        "zoom": 0.85
+      },
+      {
+        "at": "cap5_egospotamos",
+        "phase": 0.92,
+        "lon": 26.2,
+        "lat": 39.9,
+        "zoom": 0.85
+      },
+      {
+        "followRoute": "r_bloqueio",
+        "zoom": 0.8
+      },
+      {
+        "at": "cap6_impacto",
+        "phase": 0.75,
+        "lon": 23.5,
+        "lat": 38.5,
+        "zoom": 0.62
+      },
+      {
+        "at": "cap7_conclusao",
+        "phase": 0.3,
+        "lon": 23.1,
+        "lat": 38.7,
+        "zoom": 0.61
+      },
+      {
+        "at": "cap7_conclusao",
+        "phase": 0.8,
+        "lon": 23.0,
+        "lat": 38.8,
+        "zoom": 0.6
+      }
+    ],
+    "dataFile": "maps_world.js",
+    "homelandPolygon": [
+      [
+        23.1,
+        38.4
+      ],
+      [
+        24.2,
+        38.4
+      ],
+      [
+        24.2,
+        37.6
+      ],
+      [
+        23.1,
+        37.6
+      ]
+    ]
+  },
+  "sfxCues": [
+    {
+      "time": 0.55,
+      "type": "paper_slide",
+      "gain": 0.45
+    },
+    {
+      "time": 0.84,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 23.66,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 35.59,
+      "type": "pen_scratch",
+      "gain": 0.46
+    },
+    {
+      "time": 36.25,
+      "type": "highlighter_swipe",
+      "gain": 0.62
+    },
+    {
+      "time": 45.4,
+      "type": "camera_whoosh",
+      "gain": 0.52
+    },
+    {
+      "time": 53.3,
+      "type": "stamp_tick",
+      "gain": 0.48
+    },
+    {
+      "time": 65.13,
+      "type": "camera_whoosh",
+      "gain": 0.48
+    },
+    {
+      "time": 73.4,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 83.62,
+      "type": "camera_whoosh",
+      "gain": 0.48
+    },
+    {
+      "time": 93.14,
+      "type": "pen_scratch",
+      "gain": 0.45
+    },
+    {
+      "time": 97.67,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 102.75,
+      "type": "camera_whoosh",
+      "gain": 0.46
+    },
+    {
+      "time": 110.46,
+      "type": "stamp_tick",
+      "gain": 0.55
+    },
+    {
+      "time": 115.73,
+      "type": "camera_whoosh",
+      "gain": 0.44
+    },
+    {
+      "time": 127.6,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 131.74,
+      "type": "paper_slide",
+      "gain": 0.55
+    }
+  ]
+}

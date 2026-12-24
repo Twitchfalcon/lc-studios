@@ -141,6 +141,81 @@
   },
   "episodes": [
     {
+      "id": "ep13-vies-da-sobrevivencia",
+      "number": 13,
+      "slug": "vies-da-sobrevivencia",
+      "title": "O erro invisível do viés da sobrevivência #fatosnalousa #shorts",
+      "date": "2026-12-24",
+      "status": "produzido",
+      "format": "pizarra-blanca",
+      "duration_s": 119.5,
+      "words": 347,
+      "resolution": "1080x1920 @ 30fps",
+      "size_mb": 38.26,
+      "video_url": null,
+      "video_url_local": null,
+      "audioMix": {
+        "url": "/assets/audio/ep13_vies_da_sobrevivencia_vo.mp3",
+        "name": "ep13_vies_da_sobrevivencia_vo.mp3",
+        "sizeLabel": "2770 KB"
+      },
+      "thumb16x9": {
+        "url": "/assets/thumbs/ep13_vies_da_sobrevivencia_thumb_16x9.png",
+        "name": "ep13_vies_da_sobrevivencia_thumb_16x9.png",
+        "sizeLabel": "742 KB"
+      },
+      "thumb9x16": {
+        "url": "/assets/thumbs/ep13_vies_da_sobrevivencia_thumb_9x16.png",
+        "name": "ep13_vies_da_sobrevivencia_thumb_9x16.png",
+        "sizeLabel": "748 KB"
+      },
+      "qaSheet": {
+        "url": "/assets/thumbs/ep13_vies_da_sobrevivencia_qa_sheet.jpg",
+        "name": "ep13_vies_da_sobrevivencia_qa_sheet.jpg",
+        "sizeLabel": "135 KB"
+      },
+      "defaultThumb": {
+        "line1": "ONDE BLINDAR O AVIÃO?",
+        "line2": "O ERRO INVISÍVEL!",
+        "tag": "Fatos na Lousa",
+        "accent": "red"
+      },
+      "frames": [
+        {
+          "t": "0:13",
+          "label": "01 · Gancho: avião com furos e peso da blindagem",
+          "src": "/assets/frames/ep13_01_gancho.jpg"
+        },
+        {
+          "t": "0:25",
+          "label": "02 · Dados dos que voltaram vs motor limpo",
+          "src": "/assets/frames/ep13_02_dados.jpg"
+        },
+        {
+          "t": "0:38",
+          "label": "03 · Abraham Wald: cadê os que não voltaram?",
+          "src": "/assets/frames/ep13_03_wald.jpg"
+        },
+        {
+          "t": "1:04",
+          "label": "04 · Mecanismo: blindar motores e cabine",
+          "src": "/assets/frames/ep13_04_mecanismo.jpg"
+        },
+        {
+          "t": "1:38",
+          "label": "05 · Viés da sobrevivência no dia a dia",
+          "src": "/assets/frames/ep13_05_exemplos.jpg"
+        },
+        {
+          "t": "1:57",
+          "label": "06 · Dados que faltam e chamada final",
+          "src": "/assets/frames/ep13_06_fechamento.jpg"
+        }
+      ],
+      "script": "Segunda Guerra Mundial. Os aviões voltam das missões cheios de furos. E a pergunta é simples: onde colocar mais blindagem?\n\nBlindagem pesa. Se você cobrir o avião inteiro, ele fica lento, gasta mais combustível e vira alvo fácil. Então é preciso escolher.\n\nA ideia óbvia foi olhar os aviões que voltavam. Os furos se concentravam nas asas, na fuselagem e na cauda. Nos motores, quase nada. Conclusão natural: reforçar onde tem mais furo.\n\nFoi aí que entrou um matemático chamado Abraham Wald. Ele trabalhava num grupo de estatística ligado à Universidade Columbia, ajudando os militares americanos.\n\nWald fez uma pergunta que ninguém tinha feito. Cadê os aviões que não voltaram?\n\nAs balas inimigas não escolhem onde acertar. Elas se espalham pelo avião mais ou menos por igual. Então, os motores também levam tiros. Só que os aviões atingidos no motor caíram. Eles nunca chegaram para ser contados.\n\nOs furos que você vê mostram onde o avião aguenta levar tiro. O espaço limpo mostra onde ele não aguenta.\n\nResultado: a blindagem deveria ir justamente para onde havia menos furos. Motores e cabine.\n\nEsse erro tem nome. Viés da sobrevivência. É quando a gente tira conclusões olhando só para o que passou por um filtro, e esquece o que ficou pelo caminho.\n\nE ele aparece em todo lugar.\n\nVocê ouve que tal empresário largou a faculdade e ficou rico. Mas não ouve falar de quem largou e não deu certo. Essas pessoas não dão entrevista.\n\nVocê escuta que a música de antigamente era melhor. Só que o tempo já filtrou tudo. As músicas fracas daquela época foram esquecidas. Sobraram as boas.\n\nVocê vê um casarão de cem anos de pé e pensa que antigamente se construía melhor. Mas as construções ruins daquela época já caíram faz tempo.\n\nEntão, sempre que alguém mostrar uma história de sucesso, faça a pergunta de Wald. Onde estão os que não voltaram?\n\nMuitas vezes, a resposta mais importante está justamente nos dados que faltam.\n\nSe você curte entender os erros escondidos no nosso jeito de pensar, segue o Fatos na Lousa. Amanhã tem mais.",
+      "caption": "Na Segunda Guerra Mundial, os engenheiros olharam os aviões que voltavam das missões cheios de furos nas asas, na fuselagem e na cauda, mas quase sem danos nos motores. A conclusão óbvia parecia ser blindar onde havia mais furos — até o matemático Abraham Wald fazer a pergunta que mudou tudo: cadê os aviões que não voltaram?\n\nNeste vídeo do Fatos na Lousa, desenhamos ao vivo o mecanismo do viés da sobrevivência:\n\n• O problema da blindagem (1943): blindagem pesa e reduz a velocidade e a autonomia do avião, então era preciso escolher onde reforçar.\n• O raciocínio de Abraham Wald (SRG / Columbia): os disparos se distribuíam pelo avião, logo os motores também eram atingidos — mas os aviões acertados nos motores e na cabine caíam e não voltavam para entrar na contagem. Os furos visíveis mostravam onde o avião aguentava levar tiro; o espaço limpo mostrava onde o dano era fatal.\n• Viés da sobrevivência no dia a dia: quando tiramos conclusões olhando apenas para quem passou por um filtro (empresários que largaram a faculdade e deram certo, músicas antigas que sobreviveram ao tempo ou casarões centenários de pé) e esquecemos o que ficou pelo caminho.\n\nConteúdo informativo e educativo.\n\nFontes consultadas:\n• Wald, A. (1943). \"A Method of Estimating Plane Vulnerability Based on Damage of Survivors\", Statistical Research Group (SRG), Universidade Columbia; reimpresso pelo Center for Naval Analyses, CRC 432, 1980 (DTIC ADA091073).\n• Wallis, W. A. (1980). \"The Statistical Research Group, 1942–1945\", Journal of the American Statistical Association (JASA), 75(370), 320–330.\n• Mangel, M., & Samaniego, F. J. (1984). \"Abraham Wald's Work on Aircraft Survivability\", Journal of the American Statistical Association (JASA), 79(386), 259–267.\n• Ellenberg, J. (2014). How Not to Be Wrong: The Power of Mathematical Thinking. Penguin Press, cap. 1.\n• Shermer, M. (2014). \"How the Survivor Bias Distorts Reality\", Scientific American.\n\nSiga o Fatos na Lousa para ver mais erros da mente explicados direto no traço!"
+    },
+    {
       "id": "ep12-efeito-digito-esquerda",
       "number": 12,
       "slug": "efeito-digito-esquerda",
@@ -1261,7 +1336,7 @@
       "topic": "Viés da Sobrevivência: a lição dos aviões com furos na 2ª Guerra",
       "ytTitle": "O erro invisível do viés da sobrevivência",
       "diagram": "Avião na lousa com pontos vermelhos nas asas vs motor limpo (onde reforçar)",
-      "status": "PENDENTE"
+      "status": "PRODUZIDO"
     },
     {
       "id": "fnl-13",
@@ -1411,6 +1486,30 @@
     }
   ],
   "thumbnails": [
+    {
+      "file": "ep13_vies_da_sobrevivencia_qa_sheet.jpg",
+      "url": "/assets/thumbs/ep13_vies_da_sobrevivencia_qa_sheet.jpg",
+      "fmt": "qa",
+      "episodeId": "ep13-vies-da-sobrevivencia",
+      "label": "EP #13 · Prancha QA (9 Quadros)",
+      "sizeLabel": "135 KB"
+    },
+    {
+      "file": "ep13_vies_da_sobrevivencia_thumb_16x9.png",
+      "url": "/assets/thumbs/ep13_vies_da_sobrevivencia_thumb_16x9.png",
+      "fmt": "16x9",
+      "episodeId": "ep13-vies-da-sobrevivencia",
+      "label": "EP #13 · Thumbnail 16:9 (Viés da Sobrevivência)",
+      "sizeLabel": "742 KB"
+    },
+    {
+      "file": "ep13_vies_da_sobrevivencia_thumb_9x16.png",
+      "url": "/assets/thumbs/ep13_vies_da_sobrevivencia_thumb_9x16.png",
+      "fmt": "9x16",
+      "episodeId": "ep13-vies-da-sobrevivencia",
+      "label": "EP #13 · Capa 9:16 (Viés da Sobrevivência)",
+      "sizeLabel": "748 KB"
+    },
     {
       "file": "ep12_efeito_digito_esquerda_qa_sheet.jpg",
       "url": "/assets/thumbs/ep12_efeito_digito_esquerda_qa_sheet.jpg",
