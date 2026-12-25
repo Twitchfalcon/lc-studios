@@ -2,72 +2,257 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8" />
-  <!-- seguranca-lc --><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-BD1izy/MIevatugKrLVEfHGd92eR2lyhSarAgfmVslg=' 'sha256-Rb9ub4tKyDUvS0sNUeTLG1H3vUSTWxJGpzNOiXTgEp8='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; frame-src 'self' https://www.youtube-nocookie.com; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests" /><script>/* não deixa outro site exibir esta página dentro de uma moldura */try{if(top!==self&&top.location.origin!==location.origin)throw 0}catch(e){document.documentElement.style.display='none';top.location=self.location.href}</script><!-- seguranca-lc -->
+  <!-- seguranca-lc --><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-BD1izy/MIevatugKrLVEfHGd92eR2lyhSarAgfmVslg=' 'sha256-vOC1RnJzpZsDCddl4xArJ70kc7RxHSTWDwV8JUdkpAw='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; frame-src 'self' https://www.youtube-nocookie.com; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests" /><script>/* não deixa outro site exibir esta página dentro de uma moldura */try{if(top!==self&&top.location.origin!==location.origin)throw 0}catch(e){document.documentElement.style.display='none';top.location=self.location.href}</script><!-- seguranca-lc -->
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Fatos no Espaço · LC STUDIOS</title>
+<title>Fatos no Espaço — Central Visual do Canal</title>
 <link rel="icon" type="image/png" href="./assets/avatar.png" />
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-:root{--bg:#070b16;--sup:#0f1730;--borda:#22305c;--tinta:#f3f6ff;--fraco:#a3b0d2;--laranja:#ff9a3c}
-body{background:var(--bg);color:var(--tinta);font:15px/1.5 'Plus Jakarta Sans',system-ui,sans-serif;padding-bottom:48px}
-.capa{height:clamp(110px,17vw,210px);background:#0a1530 url(./assets/banner.jpg) center/cover}
-main{max-width:1120px;margin:0 auto;padding:0 20px}
-.topo{display:flex;gap:18px;align-items:center;margin:20px 0 28px;flex-wrap:wrap}
-.topo img{width:84px;height:84px;border-radius:50%}
-h1{font:800 38px/1 'Barlow Condensed',sans-serif}
-h2{font:800 25px/1.1 'Barlow Condensed',sans-serif;margin:34px 0 14px}
-.fraco{color:var(--fraco)}
-.links{margin-left:auto;display:flex;gap:10px;flex-wrap:wrap}
-.links a{color:var(--tinta);text-decoration:none;border:1px solid var(--borda);background:var(--sup);border-radius:10px;padding:9px 15px;font-weight:600}
-a:focus-visible,button:focus-visible{outline:3px solid var(--laranja);outline-offset:2px}
-.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
-.nums div{background:var(--sup);border:1px solid var(--borda);border-radius:12px;padding:13px 16px}
-.nums strong{display:block;font:800 32px/1.1 'Barlow Condensed',sans-serif;color:var(--laranja)}
-.nums span{color:var(--fraco);font-size:13px}
-.videos{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}
-.video{background:var(--sup);border:1px solid var(--borda);border-radius:14px;overflow:hidden}
-.tela{position:relative;aspect-ratio:9/16;background:#000}
-.tela img,.tela iframe,.tela button{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+/* Cores tiradas dos próprios vídeos: o preto do espaço, o azul da atmosfera e o laranja das legendas */
+:root{color-scheme:dark;--vazio:#04060c;--painel:#0b1222;--painel2:#111b32;--linha:#22304f;--tinta:#f4f7ff;--fraco:#a5b3d1;--ar:#5fb4ff;--sol:#ffb865;--verde:#6fe0ac;
+--impacto:#ff6b3d;--tensao:#ffd23f;--misterio:#b79bff;--maravilha:#5fb4ff;--aventura:#6fe0ac}
+*{box-sizing:border-box;margin:0;min-width:0}
+body{color:var(--tinta);font:500 15px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip;padding-bottom:40px;background:var(--vazio);
+background-image:radial-gradient(1px 1px at 22px 34px,#fff9,#0000),radial-gradient(1.5px 1.5px at 148px 96px,#cfe3ffb0,#0000),radial-gradient(1px 1px at 231px 188px,#fff7,#0000),radial-gradient(1px 1px at 87px 239px,#ffe2bd90,#0000),radial-gradient(1px 1px at 292px 57px,#fff6,#0000);background-size:317px 283px}
+h1,h2,h3{font-family:'Barlow Condensed',sans-serif;line-height:1.05}
+h1{font-size:32px;font-weight:800;text-transform:uppercase}
+h2{font-size:36px;font-weight:800;text-wrap:balance}
+h3{font-size:22px;font-weight:700}
+button,select,input{font:inherit;color:inherit}
+a{color:var(--ar)}
+img{max-width:100%;display:block}
+.fraco{color:var(--fraco)}.peq{font-size:13.5px}
+:focus-visible{outline:3px solid var(--ar);outline-offset:2px}
+/* topo: a Terra nasce atrás das abas */
+header{position:relative;overflow:hidden;padding:16px 22px 14px;border-bottom:1px solid var(--linha);background:#04060c}
+header::after{content:'';position:absolute;right:-60px;top:8px;width:620px;height:620px;background:url(./assets/terra.jpg) center/cover;mix-blend-mode:screen;pointer-events:none;-webkit-mask-image:linear-gradient(#000,#0000 24%);mask-image:linear-gradient(#000,#0000 24%)}
+header>*{position:relative;z-index:1}
+.marca{display:flex;gap:14px;align-items:center;margin-bottom:14px}
+.marca img{width:58px;height:58px;border-radius:50%;box-shadow:0 0 0 2px #04060c,0 0 22px #5fb4ff70}
+nav{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -22px;padding:4px 22px}
+nav button{flex:none;border:1px solid var(--linha);background:#0b1222e6;border-radius:99px;padding:10px 18px;font-weight:600;cursor:pointer}
+nav button:hover{border-color:var(--ar)}
+nav button[aria-selected=true]{background:var(--sol);border-color:var(--sol);color:#1c0f00}
+main{padding:20px 22px;max-width:1500px;margin:auto}
+[role=tabpanel][hidden]{display:none}
+.selo{display:inline-block;border:1px solid var(--linha);border-radius:99px;padding:3px 11px;font-size:13px;font-weight:600;white-space:nowrap}
+.selo.ok{color:var(--verde);border-color:#2c6b52}.selo.sol{color:var(--sol);border-color:#76552e}
+.selo.clima::before{content:'';display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--c);margin-right:7px}
+.linha{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.entre{justify-content:space-between}
+.bt{display:inline-flex;align-items:center;min-height:42px;border:1px solid var(--linha);background:var(--painel2);color:var(--tinta);border-radius:10px;padding:8px 16px;font-weight:600;text-decoration:none;cursor:pointer}
+.bt:hover{border-color:var(--ar)}
+.bt.sol{background:var(--sol);border-color:var(--sol);color:#1c0f00}
+.caixa{background:var(--painel);border:1px solid var(--linha);border-radius:16px;padding:18px}
+.caixa>h3,.caixa>.entre{margin-bottom:12px}
+.pilha{display:grid;gap:16px;align-content:start}
+/* vídeos */
+.videos{display:grid;grid-template-columns:300px minmax(0,1fr);gap:20px;align-items:start}
+.lista{display:grid;gap:10px;margin-top:10px}
+.lista button{display:grid;grid-template-columns:54px 1fr;gap:13px;text-align:left;align-items:center;border:1px solid var(--linha);background:var(--painel);border-radius:14px;padding:10px;cursor:pointer}
+.lista button:hover{border-color:var(--ar)}
+.lista img{width:54px;height:96px;object-fit:cover;border-radius:8px}
+.lista strong{display:block;font:700 20px/1.1 'Barlow Condensed',sans-serif;margin-bottom:4px}
+.lista [aria-current=true]{border-color:var(--ar);background:var(--painel2);box-shadow:inset 0 0 26px #5fb4ff38}
+.detalhe{display:grid;gap:18px}
+.palco{display:grid;grid-template-columns:minmax(240px,330px) minmax(0,1fr);gap:20px;align-items:start}
+.tela{position:relative;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#000;box-shadow:0 0 0 1px var(--linha),0 0 50px #5fb4ff30}
+.tela>*{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
 .tela button{background:none;cursor:pointer}
-.tela button::after{content:'';position:absolute;left:50%;top:74%;width:64px;height:64px;margin:-32px;border-radius:50%;background:var(--laranja) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M25 19l22 13-22 13z' fill='%23070b16'/%3E%3C/svg%3E")}
-.video p{padding:12px 14px 3px;font-weight:700;line-height:1.35}
-.video small{display:block;padding:0 14px 14px;color:var(--fraco);font-size:13px}
-.fila{list-style:none;border:1px solid var(--borda);border-radius:14px;overflow:hidden}
-.fila li{display:flex;gap:14px;justify-content:space-between;padding:12px 16px;background:var(--sup)}
-.fila li+li{border-top:1px solid var(--borda)}
-.fila span{color:var(--fraco);font-size:13px;white-space:nowrap}
+.tela button::after{content:'';position:absolute;left:50%;top:76%;width:70px;height:70px;margin:-35px;border-radius:50%;background:var(--sol) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M25 19l22 13-22 13z' fill='%231c0f00'/%3E%3C/svg%3E")}
+.tela p{inset:auto 0 0;height:auto;padding:44px 16px 16px;text-align:center;font-weight:600;background:linear-gradient(#0000,#04060cf0 60%)}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:1px;background:var(--linha);border:1px solid var(--linha);border-radius:16px;overflow:hidden}
+.nums div{background:var(--painel);padding:13px 16px}
+.nums strong{display:block;font:700 25px/1.15 'Barlow Condensed',sans-serif}
+.nums span{font-size:13.5px;color:var(--fraco)}
+.filme{display:grid;grid-template-columns:repeat(4,1fr);gap:14px 12px}
+.filme button{display:grid;align-content:start;border:0;background:none;padding:0;text-align:left;cursor:zoom-in}
+.filme img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:10px}
+.filme b{color:var(--sol);font-variant-numeric:tabular-nums;display:block;margin-top:6px}
+.filme span{font-size:13.5px;line-height:1.35;display:block}
+.falas{list-style:none;padding:0;columns:2;column-gap:30px}
+.falas li{display:grid;grid-template-columns:46px 1fr;padding:6px 0;break-inside:avoid}
+.falas b{color:var(--sol);font-variant-numeric:tabular-nums}
+/* capas */
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+.capa{background:var(--painel);border:1px solid var(--linha);border-radius:16px;overflow:hidden}
+.capa>button{border:0;padding:0;background:none;cursor:zoom-in;display:block;width:100%}
+.capa img{width:100%;aspect-ratio:9/16;object-fit:cover}
+.capa div{padding:14px}.capa .bt{margin-top:10px}
+/* calendário */
+.orbita{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px;align-items:center}
+.orbita svg{width:100%;height:auto;display:block}
+.orbita g[data-tema]{cursor:pointer}
+.orbita ellipse{fill:none;stroke:#2f4370;stroke-width:1.5}
+.orbita text{font:700 17px Barlow,sans-serif;fill:var(--tinta);text-anchor:middle}
+.total{font:800 74px/1 'Barlow Condensed',sans-serif}
+.filtro{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.filtro input,.filtro select{min-height:44px;font-size:16px;border:1px solid var(--linha);background:var(--vazio);border-radius:10px;padding:8px 14px}
+.filtro input{flex:1 1 220px}
+.temas{list-style:none;padding:0}
+.temas li{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:14px;padding:15px 8px;border-top:1px solid var(--linha);align-items:center;scroll-margin:20px;border-radius:8px}
+.temas li:first-child{border-top:0}
+.temas li.foco{background:var(--painel2)}
+.temas .bola{width:26px;height:26px;border-radius:50%;background:radial-gradient(circle at 32% 30%,#ffffffb0,#0000 42%),radial-gradient(circle at 34% 32%,var(--c) 30%,#04060c 105%)}
+.temas strong{font:700 21px/1.15 'Barlow Condensed',sans-serif;display:block}
+.temas .linha{justify-content:flex-end}
+/* textos */
+.duas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:16px;align-items:start}
+.texto{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--vazio);border:1px solid var(--linha);border-radius:10px;padding:14px;margin-top:8px}
+.texto+.linha{margin-top:18px}
+.trilhas{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
+.trilhas h3{color:var(--c)}.trilhas ul{padding-left:18px;margin-top:8px}
+/* marca */
+.banner{position:relative;border-radius:12px;overflow:hidden}
+.banner i{position:absolute;left:19.8%;right:19.8%;top:35.3%;bottom:35.3%;border:2px dashed var(--sol);border-radius:6px}
+.logos{display:flex;gap:18px;flex-wrap:wrap;align-items:center}
+.logos img{width:150px;height:150px;border-radius:12px}.logos img+img{border-radius:50%}
+.cores{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.cores button{border:1px solid var(--linha);border-radius:12px;overflow:hidden;background:var(--painel2);padding:0;text-align:left;cursor:pointer}
+.cores i{display:block;height:70px}.cores span{display:block;padding:9px 12px}
+.regras{padding-left:19px;display:grid;gap:7px}
+dialog{margin:auto;border:0;background:none;padding:0;max-width:94vw}dialog::backdrop{background:#02040aee}
+dialog img{max-height:92vh;border-radius:14px;cursor:zoom-out}
+#aviso{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--tinta);color:#04060c;font-weight:700;border-radius:99px;padding:11px 22px;z-index:9}
+#aviso:empty{display:none}
+@media(max-width:1000px){.palco{grid-template-columns:minmax(200px,270px) minmax(0,1fr)}.videos{grid-template-columns:minmax(0,1fr)}.lista{display:flex;overflow-x:auto;padding-bottom:6px}.lista button{flex:0 0 270px}.falas{columns:1}}
+@media(max-width:680px){header{padding:12px 16px}header::after{width:380px;height:380px;right:-120px}nav{margin:0 -16px;padding:4px 16px}main{padding:16px}h1{font-size:27px}h2{font-size:31px}
+.palco,.orbita{grid-template-columns:minmax(0,1fr)}.tela{max-width:300px;width:100%;margin:auto}.filme{grid-template-columns:repeat(2,1fr)}.temas li{grid-template-columns:26px minmax(0,1fr)}.temas .linha{grid-column:2;justify-content:flex-start}}
 </style>
 </head>
 <body>
-<div class="capa"></div>
-<main>
-  <div class="topo">
-    <img src="./assets/avatar.png" alt="Logo do Fatos no Espaço" />
-    <div><h1>Fatos no Espaço</h1><div class="fraco">E se…? A resposta em 1 minuto, com imagens em 3D</div></div>
-    <nav class="links" id="links"></nav>
+<header>
+  <div class="marca">
+    <img src="./assets/avatar.png" alt="" />
+    <div><h1>Fatos no Espaço</h1><div class="fraco peq">E se…? A resposta em 1 minuto, com imagens em 3D</div></div>
   </div>
-  <div class="nums" id="nums"></div>
-  <h2>Vídeos</h2><div class="videos" id="videos"></div>
-  <h2>Próximos temas</h2><ul class="fila" id="fila"></ul>
+  <nav role="tablist" aria-label="Abas do Fatos no Espaço">
+    <button role="tab" data-aba="videos">Vídeos e entregas</button>
+    <button role="tab" data-aba="capas">Thumbnails</button>
+    <button role="tab" data-aba="calendario">Calendário</button>
+    <button role="tab" data-aba="textos">Publicação social</button>
+    <button role="tab" data-aba="som">Voz e trilha</button>
+    <button role="tab" data-aba="marca">Identidade do canal</button>
+  </nav>
+</header>
+<main>
+  <section role="tabpanel" id="videos"><div class="videos"><div><span class="fraco" id="quantos"></span><div class="lista" id="lista"></div></div><div class="detalhe" id="detalhe">Carregando os vídeos…</div></div></section>
+  <section role="tabpanel" id="capas" hidden><div class="grade" id="gradeCapas"></div></section>
+  <section role="tabpanel" id="calendario" hidden>
+    <div class="pilha">
+      <div class="caixa orbita"><svg id="orbita" viewBox="0 0 760 430" role="img" aria-label="Temas do calendário em volta da Terra"></svg><div id="resumo"></div></div>
+      <div class="caixa">
+        <div class="filtro"><input id="busca" type="search" placeholder="Buscar tema" aria-label="Buscar tema" /><select id="situacao" aria-label="Situação"><option value="">Todos os temas</option><option value="PENDENTE">Na fila</option><option value="PRODUZIDO">Prontos</option><option value="FEITO">Postados</option></select></div>
+        <ol class="temas" id="temas"></ol>
+      </div>
+    </div>
+  </section>
+  <section role="tabpanel" id="textos" hidden><div class="pilha"><div class="filtro"><select id="qualVideo" aria-label="Vídeo"></select></div><div class="duas" id="redes"></div></div></section>
+  <section role="tabpanel" id="som" hidden>
+    <div class="pilha">
+      <div class="caixa"><h3>Voz do canal</h3><p class="fraco" style="max-width:70ch">Narrador brasileiro muito empolgado, com energia alta, sorriso na voz e ritmo rápido, como quem conta a coisa mais incrível do mundo para um amigo. É a mesma voz e a mesma entonação em todos os vídeos.</p></div>
+      <div class="nums"><div><strong>pt-br-storyteller-5</strong><span>voz do Gemini</span></div><div><strong>140 a 205 Hz</strong><span>tom aceito na conferência</span></div><div><strong>−14 LUFS</strong><span>volume final</span></div><div><strong>135 a 165</strong><span>palavras por vídeo</span></div></div>
+      <div class="caixa"><h3>A trilha muda com o tema</h3><div class="trilhas" id="trilhas"></div></div>
+    </div>
+  </section>
+  <section role="tabpanel" id="marca" hidden>
+    <div class="pilha">
+      <div class="caixa"><div class="linha entre"><h3>Banner do YouTube</h3><div class="linha"><label class="linha"><input type="checkbox" id="seguro" /> Mostrar área do celular</label><a class="bt sol" href="./assets/marca/banner_youtube_2560x1440.jpg" download="fatos_no_espaco_banner.jpg">Baixar banner</a></div></div><div class="banner"><img src="./assets/marca/banner_youtube_2560x1440.jpg" alt="Banner do canal: Terra, título e Sol" loading="lazy" /><i id="area" hidden></i></div></div>
+      <div class="duas">
+        <div class="caixa"><h3>Foto de perfil</h3><div class="logos"><img src="./assets/avatar.png" alt="Logo quadrada" /><img src="./assets/avatar.png" alt="Logo no recorte redondo" /></div><div class="linha" style="margin-top:14px"><a class="bt sol" href="./assets/avatar.png" download="fatos_no_espaco_youtube_800.png">Baixar YouTube</a><a class="bt" href="./assets/marca/logo_instagram_1080.png" download="fatos_no_espaco_instagram_1080.png">Baixar Instagram</a></div></div>
+        <div class="caixa"><div class="linha entre"><h3>Descrição do canal</h3><button class="bt" data-copia="canal">Copiar</button></div><div class="texto" id="sobre"></div></div>
+      </div>
+      <div class="caixa"><h3>Cores do canal</h3><div class="cores" id="cores"></div></div>
+      <div class="caixa"><h3>Regras de todo vídeo</h3><ul class="regras"><li>A capa é a pergunta, e ela já aparece no primeiro segundo.</li><li>Vídeo em pé, 1080×1920, 30 quadros por segundo, com cerca de 55 segundos.</li><li>No meio vem a virada: “Mas o pior vem agora!”.</li><li>O último trecho emenda no começo, para o vídeo repetir sem corte.</li><li>Números com fonte, e “provavelmente” quando a ciência ainda não tem certeza.</li><li>No YouTube, hashtags só no título, e o aviso de IA sempre ligado.</li></ul></div>
+    </div>
+  </section>
 </main>
+<dialog id="zoom"><img alt="" /></dialog>
+<div id="aviso" role="status"></div>
 <script>
-// O player só carrega quando a pessoa toca no vídeo: <iframe> do youtube-nocookie
-const cria = (tag, texto, classe) => { const x = document.createElement(tag); if (texto) x.textContent = texto; if (classe) x.className = classe; return x; };
-fetch('./data/studio_data.json?t=' + Date.now()).then((r) => r.json()).then((d) => {
-  const $ = (id) => document.getElementById(id), eps = d.episodes, seg = (s) => Math.round(s) + ' s';
-  d.channel.links.forEach((l) => { const a = cria('a', l.nome); a.href = l.url; a.target = '_blank'; a.rel = 'noopener'; $('links').append(a); });
-  [[eps.filter((e) => e.youtube).length, 'no YouTube'], [eps.filter((e) => !e.youtube).length, 'ainda não postados'], [d.calendar.filter((c) => c.status === 'PENDENTE').length, 'temas na fila']]
-    .forEach(([n, t]) => { const x = cria('div'); x.append(cria('strong', String(n)), cria('span', t)); $('nums').append(x); });
-  eps.forEach((e) => {
-    const c = cria('article', '', 'video'), t = cria('div', '', 'tela'), i = cria('img'); i.src = e.thumb; i.alt = 'Capa: ' + e.title; i.loading = 'lazy'; t.append(i);
-    if (e.youtube) { const b = cria('button'); b.type = 'button'; b.setAttribute('aria-label', 'Assistir: ' + e.title); b.addEventListener('click', () => { const f = cria('iframe'); f.src = e.youtube.embed + '?autoplay=1&rel=0'; f.title = e.title; f.allow = 'autoplay; fullscreen; encrypted-media'; t.replaceChildren(f); }); t.append(b); }
-    c.append(t, cria('p', e.title), cria('small', seg(e.duration_s) + ' · ' + (e.youtube ? 'no YouTube' : 'pronto, ainda não postado'))); $('videos').append(c);
-  });
-  const fila = d.calendar.filter((c) => c.status === 'PENDENTE');
-  fila.forEach((c) => { const l = cria('li'); l.append(cria('strong', c.title), cria('span', 'trilha de ' + c.mood)); $('fila').append(l); });
-  if (!fila.length) $('fila').append(cria('li', 'Nenhum tema na fila.'));
-}).catch(() => { document.getElementById('videos').textContent = 'Não consegui carregar os dados. Atualize a página.'; });
+// O player é um <iframe> do youtube-nocookie que só carrega quando a pessoa toca no vídeo.
+// Tudo que vem dos dados passa por esc(); nenhum botão leva dado dentro de onclick.
+{
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (m) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
+const link = (u) => (/^https:\/\//.test(String(u)) ? esc(u) : '#');
+const relogio = (s) => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+const ESTADO = { FEITO: 'Postado', PRODUZIDO: 'Pronto', PENDENTE: 'Na fila', PAUSADO: 'Pausado' };
+let D, atual, copias = {};
+const clima = (id) => (D.moods.find((m) => m.id === id) || { name: id }).name;
+const cor = (id) => (/^[a-z]+$/.test(id) ? `--c:var(--${id})` : '');
+const seloClima = (id) => (id ? `<span class="selo clima" style="${cor(id)}">${esc(clima(id))}</span>` : '');
+const situacao = (e) => (e.youtube || e.instagram ? '<span class="selo ok">Postado</span>' : '<span class="selo sol">Não postado</span>');
+
+function aba(id) {
+  document.querySelectorAll('[role=tab]').forEach((b) => b.setAttribute('aria-selected', b.dataset.aba === id));
+  document.querySelectorAll('[role=tabpanel]').forEach((p) => { p.hidden = p.id !== id; });
+}
+function mostra(id) {
+  const e = D.episodes.find((x) => x.id === id); if (!e) return; atual = id;
+  $('lista').innerHTML = D.episodes.map((x) => `<button data-video="${esc(x.id)}" aria-current="${x.id === id}"><img src="${esc(x.thumb)}" alt="" /><span><strong>${esc(x.title)}</strong><span class="linha">${situacao(x)}<span class="fraco peq">${relogio(x.duration_s)}</span></span></span></button>`).join('');
+  $('detalhe').innerHTML = `
+  <div class="linha entre"><div><div class="linha" style="margin-bottom:8px"><span class="selo">Vídeo ${e.n}</span>${situacao(e)}${seloClima(e.mood)}</div><h2>${esc(e.title)}</h2></div>
+  <div class="linha">${e.youtube ? `<a class="bt sol" href="${link(e.youtube.url)}" target="_blank" rel="noopener">YouTube</a>` : ''}${e.instagram ? `<a class="bt" href="${link(e.instagram.url)}" target="_blank" rel="noopener">Instagram</a>` : ''}<button class="bt" data-textos="${esc(e.id)}">Textos do post</button></div></div>
+  <div class="palco"><div class="tela" id="tela"><img src="${esc(e.cover.src)}" alt="Capa: ${esc(e.title)}" />${e.youtube ? '<button data-toca aria-label="Assistir ao vídeo"></button>' : '<p>O vídeo toca aqui depois de postado no YouTube</p>'}</div>
+  <div class="pilha"><div class="nums"><div><strong>${relogio(e.duration_s)}</strong><span>duração</span></div><div><strong>${e.script.length}</strong><span>frases</span></div><div><strong>${esc(e.size_mb).replace('.', ',')} MB</strong><span>arquivo</span></div>${e.track ? `<div><strong>${esc(e.track)}</strong><span>trilha</span></div>` : ''}</div>
+  <div class="caixa"><h3>O vídeo em ${e.frames.length} cenas</h3><div class="filme">${e.frames.map((f) => `<button data-zoom="${esc(f.src)}"><img src="${esc(f.src)}" alt="" loading="lazy" /><b>${relogio(f.t)}</b><span>${esc(f.texto)}</span></button>`).join('')}</div></div></div></div>
+  <div class="caixa"><div class="linha entre"><h3>Roteiro falado</h3><button class="bt" data-copia="roteiro">Copiar roteiro</button></div><ol class="falas">${e.script.map((f) => `<li><b>${relogio(f.t)}</b><span>${esc(f.texto)}</span></li>`).join('')}</ol></div>`;
+  copias.roteiro = e.script.map((f) => f.texto).join('\n');
+}
+function textos(id) {
+  const e = D.episodes.find((x) => x.id === id); if (!e) return; $('qualVideo').value = id;
+  Object.assign(copias, { titulo: e.youtube_text.titulo, descricao: e.youtube_text.descricao, legenda: e.instagram_text });
+  const campo = (nome, chave, max) => `<div class="linha entre"><strong>${nome}</strong><span class="linha"><span class="fraco peq">${[...copias[chave] || ''].length} de ${max}</span><button class="bt" data-copia="${chave}">Copiar</button></span></div><div class="texto">${esc(copias[chave] || 'Este vídeo ainda não tem texto.')}</div>`;
+  $('redes').innerHTML = `<div class="caixa"><div class="linha entre"><h3>YouTube</h3><span class="selo ${D.channel.youtube.api ? 'ok' : 'sol'}">${D.channel.youtube.api ? 'Conectado' : 'Postagem à mão'}</span></div>${campo('Título', 'titulo', 100)}<div style="height:18px"></div>${campo('Descrição', 'descricao', 5000)}</div>
+  <div class="caixa"><div class="linha entre"><h3>Instagram</h3><span class="selo ${D.channel.instagram.api ? 'ok' : 'sol'}">${D.channel.instagram.api ? 'Conectado' : 'Postagem à mão'}</span></div>${campo('Legenda', 'legenda', 2200)}</div>`;
+}
+function temas() {
+  const q = $('busca').value.trim().toLowerCase(), s = $('situacao').value;
+  $('temas').innerHTML = D.calendar.map((c, i) => ((!s || c.status === s) && (!q || (c.title + c.angle).toLowerCase().includes(q)) ? `<li id="tema${i}"><i class="bola" style="${cor(c.mood)}"></i><div><strong>${esc(c.title)}</strong><span class="fraco peq">${esc(c.angle)}</span></div><div class="linha">${seloClima(c.mood)}<span class="selo ${c.status === 'FEITO' ? 'ok' : c.status === 'PRODUZIDO' ? 'sol' : ''}">${ESTADO[c.status] || esc(c.status)}</span>${c.status === 'PENDENTE' ? `<button class="bt" data-pedido="${i}">Copiar pedido</button>` : ''}</div></li>` : '')).join('') || '<li>Nenhum tema com esse filtro.</li>';
+}
+// Assinatura do canal: cada tema é um planeta na órbita da Terra; aceso quando o vídeo já existe
+function orbita() {
+  const n = D.calendar.length, prox = D.calendar.findIndex((c) => c.status === 'PENDENTE'), feitos = D.calendar.filter((c) => c.status === 'FEITO' || c.status === 'PRODUZIDO').length;
+  const pos = D.calendar.map((c, i) => { const t = -Math.PI / 2 + (i / n) * 2 * Math.PI; return { c, i, x: 380 + 325 * Math.cos(t), y: 215 + 160 * Math.sin(t), feito: c.status !== 'PENDENTE' && c.status !== 'PAUSADO' }; });
+  $('orbita').innerHTML = `<defs><clipPath id="disco"><circle cx="380" cy="215" r="91" /></clipPath></defs><ellipse cx="380" cy="215" rx="325" ry="160" /><circle cx="380" cy="215" r="96" fill="#5fb4ff" opacity=".22" /><image href="./assets/terra.jpg" x="274" y="107" width="212" height="212" clip-path="url(#disco)" />` +
+    pos.map((p) => `<g data-tema="${p.i}"><title>${esc(p.c.title)}</title>${p.i === prox ? `<circle cx="${p.x}" cy="${p.y}" r="31" fill="none" stroke="#ffb865" stroke-width="2.5" />` : ''}<circle cx="${p.x}" cy="${p.y}" r="22" style="fill:${p.feito ? `var(--${/^[a-z]+$/.test(p.c.mood) ? p.c.mood : 'ar'})` : '#16213b'};stroke:var(--${/^[a-z]+$/.test(p.c.mood) ? p.c.mood : 'ar'});stroke-width:2" /><text x="${p.x}" y="${p.y + 6}" style="fill:${p.feito ? '#04060c' : '#f4f7ff'}">${p.i + 1}</text></g>`).join('');
+  $('resumo').innerHTML = `<div class="total">${feitos} de ${n}</div><p class="fraco">temas com vídeo pronto. Os planetas acesos já foram feitos.</p>${prox >= 0 ? `<p style="margin-top:18px" class="fraco">Próximo tema</p><h2>${esc(D.calendar[prox].title)}</h2><button class="bt sol" style="margin-top:12px" data-pedido="${prox}">Copiar pedido</button>` : ''}`;
+}
+let relogioAviso;
+const avisa = (t) => { $('aviso').textContent = t; clearTimeout(relogioAviso); relogioAviso = setTimeout(() => { $('aviso').textContent = ''; }, 2200); };
+const copia = (t) => navigator.clipboard.writeText(t).then(() => avisa('Copiado'), () => avisa('Não consegui copiar. Selecione o texto e copie.'));
+
+document.addEventListener('click', (ev) => {
+  const b = ev.target.closest('[data-aba],[data-video],[data-toca],[data-textos],[data-zoom],[data-copia],[data-pedido],[data-tema],[data-cor]'); if (!b) return; const d = b.dataset;
+  if (d.aba) aba(d.aba);
+  else if (d.video) mostra(d.video);
+  else if (d.textos) { textos(d.textos); aba('textos'); }
+  else if (d.zoom) { $('zoom').firstElementChild.src = d.zoom; $('zoom').showModal(); }
+  else if (d.copia) copia(copias[d.copia] || '');
+  else if (d.cor) copia(d.cor);
+  else if (d.pedido) copia(`Faça o vídeo do Fatos no Espaço: "${D.calendar[d.pedido].title}"`);
+  else if (d.tema) { $('busca').value = ''; $('situacao').value = ''; temas(); const l = $('tema' + d.tema); l.classList.add('foco'); l.scrollIntoView({ block: 'center' }); }
+  else if ('toca' in d) { const e = D.episodes.find((x) => x.id === atual), f = document.createElement('iframe'); f.src = e.youtube.embed + '?autoplay=1&rel=0'; f.title = e.title; f.allow = 'autoplay; fullscreen; encrypted-media'; $('tela').replaceChildren(f); }
+});
+$('zoom').addEventListener('click', () => $('zoom').close());
+$('busca').addEventListener('input', temas); $('situacao').addEventListener('change', temas);
+$('qualVideo').addEventListener('change', (ev) => textos(ev.target.value));
+$('seguro').addEventListener('change', (ev) => { $('area').hidden = !ev.target.checked; });
+aba('videos');
+
+fetch('./data/studio_data.json?t=' + Date.now()).then((r) => r.json()).then((dados) => {
+  D = dados; copias.canal = D.channel.description;
+  $('quantos').textContent = D.episodes.length + (D.episodes.length === 1 ? ' vídeo produzido' : ' vídeos produzidos');
+  $('qualVideo').innerHTML = D.episodes.map((e) => `<option value="${esc(e.id)}">${esc(e.title)}</option>`).join('');
+  $('gradeCapas').innerHTML = D.episodes.map((e) => `<article class="capa"><button data-zoom="${esc(e.cover.src)}" aria-label="Ampliar capa"><img src="${esc(e.cover.src)}" alt="Capa: ${esc(e.title)}" loading="lazy" /></button><div><strong>${esc(e.title)}</strong><p class="fraco peq">${esc(e.cover.dim)}, ${esc(e.cover.kb)} KB</p><a class="bt" href="${esc(e.cover.src)}" download="${esc(e.id)}_capa.jpg">Baixar capa</a></div></article>`).join('');
+  $('trilhas').innerHTML = D.moods.map((m) => `<div style="${cor(m.id)}"><h3>${esc(m.name)}</h3><p class="fraco peq">${esc(m.when)}</p><ul>${m.tracks.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></div>`).join('');
+  $('sobre').textContent = D.channel.description;
+  $('cores').innerHTML = [['Espaço', '#04060c'], ['Painel', '#0b1222'], ['Atmosfera', '#5fb4ff'], ['Legenda', '#ffb865'], ['Lava', '#ff5a1c'], ['Alerta', '#ffd23f'], ['Branco', '#f4f7ff']].map(([n, c]) => `<button data-cor="${c}"><i style="background:${c}"></i><span><strong>${n}</strong><br />${c}</span></button>`).join('');
+  orbita(); temas();
+  const aberto = D.episodes.find((e) => e.youtube) || D.episodes[0]; if (aberto) { textos(aberto.id); mostra(aberto.id); } else $('detalhe').textContent = 'Nenhum vídeo produzido ainda.';
+}).catch(() => { $('detalhe').textContent = 'Não consegui carregar os dados. Atualize a página.'; });
+}
 </script>
 </body>
 </html>

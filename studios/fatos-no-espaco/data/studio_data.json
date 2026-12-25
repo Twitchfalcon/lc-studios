@@ -1,88 +1,415 @@
 {
  "channel": {
   "name": "Fatos no Espaço",
-  "links": [
-   {
-    "nome": "YouTube",
-    "url": "https://www.youtube.com/channel/UCpC1aLavKE6PWla11pG0HIA"
-   },
-   {
-    "nome": "Instagram",
-    "url": "https://www.instagram.com/fatosnoespaco/"
-   }
-  ]
+  "description": "E se duas Terras colidissem? E se a Lua caísse? Aqui você descobre a resposta em cerca de 1 minuto, com imagens em 3D e fatos conferidos em fontes como a NASA e a ESA.\n\nAs cenas são simulações feitas por computador.\n\nInscreva-se e olhe para o céu de outro jeito!",
+  "youtube": {
+   "url": "https://www.youtube.com/channel/UCpC1aLavKE6PWla11pG0HIA",
+   "handle": "@fatosnoespaço",
+   "api": true
+  },
+  "instagram": {
+   "url": "https://www.instagram.com/fatosnoespaco/",
+   "handle": "@fatosnoespaco",
+   "api": false
+  }
  },
+ "moods": [
+  {
+   "id": "impacto",
+   "name": "Impacto",
+   "when": "colisão, explosão, fim do mundo, velocidade, disputa de tamanho",
+   "tracks": [
+    "Kings Trailer",
+    "Battle Ready",
+    "Hit n Smash",
+    "Epic Boss Battle",
+    "The Enemy"
+   ]
+  },
+  {
+   "id": "tensao",
+   "name": "Tensão",
+   "when": "contagem regressiva, perigo chegando, sobrevivência, queda",
+   "tracks": [
+    "Beginning of Conflict",
+    "Assassin",
+    "Night Attack",
+    "Dreams of Vain",
+    "Desert Fox"
+   ]
+  },
+  {
+   "id": "misterio",
+   "name": "Mistério",
+   "when": "buraco negro, sinal estranho, o que ninguém sabe, vazio, escuridão",
+   "tracks": [
+    "Asking Questions",
+    "Alien Spaceship Atmosphere",
+    "Hidden Truth",
+    "Horror Mytery",
+    "Dawn of the Apocalypse"
+   ]
+  },
+  {
+   "id": "maravilha",
+   "name": "Maravilha",
+   "when": "beleza, galáxias, nascimento de estrelas, escala do universo, futuro distante",
+   "tracks": [
+    "Emotional Blockbuster 2",
+    "Cornfield Chase",
+    "Beyond - part 2",
+    "Honor Bound",
+    "Overture"
+   ]
+  },
+  {
+   "id": "aventura",
+   "name": "Aventura",
+   "when": "viagem, astronauta, morar em outro planeta, exploração, curiosidade leve",
+   "tracks": [
+    "Heroic Adventure",
+    "Think About It",
+    "Chronos",
+    "Beat One",
+    "Hear What They Say"
+   ]
+  }
+ ],
  "episodes": [
   {
    "id": "e-se-a-lua-caisse-na-terra",
    "title": "E se a Lua caísse na Terra?",
-   "thumb": "./assets/thumbs/e-se-a-lua-caisse-na-terra.jpg",
+   "duration_s": 55.2,
    "size_mb": 75.8,
-   "duration_s": 55.2
+   "thumb": "./assets/capas/e-se-a-lua-caisse-na-terra_p.jpg",
+   "cover": {
+    "src": "./assets/capas/e-se-a-lua-caisse-na-terra.jpg",
+    "kb": 280,
+    "dim": "1080×1920"
+   },
+   "mood": "tensao",
+   "track": "Beginning of Conflict",
+   "script": [
+    {
+     "t": 0,
+     "texto": "E se a Lua caísse na Terra?!"
+    },
+    {
+     "t": 2.4,
+     "texto": "Olha a Lua: ela está a trezentos e oitenta e quatro mil quilômetros!"
+    },
+    {
+     "t": 6.2,
+     "texto": "E já puxa o mar: é ela que faz a maré!"
+    },
+    {
+     "t": 8.8,
+     "texto": "Agora imagina ela descendo em espiral, volta após volta!"
+    },
+    {
+     "t": 13.0,
+     "texto": "A cada volta, fica mais rápida e maior no céu!"
+    },
+    {
+     "t": 15.8,
+     "texto": "E as marés crescem sem parar!"
+    },
+    {
+     "t": 17.7,
+     "texto": "Perto do fim, ela puxaria o mar nove mil vezes mais!"
+    },
+    {
+     "t": 21.0,
+     "texto": "Mas o pior vem agora!"
+    },
+    {
+     "t": 22.4,
+     "texto": "A dezoito mil quilômetros do centro da Terra, tem uma linha invisível!"
+    },
+    {
+     "t": 26.4,
+     "texto": "É o limite de Roche: ali, a Terra rasga a Lua!"
+    },
+    {
+     "t": 28.1,
+     "texto": "A Lua provavelmente se despedaça antes de bater, e vira um anel!"
+    },
+    {
+     "t": 34.9,
+     "texto": "Relaxa: a Lua está fugindo, quase quatro centímetros por ano!"
+    },
+    {
+     "t": 38.7,
+     "texto": "O mais estranho: isso deve acontecer em Marte!"
+    },
+    {
+     "t": 41.8,
+     "texto": "A lua Fobos chega dois metros mais perto a cada século!"
+    },
+    {
+     "t": 45.5,
+     "texto": "Em trinta a cinquenta milhões de anos, ela talvez vire um anel!"
+    },
+    {
+     "t": 49.9,
+     "texto": "Manda pra quem ama olhar pro céu!"
+    },
+    {
+     "t": 51.4,
+     "texto": "E se, em vez de Fobos, fosse a nossa Lua?!"
+    }
+   ],
+   "frames": [
+    {
+     "src": "./assets/quadros/e-se-a-lua-caisse-na-terra_1.jpg",
+     "t": 0,
+     "texto": "E se a Lua caísse na Terra?!"
+    },
+    {
+     "src": "./assets/quadros/e-se-a-lua-caisse-na-terra_2.jpg",
+     "t": 6.2,
+     "texto": "E já puxa o mar: é ela que faz a maré!"
+    },
+    {
+     "src": "./assets/quadros/e-se-a-lua-caisse-na-terra_3.jpg",
+     "t": 15.8,
+     "texto": "E as marés crescem sem parar!"
+    },
+    {
+     "src": "./assets/quadros/e-se-a-lua-caisse-na-terra_4.jpg",
+     "t": 21.0,
+     "texto": "Mas o pior vem agora!"
+    },
+    {
+     "src": "./assets/quadros/e-se-a-lua-caisse-na-terra_5.jpg",
+     "t": 26.4,
+     "texto": "É o limite de Roche: ali, a Terra rasga a Lua!"
+    },
+    {
+     "src": "./assets/quadros/e-se-a-lua-caisse-na-terra_6.jpg",
+     "t": 34.9,
+     "texto": "Relaxa: a Lua está fugindo, quase quatro centímetros por ano!"
+    },
+    {
+     "src": "./assets/quadros/e-se-a-lua-caisse-na-terra_7.jpg",
+     "t": 45.5,
+     "texto": "Em trinta a cinquenta milhões de anos, ela talvez vire um anel!"
+    },
+    {
+     "src": "./assets/quadros/e-se-a-lua-caisse-na-terra_8.jpg",
+     "t": 51.4,
+     "texto": "E se, em vez de Fobos, fosse a nossa Lua?!"
+    }
+   ],
+   "youtube_text": {
+    "titulo": "E se a Lua caísse na Terra? #shorts #espaço #lua",
+    "descricao": "A Lua nem chegaria a bater na Terra: ela seria rasgada no caminho! 🌕\n\nSe a Lua descesse em espiral até a Terra, ela ficaria maior no céu e mais rápida a cada volta, e as marés cresceriam sem parar: perto do fim, o puxão no mar seria cerca de nove mil vezes mais forte que hoje. A uns dezoito mil quilômetros do centro da Terra fica o limite de Roche, onde a gravidade da Terra puxa um lado da Lua muito mais que o outro. Ali, ela provavelmente se despedaça antes de encostar e vira um anel de rocha em volta do planeta. Mas fique tranquilo: a Lua está se afastando, cerca de 3,8 cm por ano. Quem vai passar por isso é Fobos, a lua de Marte, que se aproxima uns 2 metros por século e deve ser despedaçada em 30 a 50 milhões de anos. Fontes: NASA (fichas da Lua e da Terra, NASA/JPL sobre os espelhos a laser da Apollo, NASA Goddard sobre Fobos), Universidade do Texas (limite de Roche) e Universidade da Califórnia em Berkeley (estudo de Black e Mittal, Nature Geoscience, 2015). Imagens feitas por computador.\n\nSiga @fatosnoespaço para mais \"e se\" do universo!"
+   },
+   "instagram_text": "A Lua nem chegaria a bater na Terra: ela seria rasgada no caminho! 🌕\n\nSe a Lua descesse em espiral até a Terra, ela ficaria maior no céu e mais rápida a cada volta, e as marés cresceriam sem parar: perto do fim, o puxão no mar seria cerca de nove mil vezes mais forte que hoje. A uns dezoito mil quilômetros do centro da Terra fica o limite de Roche, onde a gravidade da Terra puxa um lado da Lua muito mais que o outro. Ali, ela provavelmente se despedaça antes de encostar e vira um anel de rocha em volta do planeta. Mas fique tranquilo: a Lua está se afastando, cerca de 3,8 cm por ano. Quem vai passar por isso é Fobos, a lua de Marte, que se aproxima uns 2 metros por século e deve ser despedaçada em 30 a 50 milhões de anos. Fontes: NASA (fichas da Lua e da Terra, NASA/JPL sobre os espelhos a laser da Apollo, NASA Goddard sobre Fobos), Universidade do Texas (limite de Roche) e Universidade da Califórnia em Berkeley (estudo de Black e Mittal, Nature Geoscience, 2015). Imagens feitas por computador.\n\nSiga @fatosnoespaco para mais \"e se\" do universo!\n\n#espaço #shorts #lua #astronomia #ciencia",
+   "n": 2
   },
   {
    "id": "duas-terras-colidem",
    "title": "E se duas Terras colidissem?",
-   "thumb": "./assets/thumbs/duas-terras-colidem.jpg",
-   "size_mb": 102.0,
    "duration_s": 55.16,
+   "size_mb": 102.0,
+   "thumb": "./assets/capas/duas-terras-colidem_p.jpg",
+   "cover": {
+    "src": "./assets/capas/duas-terras-colidem.jpg",
+    "kb": 322,
+    "dim": "1080×1920"
+   },
+   "mood": "impacto",
+   "track": "Kings Trailer",
+   "script": [
+    {
+     "t": 0,
+     "texto": "E se duas Terras colidissem?!"
+    },
+    {
+     "t": 2.1,
+     "texto": "Imagina uma cópia da Terra, parada onde hoje fica a Lua!"
+    },
+    {
+     "t": 5.1,
+     "texto": "No céu, ela pareceria quase quatro vezes maior que a Lua!"
+    },
+    {
+     "t": 8.5,
+     "texto": "E puxaria o mar com oitenta vezes mais força!"
+    },
+    {
+     "t": 11.6,
+     "texto": "Só que ela não ia ficar parada lá..."
+    },
+    {
+     "t": 13.8,
+     "texto": "A gravidade puxa uma contra a outra, cada vez mais rápido!"
+    },
+    {
+     "t": 17.3,
+     "texto": "Em pouco mais de três dias, elas batem de frente!"
+    },
+    {
+     "t": 20.0,
+     "texto": "A quarenta mil quilômetros por hora!"
+    },
+    {
+     "t": 22.5,
+     "texto": "Mas o pior vem agora!"
+    },
+    {
+     "t": 24.4,
+     "texto": "Parte da rocha vira vapor, e o resto derrete!"
+    },
+    {
+     "t": 27.6,
+     "texto": "Não sobra oceano, nem continente, nem ninguém!"
+    },
+    {
+     "t": 31.8,
+     "texto": "Mas as duas Terras não somem: elas viram uma só, com quase o dobro da massa!"
+    },
+    {
+     "t": 37.3,
+     "texto": "E o mais estranho é que algo parecido já aconteceu aqui!"
+    },
+    {
+     "t": 40.3,
+     "texto": "Há quatro bilhões e meio de anos, um planeta do tamanho de Marte acertou a Terra!"
+    },
+    {
+     "t": 46.1,
+     "texto": "Os destroços, provavelmente, viraram a Lua!"
+    },
+    {
+     "t": 49.1,
+     "texto": "Manda pra quem ama olhar pro céu!"
+    },
+    {
+     "t": 50.8,
+     "texto": "E se, da próxima vez, forem duas Terras?!"
+    }
+   ],
+   "frames": [
+    {
+     "src": "./assets/quadros/duas-terras-colidem_1.jpg",
+     "t": 0,
+     "texto": "E se duas Terras colidissem?!"
+    },
+    {
+     "src": "./assets/quadros/duas-terras-colidem_2.jpg",
+     "t": 5.1,
+     "texto": "No céu, ela pareceria quase quatro vezes maior que a Lua!"
+    },
+    {
+     "src": "./assets/quadros/duas-terras-colidem_3.jpg",
+     "t": 13.8,
+     "texto": "A gravidade puxa uma contra a outra, cada vez mais rápido!"
+    },
+    {
+     "src": "./assets/quadros/duas-terras-colidem_4.jpg",
+     "t": 20.0,
+     "texto": "A quarenta mil quilômetros por hora!"
+    },
+    {
+     "src": "./assets/quadros/duas-terras-colidem_5.jpg",
+     "t": 24.4,
+     "texto": "Parte da rocha vira vapor, e o resto derrete!"
+    },
+    {
+     "src": "./assets/quadros/duas-terras-colidem_6.jpg",
+     "t": 31.8,
+     "texto": "Mas as duas Terras não somem: elas viram uma só, com quase o dobro da massa!"
+    },
+    {
+     "src": "./assets/quadros/duas-terras-colidem_7.jpg",
+     "t": 46.1,
+     "texto": "Os destroços, provavelmente, viraram a Lua!"
+    },
+    {
+     "src": "./assets/quadros/duas-terras-colidem_8.jpg",
+     "t": 50.8,
+     "texto": "E se, da próxima vez, forem duas Terras?!"
+    }
+   ],
+   "youtube_text": {
+    "titulo": "E se duas Terras colidissem? #shorts #espaço #astronomia",
+    "descricao": "Elas cairiam uma na direção da outra e bateriam a cerca de 40 mil km/h. O mais estranho: os cientistas acham que algo parecido já aconteceu aqui, e que os destroços formaram a Lua.\n\nAs cenas são simulações feitas por computador.\n\nQual \"E se…?\" você quer ver no próximo? Siga @fatosnoespaço"
+   },
+   "instagram_text": "🌍💥 E se duas Terras colidissem?\n\nElas bateriam a cerca de 40 mil km/h. E o mais estranho: algo parecido provavelmente já aconteceu aqui, e os destroços formaram a Lua. 🌕\n\nAs cenas são simulações feitas por computador.\n\n👇 Qual \"E se…?\" você quer ver no próximo?\nSiga @fatosnoespaco\n\n#espaço #astronomia #ciência #curiosidades #universo",
    "youtube": {
     "id": "_AKS0fzf23o",
     "url": "https://www.youtube.com/watch?v=_AKS0fzf23o",
-    "embed": "https://www.youtube-nocookie.com/embed/_AKS0fzf23o"
-   }
+    "embed": "https://www.youtube-nocookie.com/embed/_AKS0fzf23o",
+    "em": "2026-12-25 20:31"
+   },
+   "instagram": {
+    "url": "https://www.instagram.com/p/DhY9uuAthNS/"
+   },
+   "n": 1
   }
  ],
  "calendar": [
   {
    "status": "FEITO",
    "mood": "impacto",
-   "title": "E se duas Terras colidissem?"
+   "title": "E se duas Terras colidissem?",
+   "angle": "duas-terras-colidem, o vídeo que definiu o padrão do canal"
   },
   {
    "status": "PRODUZIDO",
-   "mood": "tensão",
-   "title": "E se a Lua caísse na Terra?"
+   "mood": "tensao",
+   "title": "E se a Lua caísse na Terra?",
+   "angle": "A queda em espiral, as marés crescendo e o limite de Roche: a Lua se despedaça antes de bater e vira um anel. Evitar dizer que isso vai acontecer (ela se afasta 3,8 cm por ano)."
   },
   {
    "status": "PENDENTE",
-   "mood": "mistério",
-   "title": "E se o Sol virasse um buraco negro?"
+   "mood": "misterio",
+   "title": "E se o Sol virasse um buraco negro?",
+   "angle": "A surpresa: a Terra não é engolida, continua na mesma órbita, mas congela no escuro. Evitar dizer que o Sol pode mesmo virar um (falta massa)."
   },
   {
    "status": "PENDENTE",
    "mood": "maravilha",
-   "title": "E se a Terra tivesse anéis como Saturno?"
+   "title": "E se a Terra tivesse anéis como Saturno?",
+   "angle": "Como o céu ficaria visto do Brasil e do equador, e a sombra dos anéis esfriando parte do planeta. Dizer que é simulação."
   },
   {
    "status": "PENDENTE",
-   "mood": "tensão",
-   "title": "E se a Terra parasse de girar?"
+   "mood": "tensao",
+   "title": "E se a Terra parasse de girar?",
+   "angle": "O chão para e o ar continua a 1.670 km/h no equador; depois, dias de meses. Evitar dizer que pode acontecer."
   },
   {
    "status": "PENDENTE",
    "mood": "aventura",
-   "title": "Quanto você pesaria em outros planetas?"
+   "title": "Quanto você pesaria em outros planetas?",
+   "angle": "Uma pessoa de 70 kg na Lua, em Marte e em Júpiter. Falar \"a balança marcaria\", porque a massa não muda. Lembrar que Júpiter não tem chão."
   },
   {
    "status": "PENDENTE",
    "mood": "impacto",
-   "title": "E se Júpiter chegasse perto da Terra?"
+   "title": "E se Júpiter chegasse perto da Terra?",
+   "angle": "O tamanho dele no céu, a gravidade puxando mares e rochas, a radiação. Evitar números sem fonte."
   },
   {
    "status": "PENDENTE",
-   "mood": "mistério",
-   "title": "O que tem no centro da Via Láctea?"
+   "mood": "misterio",
+   "title": "O que tem no centro da Via Láctea?",
+   "angle": "Sagitário A*: 4 milhões de Sóis num buraco negro, e a estrela S2 passando voando em volta. Evitar dizer que ele vai nos engolir."
   },
   {
    "status": "PENDENTE",
    "mood": "maravilha",
-   "title": "O que vai acontecer quando o Sol morrer?"
+   "title": "O que vai acontecer quando o Sol morrer?",
+   "angle": "Gigante vermelha em 5 bilhões de anos, Mercúrio e Vênus engolidos, a Terra em dúvida, e no fim uma anã branca. Dizer o que ainda é incerto."
   },
   {
    "status": "PENDENTE",
    "mood": "impacto",
-   "title": "E se a Via Láctea batesse em outra galáxia?"
+   "title": "E se a Via Láctea batesse em outra galáxia?",
+   "angle": "Andrômeda vem vindo; as estrelas quase não se chocam porque há muito vazio. Usar a estimativa recente: talvez nem aconteça."
   }
  ]
 }
