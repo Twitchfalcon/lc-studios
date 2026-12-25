@@ -1,23 +1,23 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-25T09:04:39",
-  "updatedAtLabel": "25/12/2026 às 09:04",
+  "updatedAt": "2026-12-25T09:08:01",
+  "updatedAtLabel": "25/12/2026 às 09:08",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-25T09:34:39",
-    "nextSyncLabel": "09:34"
+    "nextSyncAt": "2026-12-25T09:38:01",
+    "nextSyncLabel": "09:38"
   },
   "infra": {
     "supabaseRef": "conectado",
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 76685,
-    "followers": 379,
-    "likes": 3381,
+    "views": 76720,
+    "followers": 380,
+    "likes": 3383,
     "comments": 33,
     "onlineApis": 12
   },
@@ -37,10 +37,10 @@
       "queueLabel": "40/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "25/12/2026 às 09:04",
+        "collectedAt": "25/12/2026 às 09:07",
         "totals": {
           "followers": 196,
-          "views": 26653,
+          "views": 26656,
           "likes": 1359,
           "comments": 13,
           "posts": 72,
@@ -115,7 +115,7 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "25/12/2026 09:03"
+            "syncedAt": "25/12/2026 09:07"
           },
           "instagram": {
             "platform": "instagram",
@@ -124,7 +124,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 142,
-            "views": 15756,
+            "views": 15759,
             "likes": 893,
             "comments": 6,
             "posts": 23,
@@ -185,7 +185,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "25/12/2026 09:04"
+            "syncedAt": "25/12/2026 09:07"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -261,7 +261,7 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "25/12/2026 09:04"
+            "syncedAt": "25/12/2026 09:07"
           }
         }
       },
@@ -307,13 +307,13 @@
       "format": "9:16 Full HD · 30fps",
       "voiceSystem": "Voz Mestre (173 WPM · -14.0 LUFS)",
       "voiceShort": "173 WPM",
-      "videosReady": 15,
-      "totalDurationSec": 1656.2,
-      "queueDone": 15,
+      "videosReady": 16,
+      "totalDurationSec": 1806.0,
+      "queueDone": 16,
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "25/12/2026 às 09:04",
+        "collectedAt": "25/12/2026 às 09:07",
         "totals": {
           "followers": 57,
           "views": 32806,
@@ -391,7 +391,7 @@
                 "url": "https://www.youtube.com/watch?v=LM1KJs5HLVw"
               }
             ],
-            "syncedAt": "25/12/2026 09:04"
+            "syncedAt": "25/12/2026 09:07"
           },
           "instagram": {
             "platform": "instagram",
@@ -461,7 +461,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "25/12/2026 09:04"
+            "syncedAt": "25/12/2026 09:07"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -507,7 +507,7 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "25/12/2026 09:04"
+            "syncedAt": "25/12/2026 09:07"
           }
         }
       },
@@ -564,11 +564,11 @@
       "queueTotal": 21,
       "queueLabel": "14/21 dez (1/dia)",
       "social": {
-        "collectedAt": "25/12/2026 às 09:04",
+        "collectedAt": "25/12/2026 às 09:07",
         "totals": {
-          "followers": 119,
-          "views": 16819,
-          "likes": 694,
+          "followers": 120,
+          "views": 16851,
+          "likes": 695,
           "comments": 6,
           "posts": 27,
           "onlineCount": 3,
@@ -582,7 +582,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 39,
-            "views": 10238,
+            "views": 10242,
             "likes": 304,
             "comments": 4,
             "posts": 13,
@@ -636,13 +636,13 @@
                 "id": "WAOijiULeXk",
                 "title": "O erro invisível do viés da sobrevivência #fatosnalousa #shorts",
                 "publishedAt": "2026-12-24",
-                "views": 989,
+                "views": 993,
                 "likes": 53,
                 "comments": 1,
                 "url": "https://www.youtube.com/watch?v=WAOijiULeXk"
               }
             ],
-            "syncedAt": "25/12/2026 09:04"
+            "syncedAt": "25/12/2026 09:07"
           },
           "instagram": {
             "platform": "instagram",
@@ -650,9 +650,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 78,
-            "views": 6577,
-            "likes": 387,
+            "followers": 79,
+            "views": 6605,
+            "likes": 388,
             "comments": 2,
             "posts": 13,
             "topContent": [
@@ -660,7 +660,7 @@
                 "id": "17894611077468830",
                 "title": "🖍️ O erro invisível do viés da sobrevivência",
                 "publishedAt": "2026-12-24",
-                "views": 2690,
+                "views": 2714,
                 "likes": 178,
                 "comments": 2,
                 "url": "https://www.instagram.com/reel/DhVJ2jaN0Lb/"
@@ -687,7 +687,7 @@
                 "id": "17983592478179305",
                 "title": "🖍️ Regra 80/20: por que poucas ações rendem quase tudo",
                 "publishedAt": "2026-12-18",
-                "views": 313,
+                "views": 315,
                 "likes": 14,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhFtsD6PuVv/"
@@ -712,7 +712,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "25/12/2026 09:04"
+            "syncedAt": "25/12/2026 09:07"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -738,7 +738,7 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "25/12/2026 09:04"
+            "syncedAt": "25/12/2026 09:07"
           }
         }
       },
@@ -795,13 +795,13 @@
       "queueTotal": 90,
       "queueLabel": "5 pastas · 90 clipes",
       "social": {
-        "collectedAt": "25/12/2026 às 09:04",
+        "collectedAt": "25/12/2026 às 09:08",
         "totals": {
           "followers": 7,
           "views": 407,
-          "likes": 33,
+          "likes": 34,
           "comments": 1,
-          "posts": 12,
+          "posts": 13,
           "onlineCount": 3,
           "publicCount": 0
         },
@@ -873,7 +873,7 @@
                 "url": "https://www.youtube.com/watch?v=2b0zBnydVfQ"
               }
             ],
-            "syncedAt": "25/12/2026 09:04"
+            "syncedAt": "25/12/2026 09:07"
           },
           "instagram": {
             "platform": "instagram",
@@ -883,9 +883,9 @@
             "handle": "@poltronanove",
             "followers": 4,
             "views": 41,
-            "likes": 23,
+            "likes": 24,
             "comments": 0,
-            "posts": 5,
+            "posts": 6,
             "topContent": [
               {
                 "id": "18127834720820698",
@@ -931,10 +931,19 @@
                 "likes": 4,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhVKAEBp51O/"
+              },
+              {
+                "id": "18120277853622142",
+                "title": "🎬 Bater ou beijar? A briga mais estranha do filme | Anjos da Lei 2",
+                "publishedAt": "2026-12-25",
+                "views": 0,
+                "likes": 1,
+                "comments": 0,
+                "url": "https://www.instagram.com/reel/DhXvEShv5HT/"
               }
             ],
             "note": "",
-            "syncedAt": "25/12/2026 09:04"
+            "syncedAt": "25/12/2026 09:08"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -960,7 +969,7 @@
                 "url": "https://www.tiktok.com/@poltronanove/video/7722246801461447954"
               }
             ],
-            "syncedAt": "25/12/2026 09:04"
+            "syncedAt": "25/12/2026 09:08"
           }
         }
       },
