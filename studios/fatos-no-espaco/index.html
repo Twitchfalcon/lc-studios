@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+  <!-- seguranca-lc --><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-BD1izy/MIevatugKrLVEfHGd92eR2lyhSarAgfmVslg=' 'sha256-Rb9ub4tKyDUvS0sNUeTLG1H3vUSTWxJGpzNOiXTgEp8='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; frame-src 'self' https://www.youtube-nocookie.com; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests" /><script>/* não deixa outro site exibir esta página dentro de uma moldura */try{if(top!==self&&top.location.origin!==location.origin)throw 0}catch(e){document.documentElement.style.display='none';top.location=self.location.href}</script><!-- seguranca-lc -->
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Fatos no Espaço · LC STUDIOS</title>
+<link rel="icon" type="image/png" href="./assets/avatar.png" />
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#070b16;--sup:#0f1730;--borda:#22305c;--tinta:#f3f6ff;--fraco:#a3b0d2;--laranja:#ff9a3c}
+body{background:var(--bg);color:var(--tinta);font:15px/1.5 'Plus Jakarta Sans',system-ui,sans-serif;padding-bottom:48px}
+.capa{height:clamp(110px,17vw,210px);background:#0a1530 url(./assets/banner.jpg) center/cover}
+main{max-width:1120px;margin:0 auto;padding:0 20px}
+.topo{display:flex;gap:18px;align-items:center;margin:20px 0 28px;flex-wrap:wrap}
+.topo img{width:84px;height:84px;border-radius:50%}
+h1{font:800 38px/1 'Barlow Condensed',sans-serif}
+h2{font:800 25px/1.1 'Barlow Condensed',sans-serif;margin:34px 0 14px}
+.fraco{color:var(--fraco)}
+.links{margin-left:auto;display:flex;gap:10px;flex-wrap:wrap}
+.links a{color:var(--tinta);text-decoration:none;border:1px solid var(--borda);background:var(--sup);border-radius:10px;padding:9px 15px;font-weight:600}
+a:focus-visible,button:focus-visible{outline:3px solid var(--laranja);outline-offset:2px}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+.nums div{background:var(--sup);border:1px solid var(--borda);border-radius:12px;padding:13px 16px}
+.nums strong{display:block;font:800 32px/1.1 'Barlow Condensed',sans-serif;color:var(--laranja)}
+.nums span{color:var(--fraco);font-size:13px}
+.videos{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}
+.video{background:var(--sup);border:1px solid var(--borda);border-radius:14px;overflow:hidden}
+.tela{position:relative;aspect-ratio:9/16;background:#000}
+.tela img,.tela iframe,.tela button{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+.tela button{background:none;cursor:pointer}
+.tela button::after{content:'';position:absolute;left:50%;top:74%;width:64px;height:64px;margin:-32px;border-radius:50%;background:var(--laranja) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M25 19l22 13-22 13z' fill='%23070b16'/%3E%3C/svg%3E")}
+.video p{padding:12px 14px 3px;font-weight:700;line-height:1.35}
+.video small{display:block;padding:0 14px 14px;color:var(--fraco);font-size:13px}
+.fila{list-style:none;border:1px solid var(--borda);border-radius:14px;overflow:hidden}
+.fila li{display:flex;gap:14px;justify-content:space-between;padding:12px 16px;background:var(--sup)}
+.fila li+li{border-top:1px solid var(--borda)}
+.fila span{color:var(--fraco);font-size:13px;white-space:nowrap}
+</style>
+</head>
+<body>
+<div class="capa"></div>
+<main>
+  <div class="topo">
+    <img src="./assets/avatar.png" alt="Logo do Fatos no Espaço" />
+    <div><h1>Fatos no Espaço</h1><div class="fraco">E se…? A resposta em 1 minuto, com imagens em 3D</div></div>
+    <nav class="links" id="links"></nav>
+  </div>
+  <div class="nums" id="nums"></div>
+  <h2>Vídeos</h2><div class="videos" id="videos"></div>
+  <h2>Próximos temas</h2><ul class="fila" id="fila"></ul>
+</main>
+<script>
+// O player só carrega quando a pessoa toca no vídeo: <iframe> do youtube-nocookie
+const cria = (tag, texto, classe) => { const x = document.createElement(tag); if (texto) x.textContent = texto; if (classe) x.className = classe; return x; };
+fetch('./data/studio_data.json?t=' + Date.now()).then((r) => r.json()).then((d) => {
+  const $ = (id) => document.getElementById(id), eps = d.episodes, seg = (s) => Math.round(s) + ' s';
+  d.channel.links.forEach((l) => { const a = cria('a', l.nome); a.href = l.url; a.target = '_blank'; a.rel = 'noopener'; $('links').append(a); });
+  [[eps.filter((e) => e.youtube).length, 'no YouTube'], [eps.filter((e) => !e.youtube).length, 'ainda não postados'], [d.calendar.filter((c) => c.status === 'PENDENTE').length, 'temas na fila']]
+    .forEach(([n, t]) => { const x = cria('div'); x.append(cria('strong', String(n)), cria('span', t)); $('nums').append(x); });
+  eps.forEach((e) => {
+    const c = cria('article', '', 'video'), t = cria('div', '', 'tela'), i = cria('img'); i.src = e.thumb; i.alt = 'Capa: ' + e.title; i.loading = 'lazy'; t.append(i);
+    if (e.youtube) { const b = cria('button'); b.type = 'button'; b.setAttribute('aria-label', 'Assistir: ' + e.title); b.addEventListener('click', () => { const f = cria('iframe'); f.src = e.youtube.embed + '?autoplay=1&rel=0'; f.title = e.title; f.allow = 'autoplay; fullscreen; encrypted-media'; t.replaceChildren(f); }); t.append(b); }
+    c.append(t, cria('p', e.title), cria('small', seg(e.duration_s) + ' · ' + (e.youtube ? 'no YouTube' : 'pronto, ainda não postado'))); $('videos').append(c);
+  });
+  const fila = d.calendar.filter((c) => c.status === 'PENDENTE');
+  fila.forEach((c) => { const l = cria('li'); l.append(cria('strong', c.title), cria('span', 'trilha de ' + c.mood)); $('fila').append(l); });
+  if (!fila.length) $('fila').append(cria('li', 'Nenhum tema na fila.'));
+}).catch(() => { document.getElementById('videos').textContent = 'Não consegui carregar os dados. Atualize a página.'; });
+</script>
+</body>
+</html>

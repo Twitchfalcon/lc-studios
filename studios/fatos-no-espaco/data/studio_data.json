@@ -1,0 +1,88 @@
+{
+ "channel": {
+  "name": "Fatos no Espaço",
+  "links": [
+   {
+    "nome": "YouTube",
+    "url": "https://www.youtube.com/channel/UCpC1aLavKE6PWla11pG0HIA"
+   },
+   {
+    "nome": "Instagram",
+    "url": "https://www.instagram.com/fatosnoespaco/"
+   }
+  ]
+ },
+ "episodes": [
+  {
+   "id": "e-se-a-lua-caisse-na-terra",
+   "title": "E se a Lua caísse na Terra?",
+   "thumb": "./assets/thumbs/e-se-a-lua-caisse-na-terra.jpg",
+   "size_mb": 75.8,
+   "duration_s": 55.2
+  },
+  {
+   "id": "duas-terras-colidem",
+   "title": "E se duas Terras colidissem?",
+   "thumb": "./assets/thumbs/duas-terras-colidem.jpg",
+   "size_mb": 102.0,
+   "duration_s": 55.16,
+   "youtube": {
+    "id": "_AKS0fzf23o",
+    "url": "https://www.youtube.com/watch?v=_AKS0fzf23o",
+    "embed": "https://www.youtube-nocookie.com/embed/_AKS0fzf23o"
+   }
+  }
+ ],
+ "calendar": [
+  {
+   "status": "FEITO",
+   "mood": "impacto",
+   "title": "E se duas Terras colidissem?"
+  },
+  {
+   "status": "PRODUZIDO",
+   "mood": "tensão",
+   "title": "E se a Lua caísse na Terra?"
+  },
+  {
+   "status": "PENDENTE",
+   "mood": "mistério",
+   "title": "E se o Sol virasse um buraco negro?"
+  },
+  {
+   "status": "PENDENTE",
+   "mood": "maravilha",
+   "title": "E se a Terra tivesse anéis como Saturno?"
+  },
+  {
+   "status": "PENDENTE",
+   "mood": "tensão",
+   "title": "E se a Terra parasse de girar?"
+  },
+  {
+   "status": "PENDENTE",
+   "mood": "aventura",
+   "title": "Quanto você pesaria em outros planetas?"
+  },
+  {
+   "status": "PENDENTE",
+   "mood": "impacto",
+   "title": "E se Júpiter chegasse perto da Terra?"
+  },
+  {
+   "status": "PENDENTE",
+   "mood": "mistério",
+   "title": "O que tem no centro da Via Láctea?"
+  },
+  {
+   "status": "PENDENTE",
+   "mood": "maravilha",
+   "title": "O que vai acontecer quando o Sol morrer?"
+  },
+  {
+   "status": "PENDENTE",
+   "mood": "impacto",
+   "title": "E se a Via Láctea batesse em outra galáxia?"
+  }
+ ]
+}

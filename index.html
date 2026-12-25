@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
-  <!-- seguranca-lc --><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-BD1izy/MIevatugKrLVEfHGd92eR2lyhSarAgfmVslg=' 'sha256-1/iaUcvT0y84SCLnX8hWSJOH/+CMz/aMxmroHs5HYkU=' 'unsafe-hashes' 'sha256-4e4LmM59wV1VkMA2oMfxAY5kxl9QMSDYIm6nrBP4WeA=' 'sha256-9BguNPK/YhTJ09m624EVJcSpfg7IJY0Foxf6uqJ0JXM=' 'sha256-DPNTKswH3xviJjdV1M5NZLSFbAiYH/o9zZbg4Dr+FKE=' 'sha256-ImEMFTdZvcDv7KrwRWxbahQub+T7M0IA/qIf6IBf9M8=' 'sha256-Z3JZACXvNNnPiSN3uVG85B70qNclWxcqovn/NE0HrR4=' 'sha256-lBAZy0BwqPP9xJrNSiiwqe4P0wwYaWh9v5mfWr3mIes=' 'sha256-zXx6IguMSsXQszziwWQgERmz6hdtWSAQXoab1KnXO0o='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' https://ntfy.sh; frame-src 'self' https://www.youtube-nocookie.com; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests" /><script>/* não deixa outro site exibir esta página dentro de uma moldura */try{if(top!==self&&top.location.origin!==location.origin)throw 0}catch(e){document.documentElement.style.display='none';top.location=self.location.href}</script><!-- seguranca-lc -->
+  <!-- seguranca-lc --><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-BD1izy/MIevatugKrLVEfHGd92eR2lyhSarAgfmVslg=' 'sha256-G4bSvp135On68KGPhnfJxKXwDClZtlMXKaHfY6XQGdc=' 'unsafe-hashes' 'sha256-4e4LmM59wV1VkMA2oMfxAY5kxl9QMSDYIm6nrBP4WeA=' 'sha256-59g1bc0IahBw4PLmMLLdOSpbZAf8LPINvmYvrOH926U=' 'sha256-9BguNPK/YhTJ09m624EVJcSpfg7IJY0Foxf6uqJ0JXM=' 'sha256-DPNTKswH3xviJjdV1M5NZLSFbAiYH/o9zZbg4Dr+FKE=' 'sha256-ImEMFTdZvcDv7KrwRWxbahQub+T7M0IA/qIf6IBf9M8=' 'sha256-Z3JZACXvNNnPiSN3uVG85B70qNclWxcqovn/NE0HrR4=' 'sha256-lBAZy0BwqPP9xJrNSiiwqe4P0wwYaWh9v5mfWr3mIes=' 'sha256-zXx6IguMSsXQszziwWQgERmz6hdtWSAQXoab1KnXO0o='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' https://ntfy.sh; frame-src 'self' https://www.youtube-nocookie.com; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests" /><script>/* não deixa outro site exibir esta página dentro de uma moldura */try{if(top!==self&&top.location.origin!==location.origin)throw 0}catch(e){document.documentElement.style.display='none';top.location=self.location.href}</script><!-- seguranca-lc -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>LC STUDIOS — Central de Estúdios &amp; Info dos Canais</title>
   <meta name="theme-color" content="#0B0B0F" />
@@ -439,6 +439,7 @@
     .studio-card.c2  { border-top: 3px solid var(--coral); }
     .studio-card.fnl { border-top: 3px solid #1f6feb; }
     .studio-card.cdf { border-top: 3px solid #e53945; }
+    .studio-card.fne { border-top: 3px solid #ff9a3c; }
     .studio-card.future {
       border: 1.5px dashed var(--border-strong);
       background: rgba(17, 17, 22, 0.45);
@@ -863,6 +864,11 @@
         Poltrona Nove
         <span class="tab-pill" id="pillCdfCount">—</span>
       </button>
+      <button class="lc-tab" data-view="fatos-no-espaco">
+        <span class="tab-dot" style="background:#ff9a3c;"></span>
+        Fatos no Espaço
+        <span class="tab-pill" id="pillFneCount">—</span>
+      </button>
     </nav>
 
     <div class="lc-actions">
@@ -932,6 +938,7 @@
                 <option value="fatos-em-papel">Canal: Fatos em Papel</option>
                 <option value="fatosnalousa">Canal: Fatos na Lousa</option>
                 <option value="clipes-de-filmes">Canal: Poltrona Nove</option>
+                <option value="fatos-no-espaco">Canal: Fatos no Espaço</option>
               </select>
               <button id="btnRefreshMetrics" class="lc-btn" data-live-sync style="padding:6px 10px;" onclick="atualizarAgora()">↻ Atualizar</button>
               <span class="sec-hint" id="metricsSyncTime">AUTO-SYNC 30 MIN · 0 TOKENS</span>
@@ -1143,6 +1150,48 @@
                 <button class="lc-btn coral" onclick="switchView('clipes-de-filmes')">Abrir Estúdio →</button>
               </div>
             </article>
+
+            <!-- CARD 5: FATOS NO ESPAÇO -->
+            <article class="studio-card fne">
+              <div class="studio-top">
+                <div class="studio-id">
+                  <img class="studio-avatar" src="./studios/fatos-no-espaco/assets/avatar.png" alt="Fatos no Espaço" />
+                  <div>
+                    <div class="studio-name">Fatos no Espaço</div>
+                    <div class="studio-niche">E se…? · Astronomia em 3D · 9:16</div>
+                  </div>
+                </div>
+                <span class="badge active">Ativo</span>
+              </div>
+
+              <div class="mini-stats">
+                <div class="mini-stat">
+                  <strong id="fneVideos">—</strong>
+                  <span>Vídeos prontos</span>
+                </div>
+                <div class="mini-stat">
+                  <strong id="fneCalendar">—</strong>
+                  <span>Temas feitos</span>
+                </div>
+                <div class="mini-stat">
+                  <strong id="fneVoice">—</strong>
+                  <span>Voz</span>
+                </div>
+              </div>
+
+              <div>
+                <div style="font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);margin-bottom:7px;letter-spacing:0.06em;">ÚLTIMOS VÍDEOS</div>
+                <div class="recent-list" id="fneRecent"></div>
+              </div>
+
+              <div class="studio-foot">
+                <div class="platforms">
+                  <span class="plat-tag">Shorts</span>
+                  <span class="plat-tag">Instagram</span>
+                </div>
+                <button class="lc-btn" style="background:#ff9a3c;color:#09090c;border-color:#ff9a3c;" onclick="switchView('fatos-no-espaco')">Abrir Estúdio →</button>
+              </div>
+            </article>
           </div>
 
           <!-- LC STUDIOS INFO: COMPARATIVE & ANALYTICS -->
@@ -1248,6 +1297,18 @@
         allow="clipboard-write; fullscreen"
       ></iframe>
     </section>
+
+    <!-- VIEW 6: FATOS NO ESPAÇO (ISOLATED STUDIO #5) -->
+    <section class="lc-view" id="view-fatos-no-espaco">
+      <iframe
+        id="frame-fatos-no-espaco"
+        class="studio-frame"
+        data-src="./studios/fatos-no-espaco/index.html"
+        src="about:blank"
+        title="Fatos no Espaço Studio"
+        allow="autoplay; clipboard-write; fullscreen"
+      ></iframe>
+    </section>
   </main>
 
   <!-- Código do botão Atualizar (pedido uma vez por aparelho) -->
@@ -1271,6 +1332,7 @@
       'fatos-em-papel': './studios/fatos-em-papel/index.html',
       'fatosnalousa': './studios/fatosnalousa/index.html',
       'clipes-de-filmes': './studios/clipes-de-filmes/index.html',
+      'fatos-no-espaco': './studios/fatos-no-espaco/index.html',
     };
 
     // Card do Clipes de Filmes: lê os dados do próprio studio (não depende do lc_info.json do bot)
@@ -1627,6 +1689,7 @@
       const c2 = data.channels.find((c) => c.id === 'fatos-em-papel' || c.id === 'canal-2') || {};
       const fnl = data.channels.find((c) => c.id === 'fatosnalousa') || {};
       const pn = data.channels.find((c) => c.id === 'clipes-de-filmes' || c.id === 'poltrona-nove') || {};
+      const fne = data.channels.find((c) => c.id === 'fatos-no-espaco') || {};
 
       const syncMeta = data.autoSync || {};
       document.getElementById('lastUpdated').textContent = syncMeta.enabled
@@ -1638,15 +1701,16 @@
       const pillFnl = document.getElementById('pillFnlCount');
       if (pillFnl) pillFnl.textContent = `${fnl.videosReady ?? 0} vídeo${(fnl.videosReady ?? 0) === 1 ? '' : 's'}`;
 
-      const totalVideos = (ldf.videosReady || 0) + (c2.videosReady || 0) + (fnl.videosReady || 0) + (pn.videosReady || 0);
-      const totalQueue = (ldf.queueTotal || 0) + (c2.queueTotal || 0) + (fnl.queueTotal || 0) + (pn.queueTotal || 0);
-      const totalSec = (ldf.totalDurationSec || 0) + (c2.totalDurationSec || 0) + (fnl.totalDurationSec || 0) + (pn.totalDurationSec || 0);
+      document.getElementById('pillFneCount').textContent = `${fne.videosReady ?? 0} vídeo${(fne.videosReady ?? 0) === 1 ? '' : 's'}`;
+      const totalVideos = (ldf.videosReady || 0) + (c2.videosReady || 0) + (fnl.videosReady || 0) + (pn.videosReady || 0) + (fne.videosReady || 0);
+      const totalQueue = (ldf.queueTotal || 0) + (c2.queueTotal || 0) + (fnl.queueTotal || 0) + (pn.queueTotal || 0) + (fne.queueTotal || 0);
+      const totalSec = (ldf.totalDurationSec || 0) + (c2.totalDurationSec || 0) + (fnl.totalDurationSec || 0) + (pn.totalDurationSec || 0) + (fne.totalDurationSec || 0);
 
       document.getElementById('kpiChannels').textContent = String(data.channels.length);
       document.getElementById('kpiTotalVideos').textContent = String(totalVideos);
-      document.getElementById('kpiVideosBreakdown').textContent = `${ldf.videosReady || 0} LDF · ${c2.videosReady || 0} Papel · ${fnl.videosReady || 0} Lousa · ${pn.videosReady || 0} Poltrona`;
+      document.getElementById('kpiVideosBreakdown').textContent = `${ldf.videosReady || 0} LDF · ${c2.videosReady || 0} Papel · ${fnl.videosReady || 0} Lousa · ${pn.videosReady || 0} Poltrona · ${fne.videosReady || 0} Espaço`;
       document.getElementById('kpiTotalQueue').textContent = String(totalQueue);
-      document.getElementById('kpiQueueBreakdown').textContent = `${ldf.queueDone || 0}/${ldf.queueTotal || 0} LDF + ${c2.queueTotal || 0} Papel + ${fnl.queueTotal || 0} Lousa + ${pn.videosReady || 0} Poltrona`;
+      document.getElementById('kpiQueueBreakdown').textContent = `${ldf.queueDone || 0}/${ldf.queueTotal || 0} LDF + ${c2.queueTotal || 0} Papel + ${fnl.queueTotal || 0} Lousa + ${pn.videosReady || 0} Poltrona + ${fne.queueTotal || 0} Espaço`;
       document.getElementById('kpiTotalDuration').textContent = fmtDuration(totalSec);
 
       const sel = document.getElementById('metricsChannelSelect');
@@ -1687,6 +1751,17 @@
           </div>
         `).join('') || '<div class="recent-item"><span class="r-title">Nenhum episódio listado</span></div>';
       }
+
+      // Card 5 — Fatos no Espaço
+      document.getElementById('fneVideos').textContent = String(fne.videosReady || 0);
+      document.getElementById('fneCalendar').textContent = `${fne.queueDone || 0}/${fne.queueTotal || 0}`;
+      document.getElementById('fneVoice').textContent = fne.voiceShort || 'Gemini';
+      document.getElementById('fneRecent').innerHTML = (fne.recentEpisodes || []).slice(0, 3).map((ep) => `
+        <div class="recent-item">
+          <span class="r-title">${esc(ep.title)}</span>
+          <span class="r-meta">${fmtDuration(ep.duration)} · ${esc(ep.qualityBadge || '')}</span>
+        </div>
+      `).join('') || '<div class="recent-item"><span class="r-title">Nenhum vídeo listado</span></div>';
 
       // Comparative Table
       document.getElementById('channelsTableBody').innerHTML = data.channels.map((ch) => `
@@ -1740,7 +1815,7 @@
     // Respect URL hash (#linhas-de-fronteira, #fatos-em-papel, #fatosnalousa, #clipes-de-filmes, #poltrona-nove, #info)
     const rawHash = (location.hash || '').replace(/^#/, '');
     const initHash = rawHash === 'canal-2' ? 'fatos-em-papel' : (rawHash === 'poltrona-nove' ? 'clipes-de-filmes' : rawHash);
-    if (['info', 'linhas-de-fronteira', 'fatos-em-papel', 'fatosnalousa', 'clipes-de-filmes'].includes(initHash)) {
+    if (['info', 'linhas-de-fronteira', 'fatos-em-papel', 'fatosnalousa', 'clipes-de-filmes', 'fatos-no-espaco'].includes(initHash)) {
       switchView(initHash);
     }
 
