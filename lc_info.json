@@ -1,25 +1,23 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-25T08:50:21",
-  "updatedAtLabel": "25/12/2026 às 08:50",
+  "updatedAt": "2026-12-25T09:04:39",
+  "updatedAtLabel": "25/12/2026 às 09:04",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-25T09:19:19",
-    "nextSyncLabel": "09:19",
-    "lastTrigger": "agendado",
-    "onDemand": true
+    "nextSyncAt": "2026-12-25T09:34:39",
+    "nextSyncLabel": "09:34"
   },
   "infra": {
     "supabaseRef": "conectado",
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 78053,
-    "followers": 374,
-    "likes": 3458,
+    "views": 76685,
+    "followers": 379,
+    "likes": 3381,
     "comments": 33,
     "onlineApis": 12
   },
@@ -39,13 +37,13 @@
       "queueLabel": "40/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "25/12/2026 às 08:49",
+        "collectedAt": "25/12/2026 às 09:04",
         "totals": {
           "followers": 196,
-          "views": 28112,
-          "likes": 1451,
+          "views": 26653,
+          "likes": 1359,
           "comments": 13,
-          "posts": 70,
+          "posts": 72,
           "onlineCount": 3,
           "publicCount": 0
         },
@@ -60,7 +58,7 @@
             "views": 9237,
             "likes": 324,
             "comments": 1,
-            "posts": 39,
+            "posts": 40,
             "topContent": [
               {
                 "id": "cwMkwpzrxNY",
@@ -117,8 +115,7 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "25/12/2026 08:49",
-            "apiOkAt": "2026-12-25T08:49:56"
+            "syncedAt": "25/12/2026 09:03"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,10 +124,10 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 142,
-            "views": 17215,
-            "likes": 985,
+            "views": 15756,
+            "likes": 893,
             "comments": 6,
-            "posts": 22,
+            "posts": 23,
             "topContent": [
               {
                 "id": "17977749147194086",
@@ -140,15 +137,6 @@
                 "likes": 112,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhNbderS8Zr/"
-              },
-              {
-                "id": "18197380183395122",
-                "title": "📍 No início do século XIII, as estepes da Mongólia eram fragmentadas por tribos nômades em",
-                "publishedAt": "2026-12-05",
-                "views": 1460,
-                "likes": 93,
-                "comments": 0,
-                "url": "https://www.instagram.com/reel/DgjSPnuBRZR/"
               },
               {
                 "id": "18114841190653230",
@@ -185,18 +173,19 @@
                 "likes": 62,
                 "comments": 4,
                 "url": "https://www.instagram.com/reel/Dg2o1bePidh/"
+              },
+              {
+                "id": "18199685785404563",
+                "title": "🗺️ 1. Guerra do Peloponeso (431-404 a.C.)",
+                "publishedAt": "2026-12-24",
+                "views": 1304,
+                "likes": 80,
+                "comments": 1,
+                "url": "https://www.instagram.com/reel/DhVJ4FJuHgJ/"
               }
             ],
             "note": "",
-            "syncedAt": "25/12/2026 08:49",
-            "apiOkAt": "2026-12-25T08:49:56",
-            "publicCheck": {
-              "followers": 120,
-              "likes": null,
-              "posts": 22,
-              "views": null,
-              "checkedAt": "25/12/2026 08:50"
-            }
+            "syncedAt": "25/12/2026 09:04"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -272,15 +261,7 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "25/12/2026 08:49",
-            "apiOkAt": "2026-12-25T08:49:56",
-            "publicCheck": {
-              "followers": 16,
-              "likes": 142,
-              "posts": 9,
-              "views": null,
-              "checkedAt": "25/12/2026 08:50"
-            }
+            "syncedAt": "25/12/2026 09:04"
           }
         }
       },
@@ -332,13 +313,13 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "25/12/2026 às 08:49",
+        "collectedAt": "25/12/2026 às 09:04",
         "totals": {
           "followers": 57,
           "views": 32806,
           "likes": 1295,
           "comments": 13,
-          "posts": 33,
+          "posts": 35,
           "onlineCount": 3,
           "publicCount": 0
         },
@@ -353,7 +334,7 @@
             "views": 20639,
             "likes": 488,
             "comments": 8,
-            "posts": 15,
+            "posts": 16,
             "topContent": [
               {
                 "id": "s8Upoo8gkQw",
@@ -410,8 +391,7 @@
                 "url": "https://www.youtube.com/watch?v=LM1KJs5HLVw"
               }
             ],
-            "syncedAt": "25/12/2026 08:49",
-            "apiOkAt": "2026-12-25T08:49:56"
+            "syncedAt": "25/12/2026 09:04"
           },
           "instagram": {
             "platform": "instagram",
@@ -423,7 +403,7 @@
             "views": 11241,
             "likes": 764,
             "comments": 2,
-            "posts": 15,
+            "posts": 16,
             "topContent": [
               {
                 "id": "18100556888134496",
@@ -481,15 +461,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "25/12/2026 08:49",
-            "apiOkAt": "2026-12-25T08:49:56",
-            "publicCheck": {
-              "followers": 6,
-              "likes": null,
-              "posts": 15,
-              "views": null,
-              "checkedAt": "25/12/2026 08:50"
-            }
+            "syncedAt": "25/12/2026 09:04"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -535,15 +507,7 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "25/12/2026 08:49",
-            "apiOkAt": "2026-12-25T08:49:56",
-            "publicCheck": {
-              "followers": 2,
-              "likes": 43,
-              "posts": 3,
-              "views": null,
-              "checkedAt": "25/12/2026 08:50"
-            }
+            "syncedAt": "25/12/2026 09:04"
           }
         }
       },
@@ -600,13 +564,13 @@
       "queueTotal": 21,
       "queueLabel": "14/21 dez (1/dia)",
       "social": {
-        "collectedAt": "25/12/2026 às 08:49",
+        "collectedAt": "25/12/2026 às 09:04",
         "totals": {
-          "followers": 114,
-          "views": 16728,
-          "likes": 679,
+          "followers": 119,
+          "views": 16819,
+          "likes": 694,
           "comments": 6,
-          "posts": 25,
+          "posts": 27,
           "onlineCount": 3,
           "publicCount": 0
         },
@@ -618,10 +582,10 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 39,
-            "views": 10233,
-            "likes": 302,
+            "views": 10238,
+            "likes": 304,
             "comments": 4,
-            "posts": 12,
+            "posts": 13,
             "topContent": [
               {
                 "id": "zCBhk4SPGaQ",
@@ -672,14 +636,13 @@
                 "id": "WAOijiULeXk",
                 "title": "O erro invisível do viés da sobrevivência #fatosnalousa #shorts",
                 "publishedAt": "2026-12-24",
-                "views": 984,
-                "likes": 51,
+                "views": 989,
+                "likes": 53,
                 "comments": 1,
                 "url": "https://www.youtube.com/watch?v=WAOijiULeXk"
               }
             ],
-            "syncedAt": "25/12/2026 08:49",
-            "apiOkAt": "2026-12-25T08:49:56"
+            "syncedAt": "25/12/2026 09:04"
           },
           "instagram": {
             "platform": "instagram",
@@ -687,18 +650,18 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 73,
-            "views": 6491,
-            "likes": 374,
+            "followers": 78,
+            "views": 6577,
+            "likes": 387,
             "comments": 2,
-            "posts": 12,
+            "posts": 13,
             "topContent": [
               {
                 "id": "17894611077468830",
                 "title": "🖍️ O erro invisível do viés da sobrevivência",
                 "publishedAt": "2026-12-24",
-                "views": 2627,
-                "likes": 167,
+                "views": 2690,
+                "likes": 178,
                 "comments": 2,
                 "url": "https://www.instagram.com/reel/DhVJ2jaN0Lb/"
               },
@@ -706,7 +669,7 @@
                 "id": "18139125103783183",
                 "title": "🖍️ Por que ter 20 opções paralisa você?",
                 "publishedAt": "2026-12-19",
-                "views": 1261,
+                "views": 1264,
                 "likes": 51,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhIR1q1NHDS/"
@@ -715,7 +678,7 @@
                 "id": "17892502455624499",
                 "title": "🖍️ Quanto vale melhorar 1% ao dia em 1 ano?",
                 "publishedAt": "2026-12-21",
-                "views": 1259,
+                "views": 1261,
                 "likes": 64,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhNbcNeT4TN/"
@@ -724,7 +687,7 @@
                 "id": "17983592478179305",
                 "title": "🖍️ Regra 80/20: por que poucas ações rendem quase tudo",
                 "publishedAt": "2026-12-18",
-                "views": 310,
+                "views": 313,
                 "likes": 14,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhFtsD6PuVv/"
@@ -733,8 +696,8 @@
                 "id": "18042464723854915",
                 "title": "🖍️ Como aprender qualquer tema em 4 passos (Técnica Feynman)",
                 "publishedAt": "2026-12-20",
-                "views": 200,
-                "likes": 11,
+                "views": 203,
+                "likes": 12,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhK3IcGSRC3/"
               },
@@ -742,15 +705,14 @@
                 "id": "17919209628515243",
                 "title": "📍 Já reparou que, quando você era criança, um ano parecia durar uma eternidade — e hoje de",
                 "publishedAt": "2026-12-13",
-                "views": 181,
+                "views": 182,
                 "likes": 14,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dg5HnhqhQed/"
               }
             ],
             "note": "",
-            "syncedAt": "25/12/2026 08:49",
-            "apiOkAt": "2026-12-25T08:49:56"
+            "syncedAt": "25/12/2026 09:04"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -776,8 +738,7 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "25/12/2026 08:49",
-            "apiOkAt": "2026-12-25T08:49:56"
+            "syncedAt": "25/12/2026 09:04"
           }
         }
       },
@@ -834,13 +795,13 @@
       "queueTotal": 90,
       "queueLabel": "5 pastas · 90 clipes",
       "social": {
-        "collectedAt": "25/12/2026 às 08:49",
+        "collectedAt": "25/12/2026 às 09:04",
         "totals": {
           "followers": 7,
           "views": 407,
           "likes": 33,
           "comments": 1,
-          "posts": 11,
+          "posts": 12,
           "onlineCount": 3,
           "publicCount": 0
         },
@@ -855,7 +816,7 @@
             "views": 365,
             "likes": 9,
             "comments": 0,
-            "posts": 5,
+            "posts": 6,
             "topContent": [
               {
                 "id": "pjQu1q5NYLs",
@@ -874,6 +835,15 @@
                 "likes": 0,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=q15PDI8vcVc"
+              },
+              {
+                "id": "f__kF-RrjQA",
+                "title": "Bater ou beijar? A briga mais estranha do filme | Anjos da Lei 2 #shorts #anjosdalei2 #comedia",
+                "publishedAt": "2026-12-25",
+                "views": 0,
+                "likes": 0,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=f__kF-RrjQA"
               },
               {
                 "id": "7HRAlFx2WcQ",
@@ -903,8 +873,7 @@
                 "url": "https://www.youtube.com/watch?v=2b0zBnydVfQ"
               }
             ],
-            "syncedAt": "25/12/2026 08:49",
-            "apiOkAt": "2026-12-25T08:49:56"
+            "syncedAt": "25/12/2026 09:04"
           },
           "instagram": {
             "platform": "instagram",
@@ -965,8 +934,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "25/12/2026 08:49",
-            "apiOkAt": "2026-12-25T08:49:56"
+            "syncedAt": "25/12/2026 09:04"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -992,8 +960,7 @@
                 "url": "https://www.tiktok.com/@poltronanove/video/7722246801461447954"
               }
             ],
-            "syncedAt": "25/12/2026 08:49",
-            "apiOkAt": "2026-12-25T08:49:56"
+            "syncedAt": "25/12/2026 09:04"
           }
         }
       },
