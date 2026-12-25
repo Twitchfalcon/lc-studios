@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-25T09:20:32",
-  "updatedAtLabel": "25/12/2026 às 09:20",
+  "updatedAt": "2026-12-25T09:50:19",
+  "updatedAtLabel": "25/12/2026 às 09:50",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-25T09:49:49",
-    "nextSyncLabel": "09:49",
+    "nextSyncAt": "2026-12-25T10:19:19",
+    "nextSyncLabel": "10:19",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 76841,
-    "followers": 385,
-    "likes": 3411,
+    "views": 77511,
+    "followers": 389,
+    "likes": 3431,
     "comments": 33,
     "onlineApis": 12
   },
@@ -39,11 +39,11 @@
       "queueLabel": "40/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "25/12/2026 às 09:19",
+        "collectedAt": "25/12/2026 às 09:49",
         "totals": {
           "followers": 196,
-          "views": 26677,
-          "likes": 1367,
+          "views": 26796,
+          "likes": 1371,
           "comments": 13,
           "posts": 72,
           "onlineCount": 3,
@@ -56,9 +56,9 @@
             "statusLabel": "API Online",
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
-            "followers": 38,
-            "views": 9244,
-            "likes": 324,
+            "followers": 39,
+            "views": 9257,
+            "likes": 325,
             "comments": 1,
             "posts": 40,
             "topContent": [
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "25/12/2026 09:19",
-            "apiOkAt": "2026-12-25T09:20:06"
+            "syncedAt": "25/12/2026 09:49",
+            "apiOkAt": "2026-12-25T09:49:54"
           },
           "instagram": {
             "platform": "instagram",
@@ -126,9 +126,9 @@
             "statusLabel": "API Online",
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
-            "followers": 142,
-            "views": 15773,
-            "likes": 901,
+            "followers": 141,
+            "views": 15879,
+            "likes": 904,
             "comments": 6,
             "posts": 23,
             "topContent": [
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "25/12/2026 09:19",
-            "apiOkAt": "2026-12-25T09:20:06",
+            "syncedAt": "25/12/2026 09:49",
+            "apiOkAt": "2026-12-25T09:49:54",
             "publicCheck": {
               "followers": 120,
               "likes": null,
               "posts": 23,
               "views": null,
-              "checkedAt": "25/12/2026 09:20"
+              "checkedAt": "25/12/2026 09:50"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "25/12/2026 09:19",
-            "apiOkAt": "2026-12-25T09:20:06",
+            "syncedAt": "25/12/2026 09:49",
+            "apiOkAt": "2026-12-25T09:49:54",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "25/12/2026 09:20"
+              "checkedAt": "25/12/2026 09:50"
             }
           }
         }
@@ -332,11 +332,11 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "25/12/2026 às 09:19",
+        "collectedAt": "25/12/2026 às 09:49",
         "totals": {
-          "followers": 57,
-          "views": 32833,
-          "likes": 1301,
+          "followers": 59,
+          "views": 33056,
+          "likes": 1309,
           "comments": 13,
           "posts": 35,
           "onlineCount": 3,
@@ -349,9 +349,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
-            "followers": 49,
-            "views": 20661,
-            "likes": 488,
+            "followers": 51,
+            "views": 20777,
+            "likes": 495,
             "comments": 8,
             "posts": 16,
             "topContent": [
@@ -410,8 +410,8 @@
                 "url": "https://www.youtube.com/watch?v=LM1KJs5HLVw"
               }
             ],
-            "syncedAt": "25/12/2026 09:19",
-            "apiOkAt": "2026-12-25T09:20:06"
+            "syncedAt": "25/12/2026 09:49",
+            "apiOkAt": "2026-12-25T09:49:54"
           },
           "instagram": {
             "platform": "instagram",
@@ -420,8 +420,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 6,
-            "views": 11246,
-            "likes": 770,
+            "views": 11353,
+            "likes": 771,
             "comments": 2,
             "posts": 16,
             "topContent": [
@@ -447,7 +447,7 @@
                 "id": "18134510926854712",
                 "title": "📄 Por que o pão endurece ainda mais rápido na geladeira?",
                 "publishedAt": "2026-12-16",
-                "views": 1406,
+                "views": 1407,
                 "likes": 88,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhAjl_9zDku/"
@@ -481,14 +481,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "25/12/2026 09:19",
-            "apiOkAt": "2026-12-25T09:20:06",
+            "syncedAt": "25/12/2026 09:49",
+            "apiOkAt": "2026-12-25T09:49:54",
             "publicCheck": {
               "followers": 6,
               "likes": null,
               "posts": 16,
               "views": null,
-              "checkedAt": "25/12/2026 09:20"
+              "checkedAt": "25/12/2026 09:50"
             }
           },
           "tiktok": {
@@ -535,14 +535,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "25/12/2026 09:19",
-            "apiOkAt": "2026-12-25T09:20:06",
+            "syncedAt": "25/12/2026 09:49",
+            "apiOkAt": "2026-12-25T09:49:54",
             "publicCheck": {
               "followers": 2,
               "likes": 43,
               "posts": 3,
               "views": null,
-              "checkedAt": "25/12/2026 09:20"
+              "checkedAt": "25/12/2026 09:50"
             }
           }
         }
@@ -600,11 +600,11 @@
       "queueTotal": 21,
       "queueLabel": "14/21 dez (1/dia)",
       "social": {
-        "collectedAt": "25/12/2026 às 09:19",
+        "collectedAt": "25/12/2026 às 09:49",
         "totals": {
-          "followers": 125,
-          "views": 16921,
-          "likes": 705,
+          "followers": 127,
+          "views": 17151,
+          "likes": 710,
           "comments": 6,
           "posts": 27,
           "onlineCount": 3,
@@ -618,8 +618,8 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 41,
-            "views": 10261,
-            "likes": 305,
+            "views": 10290,
+            "likes": 306,
             "comments": 4,
             "posts": 13,
             "topContent": [
@@ -672,14 +672,14 @@
                 "id": "WAOijiULeXk",
                 "title": "O erro invisível do viés da sobrevivência #fatosnalousa #shorts",
                 "publishedAt": "2026-12-24",
-                "views": 1004,
-                "likes": 54,
+                "views": 1033,
+                "likes": 55,
                 "comments": 1,
                 "url": "https://www.youtube.com/watch?v=WAOijiULeXk"
               }
             ],
-            "syncedAt": "25/12/2026 09:19",
-            "apiOkAt": "2026-12-25T09:20:06"
+            "syncedAt": "25/12/2026 09:49",
+            "apiOkAt": "2026-12-25T09:49:54"
           },
           "instagram": {
             "platform": "instagram",
@@ -687,9 +687,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 82,
-            "views": 6656,
-            "likes": 397,
+            "followers": 84,
+            "views": 6857,
+            "likes": 401,
             "comments": 2,
             "posts": 13,
             "topContent": [
@@ -697,8 +697,8 @@
                 "id": "17894611077468830",
                 "title": "🖍️ O erro invisível do viés da sobrevivência",
                 "publishedAt": "2026-12-24",
-                "views": 2758,
-                "likes": 183,
+                "views": 2868,
+                "likes": 186,
                 "comments": 2,
                 "url": "https://www.instagram.com/reel/DhVJ2jaN0Lb/"
               },
@@ -742,15 +742,15 @@
                 "id": "17919209628515243",
                 "title": "📍 Já reparou que, quando você era criança, um ano parecia durar uma eternidade — e hoje de",
                 "publishedAt": "2026-12-13",
-                "views": 182,
+                "views": 183,
                 "likes": 14,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dg5HnhqhQed/"
               }
             ],
             "note": "",
-            "syncedAt": "25/12/2026 09:19",
-            "apiOkAt": "2026-12-25T09:20:06"
+            "syncedAt": "25/12/2026 09:49",
+            "apiOkAt": "2026-12-25T09:49:54"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -776,8 +776,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "25/12/2026 09:19",
-            "apiOkAt": "2026-12-25T09:20:06"
+            "syncedAt": "25/12/2026 09:49",
+            "apiOkAt": "2026-12-25T09:49:54"
           }
         }
       },
@@ -834,11 +834,11 @@
       "queueTotal": 90,
       "queueLabel": "5 pastas · 90 clipes",
       "social": {
-        "collectedAt": "25/12/2026 às 09:20",
+        "collectedAt": "25/12/2026 às 09:49",
         "totals": {
           "followers": 7,
-          "views": 410,
-          "likes": 38,
+          "views": 508,
+          "likes": 41,
           "comments": 1,
           "posts": 13,
           "onlineCount": 3,
@@ -912,8 +912,8 @@
                 "url": "https://www.youtube.com/watch?v=2b0zBnydVfQ"
               }
             ],
-            "syncedAt": "25/12/2026 09:19",
-            "apiOkAt": "2026-12-25T09:20:06"
+            "syncedAt": "25/12/2026 09:49",
+            "apiOkAt": "2026-12-25T09:49:54"
           },
           "instagram": {
             "platform": "instagram",
@@ -922,11 +922,20 @@
             "accountName": "Poltrona Nove",
             "handle": "@poltronanove",
             "followers": 4,
-            "views": 44,
-            "likes": 28,
+            "views": 142,
+            "likes": 31,
             "comments": 0,
             "posts": 6,
             "topContent": [
+              {
+                "id": "18120277853622142",
+                "title": "🎬 Bater ou beijar? A briga mais estranha do filme | Anjos da Lei 2",
+                "publishedAt": "2026-12-25",
+                "views": 99,
+                "likes": 6,
+                "comments": 0,
+                "url": "https://www.instagram.com/reel/DhXvEShv5HT/"
+              },
               {
                 "id": "18127834720820698",
                 "title": "🎬 Ele pegou a filha do capitão | Anjos da Lei 2",
@@ -964,27 +973,18 @@
                 "url": "https://www.instagram.com/reel/DhSuoZ0hAlM/"
               },
               {
-                "id": "18120277853622142",
-                "title": "🎬 Bater ou beijar? A briga mais estranha do filme | Anjos da Lei 2",
-                "publishedAt": "2026-12-25",
-                "views": 6,
-                "likes": 3,
-                "comments": 0,
-                "url": "https://www.instagram.com/reel/DhXvEShv5HT/"
-              },
-              {
                 "id": "18688979200016320",
                 "title": "🎬 Ele achou o defeito da amante e virou o jogo",
                 "publishedAt": "2026-12-24",
-                "views": null,
+                "views": 5,
                 "likes": 5,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhVKAEBp51O/"
               }
             ],
             "note": "",
-            "syncedAt": "25/12/2026 09:20",
-            "apiOkAt": "2026-12-25T09:20:06"
+            "syncedAt": "25/12/2026 09:49",
+            "apiOkAt": "2026-12-25T09:49:54"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -1010,8 +1010,8 @@
                 "url": "https://www.tiktok.com/@poltronanove/video/7722246801461447954"
               }
             ],
-            "syncedAt": "25/12/2026 09:20",
-            "apiOkAt": "2026-12-25T09:20:06"
+            "syncedAt": "25/12/2026 09:49",
+            "apiOkAt": "2026-12-25T09:49:54"
           }
         }
       },
