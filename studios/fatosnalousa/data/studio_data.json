@@ -1443,20 +1443,38 @@
     {
       "id": "fnl-14",
       "date": "26/12/2026",
-      "pillar": "Números & Lógica",
-      "topic": "Por que a fila do lado no mercado quase sempre anda mais rápido",
-      "ytTitle": "A matemática da fila mais rápida",
-      "diagram": "3 filas paralelas com probabilidade de 2/3 de uma das outras ganhar",
-      "status": "PENDENTE"
+      "pillar": "Como Funciona",
+      "topic": "Efeito Cobra: o prêmio pelos ratos de Hanói (1902) que piorou a praga",
+      "ytTitle": "O prêmio por ratos que piorou a praga (Efeito Cobra)",
+      "diagram": "Hanói 1902: prêmio por rabo → ratos sem rabo no esgoto → 3 associações de metas mal feitas",
+      "status": "PENDENTE",
+      "slug": "efeito-cobra",
+      "words": 371,
+      "duration_est": "2:08",
+      "hooks": [
+        "O governo pagou por cada rabo de rato entregue, e a cidade encheu de ratos vivos sem rabo.",
+        "O erro de 1902 que explica por que metas mal feitas pioram o problema.",
+        "Ratos correndo sem rabo na rua: a falha genial que virou lição de economia."
+      ],
+      "script": "Hanói, Vietnã, mil novecentos e dois. A cidade está tomada por ratos. O governo colonial francês cria uma solução que parece infalível: pagar dinheiro por cada rabo de rato entregue.\n\nA ideia era simples. Para não empilhar carcaças, bastava trazer o rabo como prova de que o rato foi morto.\n\nA conclusão óbvia foi comemorar. Em poucas semanas, milhares de rabos começaram a chegar todos os dias. O plano parecia um sucesso absoluto.\n\nAté que os fiscais repararam numa cena bizarra pelas ruas. Ratos vivos, saudáveis, correndo pela cidade inteira sem rabo.\n\nOs caçadores perceberam rápido uma falha gigante na regra. Se matassem o rato, o dinheiro acabava. Se cortassem só o rabo e soltassem o bicho vivo no esgoto, ele continuava procriando e gerando novos rabos para pagar no mês seguinte. Houve até quem começasse a criar ratos em casa para vender o rabo ao governo.\n\nO caso, documentado pelo historiador Michael Vann, virou um clássico mundial. E em dois mil e um, o economista alemão Horst Siebert batizou esse tipo de armadilha com outro nome famoso, inspirado na velha história das cobras na Índia.\n\nEsse erro tem nome. Efeito cobra. É quando um prêmio ou uma meta mal desenhada faz as pessoas ganharem dinheiro piorando justamente o problema que você queria resolver.\n\nE ele aparece em todo lugar.\n\nVocê vê uma empresa que paga bônus por quantidade de atendimentos resolvidos, e a equipe começa a encerrar chamados sem resolver só para inflar o número no fim do mês.\n\nVocê vê um trabalho que mede valor apenas pelas horas sentado na cadeira, e o pessoal aprende a esticar tarefas simples até o final do expediente.\n\nVocê abre uma rede social que premia cliques e tempo de tela, e o algoritmo começa a empurrar brigas e revolta porque raiva segura mais atenção do que calma.\n\nEntão, sempre que criarem uma meta ou uma recompensa, faça a pergunta de Hanói. Se alguém quiser vencer essa regra do jeito mais fácil, qual comportamento ela vai incentivar?\n\nMuitas vezes, o problema não são as pessoas. É o prêmio que está apontando para o lado errado.\n\nSe você curte descobrir os erros escondidos nas regras do mundo, segue o Fatos na Lousa. Amanhã tem mais."
     },
     {
       "id": "fnl-15",
       "date": "27/12/2026",
       "pillar": "Mente & Psicologia",
-      "topic": "Efeito Dunning-Kruger: por que quem sabe pouco acha que sabe tudo",
+      "topic": "Efeito Dunning-Kruger: o assaltante do suco de limão e a falsa confiança",
       "ytTitle": "A curva da falsa confiança (Dunning-Kruger)",
-      "diagram": "Curva na lousa: Pico da Confiança → Vale da Realidade → Subida da Experiência",
-      "status": "PENDENTE"
+      "diagram": "McArthur Wheeler (1995) → 12º percentil achando 62º (Cornell 1999) → 3 associações do dia a dia",
+      "status": "PENDENTE",
+      "slug": "efeito-dunning-kruger",
+      "words": 377,
+      "duration_est": "2:10",
+      "hooks": [
+        "O homem que passou suco de limão no rosto para ficar invisível para as câmeras.",
+        "O mesmo erro do assaltante do suco de limão acontece na sua cabeça todo dia.",
+        "Quanto menos você sabe de um assunto, mais fácil ele parece."
+      ],
+      "script": "Pittsburgh, Estados Unidos, mil novecentos e noventa e cinco. Um homem chamado McArthur Wheeler assalta dois bancos à luz do dia, sem máscara, sorrindo para as câmeras.\n\nHoras depois, a polícia mostra a gravação para ele. Wheeler fica chocado e solta a frase: mas eu passei suco de limão no rosto!\n\nEle sabia que suco de limão vira tinta invisível no papel. Conclusão natural na cabeça dele: vai me deixar invisível para a câmera.\n\nParece só uma história maluca. Foi aí que esse caso chamou a atenção de dois psicólogos da Universidade Cornell, Justin Kruger e David Dunning.\n\nEm mil novecentos e noventa e nove, eles fizeram uma pergunta simples. Quem sabe menos consegue perceber o tamanho do próprio erro?\n\nEles testaram universitários em lógica, gramática e humor, e pediram que cada um chutasse a própria posição na turma.\n\nO resultado chamou atenção. Quem ficou entre os piores, na faixa dos doze por cento mais baixos, achava que tinha superado sessenta e dois por cento da sala.\n\nIsso acontece porque o conhecimento necessário para acertar uma resposta é o mesmo conhecimento necessário para enxergar que você errou.\n\nQuem domina pouco um assunto tem um problema duplo. Erra muito, e ainda não tem mapa mental para perceber o erro. Já quem estuda a fundo enxerga toda a complexidade e costuma até subestimar o próprio nível.\n\nEsse erro tem nome. Efeito Dunning-Kruger. É quando saber pouco esconde de você o tamanho do que ainda falta aprender.\n\nE ele aparece em todo lugar.\n\nVocê vê alguém que leu um resumo de cinco minutos na internet discutindo com certeza absoluta contra quem estuda o tema há vinte anos.\n\nVocê vê um motorista recém-habilitado achando que já domina a estrada, justamente antes do primeiro susto sério.\n\nVocê escuta alguém olhar o trabalho de outra área e dizer que faz em dez minutos, até tentar fazer e descobrir cinquenta detalhes invisíveis.\n\nEntão, sempre que um assunto parecer fácil demais logo de cara, faça a pergunta de Dunning e Kruger. Eu dominei isso, ou ainda sei pouco demais para enxergar o que falta?\n\nMuitas vezes, a dúvida é o primeiro sinal de que você começou a aprender.\n\nSe você curte descobrir os erros escondidos na mente, segue o Fatos na Lousa. Amanhã tem mais."
     },
     {
       "id": "fnl-16",
@@ -1464,26 +1482,53 @@
       "pillar": "Como Funciona",
       "topic": "Efeito Chamariz: por que existe a pipoca média quase no preço da grande",
       "ytTitle": "O truque da pipoca média no cinema",
-      "diagram": "3 baldes (P=15, M=26, G=28) com seta vermelha mostrando a âncora de preço",
-      "status": "PENDENTE"
+      "diagram": "3 baldes (P=15, M=26, G=28) + teste The Economist no MIT (84% vs 32%) + 3 associações",
+      "status": "PENDENTE",
+      "slug": "efeito-chamariz",
+      "words": 445,
+      "duration_est": "2:34",
+      "hooks": [
+        "Por que existe uma opção na tabela que ninguém compra, mas faz a empresa faturar muito mais?",
+        "Ele apagou uma opção que teve zero votos, e as vendas despencaram.",
+        "O truque escondido na opção do meio que faz você gastar mais achando que ganhou."
+      ],
+      "script": "Cinema cheio. Você olha para o balcão de pipoca. Pequena por quinze reais. Média por vinte e seis. Grande por vinte e oito. E a pergunta é simples: por que alguém colocaria a média quase no mesmo preço da grande?\n\nA conclusão óbvia é achar que o cinema errou a conta. Quem pagaria vinte e seis na média se, por dois reais a mais, leva um balde gigante?\n\nSó que ninguém errou. Aquela pipoca média nunca foi feita para você comprar. Ela foi colocada ali para empurrar você para a grande.\n\nO professor do MIT Dan Ariely provou isso num teste famoso com cem alunos usando uma tabela real da revista The Economist. Havia três planos: só digital por cinquenta e nove dólares, só impressa por cento e vinte e cinco, e impressa mais digital pelo mesmo preço, cento e vinte e cinco.\n\nZero alunos pegaram a opção do meio. Oitenta e quatro por cento compraram o pacote mais caro.\n\nDepois, Ariely apagou a opção do meio que ninguém tinha escolhido. O jogo virou inteiro. Sessenta e oito por cento ficaram com o plano barato, e só trinta e dois por cento pagaram o pacote completo.\n\nA opção que teve zero votos era a peça mais lucrativa da tabela. Sem ela, você compara o barato com o caro e trava. Com ela ali, o cérebro compara as duas opções caras e sente que levou uma vantagem gigante.\n\nEsse mecanismo já tinha sido provado em mil novecentos e oitenta e dois por Joel Huber, John Payne e Christopher Puto.\n\nEsse truque tem nome. Efeito chamariz. É quando colocam uma terceira opção feita para perder, só para empurrar você para o item mais caro.\n\nE ele aparece em todo lugar.\n\nVocê abre os planos de um aplicativo ou de celular e o plano do meio custa quase igual ao completo, com um limite irritante que joga o seu dedo para o topo.\n\nVocê pede um café ou combo na lanchonete, vê o copo médio colado no preço do grande e sai com mais comida do que queria achando que fez um ótimo negócio.\n\nVocê vai comprar um celular novo e a versão de memória intermediária fica tão perto da maior que você gasta muito mais do que planejou.\n\nEntão, sempre que aparecer uma opção do meio que parece sem sentido, faça o teste de Ariely. Risque essa opção com os olhos e pergunte: entre a pequena e a grande, qual eu escolheria sozinho?\n\nMuitas vezes, a sensação de vantagem foi desenhada para fazer você gastar mais.\n\nSe você curte enxergar os truques escondidos nas escolhas do dia a dia, segue o Fatos na Lousa. Amanhã tem mais."
     },
     {
       "id": "fnl-17",
       "date": "29/12/2026",
-      "pillar": "Métodos & Hábitos",
-      "topic": "Ciclo do Hábito: Gatilho, Rotina e Recompensa em 3 setas",
-      "ytTitle": "Como funciona o ciclo de qualquer hábito",
-      "diagram": "Loop triangular girando em 3 etapas com post-it trocando apenas a rotina",
-      "status": "PENDENTE"
+      "pillar": "Números & Lógica",
+      "topic": "Paradoxo de Braess: por que fechar uma avenida deixou o trânsito mais rápido",
+      "ytTitle": "Por que fechar uma avenida melhorou o trânsito",
+      "diagram": "Seul 2003 / NY 1990 → rede de 2 caminhos + atalho que trava tudo (Braess 1968) → 3 associações",
+      "status": "PENDENTE",
+      "slug": "paradoxo-de-braess",
+      "words": 437,
+      "duration_est": "2:31",
+      "hooks": [
+        "Seul derrubou uma avenida inteira de 6 faixas, e o trânsito ficou mais rápido.",
+        "O paradoxo matemático que explica por que o atalho do GPS trava o trânsito inteiro.",
+        "Mais pistas, trânsito pior: a conta de 1968 que quebra a nossa intuição."
+      ],
+      "script": "Seul, Coreia do Sul, dois mil e três. A prefeitura toma uma decisão que parece loucura: derrubar uma via expressa inteira de seis faixas no meio da cidade e colocar um parque no lugar.\n\nA conclusão óbvia de qualquer motorista foi prever o pior engarrafamento da história. Menos pista para o mesmo número de carros só pode travar tudo.\n\nSó que aconteceu o oposto. O trânsito da região ficou mais rápido.\n\nE essa história já tinha acontecido antes. Em mil novecentos e noventa, Nova York fechou a famosa Rua Quarenta e Dois num evento, esperando o caos. O trânsito melhorou. Em mil novecentos e sessenta e nove, Stuttgart construiu uma rua nova para aliviar o centro, o trânsito piorou, e só melhorou depois que fecharam a rua nova.\n\nComo fechar uma estrada faz os carros andarem mais rápido?\n\nA resposta já tinha sido provada no papel em mil novecentos e sessenta e oito por um matemático alemão chamado Dietrich Braess.\n\nImagine dois caminhos iguais entre sua casa e o trabalho. Metade dos carros vai por cima, metade vai por baixo. Todo mundo anda num ritmo razoável.\n\nAgora alguém constrói um atalho rápido ligando o meio dos dois caminhos. O que todo motorista faz? Olha para o próprio relógio e corre para o atalho.\n\nO problema é que todo mundo faz a mesma escolha egoísta ao mesmo tempo. Os dois fluxos se misturam no mesmo gargalo, o atalho trava, e a viagem fica mais lenta para todo mundo. Quando você fecha o atalho, os carros voltam a se espalhar, e a cidade destrava.\n\nEsse fenômeno tem nome. Paradoxo de Braess. É quando adicionar um caminho a mais num sistema faz o conjunto inteiro piorar.\n\nE ele aparece em todo lugar.\n\nVocê segue um atalho sugerido pelo aplicativo de trânsito achando que vai cortar caminho, e cai numa rua estreita parada porque milhares de carros receberam a mesma rota ao mesmo tempo.\n\nVocê trabalha numa empresa que cria mais grupos de mensagem e reuniões extras para acelerar decisões, e o time acaba travado respondendo recado o dia inteiro.\n\nVocê tenta render mais abrindo dez abas e puxando cinco tarefas ao mesmo tempo, e termina a tarde mais devagar do que se tivesse feito uma de cada vez.\n\nEntão, sempre que um sistema parecer travado, faça a pergunta de Braess. Será que está faltando mais uma opção aqui, ou está sobrando um atalho entupindo tudo?\n\nMuitas vezes, tirar um caminho do mapa é o que faz o resto voltar a andar.\n\nSe você curte ver a lógica quebrando o óbvio na lousa, segue o Fatos na Lousa. Amanhã tem mais."
     },
     {
       "id": "fnl-18",
       "date": "30/12/2026",
       "pillar": "Números & Lógica",
-      "topic": "Paradoxo do Aniversário: por que 23 pessoas já dão 50% de datas iguais",
+      "topic": "Paradoxo do Aniversário: por que 23 pessoas em campo já dão 50% de datas iguais",
       "ytTitle": "Por que 23 pessoas repetem aniversário",
-      "diagram": "Rede com 253 pares de conexões + curva saltando para 50%",
-      "status": "PENDENTE"
+      "diagram": "22 jogadores + 1 juiz = 253 pares + curva saltando para 50,7% (von Mises 1939) + 3 associações",
+      "status": "PENDENTE",
+      "slug": "paradoxo-do-aniversario",
+      "words": 401,
+      "duration_est": "2:18",
+      "hooks": [
+        "22 jogadores e 1 juiz em campo: qual a chance de dois fazerem aniversário no mesmo dia?",
+        "Você conta 23 pessoas, mas a matemática conta 253 pares.",
+        "A conta simples que transforma uma coincidência absurda em rotina matemática."
+      ],
+      "script": "Uma partida de futebol. Vinte e dois jogadores e um juiz em campo. Vinte e três pessoas no gramado. A pergunta é simples: qual a chance de duas pessoas ali fazerem aniversário no mesmo dia?\n\nO ano tem trezentos e sessenta e cinco dias. Vinte e três parece quase nada perto disso. A conclusão natural é chutar seis por cento, talvez dez.\n\nFoi aí que a matemática deu um choque na intuição. Em mil novecentos e trinta e nove, o matemático Richard von Mises publicou a conta completa desse problema.\n\nCom apenas vinte e três pessoas, a chance de repetir aniversário já passa da metade. São cinquenta vírgula sete por cento.\n\nOnde a nossa cabeça erra? Você imagina todo mundo comparando a data só com o seu aniversário. Aí seriam apenas vinte e duas comparações.\n\nSó que a pergunta vale para qualquer dupla no campo. O goleiro compara com os outros vinte e dois. O zagueiro com os outros vinte e um. O atacante com os outros vinte.\n\nJuntando todas as duplas possíveis, vinte e três vezes vinte e dois dividido por dois, você chega a duzentos e cinquenta e três pares diferentes.\n\nSão duzentas e cinquenta e três chances de dar empate num grupo pequeno. E a curva dispara rápido. Com trinta pessoas, a chance passa de setenta por cento. Com cinquenta, passa de noventa e sete por cento. Com setenta, encosta em noventa e nove vírgula nove.\n\nEsse erro tem nome. Paradoxo do aniversário. Nossa cabeça pensa em linha reta, enquanto o número de pares cresce em curva.\n\nE ele aparece em todo lugar.\n\nVocê entra numa sala com trinta alunos, descobre dois colegas fazendo aniversário juntos e acha que foi milagre, quando a conta já previa isso na maioria das turmas.\n\nVocê viaja para outra cidade, conversa com um desconhecido e descobre um amigo em comum. Parece destino, mas são milhares de conexões cruzando ao mesmo tempo.\n\nVocê usa senhas e códigos de banco sem saber que engenheiros criam chaves gigantescas porque colisões entre pares surgem muito antes do que a intuição espera.\n\nEntão, sempre que uma coincidência parecer impossível num grupo, faça a pergunta dos pares. Eu estou contando pessoas, ou estou contando quantos cruzamentos existem entre elas?\n\nQuando você troca pessoas por pares, o improvável vira conta simples.\n\nSe você curte ver a matemática desmontando ilusões na lousa, segue o Fatos na Lousa. Amanhã tem mais."
     },
     {
       "id": "fnl-19",
@@ -1491,8 +1536,17 @@
       "pillar": "Métodos & Hábitos",
       "topic": "Por que metas de Ano Novo falham em fevereiro (e o ajuste de sistema)",
       "ytTitle": "Por que metas de Ano Novo falham",
-      "diagram": "Comparação: seta longa da meta distante que quebra vs escada de sistema diário",
-      "status": "PENDENTE"
+      "diagram": "Teste 35% motivação vs 91% dia/hora/lugar (Milne 2002) + 59% vs 47% (Suécia 2020) + 3 associações",
+      "status": "PENDENTE",
+      "slug": "metas-de-ano-novo-falham",
+      "words": 448,
+      "duration_est": "2:35",
+      "hooks": [
+        "No experimento, motivação deu 35% de resultado. Uma frase simples deu 91%.",
+        "O erro escondido na lista de Ano Novo que derruba qualquer promessa em janeiro.",
+        "Antes de fazer sua lista de Ano Novo, responda estas três perguntas."
+      ],
+      "script": "Hoje é trinta e um de dezembro. Milhões de pessoas vão escrever uma lista de promessas hoje à noite, e boa parte vai abandonar tudo antes de fevereiro.\n\nA conclusão óbvia é culpar a falta de motivação. A gente acha que só precisa de mais vontade para virar o jogo.\n\nSó que um experimento no Reino Unido mostrou o contrário. Em dois mil e dois, os psicólogos Sarah Milne, Sheina Orbell e Paschal Sheeran dividiram duzentas e quarenta e oito pessoas em três grupos com a mesma missão: se exercitar nas semanas seguintes.\n\nO primeiro grupo só anotava se tinha feito. O segundo leu textos fortes para turbinar a motivação. E o terceiro escreveu uma única frase marcando o dia, a hora e o lugar exatos em que iria começar.\n\nO resultado derrubou o mito da força de vontade. No primeiro grupo, trinta e oito por cento cumpriram. No grupo que recebeu dose extra de motivação, trinta e cinco por cento. Quase igual a nada. Já no grupo que escreveu dia, hora e lugar, noventa e um por cento cumpriram o combinado.\n\nA motivação sozinha quase não moveu o ponteiro. O que destravou a ação foi o que o psicólogo Peter Gollwitzer chamou de intenção de implementação.\n\nUma meta vaga empurra a decisão para o seu eu cansado no meio da semana. E o cérebro adia o que exige escolha na hora. Quando você amarra o hábito a um horário e um lugar fixos, a decisão já estava tomada antes.\n\nEm dois mil e vinte, um estudo na Suécia com mais de mil pessoas confirmou outra peça. Metas de começar algo novo duraram bem mais do que metas de proibir algo, quase cinquenta e nove por cento contra quarenta e sete por cento.\n\nEsse erro tem nome simples. Confundir desejo com sistema.\n\nE ele aparece em todo lugar.\n\nVocê promete começar a academia em janeiro, mas sem hora marcada e sem a roupa separada na véspera, a primeira semana corrida derruba tudo.\n\nVocê jura que vai ler mais livros neste ano, mas o livro fica na estante enquanto o celular dorme do lado do travesseiro.\n\nVocê decide cortar um hábito ruim da noite para o dia, mas esquece de escolher o que vai fazer no lugar quando a vontade bater.\n\nAntes de fechar a sua lista de hoje à noite, faça a pergunta que decidiu o teste. Em qual dia, em qual horário e em qual lugar essa meta vai acontecer?\n\nA motivação acende a virada do ano. Quem atravessa fevereiro é o sistema.\n\nSe você quer começar o ano entendendo ideias práticas direto no traço, segue o Fatos na Lousa. Feliz Ano Novo, e amanhã tem mais."
     },
     {
       "id": "fnl-05",
@@ -1576,6 +1630,22 @@
       "first_image": "Linha do tempo azul cortada por sininho vermelho",
       "metaphor": "Foco profundo é uma rampa; cada interrupção joga de volta pro zero.",
       "status": "agendado_22_12"
+    },
+    {
+      "id": "idea-11",
+      "pillar": "Números & Lógica",
+      "title": "Ilusão da fila vizinha: por que a fila do lado parece andar mais rápido (roteiro pronto em videos/fila-do-lado-mais-rapida)",
+      "first_image": "3 filas paralelas com probabilidade de 2/3 de uma das outras vencer",
+      "metaphor": "Tempo parado pesa mais na memória do que segundos andando (Redelmeier & Tibshirani, Nature 1999).",
+      "status": "reserva_janeiro"
+    },
+    {
+      "id": "idea-12",
+      "pillar": "Métodos & Hábitos",
+      "title": "Ciclo do Hábito: Gatilho, Rotina e Recompensa no labirinto do MIT (roteiro pronto em videos/ciclo-do-habito)",
+      "first_image": "Rato no labirinto em T + gráfico neural apagando no meio",
+      "metaphor": "3 setas girando: manter gatilho e recompensa e trocar só a rotina do meio.",
+      "status": "reserva_janeiro"
     }
   ],
   "thumbnails": [
@@ -1843,5 +1913,6 @@
       "label": "EP #01 · Prancha QA (6 Quadros)",
       "sizeLabel": "72 KB"
     }
-  ]
+  ],
+  "calendar_version": "2026-12-25-roteiros-associacao-v2"
 }
