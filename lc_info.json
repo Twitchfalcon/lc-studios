@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-25T13:20:26",
-  "updatedAtLabel": "25/12/2026 às 13:20",
+  "updatedAt": "2026-12-25T13:50:20",
+  "updatedAtLabel": "25/12/2026 às 13:50",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-25T13:49:49",
-    "nextSyncLabel": "13:49",
+    "nextSyncAt": "2026-12-25T14:19:19",
+    "nextSyncLabel": "14:19",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 82202,
-    "followers": 468,
-    "likes": 3668,
+    "views": 82498,
+    "followers": 470,
+    "likes": 3675,
     "comments": 39,
     "onlineApis": 12
   },
@@ -39,10 +39,10 @@
       "queueLabel": "40/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "25/12/2026 às 13:19",
+        "collectedAt": "25/12/2026 às 13:49",
         "totals": {
           "followers": 207,
-          "views": 28339,
+          "views": 28365,
           "likes": 1459,
           "comments": 14,
           "posts": 72,
@@ -57,7 +57,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 38,
-            "views": 9354,
+            "views": 9357,
             "likes": 329,
             "comments": 1,
             "posts": 40,
@@ -66,7 +66,7 @@
                 "id": "cwMkwpzrxNY",
                 "title": "Guerra do Golfo (1990-1991) #shorts #GuerraDoGolfo #Historia",
                 "publishedAt": "2026-12-22",
-                "views": 1330,
+                "views": 1331,
                 "likes": 31,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=cwMkwpzrxNY"
@@ -99,6 +99,15 @@
                 "url": "https://www.youtube.com/watch?v=HFCbrO4IiXs"
               },
               {
+                "id": "NwlkpZ3OX1w",
+                "title": "Guerra do Yom Kippur (1973) #shorts #GuerraDoYomKippur #Historia",
+                "publishedAt": "2026-12-23",
+                "views": 348,
+                "likes": 10,
+                "comments": 1,
+                "url": "https://www.youtube.com/watch?v=NwlkpZ3OX1w"
+              },
+              {
                 "id": "x8ZeIDHo1g0",
                 "title": "Por que Portugal não faz parte da Espanha?",
                 "publishedAt": "2026-12-10",
@@ -106,19 +115,10 @@
                 "likes": 13,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=x8ZeIDHo1g0"
-              },
-              {
-                "id": "NwlkpZ3OX1w",
-                "title": "Guerra do Yom Kippur (1973) #shorts #GuerraDoYomKippur #Historia",
-                "publishedAt": "2026-12-23",
-                "views": 346,
-                "likes": 10,
-                "comments": 1,
-                "url": "https://www.youtube.com/watch?v=NwlkpZ3OX1w"
               }
             ],
-            "syncedAt": "25/12/2026 13:19",
-            "apiOkAt": "2026-12-25T13:20:01"
+            "syncedAt": "25/12/2026 13:49",
+            "apiOkAt": "2026-12-25T13:49:55"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,7 +127,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 153,
-            "views": 17325,
+            "views": 17343,
             "likes": 988,
             "comments": 7,
             "posts": 23,
@@ -145,7 +145,7 @@
                 "id": "18110412137379242",
                 "title": "🗺️ 1. Guerras Médicas (499-449 a.C.)",
                 "publishedAt": "2026-12-25",
-                "views": 1519,
+                "views": 1537,
                 "likes": 92,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/DhXuqv9hoWr/"
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "25/12/2026 13:19",
-            "apiOkAt": "2026-12-25T13:20:01",
+            "syncedAt": "25/12/2026 13:49",
+            "apiOkAt": "2026-12-25T13:49:55",
             "publicCheck": {
               "followers": 141,
               "likes": null,
               "posts": 23,
               "views": null,
-              "checkedAt": "25/12/2026 13:20"
+              "checkedAt": "25/12/2026 13:50"
             }
           },
           "tiktok": {
@@ -205,7 +205,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 16,
-            "views": 1660,
+            "views": 1665,
             "likes": 142,
             "comments": 6,
             "shares": 1,
@@ -235,7 +235,7 @@
                 "id": "7715842717112225042",
                 "title": "🗺️ Em 1803, a Europa mergulhou em doze anos de conflitos que mudaram para sempre o mapa do",
                 "publishedAt": "2026-12-05",
-                "views": 162,
+                "views": 164,
                 "likes": 13,
                 "comments": 1,
                 "shares": 0,
@@ -255,7 +255,7 @@
                 "id": "7717696607130520839",
                 "title": "Em novembro de 1095, no Concílio de Clermont, o Papa Urbano II convocou cavaleiros da Euro",
                 "publishedAt": "2026-12-10",
-                "views": 158,
+                "views": 159,
                 "likes": 22,
                 "comments": 1,
                 "shares": 0,
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "25/12/2026 13:19",
-            "apiOkAt": "2026-12-25T13:20:01",
+            "syncedAt": "25/12/2026 13:49",
+            "apiOkAt": "2026-12-25T13:49:55",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "25/12/2026 13:20"
+              "checkedAt": "25/12/2026 13:50"
             }
           }
         }
@@ -332,11 +332,11 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "25/12/2026 às 13:19",
+        "collectedAt": "25/12/2026 às 13:49",
         "totals": {
           "followers": 61,
-          "views": 33571,
-          "likes": 1324,
+          "views": 33656,
+          "likes": 1323,
           "comments": 13,
           "posts": 35,
           "onlineCount": 3,
@@ -350,8 +350,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 53,
-            "views": 21270,
-            "likes": 509,
+            "views": 21355,
+            "likes": 508,
             "comments": 8,
             "posts": 16,
             "topContent": [
@@ -410,8 +410,8 @@
                 "url": "https://www.youtube.com/watch?v=LM1KJs5HLVw"
               }
             ],
-            "syncedAt": "25/12/2026 13:19",
-            "apiOkAt": "2026-12-25T13:20:01"
+            "syncedAt": "25/12/2026 13:49",
+            "apiOkAt": "2026-12-25T13:49:55"
           },
           "instagram": {
             "platform": "instagram",
@@ -481,14 +481,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "25/12/2026 13:19",
-            "apiOkAt": "2026-12-25T13:20:01",
+            "syncedAt": "25/12/2026 13:49",
+            "apiOkAt": "2026-12-25T13:49:55",
             "publicCheck": {
               "followers": 6,
               "likes": null,
               "posts": 16,
               "views": null,
-              "checkedAt": "25/12/2026 13:20"
+              "checkedAt": "25/12/2026 13:50"
             }
           },
           "tiktok": {
@@ -535,14 +535,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "25/12/2026 13:19",
-            "apiOkAt": "2026-12-25T13:20:01",
+            "syncedAt": "25/12/2026 13:49",
+            "apiOkAt": "2026-12-25T13:49:55",
             "publicCheck": {
               "followers": 2,
               "likes": 43,
               "posts": 3,
               "views": null,
-              "checkedAt": "25/12/2026 13:20"
+              "checkedAt": "25/12/2026 13:50"
             }
           }
         }
@@ -600,11 +600,11 @@
       "queueTotal": 21,
       "queueLabel": "14/21 dez (1/dia)",
       "social": {
-        "collectedAt": "25/12/2026 às 13:19",
+        "collectedAt": "25/12/2026 às 13:49",
         "totals": {
-          "followers": 193,
-          "views": 19722,
-          "likes": 842,
+          "followers": 195,
+          "views": 19907,
+          "likes": 850,
           "comments": 11,
           "posts": 27,
           "onlineCount": 3,
@@ -618,8 +618,8 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 51,
-            "views": 10490,
-            "likes": 339,
+            "views": 10530,
+            "likes": 342,
             "comments": 5,
             "posts": 13,
             "topContent": [
@@ -646,7 +646,7 @@
                 "title": "Por que ter 20 opções paralisa você? #shorts #fatosnalousa #psicologia",
                 "publishedAt": "2026-12-19",
                 "views": 1237,
-                "likes": 30,
+                "likes": 31,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=CBXdMLajjeE"
               },
@@ -655,9 +655,18 @@
                 "title": "Quanto vale melhorar 1% ao dia em 1 ano? #shorts #fatosnalousa",
                 "publishedAt": "2026-12-21",
                 "views": 1215,
-                "likes": 31,
+                "likes": 33,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=hUSuLJRkgnw"
+              },
+              {
+                "id": "WAOijiULeXk",
+                "title": "O erro invisível do viés da sobrevivência #fatosnalousa #shorts",
+                "publishedAt": "2026-12-24",
+                "views": 1213,
+                "likes": 82,
+                "comments": 1,
+                "url": "https://www.youtube.com/watch?v=WAOijiULeXk"
               },
               {
                 "id": "keCyeFm1MlA",
@@ -667,19 +676,10 @@
                 "likes": 45,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=keCyeFm1MlA"
-              },
-              {
-                "id": "WAOijiULeXk",
-                "title": "O erro invisível do viés da sobrevivência #fatosnalousa #shorts",
-                "publishedAt": "2026-12-24",
-                "views": 1181,
-                "likes": 82,
-                "comments": 1,
-                "url": "https://www.youtube.com/watch?v=WAOijiULeXk"
               }
             ],
-            "syncedAt": "25/12/2026 13:19",
-            "apiOkAt": "2026-12-25T13:20:01"
+            "syncedAt": "25/12/2026 13:49",
+            "apiOkAt": "2026-12-25T13:49:55"
           },
           "instagram": {
             "platform": "instagram",
@@ -687,9 +687,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 140,
-            "views": 9228,
-            "likes": 500,
+            "followers": 142,
+            "views": 9373,
+            "likes": 505,
             "comments": 6,
             "posts": 13,
             "topContent": [
@@ -697,8 +697,8 @@
                 "id": "17894611077468830",
                 "title": "🖍️ O erro invisível do viés da sobrevivência",
                 "publishedAt": "2026-12-24",
-                "views": 4445,
-                "likes": 261,
+                "views": 4544,
+                "likes": 265,
                 "comments": 6,
                 "url": "https://www.instagram.com/reel/DhVJ2jaN0Lb/"
               },
@@ -724,8 +724,8 @@
                 "id": "17885630799547246",
                 "title": "🖍️ Organize seu dia com 4 quadrados",
                 "publishedAt": "2026-12-25",
-                "views": 785,
-                "likes": 29,
+                "views": 829,
+                "likes": 30,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhXuo69KVBl/"
               },
@@ -742,15 +742,15 @@
                 "id": "18042464723854915",
                 "title": "🖍️ Como aprender qualquer tema em 4 passos (Técnica Feynman)",
                 "publishedAt": "2026-12-20",
-                "views": 209,
+                "views": 210,
                 "likes": 12,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhK3IcGSRC3/"
               }
             ],
             "note": "",
-            "syncedAt": "25/12/2026 13:19",
-            "apiOkAt": "2026-12-25T13:20:01"
+            "syncedAt": "25/12/2026 13:49",
+            "apiOkAt": "2026-12-25T13:49:55"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -776,8 +776,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "25/12/2026 13:19",
-            "apiOkAt": "2026-12-25T13:20:01"
+            "syncedAt": "25/12/2026 13:49",
+            "apiOkAt": "2026-12-25T13:49:55"
           }
         }
       },
@@ -834,7 +834,7 @@
       "queueTotal": 90,
       "queueLabel": "5 pastas · 90 clipes",
       "social": {
-        "collectedAt": "25/12/2026 às 13:20",
+        "collectedAt": "25/12/2026 às 13:49",
         "totals": {
           "followers": 7,
           "views": 570,
@@ -912,8 +912,8 @@
                 "url": "https://www.youtube.com/watch?v=2b0zBnydVfQ"
               }
             ],
-            "syncedAt": "25/12/2026 13:19",
-            "apiOkAt": "2026-12-25T13:20:01"
+            "syncedAt": "25/12/2026 13:49",
+            "apiOkAt": "2026-12-25T13:49:55"
           },
           "instagram": {
             "platform": "instagram",
@@ -983,8 +983,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "25/12/2026 13:19",
-            "apiOkAt": "2026-12-25T13:20:01"
+            "syncedAt": "25/12/2026 13:49",
+            "apiOkAt": "2026-12-25T13:49:55"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -1010,8 +1010,8 @@
                 "url": "https://www.tiktok.com/@poltronanove/video/7722246801461447954"
               }
             ],
-            "syncedAt": "25/12/2026 13:20",
-            "apiOkAt": "2026-12-25T13:20:01"
+            "syncedAt": "25/12/2026 13:49",
+            "apiOkAt": "2026-12-25T13:49:55"
           }
         }
       },
