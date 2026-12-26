@@ -1,25 +1,23 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-26T08:50:26",
-  "updatedAtLabel": "26/12/2026 às 08:50",
+  "updatedAt": "2026-12-26T09:02:13",
+  "updatedAtLabel": "26/12/2026 às 09:02",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-26T09:19:19",
-    "nextSyncLabel": "09:19",
-    "lastTrigger": "agendado",
-    "onDemand": true
+    "nextSyncAt": "2026-12-26T09:32:13",
+    "nextSyncLabel": "09:32"
   },
   "infra": {
     "supabaseRef": "conectado",
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 91188,
-    "followers": 711,
-    "likes": 4116,
+    "views": 91328,
+    "followers": 726,
+    "likes": 4124,
     "comments": 43,
     "onlineApis": 13
   },
@@ -39,7 +37,7 @@
       "queueLabel": "40/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "26/12/2026 às 08:49",
+        "collectedAt": "26/12/2026 às 09:01",
         "totals": {
           "followers": 210,
           "views": 28735,
@@ -117,8 +115,7 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "26/12/2026 08:49",
-            "apiOkAt": "2026-12-26T08:50:01"
+            "syncedAt": "26/12/2026 09:01"
           },
           "instagram": {
             "platform": "instagram",
@@ -188,15 +185,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "26/12/2026 08:49",
-            "apiOkAt": "2026-12-26T08:50:01",
-            "publicCheck": {
-              "followers": 141,
-              "likes": null,
-              "posts": 23,
-              "views": null,
-              "checkedAt": "26/12/2026 08:50"
-            }
+            "syncedAt": "26/12/2026 09:01"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -272,15 +261,7 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "26/12/2026 08:49",
-            "apiOkAt": "2026-12-26T08:50:01",
-            "publicCheck": {
-              "followers": 16,
-              "likes": 142,
-              "posts": 9,
-              "views": null,
-              "checkedAt": "26/12/2026 08:50"
-            }
+            "syncedAt": "26/12/2026 09:01"
           }
         }
       },
@@ -332,7 +313,7 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "26/12/2026 às 08:49",
+        "collectedAt": "26/12/2026 às 09:01",
         "totals": {
           "followers": 61,
           "views": 33856,
@@ -410,8 +391,7 @@
                 "url": "https://www.youtube.com/watch?v=LM1KJs5HLVw"
               }
             ],
-            "syncedAt": "26/12/2026 08:49",
-            "apiOkAt": "2026-12-26T08:50:01"
+            "syncedAt": "26/12/2026 09:01"
           },
           "instagram": {
             "platform": "instagram",
@@ -481,15 +461,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "26/12/2026 08:49",
-            "apiOkAt": "2026-12-26T08:50:01",
-            "publicCheck": {
-              "followers": 6,
-              "likes": null,
-              "posts": 16,
-              "views": null,
-              "checkedAt": "26/12/2026 08:50"
-            }
+            "syncedAt": "26/12/2026 09:01"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -535,15 +507,7 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "26/12/2026 08:49",
-            "apiOkAt": "2026-12-26T08:50:01",
-            "publicCheck": {
-              "followers": 2,
-              "likes": 43,
-              "posts": 3,
-              "views": null,
-              "checkedAt": "26/12/2026 08:50"
-            }
+            "syncedAt": "26/12/2026 09:01"
           }
         }
       },
@@ -600,11 +564,11 @@
       "queueTotal": 21,
       "queueLabel": "14/21 dez (1/dia)",
       "social": {
-        "collectedAt": "26/12/2026 às 08:49",
+        "collectedAt": "26/12/2026 às 09:02",
         "totals": {
-          "followers": 430,
-          "views": 26553,
-          "likes": 1183,
+          "followers": 445,
+          "views": 26693,
+          "likes": 1191,
           "comments": 14,
           "posts": 27,
           "onlineCount": 3,
@@ -618,7 +582,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 78,
-            "views": 11540,
+            "views": 11546,
             "likes": 381,
             "comments": 5,
             "posts": 13,
@@ -636,7 +600,7 @@
                 "id": "WAOijiULeXk",
                 "title": "O erro invisível do viés da sobrevivência #fatosnalousa #shorts",
                 "publishedAt": "2026-12-24",
-                "views": 1665,
+                "views": 1668,
                 "likes": 101,
                 "comments": 1,
                 "url": "https://www.youtube.com/watch?v=WAOijiULeXk"
@@ -678,8 +642,7 @@
                 "url": "https://www.youtube.com/watch?v=keCyeFm1MlA"
               }
             ],
-            "syncedAt": "26/12/2026 08:49",
-            "apiOkAt": "2026-12-26T08:50:01"
+            "syncedAt": "26/12/2026 09:01"
           },
           "instagram": {
             "platform": "instagram",
@@ -687,9 +650,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 350,
-            "views": 15009,
-            "likes": 799,
+            "followers": 364,
+            "views": 15142,
+            "likes": 806,
             "comments": 9,
             "posts": 13,
             "topContent": [
@@ -697,8 +660,8 @@
                 "id": "17894611077468830",
                 "title": "🖍️ O erro invisível do viés da sobrevivência",
                 "publishedAt": "2026-12-24",
-                "views": 9263,
-                "likes": 513,
+                "views": 9368,
+                "likes": 519,
                 "comments": 9,
                 "url": "https://www.instagram.com/reel/DhVJ2jaN0Lb/"
               },
@@ -706,7 +669,7 @@
                 "id": "17885630799547246",
                 "title": "🖍️ Organize seu dia com 4 quadrados",
                 "publishedAt": "2026-12-25",
-                "views": 1409,
+                "views": 1418,
                 "likes": 53,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhXuo69KVBl/"
@@ -715,7 +678,7 @@
                 "id": "17892502455624499",
                 "title": "🖍️ Quanto vale melhorar 1% ao dia em 1 ano?",
                 "publishedAt": "2026-12-21",
-                "views": 1305,
+                "views": 1310,
                 "likes": 67,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhNbcNeT4TN/"
@@ -742,15 +705,14 @@
                 "id": "18042464723854915",
                 "title": "🖍️ Como aprender qualquer tema em 4 passos (Técnica Feynman)",
                 "publishedAt": "2026-12-20",
-                "views": 247,
+                "views": 253,
                 "likes": 15,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhK3IcGSRC3/"
               }
             ],
             "note": "",
-            "syncedAt": "26/12/2026 08:49",
-            "apiOkAt": "2026-12-26T08:50:01"
+            "syncedAt": "26/12/2026 09:02"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -758,9 +720,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 2,
-            "views": 4,
-            "likes": 3,
+            "followers": 3,
+            "views": 5,
+            "likes": 4,
             "comments": 0,
             "shares": 0,
             "posts": 1,
@@ -769,15 +731,14 @@
                 "id": "7718872302523256071",
                 "title": "✏️ Já reparou que, quando você era criança, um ano parecia durar uma eternidade — e hoje d",
                 "publishedAt": "2026-12-13",
-                "views": 4,
-                "likes": 3,
+                "views": 5,
+                "likes": 4,
                 "comments": 0,
                 "shares": 0,
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "26/12/2026 08:49",
-            "apiOkAt": "2026-12-26T08:50:01"
+            "syncedAt": "26/12/2026 09:02"
           }
         }
       },
@@ -834,13 +795,13 @@
       "queueTotal": 90,
       "queueLabel": "5 pastas · 90 clipes",
       "social": {
-        "collectedAt": "26/12/2026 às 08:50",
+        "collectedAt": "26/12/2026 às 09:02",
         "totals": {
           "followers": 8,
           "views": 730,
           "likes": 59,
           "comments": 1,
-          "posts": 15,
+          "posts": 16,
           "onlineCount": 3,
           "publicCount": 0
         },
@@ -855,7 +816,7 @@
             "views": 367,
             "likes": 10,
             "comments": 0,
-            "posts": 7,
+            "posts": 8,
             "topContent": [
               {
                 "id": "pjQu1q5NYLs",
@@ -885,6 +846,15 @@
                 "url": "https://www.youtube.com/watch?v=q15PDI8vcVc"
               },
               {
+                "id": "f5T3_3XvG18",
+                "title": "O reencontro tenso entre o Justiceiro e o ex-parceiro #shorts #ojusticeiro #frankcastle",
+                "publishedAt": "2026-12-26",
+                "views": 0,
+                "likes": 0,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=f5T3_3XvG18"
+              },
+              {
                 "id": "luv8-vp6J1k",
                 "title": "O instalador que tentou elogiar e se enrolou todo #shorts #pixels #comedia",
                 "publishedAt": "2026-12-25",
@@ -901,19 +871,9 @@
                 "likes": 0,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=7HRAlFx2WcQ"
-              },
-              {
-                "id": "vPl7_U5Di5M",
-                "title": "Ele pegou a filha do capitão | Anjos da Lei 2 #shorts #anjosdalei2 #comedia",
-                "publishedAt": "2026-12-23",
-                "views": 0,
-                "likes": 0,
-                "comments": 0,
-                "url": "https://www.youtube.com/watch?v=vPl7_U5Di5M"
               }
             ],
-            "syncedAt": "26/12/2026 08:49",
-            "apiOkAt": "2026-12-26T08:50:01"
+            "syncedAt": "26/12/2026 09:02"
           },
           "instagram": {
             "platform": "instagram",
@@ -983,8 +943,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "26/12/2026 08:49",
-            "apiOkAt": "2026-12-26T08:50:01"
+            "syncedAt": "26/12/2026 09:02"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -1010,8 +969,7 @@
                 "url": "https://www.tiktok.com/@poltronanove/video/7722246801461447954"
               }
             ],
-            "syncedAt": "26/12/2026 08:50",
-            "apiOkAt": "2026-12-26T08:50:01"
+            "syncedAt": "26/12/2026 09:02"
           }
         }
       },
@@ -1068,13 +1026,13 @@
       "queueTotal": 10,
       "queueLabel": "7 temas na fila",
       "social": {
-        "collectedAt": "26/12/2026 às 08:50",
+        "collectedAt": "26/12/2026 às 09:02",
         "totals": {
           "followers": 2,
           "views": 1314,
           "likes": 38,
           "comments": 1,
-          "posts": 1,
+          "posts": 2,
           "onlineCount": 1,
           "publicCount": 0
         },
@@ -1089,7 +1047,7 @@
             "views": 1314,
             "likes": 38,
             "comments": 1,
-            "posts": 1,
+            "posts": 2,
             "topContent": [
               {
                 "id": "_AKS0fzf23o",
@@ -1099,10 +1057,18 @@
                 "likes": 38,
                 "comments": 1,
                 "url": "https://www.youtube.com/watch?v=_AKS0fzf23o"
+              },
+              {
+                "id": "5RpPeFb7plg",
+                "title": "E se a Lua caísse na Terra? #shorts #espaço #lua",
+                "publishedAt": "2026-12-26",
+                "views": 0,
+                "likes": 0,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=5RpPeFb7plg"
               }
             ],
-            "syncedAt": "26/12/2026 08:50",
-            "apiOkAt": "2026-12-26T08:50:01"
+            "syncedAt": "26/12/2026 09:02"
           },
           "instagram": {
             "platform": "instagram",
@@ -1131,7 +1097,7 @@
           "title": "E se a Lua caísse na Terra?",
           "duration": 55.2,
           "sizeLabel": "75.8 MB",
-          "qualityBadge": "Pronto"
+          "qualityBadge": "No YouTube"
         },
         {
           "id": "duas-terras-colidem",
