@@ -502,7 +502,13 @@
    "angle": "A queda em espiral, as marés crescendo e o limite de Roche: a Lua se despedaça antes de bater e vira um anel. Evitar dizer que isso vai acontecer (ela se afasta 3,8 cm por ano)."
   },
   {
-   "status": "PRODUZIDO",
+   "status": "PENDENTE",
+   "mood": "misterio",
+   "title": "E se o nosso Sol virasse um buraco negro?",
+   "angle": "Gancho: linha 2 \"A Terra mergulharia numa noite sem fim!\", linha 3 \"Em uma semana, até o mar começaria a congelar!\". Só depois a surpresa: a Terra não é engolida, continua na mesma órbita. Não repetir o congelamento do mar no fim; fechar com o fundo do oceano, que levaria muito mais tempo. Evitar dizer que o Sol pode mesmo virar um (falta massa)."
+  },
+  {
+   "status": "PAUSADO",
    "mood": "misterio",
    "title": "E se o Sol virasse um buraco negro?",
    "angle": "A surpresa: a Terra não é engolida, continua na mesma órbita, mas congela no escuro. Evitar dizer que o Sol pode mesmo virar um (falta massa)."
@@ -511,25 +517,25 @@
    "status": "PENDENTE",
    "mood": "maravilha",
    "title": "E se a Terra tivesse anéis como Saturno?",
-   "angle": "Como o céu ficaria visto do Brasil e do equador, e a sombra dos anéis esfriando parte do planeta. Dizer que é simulação."
+   "angle": "Como o céu ficaria visto do Brasil e do equador, e a sombra dos anéis esfriando parte do planeta. Dizer que é simulação. Gancho sugerido para a linha 2, se as fontes confirmarem: \"Parte do planeta congelaria na sombra dos anéis!\""
   },
   {
    "status": "PENDENTE",
    "mood": "tensao",
    "title": "E se a Terra parasse de girar?",
-   "angle": "O chão para e o ar continua a 1.670 km/h no equador; depois, dias de meses. Evitar dizer que pode acontecer."
+   "angle": "O chão para e o ar continua a 1.670 km/h no equador; depois, dias de meses. Evitar dizer que pode acontecer. Gancho sugerido para a linha 2, se as fontes confirmarem: \"O ar varreria quase tudo do chão!\""
   },
   {
    "status": "PENDENTE",
    "mood": "aventura",
    "title": "Quanto você pesaria em outros planetas?",
-   "angle": "Uma pessoa de 70 kg na Lua, em Marte e em Júpiter. Falar \"a balança marcaria\", porque a massa não muda. Lembrar que Júpiter não tem chão."
+   "angle": "Uma pessoa de 70 kg na Lua, em Marte e em Júpiter. Falar \"a balança marcaria\", porque a massa não muda. Lembrar que Júpiter não tem chão. Gancho sugerido para a linha 2, se as fontes confirmarem: \"Em Júpiter, a balança mais que dobraria!\""
   },
   {
    "status": "PENDENTE",
    "mood": "impacto",
    "title": "E se Júpiter chegasse perto da Terra?",
-   "angle": "O tamanho dele no céu, a gravidade puxando mares e rochas, a radiação. Evitar números sem fonte."
+   "angle": "O tamanho dele no céu, a gravidade puxando mares e rochas, a radiação. Evitar números sem fonte. Gancho sugerido para a linha 2, se as fontes confirmarem: \"Até o chão da Terra seria esticado!\""
   },
   {
    "status": "PENDENTE",
