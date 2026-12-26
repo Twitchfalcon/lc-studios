@@ -1,21 +1,23 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-26T11:18:51",
-  "updatedAtLabel": "26/12/2026 às 11:18",
+  "updatedAt": "2026-12-26T11:20:33",
+  "updatedAtLabel": "26/12/2026 às 11:20",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-26T11:48:51",
-    "nextSyncLabel": "11:48"
+    "nextSyncAt": "2026-12-26T11:49:49",
+    "nextSyncLabel": "11:49",
+    "lastTrigger": "agendado",
+    "onDemand": true
   },
   "infra": {
     "supabaseRef": "conectado",
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 72113,
+    "views": 72134,
     "followers": 749,
     "likes": 3726,
     "comments": 35,
@@ -37,7 +39,7 @@
       "queueLabel": "41/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "26/12/2026 às 11:18",
+        "collectedAt": "26/12/2026 às 11:19",
         "totals": {
           "followers": 210,
           "views": 28765,
@@ -115,7 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "26/12/2026 11:18"
+            "syncedAt": "26/12/2026 11:19",
+            "apiOkAt": "2026-12-26T11:20:08"
           },
           "instagram": {
             "platform": "instagram",
@@ -185,7 +188,15 @@
               }
             ],
             "note": "",
-            "syncedAt": "26/12/2026 11:18"
+            "syncedAt": "26/12/2026 11:19",
+            "apiOkAt": "2026-12-26T11:20:08",
+            "publicCheck": {
+              "followers": 155,
+              "likes": null,
+              "posts": 23,
+              "views": null,
+              "checkedAt": "26/12/2026 11:20"
+            }
           },
           "tiktok": {
             "platform": "tiktok",
@@ -261,7 +272,15 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "26/12/2026 11:18"
+            "syncedAt": "26/12/2026 11:19",
+            "apiOkAt": "2026-12-26T11:20:08",
+            "publicCheck": {
+              "followers": 16,
+              "likes": 142,
+              "posts": 9,
+              "views": null,
+              "checkedAt": "26/12/2026 11:20"
+            }
           }
         }
       },
@@ -313,7 +332,7 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "26/12/2026 às 11:18",
+        "collectedAt": "26/12/2026 às 11:19",
         "totals": {
           "followers": 9,
           "views": 12321,
@@ -398,7 +417,15 @@
               }
             ],
             "note": "",
-            "syncedAt": "26/12/2026 11:18"
+            "syncedAt": "26/12/2026 11:19",
+            "apiOkAt": "2026-12-26T11:20:08",
+            "publicCheck": {
+              "followers": 6,
+              "likes": null,
+              "posts": 16,
+              "views": null,
+              "checkedAt": "26/12/2026 11:20"
+            }
           },
           "tiktok": {
             "platform": "tiktok",
@@ -444,7 +471,15 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "26/12/2026 11:18"
+            "syncedAt": "26/12/2026 11:19",
+            "apiOkAt": "2026-12-26T11:20:08",
+            "publicCheck": {
+              "followers": 2,
+              "likes": 43,
+              "posts": 3,
+              "views": null,
+              "checkedAt": "26/12/2026 11:20"
+            }
           }
         }
       },
@@ -501,10 +536,10 @@
       "queueTotal": 21,
       "queueLabel": "15/21 dez (1/dia)",
       "social": {
-        "collectedAt": "26/12/2026 às 11:18",
+        "collectedAt": "26/12/2026 às 11:20",
         "totals": {
           "followers": 519,
-          "views": 28244,
+          "views": 28258,
           "likes": 1262,
           "comments": 14,
           "posts": 29,
@@ -519,7 +554,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 80,
-            "views": 11619,
+            "views": 11620,
             "likes": 384,
             "comments": 5,
             "posts": 14,
@@ -579,7 +614,8 @@
                 "url": "https://www.youtube.com/watch?v=keCyeFm1MlA"
               }
             ],
-            "syncedAt": "26/12/2026 11:18"
+            "syncedAt": "26/12/2026 11:19",
+            "apiOkAt": "2026-12-26T11:20:08"
           },
           "instagram": {
             "platform": "instagram",
@@ -588,7 +624,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 436,
-            "views": 16620,
+            "views": 16633,
             "likes": 874,
             "comments": 9,
             "posts": 14,
@@ -597,7 +633,7 @@
                 "id": "17894611077468830",
                 "title": "🖍️ O erro invisível do viés da sobrevivência",
                 "publishedAt": "2026-12-24",
-                "views": 10585,
+                "views": 10597,
                 "likes": 582,
                 "comments": 9,
                 "url": "https://www.instagram.com/reel/DhVJ2jaN0Lb/"
@@ -649,7 +685,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "26/12/2026 11:18"
+            "syncedAt": "26/12/2026 11:19",
+            "apiOkAt": "2026-12-26T11:20:08"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -675,7 +712,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "26/12/2026 11:18"
+            "syncedAt": "26/12/2026 11:20",
+            "apiOkAt": "2026-12-26T11:20:08"
           }
         }
       },
@@ -732,7 +770,7 @@
       "queueTotal": 90,
       "queueLabel": "5 pastas · 90 clipes",
       "social": {
-        "collectedAt": "26/12/2026 às 11:18",
+        "collectedAt": "26/12/2026 às 11:20",
         "totals": {
           "followers": 8,
           "views": 885,
@@ -810,7 +848,8 @@
                 "url": "https://www.youtube.com/watch?v=7HRAlFx2WcQ"
               }
             ],
-            "syncedAt": "26/12/2026 11:18"
+            "syncedAt": "26/12/2026 11:20",
+            "apiOkAt": "2026-12-26T11:20:08"
           },
           "instagram": {
             "platform": "instagram",
@@ -880,7 +919,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "26/12/2026 11:18"
+            "syncedAt": "26/12/2026 11:20",
+            "apiOkAt": "2026-12-26T11:20:08"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -906,7 +946,8 @@
                 "url": "https://www.tiktok.com/@poltronanove/video/7722246801461447954"
               }
             ],
-            "syncedAt": "26/12/2026 11:18"
+            "syncedAt": "26/12/2026 11:20",
+            "apiOkAt": "2026-12-26T11:20:08"
           }
         }
       },
@@ -963,10 +1004,10 @@
       "queueTotal": 10,
       "queueLabel": "7 temas na fila",
       "social": {
-        "collectedAt": "26/12/2026 às 11:18",
+        "collectedAt": "26/12/2026 às 11:20",
         "totals": {
           "followers": 3,
-          "views": 1898,
+          "views": 1905,
           "likes": 66,
           "comments": 1,
           "posts": 2,
@@ -981,7 +1022,7 @@
             "accountName": "Fatos no Espaço",
             "handle": "@fatosnoespaco",
             "followers": 3,
-            "views": 1898,
+            "views": 1905,
             "likes": 66,
             "comments": 1,
             "posts": 2,
@@ -999,13 +1040,14 @@
                 "id": "5RpPeFb7plg",
                 "title": "E se a Lua caísse na Terra? #shorts #espaço #lua",
                 "publishedAt": "2026-12-26",
-                "views": 584,
+                "views": 591,
                 "likes": 28,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=5RpPeFb7plg"
               }
             ],
-            "syncedAt": "26/12/2026 11:18"
+            "syncedAt": "26/12/2026 11:20",
+            "apiOkAt": "2026-12-26T11:20:08"
           },
           "instagram": {
             "platform": "instagram",
