@@ -1,258 +1,664 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8" />
-  <!-- seguranca-lc --><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-BD1izy/MIevatugKrLVEfHGd92eR2lyhSarAgfmVslg=' 'sha256-vOC1RnJzpZsDCddl4xArJ70kc7RxHSTWDwV8JUdkpAw='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; frame-src 'self' https://www.youtube-nocookie.com; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests" /><script>/* não deixa outro site exibir esta página dentro de uma moldura */try{if(top!==self&&top.location.origin!==location.origin)throw 0}catch(e){document.documentElement.style.display='none';top.location=self.location.href}</script><!-- seguranca-lc -->
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Fatos no Espaço — Central Visual do Canal</title>
-<link rel="icon" type="image/png" href="./assets/avatar.png" />
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
-<style>
-/* Cores tiradas dos próprios vídeos: o preto do espaço, o azul da atmosfera e o laranja das legendas */
-:root{color-scheme:dark;--vazio:#04060c;--painel:#0b1222;--painel2:#111b32;--linha:#22304f;--tinta:#f4f7ff;--fraco:#a5b3d1;--ar:#5fb4ff;--sol:#ffb865;--verde:#6fe0ac;
---impacto:#ff6b3d;--tensao:#ffd23f;--misterio:#b79bff;--maravilha:#5fb4ff;--aventura:#6fe0ac}
-*{box-sizing:border-box;margin:0;min-width:0}
-body{color:var(--tinta);font:500 15px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip;padding-bottom:40px;background:var(--vazio);
-background-image:radial-gradient(1px 1px at 22px 34px,#fff9,#0000),radial-gradient(1.5px 1.5px at 148px 96px,#cfe3ffb0,#0000),radial-gradient(1px 1px at 231px 188px,#fff7,#0000),radial-gradient(1px 1px at 87px 239px,#ffe2bd90,#0000),radial-gradient(1px 1px at 292px 57px,#fff6,#0000);background-size:317px 283px}
-h1,h2,h3{font-family:'Barlow Condensed',sans-serif;line-height:1.05}
-h1{font-size:32px;font-weight:800;text-transform:uppercase}
-h2{font-size:36px;font-weight:800;text-wrap:balance}
-h3{font-size:22px;font-weight:700}
-button,select,input{font:inherit;color:inherit}
-a{color:var(--ar)}
-img{max-width:100%;display:block}
-.fraco{color:var(--fraco)}.peq{font-size:13.5px}
-:focus-visible{outline:3px solid var(--ar);outline-offset:2px}
-/* topo: a Terra nasce atrás das abas */
-header{position:relative;overflow:hidden;padding:16px 22px 14px;border-bottom:1px solid var(--linha);background:#04060c}
-header::after{content:'';position:absolute;right:-60px;top:8px;width:620px;height:620px;background:url(./assets/terra.jpg) center/cover;mix-blend-mode:screen;pointer-events:none;-webkit-mask-image:linear-gradient(#000,#0000 24%);mask-image:linear-gradient(#000,#0000 24%)}
-header>*{position:relative;z-index:1}
-.marca{display:flex;gap:14px;align-items:center;margin-bottom:14px}
-.marca img{width:58px;height:58px;border-radius:50%;box-shadow:0 0 0 2px #04060c,0 0 22px #5fb4ff70}
-nav{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -22px;padding:4px 22px}
-nav button{flex:none;border:1px solid var(--linha);background:#0b1222e6;border-radius:99px;padding:10px 18px;font-weight:600;cursor:pointer}
-nav button:hover{border-color:var(--ar)}
-nav button[aria-selected=true]{background:var(--sol);border-color:var(--sol);color:#1c0f00}
-main{padding:20px 22px;max-width:1500px;margin:auto}
-[role=tabpanel][hidden]{display:none}
-.selo{display:inline-block;border:1px solid var(--linha);border-radius:99px;padding:3px 11px;font-size:13px;font-weight:600;white-space:nowrap}
-.selo.ok{color:var(--verde);border-color:#2c6b52}.selo.sol{color:var(--sol);border-color:#76552e}
-.selo.clima::before{content:'';display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--c);margin-right:7px}
-.linha{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-.entre{justify-content:space-between}
-.bt{display:inline-flex;align-items:center;min-height:42px;border:1px solid var(--linha);background:var(--painel2);color:var(--tinta);border-radius:10px;padding:8px 16px;font-weight:600;text-decoration:none;cursor:pointer}
-.bt:hover{border-color:var(--ar)}
-.bt.sol{background:var(--sol);border-color:var(--sol);color:#1c0f00}
-.caixa{background:var(--painel);border:1px solid var(--linha);border-radius:16px;padding:18px}
-.caixa>h3,.caixa>.entre{margin-bottom:12px}
-.pilha{display:grid;gap:16px;align-content:start}
-/* vídeos */
-.videos{display:grid;grid-template-columns:300px minmax(0,1fr);gap:20px;align-items:start}
-.lista{display:grid;gap:10px;margin-top:10px}
-.lista button{display:grid;grid-template-columns:54px 1fr;gap:13px;text-align:left;align-items:center;border:1px solid var(--linha);background:var(--painel);border-radius:14px;padding:10px;cursor:pointer}
-.lista button:hover{border-color:var(--ar)}
-.lista img{width:54px;height:96px;object-fit:cover;border-radius:8px}
-.lista strong{display:block;font:700 20px/1.1 'Barlow Condensed',sans-serif;margin-bottom:4px}
-.lista [aria-current=true]{border-color:var(--ar);background:var(--painel2);box-shadow:inset 0 0 26px #5fb4ff38}
-.detalhe{display:grid;gap:18px}
-.palco{display:grid;grid-template-columns:minmax(240px,330px) minmax(0,1fr);gap:20px;align-items:start}
-.tela{position:relative;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#000;box-shadow:0 0 0 1px var(--linha),0 0 50px #5fb4ff30}
-.tela>*{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
-.tela button{background:none;cursor:pointer}
-.tela button::after{content:'';position:absolute;left:50%;top:76%;width:70px;height:70px;margin:-35px;border-radius:50%;background:var(--sol) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M25 19l22 13-22 13z' fill='%231c0f00'/%3E%3C/svg%3E")}
-.tela p{inset:auto 0 0;height:auto;padding:44px 16px 16px;text-align:center;font-weight:600;background:linear-gradient(#0000,#04060cf0 60%)}
-.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:1px;background:var(--linha);border:1px solid var(--linha);border-radius:16px;overflow:hidden}
-.nums div{background:var(--painel);padding:13px 16px}
-.nums strong{display:block;font:700 25px/1.15 'Barlow Condensed',sans-serif}
-.nums span{font-size:13.5px;color:var(--fraco)}
-.filme{display:grid;grid-template-columns:repeat(4,1fr);gap:14px 12px}
-.filme button{display:grid;align-content:start;border:0;background:none;padding:0;text-align:left;cursor:zoom-in}
-.filme img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:10px}
-.filme b{color:var(--sol);font-variant-numeric:tabular-nums;display:block;margin-top:6px}
-.filme span{font-size:13.5px;line-height:1.35;display:block}
-.falas{list-style:none;padding:0;columns:2;column-gap:30px}
-.falas li{display:grid;grid-template-columns:46px 1fr;padding:6px 0;break-inside:avoid}
-.falas b{color:var(--sol);font-variant-numeric:tabular-nums}
-/* capas */
-.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
-.capa{background:var(--painel);border:1px solid var(--linha);border-radius:16px;overflow:hidden}
-.capa>button{border:0;padding:0;background:none;cursor:zoom-in;display:block;width:100%}
-.capa img{width:100%;aspect-ratio:9/16;object-fit:cover}
-.capa div{padding:14px}.capa .bt{margin-top:10px}
-/* calendário */
-.orbita{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px;align-items:center}
-.orbita svg{width:100%;height:auto;display:block}
-.orbita g[data-tema]{cursor:pointer}
-.orbita ellipse{fill:none;stroke:#2f4370;stroke-width:1.5}
-.orbita text{font:700 17px Barlow,sans-serif;fill:var(--tinta);text-anchor:middle}
-.total{font:800 74px/1 'Barlow Condensed',sans-serif}
-.filtro{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:6px}
-.filtro input,.filtro select{min-height:44px;font-size:16px;border:1px solid var(--linha);background:var(--vazio);border-radius:10px;padding:8px 14px}
-.filtro input{flex:1 1 220px}
-.temas{list-style:none;padding:0}
-.temas li{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:14px;padding:15px 8px;border-top:1px solid var(--linha);align-items:center;scroll-margin:20px;border-radius:8px}
-.temas li:first-child{border-top:0}
-.temas li.foco{background:var(--painel2)}
-.temas .bola{width:26px;height:26px;border-radius:50%;background:radial-gradient(circle at 32% 30%,#ffffffb0,#0000 42%),radial-gradient(circle at 34% 32%,var(--c) 30%,#04060c 105%)}
-.temas strong{font:700 21px/1.15 'Barlow Condensed',sans-serif;display:block}
-.temas .linha{justify-content:flex-end}
-/* textos */
-.duas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:16px;align-items:start}
-.texto{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--vazio);border:1px solid var(--linha);border-radius:10px;padding:14px;margin-top:8px}
-.texto+.linha{margin-top:18px}
-.trilhas{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
-.trilhas h3{color:var(--c)}.trilhas ul{padding-left:18px;margin-top:8px}
-/* marca */
-.banner{position:relative;border-radius:12px;overflow:hidden}
-.banner i{position:absolute;left:19.8%;right:19.8%;top:35.3%;bottom:35.3%;border:2px dashed var(--sol);border-radius:6px}
-.logos{display:flex;gap:18px;flex-wrap:wrap;align-items:center}
-.logos img{width:150px;height:150px;border-radius:12px}.logos img+img{border-radius:50%}
-.cores{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
-.cores button{border:1px solid var(--linha);border-radius:12px;overflow:hidden;background:var(--painel2);padding:0;text-align:left;cursor:pointer}
-.cores i{display:block;height:70px}.cores span{display:block;padding:9px 12px}
-.regras{padding-left:19px;display:grid;gap:7px}
-dialog{margin:auto;border:0;background:none;padding:0;max-width:94vw}dialog::backdrop{background:#02040aee}
-dialog img{max-height:92vh;border-radius:14px;cursor:zoom-out}
-#aviso{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--tinta);color:#04060c;font-weight:700;border-radius:99px;padding:11px 22px;z-index:9}
-#aviso:empty{display:none}
-@media(max-width:1000px){.palco{grid-template-columns:minmax(200px,270px) minmax(0,1fr)}.videos{grid-template-columns:minmax(0,1fr)}.lista{display:flex;overflow-x:auto;padding-bottom:6px}.lista button{flex:0 0 270px}.falas{columns:1}}
-@media(max-width:680px){header{padding:12px 16px}header::after{width:380px;height:380px;right:-120px}nav{margin:0 -16px;padding:4px 16px}main{padding:16px}h1{font-size:27px}h2{font-size:31px}
-.palco,.orbita{grid-template-columns:minmax(0,1fr)}.tela{max-width:300px;width:100%;margin:auto}.filme{grid-template-columns:repeat(2,1fr)}.temas li{grid-template-columns:26px minmax(0,1fr)}.temas .linha{grid-column:2;justify-content:flex-start}}
-</style>
+  <meta charset="UTF-8" />
+  <!-- seguranca-lc --><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-BD1izy/MIevatugKrLVEfHGd92eR2lyhSarAgfmVslg=' 'sha256-slOYR0kefAHw9pJy0Q1X226eZ3m3LEyCoZuOhH6ulnE='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; frame-src 'self' https://www.youtube-nocookie.com; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests" /><script>/* não deixa outro site exibir esta página dentro de uma moldura */try{if(top!==self&&top.location.origin!==location.origin)throw 0}catch(e){document.documentElement.style.display='none';top.location=self.location.href}</script><!-- seguranca-lc -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Fatos no Espaço — Central Visual do Canal</title>
+  <link rel="icon" type="image/png" href="./assets/avatar.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      /* Identidade Fatos no Espaço: o preto do espaço, o azul da atmosfera e o laranja das legendas.
+         Mesmo sistema de componentes dos outros studios do LC Studios (barra, abas, botões, caixas, pílulas). */
+      --board: #070b16;
+      --board-card: #0e1528;
+      --board-soft: #151f38;
+      --ink: #f4f7ff;
+      --dark: #04060c;
+      --muted: #a5b3d1;
+      --red: #ff6b3d;
+      --blue: #5fb4ff;
+      --green: #6fe0ac;
+      --yellow: #ffb865;
+      --border: rgba(165, 179, 209, 0.18);
+      --border-strong: #2a3a5e;
+      --shadow: 3px 4px 0 rgba(0, 0, 0, 0.55);
+      --shadow-solid: 2px 3px 0 #000;
+      --radius: 13px;
+      --impacto: #ff6b3d; --tensao: #ffd23f; --misterio: #b79bff; --maravilha: #5fb4ff; --aventura: #6fe0ac;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; min-width: 0; }
+    html, body {
+      min-height: 100%; max-width: 100%; overflow-x: hidden;
+      background-color: var(--board);
+      background-image: radial-gradient(1px 1px at 22px 34px, #fff9, #0000), radial-gradient(1.5px 1.5px at 148px 96px, #cfe3ffb0, #0000),
+                        radial-gradient(1px 1px at 231px 188px, #fff7, #0000), radial-gradient(1px 1px at 87px 239px, #ffe2bd90, #0000),
+                        radial-gradient(1px 1px at 292px 57px, #fff6, #0000);
+      background-size: 317px 283px;
+      color: var(--ink); font-family: 'Nunito', system-ui, -apple-system, sans-serif; -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    img { max-width: 100%; display: block; }
+    :focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+    code { font-family: 'JetBrains Mono', monospace; font-size: 0.92em; }
+
+    /* barra do topo */
+    .topbar {
+      position: sticky; top: 0; z-index: 60; background: rgba(6, 9, 19, 0.95); backdrop-filter: blur(10px);
+      border-bottom: 3px solid var(--border-strong); padding: 10px 18px; display: flex; align-items: center;
+      justify-content: space-between; gap: 10px; flex-wrap: wrap; overflow: hidden;
+    }
+    .topbar::after {
+      content: ''; position: absolute; right: -90px; top: -40px; width: 340px; height: 340px; pointer-events: none;
+      background: url(./assets/terra.jpg) center/cover; mix-blend-mode: screen; opacity: 0.55;
+      -webkit-mask-image: radial-gradient(circle at 50% 50%, #000 40%, #0000 70%); mask-image: radial-gradient(circle at 50% 50%, #000 40%, #0000 70%);
+    }
+    .topbar > * { position: relative; z-index: 1; }
+    .brand { display: flex; align-items: center; gap: 12px; flex-shrink: 0; }
+    .brand-avatar { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; border: 2.5px solid var(--yellow); box-shadow: var(--shadow-solid), 0 0 16px #5fb4ff60; background: var(--board-soft); }
+    .brand-title { font-size: 19px; font-weight: 900; letter-spacing: -0.02em; line-height: 1.1; }
+    .brand-title span { color: var(--yellow); }
+    .brand-sub { font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--muted); letter-spacing: 0.05em; margin-top: 2px; }
+    .tabs { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
+    .tab-btn { appearance: none; flex: 0 0 auto; font-family: inherit; font-size: 12px; font-weight: 800; padding: 7px 10px; border-radius: 10px; border: 2px solid var(--border-strong); background: var(--board-card); color: var(--ink); cursor: pointer; box-shadow: 2px 2px 0 rgba(0,0,0,0.5); transition: all 0.14s ease; white-space: nowrap; }
+    .tab-btn:hover { background: #1b2746; transform: translate(-1px, -1px); }
+    .tab-btn.active { background: var(--yellow); color: #1c0f00; border-color: var(--yellow); box-shadow: var(--shadow-solid); transform: translate(-1px, -1px); }
+    .top-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+
+    /* pílulas e botões */
+    .pill { display: inline-flex; align-items: center; gap: 5px; font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 700; padding: 4px 10px; border-radius: 999px; border: 1.5px solid var(--border-strong); background: var(--board-soft); color: var(--ink); white-space: nowrap; }
+    .pill-ok { background: #0f3a2b; color: #8df0c2; border-color: #1f6b4b; }
+    .pill-warn, .pill-yellow { background: var(--yellow); color: #3b2300; border-color: var(--yellow); }
+    .pill-red { background: #451a10; color: #ffb39b; border-color: #80331f; }
+    .pill-blue { background: #11284a; color: #a9d4ff; border-color: #2a4d86; }
+    .pill-dot::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--c, var(--blue)); }
+    .btn { appearance: none; font-family: inherit; font-size: 12.5px; font-weight: 800; padding: 8px 13px; border-radius: 10px; border: 2px solid var(--border-strong); background: var(--board-card); color: var(--ink); cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; box-shadow: 2px 2px 0 rgba(0,0,0,0.5); transition: transform 0.12s ease, background 0.12s ease; white-space: nowrap; }
+    .btn:hover { transform: translate(-1px, -1px); background: #1b2746; }
+    .btn:disabled { opacity: 0.6; cursor: wait; }
+    .btn-primary { background: var(--yellow); color: #1c0f00; border-color: var(--yellow); }
+    .btn-primary:hover { background: #ffc98a; }
+    .btn-red { background: var(--red); color: #fff; border-color: var(--red); }
+    .btn-red:hover { background: #e9582b; }
+    .btn-blue { background: var(--blue); color: #04101f; border-color: var(--blue); }
+    .btn-blue:hover { background: #82c5ff; }
+    .btn-green { background: var(--green); color: #052117; border-color: var(--green); }
+    .btn-green:hover { background: #8dead0; }
+
+    /* abas e caixas */
+    .pane { display: none; max-width: 1400px; margin: 0 auto; padding: 20px 22px 64px; }
+    .pane.active { display: block; }
+    .box { background: var(--board-card); border: 2px solid var(--border-strong); border-radius: var(--radius); padding: 18px; box-shadow: var(--shadow); margin-bottom: 18px; }
+    .box-soft { background: var(--board-soft); }
+    .box-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
+    .box-head h3 { font-size: 15.5px; font-weight: 900; letter-spacing: -0.01em; }
+    .muted { color: var(--muted); }
+    .small { font-size: 12.5px; line-height: 1.5; }
+    .label-mono { font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 700; color: var(--muted); letter-spacing: 0.08em; text-transform: uppercase; }
+    .empty { color: var(--muted); padding: 40px; text-align: center; }
+
+    /* vídeos e entregas */
+    .episodes-grid { display: grid; grid-template-columns: 320px minmax(0, 1fr); gap: 18px; align-items: start; }
+    .ep-list { display: flex; flex-direction: column; gap: 10px; margin-top: 10px; }
+    .ep-item { appearance: none; font-family: inherit; color: var(--ink); text-align: left; width: 100%; background: var(--board-card); border: 2px solid var(--border-strong); border-radius: 12px; padding: 10px; display: flex; align-items: center; gap: 11px; cursor: pointer; box-shadow: 2px 2px 0 rgba(0,0,0,0.45); transition: all 0.14s ease; }
+    .ep-item:hover { background: #18233f; transform: translate(-1px, -1px); }
+    .ep-item.active { border-color: var(--yellow); background: #1c2541; box-shadow: var(--shadow-solid), inset 0 0 24px #ffb86522; }
+    .ep-thumb-mini { width: 54px; height: 96px; border-radius: 8px; object-fit: cover; border: 2px solid var(--border-strong); background: var(--dark); flex-shrink: 0; }
+    .ep-item-title { font-size: 14px; font-weight: 800; line-height: 1.25; margin-bottom: 6px; overflow-wrap: anywhere; }
+    .ep-item-meta { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--muted); }
+    .detail-panel { background: var(--board-card); border: 2px solid var(--border-strong); border-radius: var(--radius); padding: 20px; box-shadow: var(--shadow); }
+    .detail-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; flex-wrap: wrap; padding-bottom: 16px; margin-bottom: 18px; border-bottom: 2px dashed var(--border); }
+    .detail-title { font-size: 22px; font-weight: 900; margin-top: 8px; line-height: 1.2; overflow-wrap: anywhere; }
+    .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    .video-stage-grid { display: grid; grid-template-columns: 290px minmax(0, 1fr); gap: 20px; align-items: start; margin-bottom: 18px; }
+    .phone-shell { background: #000; border-radius: 24px; padding: 10px; border: 3px solid var(--border-strong); box-shadow: 4px 5px 0 rgba(0,0,0,0.55), 0 0 40px #5fb4ff26; position: relative; }
+    .phone-screen { position: relative; width: 100%; aspect-ratio: 9 / 16; border-radius: 16px; overflow: hidden; background: var(--dark); }
+    .phone-screen > img, .phone-screen > iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; object-fit: cover; display: block; }
+    .play-btn { position: absolute; left: 50%; top: 74%; width: 68px; height: 68px; margin: -34px; border-radius: 50%; border: 3px solid #1c0f00; background: var(--yellow); color: #1c0f00; font-size: 24px; cursor: pointer; box-shadow: var(--shadow-solid); display: grid; place-items: center; padding-left: 4px; transition: transform 0.12s ease; }
+    .play-btn:hover { transform: scale(1.06); }
+    .phone-note { position: absolute; inset: auto 0 0; padding: 40px 14px 14px; text-align: center; font-size: 12.5px; font-weight: 800; background: linear-gradient(#0000, #04060cf0 55%); }
+    .metrics-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; }
+    .metric-card { background: var(--board-soft); border: 2px solid var(--border-strong); border-radius: 11px; padding: 10px 11px; }
+    .metric-card.pass { background: #0f3a2b; border-color: #1f6b4b; }
+    .metric-card strong { display: block; font-family: 'JetBrains Mono', monospace; font-size: 15.5px; font-weight: 800; overflow-wrap: anywhere; }
+    .metric-card span { font-size: 11px; color: var(--muted); font-weight: 700; }
+    .side-stack { display: flex; flex-direction: column; gap: 14px; }
+    .side-stack .box { margin-bottom: 0; }
+    .thumbs-row { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 240px)); gap: 16px; }
+    .thumb-card { background: var(--board-soft); border: 2px solid var(--border-strong); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 2px 2px 0 rgba(0,0,0,0.45); }
+    .thumb-card > button { appearance: none; border: 0; padding: 0; background: var(--dark); cursor: zoom-in; display: block; width: 100%; border-bottom: 2px solid var(--border-strong); }
+    .thumb-card img { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; display: block; }
+    .thumb-foot { padding: 10px 12px; display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 12.5px; line-height: 1.3; }
+    .thumb-foot strong { overflow-wrap: anywhere; }
+    .frames-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+    .frame-tile { appearance: none; font-family: inherit; color: var(--ink); text-align: left; padding: 0; background: var(--board-card); border: 2px solid var(--border-strong); border-radius: 10px; overflow: hidden; cursor: zoom-in; display: flex; flex-direction: column; }
+    .frame-tile img { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; display: block; }
+    .f-cap { padding: 6px 7px; font-size: 10.5px; font-weight: 800; line-height: 1.3; border-top: 1.5px solid var(--border-strong); overflow-wrap: anywhere; }
+    .f-cap b { color: var(--yellow); font-family: 'JetBrains Mono', monospace; display: block; margin-bottom: 2px; }
+    .sub-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    .text-block { background: var(--board-soft); border: 2px solid var(--border-strong); border-radius: 11px; padding: 13px; font-size: 13px; line-height: 1.55; white-space: pre-wrap; overflow-wrap: anywhere; max-height: 320px; overflow-y: auto; }
+    ol.script { list-style: none; display: flex; flex-direction: column; gap: 6px; white-space: normal; }
+    ol.script li { display: grid; grid-template-columns: 42px 1fr; gap: 6px; }
+    ol.script b { color: var(--yellow); font-family: 'JetBrains Mono', monospace; font-size: 11.5px; padding-top: 2px; }
+
+    /* calendário */
+    .auto-top-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-bottom: 18px; }
+    .auto-top-grid .box { margin-bottom: 0; }
+    .kpi-big { font-family: 'JetBrains Mono', monospace; font-size: 30px; font-weight: 900; line-height: 1; }
+    .next-title { font-size: 18px; font-weight: 900; line-height: 1.25; margin: 4px 0 8px; overflow-wrap: anywhere; }
+    .limit-bar-wrap { width: 100%; height: 7px; background: var(--board-soft); border: 1.5px solid var(--border-strong); border-radius: 999px; overflow: hidden; }
+    .limit-bar { height: 100%; background: var(--green); transition: width 0.2s ease; }
+    .limit-bar.warn { background: var(--yellow); }
+    .limit-bar.over { background: var(--red); }
+    .orbita svg { width: 100%; height: auto; display: block; max-height: 430px; }
+    .orbita g[data-tema] { cursor: pointer; }
+    .orbita ellipse { fill: none; stroke: #2f4370; stroke-width: 1.5; stroke-dasharray: 4 6; }
+    .orbita text { font: 900 17px Nunito, sans-serif; text-anchor: middle; }
+    .cal-toolbar { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding: 10px 12px; background: var(--board-soft); border: 2px solid var(--border-strong); border-radius: 10px; margin-bottom: 12px; }
+    .cal-toolbar .input { flex: 1 1 220px; }
+    .cal-table-wrap { overflow-x: auto; border: 2px solid var(--border-strong); border-radius: 10px; }
+    .cal-table { width: 100%; border-collapse: collapse; font-size: 12.5px; background: var(--board-card); }
+    .cal-table th { text-align: left; padding: 9px 10px; background: var(--dark); color: var(--muted); font-family: 'JetBrains Mono', monospace; font-size: 11px; white-space: nowrap; }
+    .cal-table td { padding: 9px 10px; border-top: 1.5px solid var(--border); vertical-align: middle; }
+    .cal-table tr.foco td { background: #1c2541; }
+    .cal-table .tema { font-weight: 900; font-size: 13.5px; line-height: 1.3; min-width: 200px; }
+    .cal-table .angulo { color: var(--muted); line-height: 1.45; min-width: 260px; }
+    .bola { width: 22px; height: 22px; border-radius: 50%; display: inline-block; background: radial-gradient(circle at 32% 30%, #ffffffb0, #0000 42%), radial-gradient(circle at 34% 32%, var(--c) 30%, #04060c 105%); vertical-align: middle; }
+    .num { font-family: 'JetBrains Mono', monospace; font-weight: 800; color: var(--muted); }
+
+    /* formulários */
+    .desc-box, .input, select { font-family: inherit; font-size: 13px; color: var(--ink); background: var(--board-soft); border: 2px solid var(--border-strong); border-radius: 10px; padding: 8px 11px; outline: none; min-height: 38px; }
+    .input:focus, select:focus { background: #1b2746; border-color: var(--yellow); }
+
+    /* publicação social */
+    .social-top-bar { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
+    .social-top-bar select { flex: 1 1 280px; max-width: 520px; }
+    .social-platforms-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start; }
+    .platform-card { background: var(--board-card); border: 2px solid var(--border-strong); border-radius: var(--radius); padding: 14px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 10px; }
+    .platform-card.yt { border-top: 6px solid #ff3b3b; }
+    .platform-card.ig { border-top: 6px solid #c55bff; }
+    .field-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+    .field-head strong { font-size: 13px; }
+
+    /* voz e trilha */
+    .cards-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; }
+    .idea-card { background: var(--board-soft); border: 2px solid var(--border-strong); border-top: 6px solid var(--c, var(--blue)); border-radius: 12px; padding: 14px; box-shadow: 2px 3px 0 rgba(0,0,0,0.45); display: flex; flex-direction: column; gap: 8px; }
+    .idea-card h4 { font-size: 15px; font-weight: 900; color: var(--c, var(--ink)); }
+    .idea-meta { font-size: 12.5px; color: var(--muted); line-height: 1.45; }
+    ul.clean { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    ul.clean li { background: var(--board-soft); border: 1.5px solid var(--border-strong); border-radius: 10px; padding: 9px 11px; font-size: 13px; line-height: 1.45; }
+    ul.tracks { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; }
+
+    /* identidade */
+    .brand-grid { display: grid; grid-template-columns: 370px minmax(0, 1fr); gap: 18px; align-items: start; margin-bottom: 18px; }
+    .brand-grid .box { margin-bottom: 0; }
+    .avatar-preview-wrap { display: flex; justify-content: space-around; align-items: center; gap: 14px; padding: 12px 4px 16px; flex-wrap: wrap; }
+    .avatar-preview-wrap button { appearance: none; border: 0; padding: 0; background: none; cursor: zoom-in; }
+    .avatar-sq, .avatar-circle { width: 136px; height: 136px; border: 2.5px solid var(--border-strong); box-shadow: var(--shadow-solid); object-fit: cover; background: var(--dark); }
+    .avatar-sq { border-radius: 14px; } .avatar-circle { border-radius: 50%; }
+    .banner-stage { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; border: 2px solid var(--border-strong); background: var(--dark); margin-bottom: 12px; }
+    .banner-stage > button { appearance: none; border: 0; padding: 0; background: none; cursor: zoom-in; width: 100%; height: 100%; display: block; }
+    .banner-stage img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .safe-overlay { position: absolute; inset: 0; display: none; align-items: center; justify-content: center; background: rgba(4, 6, 12, 0.55); pointer-events: none; }
+    .safe-overlay.show { display: flex; }
+    .safe-mobile-box { width: 60.3%; height: 29.3%; border: 2.5px dashed var(--yellow); background: rgba(255, 184, 101, 0.1); position: relative; }
+    .safe-mobile-box::after { content: 'ÁREA DO CELULAR (1546×423)'; position: absolute; top: -22px; left: 0; font-family: 'JetBrains Mono', monospace; font-size: 10px; font-weight: 800; background: var(--yellow); color: #1c0f00; padding: 2px 7px; border-radius: 5px; white-space: nowrap; }
+    .palette-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
+    .swatch { appearance: none; font-family: inherit; color: var(--ink); text-align: left; padding: 0; border: 2px solid var(--border-strong); border-radius: 11px; overflow: hidden; background: var(--board-card); cursor: pointer; box-shadow: 2px 2px 0 rgba(0,0,0,0.45); transition: transform 0.12s ease; }
+    .swatch:hover { transform: translate(-1px, -1px); }
+    .swatch-top { height: 56px; border-bottom: 2px solid var(--border-strong); }
+    .swatch-body { padding: 8px 10px; font-size: 11.5px; display: block; }
+    .swatch-body strong { display: block; font-size: 12.5px; }
+    .swatch-body code { font-size: 11px; color: var(--yellow); font-weight: 700; display: block; }
+    .switch { display: inline-flex; align-items: center; gap: 7px; font-size: 12.5px; font-weight: 800; cursor: pointer; }
+    .switch input { width: 16px; height: 16px; accent-color: var(--yellow); }
+
+    .lightbox { position: fixed; inset: 0; z-index: 200; background: rgba(2, 4, 10, 0.92); display: none; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out; }
+    .lightbox.open { display: flex; }
+    .lightbox img { max-width: 94vw; max-height: 92vh; border-radius: 12px; border: 3px solid #fff; }
+    .toast { position: fixed; bottom: 22px; right: 22px; z-index: 300; background: #000; color: #fff; border: 2px solid var(--yellow); padding: 10px 16px; border-radius: 11px; font-size: 13px; font-weight: 800; opacity: 0; transform: translateY(12px); pointer-events: none; transition: all 0.2s ease; max-width: 440px; }
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    @media (min-width: 1081px) {
+      .ep-list { max-height: calc(100vh - 170px); overflow-y: auto; padding: 2px 8px 6px 2px; }
+    }
+    @media (max-width: 1080px) {
+      .episodes-grid, .video-stage-grid, .brand-grid, .auto-top-grid, .social-platforms-grid, .sub-grid-2 { grid-template-columns: minmax(0, 1fr); }
+      .ep-list { flex-direction: row; overflow-x: auto; padding-bottom: 8px; }
+      .ep-item { flex: 0 0 270px; }
+      .phone-shell { max-width: 300px; width: 100%; margin: 0 auto; }
+    }
+    @media (max-width: 640px) {
+      .topbar { padding: 10px 14px; }
+      .topbar::after { width: 240px; height: 240px; right: -90px; }
+      .tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 -14px; padding: 2px 14px 4px; width: calc(100% + 28px); }
+      .tabs::-webkit-scrollbar { display: none; }
+      .pane { padding: 16px 14px 56px; }
+      .detail-panel { padding: 14px; }
+      .detail-title { font-size: 20px; }
+      .frames-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .thumbs-row { grid-template-columns: repeat(auto-fill, minmax(min(100%, 160px), 1fr)); }
+    }
+    .ep-list::-webkit-scrollbar { width: 10px; height: 10px; }
+    .ep-list::-webkit-scrollbar-track { background: #04060c; border-radius: 999px; }
+    .ep-list::-webkit-scrollbar-thumb { background: #2a3a5e; border-radius: 999px; border: 2px solid #04060c; }
+    .ep-list::-webkit-scrollbar-thumb:hover { background: #ffb865; }
+    @supports (-moz-appearance: none) { .ep-list { scrollbar-width: thin; scrollbar-color: #2a3a5e #04060c; } }
+  </style>
 </head>
 <body>
-<header>
-  <div class="marca">
-    <img src="./assets/avatar.png" alt="" />
-    <div><h1>Fatos no Espaço</h1><div class="fraco peq">E se…? A resposta em 1 minuto, com imagens em 3D</div></div>
-  </div>
-  <nav role="tablist" aria-label="Abas do Fatos no Espaço">
-    <button role="tab" data-aba="videos">Vídeos e entregas</button>
-    <button role="tab" data-aba="capas">Thumbnails</button>
-    <button role="tab" data-aba="calendario">Calendário</button>
-    <button role="tab" data-aba="textos">Publicação social</button>
-    <button role="tab" data-aba="som">Voz e trilha</button>
-    <button role="tab" data-aba="marca">Identidade do canal</button>
-  </nav>
-</header>
-<main>
-  <section role="tabpanel" id="videos"><div class="videos"><div><span class="fraco" id="quantos"></span><div class="lista" id="lista"></div></div><div class="detalhe" id="detalhe">Carregando os vídeos…</div></div></section>
-  <section role="tabpanel" id="capas" hidden><div class="grade" id="gradeCapas"></div></section>
-  <section role="tabpanel" id="calendario" hidden>
-    <div class="pilha">
-      <div class="caixa orbita"><svg id="orbita" viewBox="0 0 760 430" role="img" aria-label="Temas do calendário em volta da Terra"></svg><div id="resumo"></div></div>
-      <div class="caixa">
-        <div class="filtro"><input id="busca" type="search" placeholder="Buscar tema" aria-label="Buscar tema" /><select id="situacao" aria-label="Situação"><option value="">Todos os temas</option><option value="PENDENTE">Na fila</option><option value="PRODUZIDO">Prontos</option><option value="FEITO">Postados</option></select></div>
-        <ol class="temas" id="temas"></ol>
+  <header class="topbar">
+    <div class="brand">
+      <img class="brand-avatar" src="./assets/avatar.png" alt="Fatos no Espaço" />
+      <div>
+        <div class="brand-title">Fatos <span>no</span> Espaço</div>
+        <div class="brand-sub">CENTRAL VISUAL DO CANAL · ESPAÇO EM 3D 9:16</div>
+      </div>
+    </div>
+
+    <nav class="tabs" role="tablist" aria-label="Abas do Fatos no Espaço">
+      <button class="tab-btn active" role="tab" data-aba="videos">📺 Vídeos &amp; Entregas</button>
+      <button class="tab-btn" role="tab" data-aba="capas">🖼️ Thumbnails</button>
+      <button class="tab-btn" role="tab" data-aba="calendario">📅 Calendário</button>
+      <button class="tab-btn" role="tab" data-aba="textos">📣 Publicação Social</button>
+      <button class="tab-btn" role="tab" data-aba="som">🎙️ Voz &amp; Trilha</button>
+      <button class="tab-btn" role="tab" data-aba="marca">🎨 Identidade do Canal</button>
+    </nav>
+
+    <div class="top-actions">
+      <span class="pill" id="redesPill">YT · IG</span>
+      <button class="btn" data-atualiza>↻ Atualizar</button>
+    </div>
+  </header>
+
+  <!-- ABA 1: VÍDEOS & ENTREGAS -->
+  <section class="pane active" role="tabpanel" id="pane-videos">
+    <div class="episodes-grid">
+      <div>
+        <div class="label-mono" style="margin-left:4px;">Episódios produzidos (<span id="epCount">0</span>)</div>
+        <div class="ep-list" id="epList"></div>
+      </div>
+      <div class="detail-panel" id="epDetail"><div class="empty">Carregando os vídeos do Fatos no Espaço…</div></div>
+    </div>
+  </section>
+
+  <!-- ABA 2: THUMBNAILS -->
+  <section class="pane" role="tabpanel" id="pane-capas">
+    <div class="box">
+      <div class="box-head">
+        <h3>🖼️ Galeria de Capas 9:16</h3>
+        <span class="pill pill-ok" id="capasCount">0 arquivo(s)</span>
+      </div>
+      <p class="muted small" style="margin-bottom:14px;">A capa é a própria pergunta do vídeo e aparece já no primeiro segundo. Clique para ampliar ou baixe em JPG.</p>
+      <div class="thumbs-row" id="capasGrid"></div>
+    </div>
+  </section>
+
+  <!-- ABA 3: CALENDÁRIO -->
+  <section class="pane" role="tabpanel" id="pane-calendario">
+    <div class="auto-top-grid">
+      <div class="box">
+        <div class="box-head"><h3>📅 Progresso dos temas</h3><span class="pill pill-yellow" id="calPct">0%</span></div>
+        <div class="row" style="align-items:baseline;margin-bottom:10px;"><div class="kpi-big" id="calKpi">0 / 0</div><span class="muted small">temas com vídeo</span></div>
+        <div class="limit-bar-wrap" style="height:9px;margin-bottom:12px;"><div class="limit-bar" id="calBar" style="width:0%"></div></div>
+        <div class="row" id="calCounts"></div>
+      </div>
+      <div class="box">
+        <div class="box-head"><h3>🚀 Próximo tema</h3><span class="pill pill-blue">Na fila</span></div>
+        <div id="calNext"></div>
+      </div>
+      <div class="box">
+        <div class="box-head"><h3>🎭 Climas do canal</h3></div>
+        <div class="row" id="calMoods"></div>
+        <p class="muted small" style="margin-top:10px;">Cada clima define a cor do planeta na órbita e a trilha do vídeo.</p>
+      </div>
+    </div>
+
+    <div class="box orbita">
+      <div class="box-head"><h3>🪐 Órbita dos temas</h3><span class="muted small">Planetas acesos já têm vídeo · clique para achar na lista</span></div>
+      <svg id="orbita" viewBox="0 0 760 430" role="img" aria-label="Temas do calendário em volta da Terra"></svg>
+    </div>
+
+    <div class="box">
+      <div class="box-head"><h3>🗂️ Lista de temas</h3><span class="pill" id="calShown">0 tema(s)</span></div>
+      <div class="cal-toolbar">
+        <input class="input" id="busca" type="search" placeholder="🔎 Buscar tema" aria-label="Buscar tema" />
+        <select id="situacao" aria-label="Situação">
+          <option value="">Todos os temas</option>
+          <option value="PENDENTE">Na fila</option>
+          <option value="PRODUZIDO">Prontos</option>
+          <option value="FEITO">Postados</option>
+        </select>
+      </div>
+      <div class="cal-table-wrap">
+        <table class="cal-table">
+          <thead><tr><th>Nº</th><th></th><th>TEMA</th><th>ÂNGULO DO ROTEIRO</th><th>CLIMA</th><th>SITUAÇÃO</th><th>AÇÃO</th></tr></thead>
+          <tbody id="calBody"></tbody>
+        </table>
       </div>
     </div>
   </section>
-  <section role="tabpanel" id="textos" hidden><div class="pilha"><div class="filtro"><select id="qualVideo" aria-label="Vídeo"></select></div><div class="duas" id="redes"></div></div></section>
-  <section role="tabpanel" id="som" hidden>
-    <div class="pilha">
-      <div class="caixa"><h3>Voz do canal</h3><p class="fraco" style="max-width:70ch">Narrador brasileiro muito empolgado, com energia alta, sorriso na voz e ritmo rápido, como quem conta a coisa mais incrível do mundo para um amigo. É a mesma voz e a mesma entonação em todos os vídeos.</p></div>
-      <div class="nums"><div><strong>pt-br-storyteller-5</strong><span>voz do Gemini</span></div><div><strong>140 a 205 Hz</strong><span>tom aceito na conferência</span></div><div><strong>−14 LUFS</strong><span>volume final</span></div><div><strong>135 a 165</strong><span>palavras por vídeo</span></div></div>
-      <div class="caixa"><h3>A trilha muda com o tema</h3><div class="trilhas" id="trilhas"></div></div>
-    </div>
-  </section>
-  <section role="tabpanel" id="marca" hidden>
-    <div class="pilha">
-      <div class="caixa"><div class="linha entre"><h3>Banner do YouTube</h3><div class="linha"><label class="linha"><input type="checkbox" id="seguro" /> Mostrar área do celular</label><a class="bt sol" href="./assets/marca/banner_youtube_2560x1440.jpg" download="fatos_no_espaco_banner.jpg">Baixar banner</a></div></div><div class="banner"><img src="./assets/marca/banner_youtube_2560x1440.jpg" alt="Banner do canal: Terra, título e Sol" loading="lazy" /><i id="area" hidden></i></div></div>
-      <div class="duas">
-        <div class="caixa"><h3>Foto de perfil</h3><div class="logos"><img src="./assets/avatar.png" alt="Logo quadrada" /><img src="./assets/avatar.png" alt="Logo no recorte redondo" /></div><div class="linha" style="margin-top:14px"><a class="bt sol" href="./assets/avatar.png" download="fatos_no_espaco_youtube_800.png">Baixar YouTube</a><a class="bt" href="./assets/marca/logo_instagram_1080.png" download="fatos_no_espaco_instagram_1080.png">Baixar Instagram</a></div></div>
-        <div class="caixa"><div class="linha entre"><h3>Descrição do canal</h3><button class="bt" data-copia="canal">Copiar</button></div><div class="texto" id="sobre"></div></div>
+
+  <!-- ABA 4: PUBLICAÇÃO SOCIAL -->
+  <section class="pane" role="tabpanel" id="pane-textos">
+    <div class="box">
+      <div class="social-top-bar">
+        <span class="label-mono">Vídeo</span>
+        <select id="qualVideo" aria-label="Vídeo"></select>
+        <span class="pill pill-blue">Hashtags só no título do YouTube</span>
+        <span class="pill">Aviso de IA sempre ligado</span>
       </div>
-      <div class="caixa"><h3>Cores do canal</h3><div class="cores" id="cores"></div></div>
-      <div class="caixa"><h3>Regras de todo vídeo</h3><ul class="regras"><li>A capa é a pergunta, e ela já aparece no primeiro segundo.</li><li>Vídeo em pé, 1080×1920, 30 quadros por segundo, com cerca de 55 segundos.</li><li>No meio vem a virada: “Mas o pior vem agora!”.</li><li>O último trecho emenda no começo, para o vídeo repetir sem corte.</li><li>Números com fonte, e “provavelmente” quando a ciência ainda não tem certeza.</li><li>No YouTube, hashtags só no título, e o aviso de IA sempre ligado.</li></ul></div>
+      <div class="social-platforms-grid" id="redes"></div>
     </div>
   </section>
-</main>
-<dialog id="zoom"><img alt="" /></dialog>
-<div id="aviso" role="status"></div>
-<script>
-// O player é um <iframe> do youtube-nocookie que só carrega quando a pessoa toca no vídeo.
-// Tudo que vem dos dados passa por esc(); nenhum botão leva dado dentro de onclick.
-{
-const $ = (id) => document.getElementById(id);
-const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (m) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
-const link = (u) => (/^https:\/\//.test(String(u)) ? esc(u) : '#');
-const relogio = (s) => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
-const ESTADO = { FEITO: 'Postado', PRODUZIDO: 'Pronto', PENDENTE: 'Na fila', PAUSADO: 'Pausado' };
-let D, atual, copias = {};
-const clima = (id) => (D.moods.find((m) => m.id === id) || { name: id }).name;
-const cor = (id) => (/^[a-z]+$/.test(id) ? `--c:var(--${id})` : '');
-const seloClima = (id) => (id ? `<span class="selo clima" style="${cor(id)}">${esc(clima(id))}</span>` : '');
-const situacao = (e) => (e.youtube || e.instagram ? '<span class="selo ok">Postado</span>' : '<span class="selo sol">Não postado</span>');
 
-function aba(id) {
-  document.querySelectorAll('[role=tab]').forEach((b) => b.setAttribute('aria-selected', b.dataset.aba === id));
-  document.querySelectorAll('[role=tabpanel]').forEach((p) => { p.hidden = p.id !== id; });
-}
-function mostra(id) {
-  const e = D.episodes.find((x) => x.id === id); if (!e) return; atual = id;
-  $('lista').innerHTML = D.episodes.map((x) => `<button data-video="${esc(x.id)}" aria-current="${x.id === id}"><img src="${esc(x.thumb)}" alt="" /><span><strong>${esc(x.title)}</strong><span class="linha">${situacao(x)}<span class="fraco peq">${relogio(x.duration_s)}</span></span></span></button>`).join('');
-  $('detalhe').innerHTML = `
-  <div class="linha entre"><div><div class="linha" style="margin-bottom:8px"><span class="selo">Vídeo ${e.n}</span>${situacao(e)}${seloClima(e.mood)}</div><h2>${esc(e.title)}</h2></div>
-  <div class="linha">${e.youtube ? `<a class="bt sol" href="${link(e.youtube.url)}" target="_blank" rel="noopener">YouTube</a>` : ''}${e.instagram ? `<a class="bt" href="${link(e.instagram.url)}" target="_blank" rel="noopener">Instagram</a>` : ''}<button class="bt" data-textos="${esc(e.id)}">Textos do post</button></div></div>
-  <div class="palco"><div class="tela" id="tela"><img src="${esc(e.cover.src)}" alt="Capa: ${esc(e.title)}" />${e.youtube ? '<button data-toca aria-label="Assistir ao vídeo"></button>' : '<p>O vídeo toca aqui depois de postado no YouTube</p>'}</div>
-  <div class="pilha"><div class="nums"><div><strong>${relogio(e.duration_s)}</strong><span>duração</span></div><div><strong>${e.script.length}</strong><span>frases</span></div><div><strong>${esc(e.size_mb).replace('.', ',')} MB</strong><span>arquivo</span></div>${e.track ? `<div><strong>${esc(e.track)}</strong><span>trilha</span></div>` : ''}</div>
-  <div class="caixa"><h3>O vídeo em ${e.frames.length} cenas</h3><div class="filme">${e.frames.map((f) => `<button data-zoom="${esc(f.src)}"><img src="${esc(f.src)}" alt="" loading="lazy" /><b>${relogio(f.t)}</b><span>${esc(f.texto)}</span></button>`).join('')}</div></div></div></div>
-  <div class="caixa"><div class="linha entre"><h3>Roteiro falado</h3><button class="bt" data-copia="roteiro">Copiar roteiro</button></div><ol class="falas">${e.script.map((f) => `<li><b>${relogio(f.t)}</b><span>${esc(f.texto)}</span></li>`).join('')}</ol></div>`;
-  copias.roteiro = e.script.map((f) => f.texto).join('\n');
-}
-function textos(id) {
-  const e = D.episodes.find((x) => x.id === id); if (!e) return; $('qualVideo').value = id;
-  Object.assign(copias, { titulo: e.youtube_text.titulo, descricao: e.youtube_text.descricao, legenda: e.instagram_text });
-  const campo = (nome, chave, max) => `<div class="linha entre"><strong>${nome}</strong><span class="linha"><span class="fraco peq">${[...copias[chave] || ''].length} de ${max}</span><button class="bt" data-copia="${chave}">Copiar</button></span></div><div class="texto">${esc(copias[chave] || 'Este vídeo ainda não tem texto.')}</div>`;
-  $('redes').innerHTML = `<div class="caixa"><div class="linha entre"><h3>YouTube</h3><span class="selo ${D.channel.youtube.api ? 'ok' : 'sol'}">${D.channel.youtube.api ? 'Conectado' : 'Postagem à mão'}</span></div>${campo('Título', 'titulo', 100)}<div style="height:18px"></div>${campo('Descrição', 'descricao', 5000)}</div>
-  <div class="caixa"><div class="linha entre"><h3>Instagram</h3><span class="selo ${D.channel.instagram.api ? 'ok' : 'sol'}">${D.channel.instagram.api ? 'Conectado' : 'Postagem à mão'}</span></div>${campo('Legenda', 'legenda', 2200)}</div>`;
-}
-function temas() {
-  const q = $('busca').value.trim().toLowerCase(), s = $('situacao').value;
-  $('temas').innerHTML = D.calendar.map((c, i) => ((!s || c.status === s) && (!q || (c.title + c.angle).toLowerCase().includes(q)) ? `<li id="tema${i}"><i class="bola" style="${cor(c.mood)}"></i><div><strong>${esc(c.title)}</strong><span class="fraco peq">${esc(c.angle)}</span></div><div class="linha">${seloClima(c.mood)}<span class="selo ${c.status === 'FEITO' ? 'ok' : c.status === 'PRODUZIDO' ? 'sol' : ''}">${ESTADO[c.status] || esc(c.status)}</span>${c.status === 'PENDENTE' ? `<button class="bt" data-pedido="${i}">Copiar pedido</button>` : ''}</div></li>` : '')).join('') || '<li>Nenhum tema com esse filtro.</li>';
-}
-// Assinatura do canal: cada tema é um planeta na órbita da Terra; aceso quando o vídeo já existe
-function orbita() {
-  const n = D.calendar.length, prox = D.calendar.findIndex((c) => c.status === 'PENDENTE'), feitos = D.calendar.filter((c) => c.status === 'FEITO' || c.status === 'PRODUZIDO').length;
-  const pos = D.calendar.map((c, i) => { const t = -Math.PI / 2 + (i / n) * 2 * Math.PI; return { c, i, x: 380 + 325 * Math.cos(t), y: 215 + 160 * Math.sin(t), feito: c.status !== 'PENDENTE' && c.status !== 'PAUSADO' }; });
-  $('orbita').innerHTML = `<defs><clipPath id="disco"><circle cx="380" cy="215" r="91" /></clipPath></defs><ellipse cx="380" cy="215" rx="325" ry="160" /><circle cx="380" cy="215" r="96" fill="#5fb4ff" opacity=".22" /><image href="./assets/terra.jpg" x="274" y="107" width="212" height="212" clip-path="url(#disco)" />` +
-    pos.map((p) => `<g data-tema="${p.i}"><title>${esc(p.c.title)}</title>${p.i === prox ? `<circle cx="${p.x}" cy="${p.y}" r="31" fill="none" stroke="#ffb865" stroke-width="2.5" />` : ''}<circle cx="${p.x}" cy="${p.y}" r="22" style="fill:${p.feito ? `var(--${/^[a-z]+$/.test(p.c.mood) ? p.c.mood : 'ar'})` : '#16213b'};stroke:var(--${/^[a-z]+$/.test(p.c.mood) ? p.c.mood : 'ar'});stroke-width:2" /><text x="${p.x}" y="${p.y + 6}" style="fill:${p.feito ? '#04060c' : '#f4f7ff'}">${p.i + 1}</text></g>`).join('');
-  $('resumo').innerHTML = `<div class="total">${feitos} de ${n}</div><p class="fraco">temas com vídeo pronto. Os planetas acesos já foram feitos.</p>${prox >= 0 ? `<p style="margin-top:18px" class="fraco">Próximo tema</p><h2>${esc(D.calendar[prox].title)}</h2><button class="bt sol" style="margin-top:12px" data-pedido="${prox}">Copiar pedido</button>` : ''}`;
-}
-let relogioAviso;
-const avisa = (t) => { $('aviso').textContent = t; clearTimeout(relogioAviso); relogioAviso = setTimeout(() => { $('aviso').textContent = ''; }, 2200); };
-const copia = (t) => navigator.clipboard.writeText(t).then(() => avisa('Copiado'), () => avisa('Não consegui copiar. Selecione o texto e copie.'));
+  <!-- ABA 5: VOZ & TRILHA -->
+  <section class="pane" role="tabpanel" id="pane-som">
+    <div class="box">
+      <div class="box-head"><h3>🎙️ Voz do canal</h3><span class="pill pill-ok">Mesma voz em todo vídeo</span></div>
+      <p class="muted small" style="max-width:75ch;margin-bottom:14px;">Narrador brasileiro muito empolgado, com energia alta, sorriso na voz e ritmo rápido, como quem conta a coisa mais incrível do mundo para um amigo. É a mesma voz e a mesma entonação em todos os vídeos.</p>
+      <div class="metrics-grid">
+        <div class="metric-card pass"><strong>pt-br-storyteller-5</strong><span>voz do Gemini</span></div>
+        <div class="metric-card"><strong>140 a 205 Hz</strong><span>tom aceito na conferência</span></div>
+        <div class="metric-card"><strong>−14 LUFS</strong><span>volume final</span></div>
+        <div class="metric-card"><strong>135 a 165</strong><span>palavras por vídeo</span></div>
+      </div>
+    </div>
+    <div class="box">
+      <div class="box-head"><h3>🎵 A trilha muda com o clima do tema</h3><span class="pill" id="moodsCount">0 climas</span></div>
+      <div class="cards-grid" id="trilhas"></div>
+    </div>
+  </section>
 
-document.addEventListener('click', (ev) => {
-  const b = ev.target.closest('[data-aba],[data-video],[data-toca],[data-textos],[data-zoom],[data-copia],[data-pedido],[data-tema],[data-cor]'); if (!b) return; const d = b.dataset;
-  if (d.aba) aba(d.aba);
-  else if (d.video) mostra(d.video);
-  else if (d.textos) { textos(d.textos); aba('textos'); }
-  else if (d.zoom) { $('zoom').firstElementChild.src = d.zoom; $('zoom').showModal(); }
-  else if (d.copia) copia(copias[d.copia] || '');
-  else if (d.cor) copia(d.cor);
-  else if (d.pedido) copia(`Faça o vídeo do Fatos no Espaço: "${D.calendar[d.pedido].title}"`);
-  else if (d.tema) { $('busca').value = ''; $('situacao').value = ''; temas(); const l = $('tema' + d.tema); l.classList.add('foco'); l.scrollIntoView({ block: 'center' }); }
-  else if ('toca' in d) { const e = D.episodes.find((x) => x.id === atual), f = document.createElement('iframe'); f.src = e.youtube.embed + '?autoplay=1&rel=0'; f.title = e.title; f.allow = 'autoplay; fullscreen; encrypted-media'; $('tela').replaceChildren(f); }
-});
-$('zoom').addEventListener('click', () => $('zoom').close());
-$('busca').addEventListener('input', temas); $('situacao').addEventListener('change', temas);
-$('qualVideo').addEventListener('change', (ev) => textos(ev.target.value));
-$('seguro').addEventListener('change', (ev) => { $('area').hidden = !ev.target.checked; });
-aba('videos');
+  <!-- ABA 6: IDENTIDADE DO CANAL -->
+  <section class="pane" role="tabpanel" id="pane-marca">
+    <div class="brand-grid">
+      <div class="box">
+        <div class="box-head"><h3>🪐 Foto de perfil</h3><span class="pill">800 · 1080 px</span></div>
+        <div class="avatar-preview-wrap">
+          <button data-zoom="./assets/avatar.png" aria-label="Ampliar logo"><img class="avatar-sq" src="./assets/avatar.png" alt="Logo quadrada" /></button>
+          <button data-zoom="./assets/avatar.png" aria-label="Ampliar logo redonda"><img class="avatar-circle" src="./assets/avatar.png" alt="Logo no recorte redondo" /></button>
+        </div>
+        <div class="row">
+          <a class="btn btn-primary" href="./assets/avatar.png" download="fatos_no_espaco_youtube_800.png">⬇ YouTube</a>
+          <a class="btn" href="./assets/marca/logo_instagram_1080.png" download="fatos_no_espaco_instagram_1080.png">⬇ Instagram</a>
+        </div>
+      </div>
+      <div class="box">
+        <div class="box-head">
+          <h3>🌍 Banner do YouTube</h3>
+          <div class="row">
+            <label class="switch"><input type="checkbox" id="seguro" /> Mostrar área do celular</label>
+            <a class="btn btn-primary" href="./assets/marca/banner_youtube_2560x1440.jpg" download="fatos_no_espaco_banner.jpg">⬇ Baixar banner</a>
+          </div>
+        </div>
+        <div class="banner-stage">
+          <button data-zoom="./assets/marca/banner_youtube_2560x1440.jpg" aria-label="Ampliar banner"><img src="./assets/marca/banner_youtube_2560x1440.jpg" alt="Banner do canal: Terra, título e Sol" loading="lazy" /></button>
+          <div class="safe-overlay" id="area"><div class="safe-mobile-box"></div></div>
+        </div>
+        <p class="muted small">2560×1440 px. A parte tracejada é o que aparece no celular.</p>
+      </div>
+    </div>
+    <div class="sub-grid-2" style="margin-bottom:18px;">
+      <div class="box" style="margin-bottom:0;">
+        <div class="box-head"><h3>📝 Descrição do canal</h3><button class="btn" data-copia="canal">📋 Copiar</button></div>
+        <div class="text-block" id="sobre"></div>
+        <div class="row" style="margin-top:12px;" id="canaisLinks"></div>
+      </div>
+      <div class="box" style="margin-bottom:0;">
+        <div class="box-head"><h3>📏 Regras de todo vídeo</h3></div>
+        <ul class="clean">
+          <li>A capa é a pergunta, e ela já aparece no primeiro segundo.</li>
+          <li>Vídeo em pé, 1080×1920, 30 quadros por segundo, com cerca de 55 segundos.</li>
+          <li>No meio vem a virada: “Mas o pior vem agora!”.</li>
+          <li>O último trecho emenda no começo, para o vídeo repetir sem corte.</li>
+          <li>Números com fonte, e “provavelmente” quando a ciência ainda não tem certeza.</li>
+          <li>No YouTube, hashtags só no título, e o aviso de IA sempre ligado.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="box">
+      <div class="box-head"><h3>🎨 Cores do canal</h3><span class="muted small">Clique para copiar o código</span></div>
+      <div class="palette-grid" id="cores"></div>
+    </div>
+  </section>
 
-fetch('./data/studio_data.json?t=' + Date.now()).then((r) => r.json()).then((dados) => {
-  D = dados; copias.canal = D.channel.description;
-  $('quantos').textContent = D.episodes.length + (D.episodes.length === 1 ? ' vídeo produzido' : ' vídeos produzidos');
-  $('qualVideo').innerHTML = D.episodes.map((e) => `<option value="${esc(e.id)}">${esc(e.title)}</option>`).join('');
-  $('gradeCapas').innerHTML = D.episodes.map((e) => `<article class="capa"><button data-zoom="${esc(e.cover.src)}" aria-label="Ampliar capa"><img src="${esc(e.cover.src)}" alt="Capa: ${esc(e.title)}" loading="lazy" /></button><div><strong>${esc(e.title)}</strong><p class="fraco peq">${esc(e.cover.dim)}, ${esc(e.cover.kb)} KB</p><a class="bt" href="${esc(e.cover.src)}" download="${esc(e.id)}_capa.jpg">Baixar capa</a></div></article>`).join('');
-  $('trilhas').innerHTML = D.moods.map((m) => `<div style="${cor(m.id)}"><h3>${esc(m.name)}</h3><p class="fraco peq">${esc(m.when)}</p><ul>${m.tracks.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></div>`).join('');
-  $('sobre').textContent = D.channel.description;
-  $('cores').innerHTML = [['Espaço', '#04060c'], ['Painel', '#0b1222'], ['Atmosfera', '#5fb4ff'], ['Legenda', '#ffb865'], ['Lava', '#ff5a1c'], ['Alerta', '#ffd23f'], ['Branco', '#f4f7ff']].map(([n, c]) => `<button data-cor="${c}"><i style="background:${c}"></i><span><strong>${n}</strong><br />${c}</span></button>`).join('');
-  orbita(); temas();
-  const aberto = D.episodes.find((e) => e.youtube) || D.episodes[0]; if (aberto) { textos(aberto.id); mostra(aberto.id); } else $('detalhe').textContent = 'Nenhum vídeo produzido ainda.';
-}).catch(() => { $('detalhe').textContent = 'Não consegui carregar os dados. Atualize a página.'; });
-}
-</script>
+  <div class="lightbox" id="zoom"><img alt="" /></div>
+  <div class="toast" id="aviso" role="status"></div>
+
+  <script>
+  // O player é um <iframe> do youtube-nocookie que só carrega quando a pessoa toca no vídeo.
+  // Tudo que vem dos dados passa por esc(); nenhum botão leva dado dentro de onclick.
+  {
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (m) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
+  const link = (u) => (/^https:\/\//.test(String(u)) ? esc(u) : '#');
+  const embedOk = (u) => (/^https:\/\/www\.youtube(-nocookie)?\.com\/embed\/[\w-]{11}$/.test(String(u || '')) ? u : '');
+  const relogio = (s) => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+  const ESTADO = { FEITO: 'Postado', PRODUZIDO: 'Pronto', PENDENTE: 'Na fila', PAUSADO: 'Pausado' };
+  const PILL_ESTADO = { FEITO: 'pill-ok', PRODUZIDO: 'pill-yellow', PENDENTE: '', PAUSADO: 'pill-red' };
+  let D, atual, copias = {};
+  const clima = (id) => ((D.moods || []).find((m) => m.id === id) || { name: id }).name;
+  const cor = (id) => (/^[a-z]+$/.test(id || '') ? `--c:var(--${id})` : '');
+  const pillClima = (id) => (id ? `<span class="pill pill-dot" style="${cor(id)}">${esc(clima(id))}</span>` : '');
+  const situacao = (e) => (e.youtube || e.instagram ? '<span class="pill pill-ok">● Postado</span>' : '<span class="pill pill-yellow">Não postado</span>');
+
+  function aba(id) {
+    document.querySelectorAll('.tab-btn').forEach((b) => { const on = b.dataset.aba === id; b.classList.toggle('active', on); b.setAttribute('aria-selected', on); });
+    document.querySelectorAll('.pane').forEach((p) => p.classList.toggle('active', p.id === 'pane-' + id));
+    window.scrollTo({ top: 0 });
+  }
+
+  function lista() {
+    $('epList').innerHTML = D.episodes.map((x) => `
+      <button class="ep-item${x.id === atual ? ' active' : ''}" data-video="${esc(x.id)}" aria-current="${x.id === atual}">
+        <img class="ep-thumb-mini" src="${esc(x.thumb)}" alt="" />
+        <span>
+          <span class="ep-item-title" style="display:block;">${esc(x.title)}</span>
+          <span class="ep-item-meta"><span class="pill">#${String(x.n).padStart(2, '0')}</span>${situacao(x)}<span>${relogio(x.duration_s)}</span></span>
+        </span>
+      </button>`).join('') || '<div class="empty">Nenhum vídeo produzido ainda.</div>';
+  }
+
+  function mostra(id) {
+    const e = D.episodes.find((x) => x.id === id); if (!e) return; atual = id; lista();
+    const tela = embedOk(e.youtube && e.youtube.embed)
+      ? `<img src="${esc(e.cover.src)}" alt="Capa: ${esc(e.title)}" /><button class="play-btn" data-toca aria-label="Assistir ao vídeo">▶</button>`
+      : `<img src="${esc(e.cover.src)}" alt="Capa: ${esc(e.title)}" /><div class="phone-note">O vídeo toca aqui depois de postado no YouTube</div>`;
+    $('epDetail').innerHTML = `
+      <div class="detail-header">
+        <div>
+          <div class="row"><span class="pill pill-red">EPISÓDIO #${String(e.n).padStart(2, '0')}</span>${situacao(e)}${pillClima(e.mood)}<span class="pill">9:16 · 1080×1920</span></div>
+          <h2 class="detail-title">${esc(e.title)}</h2>
+        </div>
+        <div class="row">
+          ${e.youtube ? `<a class="btn" href="${link(e.youtube.url)}" target="_blank" rel="noopener">▶ YouTube</a>` : ''}
+          ${e.instagram ? `<a class="btn" href="${link(e.instagram.url)}" target="_blank" rel="noopener">📷 Instagram</a>` : ''}
+          <button class="btn btn-red" data-aba="capas">🖼️ Ver capas</button>
+          <button class="btn btn-primary" data-textos="${esc(e.id)}">📣 Textos do post</button>
+        </div>
+      </div>
+
+      <div class="video-stage-grid">
+        <div class="phone-shell"><div class="phone-screen" id="tela">${tela}</div></div>
+        <div class="side-stack">
+          <div class="metrics-grid">
+            <div class="metric-card"><strong>${relogio(e.duration_s)}</strong><span>duração</span></div>
+            <div class="metric-card"><strong>${e.script.length}</strong><span>frases</span></div>
+            <div class="metric-card"><strong>${esc(e.size_mb).replace('.', ',')} MB</strong><span>MP4 local</span></div>
+            ${e.track ? `<div class="metric-card pass"><strong>${esc(e.track)}</strong><span>trilha (${esc(clima(e.mood) || '—')})</span></div>` : ''}
+          </div>
+          <div class="box box-soft">
+            <div class="box-head"><h3>🖼️ Capa &amp; Validação Visual</h3><span class="pill pill-yellow">${esc(e.cover.dim)}</span></div>
+            <div class="thumbs-row" style="grid-template-columns:repeat(auto-fill,minmax(140px,170px));">
+              <div class="thumb-card">
+                <button data-zoom="${esc(e.cover.src)}" aria-label="Ampliar capa"><img src="${esc(e.cover.src)}" alt="Capa 9:16" /></button>
+                <div class="thumb-foot"><span><strong>Capa 9:16</strong><br /><span class="muted">${esc(e.cover.kb)} KB · JPG</span></span><a class="btn" href="${esc(e.cover.src)}" download="${esc(e.id)}_capa.jpg" aria-label="Baixar capa">⬇</a></div>
+              </div>
+            </div>
+          </div>
+          <div class="box box-soft">
+            <div class="box-head"><h3>📌 Entregas</h3></div>
+            <div class="row">
+              <span class="pill ${e.youtube ? 'pill-ok' : ''}">${e.youtube ? '✓' : '○'} YouTube${e.youtube && e.youtube.em ? ' · ' + esc(e.youtube.em) : ''}</span>
+              <span class="pill ${e.instagram ? 'pill-ok' : ''}">${e.instagram ? '✓' : '○'} Instagram</span>
+              <span class="pill ${e.youtube_text && e.youtube_text.titulo ? 'pill-ok' : ''}">${e.youtube_text && e.youtube_text.titulo ? '✓' : '○'} Textos</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="box box-soft">
+        <div class="box-head"><h3>🎬 O vídeo em ${e.frames.length} cenas (clique para ampliar)</h3></div>
+        <div class="frames-grid">
+          ${e.frames.map((f) => `<button class="frame-tile" data-zoom="${esc(f.src)}"><img src="${esc(f.src)}" alt="" loading="lazy" /><span class="f-cap"><b>${relogio(f.t)}</b>${esc(f.texto)}</span></button>`).join('')}
+        </div>
+      </div>
+
+      <div class="sub-grid-2">
+        <div>
+          <div class="box-head"><h3>📄 Roteiro falado (${e.script.length} frases)</h3><button class="btn" data-copia="roteiro">📋 Copiar</button></div>
+          <div class="text-block"><ol class="script">${e.script.map((f) => `<li><b>${relogio(f.t)}</b><span>${esc(f.texto)}</span></li>`).join('')}</ol></div>
+        </div>
+        <div>
+          <div class="box-head"><h3>📝 Legenda pronta</h3><button class="btn" data-copia="legendaEp">📋 Copiar</button></div>
+          <div class="text-block">${esc(e.instagram_text || 'Este vídeo ainda não tem legenda.')}</div>
+        </div>
+      </div>`;
+    copias.roteiro = e.script.map((f) => f.texto).join('\n');
+    copias.legendaEp = e.instagram_text || '';
+  }
+
+  function textos(id) {
+    const e = D.episodes.find((x) => x.id === id); if (!e) return; $('qualVideo').value = id;
+    const Y = e.youtube_text || {};
+    Object.assign(copias, { titulo: Y.titulo || '', descricao: Y.descricao || '', legenda: e.instagram_text || '' });
+    const campo = (nome, chave, max) => {
+      const n = [...(copias[chave] || '')].length, pct = Math.min(100, (n / max) * 100);
+      return `<div class="field-head"><strong>${nome}</strong><span class="row"><span class="pill ${n > max ? 'pill-red' : ''}">${n} / ${max}</span><button class="btn" data-copia="${chave}">📋 Copiar</button></span></div>
+        <div class="limit-bar-wrap"><div class="limit-bar ${n > max ? 'over' : pct > 85 ? 'warn' : ''}" style="width:${pct.toFixed(1)}%"></div></div>
+        <div class="text-block">${esc(copias[chave] || 'Este vídeo ainda não tem texto.')}</div>`;
+    };
+    const estado = (api) => `<span class="pill ${api ? 'pill-ok' : 'pill-yellow'}">${api ? '● Conectado' : 'Postagem à mão'}</span>`;
+    $('redes').innerHTML = `
+      <div class="platform-card yt">
+        <div class="box-head" style="margin-bottom:0;"><h3>▶ YouTube Shorts</h3>${estado(D.channel.youtube.api)}</div>
+        ${campo('Título', 'titulo', 100)}
+        ${campo('Descrição', 'descricao', 5000)}
+        ${e.youtube ? `<a class="btn" href="${link(e.youtube.url)}" target="_blank" rel="noopener" style="align-self:flex-start;">▶ Abrir no YouTube</a>` : ''}
+      </div>
+      <div class="platform-card ig">
+        <div class="box-head" style="margin-bottom:0;"><h3>📷 Instagram Reels</h3>${estado(D.channel.instagram.api)}</div>
+        ${campo('Legenda', 'legenda', 2200)}
+        ${e.instagram ? `<a class="btn" href="${link(e.instagram.url)}" target="_blank" rel="noopener" style="align-self:flex-start;">📷 Abrir no Instagram</a>` : ''}
+      </div>`;
+  }
+
+  function temas() {
+    const q = $('busca').value.trim().toLowerCase(), s = $('situacao').value;
+    let n = 0;
+    $('calBody').innerHTML = D.calendar.map((c, i) => {
+      if ((s && c.status !== s) || (q && !(c.title + ' ' + c.angle).toLowerCase().includes(q))) return '';
+      n++;
+      return `<tr id="tema${i}">
+        <td class="num">${String(i + 1).padStart(2, '0')}</td>
+        <td><i class="bola" style="${cor(c.mood)}"></i></td>
+        <td class="tema">${esc(c.title)}</td>
+        <td class="angulo">${esc(c.angle)}</td>
+        <td>${pillClima(c.mood)}</td>
+        <td><span class="pill ${PILL_ESTADO[c.status] || ''}">${ESTADO[c.status] || esc(c.status)}</span></td>
+        <td>${c.status === 'PENDENTE' ? `<button class="btn" data-pedido="${i}">📋 Copiar pedido</button>` : ''}</td>
+      </tr>`;
+    }).join('') || '<tr><td colspan="7" class="empty">Nenhum tema com esse filtro.</td></tr>';
+    $('calShown').textContent = n + ' tema(s)';
+  }
+
+  function resumoCalendario() {
+    const cal = D.calendar, conta = (st) => cal.filter((c) => c.status === st).length;
+    const feitos = conta('FEITO') + conta('PRODUZIDO'), pct = cal.length ? Math.round((feitos / cal.length) * 100) : 0;
+    $('calKpi').textContent = `${feitos} / ${cal.length}`;
+    $('calPct').textContent = pct + '%';
+    $('calBar').style.width = pct + '%';
+    $('calCounts').innerHTML = `<span class="pill pill-ok">POSTADO: ${conta('FEITO')}</span><span class="pill pill-yellow">PRONTO: ${conta('PRODUZIDO')}</span><span class="pill">NA FILA: ${conta('PENDENTE')}</span>`;
+    const prox = cal.findIndex((c) => c.status === 'PENDENTE');
+    $('calNext').innerHTML = prox >= 0
+      ? `<div class="row">${pillClima(cal[prox].mood)}<span class="pill">Tema ${String(prox + 1).padStart(2, '0')}</span></div><div class="next-title">${esc(cal[prox].title)}</div><button class="btn btn-primary" data-pedido="${prox}">📋 Copiar pedido</button>`
+      : '<p class="muted small">Todos os temas já têm vídeo. 🎉</p>';
+    $('calMoods').innerHTML = (D.moods || []).map((m) => pillClima(m.id)).join('');
+  }
+
+  // Assinatura do canal: cada tema é um planeta na órbita da Terra; aceso quando o vídeo já existe
+  function orbita() {
+    const n = D.calendar.length, prox = D.calendar.findIndex((c) => c.status === 'PENDENTE');
+    const pos = D.calendar.map((c, i) => { const t = -Math.PI / 2 + (i / Math.max(1, n)) * 2 * Math.PI; return { c, i, x: 380 + 325 * Math.cos(t), y: 215 + 160 * Math.sin(t), feito: c.status !== 'PENDENTE' && c.status !== 'PAUSADO' }; });
+    const v = (m) => `var(--${/^[a-z]+$/.test(m || '') ? m : 'blue'})`;
+    $('orbita').innerHTML = `<defs><clipPath id="disco"><circle cx="380" cy="215" r="91" /></clipPath></defs><ellipse cx="380" cy="215" rx="325" ry="160" /><circle cx="380" cy="215" r="98" fill="#5fb4ff" opacity=".18" /><image href="./assets/terra.jpg" x="274" y="107" width="212" height="212" clip-path="url(#disco)" />` +
+      pos.map((p) => `<g data-tema="${p.i}"><title>${esc(p.c.title)}</title>${p.i === prox ? `<circle cx="${p.x}" cy="${p.y}" r="31" fill="none" stroke="#ffb865" stroke-width="2.5" stroke-dasharray="5 4" />` : ''}<circle cx="${p.x}" cy="${p.y}" r="22" style="fill:${p.feito ? v(p.c.mood) : '#151f38'};stroke:${p.feito ? '#000' : v(p.c.mood)};stroke-width:2.5" /><text x="${p.x}" y="${p.y + 6}" style="fill:${p.feito ? '#04060c' : '#f4f7ff'}">${p.i + 1}</text></g>`).join('');
+  }
+
+  let relogioAviso;
+  const avisa = (t) => { const a = $('aviso'); a.textContent = t; a.classList.add('show'); clearTimeout(relogioAviso); relogioAviso = setTimeout(() => a.classList.remove('show'), 2200); };
+  const copia = (t, msg) => navigator.clipboard.writeText(t).then(() => avisa(msg || '✓ Copiado'), () => avisa('Não consegui copiar. Selecione o texto e copie.'));
+  const abreZoom = (src) => { $('zoom').firstElementChild.src = src; $('zoom').classList.add('open'); };
+
+  document.addEventListener('click', (ev) => {
+    const b = ev.target.closest('[data-aba],[data-video],[data-toca],[data-textos],[data-zoom],[data-copia],[data-pedido],[data-tema],[data-cor],[data-atualiza]'); if (!b) return; const d = b.dataset;
+    if (d.aba) aba(d.aba);
+    else if (d.video) mostra(d.video);
+    else if (d.textos) { textos(d.textos); aba('textos'); }
+    else if (d.zoom) abreZoom(d.zoom);
+    else if (d.copia) copia(copias[d.copia] || '');
+    else if (d.cor) copia(d.cor, '✓ Cor ' + d.cor + ' copiada');
+    else if (d.pedido) copia(`Faça o vídeo do Fatos no Espaço: "${D.calendar[d.pedido].title}"`, '✓ Pedido copiado');
+    else if (d.tema) {
+      $('busca').value = ''; $('situacao').value = ''; temas();
+      document.querySelectorAll('.cal-table tr.foco').forEach((r) => r.classList.remove('foco'));
+      const l = $('tema' + d.tema); if (l) { l.classList.add('foco'); l.scrollIntoView({ block: 'center', behavior: 'smooth' }); }
+    }
+    else if ('atualiza' in d) carrega(true);
+    else if ('toca' in d) {
+      const e = D.episodes.find((x) => x.id === atual), src = embedOk(e && e.youtube && e.youtube.embed); if (!src) return;
+      const f = document.createElement('iframe'); f.src = src + '?autoplay=1&rel=0'; f.title = e.title; f.allow = 'autoplay; fullscreen; encrypted-media'; f.allowFullscreen = true; $('tela').replaceChildren(f);
+    }
+  });
+  $('zoom').addEventListener('click', () => $('zoom').classList.remove('open'));
+  document.addEventListener('keydown', (ev) => { if (ev.key === 'Escape') $('zoom').classList.remove('open'); });
+  $('busca').addEventListener('input', temas); $('situacao').addEventListener('change', temas);
+  $('qualVideo').addEventListener('change', (ev) => textos(ev.target.value));
+  $('seguro').addEventListener('change', (ev) => $('area').classList.toggle('show', ev.target.checked));
+
+  function carrega(manual) {
+    fetch('./data/studio_data.json?t=' + Date.now()).then((r) => r.json()).then((dados) => {
+      D = dados; copias.canal = D.channel.description;
+      const yt = D.channel.youtube || {}, ig = D.channel.instagram || {};
+      $('redesPill').className = 'pill ' + (yt.api && ig.api ? 'pill-ok' : 'pill-blue');
+      $('redesPill').textContent = `YT ${yt.api ? '✓' : '○'} · IG ${ig.api ? '✓' : 'manual'}`;
+      $('epCount').textContent = D.episodes.length;
+      $('qualVideo').innerHTML = D.episodes.map((e) => `<option value="${esc(e.id)}">EP #${String(e.n).padStart(2, '0')} — ${esc(e.title)}</option>`).join('');
+      $('capasCount').textContent = D.episodes.length + ' arquivo(s)';
+      $('capasGrid').innerHTML = D.episodes.map((e) => `
+        <div class="thumb-card">
+          <button data-zoom="${esc(e.cover.src)}" aria-label="Ampliar capa"><img src="${esc(e.cover.src)}" alt="Capa: ${esc(e.title)}" loading="lazy" /></button>
+          <div class="thumb-foot"><span><strong>${esc(e.title)}</strong><br /><span class="muted">${esc(e.cover.dim)} · ${esc(e.cover.kb)} KB</span></span><a class="btn" href="${esc(e.cover.src)}" download="${esc(e.id)}_capa.jpg" aria-label="Baixar capa">⬇</a></div>
+        </div>`).join('') || '<div class="empty">Nenhuma capa ainda.</div>';
+      $('moodsCount').textContent = (D.moods || []).length + ' climas';
+      $('trilhas').innerHTML = (D.moods || []).map((m) => `<div class="idea-card" style="${cor(m.id)}"><h4>● ${esc(m.name)}</h4><p class="idea-meta">${esc(m.when)}</p><ul class="tracks">${m.tracks.map((t) => `<li class="pill">♪ ${esc(t)}</li>`).join('')}</ul></div>`).join('');
+      $('sobre').textContent = D.channel.description;
+      $('canaisLinks').innerHTML = `${yt.url ? `<a class="btn" href="${link(yt.url)}" target="_blank" rel="noopener">▶ ${esc(yt.handle || 'YouTube')}</a>` : ''}${ig.url ? `<a class="btn" href="${link(ig.url)}" target="_blank" rel="noopener">📷 ${esc(ig.handle || 'Instagram')}</a>` : ''}`;
+      $('cores').innerHTML = [['Espaço', '#04060c'], ['Painel', '#0e1528'], ['Atmosfera', '#5fb4ff'], ['Legenda', '#ffb865'], ['Lava', '#ff5a1c'], ['Alerta', '#ffd23f'], ['Branco', '#f4f7ff']].map(([n, c]) => `<button class="swatch" data-cor="${c}"><span class="swatch-top" style="background:${c};display:block;"></span><span class="swatch-body"><strong>${n}</strong><code>${c}</code></span></button>`).join('');
+      resumoCalendario(); orbita(); temas();
+      const aberto = D.episodes.find((e) => e.id === atual) || D.episodes.find((e) => e.youtube) || D.episodes[0];
+      if (aberto) { textos(aberto.id); mostra(aberto.id); } else { lista(); $('epDetail').innerHTML = '<div class="empty">Nenhum vídeo produzido ainda.</div>'; }
+      if (manual) avisa('✓ Dados atualizados');
+    }).catch(() => { $('epDetail').innerHTML = '<div class="empty">Não consegui carregar os dados. Atualize a página.</div>'; });
+  }
+  // abre direto numa aba pelo endereço (ex.: ...#calendario)
+  const inicial = location.hash.slice(1);
+  aba($('pane-' + inicial) ? inicial : 'videos');
+  carrega(false);
+  }
+  </script>
 </body>
 </html>
