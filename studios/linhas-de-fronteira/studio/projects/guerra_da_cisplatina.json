@@ -1,0 +1,844 @@
+{
+  "id": "guerra_da_cisplatina",
+  "title": "Guerra da Cisplatina (1825-1828)",
+  "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+  "duration": 150.0,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitles": {
+    "enabled": true
+  },
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#F5F0E4",
+    "land": "#E3DAC4",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "Na margem norte do Rio da Prata, a Banda Oriental vivia sob bandeira estrangeira. Desde 1821, ela era a Província Cisplatina, anexada pela coroa portuguesa e herdada pelo Império do Brasil. Em abril de 1825, trinta e três exilados partiram de Buenos Aires, cruzaram o rio Uruguai em barcos e desembarcaram na praia da Agraciada. Eram os Trinta e Três Orientais, liderados por Juan Antonio Lavalleja. Dali, a revolta se espalhou pelo interior como fogo no pampa. Em Florida, um congresso declarou a Banda Oriental unida às Províncias Unidas do Rio da Prata, e em Sarandí os orientais derrotaram os imperiais. Para Dom Pedro I, aquilo já não era uma rebelião local. Do Rio de Janeiro, em dezembro de 1825, o imperador declarou guerra. Do Rio de Janeiro, a esquadra imperial desceu a costa para o sul, passou por Montevidéu, ainda em mãos brasileiras, e fechou a boca do Prata. O bloqueio cercou Buenos Aires e estrangulou seu comércio. A resposta veio do almirante William Brown, um irlandês a serviço de Buenos Aires: em fevereiro de 1827, sua pequena frota destruiu uma flotilha brasileira no rio Uruguai, em Juncal. Rio acima, a guerra também subia por terra. O general Carlos María de Alvear cruzou o rio Uruguai, atravessou a Banda Oriental e invadiu o Rio Grande do Sul. Em 20 de fevereiro de 1827, no Passo do Rosário, que os argentinos chamam de Ituzaingó, os dois exércitos se chocaram. Os brasileiros recuaram. Mas Alvear, sem homens nem suprimentos, não conseguiu avançar. Mais a noroeste, em 1828, o caudilho Fructuoso Rivera avançou com poucos cavaleiros sobre as Missões Orientais e tomou a região quase sem resistência. Foi o último golpe de uma guerra sem saída. Vista de cima, a disputa estava empatada. O bloqueio arruinava o porto de Buenos Aires, o Império afundava em dívidas, e o comércio britânico no Prata estava parado. Foi Londres quem empurrou os dois lados para a mesa, pelas mãos do diplomata Lord Ponsonby. Em agosto de 1828, a Convenção Preliminar de Paz decidiu que a Cisplatina não ficaria nem com o Brasil, nem com Buenos Aires. Entre os dois gigantes nascia o Uruguai, um país independente criado para separar rivais. Rivera devolveu as Missões, e Dom Pedro I, desgastado, abdicaria três anos depois. Assim terminou a Guerra da Cisplatina: sem vencedor no campo de batalha, mas com um novo país no mapa. Siga o canal para mais grandes guerras explicadas no mapa.",
+    "provider": "elevenlabs",
+    "voice": "RJeuT9DsnIXyxLZG6HuV",
+    "voiceName": "Brian - Clear, Natural & Educational",
+    "model": "eleven_v4",
+    "language": "pt",
+    "speed": 1.06,
+    "stability": 0.48,
+    "similarity": 0.8,
+    "style": 0.18,
+    "rate": "+6%",
+    "pitch": "-2Hz",
+    "leadIn": 0.65,
+    "autoDuration": true,
+    "segments": [
+      {
+        "id": "cap1_estopim",
+        "start": 0.65,
+        "rate": "+0%",
+        "text": "Na margem norte do Rio da Prata, a Banda Oriental vivia sob bandeira estrangeira. Desde 1821, ela era a Província Cisplatina, anexada pela coroa portuguesa e herdada pelo Império do Brasil. Em abril de 1825, trinta e três exilados partiram de Buenos Aires, cruzaram o rio Uruguai em barcos e desembarcaram na praia da Agraciada. Eram os Trinta e Três Orientais, liderados por Juan Antonio Lavalleja."
+      },
+      {
+        "id": "cap2_virada",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Dali, a revolta se espalhou pelo interior como fogo no pampa. Em Florida, um congresso declarou a Banda Oriental unida às Províncias Unidas do Rio da Prata, e em Sarandí os orientais derrotaram os imperiais. Para Dom Pedro I, aquilo já não era uma rebelião local. Do Rio de Janeiro, em dezembro de 1825, o imperador declarou guerra."
+      },
+      {
+        "id": "cap3_bloqueio",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Do Rio de Janeiro, a esquadra imperial desceu a costa para o sul, passou por Montevidéu, ainda em mãos brasileiras, e fechou a boca do Prata. O bloqueio cercou Buenos Aires e estrangulou seu comércio. A resposta veio do almirante William Brown, um irlandês a serviço de Buenos Aires: em fevereiro de 1827, sua pequena frota destruiu uma flotilha brasileira no rio Uruguai, em Juncal."
+      },
+      {
+        "id": "cap4_ituzaingo",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Rio acima, a guerra também subia por terra. O general Carlos María de Alvear cruzou o rio Uruguai, atravessou a Banda Oriental e invadiu o Rio Grande do Sul. Em 20 de fevereiro de 1827, no Passo do Rosário, que os argentinos chamam de Ituzaingó, os dois exércitos se chocaram. Os brasileiros recuaram. Mas Alvear, sem homens nem suprimentos, não conseguiu avançar."
+      },
+      {
+        "id": "cap5_missoes",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Mais a noroeste, em 1828, o caudilho Fructuoso Rivera avançou com poucos cavaleiros sobre as Missões Orientais e tomou a região quase sem resistência. Foi o último golpe de uma guerra sem saída."
+      },
+      {
+        "id": "cap6_impacto",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Vista de cima, a disputa estava empatada. O bloqueio arruinava o porto de Buenos Aires, o Império afundava em dívidas, e o comércio britânico no Prata estava parado. Foi Londres quem empurrou os dois lados para a mesa, pelas mãos do diplomata Lord Ponsonby."
+      },
+      {
+        "id": "cap7_conclusao",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Em agosto de 1828, a Convenção Preliminar de Paz decidiu que a Cisplatina não ficaria nem com o Brasil, nem com Buenos Aires. Entre os dois gigantes nascia o Uruguai, um país independente criado para separar rivais. Rivera devolveu as Missões, e Dom Pedro I, desgastado, abdicaria três anos depois. Assim terminou a Guerra da Cisplatina: sem vencedor no campo de batalha, mas com um novo país no mapa. Siga o canal para mais grandes guerras explicadas no mapa."
+      }
+    ],
+    "audioFile": "assets/audio/guerra_da_cisplatina_narration.mp3",
+    "mixAudioFile": "assets/audio/guerra_da_cisplatina_mix.mp3"
+  },
+  "assets": {
+    "portraitCutout": "assets/dom_pedro_i_cutout.png",
+    "portraitScale": 0.78,
+    "documentStamp": "DECLARAÇÃO DE GUERRA",
+    "documentTitle": "Manifesto do Império do Brasil",
+    "documentExcerpt": "O Império declara guerra às Províncias Unidas do Rio da Prata pela posse da Província Cisplatina.",
+    "documentMeta": "Rio de Janeiro · 10 de dezembro de 1825"
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 24.0,
+      "atlasHeader": "ATLAS DO PRATA · 1825",
+      "regionLabel": "BANDA ORIENTAL",
+      "coordinates": "33°48′S · 58°18′W",
+      "bigYear": "1825",
+      "yearAppearAt": 0.84,
+      "caption": "Província Cisplatina, sob o Império do Brasil",
+      "callouts": [
+        {
+          "kicker": "19 ABR 1825",
+          "headline": "OS 33 ORIENTAIS",
+          "sub": "Desembarque na praia da Agraciada",
+          "style": "note",
+          "at": "cap1_estopim",
+          "phase": [
+            0.52,
+            0.94
+          ],
+          "x": 540,
+          "y": 385,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "start": 24.0,
+      "end": 45.0,
+      "initialTag": "O QUE PARECIA",
+      "initialName": "REVOLTA LOCAL",
+      "finalName": "GUERRA DO PRATA",
+      "transformAt": 36.0,
+      "highlightAt": 36.6,
+      "roleTag": "DOM PEDRO I · IMPERADOR DO BRASIL"
+    },
+    "act3": {
+      "start": 45.0,
+      "end": 150.0,
+      "mapHeader": "TEATRO DE GUERRA · 1825–1828",
+      "mapTitle": "A DISPUTA PELA CISPLATINA",
+      "legendAttacker": "Império do Brasil",
+      "legendTerritory": "Áreas atacadas / em disputa",
+      "legendRoutes": "Campanhas terrestres",
+      "legendDashed": "Bloqueio naval e incursões",
+      "endCardAt": 136.0,
+      "holdSeconds": 2.6,
+      "finalTitle": "NASCE O URUGUAI",
+      "finalSubtitle": "Um país entre dois gigantes · 1828",
+      "endDocStamp": "TRATADO DE PAZ",
+      "endDocTitle": "Convenção Preliminar de Paz",
+      "endDocExcerpt": "A Província de Montevidéu, hoje Cisplatina, separa-se do Império para constituir-se em Estado livre e independente de toda e qualquer nação.",
+      "endDocMeta": "Rio de Janeiro · 27 de agosto de 1828",
+      "yearStart": 1825,
+      "yearEnd": 1828,
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "BLOQUEIO NAVAL",
+          "headline": "O PRATA FECHADO",
+          "sub": "Esquadra imperial cerca Buenos Aires",
+          "at": "cap3_bloqueio",
+          "phase": [
+            0.3,
+            0.62
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        },
+        {
+          "style": "note",
+          "kicker": "FEV 1827 · RIO URUGUAI",
+          "headline": "BATALHA DE JUNCAL",
+          "sub": "A frota de Brown destrói uma flotilha imperial",
+          "at": "cap3_bloqueio",
+          "phase": [
+            0.72,
+            1.0
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        },
+        {
+          "style": "note",
+          "kicker": "20 FEV 1827",
+          "headline": "PASSO DO ROSÁRIO",
+          "sub": "Ituzaingó: brasileiros recuam, Alvear não avança",
+          "at": "cap4_ituzaingo",
+          "phase": [
+            0.5,
+            0.97
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        },
+        {
+          "style": "note",
+          "kicker": "1828",
+          "headline": "MISSÕES ORIENTAIS",
+          "sub": "Rivera toma a região quase sem luta",
+          "at": "cap5_missoes",
+          "phase": [
+            0.3,
+            0.92
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        },
+        {
+          "style": "stat",
+          "kicker": "SALDO DA GUERRA",
+          "headline": "NENHUM VENCEDOR",
+          "sub": "3 anos de empate em terra e no mar",
+          "at": "cap6_impacto",
+          "phase": [
+            0.12,
+            0.88
+          ],
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        },
+        {
+          "style": "note",
+          "kicker": "27 AGO 1828",
+          "headline": "NASCE O URUGUAI",
+          "sub": "Convenção Preliminar de Paz · mediação britânica",
+          "at": "cap7_conclusao",
+          "phase": [
+            0.12,
+            0.62
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        }
+      ]
+    }
+  },
+  "map": {
+    "focusCountry": "Uruguay",
+    "projection": {
+      "minLon": -64,
+      "maxLon": -40,
+      "minLat": -38,
+      "maxLat": -21
+    },
+    "focusPoint": {
+      "lon": -58.3,
+      "lat": -33.8
+    },
+    "camera": {
+      "startLon": -57.6,
+      "startLat": -34.0,
+      "startZoom": 4.2,
+      "focusZoom": 2.4,
+      "act3StartLon": -43.6,
+      "act3StartLat": -23.3,
+      "act3StartZoom": 1.2,
+      "endLon": -55.6,
+      "endLat": -32.4,
+      "endZoom": 0.72
+    },
+    "geoJourney": [
+      "Banda Oriental (Província Cisplatina)",
+      "Buenos Aires",
+      "Rio Uruguai / Praia da Agraciada",
+      "Florida",
+      "Sarandí",
+      "Rio de Janeiro",
+      "Costa sul do Brasil",
+      "Montevidéu",
+      "Boca do Rio da Prata / Buenos Aires",
+      "Juncal (Rio Uruguai)",
+      "Travessia do Rio Uruguai",
+      "Rio Grande do Sul / Passo do Rosário",
+      "Missões Orientais / São Borja",
+      "Bacia do Prata inteira",
+      "Uruguai independente"
+    ],
+    "mountainBelts": [
+      {
+        "lon": -51.0,
+        "lat": -29.2,
+        "rx": 85,
+        "ry": 18,
+        "rot": -0.3,
+        "label": "Serra Geral"
+      },
+      {
+        "lon": -46.4,
+        "lat": -23.7,
+        "rx": 75,
+        "ry": 14,
+        "rot": -0.25,
+        "label": "Serra do Mar"
+      },
+      {
+        "lon": -55.3,
+        "lat": -31.4,
+        "rx": 55,
+        "ry": 12,
+        "rot": -0.5,
+        "label": "Coxilha Grande"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "OCEANO ATLÂNTICO",
+        "lon": -46.5,
+        "lat": -32.0,
+        "size": 18,
+        "italic": true
+      },
+      {
+        "text": "Rio da Prata",
+        "lon": -56.9,
+        "lat": -35.2,
+        "size": 14,
+        "italic": true
+      },
+      {
+        "text": "Rio Uruguai",
+        "lon": -57.9,
+        "lat": -31.0,
+        "size": 13,
+        "italic": true
+      },
+      {
+        "text": "Rio Paraná",
+        "lon": -60.6,
+        "lat": -31.6,
+        "size": 13,
+        "italic": true
+      },
+      {
+        "text": "Lagoa dos Patos",
+        "lon": -51.2,
+        "lat": -31.1,
+        "size": 12,
+        "italic": true
+      },
+      {
+        "text": "BANDA ORIENTAL",
+        "lon": -55.8,
+        "lat": -33.0,
+        "size": 15,
+        "italic": false
+      },
+      {
+        "text": "RIO GRANDE DO SUL",
+        "lon": -53.4,
+        "lat": -29.9,
+        "size": 14,
+        "italic": false
+      },
+      {
+        "text": "PROVÍNCIAS UNIDAS",
+        "lon": -61.6,
+        "lat": -33.4,
+        "size": 15,
+        "italic": false
+      },
+      {
+        "text": "IMPÉRIO DO BRASIL",
+        "lon": -50.5,
+        "lat": -24.2,
+        "size": 16,
+        "italic": false
+      }
+    ],
+    "territories": [
+      {
+        "id": "t_brasil",
+        "label": "Império do Brasil",
+        "year": "1822",
+        "role": "attacker",
+        "revealDir": "fade",
+        "countries": [
+          "Brazil"
+        ],
+        "at": "cap1_estopim",
+        "phase": [
+          0.18,
+          0.42
+        ]
+      },
+      {
+        "id": "t_cisplatina",
+        "label": "Província Cisplatina",
+        "year": "1821",
+        "role": "attacker",
+        "revealDir": "south",
+        "countries": [
+          "Uruguay"
+        ],
+        "at": "cap1_estopim",
+        "phase": [
+          0.24,
+          0.48
+        ]
+      },
+      {
+        "id": "t_revolta",
+        "label": "Banda Oriental em revolta",
+        "year": "1825",
+        "role": "attacked",
+        "revealDir": "east",
+        "countries": [
+          "Uruguay"
+        ],
+        "at": "cap2_virada",
+        "phase": [
+          0.05,
+          0.4
+        ]
+      },
+      {
+        "id": "t_bloqueio",
+        "label": "Províncias Unidas sob bloqueio",
+        "year": "1826",
+        "role": "attacked",
+        "revealDir": "west",
+        "countries": [
+          "Argentina"
+        ],
+        "at": "cap3_bloqueio",
+        "phase": [
+          0.4,
+          0.66
+        ]
+      },
+      {
+        "id": "t_rs",
+        "label": "Rio Grande do Sul invadido",
+        "year": "1827",
+        "role": "attacked",
+        "revealDir": "north",
+        "countries": [
+          "Brazil"
+        ],
+        "clipBounds": {
+          "minLon": -57.7,
+          "maxLon": -49.6,
+          "minLat": -33.8,
+          "maxLat": -27.1
+        },
+        "at": "cap4_ituzaingo",
+        "phase": [
+          0.42,
+          0.7
+        ]
+      },
+      {
+        "id": "t_missoes",
+        "label": "Missões Orientais",
+        "year": "1828",
+        "role": "attacked",
+        "revealDir": "north",
+        "countries": [
+          "Brazil"
+        ],
+        "clipBounds": {
+          "minLon": -57.1,
+          "maxLon": -53.8,
+          "minLat": -29.6,
+          "maxLat": -27.2
+        },
+        "at": "cap5_missoes",
+        "phase": [
+          0.4,
+          0.72
+        ]
+      },
+      {
+        "id": "t_uruguai",
+        "label": "Uruguai independente",
+        "year": "1828",
+        "role": "allied",
+        "revealDir": "fade",
+        "countries": [
+          "Uruguay"
+        ],
+        "at": "cap7_conclusao",
+        "phase": [
+          0.24,
+          0.52
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "r_33",
+        "label": "Travessia dos 33 Orientais (1825)",
+        "style": "dashed",
+        "points": [
+          [
+            -58.4,
+            -34.55
+          ],
+          [
+            -58.55,
+            -34.35
+          ],
+          [
+            -58.58,
+            -34.12
+          ],
+          [
+            -58.5,
+            -33.95
+          ],
+          [
+            -58.4,
+            -33.86
+          ],
+          [
+            -58.3,
+            -33.8
+          ]
+        ],
+        "at": "cap1_estopim",
+        "phase": [
+          0.52,
+          0.8
+        ]
+      },
+      {
+        "id": "r_interior",
+        "label": "Revolta avança pelo interior",
+        "style": "solid",
+        "points": [
+          [
+            -58.3,
+            -33.8
+          ],
+          [
+            -57.8,
+            -33.9
+          ],
+          [
+            -57.2,
+            -34.0
+          ],
+          [
+            -56.6,
+            -34.08
+          ],
+          [
+            -56.21,
+            -34.1
+          ],
+          [
+            -55.95,
+            -33.75
+          ],
+          [
+            -55.63,
+            -33.35
+          ]
+        ],
+        "at": "cap2_virada",
+        "phase": [
+          0.05,
+          0.5
+        ]
+      },
+      {
+        "id": "r_esquadra",
+        "label": "Esquadra imperial e bloqueio (1826)",
+        "style": "dashed",
+        "points": [
+          [
+            -43.17,
+            -22.95
+          ],
+          [
+            -45.4,
+            -24.3
+          ],
+          [
+            -48.2,
+            -26.8
+          ],
+          [
+            -48.4,
+            -28.6
+          ],
+          [
+            -50.2,
+            -31.0
+          ],
+          [
+            -52.5,
+            -33.8
+          ],
+          [
+            -54.8,
+            -35.2
+          ],
+          [
+            -56.2,
+            -35.05
+          ],
+          [
+            -57.8,
+            -34.75
+          ]
+        ],
+        "at": "cap3_bloqueio",
+        "phase": [
+          0.03,
+          0.5
+        ]
+      },
+      {
+        "id": "r_alvear",
+        "label": "Exército de Alvear (1827)",
+        "style": "solid",
+        "points": [
+          [
+            -58.4,
+            -33.6
+          ],
+          [
+            -58.3,
+            -33.0
+          ],
+          [
+            -58.1,
+            -32.4
+          ],
+          [
+            -57.3,
+            -32.5
+          ],
+          [
+            -56.4,
+            -32.4
+          ],
+          [
+            -55.4,
+            -31.9
+          ],
+          [
+            -54.5,
+            -31.4
+          ],
+          [
+            -54.6,
+            -30.8
+          ],
+          [
+            -54.92,
+            -30.25
+          ]
+        ],
+        "at": "cap4_ituzaingo",
+        "phase": [
+          0.05,
+          0.55
+        ]
+      },
+      {
+        "id": "r_rivera",
+        "label": "Incursão de Rivera (1828)",
+        "style": "dashed",
+        "points": [
+          [
+            -55.6,
+            -30.9
+          ],
+          [
+            -56.1,
+            -30.4
+          ],
+          [
+            -56.5,
+            -29.9
+          ],
+          [
+            -56.4,
+            -29.3
+          ],
+          [
+            -56.1,
+            -28.9
+          ],
+          [
+            -56.0,
+            -28.66
+          ]
+        ],
+        "at": "cap5_missoes",
+        "phase": [
+          0.1,
+          0.6
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "Montevidéu",
+        "lon": -56.19,
+        "lat": -34.9,
+        "major": true,
+        "at": "cap1_estopim",
+        "phase": 0.12
+      },
+      {
+        "name": "Buenos Aires",
+        "lon": -58.38,
+        "lat": -34.6,
+        "major": true,
+        "at": "cap1_estopim",
+        "phase": 0.52
+      },
+      {
+        "name": "Agraciada",
+        "lon": -58.3,
+        "lat": -33.8,
+        "major": false,
+        "at": "cap1_estopim",
+        "phase": 0.76
+      },
+      {
+        "name": "Florida",
+        "lon": -56.21,
+        "lat": -34.1,
+        "major": false,
+        "at": "cap2_virada",
+        "phase": 0.22
+      },
+      {
+        "name": "Sarandí",
+        "lon": -55.63,
+        "lat": -33.35,
+        "major": false,
+        "at": "cap2_virada",
+        "phase": 0.45
+      },
+      {
+        "name": "Rio de Janeiro",
+        "lon": -43.17,
+        "lat": -22.91,
+        "major": true,
+        "at": "cap2_virada",
+        "phase": 0.82
+      },
+      {
+        "name": "Juncal",
+        "lon": -58.45,
+        "lat": -33.95,
+        "major": false,
+        "at": "cap3_bloqueio",
+        "phase": 0.86
+      },
+      {
+        "name": "Passo do Rosário",
+        "lon": -54.92,
+        "lat": -30.25,
+        "major": false,
+        "at": "cap4_ituzaingo",
+        "phase": 0.5
+      },
+      {
+        "name": "São Borja",
+        "lon": -56.0,
+        "lat": -28.66,
+        "major": false,
+        "at": "cap5_missoes",
+        "phase": 0.5
+      }
+    ],
+    "cameraWaypoints": [
+      {
+        "at": "cap3_bloqueio",
+        "phase": 0.0,
+        "lon": -43.6,
+        "lat": -23.3,
+        "zoom": 1.2
+      },
+      {
+        "followRoute": "r_esquadra",
+        "zoom": 0.95
+      },
+      {
+        "at": "cap3_bloqueio",
+        "phase": 0.85,
+        "lon": -58.1,
+        "lat": -34.3,
+        "zoom": 1.0
+      },
+      {
+        "followRoute": "r_alvear",
+        "zoom": 1.0
+      },
+      {
+        "at": "cap4_ituzaingo",
+        "phase": 0.85,
+        "lon": -55.0,
+        "lat": -30.6,
+        "zoom": 1.0
+      },
+      {
+        "followRoute": "r_rivera",
+        "zoom": 1.0
+      },
+      {
+        "at": "cap6_impacto",
+        "phase": 0.45,
+        "lon": -52.0,
+        "lat": -29.5,
+        "zoom": 0.62
+      },
+      {
+        "at": "cap7_conclusao",
+        "phase": 0.3,
+        "lon": -55.6,
+        "lat": -32.4,
+        "zoom": 0.72
+      }
+    ],
+    "dataFile": "maps_world.js",
+    "homelandPolygon": [
+      [
+        -58.6,
+        -30.0
+      ],
+      [
+        -53.0,
+        -30.0
+      ],
+      [
+        -53.0,
+        -35.2
+      ],
+      [
+        -58.6,
+        -35.2
+      ]
+    ]
+  },
+  "sfxCues": []
+}

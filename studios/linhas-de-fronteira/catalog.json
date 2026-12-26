@@ -20,6 +20,39 @@
   },
   "episodes": [
     {
+      "id": "guerra_da_cisplatina",
+      "title": "Guerra da Cisplatina (1825-1828)",
+      "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+      "duration": 150.0,
+      "hasSubtitles": true,
+      "narrationText": "Na margem norte do Rio da Prata, a Banda Oriental vivia sob bandeira estrangeira. Desde 1821, ela era a Província Cisplatina, anexada pela coroa portuguesa e herdada pelo Império do Brasil. Em abril de 1825, trinta e três exilados partiram de Buenos Aires, cruzaram o rio Uruguai em barcos e desembarcaram na praia da Agraciada. Eram os Trinta e Três Orientais, liderados por Juan Antonio Lavalleja. Dali, a revolta se espalhou pelo interior como fogo no pampa. Em Florida, um congresso declarou a Banda Oriental unida às Províncias Unidas do Rio da Prata, e em Sarandí os orientais derrotaram os imperiais. Para Dom Pedro I, aquilo já não era uma rebelião local. Do Rio de Janeiro, em dezembro de 1825, o imperador declarou guerra. Do Rio de Janeiro, a esquadra imperial desceu a costa para o sul, passou por Montevidéu, ainda em mãos brasileiras, e fechou a boca do Prata. O bloqueio cercou Buenos Aires e estrangulou seu comércio. A resposta veio do almirante William Brown, um irlandês a serviço de Buenos Aires: em fevereiro de 1827, sua pequena frota destruiu uma flotilha brasileira no rio Uruguai, em Juncal. Rio acima, a guerra também subia por terra. O general Carlos María de Alvear cruzou o rio Uruguai, atravessou a Banda Oriental e invadiu o Rio Grande do Sul. Em 20 de fevereiro de 1827, no Passo do Rosário, que os argentinos chamam de Ituzaingó, os dois exércitos se chocaram. Os brasileiros recuaram. Mas Alvear, sem homens nem suprimentos, não conseguiu avançar. Mais a noroeste, em 1828, o caudilho Fructuoso Rivera avançou com poucos cavaleiros sobre as Missões Orientais e tomou a região quase sem resistência. Foi o último golpe de uma guerra sem saída. Vista de cima, a disputa estava empatada. O bloqueio arruinava o porto de Buenos Aires, o Império afundava em dívidas, e o comércio britânico no Prata estava parado. Foi Londres quem empurrou os dois lados para a mesa, pelas mãos do diplomata Lord Ponsonby. Em agosto de 1828, a Convenção Preliminar de Paz decidiu que a Cisplatina não ficaria nem com o Brasil, nem com Buenos Aires. Entre os dois gigantes nascia o Uruguai, um país independente criado para separar rivais. Rivera devolveu as Missões, e Dom Pedro I, desgastado, abdicaria três anos depois. Assim terminou a Guerra da Cisplatina: sem vencedor no campo de batalha, mas com um novo país no mapa. Siga o canal para mais grandes guerras explicadas no mapa.",
+      "yearRange": "1825–1828",
+      "projectFile": "projects/guerra_da_cisplatina.json",
+      "projectUrl": "/studio/projects/guerra_da_cisplatina.json",
+      "editorUrl": "/studio/index.html?project=projects/guerra_da_cisplatina.json",
+      "mp4": null,
+      "thumb16x9": null,
+      "thumb9x16": null,
+      "qaSheet": {
+        "name": "qa_guerras_medicas.png",
+        "url": "/output/qa_guerras_medicas.png",
+        "sizeBytes": 1408970,
+        "sizeLabel": "1.34 MB",
+        "mtime": 1798197477
+      },
+      "portrait": {
+        "name": "dom_pedro_i_cutout.png",
+        "url": "/studio/assets/dom_pedro_i_cutout.png",
+        "sizeBytes": 1002960,
+        "sizeLabel": "979 KB",
+        "mtime": 1798283118
+      },
+      "audioMix": null,
+      "descriptionFile": null,
+      "descriptionText": "",
+      "socialPack": null
+    },
+    {
       "id": "guerras_medicas",
       "title": "Guerras Médicas (499-449 a.C.)",
       "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
@@ -3117,6 +3150,13 @@
         "sizeBytes": 1230829,
         "sizeLabel": "1.17 MB",
         "mtime": 1798196631
+      },
+      {
+        "name": "dom_pedro_i_cutout.png",
+        "url": "/studio/assets/dom_pedro_i_cutout.png",
+        "sizeBytes": 1002960,
+        "sizeLabel": "979 KB",
+        "mtime": 1798283118
       },
       {
         "name": "fernando_ii_cutout.png",
