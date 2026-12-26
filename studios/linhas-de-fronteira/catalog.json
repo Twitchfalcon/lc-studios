@@ -30,7 +30,14 @@
       "projectFile": "projects/guerra_da_cisplatina.json",
       "projectUrl": "/studio/projects/guerra_da_cisplatina.json",
       "editorUrl": "/studio/index.html?project=projects/guerra_da_cisplatina.json",
-      "mp4": null,
+      "mp4": {
+        "name": "guerra_da_cisplatina_9x16.mp4",
+        "url": null,
+        "sizeBytes": 280782875,
+        "sizeLabel": "267.78 MB",
+        "mtime": 1798294598,
+        "onSite": false
+      },
       "thumb16x9": {
         "name": "guerra_da_cisplatina_thumb_16x9.png",
         "url": "/output/guerra_da_cisplatina_thumb_16x9.png",
@@ -48,9 +55,9 @@
       "qaSheet": {
         "name": "qa_guerra_da_cisplatina.png",
         "url": "/output/qa_guerra_da_cisplatina.png",
-        "sizeBytes": 1812831,
-        "sizeLabel": "1.73 MB",
-        "mtime": 1798293246
+        "sizeBytes": 1762777,
+        "sizeLabel": "1.68 MB",
+        "mtime": 1798294510
       },
       "portrait": {
         "name": "dom_pedro_i_cutout.png",
@@ -2469,9 +2476,9 @@
       "qaSheet": {
         "name": "qa_guerra_da_cisplatina.png",
         "url": "/output/qa_guerra_da_cisplatina.png",
-        "sizeBytes": 1812831,
-        "sizeLabel": "1.73 MB",
-        "mtime": 1798293246
+        "sizeBytes": 1762777,
+        "sizeLabel": "1.68 MB",
+        "mtime": 1798294510
       },
       "portrait": {
         "name": "gustavus_portrait_cutout.png",
@@ -3837,7 +3844,7 @@
         "date": "26/12/2026",
         "playlist": "Grandes Guerras",
         "topic": "Guerra da Cisplatina",
-        "status": "PENDENTE"
+        "status": "PRODUZIDO"
       },
       {
         "date": "26/12/2026",
