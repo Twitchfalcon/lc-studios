@@ -1,27 +1,25 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-26T10:50:28",
-  "updatedAtLabel": "26/12/2026 às 10:50",
+  "updatedAt": "2026-12-26T11:11:32",
+  "updatedAtLabel": "26/12/2026 às 11:11",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-26T11:19:19",
-    "nextSyncLabel": "11:19",
-    "lastTrigger": "agendado",
-    "onDemand": true
+    "nextSyncAt": "2026-12-26T11:41:32",
+    "nextSyncLabel": "11:41"
   },
   "infra": {
     "supabaseRef": "conectado",
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 93284,
-    "followers": 789,
-    "likes": 4220,
-    "comments": 43,
-    "onlineApis": 13
+    "views": 71908,
+    "followers": 743,
+    "likes": 3717,
+    "comments": 35,
+    "onlineApis": 12
   },
   "channels": [
     {
@@ -39,10 +37,10 @@
       "queueLabel": "40/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "26/12/2026 às 10:49",
+        "collectedAt": "26/12/2026 às 11:10",
         "totals": {
           "followers": 210,
-          "views": 28762,
+          "views": 28763,
           "likes": 1499,
           "comments": 14,
           "posts": 72,
@@ -117,8 +115,7 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "26/12/2026 10:49",
-            "apiOkAt": "2026-12-26T10:50:04"
+            "syncedAt": "26/12/2026 11:10"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,7 +124,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 155,
-            "views": 17560,
+            "views": 17561,
             "likes": 1019,
             "comments": 7,
             "posts": 23,
@@ -136,7 +133,7 @@
                 "id": "18110412137379242",
                 "title": "🗺️ 1. Guerras Médicas (499-449 a.C.)",
                 "publishedAt": "2026-12-25",
-                "views": 1721,
+                "views": 1722,
                 "likes": 105,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/DhXuqv9hoWr/"
@@ -188,15 +185,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "26/12/2026 10:49",
-            "apiOkAt": "2026-12-26T10:50:04",
-            "publicCheck": {
-              "followers": 141,
-              "likes": null,
-              "posts": 23,
-              "views": null,
-              "checkedAt": "26/12/2026 10:50"
-            }
+            "syncedAt": "26/12/2026 11:10"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -272,15 +261,7 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "26/12/2026 10:49",
-            "apiOkAt": "2026-12-26T10:50:04",
-            "publicCheck": {
-              "followers": 16,
-              "likes": 142,
-              "posts": 9,
-              "views": null,
-              "checkedAt": "26/12/2026 10:50"
-            }
+            "syncedAt": "26/12/2026 11:10"
           }
         }
       },
@@ -332,88 +313,22 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "26/12/2026 às 10:49",
+        "collectedAt": "26/12/2026 às 11:11",
         "totals": {
-          "followers": 61,
-          "views": 33856,
-          "likes": 1339,
-          "comments": 13,
-          "posts": 35,
-          "onlineCount": 3,
+          "followers": 9,
+          "views": 12321,
+          "likes": 830,
+          "comments": 5,
+          "posts": 19,
+          "onlineCount": 2,
           "publicCount": 0
         },
         "platforms": {
           "youtube": {
             "platform": "youtube",
-            "status": "online",
-            "statusLabel": "API Online (último dado)",
-            "accountName": "Fatos em Papel",
-            "handle": "@fatosempapell",
-            "followers": 52,
-            "views": 21535,
-            "likes": 509,
-            "comments": 8,
-            "posts": 16,
-            "topContent": [
-              {
-                "id": "s8Upoo8gkQw",
-                "title": "Por que o flamingo nasce cinza?",
-                "publishedAt": "2026-12-11",
-                "views": 2988,
-                "likes": 57,
-                "comments": 2,
-                "url": "https://www.youtube.com/watch?v=s8Upoo8gkQw"
-              },
-              {
-                "id": "fR3rpkUxeeY",
-                "title": "Por que o bocejo contagia?",
-                "publishedAt": "2026-12-15",
-                "views": 1499,
-                "likes": 67,
-                "comments": 3,
-                "url": "https://www.youtube.com/watch?v=fR3rpkUxeeY"
-              },
-              {
-                "id": "UsMH8QPBoiU",
-                "title": "Por que o soluço acontece? #shorts #curiosidades #soluco #corpohumano #ciencia #saude",
-                "publishedAt": "2026-12-23",
-                "views": 1388,
-                "likes": 25,
-                "comments": 0,
-                "url": "https://www.youtube.com/watch?v=UsMH8QPBoiU"
-              },
-              {
-                "id": "0Ygu2yL1uCA",
-                "title": "Como a girafa bebe água sem desmaiar? #shorts #curiosidades #girafa #natureza #animais #ciencia",
-                "publishedAt": "2026-12-17",
-                "views": 1373,
-                "likes": 35,
-                "comments": 2,
-                "url": "https://www.youtube.com/watch?v=0Ygu2yL1uCA"
-              },
-              {
-                "id": "o7acUerslng",
-                "title": "Por que o dedo enruga na água?",
-                "publishedAt": "2026-12-12",
-                "views": 1327,
-                "likes": 44,
-                "comments": 0,
-                "url": "https://www.youtube.com/watch?v=o7acUerslng"
-              },
-              {
-                "id": "LM1KJs5HLVw",
-                "title": "Por que o pão endurece ainda mais rápido na geladeira?",
-                "publishedAt": "2026-12-16",
-                "views": 1309,
-                "likes": 29,
-                "comments": 1,
-                "url": "https://www.youtube.com/watch?v=LM1KJs5HLVw"
-              }
-            ],
-            "syncedAt": "26/12/2026 09:01",
-            "apiOkAt": "2026-12-26T09:01:00",
-            "stale": true,
-            "note": "A API falhou às 10:50; mostrando os números da última leitura (09:01). Motivo: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+            "status": "error",
+            "statusLabel": "Erro na API",
+            "note": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
           },
           "instagram": {
             "platform": "instagram",
@@ -483,15 +398,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "26/12/2026 10:49",
-            "apiOkAt": "2026-12-26T10:50:04",
-            "publicCheck": {
-              "followers": 6,
-              "likes": null,
-              "posts": 16,
-              "views": null,
-              "checkedAt": "26/12/2026 10:50"
-            }
+            "syncedAt": "26/12/2026 11:11"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -537,15 +444,7 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "26/12/2026 10:49",
-            "apiOkAt": "2026-12-26T10:50:04",
-            "publicCheck": {
-              "followers": 2,
-              "likes": 43,
-              "posts": 3,
-              "views": null,
-              "checkedAt": "26/12/2026 10:50"
-            }
+            "syncedAt": "26/12/2026 11:11"
           }
         }
       },
@@ -596,19 +495,19 @@
       "format": "9:16 Full HD · 30fps",
       "voiceSystem": "ElevenLabs · Muhammad (PT-BR · x1.08)",
       "voiceShort": "Muhammad",
-      "videosReady": 14,
-      "totalDurationSec": 1490.0,
-      "queueDone": 14,
+      "videosReady": 15,
+      "totalDurationSec": 1616.6,
+      "queueDone": 15,
       "queueTotal": 21,
-      "queueLabel": "14/21 dez (1/dia)",
+      "queueLabel": "15/21 dez (1/dia)",
       "social": {
-        "collectedAt": "26/12/2026 às 10:49",
+        "collectedAt": "26/12/2026 às 11:11",
         "totals": {
-          "followers": 507,
-          "views": 28003,
-          "likes": 1250,
+          "followers": 513,
+          "views": 28150,
+          "likes": 1255,
           "comments": 14,
-          "posts": 27,
+          "posts": 29,
           "onlineCount": 3,
           "publicCount": 0
         },
@@ -619,11 +518,11 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 79,
-            "views": 11586,
-            "likes": 383,
+            "followers": 80,
+            "views": 11611,
+            "likes": 384,
             "comments": 5,
-            "posts": 13,
+            "posts": 14,
             "topContent": [
               {
                 "id": "zCBhk4SPGaQ",
@@ -680,8 +579,7 @@
                 "url": "https://www.youtube.com/watch?v=keCyeFm1MlA"
               }
             ],
-            "syncedAt": "26/12/2026 10:49",
-            "apiOkAt": "2026-12-26T10:50:04"
+            "syncedAt": "26/12/2026 11:11"
           },
           "instagram": {
             "platform": "instagram",
@@ -689,18 +587,18 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 425,
-            "views": 16412,
-            "likes": 863,
+            "followers": 430,
+            "views": 16534,
+            "likes": 867,
             "comments": 9,
-            "posts": 13,
+            "posts": 14,
             "topContent": [
               {
                 "id": "17894611077468830",
                 "title": "🖍️ O erro invisível do viés da sobrevivência",
                 "publishedAt": "2026-12-24",
-                "views": 10388,
-                "likes": 572,
+                "views": 10502,
+                "likes": 576,
                 "comments": 9,
                 "url": "https://www.instagram.com/reel/DhVJ2jaN0Lb/"
               },
@@ -708,7 +606,7 @@
                 "id": "17885630799547246",
                 "title": "🖍️ Organize seu dia com 4 quadrados",
                 "publishedAt": "2026-12-25",
-                "views": 1468,
+                "views": 1471,
                 "likes": 55,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhXuo69KVBl/"
@@ -744,15 +642,14 @@
                 "id": "18120272225027741",
                 "title": "🖍️ O truque psicológico do R$ 9,90",
                 "publishedAt": "2026-12-23",
-                "views": 288,
+                "views": 290,
                 "likes": 17,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhSoxcGt7C2/"
               }
             ],
             "note": "",
-            "syncedAt": "26/12/2026 10:49",
-            "apiOkAt": "2026-12-26T10:50:04"
+            "syncedAt": "26/12/2026 11:11"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -778,12 +675,18 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "26/12/2026 10:49",
-            "apiOkAt": "2026-12-26T10:50:04"
+            "syncedAt": "26/12/2026 11:11"
           }
         }
       },
       "recentEpisodes": [
+        {
+          "id": "ep15-efeito-cobra",
+          "title": "O prêmio por ratos que piorou a praga (Efeito Cobra) #fatosnalousa #shorts",
+          "duration": 126.63,
+          "sizeLabel": "42.12 MB",
+          "qualityBadge": "Piloto Lousa PASS"
+        },
         {
           "id": "ep14-matriz-de-eisenhower",
           "title": "Organize seu dia com 4 quadrados #fatosnalousa #shorts",
@@ -811,13 +714,6 @@
           "duration": 191.3,
           "sizeLabel": "62.93 MB",
           "qualityBadge": "Piloto Lousa PASS"
-        },
-        {
-          "id": "ep10-efeito-1-por-cento",
-          "title": "Quanto vale melhorar 1% ao dia em 1 ano? #shorts #fatosnalousa",
-          "duration": 81.53,
-          "sizeLabel": "27.58 MB",
-          "qualityBadge": "Piloto Lousa PASS"
         }
       ]
     },
@@ -836,7 +732,7 @@
       "queueTotal": 90,
       "queueLabel": "5 pastas · 90 clipes",
       "social": {
-        "collectedAt": "26/12/2026 às 10:50",
+        "collectedAt": "26/12/2026 às 11:11",
         "totals": {
           "followers": 8,
           "views": 885,
@@ -914,8 +810,7 @@
                 "url": "https://www.youtube.com/watch?v=7HRAlFx2WcQ"
               }
             ],
-            "syncedAt": "26/12/2026 10:49",
-            "apiOkAt": "2026-12-26T10:50:04"
+            "syncedAt": "26/12/2026 11:11"
           },
           "instagram": {
             "platform": "instagram",
@@ -985,8 +880,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "26/12/2026 10:50",
-            "apiOkAt": "2026-12-26T10:50:04"
+            "syncedAt": "26/12/2026 11:11"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -1012,8 +906,7 @@
                 "url": "https://www.tiktok.com/@poltronanove/video/7722246801461447954"
               }
             ],
-            "syncedAt": "26/12/2026 10:50",
-            "apiOkAt": "2026-12-26T10:50:04"
+            "syncedAt": "26/12/2026 11:11"
           }
         }
       },
@@ -1070,11 +963,11 @@
       "queueTotal": 10,
       "queueLabel": "7 temas na fila",
       "social": {
-        "collectedAt": "26/12/2026 às 10:50",
+        "collectedAt": "26/12/2026 às 11:11",
         "totals": {
           "followers": 3,
-          "views": 1778,
-          "likes": 63,
+          "views": 1789,
+          "likes": 64,
           "comments": 1,
           "posts": 2,
           "onlineCount": 1,
@@ -1088,8 +981,8 @@
             "accountName": "Fatos no Espaço",
             "handle": "@fatosnoespaco",
             "followers": 3,
-            "views": 1778,
-            "likes": 63,
+            "views": 1789,
+            "likes": 64,
             "comments": 1,
             "posts": 2,
             "topContent": [
@@ -1106,14 +999,13 @@
                 "id": "5RpPeFb7plg",
                 "title": "E se a Lua caísse na Terra? #shorts #espaço #lua",
                 "publishedAt": "2026-12-26",
-                "views": 464,
-                "likes": 25,
+                "views": 475,
+                "likes": 26,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=5RpPeFb7plg"
               }
             ],
-            "syncedAt": "26/12/2026 10:50",
-            "apiOkAt": "2026-12-26T10:50:04"
+            "syncedAt": "26/12/2026 11:11"
           },
           "instagram": {
             "platform": "instagram",
