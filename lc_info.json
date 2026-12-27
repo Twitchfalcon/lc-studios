@@ -1,23 +1,23 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-27T09:30:47",
-  "updatedAtLabel": "27/12/2026 às 09:30",
+  "updatedAt": "2026-12-27T09:48:37",
+  "updatedAtLabel": "27/12/2026 às 09:48",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-27T10:00:47",
-    "nextSyncLabel": "10:00"
+    "nextSyncAt": "2026-12-27T10:18:37",
+    "nextSyncLabel": "10:18"
   },
   "infra": {
     "supabaseRef": "conectado",
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 95990,
-    "followers": 1194,
-    "likes": 4503,
+    "views": 96218,
+    "followers": 1208,
+    "likes": 4518,
     "comments": 58,
     "onlineApis": 12
   },
@@ -37,10 +37,10 @@
       "queueLabel": "42/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "27/12/2026 às 09:30",
+        "collectedAt": "27/12/2026 às 09:48",
         "totals": {
           "followers": 182,
-          "views": 19379,
+          "views": 19383,
           "likes": 1149,
           "comments": 22,
           "posts": 33,
@@ -61,7 +61,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 166,
-            "views": 17714,
+            "views": 17718,
             "likes": 1007,
             "comments": 16,
             "posts": 24,
@@ -88,7 +88,7 @@
                 "id": "18138008638843059",
                 "title": "🗺️ 1. Guerra da Cisplatina (1825-1828)",
                 "publishedAt": "2026-12-26",
-                "views": 1462,
+                "views": 1466,
                 "likes": 60,
                 "comments": 9,
                 "url": "https://www.instagram.com/reel/Dhak3ZMuOm8/"
@@ -122,7 +122,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "27/12/2026 09:30"
+            "syncedAt": "27/12/2026 09:48"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -198,7 +198,7 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "27/12/2026 09:30"
+            "syncedAt": "27/12/2026 09:48"
           }
         }
       },
@@ -250,10 +250,10 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "27/12/2026 às 09:30",
+        "collectedAt": "27/12/2026 às 09:48",
         "totals": {
           "followers": 63,
-          "views": 34265,
+          "views": 34266,
           "likes": 1373,
           "comments": 13,
           "posts": 37,
@@ -348,7 +348,7 @@
               "kifMiV_j8xg"
             ],
             "blockedIds": [],
-            "syncedAt": "27/12/2026 09:30"
+            "syncedAt": "27/12/2026 09:48"
           },
           "instagram": {
             "platform": "instagram",
@@ -357,7 +357,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 7,
-            "views": 11629,
+            "views": 11630,
             "likes": 810,
             "comments": 2,
             "posts": 17,
@@ -418,7 +418,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "27/12/2026 09:30"
+            "syncedAt": "27/12/2026 09:48"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -464,7 +464,7 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "27/12/2026 09:30"
+            "syncedAt": "27/12/2026 09:48"
           }
         }
       },
@@ -521,11 +521,11 @@
       "queueTotal": 21,
       "queueLabel": "16/21 dez (1/dia)",
       "social": {
-        "collectedAt": "27/12/2026 às 09:30",
+        "collectedAt": "27/12/2026 às 09:48",
         "totals": {
-          "followers": 938,
-          "views": 38114,
-          "likes": 1824,
+          "followers": 952,
+          "views": 38337,
+          "likes": 1839,
           "comments": 21,
           "posts": 31,
           "onlineCount": 3,
@@ -539,8 +539,8 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 82,
-            "views": 12335,
-            "likes": 408,
+            "views": 12366,
+            "likes": 411,
             "comments": 5,
             "posts": 15,
             "topContent": [
@@ -613,11 +613,11 @@
               "T_C0NfYltB4",
               "qvrFSifsvSA",
               "M7Qgie4Wf5A",
-              "glaX2X7RkcQ",
-              "eC1nd-DMGIM"
+              "eC1nd-DMGIM",
+              "glaX2X7RkcQ"
             ],
             "blockedIds": [],
-            "syncedAt": "27/12/2026 09:30"
+            "syncedAt": "27/12/2026 09:48"
           },
           "instagram": {
             "platform": "instagram",
@@ -625,9 +625,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 853,
-            "views": 25774,
-            "likes": 1412,
+            "followers": 867,
+            "views": 25966,
+            "likes": 1424,
             "comments": 16,
             "posts": 15,
             "topContent": [
@@ -635,8 +635,8 @@
                 "id": "17894611077468830",
                 "title": "🖍️ O erro invisível do viés da sobrevivência",
                 "publishedAt": "2026-12-24",
-                "views": 17366,
-                "likes": 968,
+                "views": 17523,
+                "likes": 979,
                 "comments": 16,
                 "url": "https://www.instagram.com/reel/DhVJ2jaN0Lb/"
               },
@@ -644,7 +644,7 @@
                 "id": "17885630799547246",
                 "title": "🖍️ Organize seu dia com 4 quadrados",
                 "publishedAt": "2026-12-25",
-                "views": 1659,
+                "views": 1661,
                 "likes": 69,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhXuo69KVBl/"
@@ -653,7 +653,7 @@
                 "id": "17980916582942630",
                 "title": "🖍️ O prêmio por ratos que piorou a praga (Efeito Cobra)",
                 "publishedAt": "2026-12-26",
-                "views": 1550,
+                "views": 1557,
                 "likes": 94,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dhah8QzSpi4/"
@@ -662,7 +662,7 @@
                 "id": "17892502455624499",
                 "title": "🖍️ Quanto vale melhorar 1% ao dia em 1 ano?",
                 "publishedAt": "2026-12-21",
-                "views": 1409,
+                "views": 1410,
                 "likes": 72,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhNbcNeT4TN/"
@@ -671,7 +671,7 @@
                 "id": "18139125103783183",
                 "title": "🖍️ Por que ter 20 opções paralisa você?",
                 "publishedAt": "2026-12-19",
-                "views": 1347,
+                "views": 1348,
                 "likes": 56,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhIR1q1NHDS/"
@@ -680,14 +680,14 @@
                 "id": "17983592478179305",
                 "title": "🖍️ Regra 80/20: por que poucas ações rendem quase tudo",
                 "publishedAt": "2026-12-18",
-                "views": 405,
+                "views": 406,
                 "likes": 20,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhFtsD6PuVv/"
               }
             ],
             "note": "",
-            "syncedAt": "27/12/2026 09:30"
+            "syncedAt": "27/12/2026 09:48"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -713,7 +713,7 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "27/12/2026 09:30"
+            "syncedAt": "27/12/2026 09:48"
           }
         }
       },
@@ -770,7 +770,7 @@
       "queueTotal": 90,
       "queueLabel": "5 pastas · 90 clipes",
       "social": {
-        "collectedAt": "27/12/2026 às 09:30",
+        "collectedAt": "27/12/2026 às 09:48",
         "totals": {
           "followers": 8,
           "views": 1013,
@@ -816,7 +816,7 @@
               "vPl7_U5Di5M",
               "2b0zBnydVfQ"
             ],
-            "syncedAt": "27/12/2026 09:30"
+            "syncedAt": "27/12/2026 09:48"
           },
           "instagram": {
             "platform": "instagram",
@@ -886,7 +886,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "27/12/2026 09:30"
+            "syncedAt": "27/12/2026 09:48"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -912,7 +912,7 @@
                 "url": "https://www.tiktok.com/@poltronanove/video/7722246801461447954"
               }
             ],
-            "syncedAt": "27/12/2026 09:30"
+            "syncedAt": "27/12/2026 09:48"
           }
         }
       },
@@ -963,13 +963,13 @@
       "format": "9:16 Full HD · 30fps",
       "voiceSystem": "Gemini · narrador empolgado (PT-BR)",
       "voiceShort": "Gemini",
-      "videosReady": 3,
-      "totalDurationSec": 167.5,
-      "queueDone": 2,
+      "videosReady": 4,
+      "totalDurationSec": 224.2,
+      "queueDone": 3,
       "queueTotal": 11,
-      "queueLabel": "8 temas na fila",
+      "queueLabel": "7 temas na fila",
       "social": {
-        "collectedAt": "27/12/2026 às 09:30",
+        "collectedAt": "27/12/2026 às 09:48",
         "totals": {
           "followers": 3,
           "views": 3219,
@@ -1016,7 +1016,7 @@
               "_AKS0fzf23o"
             ],
             "blockedIds": [],
-            "syncedAt": "27/12/2026 09:30"
+            "syncedAt": "27/12/2026 09:48"
           },
           "instagram": {
             "platform": "instagram",
@@ -1038,6 +1038,13 @@
           "title": "E se o Sol virasse um buraco negro?",
           "duration": 57.15,
           "sizeLabel": "97.6 MB",
+          "qualityBadge": "Pronto"
+        },
+        {
+          "id": "e-se-o-nosso-sol-virasse-um-buraco-negro",
+          "title": "E se o nosso Sol virasse um buraco negro?",
+          "duration": 56.64,
+          "sizeLabel": "92.1 MB",
           "qualityBadge": "Pronto"
         },
         {
