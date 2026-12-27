@@ -141,6 +141,90 @@
   },
   "episodes": [
     {
+      "id": "ep16-efeito-dunning-kruger",
+      "number": 16,
+      "slug": "efeito-dunning-kruger",
+      "title": "A curva da falsa confiança (Dunning-Kruger) #fatosnalousa #shorts",
+      "date": "2026-12-27",
+      "status": "publicado",
+      "format": "pizarra-blanca",
+      "duration_s": 115.83,
+      "words": 342,
+      "resolution": "1080x1920 @ 30fps",
+      "size_mb": 37.11,
+      "video_url": null,
+      "video_url_local": null,
+      "audioMix": {
+        "url": "/assets/audio/ep16_efeito_dunning_kruger_vo.mp3",
+        "name": "ep16_efeito_dunning_kruger_vo.mp3",
+        "sizeLabel": "2684 KB"
+      },
+      "thumb16x9": {
+        "url": "/assets/thumbs/ep16_efeito_dunning_kruger_thumb_16x9.png",
+        "name": "ep16_efeito_dunning_kruger_thumb_16x9.png",
+        "sizeLabel": "728 KB"
+      },
+      "thumb9x16": {
+        "url": "/assets/thumbs/ep16_efeito_dunning_kruger_thumb_9x16.png",
+        "name": "ep16_efeito_dunning_kruger_thumb_9x16.png",
+        "sizeLabel": "1242 KB"
+      },
+      "qaSheet": {
+        "url": "/assets/thumbs/ep16_efeito_dunning_kruger_qa_sheet.jpg",
+        "name": "ep16_efeito_dunning_kruger_qa_sheet.jpg",
+        "sizeLabel": "105 KB"
+      },
+      "defaultThumb": {
+        "line1": "SUCO DE LIMÃO NO ROSTO",
+        "line2": "A CURVA DA FALSA CONFIANÇA",
+        "tag": "Fatos na Lousa",
+        "accent": "red"
+      },
+      "frames": [
+        {
+          "t": "0:11",
+          "label": "01 · Gancho: 1995 Pittsburgh e suco de limão",
+          "src": "/assets/frames/ep16_01_limao.jpg"
+        },
+        {
+          "t": "0:21",
+          "label": "02 · Lógica da tinta invisível e Polaroid",
+          "src": "/assets/frames/ep16_02_polaroid.jpg"
+        },
+        {
+          "t": "0:42",
+          "label": "03 · Cornell: espelho com venda nos olhos",
+          "src": "/assets/frames/ep16_03_espelho.jpg"
+        },
+        {
+          "t": "1:01",
+          "label": "04 · Régua 1999: 12º real vs ~60º estimado",
+          "src": "/assets/frames/ep16_04_regua.jpg"
+        },
+        {
+          "t": "1:35",
+          "label": "05 · Gráfico real (2 linhas) + debate estatístico",
+          "src": "/assets/frames/ep16_05_grafico_real.jpg"
+        },
+        {
+          "t": "1:54",
+          "label": "06 · Sem venda: confiança != competência + CTA",
+          "src": "/assets/frames/ep16_06_licao_cta.jpg"
+        }
+      ],
+      "script": "Em 1995, um homem assaltou dois bancos com o rosto coberto de limão.\n\nSem máscara nem boné, só suco de limão. O nome dele era McArthur Wheeler, em Pittsburgh, nos Estados Unidos. A lógica dele: suco de limão serve como tinta invisível. Se some no papel, deve sumir no rosto também.\n\nEle até testou. Passou limão na cara, tirou uma foto instantânea, e o rosto não apareceu. Provavelmente a câmera estava apontada para o lugar errado. As câmeras do banco filmaram tudo. As imagens passaram na TV, e ele foi preso pouco depois. Na delegacia, ele disse, incrédulo: \"Mas eu usei o suco.\"\n\nEssa história chegou a um psicólogo da Universidade Cornell, David Dunning. E ele fez uma pergunta incômoda: e se quem não sabe uma coisa também não consegue perceber que não sabe?\n\nEm 1999, Dunning e Justin Kruger testaram estudantes em lógica, gramática e humor. Depois, perguntaram: como você acha que foi, comparado aos outros? Quem ficou no grupo mais baixo, em média perto do percentil 12, se colocou perto do percentil 60. O motivo: a habilidade que você precisa para acertar é a mesma que você precisa para notar que errou. É um ponto cego duplo.\n\nE tem um detalhe que quase ninguém conta: aquela famosa curva, com o \"pico da estupidez\" e o \"vale do desespero\", não está no artigo. É um meme da internet. O gráfico real é mais simples: duas linhas. A nota real sobe muito. A confiança sobe pouco. Quem sabe pouco se superestima. Quem sabe muito tende a se subestimar um pouco, porque acha que aquilo é fácil para todo mundo. E alguns pesquisadores mostraram depois que parte desse efeito pode ser um artefato estatístico. O debate continua.\n\nMas a lição de Wheeler segue de pé: confiança não é prova de competência. Para escapar disso, vale buscar retorno de fora, testar o que você acha que sabe e desconfiar um pouco quando tudo parece fácil demais.\n\nSe você curte entender a mente humana com uma caneta e uma lousa, segue o Fatos na Lousa.",
+      "caption": "Em 1995, um homem assaltou dois bancos em Pittsburgh com o rosto coberto de suco de limão — acreditando que ficaria invisível às câmeras. Neste vídeo do Fatos na Lousa, desenhamos ao vivo a história de McArthur Wheeler, o estudo original de 1999 de Justin Kruger e David Dunning na Universidade Cornell e a diferença entre o meme da internet e o gráfico real da pesquisa.\n\nO que você vai ver na lousa:\n• O caso de 1995: por que McArthur Wheeler achou que suco de limão (tinta invisível no papel) esconderia seu rosto das câmeras — e a reação incrédula ao ser preso.\n• O experimento de Cornell (1999): participantes testados em lógica, gramática e humor; o grupo no quartil inferior (em média perto do percentil 12) estimou estar perto do percentil 60.\n• Ponto cego duplo: a habilidade necessária para acertar é a mesma necessária para perceber os próprios erros.\n• Mito vs. dado real: por que a famosa curva com \"pico da estupidez\" e \"vale do desespero\" é um meme da internet, como é o gráfico real de duas linhas e o debate atual sobre artefatos estatísticos.\n\nConteúdo informativo e educativo.\n\nFontes consultadas:\n• Kruger, J., & Dunning, D. (1999). \"Unskilled and Unaware of It: How Difficulties in Recognizing One's Own Incompetence Lead to Inflated Self-Assessments\", Journal of Personality and Social Psychology, 77(6), 1121–1134. doi:10.1037/0022-3514.77.6.1121\n• Fuoco, M. A. (21/03/1996). \"Trial and error: They had larceny in their hearts, but little in their heads\", Pittsburgh Post-Gazette.\n• Morris, E. (20/06/2010). \"The Anosognosic's Dilemma: Something's Wrong but You'll Never Know What It Is (Part 1)\", The New York Times, Opinionator.\n• Dunning, D. (2011). \"The Dunning–Kruger Effect: On Being Ignorant of One's Own Ignorance\", Advances in Experimental Social Psychology, 44, 247–296.\n• Nuhfer, E. et al. (2016). \"Random Number Simulations Reveal How Random Noise Affects the Measurements and Graphical Portrayals of Self-Assessed Competency\", Numeracy, 9(1).\n• Gignac, G. E., & Zajenkowski, M. (2020). \"The Dunning-Kruger effect is (mostly) a statistical artefact\", Intelligence, 80, 101449.\n\nSiga o Fatos na Lousa para entender a mente humana com uma caneta e uma lousa!",
+      "youtube": {
+        "id": "eC1nd-DMGIM",
+        "url": "https://www.youtube.com/watch?v=eC1nd-DMGIM",
+        "embed": "https://www.youtube-nocookie.com/embed/eC1nd-DMGIM"
+      },
+      "instagram": {
+        "media_id": "18118182584152525",
+        "url": "https://www.instagram.com/reel/Dhc64oFqNHd/"
+      }
+    },
+    {
       "id": "ep15-efeito-cobra",
       "number": 15,
       "slug": "efeito-cobra",
@@ -1547,18 +1631,18 @@
       "date": "27/12/2026",
       "pillar": "Mente & Psicologia",
       "topic": "Efeito Dunning-Kruger: o assaltante do suco de limão e a falsa confiança",
-      "ytTitle": "A curva da falsa confiança (Dunning-Kruger)",
-      "diagram": "McArthur Wheeler (1995) → 12º percentil achando 62º (Cornell 1999) → 3 associações do dia a dia",
-      "status": "PENDENTE",
+      "ytTitle": "A curva da falsa confiança (Dunning-Kruger) #fatosnalousa #shorts",
+      "diagram": "McArthur Wheeler (1995) -> Espelho com venda -> Cornell 1999 (12 vs 60) -> Gráfico real vs meme",
+      "status": "POSTADO",
       "slug": "efeito-dunning-kruger",
-      "words": 384,
-      "duration_est": "2:12",
+      "words": 342,
+      "duration_est": "1:56",
       "hooks": [
         "Ele assaltou dois bancos sem máscara. Achava que suco de limão deixava invisível.",
         "O homem que passou suco de limão no rosto para ficar invisível para as câmeras.",
         "O mesmo erro do assaltante do suco de limão acontece na sua cabeça todo dia."
       ],
-      "script": "Ele assaltou dois bancos sem máscara. Achava que suco de limão deixava invisível.\n\nAconteceu em Pittsburgh, nos Estados Unidos, em mil novecentos e noventa e cinco. McArthur Wheeler entrou à luz do dia e ainda sorriu para as câmeras. Horas depois, a polícia mostrou a gravação, e ele ficou chocado: mas eu passei suco de limão no rosto!\n\nEle sabia que suco de limão vira tinta invisível no papel. Conclusão natural na cabeça dele: vai me deixar invisível para a câmera.\n\nParece só uma história maluca. Foi aí que esse caso chamou a atenção de dois psicólogos da Universidade Cornell, Justin Kruger e David Dunning.\n\nEm mil novecentos e noventa e nove, eles fizeram uma pergunta simples. Quem sabe menos consegue perceber o tamanho do próprio erro?\n\nEles testaram universitários em lógica, gramática e humor, e pediram que cada um chutasse a própria posição na turma.\n\nO resultado chamou atenção. Quem ficou entre os piores, na faixa dos doze por cento mais baixos, achava que tinha superado sessenta e dois por cento da sala.\n\nIsso acontece porque o conhecimento necessário para acertar uma resposta é o mesmo conhecimento necessário para enxergar que você errou.\n\nQuem domina pouco um assunto tem um problema duplo. Erra muito, e ainda não tem mapa mental para perceber o erro. Já quem estuda a fundo enxerga toda a complexidade e costuma até subestimar o próprio nível.\n\nEsse erro tem nome. Efeito Dunning-Kruger. É quando saber pouco esconde de você o tamanho do que ainda falta aprender.\n\nE ele aparece em todo lugar.\n\nVocê vê alguém que leu um resumo de cinco minutos na internet discutindo com certeza absoluta contra quem estuda o tema há vinte anos.\n\nVocê vê um motorista recém-habilitado achando que já domina a estrada, justamente antes do primeiro susto sério.\n\nVocê escuta alguém olhar o trabalho de outra área e dizer que faz em dez minutos, até tentar fazer e descobrir cinquenta detalhes invisíveis.\n\nEntão, sempre que um assunto parecer fácil demais logo de cara, faça a pergunta de Dunning e Kruger. Eu dominei isso, ou ainda sei pouco demais para enxergar o que falta?\n\nMuitas vezes, a dúvida é o primeiro sinal de que você começou a aprender.\n\nSe você curte descobrir os erros escondidos na mente, segue o Fatos na Lousa. Amanhã tem mais."
+      "script": "Em 1995, um homem assaltou dois bancos com o rosto coberto de limão.\n\nSem máscara nem boné, só suco de limão. O nome dele era McArthur Wheeler, em Pittsburgh, nos Estados Unidos. A lógica dele: suco de limão serve como tinta invisível. Se some no papel, deve sumir no rosto também.\n\nEle até testou. Passou limão na cara, tirou uma foto instantânea, e o rosto não apareceu. Provavelmente a câmera estava apontada para o lugar errado. As câmeras do banco filmaram tudo. As imagens passaram na TV, e ele foi preso pouco depois. Na delegacia, ele disse, incrédulo: \"Mas eu usei o suco.\"\n\nEssa história chegou a um psicólogo da Universidade Cornell, David Dunning. E ele fez uma pergunta incômoda: e se quem não sabe uma coisa também não consegue perceber que não sabe?\n\nEm 1999, Dunning e Justin Kruger testaram estudantes em lógica, gramática e humor. Depois, perguntaram: como você acha que foi, comparado aos outros? Quem ficou no grupo mais baixo, em média perto do percentil 12, se colocou perto do percentil 60. O motivo: a habilidade que você precisa para acertar é a mesma que você precisa para notar que errou. É um ponto cego duplo.\n\nE tem um detalhe que quase ninguém conta: aquela famosa curva, com o \"pico da estupidez\" e o \"vale do desespero\", não está no artigo. É um meme da internet. O gráfico real é mais simples: duas linhas. A nota real sobe muito. A confiança sobe pouco. Quem sabe pouco se superestima. Quem sabe muito tende a se subestimar um pouco, porque acha que aquilo é fácil para todo mundo. E alguns pesquisadores mostraram depois que parte desse efeito pode ser um artefato estatístico. O debate continua.\n\nMas a lição de Wheeler segue de pé: confiança não é prova de competência. Para escapar disso, vale buscar retorno de fora, testar o que você acha que sabe e desconfiar um pouco quando tudo parece fácil demais.\n\nSe você curte entender a mente humana com uma caneta e uma lousa, segue o Fatos na Lousa."
     },
     {
       "id": "fnl-16",
@@ -1733,6 +1817,30 @@
     }
   ],
   "thumbnails": [
+    {
+      "file": "ep16_efeito_dunning_kruger_qa_sheet.jpg",
+      "url": "/assets/thumbs/ep16_efeito_dunning_kruger_qa_sheet.jpg",
+      "fmt": "qa",
+      "episodeId": "ep16-efeito-dunning-kruger",
+      "label": "EP #16 · Prancha QA (Quadros)",
+      "sizeLabel": "105 KB"
+    },
+    {
+      "file": "ep16_efeito_dunning_kruger_thumb_16x9.png",
+      "url": "/assets/thumbs/ep16_efeito_dunning_kruger_thumb_16x9.png",
+      "fmt": "16x9",
+      "episodeId": "ep16-efeito-dunning-kruger",
+      "label": "EP #16 · Thumbnail 16:9 (Dunning-Kruger)",
+      "sizeLabel": "728 KB"
+    },
+    {
+      "file": "ep16_efeito_dunning_kruger_thumb_9x16.png",
+      "url": "/assets/thumbs/ep16_efeito_dunning_kruger_thumb_9x16.png",
+      "fmt": "9x16",
+      "episodeId": "ep16-efeito-dunning-kruger",
+      "label": "EP #16 · Capa 9:16 (Dunning-Kruger)",
+      "sizeLabel": "1242 KB"
+    },
     {
       "file": "ep15_efeito_cobra_qa_sheet.jpg",
       "url": "/assets/thumbs/ep15_efeito_cobra_qa_sheet.jpg",
