@@ -1,23 +1,25 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-27T09:48:37",
-  "updatedAtLabel": "27/12/2026 às 09:48",
+  "updatedAt": "2026-12-27T09:50:35",
+  "updatedAtLabel": "27/12/2026 às 09:50",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-27T10:18:37",
-    "nextSyncLabel": "10:18"
+    "nextSyncAt": "2026-12-27T10:19:19",
+    "nextSyncLabel": "10:19",
+    "lastTrigger": "agendado",
+    "onDemand": true
   },
   "infra": {
     "supabaseRef": "conectado",
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 96218,
-    "followers": 1208,
-    "likes": 4518,
+    "views": 96227,
+    "followers": 1209,
+    "likes": 4521,
     "comments": 58,
     "onlineApis": 12
   },
@@ -37,7 +39,7 @@
       "queueLabel": "42/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "27/12/2026 às 09:48",
+        "collectedAt": "27/12/2026 às 09:49",
         "totals": {
           "followers": 182,
           "views": 19383,
@@ -122,7 +124,15 @@
               }
             ],
             "note": "",
-            "syncedAt": "27/12/2026 09:48"
+            "syncedAt": "27/12/2026 09:49",
+            "apiOkAt": "2026-12-27T09:50:09",
+            "publicCheck": {
+              "followers": 155,
+              "likes": null,
+              "posts": 24,
+              "views": null,
+              "checkedAt": "27/12/2026 09:50"
+            }
           },
           "tiktok": {
             "platform": "tiktok",
@@ -198,7 +208,15 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "27/12/2026 09:48"
+            "syncedAt": "27/12/2026 09:49",
+            "apiOkAt": "2026-12-27T09:50:09",
+            "publicCheck": {
+              "followers": 16,
+              "likes": 142,
+              "posts": 9,
+              "views": null,
+              "checkedAt": "27/12/2026 09:50"
+            }
           }
         }
       },
@@ -250,7 +268,7 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "27/12/2026 às 09:48",
+        "collectedAt": "27/12/2026 às 09:49",
         "totals": {
           "followers": 63,
           "views": 34266,
@@ -348,7 +366,8 @@
               "kifMiV_j8xg"
             ],
             "blockedIds": [],
-            "syncedAt": "27/12/2026 09:48"
+            "syncedAt": "27/12/2026 09:49",
+            "apiOkAt": "2026-12-27T09:50:09"
           },
           "instagram": {
             "platform": "instagram",
@@ -418,7 +437,15 @@
               }
             ],
             "note": "",
-            "syncedAt": "27/12/2026 09:48"
+            "syncedAt": "27/12/2026 09:49",
+            "apiOkAt": "2026-12-27T09:50:09",
+            "publicCheck": {
+              "followers": 7,
+              "likes": null,
+              "posts": 17,
+              "views": null,
+              "checkedAt": "27/12/2026 09:50"
+            }
           },
           "tiktok": {
             "platform": "tiktok",
@@ -464,7 +491,15 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "27/12/2026 09:48"
+            "syncedAt": "27/12/2026 09:49",
+            "apiOkAt": "2026-12-27T09:50:09",
+            "publicCheck": {
+              "followers": 2,
+              "likes": 43,
+              "posts": 3,
+              "views": null,
+              "checkedAt": "27/12/2026 09:50"
+            }
           }
         }
       },
@@ -521,11 +556,11 @@
       "queueTotal": 21,
       "queueLabel": "16/21 dez (1/dia)",
       "social": {
-        "collectedAt": "27/12/2026 às 09:48",
+        "collectedAt": "27/12/2026 às 09:50",
         "totals": {
-          "followers": 952,
-          "views": 38337,
-          "likes": 1839,
+          "followers": 953,
+          "views": 38346,
+          "likes": 1842,
           "comments": 21,
           "posts": 31,
           "onlineCount": 3,
@@ -539,7 +574,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 82,
-            "views": 12366,
+            "views": 12367,
             "likes": 411,
             "comments": 5,
             "posts": 15,
@@ -617,7 +652,8 @@
               "glaX2X7RkcQ"
             ],
             "blockedIds": [],
-            "syncedAt": "27/12/2026 09:48"
+            "syncedAt": "27/12/2026 09:49",
+            "apiOkAt": "2026-12-27T09:50:09"
           },
           "instagram": {
             "platform": "instagram",
@@ -625,9 +661,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 867,
-            "views": 25966,
-            "likes": 1424,
+            "followers": 868,
+            "views": 25974,
+            "likes": 1427,
             "comments": 16,
             "posts": 15,
             "topContent": [
@@ -635,8 +671,8 @@
                 "id": "17894611077468830",
                 "title": "🖍️ O erro invisível do viés da sobrevivência",
                 "publishedAt": "2026-12-24",
-                "views": 17523,
-                "likes": 979,
+                "views": 17527,
+                "likes": 980,
                 "comments": 16,
                 "url": "https://www.instagram.com/reel/DhVJ2jaN0Lb/"
               },
@@ -687,7 +723,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "27/12/2026 09:48"
+            "syncedAt": "27/12/2026 09:49",
+            "apiOkAt": "2026-12-27T09:50:09"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -713,7 +750,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "27/12/2026 09:48"
+            "syncedAt": "27/12/2026 09:50",
+            "apiOkAt": "2026-12-27T09:50:09"
           }
         }
       },
@@ -770,7 +808,7 @@
       "queueTotal": 90,
       "queueLabel": "5 pastas · 90 clipes",
       "social": {
-        "collectedAt": "27/12/2026 às 09:48",
+        "collectedAt": "27/12/2026 às 09:50",
         "totals": {
           "followers": 8,
           "views": 1013,
@@ -816,7 +854,8 @@
               "vPl7_U5Di5M",
               "2b0zBnydVfQ"
             ],
-            "syncedAt": "27/12/2026 09:48"
+            "syncedAt": "27/12/2026 09:50",
+            "apiOkAt": "2026-12-27T09:50:09"
           },
           "instagram": {
             "platform": "instagram",
@@ -886,7 +925,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "27/12/2026 09:48"
+            "syncedAt": "27/12/2026 09:50",
+            "apiOkAt": "2026-12-27T09:50:09"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -912,7 +952,8 @@
                 "url": "https://www.tiktok.com/@poltronanove/video/7722246801461447954"
               }
             ],
-            "syncedAt": "27/12/2026 09:48"
+            "syncedAt": "27/12/2026 09:50",
+            "apiOkAt": "2026-12-27T09:50:09"
           }
         }
       },
@@ -969,7 +1010,7 @@
       "queueTotal": 11,
       "queueLabel": "7 temas na fila",
       "social": {
-        "collectedAt": "27/12/2026 às 09:48",
+        "collectedAt": "27/12/2026 às 09:50",
         "totals": {
           "followers": 3,
           "views": 3219,
@@ -1016,7 +1057,8 @@
               "_AKS0fzf23o"
             ],
             "blockedIds": [],
-            "syncedAt": "27/12/2026 09:48"
+            "syncedAt": "27/12/2026 09:50",
+            "apiOkAt": "2026-12-27T09:50:09"
           },
           "instagram": {
             "platform": "instagram",
