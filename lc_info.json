@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-27T18:50:34",
-  "updatedAtLabel": "27/12/2026 às 18:50",
+  "updatedAt": "2026-12-27T19:20:39",
+  "updatedAtLabel": "27/12/2026 às 19:20",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-27T19:19:19",
-    "nextSyncLabel": "19:19",
+    "nextSyncAt": "2026-12-27T19:49:49",
+    "nextSyncLabel": "19:49",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 112677,
-    "followers": 1423,
-    "likes": 5182,
+    "views": 112852,
+    "followers": 1431,
+    "likes": 5207,
     "comments": 69,
     "onlineApis": 13
   },
@@ -39,11 +39,11 @@
       "queueLabel": "42/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "27/12/2026 às 18:49",
+        "collectedAt": "27/12/2026 às 19:19",
         "totals": {
           "followers": 227,
-          "views": 28526,
-          "likes": 1448,
+          "views": 28557,
+          "likes": 1449,
           "comments": 24,
           "posts": 76,
           "onlineCount": 3,
@@ -57,7 +57,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 44,
-            "views": 10056,
+            "views": 10081,
             "likes": 358,
             "comments": 2,
             "posts": 42,
@@ -129,8 +129,8 @@
               "rT9Ya3xyYBY",
               "zI3nEj-60eE",
               "ZpGkIGn46kc",
-              "jhuqIXrDfE8",
               "Pw3C1_SSCU0",
+              "jhuqIXrDfE8",
               "4llJKg7-SAE",
               "5e7cBdGyfRo",
               "etHirdlof2o",
@@ -164,8 +164,8 @@
             "blockedIds": [
               "FO_FAy96OfY"
             ],
-            "syncedAt": "27/12/2026 18:49",
-            "apiOkAt": "2026-12-27T18:50:06"
+            "syncedAt": "27/12/2026 19:19",
+            "apiOkAt": "2026-12-27T19:20:10"
           },
           "instagram": {
             "platform": "instagram",
@@ -174,8 +174,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 167,
-            "views": 16805,
-            "likes": 948,
+            "views": 16811,
+            "likes": 949,
             "comments": 16,
             "posts": 25,
             "topContent": [
@@ -201,7 +201,7 @@
                 "id": "18138008638843059",
                 "title": "🗺️ 1. Guerra da Cisplatina (1825-1828)",
                 "publishedAt": "2026-12-26",
-                "views": 1553,
+                "views": 1554,
                 "likes": 60,
                 "comments": 9,
                 "url": "https://www.instagram.com/reel/Dhak3ZMuOm8/"
@@ -235,14 +235,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "27/12/2026 18:49",
-            "apiOkAt": "2026-12-27T18:50:06",
+            "syncedAt": "27/12/2026 19:19",
+            "apiOkAt": "2026-12-27T19:20:10",
             "publicCheck": {
               "followers": 166,
               "likes": null,
               "posts": 25,
               "views": null,
-              "checkedAt": "27/12/2026 18:50"
+              "checkedAt": "27/12/2026 19:20"
             }
           },
           "tiktok": {
@@ -319,14 +319,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "27/12/2026 18:49",
-            "apiOkAt": "2026-12-27T18:50:06",
+            "syncedAt": "27/12/2026 19:19",
+            "apiOkAt": "2026-12-27T19:20:10",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "27/12/2026 18:50"
+              "checkedAt": "27/12/2026 19:20"
             }
           }
         }
@@ -379,11 +379,11 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "27/12/2026 às 18:49",
+        "collectedAt": "27/12/2026 às 19:19",
         "totals": {
           "followers": 66,
-          "views": 35687,
-          "likes": 1423,
+          "views": 35691,
+          "likes": 1424,
           "comments": 13,
           "posts": 39,
           "onlineCount": 3,
@@ -478,8 +478,8 @@
               "kifMiV_j8xg"
             ],
             "blockedIds": [],
-            "syncedAt": "27/12/2026 18:49",
-            "apiOkAt": "2026-12-27T18:50:06"
+            "syncedAt": "27/12/2026 19:19",
+            "apiOkAt": "2026-12-27T19:20:10"
           },
           "instagram": {
             "platform": "instagram",
@@ -488,8 +488,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 7,
-            "views": 11801,
-            "likes": 824,
+            "views": 11805,
+            "likes": 825,
             "comments": 2,
             "posts": 18,
             "topContent": [
@@ -549,14 +549,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "27/12/2026 18:49",
-            "apiOkAt": "2026-12-27T18:50:06",
+            "syncedAt": "27/12/2026 19:19",
+            "apiOkAt": "2026-12-27T19:20:10",
             "publicCheck": {
               "followers": 7,
               "likes": null,
               "posts": 18,
               "views": null,
-              "checkedAt": "27/12/2026 18:50"
+              "checkedAt": "27/12/2026 19:20"
             }
           },
           "tiktok": {
@@ -603,14 +603,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "27/12/2026 18:49",
-            "apiOkAt": "2026-12-27T18:50:06",
+            "syncedAt": "27/12/2026 19:19",
+            "apiOkAt": "2026-12-27T19:20:10",
             "publicCheck": {
               "followers": 2,
               "likes": 43,
               "posts": 3,
               "views": null,
-              "checkedAt": "27/12/2026 18:50"
+              "checkedAt": "27/12/2026 19:20"
             }
           }
         }
@@ -668,11 +668,11 @@
       "queueTotal": 21,
       "queueLabel": "16/21 dez (1/dia)",
       "social": {
-        "collectedAt": "27/12/2026 às 18:49",
+        "collectedAt": "27/12/2026 às 19:20",
         "totals": {
-          "followers": 1119,
-          "views": 43959,
-          "likes": 2150,
+          "followers": 1127,
+          "views": 44099,
+          "likes": 2172,
           "comments": 30,
           "posts": 31,
           "onlineCount": 3,
@@ -686,7 +686,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 82,
-            "views": 12974,
+            "views": 12975,
             "likes": 429,
             "comments": 6,
             "posts": 15,
@@ -695,7 +695,7 @@
                 "id": "zCBhk4SPGaQ",
                 "title": "Nova Escala 5x2: o que muda no trabalho e no salário? #shorts #escala5x2 #fatosnalousa",
                 "publishedAt": "2026-12-17",
-                "views": 1912,
+                "views": 1913,
                 "likes": 37,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=zCBhk4SPGaQ"
@@ -764,8 +764,8 @@
               "glaX2X7RkcQ"
             ],
             "blockedIds": [],
-            "syncedAt": "27/12/2026 18:49",
-            "apiOkAt": "2026-12-27T18:50:06"
+            "syncedAt": "27/12/2026 19:19",
+            "apiOkAt": "2026-12-27T19:20:10"
           },
           "instagram": {
             "platform": "instagram",
@@ -773,9 +773,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 1034,
-            "views": 30980,
-            "likes": 1717,
+            "followers": 1042,
+            "views": 31119,
+            "likes": 1739,
             "comments": 24,
             "posts": 15,
             "topContent": [
@@ -783,8 +783,8 @@
                 "id": "17894611077468830",
                 "title": "🖍️ O erro invisível do viés da sobrevivência",
                 "publishedAt": "2026-12-24",
-                "views": 20103,
-                "likes": 1154,
+                "views": 20191,
+                "likes": 1160,
                 "comments": 19,
                 "url": "https://www.instagram.com/reel/DhVJ2jaN0Lb/"
               },
@@ -792,8 +792,8 @@
                 "id": "18118182584152525",
                 "title": "🖍️ A curva da falsa confiança (Dunning-Kruger)",
                 "publishedAt": "2026-12-27",
-                "views": 1933,
-                "likes": 109,
+                "views": 1960,
+                "likes": 112,
                 "comments": 4,
                 "url": "https://www.instagram.com/reel/Dhc64oFqNHd/"
               },
@@ -801,8 +801,8 @@
                 "id": "17885630799547246",
                 "title": "🖍️ Organize seu dia com 4 quadrados",
                 "publishedAt": "2026-12-25",
-                "views": 1743,
-                "likes": 72,
+                "views": 1748,
+                "likes": 73,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhXuo69KVBl/"
               },
@@ -810,8 +810,8 @@
                 "id": "17980916582942630",
                 "title": "🖍️ O prêmio por ratos que piorou a praga (Efeito Cobra)",
                 "publishedAt": "2026-12-26",
-                "views": 1658,
-                "likes": 99,
+                "views": 1664,
+                "likes": 100,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dhah8QzSpi4/"
               },
@@ -819,8 +819,8 @@
                 "id": "17892502455624499",
                 "title": "🖍️ Quanto vale melhorar 1% ao dia em 1 ano?",
                 "publishedAt": "2026-12-21",
-                "views": 1442,
-                "likes": 72,
+                "views": 1443,
+                "likes": 73,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhNbcNeT4TN/"
               },
@@ -828,15 +828,15 @@
                 "id": "18139125103783183",
                 "title": "🖍️ Por que ter 20 opções paralisa você?",
                 "publishedAt": "2026-12-19",
-                "views": 1373,
-                "likes": 57,
+                "views": 1374,
+                "likes": 58,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/DhIR1q1NHDS/"
               }
             ],
             "note": "",
-            "syncedAt": "27/12/2026 18:49",
-            "apiOkAt": "2026-12-27T18:50:06"
+            "syncedAt": "27/12/2026 19:19",
+            "apiOkAt": "2026-12-27T19:20:10"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -862,8 +862,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "27/12/2026 18:49",
-            "apiOkAt": "2026-12-27T18:50:06"
+            "syncedAt": "27/12/2026 19:20",
+            "apiOkAt": "2026-12-27T19:20:10"
           }
         }
       },
@@ -920,11 +920,11 @@
       "queueTotal": 90,
       "queueLabel": "5 pastas · 90 clipes",
       "social": {
-        "collectedAt": "27/12/2026 às 18:50",
+        "collectedAt": "27/12/2026 às 19:20",
         "totals": {
           "followers": 8,
           "views": 1026,
-          "likes": 83,
+          "likes": 84,
           "comments": 1,
           "posts": 12,
           "onlineCount": 3,
@@ -967,8 +967,8 @@
               "vPl7_U5Di5M",
               "2b0zBnydVfQ"
             ],
-            "syncedAt": "27/12/2026 18:49",
-            "apiOkAt": "2026-12-27T18:50:06"
+            "syncedAt": "27/12/2026 19:20",
+            "apiOkAt": "2026-12-27T19:20:10"
           },
           "instagram": {
             "platform": "instagram",
@@ -978,7 +978,7 @@
             "handle": "@poltronanove",
             "followers": 5,
             "views": 658,
-            "likes": 73,
+            "likes": 74,
             "comments": 0,
             "posts": 10,
             "topContent": [
@@ -1014,7 +1014,7 @@
                 "title": "🎬 O término de parceria mais dramático do cinema | Anjos da Lei 2",
                 "publishedAt": "2026-12-26",
                 "views": 123,
-                "likes": 8,
+                "likes": 9,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dha8tzjtyWT/"
               },
@@ -1038,8 +1038,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "27/12/2026 18:50",
-            "apiOkAt": "2026-12-27T18:50:06"
+            "syncedAt": "27/12/2026 19:20",
+            "apiOkAt": "2026-12-27T19:20:10"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -1065,8 +1065,8 @@
                 "url": "https://www.tiktok.com/@poltronanove/video/7722246801461447954"
               }
             ],
-            "syncedAt": "27/12/2026 18:50",
-            "apiOkAt": "2026-12-27T18:50:06"
+            "syncedAt": "27/12/2026 19:20",
+            "apiOkAt": "2026-12-27T19:20:10"
           }
         }
       },
@@ -1123,7 +1123,7 @@
       "queueTotal": 11,
       "queueLabel": "7 temas na fila",
       "social": {
-        "collectedAt": "27/12/2026 às 18:50",
+        "collectedAt": "27/12/2026 às 19:20",
         "totals": {
           "followers": 3,
           "views": 3479,
@@ -1170,8 +1170,8 @@
               "_AKS0fzf23o"
             ],
             "blockedIds": [],
-            "syncedAt": "27/12/2026 18:50",
-            "apiOkAt": "2026-12-27T18:50:06"
+            "syncedAt": "27/12/2026 19:20",
+            "apiOkAt": "2026-12-27T19:20:10"
           },
           "instagram": {
             "platform": "instagram",
