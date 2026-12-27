@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-26T21:20:32",
-  "updatedAtLabel": "26/12/2026 às 21:20",
+  "updatedAt": "2026-12-26T21:50:23",
+  "updatedAtLabel": "26/12/2026 às 21:50",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-26T21:49:49",
-    "nextSyncLabel": "21:49",
+    "nextSyncAt": "2026-12-26T22:19:19",
+    "nextSyncLabel": "22:19",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,10 +17,10 @@
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 101990,
-    "followers": 1050,
-    "likes": 4658,
-    "comments": 56,
+    "views": 102199,
+    "followers": 1059,
+    "likes": 4670,
+    "comments": 57,
     "onlineApis": 13
   },
   "channels": [
@@ -39,12 +39,12 @@
       "queueLabel": "41/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "26/12/2026 às 21:19",
+        "collectedAt": "26/12/2026 às 21:49",
         "totals": {
-          "followers": 221,
-          "views": 29035,
-          "likes": 1490,
-          "comments": 23,
+          "followers": 223,
+          "views": 29069,
+          "likes": 1495,
+          "comments": 24,
           "posts": 74,
           "onlineCount": 3,
           "publicCount": 0
@@ -57,7 +57,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 41,
-            "views": 9829,
+            "views": 9830,
             "likes": 349,
             "comments": 2,
             "posts": 41,
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "26/12/2026 21:19",
-            "apiOkAt": "2026-12-26T21:20:05"
+            "syncedAt": "26/12/2026 21:49",
+            "apiOkAt": "2026-12-26T21:49:59"
           },
           "instagram": {
             "platform": "instagram",
@@ -126,17 +126,17 @@
             "statusLabel": "API Online",
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
-            "followers": 164,
-            "views": 17541,
-            "likes": 999,
-            "comments": 15,
+            "followers": 166,
+            "views": 17574,
+            "likes": 1004,
+            "comments": 16,
             "posts": 24,
             "topContent": [
               {
                 "id": "18110412137379242",
                 "title": "🗺️ 1. Guerras Médicas (499-449 a.C.)",
                 "publishedAt": "2026-12-25",
-                "views": 1728,
+                "views": 1729,
                 "likes": 105,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/DhXuqv9hoWr/"
@@ -172,30 +172,30 @@
                 "id": "18199685785404563",
                 "title": "🗺️ 1. Guerra do Peloponeso (431-404 a.C.)",
                 "publishedAt": "2026-12-24",
-                "views": 1330,
+                "views": 1332,
                 "likes": 86,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/DhVJ4FJuHgJ/"
               },
               {
-                "id": "18020025089987513",
-                "title": "📍 A maior ilha do mundo fica na América do Norte, mas faz parte de um pequeno reino europe",
-                "publishedAt": "2026-12-12",
-                "views": 1313,
-                "likes": 63,
-                "comments": 4,
-                "url": "https://www.instagram.com/reel/Dg2o1bePidh/"
+                "id": "18138008638843059",
+                "title": "🗺️ 1. Guerra da Cisplatina (1825-1828)",
+                "publishedAt": "2026-12-26",
+                "views": 1331,
+                "likes": 58,
+                "comments": 9,
+                "url": "https://www.instagram.com/reel/Dhak3ZMuOm8/"
               }
             ],
             "note": "",
-            "syncedAt": "26/12/2026 21:19",
-            "apiOkAt": "2026-12-26T21:20:05",
+            "syncedAt": "26/12/2026 21:49",
+            "apiOkAt": "2026-12-26T21:49:59",
             "publicCheck": {
               "followers": 155,
               "likes": null,
               "posts": 24,
               "views": null,
-              "checkedAt": "26/12/2026 21:20"
+              "checkedAt": "26/12/2026 21:50"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "26/12/2026 21:19",
-            "apiOkAt": "2026-12-26T21:20:05",
+            "syncedAt": "26/12/2026 21:49",
+            "apiOkAt": "2026-12-26T21:49:59",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "26/12/2026 21:20"
+              "checkedAt": "26/12/2026 21:50"
             }
           }
         }
@@ -332,10 +332,10 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "26/12/2026 às 21:19",
+        "collectedAt": "26/12/2026 às 21:49",
         "totals": {
-          "followers": 62,
-          "views": 34181,
+          "followers": 63,
+          "views": 34183,
           "likes": 1371,
           "comments": 13,
           "posts": 37,
@@ -349,8 +349,8 @@
             "statusLabel": "API Online",
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
-            "followers": 53,
-            "views": 21673,
+            "followers": 54,
+            "views": 21675,
             "likes": 520,
             "comments": 8,
             "posts": 17,
@@ -410,8 +410,8 @@
                 "url": "https://www.youtube.com/watch?v=LM1KJs5HLVw"
               }
             ],
-            "syncedAt": "26/12/2026 21:19",
-            "apiOkAt": "2026-12-26T21:20:05"
+            "syncedAt": "26/12/2026 21:49",
+            "apiOkAt": "2026-12-26T21:49:59"
           },
           "instagram": {
             "platform": "instagram",
@@ -481,14 +481,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "26/12/2026 21:19",
-            "apiOkAt": "2026-12-26T21:20:05",
+            "syncedAt": "26/12/2026 21:49",
+            "apiOkAt": "2026-12-26T21:49:59",
             "publicCheck": {
               "followers": 7,
               "likes": null,
               "posts": 17,
               "views": null,
-              "checkedAt": "26/12/2026 21:20"
+              "checkedAt": "26/12/2026 21:50"
             }
           },
           "tiktok": {
@@ -535,14 +535,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "26/12/2026 21:19",
-            "apiOkAt": "2026-12-26T21:20:05",
+            "syncedAt": "26/12/2026 21:49",
+            "apiOkAt": "2026-12-26T21:49:59",
             "publicCheck": {
               "followers": 2,
               "likes": 43,
               "posts": 3,
               "views": null,
-              "checkedAt": "26/12/2026 21:20"
+              "checkedAt": "26/12/2026 21:50"
             }
           }
         }
@@ -600,11 +600,11 @@
       "queueTotal": 21,
       "queueLabel": "15/21 dez (1/dia)",
       "social": {
-        "collectedAt": "26/12/2026 às 21:19",
+        "collectedAt": "26/12/2026 às 21:49",
         "totals": {
-          "followers": 756,
-          "views": 34851,
-          "likes": 1647,
+          "followers": 762,
+          "views": 35013,
+          "likes": 1653,
           "comments": 18,
           "posts": 29,
           "onlineCount": 3,
@@ -618,8 +618,8 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 79,
-            "views": 11931,
-            "likes": 398,
+            "views": 11964,
+            "likes": 399,
             "comments": 5,
             "posts": 14,
             "topContent": [
@@ -678,8 +678,8 @@
                 "url": "https://www.youtube.com/watch?v=keCyeFm1MlA"
               }
             ],
-            "syncedAt": "26/12/2026 21:19",
-            "apiOkAt": "2026-12-26T21:20:05"
+            "syncedAt": "26/12/2026 21:49",
+            "apiOkAt": "2026-12-26T21:49:59"
           },
           "instagram": {
             "platform": "instagram",
@@ -687,9 +687,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 674,
-            "views": 22915,
-            "likes": 1245,
+            "followers": 680,
+            "views": 23044,
+            "likes": 1250,
             "comments": 13,
             "posts": 14,
             "topContent": [
@@ -697,8 +697,8 @@
                 "id": "17894611077468830",
                 "title": "🖍️ O erro invisível do viés da sobrevivência",
                 "publishedAt": "2026-12-24",
-                "views": 14919,
-                "likes": 813,
+                "views": 15043,
+                "likes": 818,
                 "comments": 13,
                 "url": "https://www.instagram.com/reel/DhVJ2jaN0Lb/"
               },
@@ -715,7 +715,7 @@
                 "id": "17980916582942630",
                 "title": "🖍️ O prêmio por ratos que piorou a praga (Efeito Cobra)",
                 "publishedAt": "2026-12-26",
-                "views": 1450,
+                "views": 1454,
                 "likes": 88,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dhah8QzSpi4/"
@@ -749,8 +749,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "26/12/2026 21:19",
-            "apiOkAt": "2026-12-26T21:20:05"
+            "syncedAt": "26/12/2026 21:49",
+            "apiOkAt": "2026-12-26T21:49:59"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -776,8 +776,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "26/12/2026 21:19",
-            "apiOkAt": "2026-12-26T21:20:05"
+            "syncedAt": "26/12/2026 21:49",
+            "apiOkAt": "2026-12-26T21:49:59"
           }
         }
       },
@@ -834,7 +834,7 @@
       "queueTotal": 90,
       "queueLabel": "5 pastas · 90 clipes",
       "social": {
-        "collectedAt": "26/12/2026 às 21:20",
+        "collectedAt": "26/12/2026 às 21:49",
         "totals": {
           "followers": 8,
           "views": 1012,
@@ -912,8 +912,8 @@
                 "url": "https://www.youtube.com/watch?v=luv8-vp6J1k"
               }
             ],
-            "syncedAt": "26/12/2026 21:19",
-            "apiOkAt": "2026-12-26T21:20:05"
+            "syncedAt": "26/12/2026 21:49",
+            "apiOkAt": "2026-12-26T21:49:59"
           },
           "instagram": {
             "platform": "instagram",
@@ -983,8 +983,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "26/12/2026 21:20",
-            "apiOkAt": "2026-12-26T21:20:05"
+            "syncedAt": "26/12/2026 21:49",
+            "apiOkAt": "2026-12-26T21:49:59"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -1010,8 +1010,8 @@
                 "url": "https://www.tiktok.com/@poltronanove/video/7722246801461447954"
               }
             ],
-            "syncedAt": "26/12/2026 21:20",
-            "apiOkAt": "2026-12-26T21:20:05"
+            "syncedAt": "26/12/2026 21:49",
+            "apiOkAt": "2026-12-26T21:49:59"
           }
         }
       },
@@ -1068,11 +1068,11 @@
       "queueTotal": 11,
       "queueLabel": "8 temas na fila",
       "social": {
-        "collectedAt": "26/12/2026 às 21:20",
+        "collectedAt": "26/12/2026 às 21:49",
         "totals": {
           "followers": 3,
-          "views": 2911,
-          "likes": 70,
+          "views": 2922,
+          "likes": 71,
           "comments": 1,
           "posts": 2,
           "onlineCount": 1,
@@ -1086,8 +1086,8 @@
             "accountName": "Fatos no Espaço",
             "handle": "@fatosnoespaco",
             "followers": 3,
-            "views": 2911,
-            "likes": 70,
+            "views": 2922,
+            "likes": 71,
             "comments": 1,
             "posts": 2,
             "topContent": [
@@ -1104,14 +1104,14 @@
                 "id": "5RpPeFb7plg",
                 "title": "E se a Lua caísse na Terra? #shorts #espaço #lua",
                 "publishedAt": "2026-12-26",
-                "views": 1383,
-                "likes": 32,
+                "views": 1394,
+                "likes": 33,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=5RpPeFb7plg"
               }
             ],
-            "syncedAt": "26/12/2026 21:20",
-            "apiOkAt": "2026-12-26T21:20:05"
+            "syncedAt": "26/12/2026 21:49",
+            "apiOkAt": "2026-12-26T21:49:59"
           },
           "instagram": {
             "platform": "instagram",
