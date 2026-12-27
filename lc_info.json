@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-26T22:50:39",
-  "updatedAtLabel": "26/12/2026 às 22:50",
+  "updatedAt": "2026-12-26T23:20:34",
+  "updatedAtLabel": "26/12/2026 às 23:20",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-26T23:19:19",
-    "nextSyncLabel": "23:19",
+    "nextSyncAt": "2026-12-26T23:49:49",
+    "nextSyncLabel": "23:49",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 102670,
-    "followers": 1080,
-    "likes": 4691,
+    "views": 102875,
+    "followers": 1091,
+    "likes": 4700,
     "comments": 57,
     "onlineApis": 13
   },
@@ -39,10 +39,10 @@
       "queueLabel": "41/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "26/12/2026 às 22:49",
+        "collectedAt": "26/12/2026 às 23:19",
         "totals": {
           "followers": 223,
-          "views": 29122,
+          "views": 29139,
           "likes": 1495,
           "comments": 24,
           "posts": 74,
@@ -117,8 +117,8 @@
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
               }
             ],
-            "syncedAt": "26/12/2026 22:49",
-            "apiOkAt": "2026-12-26T22:50:15"
+            "syncedAt": "26/12/2026 23:19",
+            "apiOkAt": "2026-12-26T23:20:10"
           },
           "instagram": {
             "platform": "instagram",
@@ -127,7 +127,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 166,
-            "views": 17615,
+            "views": 17632,
             "likes": 1004,
             "comments": 16,
             "posts": 24,
@@ -154,7 +154,7 @@
                 "id": "18138008638843059",
                 "title": "🗺️ 1. Guerra da Cisplatina (1825-1828)",
                 "publishedAt": "2026-12-26",
-                "views": 1369,
+                "views": 1386,
                 "likes": 58,
                 "comments": 9,
                 "url": "https://www.instagram.com/reel/Dhak3ZMuOm8/"
@@ -188,14 +188,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "26/12/2026 22:49",
-            "apiOkAt": "2026-12-26T22:50:15",
+            "syncedAt": "26/12/2026 23:19",
+            "apiOkAt": "2026-12-26T23:20:10",
             "publicCheck": {
               "followers": 155,
               "likes": null,
               "posts": 24,
               "views": null,
-              "checkedAt": "26/12/2026 22:50"
+              "checkedAt": "26/12/2026 23:20"
             }
           },
           "tiktok": {
@@ -272,14 +272,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "26/12/2026 22:49",
-            "apiOkAt": "2026-12-26T22:50:15",
+            "syncedAt": "26/12/2026 23:19",
+            "apiOkAt": "2026-12-26T23:20:10",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "26/12/2026 22:50"
+              "checkedAt": "26/12/2026 23:20"
             }
           }
         }
@@ -332,10 +332,10 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "26/12/2026 às 22:49",
+        "collectedAt": "26/12/2026 às 23:19",
         "totals": {
           "followers": 63,
-          "views": 34191,
+          "views": 34195,
           "likes": 1371,
           "comments": 13,
           "posts": 37,
@@ -410,8 +410,8 @@
                 "url": "https://www.youtube.com/watch?v=LM1KJs5HLVw"
               }
             ],
-            "syncedAt": "26/12/2026 22:49",
-            "apiOkAt": "2026-12-26T22:50:15"
+            "syncedAt": "26/12/2026 23:19",
+            "apiOkAt": "2026-12-26T23:20:10"
           },
           "instagram": {
             "platform": "instagram",
@@ -420,7 +420,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 7,
-            "views": 11584,
+            "views": 11587,
             "likes": 808,
             "comments": 2,
             "posts": 17,
@@ -481,14 +481,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "26/12/2026 22:49",
-            "apiOkAt": "2026-12-26T22:50:15",
+            "syncedAt": "26/12/2026 23:19",
+            "apiOkAt": "2026-12-26T23:20:10",
             "publicCheck": {
               "followers": 7,
               "likes": null,
               "posts": 17,
               "views": null,
-              "checkedAt": "26/12/2026 22:50"
+              "checkedAt": "26/12/2026 23:20"
             }
           },
           "tiktok": {
@@ -498,7 +498,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 2,
-            "views": 926,
+            "views": 927,
             "likes": 43,
             "comments": 3,
             "shares": 1,
@@ -508,7 +508,7 @@
                 "id": "7718087999182900481",
                 "title": "✂️ Todo flamingo nasce cinza. O rosa ele ainda vai ter que comer. A cor vem dos carotenoid",
                 "publishedAt": "2026-12-11",
-                "views": 570,
+                "views": 571,
                 "likes": 21,
                 "comments": 2,
                 "shares": 0,
@@ -535,14 +535,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "26/12/2026 22:49",
-            "apiOkAt": "2026-12-26T22:50:15",
+            "syncedAt": "26/12/2026 23:19",
+            "apiOkAt": "2026-12-26T23:20:10",
             "publicCheck": {
               "followers": 2,
               "likes": 43,
               "posts": 3,
               "views": null,
-              "checkedAt": "26/12/2026 22:50"
+              "checkedAt": "26/12/2026 23:20"
             }
           }
         }
@@ -600,11 +600,11 @@
       "queueTotal": 21,
       "queueLabel": "15/21 dez (1/dia)",
       "social": {
-        "collectedAt": "26/12/2026 às 22:50",
+        "collectedAt": "26/12/2026 às 23:19",
         "totals": {
-          "followers": 783,
-          "views": 35387,
-          "likes": 1672,
+          "followers": 794,
+          "views": 35554,
+          "likes": 1681,
           "comments": 18,
           "posts": 29,
           "onlineCount": 3,
@@ -618,8 +618,8 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 80,
-            "views": 12022,
-            "likes": 399,
+            "views": 12045,
+            "likes": 400,
             "comments": 5,
             "posts": 14,
             "topContent": [
@@ -636,7 +636,7 @@
                 "id": "WAOijiULeXk",
                 "title": "O erro invisível do viés da sobrevivência #fatosnalousa #shorts",
                 "publishedAt": "2026-12-24",
-                "views": 1702,
+                "views": 1705,
                 "likes": 103,
                 "comments": 1,
                 "url": "https://www.youtube.com/watch?v=WAOijiULeXk"
@@ -678,8 +678,8 @@
                 "url": "https://www.youtube.com/watch?v=keCyeFm1MlA"
               }
             ],
-            "syncedAt": "26/12/2026 22:49",
-            "apiOkAt": "2026-12-26T22:50:15"
+            "syncedAt": "26/12/2026 23:19",
+            "apiOkAt": "2026-12-26T23:20:10"
           },
           "instagram": {
             "platform": "instagram",
@@ -687,9 +687,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 700,
-            "views": 23360,
-            "likes": 1269,
+            "followers": 711,
+            "views": 23504,
+            "likes": 1277,
             "comments": 13,
             "posts": 14,
             "topContent": [
@@ -697,8 +697,8 @@
                 "id": "17894611077468830",
                 "title": "🖍️ O erro invisível do viés da sobrevivência",
                 "publishedAt": "2026-12-24",
-                "views": 15313,
-                "likes": 837,
+                "views": 15437,
+                "likes": 845,
                 "comments": 13,
                 "url": "https://www.instagram.com/reel/DhVJ2jaN0Lb/"
               },
@@ -706,7 +706,7 @@
                 "id": "17885630799547246",
                 "title": "🖍️ Organize seu dia com 4 quadrados",
                 "publishedAt": "2026-12-25",
-                "views": 1603,
+                "views": 1606,
                 "likes": 67,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhXuo69KVBl/"
@@ -715,7 +715,7 @@
                 "id": "17980916582942630",
                 "title": "🖍️ O prêmio por ratos que piorou a praga (Efeito Cobra)",
                 "publishedAt": "2026-12-26",
-                "views": 1467,
+                "views": 1473,
                 "likes": 88,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dhah8QzSpi4/"
@@ -724,7 +724,7 @@
                 "id": "17892502455624499",
                 "title": "🖍️ Quanto vale melhorar 1% ao dia em 1 ano?",
                 "publishedAt": "2026-12-21",
-                "views": 1380,
+                "views": 1381,
                 "likes": 72,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhNbcNeT4TN/"
@@ -733,7 +733,7 @@
                 "id": "18139125103783183",
                 "title": "🖍️ Por que ter 20 opções paralisa você?",
                 "publishedAt": "2026-12-19",
-                "views": 1331,
+                "views": 1332,
                 "likes": 55,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhIR1q1NHDS/"
@@ -742,15 +742,15 @@
                 "id": "17983592478179305",
                 "title": "🖍️ Regra 80/20: por que poucas ações rendem quase tudo",
                 "publishedAt": "2026-12-18",
-                "views": 383,
+                "views": 384,
                 "likes": 20,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhFtsD6PuVv/"
               }
             ],
             "note": "",
-            "syncedAt": "26/12/2026 22:50",
-            "apiOkAt": "2026-12-26T22:50:15"
+            "syncedAt": "26/12/2026 23:19",
+            "apiOkAt": "2026-12-26T23:20:10"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -776,8 +776,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "26/12/2026 22:50",
-            "apiOkAt": "2026-12-26T22:50:15"
+            "syncedAt": "26/12/2026 23:19",
+            "apiOkAt": "2026-12-26T23:20:10"
           }
         }
       },
@@ -834,7 +834,7 @@
       "queueTotal": 90,
       "queueLabel": "5 pastas · 90 clipes",
       "social": {
-        "collectedAt": "26/12/2026 às 22:50",
+        "collectedAt": "26/12/2026 às 23:20",
         "totals": {
           "followers": 8,
           "views": 1012,
@@ -912,8 +912,8 @@
                 "url": "https://www.youtube.com/watch?v=luv8-vp6J1k"
               }
             ],
-            "syncedAt": "26/12/2026 22:50",
-            "apiOkAt": "2026-12-26T22:50:15"
+            "syncedAt": "26/12/2026 23:20",
+            "apiOkAt": "2026-12-26T23:20:10"
           },
           "instagram": {
             "platform": "instagram",
@@ -983,8 +983,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "26/12/2026 22:50",
-            "apiOkAt": "2026-12-26T22:50:15"
+            "syncedAt": "26/12/2026 23:20",
+            "apiOkAt": "2026-12-26T23:20:10"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -1010,8 +1010,8 @@
                 "url": "https://www.tiktok.com/@poltronanove/video/7722246801461447954"
               }
             ],
-            "syncedAt": "26/12/2026 22:50",
-            "apiOkAt": "2026-12-26T22:50:15"
+            "syncedAt": "26/12/2026 23:20",
+            "apiOkAt": "2026-12-26T23:20:10"
           }
         }
       },
@@ -1068,10 +1068,10 @@
       "queueTotal": 11,
       "queueLabel": "8 temas na fila",
       "social": {
-        "collectedAt": "26/12/2026 às 22:50",
+        "collectedAt": "26/12/2026 às 23:20",
         "totals": {
           "followers": 3,
-          "views": 2958,
+          "views": 2975,
           "likes": 73,
           "comments": 1,
           "posts": 2,
@@ -1086,7 +1086,7 @@
             "accountName": "Fatos no Espaço",
             "handle": "@fatosnoespaco",
             "followers": 3,
-            "views": 2958,
+            "views": 2975,
             "likes": 73,
             "comments": 1,
             "posts": 2,
@@ -1104,14 +1104,14 @@
                 "id": "5RpPeFb7plg",
                 "title": "E se a Lua caísse na Terra? #shorts #espaço #lua",
                 "publishedAt": "2026-12-26",
-                "views": 1430,
+                "views": 1447,
                 "likes": 35,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=5RpPeFb7plg"
               }
             ],
-            "syncedAt": "26/12/2026 22:50",
-            "apiOkAt": "2026-12-26T22:50:15"
+            "syncedAt": "26/12/2026 23:20",
+            "apiOkAt": "2026-12-26T23:20:10"
           },
           "instagram": {
             "platform": "instagram",
