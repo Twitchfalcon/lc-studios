@@ -1,25 +1,25 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-27T09:26:26",
-  "updatedAtLabel": "27/12/2026 às 09:26",
+  "updatedAt": "2026-12-27T09:30:47",
+  "updatedAtLabel": "27/12/2026 às 09:30",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-27T09:56:26",
-    "nextSyncLabel": "09:56"
+    "nextSyncAt": "2026-12-27T10:00:47",
+    "nextSyncLabel": "10:00"
   },
   "infra": {
     "supabaseRef": "conectado",
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 105800,
-    "followers": 1233,
-    "likes": 4848,
-    "comments": 60,
-    "onlineApis": 13
+    "views": 95990,
+    "followers": 1194,
+    "likes": 4503,
+    "comments": 58,
+    "onlineApis": 12
   },
   "channels": [
     {
@@ -30,136 +30,29 @@
       "style": "Editorial Vox · Mapas Reais 2.5D",
       "format": "9:16 Full HD · 30fps",
       "voiceSystem": "PT-BR Neural (Antonio) + Trilha & SFX",
-      "videosReady": 45,
-      "totalDurationSec": 5031.3,
-      "queueDone": 41,
+      "videosReady": 46,
+      "totalDurationSec": 5163.1,
+      "queueDone": 42,
       "queueTotal": 50,
-      "queueLabel": "41/50 calendário",
+      "queueLabel": "42/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "27/12/2026 às 09:25",
+        "collectedAt": "27/12/2026 às 09:30",
         "totals": {
-          "followers": 224,
-          "views": 29263,
-          "likes": 1499,
-          "comments": 24,
-          "posts": 74,
-          "onlineCount": 3,
+          "followers": 182,
+          "views": 19379,
+          "likes": 1149,
+          "comments": 22,
+          "posts": 33,
+          "onlineCount": 2,
           "publicCount": 0
         },
         "platforms": {
           "youtube": {
             "platform": "youtube",
-            "status": "online",
-            "statusLabel": "API Online",
-            "accountName": "Linhas de Fronteira",
-            "handle": "@linhasdefronteira",
-            "followers": 42,
-            "views": 9884,
-            "likes": 350,
-            "comments": 2,
-            "posts": 41,
-            "topContent": [
-              {
-                "id": "cwMkwpzrxNY",
-                "title": "Guerra do Golfo (1990-1991) #shorts #GuerraDoGolfo #Historia",
-                "publishedAt": "2026-12-22",
-                "views": 1334,
-                "likes": 31,
-                "comments": 0,
-                "url": "https://www.youtube.com/watch?v=cwMkwpzrxNY"
-              },
-              {
-                "id": "UKFdnnggwxI",
-                "title": "Como surgiu o Império Português",
-                "publishedAt": "2026-12-11",
-                "views": 1018,
-                "likes": 12,
-                "comments": 0,
-                "url": "https://www.youtube.com/watch?v=UKFdnnggwxI"
-              },
-              {
-                "id": "wwCfsng_zIo",
-                "title": "Como foi a dissolução da União Soviética",
-                "publishedAt": "2026-12-09",
-                "views": 487,
-                "likes": 10,
-                "comments": 0,
-                "url": "https://www.youtube.com/watch?v=wwCfsng_zIo"
-              },
-              {
-                "id": "HFCbrO4IiXs",
-                "title": "Segunda Guerra Mundial (1939-1945)",
-                "publishedAt": "2026-12-04",
-                "views": 427,
-                "likes": 16,
-                "comments": 0,
-                "url": "https://www.youtube.com/watch?v=HFCbrO4IiXs"
-              },
-              {
-                "id": "NwlkpZ3OX1w",
-                "title": "Guerra do Yom Kippur (1973) #shorts #GuerraDoYomKippur #Historia",
-                "publishedAt": "2026-12-23",
-                "views": 358,
-                "likes": 11,
-                "comments": 1,
-                "url": "https://www.youtube.com/watch?v=NwlkpZ3OX1w"
-              },
-              {
-                "id": "pTXiKO31Vi4",
-                "title": "Como surgiu o Império Romano",
-                "publishedAt": "2026-12-06",
-                "views": 348,
-                "likes": 21,
-                "comments": 0,
-                "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
-              }
-            ],
-            "publicIds": [
-              "cwMkwpzrxNY",
-              "UKFdnnggwxI",
-              "wwCfsng_zIo",
-              "HFCbrO4IiXs",
-              "NwlkpZ3OX1w",
-              "pTXiKO31Vi4",
-              "x8ZeIDHo1g0",
-              "qmOu90BsQrk",
-              "rT9Ya3xyYBY",
-              "zI3nEj-60eE",
-              "ZpGkIGn46kc",
-              "jhuqIXrDfE8",
-              "4llJKg7-SAE",
-              "5e7cBdGyfRo",
-              "etHirdlof2o",
-              "YPAqnKBX67U",
-              "Pw3C1_SSCU0",
-              "lfWy9kXxIkU",
-              "g50KX_xRSFQ",
-              "u6ePCeFMOds",
-              "tmdemSsqwSo",
-              "tmzqt6TR1J8",
-              "UNcrxrczMSo",
-              "w7bW-XxywR4",
-              "8IDncAItbCU",
-              "QuhOgyt4zyY",
-              "NXbrHDlxk40",
-              "OkC0Nood2IU",
-              "2xeGcuvZzTc",
-              "ZGueHr_l2CY",
-              "fzud8-9hnDQ",
-              "BU6eLOFndkk",
-              "xw8zF7Kv-qU",
-              "WhNB8ja39Oo",
-              "kFVXNEGQvT0",
-              "Vio3WGAD35U",
-              "1paxh_Qw6QI",
-              "WbQ9XdEHRrE",
-              "zpiYfbtvdhE",
-              "8haolnhP_MI",
-              "3Xizjt89cu0"
-            ],
-            "blockedIds": [],
-            "syncedAt": "27/12/2026 09:25"
+            "status": "error",
+            "statusLabel": "Erro na API",
+            "note": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
           },
           "instagram": {
             "platform": "instagram",
@@ -229,7 +122,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "27/12/2026 09:25"
+            "syncedAt": "27/12/2026 09:30"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -305,11 +198,17 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "27/12/2026 09:25"
+            "syncedAt": "27/12/2026 09:30"
           }
         }
       },
       "recentEpisodes": [
+        {
+          "id": "guerra_civil_espanhola",
+          "title": "Guerra Civil Espanhola (1936-1939)",
+          "duration": 131.8,
+          "sizeLabel": "126.98 MB"
+        },
         {
           "id": "guerra_da_cisplatina",
           "title": "Guerra da Cisplatina (1825-1828)",
@@ -333,12 +232,6 @@
           "title": "Guerra do Yom Kippur (1973)",
           "duration": 138.59,
           "sizeLabel": "124.80 MB"
-        },
-        {
-          "id": "guerra_do_golfo",
-          "title": "Guerra do Golfo (1990-1991)",
-          "duration": 104.25,
-          "sizeLabel": "129.24 MB"
         }
       ]
     },
@@ -357,10 +250,10 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "27/12/2026 às 09:26",
+        "collectedAt": "27/12/2026 às 09:30",
         "totals": {
           "followers": 63,
-          "views": 34264,
+          "views": 34265,
           "likes": 1373,
           "comments": 13,
           "posts": 37,
@@ -375,7 +268,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 54,
-            "views": 21708,
+            "views": 21709,
             "likes": 520,
             "comments": 8,
             "posts": 17,
@@ -402,7 +295,7 @@
                 "id": "UsMH8QPBoiU",
                 "title": "Por que o soluço acontece? #shorts #curiosidades #soluco #corpohumano #ciencia #saude",
                 "publishedAt": "2026-12-23",
-                "views": 1396,
+                "views": 1397,
                 "likes": 27,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=UsMH8QPBoiU"
@@ -455,7 +348,7 @@
               "kifMiV_j8xg"
             ],
             "blockedIds": [],
-            "syncedAt": "27/12/2026 09:25"
+            "syncedAt": "27/12/2026 09:30"
           },
           "instagram": {
             "platform": "instagram",
@@ -525,7 +418,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "27/12/2026 09:26"
+            "syncedAt": "27/12/2026 09:30"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -571,7 +464,7 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "27/12/2026 09:26"
+            "syncedAt": "27/12/2026 09:30"
           }
         }
       },
@@ -628,11 +521,11 @@
       "queueTotal": 21,
       "queueLabel": "16/21 dez (1/dia)",
       "social": {
-        "collectedAt": "27/12/2026 às 09:26",
+        "collectedAt": "27/12/2026 às 09:30",
         "totals": {
-          "followers": 935,
-          "views": 38042,
-          "likes": 1819,
+          "followers": 938,
+          "views": 38114,
+          "likes": 1824,
           "comments": 21,
           "posts": 31,
           "onlineCount": 3,
@@ -724,7 +617,7 @@
               "eC1nd-DMGIM"
             ],
             "blockedIds": [],
-            "syncedAt": "27/12/2026 09:26"
+            "syncedAt": "27/12/2026 09:30"
           },
           "instagram": {
             "platform": "instagram",
@@ -732,9 +625,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 850,
-            "views": 25702,
-            "likes": 1407,
+            "followers": 853,
+            "views": 25774,
+            "likes": 1412,
             "comments": 16,
             "posts": 15,
             "topContent": [
@@ -742,8 +635,8 @@
                 "id": "17894611077468830",
                 "title": "🖍️ O erro invisível do viés da sobrevivência",
                 "publishedAt": "2026-12-24",
-                "views": 17309,
-                "likes": 963,
+                "views": 17366,
+                "likes": 968,
                 "comments": 16,
                 "url": "https://www.instagram.com/reel/DhVJ2jaN0Lb/"
               },
@@ -751,7 +644,7 @@
                 "id": "17885630799547246",
                 "title": "🖍️ Organize seu dia com 4 quadrados",
                 "publishedAt": "2026-12-25",
-                "views": 1658,
+                "views": 1659,
                 "likes": 69,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhXuo69KVBl/"
@@ -760,7 +653,7 @@
                 "id": "17980916582942630",
                 "title": "🖍️ O prêmio por ratos que piorou a praga (Efeito Cobra)",
                 "publishedAt": "2026-12-26",
-                "views": 1547,
+                "views": 1550,
                 "likes": 94,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dhah8QzSpi4/"
@@ -769,7 +662,7 @@
                 "id": "17892502455624499",
                 "title": "🖍️ Quanto vale melhorar 1% ao dia em 1 ano?",
                 "publishedAt": "2026-12-21",
-                "views": 1407,
+                "views": 1409,
                 "likes": 72,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhNbcNeT4TN/"
@@ -794,7 +687,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "27/12/2026 09:26"
+            "syncedAt": "27/12/2026 09:30"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -820,7 +713,7 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "27/12/2026 09:26"
+            "syncedAt": "27/12/2026 09:30"
           }
         }
       },
@@ -877,7 +770,7 @@
       "queueTotal": 90,
       "queueLabel": "5 pastas · 90 clipes",
       "social": {
-        "collectedAt": "27/12/2026 às 09:26",
+        "collectedAt": "27/12/2026 às 09:30",
         "totals": {
           "followers": 8,
           "views": 1013,
@@ -923,7 +816,7 @@
               "vPl7_U5Di5M",
               "2b0zBnydVfQ"
             ],
-            "syncedAt": "27/12/2026 09:26"
+            "syncedAt": "27/12/2026 09:30"
           },
           "instagram": {
             "platform": "instagram",
@@ -993,7 +886,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "27/12/2026 09:26"
+            "syncedAt": "27/12/2026 09:30"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -1019,7 +912,7 @@
                 "url": "https://www.tiktok.com/@poltronanove/video/7722246801461447954"
               }
             ],
-            "syncedAt": "27/12/2026 09:26"
+            "syncedAt": "27/12/2026 09:30"
           }
         }
       },
@@ -1076,10 +969,10 @@
       "queueTotal": 11,
       "queueLabel": "8 temas na fila",
       "social": {
-        "collectedAt": "27/12/2026 às 09:26",
+        "collectedAt": "27/12/2026 às 09:30",
         "totals": {
           "followers": 3,
-          "views": 3218,
+          "views": 3219,
           "likes": 78,
           "comments": 1,
           "posts": 2,
@@ -1094,7 +987,7 @@
             "accountName": "Fatos no Espaço",
             "handle": "@fatosnoespaco",
             "followers": 3,
-            "views": 3218,
+            "views": 3219,
             "likes": 78,
             "comments": 1,
             "posts": 2,
@@ -1103,7 +996,7 @@
                 "id": "5RpPeFb7plg",
                 "title": "E se a Lua caísse na Terra? #shorts #espaço #lua",
                 "publishedAt": "2026-12-26",
-                "views": 1645,
+                "views": 1646,
                 "likes": 39,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=5RpPeFb7plg"
@@ -1123,7 +1016,7 @@
               "_AKS0fzf23o"
             ],
             "blockedIds": [],
-            "syncedAt": "27/12/2026 09:26"
+            "syncedAt": "27/12/2026 09:30"
           },
           "instagram": {
             "platform": "instagram",
