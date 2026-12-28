@@ -1,23 +1,23 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-28T09:02:54",
-  "updatedAtLabel": "28/12/2026 às 09:02",
+  "updatedAt": "2026-12-28T09:04:32",
+  "updatedAtLabel": "28/12/2026 às 09:04",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-28T09:32:54",
-    "nextSyncLabel": "09:32"
+    "nextSyncAt": "2026-12-28T09:34:32",
+    "nextSyncLabel": "09:34"
   },
   "infra": {
     "supabaseRef": "conectado",
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 102330,
+    "views": 102343,
     "followers": 1458,
-    "likes": 4921,
+    "likes": 4922,
     "comments": 64,
     "onlineApis": 12
   },
@@ -37,7 +37,7 @@
       "queueLabel": "42/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "28/12/2026 às 09:02",
+        "collectedAt": "28/12/2026 às 09:03",
         "totals": {
           "followers": 227,
           "views": 28666,
@@ -162,7 +162,7 @@
             "blockedIds": [
               "FO_FAy96OfY"
             ],
-            "syncedAt": "28/12/2026 09:02"
+            "syncedAt": "28/12/2026 09:03"
           },
           "instagram": {
             "platform": "instagram",
@@ -232,7 +232,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "28/12/2026 09:02"
+            "syncedAt": "28/12/2026 09:03"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -308,7 +308,7 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "28/12/2026 09:02"
+            "syncedAt": "28/12/2026 09:03"
           }
         }
       },
@@ -360,10 +360,10 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "28/12/2026 às 09:02",
+        "collectedAt": "28/12/2026 às 09:04",
         "totals": {
           "followers": 66,
-          "views": 35719,
+          "views": 35720,
           "likes": 1425,
           "comments": 13,
           "posts": 41,
@@ -378,7 +378,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 57,
-            "views": 22987,
+            "views": 22988,
             "likes": 557,
             "comments": 8,
             "posts": 19,
@@ -460,7 +460,7 @@
               "P0-BUwHPNsg"
             ],
             "blockedIds": [],
-            "syncedAt": "28/12/2026 09:02"
+            "syncedAt": "28/12/2026 09:03"
           },
           "instagram": {
             "platform": "instagram",
@@ -530,7 +530,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "28/12/2026 09:02"
+            "syncedAt": "28/12/2026 09:04"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -576,7 +576,7 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "28/12/2026 09:02"
+            "syncedAt": "28/12/2026 09:04"
           }
         }
       },
@@ -633,11 +633,11 @@
       "queueTotal": 21,
       "queueLabel": "17/21 dez (1/dia)",
       "social": {
-        "collectedAt": "28/12/2026 às 09:02",
+        "collectedAt": "28/12/2026 às 09:04",
         "totals": {
           "followers": 1154,
-          "views": 33318,
-          "likes": 1879,
+          "views": 33330,
+          "likes": 1880,
           "comments": 25,
           "posts": 17,
           "onlineCount": 2,
@@ -657,8 +657,8 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 1151,
-            "views": 33313,
-            "likes": 1875,
+            "views": 33325,
+            "likes": 1876,
             "comments": 25,
             "posts": 16,
             "topContent": [
@@ -666,8 +666,8 @@
                 "id": "17894611077468830",
                 "title": "🖍️ O erro invisível do viés da sobrevivência",
                 "publishedAt": "2026-12-24",
-                "views": 21853,
-                "likes": 1268,
+                "views": 21863,
+                "likes": 1269,
                 "comments": 20,
                 "url": "https://www.instagram.com/reel/DhVJ2jaN0Lb/"
               },
@@ -675,7 +675,7 @@
                 "id": "18118182584152525",
                 "title": "🖍️ A curva da falsa confiança (Dunning-Kruger)",
                 "publishedAt": "2026-12-27",
-                "views": 2253,
+                "views": 2255,
                 "likes": 124,
                 "comments": 4,
                 "url": "https://www.instagram.com/reel/Dhc64oFqNHd/"
@@ -718,7 +718,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "28/12/2026 09:02"
+            "syncedAt": "28/12/2026 09:04"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -744,7 +744,7 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "28/12/2026 09:02"
+            "syncedAt": "28/12/2026 09:04"
           }
         }
       },
@@ -801,7 +801,7 @@
       "queueTotal": 90,
       "queueLabel": "5 pastas · 90 clipes",
       "social": {
-        "collectedAt": "28/12/2026 às 09:02",
+        "collectedAt": "28/12/2026 às 09:04",
         "totals": {
           "followers": 8,
           "views": 1027,
@@ -868,7 +868,7 @@
               "vPl7_U5Di5M",
               "2b0zBnydVfQ"
             ],
-            "syncedAt": "28/12/2026 09:02"
+            "syncedAt": "28/12/2026 09:04"
           },
           "instagram": {
             "platform": "instagram",
@@ -938,7 +938,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "28/12/2026 09:02"
+            "syncedAt": "28/12/2026 09:04"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -964,7 +964,7 @@
                 "url": "https://www.tiktok.com/@poltronanove/video/7722246801461447954"
               }
             ],
-            "syncedAt": "28/12/2026 09:02"
+            "syncedAt": "28/12/2026 09:04"
           }
         }
       },
@@ -1021,7 +1021,7 @@
       "queueTotal": 11,
       "queueLabel": "7 temas na fila",
       "social": {
-        "collectedAt": "28/12/2026 às 09:02",
+        "collectedAt": "28/12/2026 às 09:04",
         "totals": {
           "followers": 3,
           "views": 3600,
@@ -1078,7 +1078,7 @@
               "CtddP_thAVw"
             ],
             "blockedIds": [],
-            "syncedAt": "28/12/2026 09:02"
+            "syncedAt": "28/12/2026 09:04"
           },
           "instagram": {
             "platform": "instagram",
@@ -1107,7 +1107,7 @@
           "title": "E se o nosso Sol virasse um buraco negro?",
           "duration": 56.64,
           "sizeLabel": "92.1 MB",
-          "qualityBadge": "Pronto"
+          "qualityBadge": "No YouTube"
         },
         {
           "id": "e-se-a-lua-caisse-na-terra",
