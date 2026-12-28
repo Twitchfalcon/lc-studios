@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-28T11:20:36",
-  "updatedAtLabel": "28/12/2026 às 11:20",
+  "updatedAt": "2026-12-28T11:50:41",
+  "updatedAtLabel": "28/12/2026 às 11:50",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-28T11:49:49",
-    "nextSyncLabel": "11:49",
+    "nextSyncAt": "2026-12-28T12:19:19",
+    "nextSyncLabel": "12:19",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,11 +17,11 @@
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 105206,
-    "followers": 1492,
-    "likes": 5056,
-    "comments": 64,
-    "onlineApis": 12
+    "views": 119413,
+    "followers": 1587,
+    "likes": 5564,
+    "comments": 71,
+    "onlineApis": 13
   },
   "channels": [
     {
@@ -39,10 +39,10 @@
       "queueLabel": "42/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "28/12/2026 às 11:19",
+        "collectedAt": "28/12/2026 às 11:49",
         "totals": {
           "followers": 228,
-          "views": 28682,
+          "views": 28690,
           "likes": 1454,
           "comments": 24,
           "posts": 76,
@@ -57,7 +57,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 45,
-            "views": 10169,
+            "views": 10176,
             "likes": 362,
             "comments": 2,
             "posts": 42,
@@ -102,7 +102,7 @@
                 "id": "NwlkpZ3OX1w",
                 "title": "Guerra do Yom Kippur (1973) #shorts #GuerraDoYomKippur #Historia",
                 "publishedAt": "2026-12-23",
-                "views": 359,
+                "views": 361,
                 "likes": 11,
                 "comments": 1,
                 "url": "https://www.youtube.com/watch?v=NwlkpZ3OX1w"
@@ -164,8 +164,8 @@
             "blockedIds": [
               "FO_FAy96OfY"
             ],
-            "syncedAt": "28/12/2026 11:19",
-            "apiOkAt": "2026-12-28T11:20:12"
+            "syncedAt": "28/12/2026 11:49",
+            "apiOkAt": "2026-12-28T11:50:17"
           },
           "instagram": {
             "platform": "instagram",
@@ -174,7 +174,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 167,
-            "views": 16848,
+            "views": 16849,
             "likes": 950,
             "comments": 16,
             "posts": 25,
@@ -235,14 +235,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "28/12/2026 11:19",
-            "apiOkAt": "2026-12-28T11:20:12",
+            "syncedAt": "28/12/2026 11:49",
+            "apiOkAt": "2026-12-28T11:50:17",
             "publicCheck": {
               "followers": 166,
               "likes": null,
               "posts": 25,
               "views": null,
-              "checkedAt": "28/12/2026 11:20"
+              "checkedAt": "28/12/2026 11:50"
             }
           },
           "tiktok": {
@@ -319,14 +319,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "28/12/2026 11:19",
-            "apiOkAt": "2026-12-28T11:20:12",
+            "syncedAt": "28/12/2026 11:49",
+            "apiOkAt": "2026-12-28T11:50:17",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "28/12/2026 11:20"
+              "checkedAt": "28/12/2026 11:50"
             }
           }
         }
@@ -379,11 +379,11 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "28/12/2026 às 11:19",
+        "collectedAt": "28/12/2026 às 11:49",
         "totals": {
           "followers": 73,
-          "views": 36704,
-          "likes": 1464,
+          "views": 36721,
+          "likes": 1467,
           "comments": 13,
           "posts": 41,
           "onlineCount": 3,
@@ -397,8 +397,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 64,
-            "views": 23813,
-            "likes": 587,
+            "views": 23818,
+            "likes": 588,
             "comments": 8,
             "posts": 19,
             "topContent": [
@@ -479,8 +479,8 @@
               "kifMiV_j8xg"
             ],
             "blockedIds": [],
-            "syncedAt": "28/12/2026 11:19",
-            "apiOkAt": "2026-12-28T11:20:12"
+            "syncedAt": "28/12/2026 11:49",
+            "apiOkAt": "2026-12-28T11:50:17"
           },
           "instagram": {
             "platform": "instagram",
@@ -489,8 +489,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 7,
-            "views": 11964,
-            "likes": 834,
+            "views": 11976,
+            "likes": 836,
             "comments": 2,
             "posts": 19,
             "topContent": [
@@ -550,14 +550,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "28/12/2026 11:19",
-            "apiOkAt": "2026-12-28T11:20:12",
+            "syncedAt": "28/12/2026 11:49",
+            "apiOkAt": "2026-12-28T11:50:17",
             "publicCheck": {
               "followers": 7,
               "likes": null,
               "posts": 19,
               "views": null,
-              "checkedAt": "28/12/2026 11:20"
+              "checkedAt": "28/12/2026 11:50"
             }
           },
           "tiktok": {
@@ -604,14 +604,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "28/12/2026 11:19",
-            "apiOkAt": "2026-12-28T11:20:12",
+            "syncedAt": "28/12/2026 11:49",
+            "apiOkAt": "2026-12-28T11:50:17",
             "publicCheck": {
               "followers": 2,
               "likes": 43,
               "posts": 3,
               "views": null,
-              "checkedAt": "28/12/2026 11:20"
+              "checkedAt": "28/12/2026 11:50"
             }
           }
         }
@@ -669,22 +669,105 @@
       "queueTotal": 21,
       "queueLabel": "17/21 dez (1/dia)",
       "social": {
-        "collectedAt": "28/12/2026 às 11:20",
+        "collectedAt": "28/12/2026 às 11:50",
         "totals": {
-          "followers": 1176,
-          "views": 34050,
-          "likes": 1921,
-          "comments": 25,
-          "posts": 17,
-          "onlineCount": 2,
+          "followers": 1268,
+          "views": 47963,
+          "likes": 2401,
+          "comments": 32,
+          "posts": 33,
+          "onlineCount": 3,
           "publicCount": 0
         },
         "platforms": {
           "youtube": {
             "platform": "youtube",
-            "status": "error",
-            "statusLabel": "Erro na API",
-            "note": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+            "status": "online",
+            "statusLabel": "API Online",
+            "accountName": "Fatos na Lousa",
+            "handle": "@fatosnalousa",
+            "followers": 86,
+            "views": 13724,
+            "likes": 460,
+            "comments": 6,
+            "posts": 16,
+            "topContent": [
+              {
+                "id": "zCBhk4SPGaQ",
+                "title": "Nova Escala 5x2: o que muda no trabalho e no salário? #shorts #escala5x2 #fatosnalousa",
+                "publishedAt": "2026-12-17",
+                "views": 1914,
+                "likes": 37,
+                "comments": 2,
+                "url": "https://www.youtube.com/watch?v=zCBhk4SPGaQ"
+              },
+              {
+                "id": "WAOijiULeXk",
+                "title": "O erro invisível do viés da sobrevivência #fatosnalousa #shorts",
+                "publishedAt": "2026-12-24",
+                "views": 1746,
+                "likes": 104,
+                "comments": 1,
+                "url": "https://www.youtube.com/watch?v=WAOijiULeXk"
+              },
+              {
+                "id": "cd-A0jyPSbs",
+                "title": "Por que você esquece quase tudo em 24 horas? (Curva de Ebbinghaus) #shorts",
+                "publishedAt": "2026-12-14",
+                "views": 1291,
+                "likes": 47,
+                "comments": 1,
+                "url": "https://www.youtube.com/watch?v=cd-A0jyPSbs"
+              },
+              {
+                "id": "CBXdMLajjeE",
+                "title": "Por que ter 20 opções paralisa você? #shorts #fatosnalousa #psicologia",
+                "publishedAt": "2026-12-19",
+                "views": 1248,
+                "likes": 32,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=CBXdMLajjeE"
+              },
+              {
+                "id": "hUSuLJRkgnw",
+                "title": "Quanto vale melhorar 1% ao dia em 1 ano? #shorts #fatosnalousa",
+                "publishedAt": "2026-12-21",
+                "views": 1238,
+                "likes": 34,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=hUSuLJRkgnw"
+              },
+              {
+                "id": "keCyeFm1MlA",
+                "title": "A Regra dos 72 #ciencia #curvadoesquecimento #estudos",
+                "publishedAt": "2026-12-16",
+                "views": 1220,
+                "likes": 45,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=keCyeFm1MlA"
+              }
+            ],
+            "publicIds": [
+              "zCBhk4SPGaQ",
+              "WAOijiULeXk",
+              "cd-A0jyPSbs",
+              "CBXdMLajjeE",
+              "hUSuLJRkgnw",
+              "keCyeFm1MlA",
+              "eC1nd-DMGIM",
+              "zy6Dcr9huBM",
+              "eLsuyhNRnCw",
+              "qKY1A7Lyu-A",
+              "T_C0NfYltB4",
+              "Zdqh2XzFW7Q",
+              "qvrFSifsvSA",
+              "M7Qgie4Wf5A",
+              "-hcquTqgN3A",
+              "glaX2X7RkcQ"
+            ],
+            "blockedIds": [],
+            "syncedAt": "28/12/2026 11:49",
+            "apiOkAt": "2026-12-28T11:50:17"
           },
           "instagram": {
             "platform": "instagram",
@@ -692,18 +775,18 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 1173,
-            "views": 34045,
-            "likes": 1917,
-            "comments": 25,
+            "followers": 1179,
+            "views": 34234,
+            "likes": 1937,
+            "comments": 26,
             "posts": 16,
             "topContent": [
               {
                 "id": "17894611077468830",
                 "title": "🖍️ O erro invisível do viés da sobrevivência",
                 "publishedAt": "2026-12-24",
-                "views": 22215,
-                "likes": 1291,
+                "views": 22309,
+                "likes": 1296,
                 "comments": 20,
                 "url": "https://www.instagram.com/reel/DhVJ2jaN0Lb/"
               },
@@ -711,16 +794,16 @@
                 "id": "18118182584152525",
                 "title": "🖍️ A curva da falsa confiança (Dunning-Kruger)",
                 "publishedAt": "2026-12-27",
-                "views": 2329,
-                "likes": 128,
-                "comments": 4,
+                "views": 2337,
+                "likes": 131,
+                "comments": 5,
                 "url": "https://www.instagram.com/reel/Dhc64oFqNHd/"
               },
               {
                 "id": "17885630799547246",
                 "title": "🖍️ Organize seu dia com 4 quadrados",
                 "publishedAt": "2026-12-25",
-                "views": 1806,
+                "views": 1809,
                 "likes": 75,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhXuo69KVBl/"
@@ -729,7 +812,7 @@
                 "id": "17980916582942630",
                 "title": "🖍️ O prêmio por ratos que piorou a praga (Efeito Cobra)",
                 "publishedAt": "2026-12-26",
-                "views": 1710,
+                "views": 1711,
                 "likes": 102,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dhah8QzSpi4/"
@@ -754,8 +837,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "28/12/2026 11:19",
-            "apiOkAt": "2026-12-28T11:20:12"
+            "syncedAt": "28/12/2026 11:50",
+            "apiOkAt": "2026-12-28T11:50:17"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -781,8 +864,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "28/12/2026 11:20",
-            "apiOkAt": "2026-12-28T11:20:12"
+            "syncedAt": "28/12/2026 11:50",
+            "apiOkAt": "2026-12-28T11:50:17"
           }
         }
       },
@@ -839,11 +922,11 @@
       "queueTotal": 90,
       "queueLabel": "5 pastas · 90 clipes",
       "social": {
-        "collectedAt": "28/12/2026 às 11:20",
+        "collectedAt": "28/12/2026 às 11:50",
         "totals": {
           "followers": 8,
-          "views": 1165,
-          "likes": 92,
+          "views": 1169,
+          "likes": 95,
           "comments": 1,
           "posts": 15,
           "onlineCount": 3,
@@ -858,7 +941,7 @@
             "handle": "@poltronanove",
             "followers": 2,
             "views": 367,
-            "likes": 9,
+            "likes": 10,
             "comments": 0,
             "posts": 2,
             "topContent": [
@@ -876,7 +959,7 @@
                 "title": "Atacados por Galaga? O conselho de segurança surtou #shorts #pixels #galaga",
                 "publishedAt": "2026-12-28",
                 "views": 0,
-                "likes": 0,
+                "likes": 1,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=yuGLbc_lpNY"
               }
@@ -897,8 +980,8 @@
               "vPl7_U5Di5M",
               "2b0zBnydVfQ"
             ],
-            "syncedAt": "28/12/2026 11:20",
-            "apiOkAt": "2026-12-28T11:20:12"
+            "syncedAt": "28/12/2026 11:50",
+            "apiOkAt": "2026-12-28T11:50:17"
           },
           "instagram": {
             "platform": "instagram",
@@ -907,8 +990,8 @@
             "accountName": "Poltrona Nove",
             "handle": "@poltronanove",
             "followers": 5,
-            "views": 797,
-            "likes": 82,
+            "views": 801,
+            "likes": 84,
             "comments": 0,
             "posts": 12,
             "topContent": [
@@ -943,8 +1026,8 @@
                 "id": "17952108672365086",
                 "title": "🎬 Quando o pai da namorada é o seu chefe | Anjos da Lei 2",
                 "publishedAt": "2026-12-28",
-                "views": 134,
-                "likes": 5,
+                "views": 135,
+                "likes": 6,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dhfdjyassze/"
               },
@@ -968,8 +1051,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "28/12/2026 11:20",
-            "apiOkAt": "2026-12-28T11:20:12"
+            "syncedAt": "28/12/2026 11:50",
+            "apiOkAt": "2026-12-28T11:50:17"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -995,8 +1078,8 @@
                 "url": "https://www.tiktok.com/@poltronanove/video/7722246801461447954"
               }
             ],
-            "syncedAt": "28/12/2026 11:20",
-            "apiOkAt": "2026-12-28T11:20:12"
+            "syncedAt": "28/12/2026 11:50",
+            "apiOkAt": "2026-12-28T11:50:17"
           }
         }
       },
@@ -1053,11 +1136,11 @@
       "queueTotal": 11,
       "queueLabel": "6 temas na fila",
       "social": {
-        "collectedAt": "28/12/2026 às 11:20",
+        "collectedAt": "28/12/2026 às 11:50",
         "totals": {
-          "followers": 7,
-          "views": 4605,
-          "likes": 125,
+          "followers": 10,
+          "views": 4870,
+          "likes": 147,
           "comments": 1,
           "posts": 4,
           "onlineCount": 1,
@@ -1070,9 +1153,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos no Espaço",
             "handle": "@fatosnoespaco",
-            "followers": 7,
-            "views": 4605,
-            "likes": 125,
+            "followers": 10,
+            "views": 4870,
+            "likes": 147,
             "comments": 1,
             "posts": 4,
             "topContent": [
@@ -1095,33 +1178,33 @@
                 "url": "https://www.youtube.com/watch?v=_AKS0fzf23o"
               },
               {
-                "id": "CtddP_thAVw",
-                "title": "E se o nosso Sol virasse um buraco negro? #shorts #espaço #buraconegro",
-                "publishedAt": "2026-12-28",
-                "views": 570,
-                "likes": 21,
-                "comments": 0,
-                "url": "https://www.youtube.com/watch?v=CtddP_thAVw"
-              },
-              {
                 "id": "7f-hahZ90kI",
                 "title": "E se a Terra tivesse anéis como Saturno? #shorts #espaço #astronomia",
                 "publishedAt": "2026-12-28",
-                "views": 434,
-                "likes": 23,
+                "views": 638,
+                "likes": 37,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=7f-hahZ90kI"
+              },
+              {
+                "id": "CtddP_thAVw",
+                "title": "E se o nosso Sol virasse um buraco negro? #shorts #espaço #buraconegro",
+                "publishedAt": "2026-12-28",
+                "views": 631,
+                "likes": 29,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=CtddP_thAVw"
               }
             ],
             "publicIds": [
               "5RpPeFb7plg",
               "_AKS0fzf23o",
-              "CtddP_thAVw",
-              "7f-hahZ90kI"
+              "7f-hahZ90kI",
+              "CtddP_thAVw"
             ],
             "blockedIds": [],
-            "syncedAt": "28/12/2026 11:20",
-            "apiOkAt": "2026-12-28T11:20:12"
+            "syncedAt": "28/12/2026 11:50",
+            "apiOkAt": "2026-12-28T11:50:17"
           },
           "instagram": {
             "platform": "instagram",
