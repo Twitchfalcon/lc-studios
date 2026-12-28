@@ -1,23 +1,23 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-28T09:13:55",
-  "updatedAtLabel": "28/12/2026 às 09:13",
+  "updatedAt": "2026-12-28T09:15:46",
+  "updatedAtLabel": "28/12/2026 às 09:15",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-28T09:43:55",
-    "nextSyncLabel": "09:43"
+    "nextSyncAt": "2026-12-28T09:45:46",
+    "nextSyncLabel": "09:45"
   },
   "infra": {
     "supabaseRef": "conectado",
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 102597,
+    "views": 102632,
     "followers": 1462,
-    "likes": 4926,
+    "likes": 4927,
     "comments": 64,
     "onlineApis": 12
   },
@@ -37,7 +37,7 @@
       "queueLabel": "42/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "28/12/2026 às 09:13",
+        "collectedAt": "28/12/2026 às 09:14",
         "totals": {
           "followers": 227,
           "views": 28671,
@@ -162,7 +162,7 @@
             "blockedIds": [
               "FO_FAy96OfY"
             ],
-            "syncedAt": "28/12/2026 09:13"
+            "syncedAt": "28/12/2026 09:14"
           },
           "instagram": {
             "platform": "instagram",
@@ -232,7 +232,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "28/12/2026 09:13"
+            "syncedAt": "28/12/2026 09:14"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -308,7 +308,7 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "28/12/2026 09:13"
+            "syncedAt": "28/12/2026 09:14"
           }
         }
       },
@@ -360,11 +360,11 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "28/12/2026 às 09:13",
+        "collectedAt": "28/12/2026 às 09:15",
         "totals": {
           "followers": 66,
-          "views": 35749,
-          "likes": 1426,
+          "views": 35752,
+          "likes": 1427,
           "comments": 13,
           "posts": 41,
           "onlineCount": 3,
@@ -378,8 +378,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 57,
-            "views": 23017,
-            "likes": 558,
+            "views": 23020,
+            "likes": 559,
             "comments": 8,
             "posts": 19,
             "topContent": [
@@ -460,7 +460,7 @@
               "P0-BUwHPNsg"
             ],
             "blockedIds": [],
-            "syncedAt": "28/12/2026 09:13"
+            "syncedAt": "28/12/2026 09:14"
           },
           "instagram": {
             "platform": "instagram",
@@ -530,7 +530,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "28/12/2026 09:13"
+            "syncedAt": "28/12/2026 09:15"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -576,7 +576,7 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "28/12/2026 09:13"
+            "syncedAt": "28/12/2026 09:15"
           }
         }
       },
@@ -633,10 +633,10 @@
       "queueTotal": 21,
       "queueLabel": "17/21 dez (1/dia)",
       "social": {
-        "collectedAt": "28/12/2026 às 09:13",
+        "collectedAt": "28/12/2026 às 09:15",
         "totals": {
           "followers": 1158,
-          "views": 33399,
+          "views": 33409,
           "likes": 1882,
           "comments": 25,
           "posts": 17,
@@ -657,7 +657,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 1155,
-            "views": 33394,
+            "views": 33404,
             "likes": 1878,
             "comments": 25,
             "posts": 16,
@@ -666,7 +666,7 @@
                 "id": "17894611077468830",
                 "title": "🖍️ O erro invisível do viés da sobrevivência",
                 "publishedAt": "2026-12-24",
-                "views": 21902,
+                "views": 21906,
                 "likes": 1270,
                 "comments": 20,
                 "url": "https://www.instagram.com/reel/DhVJ2jaN0Lb/"
@@ -675,7 +675,7 @@
                 "id": "18118182584152525",
                 "title": "🖍️ A curva da falsa confiança (Dunning-Kruger)",
                 "publishedAt": "2026-12-27",
-                "views": 2271,
+                "views": 2275,
                 "likes": 125,
                 "comments": 4,
                 "url": "https://www.instagram.com/reel/Dhc64oFqNHd/"
@@ -718,7 +718,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "28/12/2026 09:13"
+            "syncedAt": "28/12/2026 09:15"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -744,7 +744,7 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "28/12/2026 09:13"
+            "syncedAt": "28/12/2026 09:15"
           }
         }
       },
@@ -801,7 +801,7 @@
       "queueTotal": 90,
       "queueLabel": "5 pastas · 90 clipes",
       "social": {
-        "collectedAt": "28/12/2026 às 09:13",
+        "collectedAt": "28/12/2026 às 09:15",
         "totals": {
           "followers": 8,
           "views": 1027,
@@ -868,7 +868,7 @@
               "vPl7_U5Di5M",
               "2b0zBnydVfQ"
             ],
-            "syncedAt": "28/12/2026 09:13"
+            "syncedAt": "28/12/2026 09:15"
           },
           "instagram": {
             "platform": "instagram",
@@ -938,7 +938,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "28/12/2026 09:13"
+            "syncedAt": "28/12/2026 09:15"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -964,7 +964,7 @@
                 "url": "https://www.tiktok.com/@poltronanove/video/7722246801461447954"
               }
             ],
-            "syncedAt": "28/12/2026 09:13"
+            "syncedAt": "28/12/2026 09:15"
           }
         }
       },
@@ -1021,13 +1021,13 @@
       "queueTotal": 11,
       "queueLabel": "6 temas na fila",
       "social": {
-        "collectedAt": "28/12/2026 às 09:13",
+        "collectedAt": "28/12/2026 às 09:15",
         "totals": {
           "followers": 3,
-          "views": 3751,
+          "views": 3773,
           "likes": 82,
           "comments": 1,
-          "posts": 3,
+          "posts": 4,
           "onlineCount": 1,
           "publicCount": 0
         },
@@ -1039,10 +1039,10 @@
             "accountName": "Fatos no Espaço",
             "handle": "@fatosnoespaco",
             "followers": 3,
-            "views": 3751,
+            "views": 3773,
             "likes": 82,
             "comments": 1,
-            "posts": 3,
+            "posts": 4,
             "topContent": [
               {
                 "id": "5RpPeFb7plg",
@@ -1066,21 +1066,29 @@
                 "id": "CtddP_thAVw",
                 "title": "E se o nosso Sol virasse um buraco negro? #shorts #espaço #buraconegro",
                 "publishedAt": "2026-12-28",
-                "views": 151,
+                "views": 173,
                 "likes": 1,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=CtddP_thAVw"
+              },
+              {
+                "id": "7f-hahZ90kI",
+                "title": "E se a Terra tivesse anéis como Saturno? #shorts #espaço #astronomia",
+                "publishedAt": "2026-12-28",
+                "views": 0,
+                "likes": 0,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=7f-hahZ90kI"
               }
             ],
             "publicIds": [
               "5RpPeFb7plg",
               "_AKS0fzf23o",
-              "CtddP_thAVw"
-            ],
-            "blockedIds": [
+              "CtddP_thAVw",
               "7f-hahZ90kI"
             ],
-            "syncedAt": "28/12/2026 09:13"
+            "blockedIds": [],
+            "syncedAt": "28/12/2026 09:15"
           },
           "instagram": {
             "platform": "instagram",
@@ -1109,7 +1117,7 @@
           "title": "E se a Terra tivesse anéis como Saturno?",
           "duration": 59.73,
           "sizeLabel": "76.6 MB",
-          "qualityBadge": "Pronto"
+          "qualityBadge": "No YouTube"
         },
         {
           "id": "e-se-o-nosso-sol-virasse-um-buraco-negro",
