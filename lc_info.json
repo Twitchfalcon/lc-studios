@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-28T12:20:44",
-  "updatedAtLabel": "28/12/2026 às 12:20",
+  "updatedAt": "2026-12-28T18:21:39",
+  "updatedAtLabel": "28/12/2026 às 18:21",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-28T12:49:49",
-    "nextSyncLabel": "12:49",
+    "nextSyncAt": "2026-12-28T18:49:49",
+    "nextSyncLabel": "18:49",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,10 +17,10 @@
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 119104,
-    "followers": 1593,
-    "likes": 5528,
-    "comments": 71,
+    "views": 122390,
+    "followers": 1636,
+    "likes": 5689,
+    "comments": 72,
     "onlineApis": 13
   },
   "channels": [
@@ -39,11 +39,11 @@
       "queueLabel": "43/50 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "28/12/2026 às 12:19",
+        "collectedAt": "28/12/2026 às 18:20",
         "totals": {
           "followers": 228,
-          "views": 27538,
-          "likes": 1418,
+          "views": 27796,
+          "likes": 1426,
           "comments": 24,
           "posts": 78,
           "onlineCount": 3,
@@ -57,8 +57,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 45,
-            "views": 10184,
-            "likes": 362,
+            "views": 10295,
+            "likes": 365,
             "comments": 2,
             "posts": 43,
             "topContent": [
@@ -66,7 +66,7 @@
                 "id": "cwMkwpzrxNY",
                 "title": "Guerra do Golfo (1990-1991) #shorts #GuerraDoGolfo #Historia",
                 "publishedAt": "2026-12-22",
-                "views": 1334,
+                "views": 1339,
                 "likes": 31,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=cwMkwpzrxNY"
@@ -93,7 +93,7 @@
                 "id": "HFCbrO4IiXs",
                 "title": "Segunda Guerra Mundial (1939-1945)",
                 "publishedAt": "2026-12-04",
-                "views": 427,
+                "views": 428,
                 "likes": 16,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=HFCbrO4IiXs"
@@ -111,7 +111,7 @@
                 "id": "pTXiKO31Vi4",
                 "title": "Como surgiu o Império Romano",
                 "publishedAt": "2026-12-06",
-                "views": 348,
+                "views": 351,
                 "likes": 21,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
@@ -136,9 +136,9 @@
               "etHirdlof2o",
               "YPAqnKBX67U",
               "lfWy9kXxIkU",
+              "nhXK9g0fDxU",
               "g50KX_xRSFQ",
               "u6ePCeFMOds",
-              "nhXK9g0fDxU",
               "tmdemSsqwSo",
               "UNcrxrczMSo",
               "tmzqt6TR1J8",
@@ -149,6 +149,7 @@
               "OkC0Nood2IU",
               "2xeGcuvZzTc",
               "ZGueHr_l2CY",
+              "WbEuvjF3VN8",
               "fzud8-9hnDQ",
               "BU6eLOFndkk",
               "xw8zF7Kv-qU",
@@ -159,14 +160,13 @@
               "WbQ9XdEHRrE",
               "zpiYfbtvdhE",
               "8haolnhP_MI",
-              "3Xizjt89cu0",
-              "WbEuvjF3VN8"
+              "3Xizjt89cu0"
             ],
             "blockedIds": [
               "FO_FAy96OfY"
             ],
-            "syncedAt": "28/12/2026 12:19",
-            "apiOkAt": "2026-12-28T12:20:19"
+            "syncedAt": "28/12/2026 18:19",
+            "apiOkAt": "2026-12-28T18:21:09"
           },
           "instagram": {
             "platform": "instagram",
@@ -175,8 +175,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 167,
-            "views": 15689,
-            "likes": 914,
+            "views": 15836,
+            "likes": 919,
             "comments": 16,
             "posts": 26,
             "topContent": [
@@ -202,7 +202,7 @@
                 "id": "18138008638843059",
                 "title": "🗺️ 1. Guerra da Cisplatina (1825-1828)",
                 "publishedAt": "2026-12-26",
-                "views": 1555,
+                "views": 1556,
                 "likes": 60,
                 "comments": 9,
                 "url": "https://www.instagram.com/reel/Dhak3ZMuOm8/"
@@ -220,7 +220,7 @@
                 "id": "18095659217245765",
                 "title": "Em julho de 1870, um telegrama editado por Otto von Bismarck transformou uma crise diplomá",
                 "publishedAt": "2026-12-20",
-                "views": 1345,
+                "views": 1346,
                 "likes": 76,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhK8ScFATKJ/"
@@ -236,14 +236,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "28/12/2026 12:19",
-            "apiOkAt": "2026-12-28T12:20:19",
+            "syncedAt": "28/12/2026 18:20",
+            "apiOkAt": "2026-12-28T18:21:09",
             "publicCheck": {
               "followers": 167,
               "likes": null,
               "posts": 26,
               "views": null,
-              "checkedAt": "28/12/2026 12:20"
+              "checkedAt": "28/12/2026 18:21"
             }
           },
           "tiktok": {
@@ -320,14 +320,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "28/12/2026 12:19",
-            "apiOkAt": "2026-12-28T12:20:19",
+            "syncedAt": "28/12/2026 18:20",
+            "apiOkAt": "2026-12-28T18:21:09",
             "publicCheck": {
               "followers": 16,
               "likes": 142,
               "posts": 9,
               "views": null,
-              "checkedAt": "28/12/2026 12:20"
+              "checkedAt": "28/12/2026 18:21"
             }
           }
         }
@@ -380,11 +380,11 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "28/12/2026 às 12:19",
+        "collectedAt": "28/12/2026 às 18:20",
         "totals": {
-          "followers": 73,
-          "views": 36859,
-          "likes": 1438,
+          "followers": 74,
+          "views": 37244,
+          "likes": 1479,
           "comments": 13,
           "posts": 41,
           "onlineCount": 3,
@@ -397,9 +397,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
-            "followers": 64,
-            "views": 23948,
-            "likes": 557,
+            "followers": 65,
+            "views": 24236,
+            "likes": 588,
             "comments": 8,
             "posts": 19,
             "topContent": [
@@ -471,17 +471,17 @@
               "fNmEms5SnOs",
               "VmsCBNoHm0c",
               "uyzrJdhVZzI",
+              "P0-BUwHPNsg",
               "2cH6pfMoHzI",
               "cJ_sagzE1tU",
               "YgV527E-ORI",
               "XbF9Rlm7DMM",
-              "P0-BUwHPNsg",
               "LRx68_gt3vw",
               "kifMiV_j8xg"
             ],
             "blockedIds": [],
-            "syncedAt": "28/12/2026 12:19",
-            "apiOkAt": "2026-12-28T12:20:19"
+            "syncedAt": "28/12/2026 18:20",
+            "apiOkAt": "2026-12-28T18:21:09"
           },
           "instagram": {
             "platform": "instagram",
@@ -490,8 +490,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 7,
-            "views": 11984,
-            "likes": 838,
+            "views": 12081,
+            "likes": 848,
             "comments": 2,
             "posts": 19,
             "topContent": [
@@ -508,7 +508,7 @@
                 "id": "18356511574250400",
                 "title": "📄 O que acontece quando o pé 'formiga'?",
                 "publishedAt": "2026-12-18",
-                "views": 1513,
+                "views": 1515,
                 "likes": 115,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhFtbZ1hu2-/"
@@ -535,7 +535,7 @@
                 "id": "18135850400498055",
                 "title": "📄 Como a girafa bebe água sem desmaiar?",
                 "publishedAt": "2026-12-17",
-                "views": 1276,
+                "views": 1277,
                 "likes": 96,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhDIV-7uSzo/"
@@ -551,14 +551,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "28/12/2026 12:19",
-            "apiOkAt": "2026-12-28T12:20:19",
+            "syncedAt": "28/12/2026 18:20",
+            "apiOkAt": "2026-12-28T18:21:09",
             "publicCheck": {
               "followers": 7,
               "likes": null,
               "posts": 19,
               "views": null,
-              "checkedAt": "28/12/2026 12:20"
+              "checkedAt": "28/12/2026 18:21"
             }
           },
           "tiktok": {
@@ -605,14 +605,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "28/12/2026 12:19",
-            "apiOkAt": "2026-12-28T12:20:19",
+            "syncedAt": "28/12/2026 18:20",
+            "apiOkAt": "2026-12-28T18:21:09",
             "publicCheck": {
               "followers": 2,
               "likes": 43,
               "posts": 3,
               "views": null,
-              "checkedAt": "28/12/2026 12:20"
+              "checkedAt": "28/12/2026 18:21"
             }
           }
         }
@@ -670,12 +670,12 @@
       "queueTotal": 21,
       "queueLabel": "17/21 dez (1/dia)",
       "social": {
-        "collectedAt": "28/12/2026 às 12:20",
+        "collectedAt": "28/12/2026 às 18:20",
         "totals": {
-          "followers": 1274,
-          "views": 48458,
-          "likes": 2431,
-          "comments": 32,
+          "followers": 1316,
+          "views": 50149,
+          "likes": 2533,
+          "comments": 33,
           "posts": 33,
           "onlineCount": 3,
           "publicCount": 0
@@ -688,8 +688,8 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 86,
-            "views": 13771,
-            "likes": 463,
+            "views": 13868,
+            "likes": 465,
             "comments": 6,
             "posts": 16,
             "topContent": [
@@ -706,7 +706,7 @@
                 "id": "WAOijiULeXk",
                 "title": "O erro invisível do viés da sobrevivência #fatosnalousa #shorts",
                 "publishedAt": "2026-12-24",
-                "views": 1746,
+                "views": 1749,
                 "likes": 104,
                 "comments": 1,
                 "url": "https://www.youtube.com/watch?v=WAOijiULeXk"
@@ -758,8 +758,8 @@
               "eC1nd-DMGIM",
               "zy6Dcr9huBM",
               "eLsuyhNRnCw",
-              "qKY1A7Lyu-A",
               "T_C0NfYltB4",
+              "qKY1A7Lyu-A",
               "Zdqh2XzFW7Q",
               "qvrFSifsvSA",
               "-hcquTqgN3A",
@@ -767,8 +767,8 @@
               "glaX2X7RkcQ"
             ],
             "blockedIds": [],
-            "syncedAt": "28/12/2026 12:19",
-            "apiOkAt": "2026-12-28T12:20:19"
+            "syncedAt": "28/12/2026 18:20",
+            "apiOkAt": "2026-12-28T18:21:09"
           },
           "instagram": {
             "platform": "instagram",
@@ -776,18 +776,18 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 1185,
-            "views": 34682,
-            "likes": 1964,
-            "comments": 26,
+            "followers": 1227,
+            "views": 36276,
+            "likes": 2064,
+            "comments": 27,
             "posts": 16,
             "topContent": [
               {
                 "id": "17894611077468830",
                 "title": "🖍️ O erro invisível do viés da sobrevivência",
                 "publishedAt": "2026-12-24",
-                "views": 22392,
-                "likes": 1301,
+                "views": 23040,
+                "likes": 1349,
                 "comments": 20,
                 "url": "https://www.instagram.com/reel/DhVJ2jaN0Lb/"
               },
@@ -795,8 +795,8 @@
                 "id": "18118182584152525",
                 "title": "🖍️ A curva da falsa confiança (Dunning-Kruger)",
                 "publishedAt": "2026-12-27",
-                "views": 2345,
-                "likes": 131,
+                "views": 2388,
+                "likes": 132,
                 "comments": 5,
                 "url": "https://www.instagram.com/reel/Dhc64oFqNHd/"
               },
@@ -804,7 +804,7 @@
                 "id": "17885630799547246",
                 "title": "🖍️ Organize seu dia com 4 quadrados",
                 "publishedAt": "2026-12-25",
-                "views": 1813,
+                "views": 1834,
                 "likes": 75,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhXuo69KVBl/"
@@ -813,33 +813,33 @@
                 "id": "17980916582942630",
                 "title": "🖍️ O prêmio por ratos que piorou a praga (Efeito Cobra)",
                 "publishedAt": "2026-12-26",
-                "views": 1714,
+                "views": 1724,
                 "likes": 102,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/Dhah8QzSpi4/"
               },
               {
+                "id": "18353251837286064",
+                "title": "🖍️ O truque da pipoca média no cinema",
+                "publishedAt": "2026-12-28",
+                "views": 1483,
+                "likes": 97,
+                "comments": 1,
+                "url": "https://www.instagram.com/reel/DhfdCN_uM8X/"
+              },
+              {
                 "id": "17892502455624499",
                 "title": "🖍️ Quanto vale melhorar 1% ao dia em 1 ano?",
                 "publishedAt": "2026-12-21",
-                "views": 1469,
+                "views": 1476,
                 "likes": 75,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhNbcNeT4TN/"
-              },
-              {
-                "id": "18139125103783183",
-                "title": "🖍️ Por que ter 20 opções paralisa você?",
-                "publishedAt": "2026-12-19",
-                "views": 1392,
-                "likes": 59,
-                "comments": 1,
-                "url": "https://www.instagram.com/reel/DhIR1q1NHDS/"
               }
             ],
             "note": "",
-            "syncedAt": "28/12/2026 12:20",
-            "apiOkAt": "2026-12-28T12:20:19"
+            "syncedAt": "28/12/2026 18:20",
+            "apiOkAt": "2026-12-28T18:21:09"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -865,8 +865,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "28/12/2026 12:20",
-            "apiOkAt": "2026-12-28T12:20:19"
+            "syncedAt": "28/12/2026 18:20",
+            "apiOkAt": "2026-12-28T18:21:09"
           }
         }
       },
@@ -923,7 +923,7 @@
       "queueTotal": 90,
       "queueLabel": "5 pastas · 90 clipes",
       "social": {
-        "collectedAt": "28/12/2026 às 12:20",
+        "collectedAt": "28/12/2026 às 18:21",
         "totals": {
           "followers": 8,
           "views": 1170,
@@ -959,7 +959,7 @@
                 "id": "yuGLbc_lpNY",
                 "title": "Atacados por Galaga? O conselho de segurança surtou #shorts #pixels #galaga",
                 "publishedAt": "2026-12-28",
-                "views": 0,
+                "views": 1,
                 "likes": 1,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=yuGLbc_lpNY"
@@ -970,6 +970,7 @@
               "yuGLbc_lpNY"
             ],
             "blockedIds": [
+              "_BsjKnha7fU",
               "HiBSPX1AcgM",
               "WBES78NqRq0",
               "TEGlgCGKe44",
@@ -981,8 +982,8 @@
               "vPl7_U5Di5M",
               "2b0zBnydVfQ"
             ],
-            "syncedAt": "28/12/2026 12:20",
-            "apiOkAt": "2026-12-28T12:20:19"
+            "syncedAt": "28/12/2026 18:20",
+            "apiOkAt": "2026-12-28T18:21:09"
           },
           "instagram": {
             "platform": "instagram",
@@ -1052,8 +1053,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "28/12/2026 12:20",
-            "apiOkAt": "2026-12-28T12:20:19"
+            "syncedAt": "28/12/2026 18:21",
+            "apiOkAt": "2026-12-28T18:21:09"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -1079,8 +1080,8 @@
                 "url": "https://www.tiktok.com/@poltronanove/video/7722246801461447954"
               }
             ],
-            "syncedAt": "28/12/2026 12:20",
-            "apiOkAt": "2026-12-28T12:20:19"
+            "syncedAt": "28/12/2026 18:21",
+            "apiOkAt": "2026-12-28T18:21:09"
           }
         }
       },
@@ -1137,11 +1138,11 @@
       "queueTotal": 11,
       "queueLabel": "6 temas na fila",
       "social": {
-        "collectedAt": "28/12/2026 às 12:20",
+        "collectedAt": "28/12/2026 às 18:21",
         "totals": {
           "followers": 10,
-          "views": 5079,
-          "likes": 146,
+          "views": 6031,
+          "likes": 156,
           "comments": 1,
           "posts": 4,
           "onlineCount": 1,
@@ -1155,8 +1156,8 @@
             "accountName": "Fatos no Espaço",
             "handle": "@fatosnoespaco",
             "followers": 10,
-            "views": 5079,
-            "likes": 146,
+            "views": 6031,
+            "likes": 156,
             "comments": 1,
             "posts": 4,
             "topContent": [
@@ -1164,8 +1165,8 @@
                 "id": "5RpPeFb7plg",
                 "title": "E se a Lua caísse na Terra? #shorts #espaço #lua",
                 "publishedAt": "2026-12-26",
-                "views": 1966,
-                "likes": 41,
+                "views": 1978,
+                "likes": 42,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=5RpPeFb7plg"
               },
@@ -1173,39 +1174,39 @@
                 "id": "_AKS0fzf23o",
                 "title": "E se duas Terras colidissem? #shorts #espaço #astronomia",
                 "publishedAt": "2026-12-25",
-                "views": 1635,
-                "likes": 40,
+                "views": 1655,
+                "likes": 41,
                 "comments": 1,
                 "url": "https://www.youtube.com/watch?v=_AKS0fzf23o"
-              },
-              {
-                "id": "CtddP_thAVw",
-                "title": "E se o nosso Sol virasse um buraco negro? #shorts #espaço #buraconegro",
-                "publishedAt": "2026-12-28",
-                "views": 800,
-                "likes": 30,
-                "comments": 0,
-                "url": "https://www.youtube.com/watch?v=CtddP_thAVw"
               },
               {
                 "id": "7f-hahZ90kI",
                 "title": "E se a Terra tivesse anéis como Saturno? #shorts #espaço #astronomia",
                 "publishedAt": "2026-12-28",
-                "views": 678,
-                "likes": 35,
+                "views": 1223,
+                "likes": 41,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=7f-hahZ90kI"
+              },
+              {
+                "id": "CtddP_thAVw",
+                "title": "E se o nosso Sol virasse um buraco negro? #shorts #espaço #buraconegro",
+                "publishedAt": "2026-12-28",
+                "views": 1175,
+                "likes": 32,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=CtddP_thAVw"
               }
             ],
             "publicIds": [
               "5RpPeFb7plg",
               "_AKS0fzf23o",
-              "CtddP_thAVw",
-              "7f-hahZ90kI"
+              "7f-hahZ90kI",
+              "CtddP_thAVw"
             ],
             "blockedIds": [],
-            "syncedAt": "28/12/2026 12:20",
-            "apiOkAt": "2026-12-28T12:20:19"
+            "syncedAt": "28/12/2026 18:21",
+            "apiOkAt": "2026-12-28T18:21:09"
           },
           "instagram": {
             "platform": "instagram",
