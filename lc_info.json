@@ -1,25 +1,23 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-29T08:20:35",
-  "updatedAtLabel": "29/12/2026 às 08:20",
+  "updatedAt": "2026-12-29T08:35:18",
+  "updatedAtLabel": "29/12/2026 às 08:35",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-29T08:49:49",
-    "nextSyncLabel": "08:49",
-    "lastTrigger": "agendado",
-    "onDemand": true
+    "nextSyncAt": "2026-12-29T09:05:18",
+    "nextSyncLabel": "09:05"
   },
   "infra": {
     "supabaseRef": "conectado",
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 126567,
-    "followers": 1758,
-    "likes": 5939,
+    "views": 125305,
+    "followers": 1764,
+    "likes": 5944,
     "comments": 75,
     "onlineApis": 13
   },
@@ -32,18 +30,18 @@
       "style": "Editorial Vox · Mapas Reais 2.5D",
       "format": "9:16 Full HD · 30fps",
       "voiceSystem": "PT-BR Neural (Antonio) + Trilha & SFX",
-      "videosReady": 47,
-      "totalDurationSec": 5318.1,
-      "queueDone": 43,
+      "videosReady": 48,
+      "totalDurationSec": 5460.6,
+      "queueDone": 44,
       "queueTotal": 54,
-      "queueLabel": "43/54 calendário",
+      "queueLabel": "44/54 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "29/12/2026 às 08:19",
+        "collectedAt": "29/12/2026 às 08:34",
         "totals": {
           "followers": 228,
-          "views": 27915,
-          "likes": 1431,
+          "views": 26552,
+          "likes": 1432,
           "comments": 24,
           "posts": 78,
           "onlineCount": 3,
@@ -165,8 +163,7 @@
             "blockedIds": [
               "FO_FAy96OfY"
             ],
-            "syncedAt": "29/12/2026 08:19",
-            "apiOkAt": "2026-12-29T08:20:10"
+            "syncedAt": "29/12/2026 08:34"
           },
           "instagram": {
             "platform": "instagram",
@@ -175,8 +172,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 167,
-            "views": 15875,
-            "likes": 921,
+            "views": 14512,
+            "likes": 922,
             "comments": 16,
             "posts": 26,
             "topContent": [
@@ -208,15 +205,6 @@
                 "url": "https://www.instagram.com/reel/Dhak3ZMuOm8/"
               },
               {
-                "id": "18114841190653230",
-                "title": "🗺️ Guerra do Golfo (1990-1991)",
-                "publishedAt": "2026-12-22",
-                "views": 1366,
-                "likes": 98,
-                "comments": 1,
-                "url": "https://www.instagram.com/reel/DhQASmigCg7/"
-              },
-              {
                 "id": "18095659217245765",
                 "title": "Em julho de 1870, um telegrama editado por Otto von Bismarck transformou uma crise diplomá",
                 "publishedAt": "2026-12-20",
@@ -233,18 +221,19 @@
                 "likes": 86,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/DhVJ4FJuHgJ/"
+              },
+              {
+                "id": "18020025089987513",
+                "title": "📍 A maior ilha do mundo fica na América do Norte, mas faz parte de um pequeno reino europe",
+                "publishedAt": "2026-12-12",
+                "views": 1313,
+                "likes": 63,
+                "comments": 4,
+                "url": "https://www.instagram.com/reel/Dg2o1bePidh/"
               }
             ],
             "note": "",
-            "syncedAt": "29/12/2026 08:19",
-            "apiOkAt": "2026-12-29T08:20:10",
-            "publicCheck": {
-              "followers": 167,
-              "likes": null,
-              "posts": 26,
-              "views": null,
-              "checkedAt": "29/12/2026 08:20"
-            }
+            "syncedAt": "29/12/2026 08:34"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -320,19 +309,17 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "29/12/2026 08:19",
-            "apiOkAt": "2026-12-29T08:20:10",
-            "publicCheck": {
-              "followers": 16,
-              "likes": 142,
-              "posts": 9,
-              "views": null,
-              "checkedAt": "29/12/2026 08:20"
-            }
+            "syncedAt": "29/12/2026 08:34"
           }
         }
       },
       "recentEpisodes": [
+        {
+          "id": "portugues_uruguaio",
+          "title": "Português Uruguaio (Século XVIII–2016)",
+          "duration": 142.52,
+          "sizeLabel": "205.11 MB"
+        },
         {
           "id": "guerra_de_independencia_dos_eua",
           "title": "Guerra de Independência dos EUA (1775-1783)",
@@ -356,12 +343,6 @@
           "title": "Guerras Médicas (499-449 a.C.)",
           "duration": 140.78,
           "sizeLabel": "139.12 MB"
-        },
-        {
-          "id": "guerra_do_peloponeso",
-          "title": "Guerra do Peloponeso (431-404 a.C.)",
-          "duration": 143.27,
-          "sizeLabel": "109.72 MB"
         }
       ]
     },
@@ -380,10 +361,10 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "29/12/2026 às 08:19",
+        "collectedAt": "29/12/2026 às 08:34",
         "totals": {
           "followers": 78,
-          "views": 38291,
+          "views": 38298,
           "likes": 1570,
           "comments": 13,
           "posts": 41,
@@ -480,8 +461,7 @@
               "kifMiV_j8xg"
             ],
             "blockedIds": [],
-            "syncedAt": "29/12/2026 08:19",
-            "apiOkAt": "2026-12-29T08:20:10"
+            "syncedAt": "29/12/2026 08:34"
           },
           "instagram": {
             "platform": "instagram",
@@ -490,7 +470,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 12,
-            "views": 13108,
+            "views": 13115,
             "likes": 937,
             "comments": 2,
             "posts": 19,
@@ -551,15 +531,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "29/12/2026 08:19",
-            "apiOkAt": "2026-12-29T08:20:10",
-            "publicCheck": {
-              "followers": 7,
-              "likes": null,
-              "posts": 19,
-              "views": null,
-              "checkedAt": "29/12/2026 08:20"
-            }
+            "syncedAt": "29/12/2026 08:34"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -605,15 +577,7 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "29/12/2026 08:19",
-            "apiOkAt": "2026-12-29T08:20:10",
-            "publicCheck": {
-              "followers": 2,
-              "likes": 43,
-              "posts": 3,
-              "views": null,
-              "checkedAt": "29/12/2026 08:20"
-            }
+            "syncedAt": "29/12/2026 08:34"
           }
         }
       },
@@ -664,17 +628,17 @@
       "format": "9:16 Full HD · 30fps",
       "voiceSystem": "ElevenLabs · Muhammad (PT-BR · x1.08)",
       "voiceShort": "Muhammad",
-      "videosReady": 17,
-      "totalDurationSec": 1833.2,
-      "queueDone": 17,
+      "videosReady": 18,
+      "totalDurationSec": 1931.4,
+      "queueDone": 18,
       "queueTotal": 21,
-      "queueLabel": "17/21 dez (1/dia)",
+      "queueLabel": "18/21 dez (1/dia)",
       "social": {
-        "collectedAt": "29/12/2026 às 08:19",
+        "collectedAt": "29/12/2026 às 08:35",
         "totals": {
-          "followers": 1435,
-          "views": 53010,
-          "likes": 2680,
+          "followers": 1441,
+          "views": 53102,
+          "likes": 2684,
           "comments": 36,
           "posts": 33,
           "onlineCount": 3,
@@ -767,8 +731,7 @@
               "glaX2X7RkcQ"
             ],
             "blockedIds": [],
-            "syncedAt": "29/12/2026 08:19",
-            "apiOkAt": "2026-12-29T08:20:10"
+            "syncedAt": "29/12/2026 08:34"
           },
           "instagram": {
             "platform": "instagram",
@@ -776,9 +739,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 1346,
-            "views": 39064,
-            "likes": 2210,
+            "followers": 1352,
+            "views": 39156,
+            "likes": 2214,
             "comments": 30,
             "posts": 16,
             "topContent": [
@@ -786,8 +749,8 @@
                 "id": "17894611077468830",
                 "title": "🖍️ O erro invisível do viés da sobrevivência",
                 "publishedAt": "2026-12-24",
-                "views": 23987,
-                "likes": 1402,
+                "views": 24034,
+                "likes": 1403,
                 "comments": 21,
                 "url": "https://www.instagram.com/reel/DhVJ2jaN0Lb/"
               },
@@ -795,8 +758,8 @@
                 "id": "18353251837286064",
                 "title": "🖍️ O truque da pipoca média no cinema",
                 "publishedAt": "2026-12-28",
-                "views": 2883,
-                "likes": 157,
+                "views": 2920,
+                "likes": 159,
                 "comments": 2,
                 "url": "https://www.instagram.com/reel/DhfdCN_uM8X/"
               },
@@ -804,7 +767,7 @@
                 "id": "18118182584152525",
                 "title": "🖍️ A curva da falsa confiança (Dunning-Kruger)",
                 "publishedAt": "2026-12-27",
-                "views": 2454,
+                "views": 2455,
                 "likes": 134,
                 "comments": 5,
                 "url": "https://www.instagram.com/reel/Dhc64oFqNHd/"
@@ -813,7 +776,7 @@
                 "id": "17885630799547246",
                 "title": "🖍️ Organize seu dia com 4 quadrados",
                 "publishedAt": "2026-12-25",
-                "views": 1886,
+                "views": 1887,
                 "likes": 78,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhXuo69KVBl/"
@@ -822,7 +785,7 @@
                 "id": "17980916582942630",
                 "title": "🖍️ O prêmio por ratos que piorou a praga (Efeito Cobra)",
                 "publishedAt": "2026-12-26",
-                "views": 1774,
+                "views": 1775,
                 "likes": 105,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/Dhah8QzSpi4/"
@@ -831,15 +794,14 @@
                 "id": "17892502455624499",
                 "title": "🖍️ Quanto vale melhorar 1% ao dia em 1 ano?",
                 "publishedAt": "2026-12-21",
-                "views": 1498,
+                "views": 1499,
                 "likes": 77,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhNbcNeT4TN/"
               }
             ],
             "note": "",
-            "syncedAt": "29/12/2026 08:19",
-            "apiOkAt": "2026-12-29T08:20:10"
+            "syncedAt": "29/12/2026 08:35"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -865,12 +827,18 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "29/12/2026 08:19",
-            "apiOkAt": "2026-12-29T08:20:10"
+            "syncedAt": "29/12/2026 08:35"
           }
         }
       },
       "recentEpisodes": [
+        {
+          "id": "ep18-paradoxo-de-braess",
+          "title": "Por que fechar uma avenida melhorou o trânsito #fatosnalousa #shorts",
+          "duration": 98.2,
+          "sizeLabel": "32.78 MB",
+          "qualityBadge": "Piloto Lousa PASS"
+        },
         {
           "id": "ep17-efeito-chamariz",
           "title": "O truque da pipoca média no cinema #fatosnalousa #shorts",
@@ -898,13 +866,6 @@
           "duration": 136.77,
           "sizeLabel": "44.52 MB",
           "qualityBadge": "Piloto Lousa PASS"
-        },
-        {
-          "id": "ep13-vies-da-sobrevivencia",
-          "title": "O erro invisível do viés da sobrevivência #fatosnalousa #shorts",
-          "duration": 119.5,
-          "sizeLabel": "38.26 MB",
-          "qualityBadge": "Piloto Lousa PASS"
         }
       ]
     },
@@ -923,10 +884,10 @@
       "queueTotal": 90,
       "queueLabel": "5 pastas · 90 clipes",
       "social": {
-        "collectedAt": "29/12/2026 às 08:20",
+        "collectedAt": "29/12/2026 às 08:35",
         "totals": {
           "followers": 8,
-          "views": 1182,
+          "views": 1183,
           "likes": 100,
           "comments": 1,
           "posts": 16,
@@ -982,8 +943,7 @@
               "vPl7_U5Di5M",
               "2b0zBnydVfQ"
             ],
-            "syncedAt": "29/12/2026 08:20",
-            "apiOkAt": "2026-12-29T08:20:10"
+            "syncedAt": "29/12/2026 08:35"
           },
           "instagram": {
             "platform": "instagram",
@@ -992,7 +952,7 @@
             "accountName": "Poltrona Nove",
             "handle": "@poltronanove",
             "followers": 5,
-            "views": 813,
+            "views": 814,
             "likes": 89,
             "comments": 0,
             "posts": 13,
@@ -1053,8 +1013,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "29/12/2026 08:20",
-            "apiOkAt": "2026-12-29T08:20:10"
+            "syncedAt": "29/12/2026 08:35"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -1080,8 +1039,7 @@
                 "url": "https://www.tiktok.com/@poltronanove/video/7722246801461447954"
               }
             ],
-            "syncedAt": "29/12/2026 08:20",
-            "apiOkAt": "2026-12-29T08:20:10"
+            "syncedAt": "29/12/2026 08:35"
           }
         }
       },
@@ -1138,10 +1096,10 @@
       "queueTotal": 11,
       "queueLabel": "6 temas na fila",
       "social": {
-        "collectedAt": "29/12/2026 às 08:20",
+        "collectedAt": "29/12/2026 às 08:35",
         "totals": {
           "followers": 9,
-          "views": 6169,
+          "views": 6170,
           "likes": 158,
           "comments": 1,
           "posts": 4,
@@ -1156,7 +1114,7 @@
             "accountName": "Fatos no Espaço",
             "handle": "@fatosnoespaco",
             "followers": 9,
-            "views": 6169,
+            "views": 6170,
             "likes": 158,
             "comments": 1,
             "posts": 4,
@@ -1174,7 +1132,7 @@
                 "id": "_AKS0fzf23o",
                 "title": "E se duas Terras colidissem? #shorts #espaço #astronomia",
                 "publishedAt": "2026-12-25",
-                "views": 1693,
+                "views": 1694,
                 "likes": 40,
                 "comments": 1,
                 "url": "https://www.youtube.com/watch?v=_AKS0fzf23o"
@@ -1205,8 +1163,7 @@
               "CtddP_thAVw"
             ],
             "blockedIds": [],
-            "syncedAt": "29/12/2026 08:20",
-            "apiOkAt": "2026-12-29T08:20:10"
+            "syncedAt": "29/12/2026 08:35"
           },
           "instagram": {
             "platform": "instagram",

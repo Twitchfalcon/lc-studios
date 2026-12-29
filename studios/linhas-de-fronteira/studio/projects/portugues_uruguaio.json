@@ -1,0 +1,2651 @@
+{
+  "id": "portugues_uruguaio",
+  "title": "Português Uruguaio (Século XVIII–2016)",
+  "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+  "duration": 142.52,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitles": {
+    "enabled": true
+  },
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#F5F0E4",
+    "land": "#E3DAC4",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "No norte do Uruguai, quinze por cento da população fala português desde o berço. Imagine atravessar a fronteira esperando ouvir só espanhol e, de repente, escutar famílias inteiras conversando em um português próprio, nascido ali há séculos. Muita gente chama isso de portunhol. Mas os linguistas dizem que esse rótulo está errado. Afinal, como o português virou língua materna dentro de um país de língua espanhola e sobreviveu mesmo quando o próprio Estado tentou apagá-lo? A resposta começa no século dezoito, quando Portugal e Espanha disputavam cada pedaço da América do Sul, e colonos luso-brasileiros desceram do sul do Brasil para ocupar o norte uruguaio. A influência brasileira na fronteira só cresceu. Em 1816, tropas portuguesas invadiram o território. Cinco anos depois, em 1821, toda a região foi anexada oficialmente ao Brasil como Província Cisplatina. Por um momento, parecia que o mapa estava decidido. Mas em 1825 explodiu uma revolta local, e as Províncias Unidas do Rio da Prata, a futura Argentina, tentaram anexar a região. O Brasil entrou em guerra aberta. Nenhum dos dois lados conseguiu vencer de forma definitiva e, em 1828, nasceu um novo país independente: o Uruguai. Só que a fronteira no papel não apagou quem já morava ali. Os linguistas José Pedro Rona e Adolfo Elizaincín estudaram essas comunidades e batizaram a língua de Dialetos Portugueses do Uruguai, os DPU. Não é portunhol improvisado: sua estrutura gramatical é portuguesa. Mas ela enfrentaria inimigos dentro de casa. No século dezenove, as políticas educacionais de José Pedro Varela impuseram o espanhol nas escolas para tentar eliminar o português da fronteira. Décadas depois, veio a censura do regime militar uruguaio, reprimindo ainda mais o idioma. Mesmo cercada dentro da própria escola, a língua não morreu. Ela resistiu justamente porque não era uma mistura passageira, mas uma língua materna viva, passada de pais para filhos na fronteira, abraçando elementos do espanhol e de línguas indígenas. O peso dessa herança foi tão grande que, em 2016, o Uruguai pediu e entrou na Comunidade dos Países de Língua Portuguesa como membro observador. Muita gente nem sabia que o português tinha raízes tão fundas do outro lado da fronteira. Siga o canal para mais fronteiras e guerras explicadas no mapa.",
+    "provider": "elevenlabs",
+    "voice": "RJeuT9DsnIXyxLZG6HuV",
+    "voiceName": "Brian - Clear, Natural & Educational",
+    "model": "eleven_v4",
+    "language": "pt",
+    "speed": 1.06,
+    "stability": 0.48,
+    "similarity": 0.8,
+    "style": 0.18,
+    "rate": "+6%",
+    "pitch": "-2Hz",
+    "leadIn": 0.65,
+    "autoDuration": true,
+    "segments": [
+      {
+        "id": "cap1_gancho",
+        "start": 0.65,
+        "rate": "+0%",
+        "text": "No norte do Uruguai, quinze por cento da população fala português desde o berço. Imagine atravessar a fronteira esperando ouvir só espanhol e, de repente, escutar famílias inteiras conversando em um português próprio, nascido ali há séculos. Muita gente chama isso de portunhol. Mas os linguistas dizem que esse rótulo está errado."
+      },
+      {
+        "id": "cap2_misterio_origem",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Afinal, como o português virou língua materna dentro de um país de língua espanhola e sobreviveu mesmo quando o próprio Estado tentou apagá-lo? A resposta começa no século dezoito, quando Portugal e Espanha disputavam cada pedaço da América do Sul, e colonos luso-brasileiros desceram do sul do Brasil para ocupar o norte uruguaio."
+      },
+      {
+        "id": "cap3_cisplatina",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "A influência brasileira na fronteira só cresceu. Em 1816, tropas portuguesas invadiram o território. Cinco anos depois, em 1821, toda a região foi anexada oficialmente ao Brasil como Província Cisplatina. Por um momento, parecia que o mapa estava decidido."
+      },
+      {
+        "id": "cap4_guerra_independencia",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Mas em 1825 explodiu uma revolta local, e as Províncias Unidas do Rio da Prata, a futura Argentina, tentaram anexar a região. O Brasil entrou em guerra aberta. Nenhum dos dois lados conseguiu vencer de forma definitiva e, em 1828, nasceu um novo país independente: o Uruguai."
+      },
+      {
+        "id": "cap5_dpu_linguistas",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Só que a fronteira no papel não apagou quem já morava ali. Os linguistas José Pedro Rona e Adolfo Elizaincín estudaram essas comunidades e batizaram a língua de Dialetos Portugueses do Uruguai, os DPU. Não é portunhol improvisado: sua estrutura gramatical é portuguesa. Mas ela enfrentaria inimigos dentro de casa."
+      },
+      {
+        "id": "cap6_resistencia",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "No século dezenove, as políticas educacionais de José Pedro Varela impuseram o espanhol nas escolas para tentar eliminar o português da fronteira. Décadas depois, veio a censura do regime militar uruguaio, reprimindo ainda mais o idioma. Mesmo cercada dentro da própria escola, a língua não morreu."
+      },
+      {
+        "id": "cap7_conclusao",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Ela resistiu justamente porque não era uma mistura passageira, mas uma língua materna viva, passada de pais para filhos na fronteira, abraçando elementos do espanhol e de línguas indígenas. O peso dessa herança foi tão grande que, em 2016, o Uruguai pediu e entrou na Comunidade dos Países de Língua Portuguesa como membro observador. Muita gente nem sabia que o português tinha raízes tão fundas do outro lado da fronteira. Siga o canal para mais fronteiras e guerras explicadas no mapa."
+      }
+    ],
+    "audioFile": "assets/audio/portugues_uruguaio_narration.mp3",
+    "mixAudioFile": "assets/audio/portugues_uruguaio_mix.mp3",
+    "wordTimings": [
+      {
+        "word": "No",
+        "start": 0.65,
+        "end": 0.801
+      },
+      {
+        "word": "norte",
+        "start": 0.902,
+        "end": 1.103
+      },
+      {
+        "word": "do",
+        "start": 1.141,
+        "end": 1.178
+      },
+      {
+        "word": "Uruguai",
+        "start": 1.216,
+        "end": 1.858
+      },
+      {
+        "word": "quinze",
+        "start": 1.933,
+        "end": 2.084
+      },
+      {
+        "word": "por",
+        "start": 2.235,
+        "end": 2.386
+      },
+      {
+        "word": "cento",
+        "start": 2.461,
+        "end": 2.612
+      },
+      {
+        "word": "da",
+        "start": 2.688,
+        "end": 2.725
+      },
+      {
+        "word": "população",
+        "start": 2.763,
+        "end": 3.292
+      },
+      {
+        "word": "fala",
+        "start": 3.367,
+        "end": 3.518
+      },
+      {
+        "word": "português",
+        "start": 3.631,
+        "end": 4.122
+      },
+      {
+        "word": "desde",
+        "start": 4.197,
+        "end": 4.424
+      },
+      {
+        "word": "o",
+        "start": 4.461,
+        "end": 4.499
+      },
+      {
+        "word": "berço",
+        "start": 4.575,
+        "end": 5.141
+      },
+      {
+        "word": "Imagine",
+        "start": 5.329,
+        "end": 5.707
+      },
+      {
+        "word": "atravessar",
+        "start": 5.782,
+        "end": 6.159
+      },
+      {
+        "word": "a",
+        "start": 6.185,
+        "end": 6.209
+      },
+      {
+        "word": "fronteira",
+        "start": 6.235,
+        "end": 6.688
+      },
+      {
+        "word": "esperando",
+        "start": 6.839,
+        "end": 7.065
+      },
+      {
+        "word": "ouvir",
+        "start": 7.141,
+        "end": 7.442
+      },
+      {
+        "word": "só",
+        "start": 7.518,
+        "end": 7.593
+      },
+      {
+        "word": "espanhol",
+        "start": 7.669,
+        "end": 8.197
+      },
+      {
+        "word": "e",
+        "start": 8.424,
+        "end": 8.499
+      },
+      {
+        "word": "de",
+        "start": 8.537,
+        "end": 8.575
+      },
+      {
+        "word": "repente",
+        "start": 8.65,
+        "end": 9.178
+      },
+      {
+        "word": "escutar",
+        "start": 9.254,
+        "end": 9.556
+      },
+      {
+        "word": "famílias",
+        "start": 9.593,
+        "end": 10.008
+      },
+      {
+        "word": "inteiras",
+        "start": 10.159,
+        "end": 10.537
+      },
+      {
+        "word": "conversando",
+        "start": 10.612,
+        "end": 11.065
+      },
+      {
+        "word": "em",
+        "start": 11.103,
+        "end": 11.141
+      },
+      {
+        "word": "um",
+        "start": 11.178,
+        "end": 11.216
+      },
+      {
+        "word": "português",
+        "start": 11.329,
+        "end": 11.669
+      },
+      {
+        "word": "próprio",
+        "start": 11.82,
+        "end": 12.348
+      },
+      {
+        "word": "nascido",
+        "start": 12.386,
+        "end": 12.725
+      },
+      {
+        "word": "ali",
+        "start": 12.801,
+        "end": 12.876
+      },
+      {
+        "word": "há",
+        "start": 12.914,
+        "end": 13.103
+      },
+      {
+        "word": "séculos",
+        "start": 13.141,
+        "end": 13.707
+      },
+      {
+        "word": "Muita",
+        "start": 14.159,
+        "end": 14.386
+      },
+      {
+        "word": "gente",
+        "start": 14.424,
+        "end": 14.612
+      },
+      {
+        "word": "chama",
+        "start": 14.688,
+        "end": 14.914
+      },
+      {
+        "word": "isso",
+        "start": 14.99,
+        "end": 15.141
+      },
+      {
+        "word": "de",
+        "start": 15.216,
+        "end": 15.292
+      },
+      {
+        "word": "portunhol",
+        "start": 15.518,
+        "end": 16.31
+      },
+      {
+        "word": "Mas",
+        "start": 16.499,
+        "end": 16.65
+      },
+      {
+        "word": "os",
+        "start": 16.725,
+        "end": 16.801
+      },
+      {
+        "word": "linguistas",
+        "start": 16.876,
+        "end": 17.329
+      },
+      {
+        "word": "dizem",
+        "start": 17.379,
+        "end": 17.556
+      },
+      {
+        "word": "que",
+        "start": 17.631,
+        "end": 17.669
+      },
+      {
+        "word": "esse",
+        "start": 17.707,
+        "end": 17.858
+      },
+      {
+        "word": "rótulo",
+        "start": 17.895,
+        "end": 18.235
+      },
+      {
+        "word": "está",
+        "start": 18.31,
+        "end": 18.461
+      },
+      {
+        "word": "errado",
+        "start": 18.537,
+        "end": 18.99
+      },
+      {
+        "word": "Afinal",
+        "start": 19.292,
+        "end": 19.971
+      },
+      {
+        "word": "como",
+        "start": 20.084,
+        "end": 20.197
+      },
+      {
+        "word": "o",
+        "start": 20.235,
+        "end": 20.273
+      },
+      {
+        "word": "português",
+        "start": 20.386,
+        "end": 20.801
+      },
+      {
+        "word": "virou",
+        "start": 20.876,
+        "end": 21.027
+      },
+      {
+        "word": "língua",
+        "start": 21.103,
+        "end": 21.329
+      },
+      {
+        "word": "materna",
+        "start": 21.405,
+        "end": 21.933
+      },
+      {
+        "word": "dentro",
+        "start": 22.008,
+        "end": 22.31
+      },
+      {
+        "word": "de",
+        "start": 22.348,
+        "end": 22.386
+      },
+      {
+        "word": "um",
+        "start": 22.424,
+        "end": 22.461
+      },
+      {
+        "word": "país",
+        "start": 22.537,
+        "end": 22.763
+      },
+      {
+        "word": "de",
+        "start": 22.839,
+        "end": 22.876
+      },
+      {
+        "word": "língua",
+        "start": 22.914,
+        "end": 23.065
+      },
+      {
+        "word": "espanhola",
+        "start": 23.141,
+        "end": 23.744
+      },
+      {
+        "word": "e",
+        "start": 23.895,
+        "end": 23.971
+      },
+      {
+        "word": "sobreviveu",
+        "start": 24.008,
+        "end": 24.575
+      },
+      {
+        "word": "mesmo",
+        "start": 24.725,
+        "end": 25.027
+      },
+      {
+        "word": "quando",
+        "start": 25.065,
+        "end": 25.178
+      },
+      {
+        "word": "o",
+        "start": 25.254,
+        "end": 25.405
+      },
+      {
+        "word": "próprio",
+        "start": 25.442,
+        "end": 25.707
+      },
+      {
+        "word": "Estado",
+        "start": 25.933,
+        "end": 26.159
+      },
+      {
+        "word": "tentou",
+        "start": 26.235,
+        "end": 26.386
+      },
+      {
+        "word": "apagá-lo",
+        "start": 26.461,
+        "end": 27.216
+      },
+      {
+        "word": "A",
+        "start": 27.518,
+        "end": 27.556
+      },
+      {
+        "word": "resposta",
+        "start": 27.593,
+        "end": 28.046
+      },
+      {
+        "word": "começa",
+        "start": 28.159,
+        "end": 28.424
+      },
+      {
+        "word": "no",
+        "start": 28.499,
+        "end": 28.575
+      },
+      {
+        "word": "século",
+        "start": 28.612,
+        "end": 28.876
+      },
+      {
+        "word": "dezoito",
+        "start": 28.952,
+        "end": 29.631
+      },
+      {
+        "word": "quando",
+        "start": 29.669,
+        "end": 29.782
+      },
+      {
+        "word": "Portugal",
+        "start": 29.858,
+        "end": 30.31
+      },
+      {
+        "word": "e",
+        "start": 30.386,
+        "end": 30.424
+      },
+      {
+        "word": "Espanha",
+        "start": 30.461,
+        "end": 30.839
+      },
+      {
+        "word": "disputavam",
+        "start": 30.914,
+        "end": 31.593
+      },
+      {
+        "word": "cada",
+        "start": 31.631,
+        "end": 31.82
+      },
+      {
+        "word": "pedaço",
+        "start": 31.895,
+        "end": 32.348
+      },
+      {
+        "word": "da",
+        "start": 32.386,
+        "end": 32.424
+      },
+      {
+        "word": "América",
+        "start": 32.499,
+        "end": 32.801
+      },
+      {
+        "word": "do",
+        "start": 32.839,
+        "end": 32.876
+      },
+      {
+        "word": "Sul",
+        "start": 33.027,
+        "end": 33.405
+      },
+      {
+        "word": "e",
+        "start": 33.442,
+        "end": 33.48
+      },
+      {
+        "word": "colonos",
+        "start": 33.631,
+        "end": 33.933
+      },
+      {
+        "word": "luso-brasileiros",
+        "start": 34.008,
+        "end": 34.839
+      },
+      {
+        "word": "desceram",
+        "start": 34.914,
+        "end": 35.367
+      },
+      {
+        "word": "do",
+        "start": 35.405,
+        "end": 35.442
+      },
+      {
+        "word": "sul",
+        "start": 35.593,
+        "end": 35.669
+      },
+      {
+        "word": "do",
+        "start": 35.744,
+        "end": 35.782
+      },
+      {
+        "word": "Brasil",
+        "start": 35.82,
+        "end": 36.197
+      },
+      {
+        "word": "para",
+        "start": 36.348,
+        "end": 36.424
+      },
+      {
+        "word": "ocupar",
+        "start": 36.499,
+        "end": 36.876
+      },
+      {
+        "word": "o",
+        "start": 36.914,
+        "end": 36.952
+      },
+      {
+        "word": "norte",
+        "start": 37.027,
+        "end": 37.254
+      },
+      {
+        "word": "uruguaio",
+        "start": 37.329,
+        "end": 38.008
+      },
+      {
+        "word": "A",
+        "start": 38.235,
+        "end": 38.273
+      },
+      {
+        "word": "influência",
+        "start": 38.31,
+        "end": 38.688
+      },
+      {
+        "word": "brasileira",
+        "start": 38.763,
+        "end": 39.141
+      },
+      {
+        "word": "na",
+        "start": 39.216,
+        "end": 39.292
+      },
+      {
+        "word": "fronteira",
+        "start": 39.442,
+        "end": 39.82
+      },
+      {
+        "word": "só",
+        "start": 39.971,
+        "end": 40.084
+      },
+      {
+        "word": "cresceu",
+        "start": 40.122,
+        "end": 40.801
+      },
+      {
+        "word": "Em",
+        "start": 41.027,
+        "end": 41.103
+      },
+      {
+        "word": "1816",
+        "start": 41.178,
+        "end": 42.688
+      },
+      {
+        "word": "tropas",
+        "start": 42.725,
+        "end": 42.99
+      },
+      {
+        "word": "portuguesas",
+        "start": 43.065,
+        "end": 43.593
+      },
+      {
+        "word": "invadiram",
+        "start": 43.669,
+        "end": 44.159
+      },
+      {
+        "word": "o",
+        "start": 44.197,
+        "end": 44.235
+      },
+      {
+        "word": "território",
+        "start": 44.273,
+        "end": 45.178
+      },
+      {
+        "word": "Cinco",
+        "start": 45.254,
+        "end": 45.405
+      },
+      {
+        "word": "anos",
+        "start": 45.48,
+        "end": 45.631
+      },
+      {
+        "word": "depois",
+        "start": 45.707,
+        "end": 46.235
+      },
+      {
+        "word": "em",
+        "start": 46.31,
+        "end": 46.386
+      },
+      {
+        "word": "1821",
+        "start": 46.461,
+        "end": 47.895
+      },
+      {
+        "word": "toda",
+        "start": 47.933,
+        "end": 48.122
+      },
+      {
+        "word": "a",
+        "start": 48.147,
+        "end": 48.172
+      },
+      {
+        "word": "região",
+        "start": 48.197,
+        "end": 48.575
+      },
+      {
+        "word": "foi",
+        "start": 48.65,
+        "end": 48.725
+      },
+      {
+        "word": "anexada",
+        "start": 48.763,
+        "end": 49.254
+      },
+      {
+        "word": "oficialmente",
+        "start": 49.367,
+        "end": 49.933
+      },
+      {
+        "word": "ao",
+        "start": 49.971,
+        "end": 50.008
+      },
+      {
+        "word": "Brasil",
+        "start": 50.084,
+        "end": 50.537
+      },
+      {
+        "word": "como",
+        "start": 50.612,
+        "end": 50.688
+      },
+      {
+        "word": "Província",
+        "start": 50.763,
+        "end": 51.292
+      },
+      {
+        "word": "Cisplatina",
+        "start": 51.367,
+        "end": 52.424
+      },
+      {
+        "word": "Por",
+        "start": 52.461,
+        "end": 52.499
+      },
+      {
+        "word": "um",
+        "start": 52.575,
+        "end": 52.65
+      },
+      {
+        "word": "momento",
+        "start": 52.839,
+        "end": 53.254
+      },
+      {
+        "word": "parecia",
+        "start": 53.329,
+        "end": 53.631
+      },
+      {
+        "word": "que",
+        "start": 53.669,
+        "end": 53.707
+      },
+      {
+        "word": "o",
+        "start": 53.782,
+        "end": 53.82
+      },
+      {
+        "word": "mapa",
+        "start": 53.858,
+        "end": 54.084
+      },
+      {
+        "word": "estava",
+        "start": 54.159,
+        "end": 54.386
+      },
+      {
+        "word": "decidido",
+        "start": 54.461,
+        "end": 55.367
+      },
+      {
+        "word": "Mas",
+        "start": 55.48,
+        "end": 55.593
+      },
+      {
+        "word": "em",
+        "start": 55.669,
+        "end": 55.744
+      },
+      {
+        "word": "1825",
+        "start": 55.82,
+        "end": 56.424
+      },
+      {
+        "word": "explodiu",
+        "start": 56.499,
+        "end": 57.858
+      },
+      {
+        "word": "uma",
+        "start": 57.933,
+        "end": 58.008
+      },
+      {
+        "word": "revolta",
+        "start": 58.122,
+        "end": 58.461
+      },
+      {
+        "word": "local",
+        "start": 58.65,
+        "end": 59.065
+      },
+      {
+        "word": "e",
+        "start": 59.103,
+        "end": 59.141
+      },
+      {
+        "word": "as",
+        "start": 59.178,
+        "end": 59.216
+      },
+      {
+        "word": "Províncias",
+        "start": 59.292,
+        "end": 59.744
+      },
+      {
+        "word": "Unidas",
+        "start": 59.82,
+        "end": 60.122
+      },
+      {
+        "word": "do",
+        "start": 60.159,
+        "end": 60.197
+      },
+      {
+        "word": "Rio",
+        "start": 60.273,
+        "end": 60.424
+      },
+      {
+        "word": "da",
+        "start": 60.461,
+        "end": 60.499
+      },
+      {
+        "word": "Prata",
+        "start": 60.575,
+        "end": 61.103
+      },
+      {
+        "word": "a",
+        "start": 61.141,
+        "end": 61.178
+      },
+      {
+        "word": "futura",
+        "start": 61.216,
+        "end": 61.48
+      },
+      {
+        "word": "Argentina",
+        "start": 61.744,
+        "end": 62.235
+      },
+      {
+        "word": "tentaram",
+        "start": 62.348,
+        "end": 62.688
+      },
+      {
+        "word": "anexar",
+        "start": 62.763,
+        "end": 63.216
+      },
+      {
+        "word": "a",
+        "start": 63.254,
+        "end": 63.292
+      },
+      {
+        "word": "região",
+        "start": 63.405,
+        "end": 64.122
+      },
+      {
+        "word": "O",
+        "start": 64.159,
+        "end": 64.197
+      },
+      {
+        "word": "Brasil",
+        "start": 64.273,
+        "end": 64.65
+      },
+      {
+        "word": "entrou",
+        "start": 64.725,
+        "end": 64.952
+      },
+      {
+        "word": "em",
+        "start": 65.027,
+        "end": 65.103
+      },
+      {
+        "word": "guerra",
+        "start": 65.178,
+        "end": 65.329
+      },
+      {
+        "word": "aberta",
+        "start": 65.48,
+        "end": 66.122
+      },
+      {
+        "word": "Nenhum",
+        "start": 66.31,
+        "end": 66.612
+      },
+      {
+        "word": "dos",
+        "start": 66.688,
+        "end": 66.763
+      },
+      {
+        "word": "dois",
+        "start": 66.801,
+        "end": 66.914
+      },
+      {
+        "word": "lados",
+        "start": 66.99,
+        "end": 67.292
+      },
+      {
+        "word": "conseguiu",
+        "start": 67.367,
+        "end": 67.669
+      },
+      {
+        "word": "vencer",
+        "start": 67.707,
+        "end": 68.046
+      },
+      {
+        "word": "de",
+        "start": 68.122,
+        "end": 68.197
+      },
+      {
+        "word": "forma",
+        "start": 68.31,
+        "end": 68.424
+      },
+      {
+        "word": "definitiva",
+        "start": 68.499,
+        "end": 69.103
+      },
+      {
+        "word": "e",
+        "start": 69.405,
+        "end": 69.53
+      },
+      {
+        "word": "em",
+        "start": 69.581,
+        "end": 69.631
+      },
+      {
+        "word": "1828",
+        "start": 69.707,
+        "end": 71.216
+      },
+      {
+        "word": "nasceu",
+        "start": 71.329,
+        "end": 71.593
+      },
+      {
+        "word": "um",
+        "start": 71.631,
+        "end": 71.669
+      },
+      {
+        "word": "novo",
+        "start": 71.82,
+        "end": 72.046
+      },
+      {
+        "word": "país",
+        "start": 72.122,
+        "end": 72.348
+      },
+      {
+        "word": "independente",
+        "start": 72.424,
+        "end": 73.405
+      },
+      {
+        "word": "o",
+        "start": 73.442,
+        "end": 73.48
+      },
+      {
+        "word": "Uruguai",
+        "start": 73.556,
+        "end": 74.31
+      },
+      {
+        "word": "Só",
+        "start": 74.537,
+        "end": 74.65
+      },
+      {
+        "word": "que",
+        "start": 74.688,
+        "end": 74.725
+      },
+      {
+        "word": "a",
+        "start": 74.763,
+        "end": 74.801
+      },
+      {
+        "word": "fronteira",
+        "start": 74.839,
+        "end": 75.216
+      },
+      {
+        "word": "no",
+        "start": 75.254,
+        "end": 75.292
+      },
+      {
+        "word": "papel",
+        "start": 75.367,
+        "end": 75.82
+      },
+      {
+        "word": "não",
+        "start": 75.895,
+        "end": 75.971
+      },
+      {
+        "word": "apagou",
+        "start": 76.046,
+        "end": 76.424
+      },
+      {
+        "word": "quem",
+        "start": 76.499,
+        "end": 76.65
+      },
+      {
+        "word": "já",
+        "start": 76.688,
+        "end": 76.763
+      },
+      {
+        "word": "morava",
+        "start": 76.801,
+        "end": 77.103
+      },
+      {
+        "word": "ali",
+        "start": 77.254,
+        "end": 77.593
+      },
+      {
+        "word": "Os",
+        "start": 77.782,
+        "end": 77.858
+      },
+      {
+        "word": "linguistas",
+        "start": 77.933,
+        "end": 78.461
+      },
+      {
+        "word": "José",
+        "start": 78.575,
+        "end": 78.763
+      },
+      {
+        "word": "Pedro",
+        "start": 78.839,
+        "end": 79.065
+      },
+      {
+        "word": "Rona",
+        "start": 79.103,
+        "end": 79.442
+      },
+      {
+        "word": "e",
+        "start": 79.518,
+        "end": 79.593
+      },
+      {
+        "word": "Adolfo",
+        "start": 79.707,
+        "end": 79.971
+      },
+      {
+        "word": "Elizaincín",
+        "start": 80.046,
+        "end": 80.65
+      },
+      {
+        "word": "estudaram",
+        "start": 80.801,
+        "end": 81.254
+      },
+      {
+        "word": "essas",
+        "start": 81.329,
+        "end": 81.48
+      },
+      {
+        "word": "comunidades",
+        "start": 81.556,
+        "end": 82.159
+      },
+      {
+        "word": "e",
+        "start": 82.31,
+        "end": 82.386
+      },
+      {
+        "word": "batizaram",
+        "start": 82.461,
+        "end": 82.839
+      },
+      {
+        "word": "a",
+        "start": 82.914,
+        "end": 82.952
+      },
+      {
+        "word": "língua",
+        "start": 82.99,
+        "end": 83.216
+      },
+      {
+        "word": "de",
+        "start": 83.292,
+        "end": 83.367
+      },
+      {
+        "word": "Dialetos",
+        "start": 83.518,
+        "end": 84.046
+      },
+      {
+        "word": "Portugueses",
+        "start": 84.122,
+        "end": 84.725
+      },
+      {
+        "word": "do",
+        "start": 84.801,
+        "end": 84.839
+      },
+      {
+        "word": "Uruguai",
+        "start": 84.876,
+        "end": 85.556
+      },
+      {
+        "word": "os",
+        "start": 85.669,
+        "end": 85.782
+      },
+      {
+        "word": "DPU",
+        "start": 85.858,
+        "end": 86.612
+      },
+      {
+        "word": "Não",
+        "start": 86.839,
+        "end": 86.99
+      },
+      {
+        "word": "é",
+        "start": 87.027,
+        "end": 87.065
+      },
+      {
+        "word": "portunhol",
+        "start": 87.141,
+        "end": 87.593
+      },
+      {
+        "word": "improvisado",
+        "start": 87.631,
+        "end": 88.499
+      },
+      {
+        "word": "sua",
+        "start": 88.575,
+        "end": 88.65
+      },
+      {
+        "word": "estrutura",
+        "start": 88.725,
+        "end": 89.103
+      },
+      {
+        "word": "gramatical",
+        "start": 89.178,
+        "end": 89.782
+      },
+      {
+        "word": "é",
+        "start": 89.858,
+        "end": 89.933
+      },
+      {
+        "word": "portuguesa",
+        "start": 90.008,
+        "end": 90.688
+      },
+      {
+        "word": "Mas",
+        "start": 91.065,
+        "end": 91.216
+      },
+      {
+        "word": "ela",
+        "start": 91.254,
+        "end": 91.292
+      },
+      {
+        "word": "enfrentaria",
+        "start": 91.367,
+        "end": 91.82
+      },
+      {
+        "word": "inimigos",
+        "start": 91.895,
+        "end": 92.348
+      },
+      {
+        "word": "dentro",
+        "start": 92.499,
+        "end": 92.725
+      },
+      {
+        "word": "de",
+        "start": 92.801,
+        "end": 92.876
+      },
+      {
+        "word": "casa",
+        "start": 92.952,
+        "end": 93.48
+      },
+      {
+        "word": "No",
+        "start": 93.707,
+        "end": 93.782
+      },
+      {
+        "word": "século",
+        "start": 93.82,
+        "end": 94.084
+      },
+      {
+        "word": "dezenove",
+        "start": 94.159,
+        "end": 94.914
+      },
+      {
+        "word": "as",
+        "start": 94.952,
+        "end": 94.99
+      },
+      {
+        "word": "políticas",
+        "start": 95.065,
+        "end": 95.442
+      },
+      {
+        "word": "educacionais",
+        "start": 95.518,
+        "end": 96.122
+      },
+      {
+        "word": "de",
+        "start": 96.159,
+        "end": 96.197
+      },
+      {
+        "word": "José",
+        "start": 96.273,
+        "end": 96.575
+      },
+      {
+        "word": "Pedro",
+        "start": 96.65,
+        "end": 96.876
+      },
+      {
+        "word": "Varela",
+        "start": 96.914,
+        "end": 97.405
+      },
+      {
+        "word": "impuseram",
+        "start": 97.48,
+        "end": 98.008
+      },
+      {
+        "word": "o",
+        "start": 98.046,
+        "end": 98.084
+      },
+      {
+        "word": "espanhol",
+        "start": 98.159,
+        "end": 98.537
+      },
+      {
+        "word": "nas",
+        "start": 98.612,
+        "end": 98.688
+      },
+      {
+        "word": "escolas",
+        "start": 98.763,
+        "end": 99.216
+      },
+      {
+        "word": "para",
+        "start": 99.292,
+        "end": 99.442
+      },
+      {
+        "word": "tentar",
+        "start": 99.556,
+        "end": 99.744
+      },
+      {
+        "word": "eliminar",
+        "start": 100.008,
+        "end": 100.273
+      },
+      {
+        "word": "o",
+        "start": 100.31,
+        "end": 100.348
+      },
+      {
+        "word": "português",
+        "start": 100.424,
+        "end": 100.801
+      },
+      {
+        "word": "da",
+        "start": 100.876,
+        "end": 100.914
+      },
+      {
+        "word": "fronteira",
+        "start": 100.952,
+        "end": 101.631
+      },
+      {
+        "word": "Décadas",
+        "start": 101.858,
+        "end": 102.235
+      },
+      {
+        "word": "depois",
+        "start": 102.31,
+        "end": 102.839
+      },
+      {
+        "word": "veio",
+        "start": 102.914,
+        "end": 103.065
+      },
+      {
+        "word": "a",
+        "start": 103.103,
+        "end": 103.141
+      },
+      {
+        "word": "censura",
+        "start": 103.242,
+        "end": 103.593
+      },
+      {
+        "word": "do",
+        "start": 103.669,
+        "end": 103.744
+      },
+      {
+        "word": "regime",
+        "start": 103.858,
+        "end": 104.122
+      },
+      {
+        "word": "militar",
+        "start": 104.159,
+        "end": 104.499
+      },
+      {
+        "word": "uruguaio",
+        "start": 104.575,
+        "end": 105.254
+      },
+      {
+        "word": "reprimindo",
+        "start": 105.329,
+        "end": 105.707
+      },
+      {
+        "word": "ainda",
+        "start": 105.782,
+        "end": 106.084
+      },
+      {
+        "word": "mais",
+        "start": 106.159,
+        "end": 106.386
+      },
+      {
+        "word": "o",
+        "start": 106.424,
+        "end": 106.461
+      },
+      {
+        "word": "idioma",
+        "start": 106.537,
+        "end": 107.178
+      },
+      {
+        "word": "Mesmo",
+        "start": 107.442,
+        "end": 107.669
+      },
+      {
+        "word": "cercada",
+        "start": 107.744,
+        "end": 108.197
+      },
+      {
+        "word": "dentro",
+        "start": 108.273,
+        "end": 108.499
+      },
+      {
+        "word": "da",
+        "start": 108.537,
+        "end": 108.575
+      },
+      {
+        "word": "própria",
+        "start": 108.725,
+        "end": 108.952
+      },
+      {
+        "word": "escola",
+        "start": 109.027,
+        "end": 109.631
+      },
+      {
+        "word": "a",
+        "start": 109.669,
+        "end": 109.707
+      },
+      {
+        "word": "língua",
+        "start": 109.782,
+        "end": 110.084
+      },
+      {
+        "word": "não",
+        "start": 110.235,
+        "end": 110.31
+      },
+      {
+        "word": "morreu",
+        "start": 110.386,
+        "end": 110.914
+      },
+      {
+        "word": "Ela",
+        "start": 111.065,
+        "end": 111.216
+      },
+      {
+        "word": "resistiu",
+        "start": 111.292,
+        "end": 111.744
+      },
+      {
+        "word": "justamente",
+        "start": 111.895,
+        "end": 112.499
+      },
+      {
+        "word": "porque",
+        "start": 112.575,
+        "end": 112.801
+      },
+      {
+        "word": "não",
+        "start": 112.851,
+        "end": 112.952
+      },
+      {
+        "word": "era",
+        "start": 113.027,
+        "end": 113.103
+      },
+      {
+        "word": "uma",
+        "start": 113.178,
+        "end": 113.254
+      },
+      {
+        "word": "mistura",
+        "start": 113.367,
+        "end": 113.631
+      },
+      {
+        "word": "passageira",
+        "start": 113.707,
+        "end": 114.461
+      },
+      {
+        "word": "mas",
+        "start": 114.537,
+        "end": 114.612
+      },
+      {
+        "word": "uma",
+        "start": 114.688,
+        "end": 114.839
+      },
+      {
+        "word": "língua",
+        "start": 114.914,
+        "end": 115.141
+      },
+      {
+        "word": "materna",
+        "start": 115.254,
+        "end": 115.593
+      },
+      {
+        "word": "viva",
+        "start": 115.744,
+        "end": 116.348
+      },
+      {
+        "word": "passada",
+        "start": 116.461,
+        "end": 116.725
+      },
+      {
+        "word": "de",
+        "start": 116.763,
+        "end": 116.801
+      },
+      {
+        "word": "pais",
+        "start": 116.952,
+        "end": 117.178
+      },
+      {
+        "word": "para",
+        "start": 117.254,
+        "end": 117.329
+      },
+      {
+        "word": "filhos",
+        "start": 117.48,
+        "end": 117.707
+      },
+      {
+        "word": "na",
+        "start": 117.782,
+        "end": 117.858
+      },
+      {
+        "word": "fronteira",
+        "start": 118.008,
+        "end": 118.612
+      },
+      {
+        "word": "abraçando",
+        "start": 118.725,
+        "end": 119.065
+      },
+      {
+        "word": "elementos",
+        "start": 119.254,
+        "end": 119.518
+      },
+      {
+        "word": "do",
+        "start": 119.556,
+        "end": 119.593
+      },
+      {
+        "word": "espanhol",
+        "start": 119.669,
+        "end": 120.122
+      },
+      {
+        "word": "e",
+        "start": 120.273,
+        "end": 120.348
+      },
+      {
+        "word": "de",
+        "start": 120.386,
+        "end": 120.424
+      },
+      {
+        "word": "línguas",
+        "start": 120.499,
+        "end": 120.801
+      },
+      {
+        "word": "indígenas",
+        "start": 120.876,
+        "end": 121.631
+      },
+      {
+        "word": "O",
+        "start": 121.858,
+        "end": 121.933
+      },
+      {
+        "word": "peso",
+        "start": 122.008,
+        "end": 122.31
+      },
+      {
+        "word": "dessa",
+        "start": 122.36,
+        "end": 122.461
+      },
+      {
+        "word": "herança",
+        "start": 122.537,
+        "end": 122.839
+      },
+      {
+        "word": "foi",
+        "start": 122.876,
+        "end": 122.99
+      },
+      {
+        "word": "tão",
+        "start": 123.141,
+        "end": 123.216
+      },
+      {
+        "word": "grande",
+        "start": 123.292,
+        "end": 123.669
+      },
+      {
+        "word": "que",
+        "start": 123.895,
+        "end": 123.996
+      },
+      {
+        "word": "em",
+        "start": 124.021,
+        "end": 124.046
+      },
+      {
+        "word": "2016",
+        "start": 124.122,
+        "end": 125.329
+      },
+      {
+        "word": "o",
+        "start": 125.355,
+        "end": 125.379
+      },
+      {
+        "word": "Uruguai",
+        "start": 125.405,
+        "end": 125.707
+      },
+      {
+        "word": "pediu",
+        "start": 125.782,
+        "end": 126.235
+      },
+      {
+        "word": "e",
+        "start": 126.31,
+        "end": 126.386
+      },
+      {
+        "word": "entrou",
+        "start": 126.499,
+        "end": 126.763
+      },
+      {
+        "word": "na",
+        "start": 126.839,
+        "end": 126.914
+      },
+      {
+        "word": "Comunidade",
+        "start": 126.99,
+        "end": 127.442
+      },
+      {
+        "word": "dos",
+        "start": 127.518,
+        "end": 127.593
+      },
+      {
+        "word": "Países",
+        "start": 127.669,
+        "end": 128.046
+      },
+      {
+        "word": "de",
+        "start": 128.122,
+        "end": 128.159
+      },
+      {
+        "word": "Língua",
+        "start": 128.197,
+        "end": 128.386
+      },
+      {
+        "word": "Portuguesa",
+        "start": 128.424,
+        "end": 129.027
+      },
+      {
+        "word": "como",
+        "start": 129.103,
+        "end": 129.254
+      },
+      {
+        "word": "membro",
+        "start": 129.329,
+        "end": 129.631
+      },
+      {
+        "word": "observador",
+        "start": 129.82,
+        "end": 130.386
+      },
+      {
+        "word": "Muita",
+        "start": 130.763,
+        "end": 130.99
+      },
+      {
+        "word": "gente",
+        "start": 131.065,
+        "end": 131.292
+      },
+      {
+        "word": "nem",
+        "start": 131.367,
+        "end": 131.518
+      },
+      {
+        "word": "sabia",
+        "start": 131.593,
+        "end": 131.971
+      },
+      {
+        "word": "que",
+        "start": 132.008,
+        "end": 132.046
+      },
+      {
+        "word": "o",
+        "start": 132.084,
+        "end": 132.122
+      },
+      {
+        "word": "português",
+        "start": 132.235,
+        "end": 132.575
+      },
+      {
+        "word": "tinha",
+        "start": 132.65,
+        "end": 132.801
+      },
+      {
+        "word": "raízes",
+        "start": 132.876,
+        "end": 133.254
+      },
+      {
+        "word": "tão",
+        "start": 133.329,
+        "end": 133.48
+      },
+      {
+        "word": "fundas",
+        "start": 133.631,
+        "end": 134.008
+      },
+      {
+        "word": "do",
+        "start": 134.084,
+        "end": 134.159
+      },
+      {
+        "word": "outro",
+        "start": 134.273,
+        "end": 134.461
+      },
+      {
+        "word": "lado",
+        "start": 134.499,
+        "end": 134.688
+      },
+      {
+        "word": "da",
+        "start": 134.763,
+        "end": 134.801
+      },
+      {
+        "word": "fronteira",
+        "start": 134.839,
+        "end": 135.556
+      },
+      {
+        "word": "Siga",
+        "start": 135.82,
+        "end": 135.971
+      },
+      {
+        "word": "o",
+        "start": 136.046,
+        "end": 136.084
+      },
+      {
+        "word": "canal",
+        "start": 136.122,
+        "end": 136.348
+      },
+      {
+        "word": "para",
+        "start": 136.424,
+        "end": 136.65
+      },
+      {
+        "word": "mais",
+        "start": 136.688,
+        "end": 136.876
+      },
+      {
+        "word": "fronteiras",
+        "start": 136.99,
+        "end": 137.556
+      },
+      {
+        "word": "e",
+        "start": 137.593,
+        "end": 137.631
+      },
+      {
+        "word": "guerras",
+        "start": 137.707,
+        "end": 138.084
+      },
+      {
+        "word": "explicadas",
+        "start": 138.159,
+        "end": 138.688
+      },
+      {
+        "word": "no",
+        "start": 138.725,
+        "end": 138.763
+      },
+      {
+        "word": "mapa",
+        "start": 138.839,
+        "end": 139.442
+      }
+    ],
+    "voiceEnd": 139.366,
+    "segmentBounds": [
+      {
+        "id": "cap1_gancho",
+        "start": 0.65,
+        "speechStart": 0.65,
+        "speechEnd": 18.99,
+        "end": 19.13
+      },
+      {
+        "id": "cap2_misterio_origem",
+        "start": 19.212,
+        "speechStart": 19.292,
+        "speechEnd": 38.008,
+        "end": 38.148
+      },
+      {
+        "id": "cap3_cisplatina",
+        "start": 38.155,
+        "speechStart": 38.235,
+        "speechEnd": 55.367,
+        "end": 55.507
+      },
+      {
+        "id": "cap4_guerra_independencia",
+        "start": 55.507,
+        "speechStart": 55.48,
+        "speechEnd": 74.31,
+        "end": 74.45
+      },
+      {
+        "id": "cap5_dpu_linguistas",
+        "start": 74.457,
+        "speechStart": 74.537,
+        "speechEnd": 93.48,
+        "end": 93.62
+      },
+      {
+        "id": "cap6_resistencia",
+        "start": 93.627,
+        "speechStart": 93.707,
+        "speechEnd": 110.914,
+        "end": 111.054
+      },
+      {
+        "id": "cap7_conclusao",
+        "start": 111.054,
+        "speechStart": 111.065,
+        "speechEnd": 139.442,
+        "end": 139.582
+      }
+    ]
+  },
+  "assets": {
+    "portraitCutout": "assets/colono_fronteira_cutout.png",
+    "portraitScale": 0.78,
+    "documentStamp": "SÉCULO XVIII",
+    "documentTitle": "Disputa na Banda Oriental",
+    "documentExcerpt": "Colonos luso-brasileiros desceram do sul do Brasil para povoar o norte do atual Uruguai.",
+    "documentMeta": "Fronteira Sul · Portugal e Espanha"
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 19.15,
+      "atlasHeader": "ATLAS LINGUÍSTICO · FRONTEIRA DO PRATA",
+      "regionLabel": "NORTE DO URUGUAI",
+      "coordinates": "30°54′S · 55°33′O · RIVERA",
+      "bigYear": "15%",
+      "yearAppearAt": 1.93,
+      "caption": "Falam português como língua materna no Uruguai",
+      "callouts": [
+        {
+          "kicker": "NÃO É PORTUNHOL",
+          "headline": "Português do Uruguai",
+          "sub": "Língua materna herdada na fronteira",
+          "style": "note",
+          "at": "cap1_gancho",
+          "phase": [
+            0.52,
+            0.95
+          ],
+          "x": 430,
+          "y": 395,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "start": 19.15,
+      "end": 38.16,
+      "initialTag": "COMO MUITOS CHAMAM",
+      "initialName": "PORTUNHOL",
+      "finalName": "LÍNGUA MATERNA",
+      "transformAt": 21.1,
+      "highlightAt": 21.65,
+      "roleTag": "COLONOS LUSO-BRASILEIROS · SÉC. XVIII"
+    },
+    "act3": {
+      "start": 38.16,
+      "end": 142.52,
+      "mapHeader": "FRONTEIRA URUGUAI–BRASIL · 1816–2016",
+      "mapTitle": "O português que cruzou a fronteira",
+      "legendAttacker": "Origem luso-brasileira",
+      "legendTerritory": "Cisplatina e DPU",
+      "legendRoutes": "Campanhas militares",
+      "legendDashed": "Hispanização (1877) e CPLP (2016)",
+      "endCardAt": 131.8,
+      "holdSeconds": 2.6,
+      "finalTitle": "Raízes na Fronteira",
+      "finalSubtitle": "DPU reconhecidos · Uruguai na CPLP desde 2016",
+      "endDocStamp": "CPLP · 2016",
+      "endDocTitle": "Uruguai Observador Associado",
+      "endDocExcerpt": "Os Dialetos Portugueses do Uruguai seguem vivos como língua materna passada entre gerações na fronteira.",
+      "endDocMeta": "XI Cimeira da CPLP · Brasília · 2016",
+      "yearStart": 1816,
+      "yearEnd": 2016,
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "ANEXAÇÃO · 1821",
+          "headline": "Província Cisplatina",
+          "sub": "Território integrado oficialmente ao Brasil",
+          "at": "cap3_cisplatina",
+          "phase": [
+            0.42,
+            0.92
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        },
+        {
+          "style": "note",
+          "kicker": "PAZ DE 1828",
+          "headline": "Nasce o Uruguai",
+          "sub": "A nova fronteira dividiu falantes de português",
+          "at": "cap4_guerra_independencia",
+          "phase": [
+            0.48,
+            0.95
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        },
+        {
+          "style": "note",
+          "kicker": "RONA & ELIZAINCÍN",
+          "headline": "DPU: Base Portuguesa",
+          "sub": "Dialetos Portugueses do Uruguai · gramática lusa",
+          "at": "cap5_dpu_linguistas",
+          "phase": [
+            0.22,
+            0.88
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        },
+        {
+          "style": "stat",
+          "kicker": "REPRESSÃO LINGUÍSTICA",
+          "headline": "1877 & 1973–1985",
+          "sub": "Espanhol imposto nas escolas · língua resistiu",
+          "at": "cap6_resistencia",
+          "phase": [
+            0.18,
+            0.92
+          ],
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        },
+        {
+          "style": "note",
+          "kicker": "31 OUT 2016 · BRASÍLIA",
+          "headline": "Uruguai entra na CPLP",
+          "sub": "Observador Associado da língua portuguesa",
+          "at": "cap7_conclusao",
+          "phase": [
+            0.35,
+            0.68
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        }
+      ]
+    }
+  },
+  "map": {
+    "dataFile": "maps_world.js",
+    "focusCountry": "Uruguay",
+    "projection": {
+      "minLon": -64,
+      "maxLon": -40,
+      "minLat": -38,
+      "maxLat": -13
+    },
+    "focusPoint": {
+      "lon": -55.55,
+      "lat": -30.9
+    },
+    "camera": {
+      "startLon": -55.55,
+      "startLat": -30.9,
+      "startZoom": 3.1,
+      "focusZoom": 1.85,
+      "act3StartLon": -53.8,
+      "act3StartLat": -30.5,
+      "act3StartZoom": 1.15,
+      "endLon": -53.2,
+      "endLat": -25.5,
+      "endZoom": 0.56
+    },
+    "geoJourney": [
+      "Norte do Uruguai (Rivera / Artigas)",
+      "Sul do Brasil (Rio Grande do Sul)",
+      "Província Cisplatina (Montevidéu)",
+      "Províncias Unidas (Buenos Aires)",
+      "Uruguai independente (1828)",
+      "Faixa dos DPU (Rivera / Tacuarembó / Cerro Largo)",
+      "Montevidéu → Fronteira Norte (Reforma Varela e Regime Militar)",
+      "Uruguai → Brasília (CPLP 2016)"
+    ],
+    "mountainBelts": [
+      {
+        "lon": -51.0,
+        "lat": -29.2,
+        "rx": 85,
+        "ry": 18,
+        "rot": -0.3,
+        "label": "Serra Geral"
+      },
+      {
+        "lon": -55.3,
+        "lat": -31.4,
+        "rx": 55,
+        "ry": 12,
+        "rot": -0.5,
+        "label": "Coxilha Grande"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "OCEANO ATLÂNTICO",
+        "lon": -46.5,
+        "lat": -32.0,
+        "size": 18,
+        "italic": true
+      },
+      {
+        "text": "Rio da Prata",
+        "lon": -56.9,
+        "lat": -35.2,
+        "size": 14,
+        "italic": true
+      },
+      {
+        "text": "Rio Uruguai",
+        "lon": -57.9,
+        "lat": -31.0,
+        "size": 13,
+        "italic": true
+      },
+      {
+        "text": "Rio Paraná",
+        "lon": -60.6,
+        "lat": -31.6,
+        "size": 13,
+        "italic": true
+      },
+      {
+        "text": "Lagoa dos Patos",
+        "lon": -51.2,
+        "lat": -31.1,
+        "size": 12,
+        "italic": true
+      },
+      {
+        "text": "URUGUAI",
+        "lon": -55.8,
+        "lat": -33.0,
+        "size": 15,
+        "italic": false
+      },
+      {
+        "text": "RIO GRANDE DO SUL",
+        "lon": -53.4,
+        "lat": -29.5,
+        "size": 14,
+        "italic": false
+      },
+      {
+        "text": "ARGENTINA",
+        "lon": -61.4,
+        "lat": -33.4,
+        "size": 15,
+        "italic": false
+      },
+      {
+        "text": "BRASIL",
+        "lon": -49.5,
+        "lat": -22.2,
+        "size": 17,
+        "italic": false
+      }
+    ],
+    "homelandPolygon": [
+      [
+        -57.9,
+        -30.1
+      ],
+      [
+        -53.3,
+        -30.1
+      ],
+      [
+        -53.3,
+        -32.8
+      ],
+      [
+        -57.9,
+        -32.8
+      ]
+    ],
+    "territories": [
+      {
+        "id": "t_brasil_origem",
+        "label": "Brasil · Origem luso-brasileira",
+        "year": "Séc. XVIII",
+        "role": "attacker",
+        "revealDir": "south",
+        "countries": [
+          "Brazil"
+        ],
+        "at": "cap3_cisplatina",
+        "phase": [
+          0.02,
+          0.3
+        ]
+      },
+      {
+        "id": "t_cisplatina",
+        "label": "Província Cisplatina",
+        "year": "1821",
+        "role": "attacked",
+        "revealDir": "south",
+        "countries": [
+          "Uruguay"
+        ],
+        "at": "cap3_cisplatina",
+        "phase": [
+          0.42,
+          0.78
+        ]
+      },
+      {
+        "id": "t_provincias_unidas",
+        "label": "Províncias Unidas",
+        "year": "1825",
+        "role": "allied",
+        "revealDir": "east",
+        "countries": [
+          "Argentina"
+        ],
+        "at": "cap4_guerra_independencia",
+        "phase": [
+          0.1,
+          0.42
+        ]
+      },
+      {
+        "id": "t_uruguai_1828",
+        "label": "Uruguai independente",
+        "year": "1828",
+        "role": "allied",
+        "revealDir": "fade",
+        "countries": [
+          "Uruguay"
+        ],
+        "at": "cap4_guerra_independencia",
+        "phase": [
+          0.68,
+          0.96
+        ]
+      },
+      {
+        "id": "t_dpu_norte",
+        "label": "Faixa dos DPU (~15%)",
+        "year": "1960–Hoje",
+        "role": "attacked",
+        "revealDir": "west",
+        "countries": [
+          "Uruguay"
+        ],
+        "clipBounds": {
+          "minLon": -58.5,
+          "maxLon": -53.1,
+          "minLat": -32.8,
+          "maxLat": -30.0
+        },
+        "at": "cap5_dpu_linguistas",
+        "phase": [
+          0.12,
+          0.55
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "r_invasao_1816",
+        "label": "Invasão Luso-Brasileira (1816)",
+        "style": "solid",
+        "points": [
+          [
+            -53.6,
+            -29.8
+          ],
+          [
+            -54.5,
+            -31.0
+          ],
+          [
+            -55.5,
+            -32.3
+          ],
+          [
+            -56.0,
+            -33.7
+          ],
+          [
+            -56.19,
+            -34.88
+          ]
+        ],
+        "at": "cap3_cisplatina",
+        "phase": [
+          0.18,
+          0.56
+        ]
+      },
+      {
+        "id": "r_provincias_1825",
+        "label": "Disputa no Prata (1825–1828)",
+        "style": "solid",
+        "points": [
+          [
+            -58.38,
+            -34.6
+          ],
+          [
+            -58.1,
+            -33.6
+          ],
+          [
+            -56.8,
+            -33.2
+          ],
+          [
+            -55.2,
+            -32.1
+          ]
+        ],
+        "at": "cap4_guerra_independencia",
+        "phase": [
+          0.18,
+          0.56
+        ]
+      },
+      {
+        "id": "r_espanholizacao",
+        "label": "Hispanização escolar (1877 / 1973)",
+        "style": "dashed",
+        "points": [
+          [
+            -56.19,
+            -34.9
+          ],
+          [
+            -56.2,
+            -33.5
+          ],
+          [
+            -55.98,
+            -31.71
+          ],
+          [
+            -55.55,
+            -30.9
+          ]
+        ],
+        "at": "cap6_resistencia",
+        "phase": [
+          0.12,
+          0.62
+        ]
+      },
+      {
+        "id": "r_cplp_2016",
+        "label": "Adesão à CPLP (Brasília · 2016)",
+        "style": "dashed",
+        "points": [
+          [
+            -55.55,
+            -30.9
+          ],
+          [
+            -53.0,
+            -27.0
+          ],
+          [
+            -50.5,
+            -22.5
+          ],
+          [
+            -47.93,
+            -15.79
+          ]
+        ],
+        "at": "cap7_conclusao",
+        "phase": [
+          0.38,
+          0.7
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "Rivera",
+        "lon": -55.55,
+        "lat": -30.9,
+        "major": true,
+        "at": "cap1_gancho",
+        "phase": 0.08
+      },
+      {
+        "name": "Artigas",
+        "lon": -56.47,
+        "lat": -30.4,
+        "major": false,
+        "at": "cap1_gancho",
+        "phase": 0.25
+      },
+      {
+        "name": "Porto Alegre",
+        "lon": -51.23,
+        "lat": -30.03,
+        "major": false,
+        "at": "cap3_cisplatina",
+        "phase": 0.05
+      },
+      {
+        "name": "Montevidéu",
+        "lon": -56.19,
+        "lat": -34.9,
+        "major": true,
+        "at": "cap3_cisplatina",
+        "phase": 0.52
+      },
+      {
+        "name": "Buenos Aires",
+        "lon": -58.38,
+        "lat": -34.6,
+        "major": true,
+        "at": "cap4_guerra_independencia",
+        "phase": 0.15
+      },
+      {
+        "name": "Tacuarembó",
+        "lon": -55.98,
+        "lat": -31.71,
+        "major": false,
+        "at": "cap5_dpu_linguistas",
+        "phase": 0.25
+      },
+      {
+        "name": "Melo",
+        "lon": -54.17,
+        "lat": -32.37,
+        "major": false,
+        "at": "cap5_dpu_linguistas",
+        "phase": 0.45
+      },
+      {
+        "name": "Brasília",
+        "lon": -47.93,
+        "lat": -15.79,
+        "major": true,
+        "at": "cap7_conclusao",
+        "phase": 0.52
+      }
+    ],
+    "cameraWaypoints": [
+      {
+        "at": "cap3_cisplatina",
+        "phase": 0.0,
+        "lon": -53.8,
+        "lat": -30.5,
+        "zoom": 1.15
+      },
+      {
+        "followRoute": "r_invasao_1816",
+        "zoom": 1.05
+      },
+      {
+        "at": "cap4_guerra_independencia",
+        "phase": 0.35,
+        "lon": -56.4,
+        "lat": -33.2,
+        "zoom": 0.88
+      },
+      {
+        "at": "cap5_dpu_linguistas",
+        "phase": 0.3,
+        "lon": -55.7,
+        "lat": -31.4,
+        "zoom": 1.12
+      },
+      {
+        "at": "cap6_resistencia",
+        "phase": 0.4,
+        "lon": -55.8,
+        "lat": -32.6,
+        "zoom": 0.94
+      },
+      {
+        "at": "cap7_conclusao",
+        "phase": 0.45,
+        "lon": -52.5,
+        "lat": -24.5,
+        "zoom": 0.54
+      }
+    ]
+  },
+  "sfxCues": [
+    {
+      "time": 0.55,
+      "type": "paper_slide",
+      "gain": 0.45
+    },
+    {
+      "time": 1.93,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 10.1,
+      "type": "pen_scratch",
+      "gain": 0.42
+    },
+    {
+      "time": 19.15,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 21.1,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 21.65,
+      "type": "highlighter_swipe",
+      "gain": 0.62
+    },
+    {
+      "time": 38.16,
+      "type": "camera_whoosh",
+      "gain": 0.52
+    },
+    {
+      "time": 45.45,
+      "type": "stamp_tick",
+      "gain": 0.48
+    },
+    {
+      "time": 55.51,
+      "type": "camera_whoosh",
+      "gain": 0.48
+    },
+    {
+      "time": 64.6,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 74.46,
+      "type": "camera_whoosh",
+      "gain": 0.46
+    },
+    {
+      "time": 78.67,
+      "type": "stamp_tick",
+      "gain": 0.52
+    },
+    {
+      "time": 93.63,
+      "type": "camera_whoosh",
+      "gain": 0.46
+    },
+    {
+      "time": 96.76,
+      "type": "stamp_tick",
+      "gain": 0.54
+    },
+    {
+      "time": 111.05,
+      "type": "camera_whoosh",
+      "gain": 0.44
+    },
+    {
+      "time": 121.04,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 131.8,
+      "type": "paper_slide",
+      "gain": 0.55
+    }
+  ]
+}
