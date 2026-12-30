@@ -141,6 +141,81 @@
   },
   "episodes": [
     {
+      "id": "ep19-paradoxo-do-aniversario",
+      "number": 19,
+      "slug": "paradoxo-do-aniversario",
+      "title": "Por que 23 pessoas repetem aniversário #fatosnalousa #shorts",
+      "date": "2026-12-30",
+      "status": "produzido",
+      "format": "pizarra-blanca",
+      "duration_s": 99.37,
+      "words": 312,
+      "resolution": "1080x1920 @ 30fps",
+      "size_mb": 33.75,
+      "video_url": null,
+      "video_url_local": null,
+      "audioMix": {
+        "url": "/assets/audio/ep19_paradoxo_do_aniversario_vo.mp3",
+        "name": "ep19_paradoxo_do_aniversario_vo.mp3",
+        "sizeLabel": "2305 KB"
+      },
+      "thumb16x9": {
+        "url": "/assets/thumbs/ep19_paradoxo_do_aniversario_thumb_16x9.png",
+        "name": "ep19_paradoxo_do_aniversario_thumb_16x9.png",
+        "sizeLabel": "392 KB"
+      },
+      "thumb9x16": {
+        "url": "/assets/thumbs/ep19_paradoxo_do_aniversario_thumb_9x16.png",
+        "name": "ep19_paradoxo_do_aniversario_thumb_9x16.png",
+        "sizeLabel": "654 KB"
+      },
+      "qaSheet": {
+        "url": "/assets/thumbs/ep19_paradoxo_do_aniversario_qa_sheet.jpg",
+        "name": "ep19_paradoxo_do_aniversario_qa_sheet.jpg",
+        "sizeLabel": "217 KB"
+      },
+      "defaultThumb": {
+        "line1": "23 PESSOAS NA SALA",
+        "line2": "50,7% DE CHANCE!",
+        "tag": "Fatos na Lousa",
+        "accent": "red"
+      },
+      "frames": [
+        {
+          "t": "0:02",
+          "label": "01 · Gancho: 23 pessoas bastam",
+          "src": "/assets/frames/ep19_01_gancho.jpg"
+        },
+        {
+          "t": "0:19",
+          "label": "02 · Campo de futebol: 22 jogadores + 1 juiz",
+          "src": "/assets/frames/ep19_02_campo.jpg"
+        },
+        {
+          "t": "0:39",
+          "label": "03 · Curva real: 23→50,7% · 30→>70% · 50→>97%",
+          "src": "/assets/frames/ep19_03_curva.jpg"
+        },
+        {
+          "t": "1:08",
+          "label": "04 · Teia combinatória: 253 pares",
+          "src": "/assets/frames/ep19_04_teia_253.jpg"
+        },
+        {
+          "t": "1:20",
+          "label": "05 · 23 pessoas vs 253 pares (Paradoxo)",
+          "src": "/assets/frames/ep19_05_paradoxo.jpg"
+        },
+        {
+          "t": "1:37",
+          "label": "06 · Sala de 30 alunos (435 pares) e CTA",
+          "src": "/assets/frames/ep19_06_sala30_cta.jpg"
+        }
+      ],
+      "script": "Vinte e três pessoas bastam: aniversário repetido já é mais provável que não.\n\nLembra da sua sala na escola? Se dois colegas faziam aniversário no mesmo dia, parecia coisa do destino. Faz sentido: o ano tem trezentos e sessenta e cinco dias.\n\nEntão faz o teste. Imagina um campo de futebol com vinte e dois jogadores e um juiz. Qual a chance de dois deles terem nascido no mesmo dia do ano? Chuta um número antes de eu falar.\n\nSe você pensou em algo perto de seis por cento, foi pelo caminho mais natural. E errou feio. A chance é de cinquenta vírgula sete por cento. É quase cara ou coroa.\n\nE piora. Com trinta pessoas, passa de setenta por cento. Com cinquenta, passa de noventa e sete. Só que ninguém colocou mais dias no ano, nem menos. De onde está saindo tanta coincidência?\n\nA pista está em quem você imaginou no campo. Quase sempre, a gente pensa: qual a chance de alguém fazer aniversário no mesmo dia que eu? Aí são só vinte e duas comparações.\n\nMas a pergunta envolve qualquer dupla, não só você. O goleiro se compara com vinte e duas pessoas. O zagueiro, com mais vinte e uma. O atacante, com mais vinte. E assim até o juiz.\n\nSoma tudo. Dá duzentos e cinquenta e três pares.\n\nEssa é a resposta. Você contou vinte e três pessoas, e o acaso contou duzentos e cinquenta e três pares. Cada par é uma nova chance de dar empate. O nome disso é paradoxo do aniversário.\n\nOu seja, naquela sala de trinta alunos, estranho mesmo seria ninguém repetir a data.\n\nAgora você vai lembrar de quem divide o aniversário com alguém da sua turma, da família ou do trabalho. Sempre tem uma dupla.\n\nSe você curte ver a matemática desmontando ilusões na lousa, segue o Fatos na Lousa. Amanhã tem mais.",
+      "caption": "Por que 23 pessoas já têm mais de 50% de chance de fazer aniversário no mesmo dia? Neste vídeo do Fatos na Lousa, desenhamos ao vivo o Paradoxo do Aniversário na lousa branca.\n\nO que você vai ver na lousa:\n• O teste no campo de futebol: 22 jogadores e 1 juiz somam 23 pessoas — por que quase todo mundo chuta perto de 6% e erra feio?\n• A curva real de probabilidade: com 23 pessoas já passa de 50,7%; com 30 passa de 70%; e com 50 passa de 97%.\n• O segredo da matemática: você conta 23 pessoas em linha reta, mas o acaso conta 253 pares possíveis (23 × 22 ÷ 2).\n• Na sala de aula de 30 alunos são 435 pares — estranho mesmo é ninguém repetir a data.\n\nConteúdo informativo e educativo.\n\nFontes consultadas:\n• von Mises, R. (1939). \"Über Aufteilungs- und Besetzungswahrscheinlichkeiten\", Revue de la Faculté des Sciences de l'Université d'Istanbul, 4, 145–163.\n• Britannica / Harvard Statistics — Birthday problem: cálculo combinatório 1 − (365! / ((365−n)! · 365^n)).\n• Menezes, A. J., van Oorschot, P. C., & Vanstone, S. A. (1996). Handbook of Applied Cryptography, cap. 2 e cap. 9 (CRC Press).\n\nSiga o Fatos na Lousa para ver a matemática desmontando ilusões direto na lousa!"
+    },
+    {
       "id": "ep18-paradoxo-de-braess",
       "number": 18,
       "slug": "paradoxo-de-braess",
@@ -1855,16 +1930,16 @@
       "topic": "Paradoxo do Aniversário: por que 23 pessoas em campo já dão 50% de datas iguais",
       "ytTitle": "Por que 23 pessoas repetem aniversário",
       "diagram": "Sala de aula → 22 jogadores + 1 juiz, 50,7% → curva 30 / 50 pessoas → só no fim: 253 pares ligando todo mundo → volta à sala",
-      "status": "PENDENTE",
+      "status": "PRODUZIDO",
       "slug": "paradoxo-do-aniversario",
-      "words": 314,
-      "duration_est": "2:02",
+      "words": 312,
+      "duration_est": "1:39",
       "hooks": [
         "Vinte e três pessoas bastam: aniversário repetido já é mais provável que não.",
         "22 jogadores e 1 juiz em campo: qual a chance de dois fazerem aniversário no mesmo dia?",
         "Você conta 23 pessoas, mas a matemática conta 253 pares."
       ],
-      "script": "Vinte e três pessoas bastam: aniversário repetido já é mais provável que não.\n\nLembra da sua sala na escola? Se dois colegas faziam aniversário no mesmo dia, parecia coisa do destino. Faz sentido: o ano tem trezentos e sessenta e cinco dias.\n\nEntão faz o teste. Imagina um campo de futebol com vinte e dois jogadores e um juiz. Qual a chance de dois deles terem nascido no mesmo dia do ano? Chuta um número antes de eu falar.\n\nSe você pensou em algo perto de seis por cento, foi pelo caminho mais natural. E errou feio. A chance é de cinquenta vírgula sete por cento. É quase cara ou coroa.\n\nE piora. Com trinta pessoas, passa de setenta por cento. Com cinquenta, passa de noventa e sete. Só que ninguém colocou mais dias no ano, nem menos. De onde está saindo tanta coincidência?\n\nA pista está em quem você imaginou no campo. Quase sempre, a gente pensa: qual a chance de alguém fazer aniversário no mesmo dia que eu? Aí são só vinte e duas comparações.\n\nMas a pergunta não era sobre você. Era sobre qualquer dupla. O goleiro se compara com vinte e duas pessoas. O zagueiro, com mais vinte e uma. O atacante, com mais vinte. E assim até o juiz.\n\nSoma tudo. Dá duzentos e cinquenta e três pares.\n\nEssa é a resposta. Você contou vinte e três pessoas, e o acaso contou duzentos e cinquenta e três pares. Cada par é uma nova chance de dar empate. O nome disso é paradoxo do aniversário.\n\nOu seja, naquela sala de trinta alunos, estranho mesmo seria ninguém repetir a data.\n\nAgora você vai lembrar de quem divide o aniversário com alguém da sua turma, da família ou do trabalho. Sempre tem uma dupla.\n\nSe você curte ver a matemática desmontando ilusões na lousa, segue o Fatos na Lousa. Amanhã tem mais."
+      "script": "Vinte e três pessoas bastam: aniversário repetido já é mais provável que não.\n\nLembra da sua sala na escola? Se dois colegas faziam aniversário no mesmo dia, parecia coisa do destino. Faz sentido: o ano tem trezentos e sessenta e cinco dias.\n\nEntão faz o teste. Imagina um campo de futebol com vinte e dois jogadores e um juiz. Qual a chance de dois deles terem nascido no mesmo dia do ano? Chuta um número antes de eu falar.\n\nSe você pensou em algo perto de seis por cento, foi pelo caminho mais natural. E errou feio. A chance é de cinquenta vírgula sete por cento. É quase cara ou coroa.\n\nE piora. Com trinta pessoas, passa de setenta por cento. Com cinquenta, passa de noventa e sete. Só que ninguém colocou mais dias no ano, nem menos. De onde está saindo tanta coincidência?\n\nA pista está em quem você imaginou no campo. Quase sempre, a gente pensa: qual a chance de alguém fazer aniversário no mesmo dia que eu? Aí são só vinte e duas comparações.\n\nMas a pergunta envolve qualquer dupla, não só você. O goleiro se compara com vinte e duas pessoas. O zagueiro, com mais vinte e uma. O atacante, com mais vinte. E assim até o juiz.\n\nSoma tudo. Dá duzentos e cinquenta e três pares.\n\nEssa é a resposta. Você contou vinte e três pessoas, e o acaso contou duzentos e cinquenta e três pares. Cada par é uma nova chance de dar empate. O nome disso é paradoxo do aniversário.\n\nOu seja, naquela sala de trinta alunos, estranho mesmo seria ninguém repetir a data.\n\nAgora você vai lembrar de quem divide o aniversário com alguém da sua turma, da família ou do trabalho. Sempre tem uma dupla.\n\nSe você curte ver a matemática desmontando ilusões na lousa, segue o Fatos na Lousa. Amanhã tem mais."
     },
     {
       "id": "fnl-19",
@@ -2300,6 +2375,30 @@
   ],
   "calendar_version": "2026-12-25-roteiros-associacao-v2",
   "thumbs": [
+    {
+      "file": "ep19_paradoxo_do_aniversario_qa_sheet.jpg",
+      "url": "/assets/thumbs/ep19_paradoxo_do_aniversario_qa_sheet.jpg",
+      "fmt": "qa",
+      "episodeId": "ep19-paradoxo-do-aniversario",
+      "label": "EP #19 · Prancha QA (16 Quadros)",
+      "sizeLabel": "217 KB"
+    },
+    {
+      "file": "ep19_paradoxo_do_aniversario_thumb_16x9.png",
+      "url": "/assets/thumbs/ep19_paradoxo_do_aniversario_thumb_16x9.png",
+      "fmt": "16x9",
+      "episodeId": "ep19-paradoxo-do-aniversario",
+      "label": "EP #19 · Thumbnail 16:9 (Paradoxo do Aniversário)",
+      "sizeLabel": "392 KB"
+    },
+    {
+      "file": "ep19_paradoxo_do_aniversario_thumb_9x16.png",
+      "url": "/assets/thumbs/ep19_paradoxo_do_aniversario_thumb_9x16.png",
+      "fmt": "9x16",
+      "episodeId": "ep19-paradoxo-do-aniversario",
+      "label": "EP #19 · Capa 9:16 (Paradoxo do Aniversário)",
+      "sizeLabel": "654 KB"
+    },
     {
       "file": "ep18_paradoxo_de_braess_qa_sheet.jpg",
       "url": "/assets/thumbs/ep18_paradoxo_de_braess_qa_sheet.jpg",

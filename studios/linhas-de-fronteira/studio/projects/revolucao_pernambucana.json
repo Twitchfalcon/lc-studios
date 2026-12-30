@@ -1,0 +1,3370 @@
+{
+  "id": "revolucao_pernambucana",
+  "title": "Revolução Pernambucana (1817)",
+  "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+  "duration": 145.24,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitles": {
+    "enabled": true
+  },
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#F5F0E4",
+    "land": "#E3DAC4",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "Em 1817, cinco anos antes de Dom Pedro gritar independência, o Brasil já tinha um país separado no mapa — e ele durou setenta e cinco dias. Imagine pagar cada vez mais impostos para sustentar uma corte a dois mil quilômetros, enquanto a seca castiga a sua terra. Como uma revolta em Recife desafiou o Império português? A resposta começa em seis de março de 1817, no Recife. Quando o governador português mandou prender conspiradores, o capitão José de Barros Lima, o Leão Coroado, reagiu e matou o comandante da ordem. Em horas, militares, comerciantes e dezenas de padres tomaram o poder. O motim de quartel virou uma república independente. De Recife, o governo liderado por Domingos José Martins e pelo padre João Ribeiro espalhou a faísca pelo Nordeste. Emissários seguiram para a Paraíba e o Rio Grande do Norte, alcançaram o Crato, no Ceará, e desceram até Alagoas. A república garantiu liberdade de imprensa e pediu ajuda aos Estados Unidos. Mas um erro fatal colocou tudo em risco. Mais ao sul, na Bahia, o Conde dos Arcos fuzilou o emissário Padre Roma assim que ele desembarcou em Salvador. Sem perder tempo, enviou navios de guerra para bloquear o porto do Recife e tropas por terra rumo ao norte. No Rio de Janeiro, a Corte de Dom João Sexto mandou reforços para esmagar o exemplo antes que crescesse. Cercada por mar e terra, a jovem república ficou sem comida, pólvora nem apoio externo. Divididos entre proprietários temerosos de perder escravizados e radicais que queriam lutar até o fim, os rebeldes viram as forças reais tomarem Recife em vinte de maio de 1817. Mas a derrota militar não apagou o que aqueles dias provaram. A repressão executou Domingos José Martins, Padre Miguelinho e dezenas de líderes, enquanto Frei Caneca sobrevivia na prisão para lutar outra vez. Pela primeira vez, brasileiros tinham derrubado o governo colonial, desenhado uma bandeira e governado por conta própria. O medo de Lisboa só confirmou a força daquela ideia. A Revolução Pernambucana foi a resposta mais ousada do Brasil colonial: sufocada pelas armas em 1817, ela abriu caminho para a independência e inspirou o sonho republicano que venceu décadas depois, deixando sua bandeira viva em Pernambuco até hoje. Pouca gente lembra que a primeira república do país nasceu no Nordeste. Siga o canal para mais grandes guerras explicadas no mapa.",
+    "provider": "elevenlabs",
+    "voice": "RJeuT9DsnIXyxLZG6HuV",
+    "voiceName": "Brian - Clear, Natural & Educational",
+    "model": "eleven_v4",
+    "language": "pt",
+    "speed": 1.06,
+    "stability": 0.48,
+    "similarity": 0.8,
+    "style": 0.18,
+    "rate": "+6%",
+    "pitch": "-2Hz",
+    "leadIn": 0.65,
+    "autoDuration": true,
+    "segments": [
+      {
+        "id": "cap1_gancho",
+        "start": 0.65,
+        "rate": "+0%",
+        "text": "Em 1817, cinco anos antes de Dom Pedro gritar independência, o Brasil já tinha um país separado no mapa — e ele durou setenta e cinco dias. Imagine pagar cada vez mais impostos para sustentar uma corte a dois mil quilômetros, enquanto a seca castiga a sua terra. Como uma revolta em Recife desafiou o Império português?"
+      },
+      {
+        "id": "cap2_virada",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "A resposta começa em seis de março de 1817, no Recife. Quando o governador português mandou prender conspiradores, o capitão José de Barros Lima, o Leão Coroado, reagiu e matou o comandante da ordem. Em horas, militares, comerciantes e dezenas de padres tomaram o poder. O motim de quartel virou uma república independente."
+      },
+      {
+        "id": "cap3_expansao_nordeste",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "De Recife, o governo liderado por Domingos José Martins e pelo padre João Ribeiro espalhou a faísca pelo Nordeste. Emissários seguiram para a Paraíba e o Rio Grande do Norte, alcançaram o Crato, no Ceará, e desceram até Alagoas. A república garantiu liberdade de imprensa e pediu ajuda aos Estados Unidos. Mas um erro fatal colocou tudo em risco."
+      },
+      {
+        "id": "cap4_salvador_bloqueio",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Mais ao sul, na Bahia, o Conde dos Arcos fuzilou o emissário Padre Roma assim que ele desembarcou em Salvador. Sem perder tempo, enviou navios de guerra para bloquear o porto do Recife e tropas por terra rumo ao norte. No Rio de Janeiro, a Corte de Dom João Sexto mandou reforços para esmagar o exemplo antes que crescesse."
+      },
+      {
+        "id": "cap5_cerco_queda",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Cercada por mar e terra, a jovem república ficou sem comida, pólvora nem apoio externo. Divididos entre proprietários temerosos de perder escravizados e radicais que queriam lutar até o fim, os rebeldes viram as forças reais tomarem Recife em vinte de maio de 1817. Mas a derrota militar não apagou o que aqueles dias provaram."
+      },
+      {
+        "id": "cap6_impacto",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "A repressão executou Domingos José Martins, Padre Miguelinho e dezenas de líderes, enquanto Frei Caneca sobrevivia na prisão para lutar outra vez. Pela primeira vez, brasileiros tinham derrubado o governo colonial, desenhado uma bandeira e governado por conta própria. O medo de Lisboa só confirmou a força daquela ideia."
+      },
+      {
+        "id": "cap7_conclusao",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "A Revolução Pernambucana foi a resposta mais ousada do Brasil colonial: sufocada pelas armas em 1817, ela abriu caminho para a independência e inspirou o sonho republicano que venceu décadas depois, deixando sua bandeira viva em Pernambuco até hoje. Pouca gente lembra que a primeira república do país nasceu no Nordeste. Siga o canal para mais grandes guerras explicadas no mapa."
+      }
+    ],
+    "audioFile": "assets/audio/revolucao_pernambucana_narration.mp3",
+    "mixAudioFile": "assets/audio/revolucao_pernambucana_mix.mp3",
+    "voiceEnd": 142.087,
+    "wordTimings": [
+      {
+        "word": "Em",
+        "start": 0.65,
+        "end": 0.782
+      },
+      {
+        "word": "1817",
+        "start": 0.782,
+        "end": 2.141
+      },
+      {
+        "word": "cinco",
+        "start": 2.518,
+        "end": 2.952
+      },
+      {
+        "word": "anos",
+        "start": 2.952,
+        "end": 3.141
+      },
+      {
+        "word": "antes",
+        "start": 3.141,
+        "end": 3.556
+      },
+      {
+        "word": "de",
+        "start": 3.556,
+        "end": 3.725
+      },
+      {
+        "word": "Dom",
+        "start": 3.725,
+        "end": 3.876
+      },
+      {
+        "word": "Pedro",
+        "start": 3.876,
+        "end": 4.141
+      },
+      {
+        "word": "gritar",
+        "start": 4.141,
+        "end": 4.537
+      },
+      {
+        "word": "independência",
+        "start": 4.537,
+        "end": 5.329
+      },
+      {
+        "word": "o",
+        "start": 5.631,
+        "end": 5.688
+      },
+      {
+        "word": "Brasil",
+        "start": 5.688,
+        "end": 5.933
+      },
+      {
+        "word": "já",
+        "start": 5.933,
+        "end": 6.141
+      },
+      {
+        "word": "tinha",
+        "start": 6.141,
+        "end": 6.499
+      },
+      {
+        "word": "um",
+        "start": 6.499,
+        "end": 6.65
+      },
+      {
+        "word": "país",
+        "start": 6.65,
+        "end": 6.801
+      },
+      {
+        "word": "separado",
+        "start": 6.801,
+        "end": 7.254
+      },
+      {
+        "word": "no",
+        "start": 7.254,
+        "end": 7.386
+      },
+      {
+        "word": "mapa",
+        "start": 7.386,
+        "end": 7.65
+      },
+      {
+        "word": "e",
+        "start": 8.084,
+        "end": 8.159
+      },
+      {
+        "word": "ele",
+        "start": 8.159,
+        "end": 8.292
+      },
+      {
+        "word": "durou",
+        "start": 8.292,
+        "end": 8.537
+      },
+      {
+        "word": "setenta",
+        "start": 8.537,
+        "end": 8.757
+      },
+      {
+        "word": "e",
+        "start": 8.757,
+        "end": 8.977
+      },
+      {
+        "word": "cinco",
+        "start": 8.977,
+        "end": 9.197
+      },
+      {
+        "word": "dias",
+        "start": 9.197,
+        "end": 9.876
+      },
+      {
+        "word": "Imagine",
+        "start": 10.329,
+        "end": 10.612
+      },
+      {
+        "word": "pagar",
+        "start": 10.612,
+        "end": 10.99
+      },
+      {
+        "word": "cada",
+        "start": 10.99,
+        "end": 11.254
+      },
+      {
+        "word": "vez",
+        "start": 11.254,
+        "end": 11.48
+      },
+      {
+        "word": "mais",
+        "start": 11.48,
+        "end": 11.801
+      },
+      {
+        "word": "impostos",
+        "start": 11.801,
+        "end": 12.461
+      },
+      {
+        "word": "para",
+        "start": 12.461,
+        "end": 12.631
+      },
+      {
+        "word": "sustentar",
+        "start": 12.631,
+        "end": 13.065
+      },
+      {
+        "word": "uma",
+        "start": 13.065,
+        "end": 13.254
+      },
+      {
+        "word": "corte",
+        "start": 13.254,
+        "end": 13.537
+      },
+      {
+        "word": "a",
+        "start": 13.537,
+        "end": 13.688
+      },
+      {
+        "word": "dois",
+        "start": 13.688,
+        "end": 14.103
+      },
+      {
+        "word": "mil",
+        "start": 14.103,
+        "end": 14.235
+      },
+      {
+        "word": "quilômetros",
+        "start": 14.235,
+        "end": 14.801
+      },
+      {
+        "word": "enquanto",
+        "start": 14.801,
+        "end": 15.292
+      },
+      {
+        "word": "a",
+        "start": 15.292,
+        "end": 15.48
+      },
+      {
+        "word": "seca",
+        "start": 15.48,
+        "end": 15.839
+      },
+      {
+        "word": "castiga",
+        "start": 15.839,
+        "end": 16.348
+      },
+      {
+        "word": "a",
+        "start": 16.348,
+        "end": 16.518
+      },
+      {
+        "word": "sua",
+        "start": 16.518,
+        "end": 16.556
+      },
+      {
+        "word": "terra",
+        "start": 16.556,
+        "end": 16.895
+      },
+      {
+        "word": "Como",
+        "start": 17.235,
+        "end": 17.48
+      },
+      {
+        "word": "uma",
+        "start": 17.48,
+        "end": 17.707
+      },
+      {
+        "word": "revolta",
+        "start": 17.707,
+        "end": 18.197
+      },
+      {
+        "word": "em",
+        "start": 18.197,
+        "end": 18.292
+      },
+      {
+        "word": "Recife",
+        "start": 18.292,
+        "end": 18.725
+      },
+      {
+        "word": "desafiou",
+        "start": 18.725,
+        "end": 19.31
+      },
+      {
+        "word": "o",
+        "start": 19.31,
+        "end": 19.461
+      },
+      {
+        "word": "Império",
+        "start": 19.461,
+        "end": 19.707
+      },
+      {
+        "word": "português",
+        "start": 19.707,
+        "end": 20.31
+      },
+      {
+        "word": "A",
+        "start": 20.763,
+        "end": 20.933
+      },
+      {
+        "word": "resposta",
+        "start": 20.933,
+        "end": 21.216
+      },
+      {
+        "word": "começa",
+        "start": 21.216,
+        "end": 21.593
+      },
+      {
+        "word": "em",
+        "start": 21.593,
+        "end": 21.895
+      },
+      {
+        "word": "seis",
+        "start": 21.895,
+        "end": 22.122
+      },
+      {
+        "word": "de",
+        "start": 22.122,
+        "end": 22.329
+      },
+      {
+        "word": "março",
+        "start": 22.329,
+        "end": 22.669
+      },
+      {
+        "word": "de",
+        "start": 22.669,
+        "end": 22.82
+      },
+      {
+        "word": "1817",
+        "start": 22.82,
+        "end": 24.141
+      },
+      {
+        "word": "no",
+        "start": 24.575,
+        "end": 24.631
+      },
+      {
+        "word": "Recife",
+        "start": 24.631,
+        "end": 25.084
+      },
+      {
+        "word": "Quando",
+        "start": 25.084,
+        "end": 25.612
+      },
+      {
+        "word": "o",
+        "start": 25.612,
+        "end": 25.688
+      },
+      {
+        "word": "governador",
+        "start": 25.688,
+        "end": 26.103
+      },
+      {
+        "word": "português",
+        "start": 26.103,
+        "end": 26.669
+      },
+      {
+        "word": "mandou",
+        "start": 26.669,
+        "end": 26.952
+      },
+      {
+        "word": "prender",
+        "start": 26.952,
+        "end": 27.348
+      },
+      {
+        "word": "conspiradores",
+        "start": 27.348,
+        "end": 28.046
+      },
+      {
+        "word": "o",
+        "start": 28.348,
+        "end": 28.405
+      },
+      {
+        "word": "capitão",
+        "start": 28.405,
+        "end": 28.744
+      },
+      {
+        "word": "José",
+        "start": 28.744,
+        "end": 29.084
+      },
+      {
+        "word": "de",
+        "start": 29.084,
+        "end": 29.254
+      },
+      {
+        "word": "Barros",
+        "start": 29.254,
+        "end": 29.593
+      },
+      {
+        "word": "Lima",
+        "start": 29.593,
+        "end": 29.876
+      },
+      {
+        "word": "o",
+        "start": 30.103,
+        "end": 30.235
+      },
+      {
+        "word": "Leão",
+        "start": 30.235,
+        "end": 30.442
+      },
+      {
+        "word": "Coroado",
+        "start": 30.442,
+        "end": 30.952
+      },
+      {
+        "word": "reagiu",
+        "start": 31.292,
+        "end": 31.744
+      },
+      {
+        "word": "e",
+        "start": 31.744,
+        "end": 31.971
+      },
+      {
+        "word": "matou",
+        "start": 31.971,
+        "end": 32.367
+      },
+      {
+        "word": "o",
+        "start": 32.367,
+        "end": 32.518
+      },
+      {
+        "word": "comandante",
+        "start": 32.518,
+        "end": 32.876
+      },
+      {
+        "word": "da",
+        "start": 32.876,
+        "end": 33.027
+      },
+      {
+        "word": "ordem",
+        "start": 33.027,
+        "end": 33.405
+      },
+      {
+        "word": "Em",
+        "start": 33.744,
+        "end": 33.876
+      },
+      {
+        "word": "horas",
+        "start": 33.876,
+        "end": 34.103
+      },
+      {
+        "word": "militares",
+        "start": 34.48,
+        "end": 34.952
+      },
+      {
+        "word": "comerciantes",
+        "start": 35.235,
+        "end": 35.707
+      },
+      {
+        "word": "e",
+        "start": 35.707,
+        "end": 36.065
+      },
+      {
+        "word": "dezenas",
+        "start": 36.065,
+        "end": 36.556
+      },
+      {
+        "word": "de",
+        "start": 36.556,
+        "end": 36.707
+      },
+      {
+        "word": "padres",
+        "start": 36.707,
+        "end": 37.027
+      },
+      {
+        "word": "tomaram",
+        "start": 37.027,
+        "end": 37.556
+      },
+      {
+        "word": "o",
+        "start": 37.556,
+        "end": 37.688
+      },
+      {
+        "word": "poder",
+        "start": 37.688,
+        "end": 37.952
+      },
+      {
+        "word": "O",
+        "start": 38.348,
+        "end": 38.424
+      },
+      {
+        "word": "motim",
+        "start": 38.424,
+        "end": 38.669
+      },
+      {
+        "word": "de",
+        "start": 38.669,
+        "end": 38.801
+      },
+      {
+        "word": "quartel",
+        "start": 38.801,
+        "end": 39.216
+      },
+      {
+        "word": "virou",
+        "start": 39.216,
+        "end": 39.65
+      },
+      {
+        "word": "uma",
+        "start": 39.65,
+        "end": 39.839
+      },
+      {
+        "word": "república",
+        "start": 39.839,
+        "end": 40.367
+      },
+      {
+        "word": "independente",
+        "start": 40.367,
+        "end": 41.235
+      },
+      {
+        "word": "De",
+        "start": 41.688,
+        "end": 41.763
+      },
+      {
+        "word": "Recife",
+        "start": 41.763,
+        "end": 42.254
+      },
+      {
+        "word": "o",
+        "start": 42.499,
+        "end": 42.556
+      },
+      {
+        "word": "governo",
+        "start": 42.556,
+        "end": 42.858
+      },
+      {
+        "word": "liderado",
+        "start": 42.858,
+        "end": 43.386
+      },
+      {
+        "word": "por",
+        "start": 43.386,
+        "end": 43.593
+      },
+      {
+        "word": "Domingos",
+        "start": 43.593,
+        "end": 44.027
+      },
+      {
+        "word": "José",
+        "start": 44.027,
+        "end": 44.273
+      },
+      {
+        "word": "Martins",
+        "start": 44.273,
+        "end": 44.744
+      },
+      {
+        "word": "e",
+        "start": 44.744,
+        "end": 45.008
+      },
+      {
+        "word": "pelo",
+        "start": 45.008,
+        "end": 45.178
+      },
+      {
+        "word": "padre",
+        "start": 45.178,
+        "end": 45.499
+      },
+      {
+        "word": "João",
+        "start": 45.499,
+        "end": 45.725
+      },
+      {
+        "word": "Ribeiro",
+        "start": 45.725,
+        "end": 46.216
+      },
+      {
+        "word": "espalhou",
+        "start": 46.216,
+        "end": 46.858
+      },
+      {
+        "word": "a",
+        "start": 46.858,
+        "end": 47.046
+      },
+      {
+        "word": "faísca",
+        "start": 47.046,
+        "end": 47.424
+      },
+      {
+        "word": "pelo",
+        "start": 47.424,
+        "end": 47.631
+      },
+      {
+        "word": "Nordeste",
+        "start": 47.631,
+        "end": 48.122
+      },
+      {
+        "word": "Emissários",
+        "start": 48.122,
+        "end": 48.971
+      },
+      {
+        "word": "seguiram",
+        "start": 48.971,
+        "end": 49.348
+      },
+      {
+        "word": "para",
+        "start": 49.348,
+        "end": 49.537
+      },
+      {
+        "word": "a",
+        "start": 49.537,
+        "end": 49.537
+      },
+      {
+        "word": "Paraíba",
+        "start": 49.537,
+        "end": 50.084
+      },
+      {
+        "word": "e",
+        "start": 50.084,
+        "end": 50.197
+      },
+      {
+        "word": "o",
+        "start": 50.197,
+        "end": 50.273
+      },
+      {
+        "word": "Rio",
+        "start": 50.273,
+        "end": 50.329
+      },
+      {
+        "word": "Grande",
+        "start": 50.329,
+        "end": 50.575
+      },
+      {
+        "word": "do",
+        "start": 50.575,
+        "end": 50.763
+      },
+      {
+        "word": "Norte",
+        "start": 50.763,
+        "end": 51.159
+      },
+      {
+        "word": "alcançaram",
+        "start": 51.424,
+        "end": 51.839
+      },
+      {
+        "word": "o",
+        "start": 51.839,
+        "end": 52.046
+      },
+      {
+        "word": "Crato",
+        "start": 52.046,
+        "end": 52.31
+      },
+      {
+        "word": "no",
+        "start": 52.31,
+        "end": 52.461
+      },
+      {
+        "word": "Ceará",
+        "start": 52.461,
+        "end": 52.725
+      },
+      {
+        "word": "e",
+        "start": 52.725,
+        "end": 53.141
+      },
+      {
+        "word": "desceram",
+        "start": 53.141,
+        "end": 53.556
+      },
+      {
+        "word": "até",
+        "start": 53.556,
+        "end": 53.839
+      },
+      {
+        "word": "Alagoas",
+        "start": 53.839,
+        "end": 54.461
+      },
+      {
+        "word": "A",
+        "start": 54.763,
+        "end": 54.858
+      },
+      {
+        "word": "república",
+        "start": 54.858,
+        "end": 55.235
+      },
+      {
+        "word": "garantiu",
+        "start": 55.235,
+        "end": 55.688
+      },
+      {
+        "word": "liberdade",
+        "start": 55.688,
+        "end": 56.122
+      },
+      {
+        "word": "de",
+        "start": 56.122,
+        "end": 56.329
+      },
+      {
+        "word": "imprensa",
+        "start": 56.329,
+        "end": 56.82
+      },
+      {
+        "word": "e",
+        "start": 56.82,
+        "end": 57.084
+      },
+      {
+        "word": "pediu",
+        "start": 57.084,
+        "end": 57.329
+      },
+      {
+        "word": "ajuda",
+        "start": 57.329,
+        "end": 57.575
+      },
+      {
+        "word": "aos",
+        "start": 57.575,
+        "end": 57.839
+      },
+      {
+        "word": "Estados",
+        "start": 57.839,
+        "end": 58.046
+      },
+      {
+        "word": "Unidos",
+        "start": 58.046,
+        "end": 58.461
+      },
+      {
+        "word": "Mas",
+        "start": 58.933,
+        "end": 59.122
+      },
+      {
+        "word": "um",
+        "start": 59.122,
+        "end": 59.31
+      },
+      {
+        "word": "erro",
+        "start": 59.31,
+        "end": 59.461
+      },
+      {
+        "word": "fatal",
+        "start": 59.461,
+        "end": 59.971
+      },
+      {
+        "word": "colocou",
+        "start": 59.971,
+        "end": 60.556
+      },
+      {
+        "word": "tudo",
+        "start": 60.556,
+        "end": 60.971
+      },
+      {
+        "word": "em",
+        "start": 60.971,
+        "end": 61.159
+      },
+      {
+        "word": "risco",
+        "start": 61.159,
+        "end": 61.499
+      },
+      {
+        "word": "Mais",
+        "start": 61.971,
+        "end": 62.141
+      },
+      {
+        "word": "ao",
+        "start": 62.141,
+        "end": 62.292
+      },
+      {
+        "word": "sul",
+        "start": 62.292,
+        "end": 62.518
+      },
+      {
+        "word": "na",
+        "start": 62.763,
+        "end": 62.801
+      },
+      {
+        "word": "Bahia",
+        "start": 62.801,
+        "end": 63.197
+      },
+      {
+        "word": "o",
+        "start": 63.461,
+        "end": 63.537
+      },
+      {
+        "word": "Conde",
+        "start": 63.537,
+        "end": 63.801
+      },
+      {
+        "word": "dos",
+        "start": 63.801,
+        "end": 63.99
+      },
+      {
+        "word": "Arcos",
+        "start": 63.99,
+        "end": 64.348
+      },
+      {
+        "word": "fuzilou",
+        "start": 64.348,
+        "end": 64.876
+      },
+      {
+        "word": "o",
+        "start": 64.876,
+        "end": 65.065
+      },
+      {
+        "word": "emissário",
+        "start": 65.065,
+        "end": 65.424
+      },
+      {
+        "word": "Padre",
+        "start": 65.424,
+        "end": 65.763
+      },
+      {
+        "word": "Roma",
+        "start": 65.763,
+        "end": 66.027
+      },
+      {
+        "word": "assim",
+        "start": 66.027,
+        "end": 66.575
+      },
+      {
+        "word": "que",
+        "start": 66.575,
+        "end": 66.744
+      },
+      {
+        "word": "ele",
+        "start": 66.744,
+        "end": 66.839
+      },
+      {
+        "word": "desembarcou",
+        "start": 66.839,
+        "end": 67.348
+      },
+      {
+        "word": "em",
+        "start": 67.348,
+        "end": 67.499
+      },
+      {
+        "word": "Salvador",
+        "start": 67.499,
+        "end": 67.782
+      },
+      {
+        "word": "Sem",
+        "start": 68.254,
+        "end": 68.386
+      },
+      {
+        "word": "perder",
+        "start": 68.386,
+        "end": 68.612
+      },
+      {
+        "word": "tempo",
+        "start": 68.612,
+        "end": 69.065
+      },
+      {
+        "word": "enviou",
+        "start": 69.273,
+        "end": 69.518
+      },
+      {
+        "word": "navios",
+        "start": 69.518,
+        "end": 69.895
+      },
+      {
+        "word": "de",
+        "start": 69.895,
+        "end": 70.027
+      },
+      {
+        "word": "guerra",
+        "start": 70.027,
+        "end": 70.254
+      },
+      {
+        "word": "para",
+        "start": 70.254,
+        "end": 70.537
+      },
+      {
+        "word": "bloquear",
+        "start": 70.537,
+        "end": 70.99
+      },
+      {
+        "word": "o",
+        "start": 70.99,
+        "end": 71.122
+      },
+      {
+        "word": "porto",
+        "start": 71.122,
+        "end": 71.405
+      },
+      {
+        "word": "do",
+        "start": 71.405,
+        "end": 71.499
+      },
+      {
+        "word": "Recife",
+        "start": 71.499,
+        "end": 71.971
+      },
+      {
+        "word": "e",
+        "start": 71.971,
+        "end": 72.235
+      },
+      {
+        "word": "tropas",
+        "start": 72.235,
+        "end": 72.669
+      },
+      {
+        "word": "por",
+        "start": 72.669,
+        "end": 72.876
+      },
+      {
+        "word": "terra",
+        "start": 72.876,
+        "end": 73.141
+      },
+      {
+        "word": "rumo",
+        "start": 73.141,
+        "end": 73.537
+      },
+      {
+        "word": "ao",
+        "start": 73.537,
+        "end": 73.631
+      },
+      {
+        "word": "norte",
+        "start": 73.631,
+        "end": 73.971
+      },
+      {
+        "word": "No",
+        "start": 73.971,
+        "end": 74.48
+      },
+      {
+        "word": "Rio",
+        "start": 74.48,
+        "end": 74.612
+      },
+      {
+        "word": "de",
+        "start": 74.612,
+        "end": 74.744
+      },
+      {
+        "word": "Janeiro",
+        "start": 74.744,
+        "end": 75.103
+      },
+      {
+        "word": "a",
+        "start": 75.386,
+        "end": 75.48
+      },
+      {
+        "word": "Corte",
+        "start": 75.48,
+        "end": 75.82
+      },
+      {
+        "word": "de",
+        "start": 75.82,
+        "end": 75.933
+      },
+      {
+        "word": "Dom",
+        "start": 75.933,
+        "end": 76.103
+      },
+      {
+        "word": "João",
+        "start": 76.103,
+        "end": 76.292
+      },
+      {
+        "word": "Sexto",
+        "start": 76.292,
+        "end": 76.556
+      },
+      {
+        "word": "mandou",
+        "start": 76.556,
+        "end": 76.99
+      },
+      {
+        "word": "reforços",
+        "start": 76.99,
+        "end": 77.612
+      },
+      {
+        "word": "para",
+        "start": 77.612,
+        "end": 77.839
+      },
+      {
+        "word": "esmagar",
+        "start": 77.839,
+        "end": 78.273
+      },
+      {
+        "word": "o",
+        "start": 78.273,
+        "end": 78.442
+      },
+      {
+        "word": "exemplo",
+        "start": 78.442,
+        "end": 78.82
+      },
+      {
+        "word": "antes",
+        "start": 78.82,
+        "end": 79.254
+      },
+      {
+        "word": "que",
+        "start": 79.254,
+        "end": 79.442
+      },
+      {
+        "word": "crescesse",
+        "start": 79.442,
+        "end": 79.99
+      },
+      {
+        "word": "Cercada",
+        "start": 80.348,
+        "end": 80.612
+      },
+      {
+        "word": "por",
+        "start": 80.612,
+        "end": 80.876
+      },
+      {
+        "word": "mar",
+        "start": 80.876,
+        "end": 81.141
+      },
+      {
+        "word": "e",
+        "start": 81.141,
+        "end": 81.329
+      },
+      {
+        "word": "terra",
+        "start": 81.329,
+        "end": 81.575
+      },
+      {
+        "word": "a",
+        "start": 81.876,
+        "end": 81.971
+      },
+      {
+        "word": "jovem",
+        "start": 81.971,
+        "end": 82.235
+      },
+      {
+        "word": "república",
+        "start": 82.235,
+        "end": 82.688
+      },
+      {
+        "word": "ficou",
+        "start": 82.688,
+        "end": 82.971
+      },
+      {
+        "word": "sem",
+        "start": 82.971,
+        "end": 83.197
+      },
+      {
+        "word": "comida",
+        "start": 83.197,
+        "end": 83.556
+      },
+      {
+        "word": "pólvora",
+        "start": 83.933,
+        "end": 84.31
+      },
+      {
+        "word": "nem",
+        "start": 84.612,
+        "end": 84.688
+      },
+      {
+        "word": "apoio",
+        "start": 84.688,
+        "end": 85.027
+      },
+      {
+        "word": "externo",
+        "start": 85.027,
+        "end": 85.518
+      },
+      {
+        "word": "Divididos",
+        "start": 85.858,
+        "end": 86.273
+      },
+      {
+        "word": "entre",
+        "start": 86.273,
+        "end": 86.537
+      },
+      {
+        "word": "proprietários",
+        "start": 86.537,
+        "end": 87.197
+      },
+      {
+        "word": "temerosos",
+        "start": 87.197,
+        "end": 87.725
+      },
+      {
+        "word": "de",
+        "start": 87.725,
+        "end": 87.99
+      },
+      {
+        "word": "perder",
+        "start": 87.99,
+        "end": 88.273
+      },
+      {
+        "word": "escravizados",
+        "start": 88.273,
+        "end": 89.027
+      },
+      {
+        "word": "e",
+        "start": 89.027,
+        "end": 89.292
+      },
+      {
+        "word": "radicais",
+        "start": 89.292,
+        "end": 89.763
+      },
+      {
+        "word": "que",
+        "start": 89.763,
+        "end": 89.971
+      },
+      {
+        "word": "queriam",
+        "start": 89.971,
+        "end": 90.235
+      },
+      {
+        "word": "lutar",
+        "start": 90.235,
+        "end": 90.537
+      },
+      {
+        "word": "até",
+        "start": 90.537,
+        "end": 90.801
+      },
+      {
+        "word": "o",
+        "start": 90.801,
+        "end": 90.933
+      },
+      {
+        "word": "fim",
+        "start": 90.933,
+        "end": 91.235
+      },
+      {
+        "word": "os",
+        "start": 91.461,
+        "end": 91.575
+      },
+      {
+        "word": "rebeldes",
+        "start": 91.575,
+        "end": 91.971
+      },
+      {
+        "word": "viram",
+        "start": 91.971,
+        "end": 92.254
+      },
+      {
+        "word": "as",
+        "start": 92.254,
+        "end": 92.405
+      },
+      {
+        "word": "forças",
+        "start": 92.405,
+        "end": 92.725
+      },
+      {
+        "word": "reais",
+        "start": 92.725,
+        "end": 93.008
+      },
+      {
+        "word": "tomarem",
+        "start": 93.008,
+        "end": 93.518
+      },
+      {
+        "word": "Recife",
+        "start": 93.518,
+        "end": 94.065
+      },
+      {
+        "word": "em",
+        "start": 94.065,
+        "end": 94.292
+      },
+      {
+        "word": "vinte",
+        "start": 94.292,
+        "end": 94.631
+      },
+      {
+        "word": "de",
+        "start": 94.631,
+        "end": 94.839
+      },
+      {
+        "word": "maio",
+        "start": 94.839,
+        "end": 95.122
+      },
+      {
+        "word": "de",
+        "start": 95.122,
+        "end": 95.254
+      },
+      {
+        "word": "1817",
+        "start": 95.254,
+        "end": 96.575
+      },
+      {
+        "word": "Mas",
+        "start": 97.141,
+        "end": 97.254
+      },
+      {
+        "word": "a",
+        "start": 97.254,
+        "end": 97.348
+      },
+      {
+        "word": "derrota",
+        "start": 97.348,
+        "end": 97.612
+      },
+      {
+        "word": "militar",
+        "start": 97.612,
+        "end": 97.876
+      },
+      {
+        "word": "não",
+        "start": 97.876,
+        "end": 98.386
+      },
+      {
+        "word": "apagou",
+        "start": 98.386,
+        "end": 98.858
+      },
+      {
+        "word": "o",
+        "start": 98.858,
+        "end": 98.858
+      },
+      {
+        "word": "que",
+        "start": 98.858,
+        "end": 99.046
+      },
+      {
+        "word": "aqueles",
+        "start": 99.046,
+        "end": 99.329
+      },
+      {
+        "word": "dias",
+        "start": 99.329,
+        "end": 99.518
+      },
+      {
+        "word": "provaram",
+        "start": 99.518,
+        "end": 100.065
+      },
+      {
+        "word": "A",
+        "start": 100.065,
+        "end": 100.48
+      },
+      {
+        "word": "repressão",
+        "start": 100.48,
+        "end": 100.952
+      },
+      {
+        "word": "executou",
+        "start": 100.952,
+        "end": 101.499
+      },
+      {
+        "word": "Domingos",
+        "start": 101.499,
+        "end": 101.952
+      },
+      {
+        "word": "José",
+        "start": 101.952,
+        "end": 102.178
+      },
+      {
+        "word": "Martins",
+        "start": 102.178,
+        "end": 102.631
+      },
+      {
+        "word": "Padre",
+        "start": 103.008,
+        "end": 103.216
+      },
+      {
+        "word": "Miguelinho",
+        "start": 103.216,
+        "end": 103.688
+      },
+      {
+        "word": "e",
+        "start": 103.688,
+        "end": 103.952
+      },
+      {
+        "word": "dezenas",
+        "start": 103.952,
+        "end": 104.461
+      },
+      {
+        "word": "de",
+        "start": 104.461,
+        "end": 104.593
+      },
+      {
+        "word": "líderes",
+        "start": 104.593,
+        "end": 105.141
+      },
+      {
+        "word": "enquanto",
+        "start": 105.254,
+        "end": 105.499
+      },
+      {
+        "word": "Frei",
+        "start": 105.499,
+        "end": 105.886
+      },
+      {
+        "word": "Caneca",
+        "start": 105.886,
+        "end": 106.273
+      },
+      {
+        "word": "sobrevivia",
+        "start": 106.273,
+        "end": 106.952
+      },
+      {
+        "word": "na",
+        "start": 106.952,
+        "end": 107.046
+      },
+      {
+        "word": "prisão",
+        "start": 107.046,
+        "end": 107.461
+      },
+      {
+        "word": "para",
+        "start": 107.461,
+        "end": 107.707
+      },
+      {
+        "word": "lutar",
+        "start": 107.707,
+        "end": 108.103
+      },
+      {
+        "word": "outra",
+        "start": 108.103,
+        "end": 108.348
+      },
+      {
+        "word": "vez",
+        "start": 108.348,
+        "end": 108.631
+      },
+      {
+        "word": "Pela",
+        "start": 109.084,
+        "end": 109.216
+      },
+      {
+        "word": "primeira",
+        "start": 109.216,
+        "end": 109.593
+      },
+      {
+        "word": "vez",
+        "start": 109.593,
+        "end": 110.141
+      },
+      {
+        "word": "brasileiros",
+        "start": 110.424,
+        "end": 110.839
+      },
+      {
+        "word": "tinham",
+        "start": 110.839,
+        "end": 111.122
+      },
+      {
+        "word": "derrubado",
+        "start": 111.122,
+        "end": 111.688
+      },
+      {
+        "word": "o",
+        "start": 111.688,
+        "end": 111.858
+      },
+      {
+        "word": "governo",
+        "start": 111.858,
+        "end": 112.141
+      },
+      {
+        "word": "colonial",
+        "start": 112.141,
+        "end": 112.65
+      },
+      {
+        "word": "desenhado",
+        "start": 113.046,
+        "end": 113.405
+      },
+      {
+        "word": "uma",
+        "start": 113.405,
+        "end": 113.537
+      },
+      {
+        "word": "bandeira",
+        "start": 113.537,
+        "end": 114.027
+      },
+      {
+        "word": "e",
+        "start": 114.027,
+        "end": 114.273
+      },
+      {
+        "word": "governado",
+        "start": 114.273,
+        "end": 114.763
+      },
+      {
+        "word": "por",
+        "start": 114.763,
+        "end": 115.027
+      },
+      {
+        "word": "conta",
+        "start": 115.027,
+        "end": 115.292
+      },
+      {
+        "word": "própria",
+        "start": 115.292,
+        "end": 115.707
+      },
+      {
+        "word": "O",
+        "start": 116.103,
+        "end": 116.197
+      },
+      {
+        "word": "medo",
+        "start": 116.197,
+        "end": 116.405
+      },
+      {
+        "word": "de",
+        "start": 116.405,
+        "end": 116.612
+      },
+      {
+        "word": "Lisboa",
+        "start": 116.612,
+        "end": 117.065
+      },
+      {
+        "word": "só",
+        "start": 117.065,
+        "end": 117.367
+      },
+      {
+        "word": "confirmou",
+        "start": 117.367,
+        "end": 117.933
+      },
+      {
+        "word": "a",
+        "start": 117.933,
+        "end": 118.065
+      },
+      {
+        "word": "força",
+        "start": 118.065,
+        "end": 118.461
+      },
+      {
+        "word": "daquela",
+        "start": 118.461,
+        "end": 118.801
+      },
+      {
+        "word": "ideia",
+        "start": 118.801,
+        "end": 119.103
+      },
+      {
+        "word": "A",
+        "start": 119.556,
+        "end": 119.65
+      },
+      {
+        "word": "Revolução",
+        "start": 119.65,
+        "end": 120.084
+      },
+      {
+        "word": "Pernambucana",
+        "start": 120.084,
+        "end": 120.744
+      },
+      {
+        "word": "foi",
+        "start": 120.744,
+        "end": 120.971
+      },
+      {
+        "word": "a",
+        "start": 120.971,
+        "end": 121.046
+      },
+      {
+        "word": "resposta",
+        "start": 121.046,
+        "end": 121.329
+      },
+      {
+        "word": "mais",
+        "start": 121.329,
+        "end": 121.782
+      },
+      {
+        "word": "ousada",
+        "start": 121.782,
+        "end": 122.348
+      },
+      {
+        "word": "do",
+        "start": 122.348,
+        "end": 122.461
+      },
+      {
+        "word": "Brasil",
+        "start": 122.461,
+        "end": 122.744
+      },
+      {
+        "word": "colonial",
+        "start": 122.744,
+        "end": 123.254
+      },
+      {
+        "word": "sufocada",
+        "start": 123.254,
+        "end": 124.141
+      },
+      {
+        "word": "pelas",
+        "start": 124.141,
+        "end": 124.48
+      },
+      {
+        "word": "armas",
+        "start": 124.48,
+        "end": 124.725
+      },
+      {
+        "word": "em",
+        "start": 124.725,
+        "end": 124.933
+      },
+      {
+        "word": "1817",
+        "start": 124.933,
+        "end": 126.178
+      },
+      {
+        "word": "ela",
+        "start": 126.65,
+        "end": 126.744
+      },
+      {
+        "word": "abriu",
+        "start": 126.744,
+        "end": 126.99
+      },
+      {
+        "word": "caminho",
+        "start": 126.99,
+        "end": 127.273
+      },
+      {
+        "word": "para",
+        "start": 127.273,
+        "end": 127.575
+      },
+      {
+        "word": "a",
+        "start": 127.575,
+        "end": 127.669
+      },
+      {
+        "word": "independência",
+        "start": 127.669,
+        "end": 128.329
+      },
+      {
+        "word": "e",
+        "start": 128.329,
+        "end": 128.537
+      },
+      {
+        "word": "inspirou",
+        "start": 128.537,
+        "end": 128.952
+      },
+      {
+        "word": "o",
+        "start": 128.952,
+        "end": 129.065
+      },
+      {
+        "word": "sonho",
+        "start": 129.065,
+        "end": 129.367
+      },
+      {
+        "word": "republicano",
+        "start": 129.367,
+        "end": 129.99
+      },
+      {
+        "word": "que",
+        "start": 129.99,
+        "end": 130.159
+      },
+      {
+        "word": "venceu",
+        "start": 130.159,
+        "end": 130.48
+      },
+      {
+        "word": "décadas",
+        "start": 130.48,
+        "end": 130.99
+      },
+      {
+        "word": "depois",
+        "start": 130.99,
+        "end": 131.367
+      },
+      {
+        "word": "deixando",
+        "start": 131.763,
+        "end": 132.084
+      },
+      {
+        "word": "sua",
+        "start": 132.084,
+        "end": 132.254
+      },
+      {
+        "word": "bandeira",
+        "start": 132.254,
+        "end": 132.612
+      },
+      {
+        "word": "viva",
+        "start": 132.612,
+        "end": 132.848
+      },
+      {
+        "word": "em",
+        "start": 132.848,
+        "end": 133.084
+      },
+      {
+        "word": "Pernambuco",
+        "start": 133.084,
+        "end": 133.782
+      },
+      {
+        "word": "até",
+        "start": 133.782,
+        "end": 133.914
+      },
+      {
+        "word": "hoje",
+        "start": 133.914,
+        "end": 134.499
+      },
+      {
+        "word": "Pouca",
+        "start": 134.876,
+        "end": 135.103
+      },
+      {
+        "word": "gente",
+        "start": 135.216,
+        "end": 135.273
+      },
+      {
+        "word": "lembra",
+        "start": 135.273,
+        "end": 135.688
+      },
+      {
+        "word": "que",
+        "start": 135.688,
+        "end": 135.839
+      },
+      {
+        "word": "a",
+        "start": 135.839,
+        "end": 135.895
+      },
+      {
+        "word": "primeira",
+        "start": 135.895,
+        "end": 136.178
+      },
+      {
+        "word": "república",
+        "start": 136.178,
+        "end": 136.763
+      },
+      {
+        "word": "do",
+        "start": 136.763,
+        "end": 136.933
+      },
+      {
+        "word": "país",
+        "start": 136.933,
+        "end": 137.216
+      },
+      {
+        "word": "nasceu",
+        "start": 137.216,
+        "end": 137.895
+      },
+      {
+        "word": "no",
+        "start": 137.895,
+        "end": 138.027
+      },
+      {
+        "word": "Nordeste",
+        "start": 138.027,
+        "end": 138.537
+      },
+      {
+        "word": "Siga",
+        "start": 139.008,
+        "end": 139.197
+      },
+      {
+        "word": "o",
+        "start": 139.197,
+        "end": 139.273
+      },
+      {
+        "word": "canal",
+        "start": 139.273,
+        "end": 139.518
+      },
+      {
+        "word": "para",
+        "start": 139.518,
+        "end": 139.763
+      },
+      {
+        "word": "mais",
+        "start": 139.763,
+        "end": 140.103
+      },
+      {
+        "word": "grandes",
+        "start": 140.103,
+        "end": 140.461
+      },
+      {
+        "word": "guerras",
+        "start": 140.461,
+        "end": 140.876
+      },
+      {
+        "word": "explicadas",
+        "start": 140.876,
+        "end": 141.442
+      },
+      {
+        "word": "no",
+        "start": 141.442,
+        "end": 141.593
+      },
+      {
+        "word": "mapa",
+        "start": 141.593,
+        "end": 141.858
+      }
+    ],
+    "segmentBounds": [
+      {
+        "id": "cap1_gancho",
+        "start": 0.65,
+        "speechStart": 0.65,
+        "speechEnd": 20.31,
+        "end": 20.45
+      },
+      {
+        "id": "cap2_virada",
+        "start": 20.683,
+        "speechStart": 20.763,
+        "speechEnd": 41.235,
+        "end": 41.375
+      },
+      {
+        "id": "cap3_expansao_nordeste",
+        "start": 41.608,
+        "speechStart": 41.688,
+        "speechEnd": 61.499,
+        "end": 61.639
+      },
+      {
+        "id": "cap4_salvador_bloqueio",
+        "start": 61.891,
+        "speechStart": 61.971,
+        "speechEnd": 79.99,
+        "end": 80.13
+      },
+      {
+        "id": "cap5_cerco_queda",
+        "start": 80.268,
+        "speechStart": 80.348,
+        "speechEnd": 100.065,
+        "end": 100.205
+      },
+      {
+        "id": "cap6_impacto",
+        "start": 100.205,
+        "speechStart": 100.065,
+        "speechEnd": 119.103,
+        "end": 119.243
+      },
+      {
+        "id": "cap7_conclusao",
+        "start": 119.476,
+        "speechStart": 119.556,
+        "speechEnd": 141.858,
+        "end": 142.087
+      }
+    ]
+  },
+  "assets": {
+    "portraitCutout": "assets/domingos_martins_cutout.png",
+    "portraitScale": 0.78,
+    "documentStamp": "PROCLAMAÇÃO · 1817",
+    "documentTitle": "Governo Provisório de Pernambuco",
+    "documentExcerpt": "Todos são irmãos e iguais perante a lei; nasce uma República independente da Coroa portuguesa.",
+    "documentMeta": "Recife · 6 de março de 1817"
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 20.55,
+      "atlasHeader": "ATLAS DO NORDESTE · 1817",
+      "regionLabel": "RECIFE · PERNAMBUCO",
+      "coordinates": "08°03′S · 34°52′O",
+      "bigYear": "1817",
+      "yearAppearAt": 0.8,
+      "caption": "Primeira república independente declarada no Brasil",
+      "callouts": [
+        {
+          "kicker": "75 DIAS NO MAPA",
+          "headline": "5 ANOS ANTES DE 1822",
+          "sub": "República proclamada em Pernambuco",
+          "style": "note",
+          "at": "cap1_gancho",
+          "phase": [
+            0.45,
+            0.94
+          ],
+          "x": 430,
+          "y": 395,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "start": 20.55,
+      "end": 41.55,
+      "initialTag": "O QUE PARECIA",
+      "initialName": "MOTIM DE QUARTEL",
+      "finalName": "REPÚBLICA DE 1817",
+      "transformAt": 39.22,
+      "highlightAt": 39.84,
+      "roleTag": "DOMINGOS JOSÉ MARTINS · LÍDER DA REVOLUÇÃO"
+    },
+    "act3": {
+      "start": 41.55,
+      "end": 145.24,
+      "mapHeader": "TEATRO DO NORDESTE · 1817",
+      "mapTitle": "A REVOLUÇÃO PERNAMBUCANA",
+      "legendAttacker": "Coroa (Bahia e Rio)",
+      "legendTerritory": "República de 1817",
+      "legendRoutes": "Tropas e bloqueio",
+      "legendDashed": "Emissários e EUA",
+      "endCardAt": 134.8,
+      "holdSeconds": 2.6,
+      "finalTitle": "SEMENTE DA REPÚBLICA",
+      "finalSubtitle": "75 dias em 1817 · Bandeira viva até hoje",
+      "endDocStamp": "LEGADO · 1817",
+      "endDocTitle": "A Revolução dos Padres",
+      "endDocExcerpt": "Sufocada em maio de 1817, a república pernambucana antecipou a independência e deu ao estado sua bandeira atual.",
+      "endDocMeta": "Recife · Março a Maio de 1817",
+      "yearStart": 1817,
+      "yearEnd": 1817,
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "MAR–ABR 1817",
+          "headline": "EXPANSÃO NO NORDESTE",
+          "sub": "Adesão na Paraíba, RN, Crato e Alagoas",
+          "at": "cap3_expansao_nordeste",
+          "phase": [
+            0.22,
+            0.65
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        },
+        {
+          "style": "note",
+          "kicker": "MISSÃO DIPLOMÁTICA",
+          "headline": "CRUZ CABUGÁ NOS EUA",
+          "sub": "Busca por armas e reconhecimento externo",
+          "at": "cap3_expansao_nordeste",
+          "phase": [
+            0.68,
+            0.98
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        },
+        {
+          "style": "note",
+          "kicker": "29 MAR 1817 · SALVADOR",
+          "headline": "BLOQUEIO DA BAHIA",
+          "sub": "Conde dos Arcos fuzila Padre Roma e cerca o porto",
+          "at": "cap4_salvador_bloqueio",
+          "phase": [
+            0.28,
+            0.92
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        },
+        {
+          "style": "note",
+          "kicker": "20 MAI 1817",
+          "headline": "QUEDA DO RECIFE",
+          "sub": "Cerco por mar e terra fecha os 75 dias",
+          "at": "cap5_cerco_queda",
+          "phase": [
+            0.42,
+            0.95
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        },
+        {
+          "style": "stat",
+          "kicker": "SALDO HISTÓRICO",
+          "headline": "75 DIAS DE REPÚBLICA",
+          "sub": "Líderes executados · Frei Caneca preso na Bahia",
+          "at": "cap6_impacto",
+          "phase": [
+            0.12,
+            0.9
+          ],
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        },
+        {
+          "style": "note",
+          "kicker": "HERANÇA DE 1817",
+          "headline": "PRIMEIRO GRITO LIVRE",
+          "sub": "Bandeira criada na revolta é oficial até hoje",
+          "at": "cap7_conclusao",
+          "phase": [
+            0.28,
+            0.62
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        }
+      ]
+    }
+  },
+  "map": {
+    "dataFile": "maps_world.js",
+    "projection": {
+      "minLon": -50,
+      "maxLon": -29,
+      "minLat": -26,
+      "maxLat": -1
+    },
+    "focusPoint": {
+      "lon": -34.88,
+      "lat": -8.05
+    },
+    "camera": {
+      "startLon": -34.5,
+      "startLat": -8.2,
+      "startZoom": 3.2,
+      "focusZoom": 2.1,
+      "act3StartLon": -35.8,
+      "act3StartLat": -8.2,
+      "act3StartZoom": 1.45,
+      "endLon": -38.5,
+      "endLat": -13.0,
+      "endZoom": 0.72
+    },
+    "geoJourney": [
+      "Recife (Pernambuco)",
+      "Paraíba e Rio Grande do Norte",
+      "Crato (Sul do Ceará)",
+      "Alagoas",
+      "Missão diplomática aos EUA",
+      "Salvador (Bahia)",
+      "Corte no Rio de Janeiro",
+      "Bloqueio e cerco sobre Recife",
+      "Legado republicano no Nordeste"
+    ],
+    "mountainBelts": [
+      {
+        "lon": -37.2,
+        "lat": -7.8,
+        "rx": 65,
+        "ry": 14,
+        "rot": 0.25,
+        "label": "Planalto da Borborema"
+      },
+      {
+        "lon": -41.5,
+        "lat": -12.5,
+        "rx": 75,
+        "ry": 16,
+        "rot": -0.35,
+        "label": "Chapada Diamantina"
+      },
+      {
+        "lon": -43.5,
+        "lat": -19.5,
+        "rx": 80,
+        "ry": 16,
+        "rot": -0.2,
+        "label": "Serra do Espinhaço"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "OCEANO ATLÂNTICO",
+        "lon": -32.2,
+        "lat": -14.5,
+        "size": 18,
+        "italic": true
+      },
+      {
+        "text": "Rio São Francisco",
+        "lon": -42.5,
+        "lat": -9.8,
+        "size": 13,
+        "italic": true
+      },
+      {
+        "text": "PERNAMBUCO",
+        "lon": -37.8,
+        "lat": -8.3,
+        "size": 15,
+        "italic": false
+      },
+      {
+        "text": "BAHIA",
+        "lon": -41.2,
+        "lat": -13.0,
+        "size": 15,
+        "italic": false
+      },
+      {
+        "text": "CEARÁ",
+        "lon": -39.5,
+        "lat": -5.5,
+        "size": 14,
+        "italic": false
+      },
+      {
+        "text": "RIO DE JANEIRO",
+        "lon": -43.0,
+        "lat": -21.8,
+        "size": 14,
+        "italic": false
+      }
+    ],
+    "homelandPolygon": [
+      [
+        -34.86,
+        -7.53
+      ],
+      [
+        -34.88,
+        -7.75
+      ],
+      [
+        -34.83,
+        -7.97
+      ],
+      [
+        -34.97,
+        -8.41
+      ],
+      [
+        -35.16,
+        -8.93
+      ],
+      [
+        -36.2,
+        -9.15
+      ],
+      [
+        -37.6,
+        -9.0
+      ],
+      [
+        -38.8,
+        -9.35
+      ],
+      [
+        -40.5,
+        -9.4
+      ],
+      [
+        -41.3,
+        -8.7
+      ],
+      [
+        -40.9,
+        -7.6
+      ],
+      [
+        -39.0,
+        -7.5
+      ],
+      [
+        -37.5,
+        -7.6
+      ],
+      [
+        -36.2,
+        -7.5
+      ]
+    ],
+    "territories": [
+      {
+        "id": "t_pernambuco",
+        "label": "Pernambuco (República de 1817)",
+        "year": "1817",
+        "role": "attacked",
+        "revealDir": "west",
+        "polygon": [
+          [
+            -34.86,
+            -7.53
+          ],
+          [
+            -34.88,
+            -7.75
+          ],
+          [
+            -34.83,
+            -7.97
+          ],
+          [
+            -34.97,
+            -8.41
+          ],
+          [
+            -35.16,
+            -8.93
+          ],
+          [
+            -36.2,
+            -9.15
+          ],
+          [
+            -37.6,
+            -9.0
+          ],
+          [
+            -38.8,
+            -9.35
+          ],
+          [
+            -40.5,
+            -9.4
+          ],
+          [
+            -41.3,
+            -8.7
+          ],
+          [
+            -40.9,
+            -7.6
+          ],
+          [
+            -39.0,
+            -7.5
+          ],
+          [
+            -37.5,
+            -7.6
+          ],
+          [
+            -36.2,
+            -7.5
+          ]
+        ],
+        "at": "cap2_virada",
+        "phase": [
+          0.45,
+          0.9
+        ]
+      },
+      {
+        "id": "t_pb_rn",
+        "label": "Paraíba e Rio Grande do Norte",
+        "year": "1817",
+        "role": "attacked",
+        "revealDir": "north",
+        "polygon": [
+          [
+            -37.17,
+            -4.91
+          ],
+          [
+            -36.95,
+            -4.94
+          ],
+          [
+            -36.75,
+            -5.05
+          ],
+          [
+            -36.59,
+            -5.1
+          ],
+          [
+            -36.39,
+            -5.08
+          ],
+          [
+            -36.16,
+            -5.09
+          ],
+          [
+            -35.98,
+            -5.05
+          ],
+          [
+            -35.55,
+            -5.13
+          ],
+          [
+            -35.39,
+            -5.25
+          ],
+          [
+            -35.24,
+            -5.57
+          ],
+          [
+            -35.14,
+            -5.92
+          ],
+          [
+            -35.1,
+            -6.19
+          ],
+          [
+            -34.99,
+            -6.39
+          ],
+          [
+            -34.93,
+            -6.79
+          ],
+          [
+            -34.88,
+            -7.0
+          ],
+          [
+            -34.81,
+            -7.29
+          ],
+          [
+            -34.86,
+            -7.53
+          ],
+          [
+            -36.2,
+            -7.5
+          ],
+          [
+            -37.5,
+            -7.6
+          ],
+          [
+            -38.6,
+            -7.5
+          ],
+          [
+            -38.6,
+            -6.5
+          ],
+          [
+            -38.0,
+            -5.7
+          ],
+          [
+            -37.3,
+            -5.2
+          ]
+        ],
+        "at": "cap3_expansao_nordeste",
+        "phase": [
+          0.22,
+          0.55
+        ]
+      },
+      {
+        "id": "t_ceara_crato",
+        "label": "Crato (Sul do Ceará)",
+        "year": "1817",
+        "role": "allied",
+        "revealDir": "west",
+        "polygon": [
+          [
+            -40.9,
+            -7.6
+          ],
+          [
+            -39.0,
+            -7.5
+          ],
+          [
+            -38.6,
+            -7.5
+          ],
+          [
+            -38.6,
+            -6.5
+          ],
+          [
+            -39.5,
+            -6.1
+          ],
+          [
+            -40.6,
+            -6.3
+          ],
+          [
+            -41.1,
+            -7.0
+          ]
+        ],
+        "at": "cap3_expansao_nordeste",
+        "phase": [
+          0.35,
+          0.65
+        ]
+      },
+      {
+        "id": "t_alagoas",
+        "label": "Alagoas",
+        "year": "1817",
+        "role": "attacked",
+        "revealDir": "south",
+        "polygon": [
+          [
+            -35.16,
+            -8.93
+          ],
+          [
+            -35.34,
+            -9.23
+          ],
+          [
+            -35.6,
+            -9.54
+          ],
+          [
+            -35.76,
+            -9.7
+          ],
+          [
+            -35.89,
+            -9.85
+          ],
+          [
+            -36.05,
+            -10.08
+          ],
+          [
+            -36.22,
+            -10.23
+          ],
+          [
+            -36.4,
+            -10.48
+          ],
+          [
+            -37.4,
+            -9.9
+          ],
+          [
+            -38.0,
+            -9.4
+          ],
+          [
+            -37.6,
+            -9.0
+          ],
+          [
+            -36.2,
+            -9.15
+          ]
+        ],
+        "at": "cap3_expansao_nordeste",
+        "phase": [
+          0.45,
+          0.72
+        ]
+      },
+      {
+        "id": "t_bahia_coroa",
+        "label": "Bahia (Base da Coroa)",
+        "year": "1817",
+        "role": "attacker",
+        "revealDir": "fade",
+        "polygon": [
+          [
+            -36.4,
+            -10.48
+          ],
+          [
+            -36.64,
+            -10.59
+          ],
+          [
+            -36.94,
+            -10.82
+          ],
+          [
+            -37.09,
+            -11.05
+          ],
+          [
+            -37.32,
+            -11.38
+          ],
+          [
+            -37.32,
+            -11.22
+          ],
+          [
+            -37.44,
+            -11.39
+          ],
+          [
+            -37.47,
+            -11.65
+          ],
+          [
+            -37.69,
+            -12.1
+          ],
+          [
+            -37.96,
+            -12.48
+          ],
+          [
+            -38.24,
+            -12.84
+          ],
+          [
+            -38.4,
+            -12.97
+          ],
+          [
+            -38.52,
+            -12.76
+          ],
+          [
+            -38.65,
+            -12.64
+          ],
+          [
+            -38.79,
+            -12.78
+          ],
+          [
+            -38.83,
+            -13.03
+          ],
+          [
+            -38.96,
+            -13.27
+          ],
+          [
+            -39.07,
+            -13.48
+          ],
+          [
+            -39.0,
+            -13.66
+          ],
+          [
+            -39.03,
+            -13.99
+          ],
+          [
+            -39.06,
+            -14.65
+          ],
+          [
+            -39.01,
+            -14.94
+          ],
+          [
+            -39.0,
+            -15.25
+          ],
+          [
+            -38.94,
+            -15.56
+          ],
+          [
+            -38.89,
+            -15.84
+          ],
+          [
+            -38.96,
+            -16.19
+          ],
+          [
+            -39.06,
+            -16.5
+          ],
+          [
+            -39.13,
+            -16.76
+          ],
+          [
+            -39.16,
+            -17.04
+          ],
+          [
+            -39.22,
+            -17.32
+          ],
+          [
+            -39.17,
+            -17.64
+          ],
+          [
+            -39.28,
+            -17.85
+          ],
+          [
+            -39.49,
+            -17.99
+          ],
+          [
+            -39.65,
+            -18.25
+          ],
+          [
+            -44.5,
+            -18.0
+          ],
+          [
+            -46.0,
+            -14.5
+          ],
+          [
+            -45.2,
+            -11.0
+          ],
+          [
+            -42.5,
+            -10.1
+          ],
+          [
+            -40.5,
+            -9.4
+          ],
+          [
+            -38.8,
+            -9.35
+          ],
+          [
+            -38.0,
+            -9.4
+          ],
+          [
+            -37.4,
+            -9.9
+          ]
+        ],
+        "at": "cap4_salvador_bloqueio",
+        "phase": [
+          0.05,
+          0.35
+        ]
+      },
+      {
+        "id": "t_rio_coroa",
+        "label": "Corte no Rio de Janeiro",
+        "year": "1817",
+        "role": "attacker",
+        "revealDir": "fade",
+        "polygon": [
+          [
+            -40.99,
+            -21.92
+          ],
+          [
+            -41.12,
+            -22.08
+          ],
+          [
+            -41.58,
+            -22.24
+          ],
+          [
+            -41.98,
+            -22.58
+          ],
+          [
+            -41.94,
+            -22.79
+          ],
+          [
+            -42.04,
+            -22.95
+          ],
+          [
+            -42.58,
+            -22.94
+          ],
+          [
+            -42.83,
+            -22.97
+          ],
+          [
+            -43.02,
+            -22.94
+          ],
+          [
+            -43.07,
+            -22.77
+          ],
+          [
+            -43.23,
+            -22.75
+          ],
+          [
+            -43.19,
+            -22.94
+          ],
+          [
+            -43.37,
+            -23.0
+          ],
+          [
+            -43.53,
+            -23.05
+          ],
+          [
+            -43.74,
+            -23.07
+          ],
+          [
+            -43.9,
+            -23.1
+          ],
+          [
+            -43.68,
+            -23.01
+          ],
+          [
+            -43.87,
+            -22.91
+          ],
+          [
+            -44.05,
+            -22.94
+          ],
+          [
+            -44.37,
+            -23.0
+          ],
+          [
+            -44.64,
+            -23.06
+          ],
+          [
+            -44.7,
+            -22.4
+          ],
+          [
+            -43.8,
+            -21.8
+          ],
+          [
+            -42.4,
+            -21.1
+          ],
+          [
+            -41.2,
+            -21.3
+          ]
+        ],
+        "at": "cap4_salvador_bloqueio",
+        "phase": [
+          0.55,
+          0.85
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "r_norte_pb_rn",
+        "label": "Emissários para Paraíba e RN",
+        "style": "dashed",
+        "points": [
+          [
+            -34.88,
+            -8.05
+          ],
+          [
+            -34.86,
+            -7.12
+          ],
+          [
+            -35.21,
+            -5.79
+          ]
+        ],
+        "at": "cap3_expansao_nordeste",
+        "phase": [
+          0.15,
+          0.52
+        ]
+      },
+      {
+        "id": "r_crato",
+        "label": "Articulação até o Crato (CE)",
+        "style": "dashed",
+        "points": [
+          [
+            -34.88,
+            -8.05
+          ],
+          [
+            -36.6,
+            -7.7
+          ],
+          [
+            -38.1,
+            -7.4
+          ],
+          [
+            -39.41,
+            -7.23
+          ]
+        ],
+        "at": "cap3_expansao_nordeste",
+        "phase": [
+          0.25,
+          0.62
+        ]
+      },
+      {
+        "id": "r_alagoas",
+        "label": "Adesão em Alagoas",
+        "style": "dashed",
+        "points": [
+          [
+            -34.88,
+            -8.05
+          ],
+          [
+            -35.2,
+            -8.9
+          ],
+          [
+            -35.74,
+            -9.66
+          ]
+        ],
+        "at": "cap3_expansao_nordeste",
+        "phase": [
+          0.4,
+          0.7
+        ]
+      },
+      {
+        "id": "r_eua",
+        "label": "Missão de Cruz Cabugá aos EUA",
+        "style": "dashed",
+        "points": [
+          [
+            -34.88,
+            -8.05
+          ],
+          [
+            -34.2,
+            -5.5
+          ],
+          [
+            -35.0,
+            -3.2
+          ],
+          [
+            -36.8,
+            -1.5
+          ]
+        ],
+        "at": "cap3_expansao_nordeste",
+        "phase": [
+          0.68,
+          0.96
+        ]
+      },
+      {
+        "id": "r_padre_roma",
+        "label": "Missão de Padre Roma à Bahia",
+        "style": "dashed",
+        "points": [
+          [
+            -34.88,
+            -8.05
+          ],
+          [
+            -36.0,
+            -10.2
+          ],
+          [
+            -37.3,
+            -11.7
+          ],
+          [
+            -38.51,
+            -12.97
+          ]
+        ],
+        "at": "cap4_salvador_bloqueio",
+        "phase": [
+          0.04,
+          0.35
+        ]
+      },
+      {
+        "id": "r_bloqueio_salvador",
+        "label": "Bloqueio naval da Bahia",
+        "style": "solid",
+        "points": [
+          [
+            -38.51,
+            -12.97
+          ],
+          [
+            -36.4,
+            -11.6
+          ],
+          [
+            -34.8,
+            -9.8
+          ],
+          [
+            -34.65,
+            -8.2
+          ]
+        ],
+        "at": "cap4_salvador_bloqueio",
+        "phase": [
+          0.38,
+          0.72
+        ]
+      },
+      {
+        "id": "r_tropas_rio",
+        "label": "Reforços da Corte (Rio → Recife)",
+        "style": "solid",
+        "points": [
+          [
+            -43.17,
+            -22.91
+          ],
+          [
+            -40.2,
+            -18.5
+          ],
+          [
+            -38.3,
+            -13.5
+          ],
+          [
+            -36.8,
+            -10.2
+          ],
+          [
+            -35.1,
+            -8.15
+          ]
+        ],
+        "at": "cap4_salvador_bloqueio",
+        "phase": [
+          0.6,
+          0.98
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "Recife",
+        "lon": -34.88,
+        "lat": -8.05,
+        "major": true,
+        "at": "cap1_gancho",
+        "phase": 0.08
+      },
+      {
+        "name": "Parahyba",
+        "lon": -34.86,
+        "lat": -7.12,
+        "major": false,
+        "at": "cap3_expansao_nordeste",
+        "phase": 0.28
+      },
+      {
+        "name": "Natal",
+        "lon": -35.21,
+        "lat": -5.79,
+        "major": false,
+        "at": "cap3_expansao_nordeste",
+        "phase": 0.42
+      },
+      {
+        "name": "Crato",
+        "lon": -39.41,
+        "lat": -7.23,
+        "major": false,
+        "at": "cap3_expansao_nordeste",
+        "phase": 0.52
+      },
+      {
+        "name": "Maceió",
+        "lon": -35.74,
+        "lat": -9.66,
+        "major": false,
+        "at": "cap3_expansao_nordeste",
+        "phase": 0.6
+      },
+      {
+        "name": "Salvador",
+        "lon": -38.51,
+        "lat": -12.97,
+        "major": true,
+        "at": "cap4_salvador_bloqueio",
+        "phase": 0.15
+      },
+      {
+        "name": "Rio de Janeiro",
+        "lon": -43.17,
+        "lat": -22.91,
+        "major": true,
+        "at": "cap4_salvador_bloqueio",
+        "phase": 0.55
+      }
+    ],
+    "cameraWaypoints": [
+      {
+        "at": "cap3_expansao_nordeste",
+        "phase": 0.0,
+        "lon": -35.8,
+        "lat": -8.2,
+        "zoom": 1.45
+      },
+      {
+        "at": "cap3_expansao_nordeste",
+        "phase": 0.5,
+        "lon": -36.8,
+        "lat": -7.4,
+        "zoom": 1.28
+      },
+      {
+        "at": "cap4_salvador_bloqueio",
+        "phase": 0.28,
+        "lon": -37.2,
+        "lat": -10.8,
+        "zoom": 1.08
+      },
+      {
+        "at": "cap4_salvador_bloqueio",
+        "phase": 0.78,
+        "lon": -39.2,
+        "lat": -14.8,
+        "zoom": 0.84
+      },
+      {
+        "at": "cap5_cerco_queda",
+        "phase": 0.5,
+        "lon": -36.5,
+        "lat": -10.5,
+        "zoom": 0.88
+      },
+      {
+        "at": "cap6_impacto",
+        "phase": 0.45,
+        "lon": -37.8,
+        "lat": -12.0,
+        "zoom": 0.8
+      },
+      {
+        "at": "cap7_conclusao",
+        "phase": 0.5,
+        "lon": -38.5,
+        "lat": -13.0,
+        "zoom": 0.72
+      }
+    ]
+  },
+  "sfxCues": [
+    {
+      "time": 0.55,
+      "type": "paper_slide",
+      "gain": 0.45
+    },
+    {
+      "time": 0.8,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 20.55,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 39.22,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 39.84,
+      "type": "highlighter_swipe",
+      "gain": 0.62
+    },
+    {
+      "time": 41.55,
+      "type": "camera_whoosh",
+      "gain": 0.52
+    },
+    {
+      "time": 48.12,
+      "type": "stamp_tick",
+      "gain": 0.48
+    },
+    {
+      "time": 61.85,
+      "type": "camera_whoosh",
+      "gain": 0.48
+    },
+    {
+      "time": 69.52,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 80.25,
+      "type": "camera_whoosh",
+      "gain": 0.46
+    },
+    {
+      "time": 93.52,
+      "type": "stamp_tick",
+      "gain": 0.52
+    },
+    {
+      "time": 100.2,
+      "type": "camera_whoosh",
+      "gain": 0.46
+    },
+    {
+      "time": 119.48,
+      "type": "camera_whoosh",
+      "gain": 0.44
+    },
+    {
+      "time": 134.8,
+      "type": "paper_slide",
+      "gain": 0.55
+    }
+  ]
+}
