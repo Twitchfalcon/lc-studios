@@ -3351,7 +3351,12 @@
         "theme": "day",
         "mood": "wow"
       },
-      "video_url_local": "/assets/videos/por-que-o-gato-sempre-cai-em-pe.mp4"
+      "video_url_local": "/assets/videos/por-que-o-gato-sempre-cai-em-pe.mp4",
+      "youtube": {
+        "id": "DcAriELmlEs",
+        "url": "https://www.youtube.com/watch?v=DcAriELmlEs",
+        "embed": "https://www.youtube-nocookie.com/embed/DcAriELmlEs"
+      }
     }
   ],
   "backlog": [
