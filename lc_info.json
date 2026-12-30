@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-30T11:21:02",
-  "updatedAtLabel": "30/12/2026 às 11:21",
+  "updatedAt": "2026-12-30T11:50:37",
+  "updatedAtLabel": "30/12/2026 às 11:50",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-30T11:49:49",
-    "nextSyncLabel": "11:49",
+    "nextSyncAt": "2026-12-30T12:19:19",
+    "nextSyncLabel": "12:19",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 134225,
-    "followers": 1919,
-    "likes": 6406,
+    "views": 134493,
+    "followers": 1923,
+    "likes": 6425,
     "comments": 77,
     "onlineApis": 12
   },
@@ -39,11 +39,11 @@
       "queueLabel": "45/54 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "30/12/2026 às 11:19",
+        "collectedAt": "30/12/2026 às 11:49",
         "totals": {
           "followers": 232,
-          "views": 27908,
-          "likes": 1454,
+          "views": 27942,
+          "likes": 1459,
           "comments": 23,
           "posts": 82,
           "onlineCount": 3,
@@ -167,8 +167,8 @@
             "blockedIds": [
               "FO_FAy96OfY"
             ],
-            "syncedAt": "30/12/2026 11:19",
-            "apiOkAt": "2026-12-30T11:20:37"
+            "syncedAt": "30/12/2026 11:49",
+            "apiOkAt": "2026-12-30T11:50:13"
           },
           "instagram": {
             "platform": "instagram",
@@ -177,8 +177,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 170,
-            "views": 15682,
-            "likes": 934,
+            "views": 15716,
+            "likes": 939,
             "comments": 15,
             "posts": 28,
             "topContent": [
@@ -238,14 +238,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "30/12/2026 11:19",
-            "apiOkAt": "2026-12-30T11:20:37",
+            "syncedAt": "30/12/2026 11:49",
+            "apiOkAt": "2026-12-30T11:50:13",
             "publicCheck": {
-              "followers": 167,
+              "followers": 169,
               "likes": null,
               "posts": 28,
               "views": null,
-              "checkedAt": "30/12/2026 11:21"
+              "checkedAt": "30/12/2026 11:50"
             }
           },
           "tiktok": {
@@ -322,14 +322,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "30/12/2026 11:19",
-            "apiOkAt": "2026-12-30T11:20:37",
+            "syncedAt": "30/12/2026 11:49",
+            "apiOkAt": "2026-12-30T11:50:13",
             "publicCheck": {
               "followers": 17,
               "likes": 143,
               "posts": 9,
               "views": null,
-              "checkedAt": "30/12/2026 11:21"
+              "checkedAt": "30/12/2026 11:50"
             }
           }
         }
@@ -382,11 +382,11 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "30/12/2026 às 11:20",
+        "collectedAt": "30/12/2026 às 11:49",
         "totals": {
           "followers": 87,
-          "views": 41405,
-          "likes": 1744,
+          "views": 41477,
+          "likes": 1751,
           "comments": 15,
           "posts": 45,
           "onlineCount": 3,
@@ -400,8 +400,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 73,
-            "views": 26089,
-            "likes": 648,
+            "views": 26158,
+            "likes": 655,
             "comments": 10,
             "posts": 21,
             "topContent": [
@@ -427,7 +427,7 @@
                 "id": "UsMH8QPBoiU",
                 "title": "Por que o soluço acontece? #shorts #curiosidades #soluco #corpohumano #ciencia #saude",
                 "publishedAt": "2026-12-23",
-                "views": 1398,
+                "views": 1400,
                 "likes": 27,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=UsMH8QPBoiU"
@@ -486,8 +486,8 @@
             "blockedIds": [
               "_dnJZx1GtyU"
             ],
-            "syncedAt": "30/12/2026 11:19",
-            "apiOkAt": "2026-12-30T11:20:37"
+            "syncedAt": "30/12/2026 11:49",
+            "apiOkAt": "2026-12-30T11:50:13"
           },
           "instagram": {
             "platform": "instagram",
@@ -496,7 +496,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 12,
-            "views": 14389,
+            "views": 14392,
             "likes": 1053,
             "comments": 2,
             "posts": 21,
@@ -557,14 +557,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "30/12/2026 11:20",
-            "apiOkAt": "2026-12-30T11:20:37",
+            "syncedAt": "30/12/2026 11:49",
+            "apiOkAt": "2026-12-30T11:50:13",
             "publicCheck": {
-              "followers": 11,
+              "followers": 12,
               "likes": null,
               "posts": 21,
               "views": null,
-              "checkedAt": "30/12/2026 11:21"
+              "checkedAt": "30/12/2026 11:50"
             }
           },
           "tiktok": {
@@ -611,14 +611,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "30/12/2026 11:20",
-            "apiOkAt": "2026-12-30T11:20:37",
+            "syncedAt": "30/12/2026 11:49",
+            "apiOkAt": "2026-12-30T11:50:13",
             "publicCheck": {
               "followers": 2,
               "likes": 43,
               "posts": 3,
               "views": null,
-              "checkedAt": "30/12/2026 11:21"
+              "checkedAt": "30/12/2026 11:50"
             }
           }
         }
@@ -676,11 +676,11 @@
       "queueTotal": 21,
       "queueLabel": "19/21 dez (1/dia)",
       "social": {
-        "collectedAt": "30/12/2026 às 11:20",
+        "collectedAt": "30/12/2026 às 11:49",
         "totals": {
-          "followers": 1585,
-          "views": 57739,
-          "likes": 2952,
+          "followers": 1589,
+          "views": 57900,
+          "likes": 2959,
           "comments": 37,
           "posts": 37,
           "onlineCount": 3,
@@ -694,8 +694,8 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 88,
-            "views": 14300,
-            "likes": 484,
+            "views": 14398,
+            "likes": 490,
             "comments": 6,
             "posts": 18,
             "topContent": [
@@ -775,8 +775,8 @@
               "glaX2X7RkcQ"
             ],
             "blockedIds": [],
-            "syncedAt": "30/12/2026 11:20",
-            "apiOkAt": "2026-12-30T11:20:37"
+            "syncedAt": "30/12/2026 11:49",
+            "apiOkAt": "2026-12-30T11:50:13"
           },
           "instagram": {
             "platform": "instagram",
@@ -784,9 +784,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 1494,
-            "views": 43434,
-            "likes": 2464,
+            "followers": 1498,
+            "views": 43497,
+            "likes": 2465,
             "comments": 31,
             "posts": 18,
             "topContent": [
@@ -794,7 +794,7 @@
                 "id": "17894611077468830",
                 "title": "🖍️ O erro invisível do viés da sobrevivência",
                 "publishedAt": "2026-12-24",
-                "views": 25486,
+                "views": 25520,
                 "likes": 1492,
                 "comments": 21,
                 "url": "https://www.instagram.com/reel/DhVJ2jaN0Lb/"
@@ -803,8 +803,8 @@
                 "id": "18353251837286064",
                 "title": "🖍️ O truque da pipoca média no cinema",
                 "publishedAt": "2026-12-28",
-                "views": 3778,
-                "likes": 210,
+                "views": 3791,
+                "likes": 211,
                 "comments": 3,
                 "url": "https://www.instagram.com/reel/DhfdCN_uM8X/"
               },
@@ -812,7 +812,7 @@
                 "id": "18118182584152525",
                 "title": "🖍️ A curva da falsa confiança (Dunning-Kruger)",
                 "publishedAt": "2026-12-27",
-                "views": 2584,
+                "views": 2585,
                 "likes": 145,
                 "comments": 5,
                 "url": "https://www.instagram.com/reel/Dhc64oFqNHd/"
@@ -821,7 +821,7 @@
                 "id": "17885630799547246",
                 "title": "🖍️ Organize seu dia com 4 quadrados",
                 "publishedAt": "2026-12-25",
-                "views": 1964,
+                "views": 1967,
                 "likes": 82,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhXuo69KVBl/"
@@ -830,7 +830,7 @@
                 "id": "17980916582942630",
                 "title": "🖍️ O prêmio por ratos que piorou a praga (Efeito Cobra)",
                 "publishedAt": "2026-12-26",
-                "views": 1815,
+                "views": 1817,
                 "likes": 108,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/Dhah8QzSpi4/"
@@ -846,8 +846,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "30/12/2026 11:20",
-            "apiOkAt": "2026-12-30T11:20:37"
+            "syncedAt": "30/12/2026 11:49",
+            "apiOkAt": "2026-12-30T11:50:13"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -873,8 +873,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "30/12/2026 11:20",
-            "apiOkAt": "2026-12-30T11:20:37"
+            "syncedAt": "30/12/2026 11:49",
+            "apiOkAt": "2026-12-30T11:50:13"
           }
         }
       },
@@ -931,7 +931,7 @@
       "queueTotal": 90,
       "queueLabel": "5 pastas · 90 clipes",
       "social": {
-        "collectedAt": "30/12/2026 às 11:20",
+        "collectedAt": "30/12/2026 às 11:50",
         "totals": {
           "followers": 6,
           "views": 952,
@@ -1016,8 +1016,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "30/12/2026 11:20",
-            "apiOkAt": "2026-12-30T11:20:37"
+            "syncedAt": "30/12/2026 11:50",
+            "apiOkAt": "2026-12-30T11:50:13"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -1043,8 +1043,8 @@
                 "url": "https://www.tiktok.com/@poltronanove/video/7722246801461447954"
               }
             ],
-            "syncedAt": "30/12/2026 11:20",
-            "apiOkAt": "2026-12-30T11:20:37"
+            "syncedAt": "30/12/2026 11:50",
+            "apiOkAt": "2026-12-30T11:50:13"
           }
         }
       },
@@ -1101,10 +1101,10 @@
       "queueTotal": 11,
       "queueLabel": "6 temas na fila",
       "social": {
-        "collectedAt": "30/12/2026 às 11:20",
+        "collectedAt": "30/12/2026 às 11:50",
         "totals": {
           "followers": 9,
-          "views": 6221,
+          "views": 6222,
           "likes": 157,
           "comments": 1,
           "posts": 4,
@@ -1119,7 +1119,7 @@
             "accountName": "Fatos no Espaço",
             "handle": "@fatosnoespaco",
             "followers": 9,
-            "views": 6221,
+            "views": 6222,
             "likes": 157,
             "comments": 1,
             "posts": 4,
@@ -1155,7 +1155,7 @@
                 "id": "CtddP_thAVw",
                 "title": "E se o nosso Sol virasse um buraco negro? #shorts #espaço #buraconegro",
                 "publishedAt": "2026-12-28",
-                "views": 1206,
+                "views": 1207,
                 "likes": 34,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=CtddP_thAVw"
@@ -1168,8 +1168,8 @@
               "CtddP_thAVw"
             ],
             "blockedIds": [],
-            "syncedAt": "30/12/2026 11:20",
-            "apiOkAt": "2026-12-30T11:20:37"
+            "syncedAt": "30/12/2026 11:50",
+            "apiOkAt": "2026-12-30T11:50:13"
           },
           "instagram": {
             "platform": "instagram",
