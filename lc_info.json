@@ -1,27 +1,25 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-30T21:20:39",
-  "updatedAtLabel": "30/12/2026 às 21:20",
+  "updatedAt": "2026-12-30T21:44:36",
+  "updatedAtLabel": "30/12/2026 às 21:44",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-30T21:49:49",
-    "nextSyncLabel": "21:49",
-    "lastTrigger": "agendado",
-    "onDemand": true
+    "nextSyncAt": "2026-12-30T22:14:36",
+    "nextSyncLabel": "22:14"
   },
   "infra": {
     "supabaseRef": "conectado",
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 136360,
-    "followers": 1951,
-    "likes": 6510,
-    "comments": 77,
-    "onlineApis": 12
+    "views": 135442,
+    "followers": 1945,
+    "likes": 6410,
+    "comments": 76,
+    "onlineApis": 10
   },
   "channels": [
     {
@@ -39,10 +37,10 @@
       "queueLabel": "45/54 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "30/12/2026 às 21:19",
+        "collectedAt": "30/12/2026 às 21:44",
         "totals": {
           "followers": 234,
-          "views": 28160,
+          "views": 28164,
           "likes": 1477,
           "comments": 23,
           "posts": 82,
@@ -167,8 +165,7 @@
             "blockedIds": [
               "FO_FAy96OfY"
             ],
-            "syncedAt": "30/12/2026 21:19",
-            "apiOkAt": "2026-12-30T21:20:14"
+            "syncedAt": "30/12/2026 21:43"
           },
           "instagram": {
             "platform": "instagram",
@@ -177,7 +174,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 172,
-            "views": 15891,
+            "views": 15895,
             "likes": 956,
             "comments": 15,
             "posts": 28,
@@ -238,15 +235,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "30/12/2026 21:19",
-            "apiOkAt": "2026-12-30T21:20:14",
-            "publicCheck": {
-              "followers": 169,
-              "likes": null,
-              "posts": 28,
-              "views": null,
-              "checkedAt": "30/12/2026 21:20"
-            }
+            "syncedAt": "30/12/2026 21:44"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -322,15 +311,7 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "30/12/2026 21:19",
-            "apiOkAt": "2026-12-30T21:20:14",
-            "publicCheck": {
-              "followers": 17,
-              "likes": 143,
-              "posts": 9,
-              "views": null,
-              "checkedAt": "30/12/2026 21:20"
-            }
+            "syncedAt": "30/12/2026 21:44"
           }
         }
       },
@@ -382,10 +363,10 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "30/12/2026 às 21:19",
+        "collectedAt": "30/12/2026 às 21:44",
         "totals": {
           "followers": 87,
-          "views": 42025,
+          "views": 42035,
           "likes": 1762,
           "comments": 15,
           "posts": 45,
@@ -400,7 +381,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 73,
-            "views": 26701,
+            "views": 26711,
             "likes": 662,
             "comments": 10,
             "posts": 21,
@@ -486,8 +467,7 @@
             "blockedIds": [
               "_dnJZx1GtyU"
             ],
-            "syncedAt": "30/12/2026 21:19",
-            "apiOkAt": "2026-12-30T21:20:14"
+            "syncedAt": "30/12/2026 21:44"
           },
           "instagram": {
             "platform": "instagram",
@@ -557,15 +537,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "30/12/2026 21:19",
-            "apiOkAt": "2026-12-30T21:20:14",
-            "publicCheck": {
-              "followers": 12,
-              "likes": null,
-              "posts": 21,
-              "views": null,
-              "checkedAt": "30/12/2026 21:20"
-            }
+            "syncedAt": "30/12/2026 21:44"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -611,15 +583,7 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "30/12/2026 21:19",
-            "apiOkAt": "2026-12-30T21:20:14",
-            "publicCheck": {
-              "followers": 2,
-              "likes": 43,
-              "posts": 3,
-              "views": null,
-              "checkedAt": "30/12/2026 21:20"
-            }
+            "syncedAt": "30/12/2026 21:44"
           }
         }
       },
@@ -676,11 +640,11 @@
       "queueTotal": 21,
       "queueLabel": "19/21 dez (1/dia)",
       "social": {
-        "collectedAt": "30/12/2026 às 21:19",
+        "collectedAt": "30/12/2026 às 21:44",
         "totals": {
           "followers": 1615,
-          "views": 58994,
-          "likes": 3013,
+          "views": 59017,
+          "likes": 3014,
           "comments": 37,
           "posts": 37,
           "onlineCount": 3,
@@ -694,8 +658,8 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 88,
-            "views": 14743,
-            "likes": 499,
+            "views": 14748,
+            "likes": 500,
             "comments": 6,
             "posts": 18,
             "topContent": [
@@ -775,8 +739,7 @@
               "glaX2X7RkcQ"
             ],
             "blockedIds": [],
-            "syncedAt": "30/12/2026 21:19",
-            "apiOkAt": "2026-12-30T21:20:14"
+            "syncedAt": "30/12/2026 21:44"
           },
           "instagram": {
             "platform": "instagram",
@@ -785,7 +748,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 1524,
-            "views": 44246,
+            "views": 44264,
             "likes": 2510,
             "comments": 31,
             "posts": 18,
@@ -794,7 +757,7 @@
                 "id": "17894611077468830",
                 "title": "🖍️ O erro invisível do viés da sobrevivência",
                 "publishedAt": "2026-12-24",
-                "views": 25828,
+                "views": 25833,
                 "likes": 1512,
                 "comments": 21,
                 "url": "https://www.instagram.com/reel/DhVJ2jaN0Lb/"
@@ -803,7 +766,7 @@
                 "id": "18353251837286064",
                 "title": "🖍️ O truque da pipoca média no cinema",
                 "publishedAt": "2026-12-28",
-                "views": 4096,
+                "views": 4108,
                 "likes": 226,
                 "comments": 3,
                 "url": "https://www.instagram.com/reel/DhfdCN_uM8X/"
@@ -846,8 +809,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "30/12/2026 21:19",
-            "apiOkAt": "2026-12-30T21:20:14"
+            "syncedAt": "30/12/2026 21:44"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -873,8 +835,7 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "30/12/2026 21:19",
-            "apiOkAt": "2026-12-30T21:20:14"
+            "syncedAt": "30/12/2026 21:44"
           }
         }
       },
@@ -918,171 +879,57 @@
     },
     {
       "id": "clipes-de-filmes",
-      "name": "Poltrona Nove",
+      "name": "LUFLIX",
       "status": "ativo",
-      "statusNote": "Cenas de Filmes & Séries · @PoltronaNove",
-      "style": "Cortes de Filmes & Séries · 9:16",
-      "format": "9:16 Full HD · Legenda PT-BR",
-      "voiceSystem": "Áudio original · Pasta Poltrona Nove",
-      "voiceShort": "@PoltronaNove",
-      "videosReady": 90,
-      "totalDurationSec": 7934.5,
+      "statusNote": "Novelinhas, Filmes & Séries · @luflix",
+      "style": "Novelinhas & Séries Verticais · 9:16",
+      "format": "9:16 Vertical · PT-BR",
+      "voiceSystem": "Pasta Desktop/LUFLIX",
+      "voiceShort": "@luflix",
+      "videosReady": 1,
+      "totalDurationSec": 30.0,
       "queueDone": 0,
-      "queueTotal": 90,
-      "queueLabel": "5 pastas · 90 clipes",
+      "queueTotal": 1,
+      "queueLabel": "1 coleções · 1 vídeo",
       "social": {
-        "collectedAt": "30/12/2026 às 21:20",
+        "collectedAt": "30/12/2026 às 21:44",
         "totals": {
-          "followers": 6,
-          "views": 955,
-          "likes": 101,
-          "comments": 1,
-          "posts": 16,
-          "onlineCount": 2,
+          "followers": 0,
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "posts": 0,
+          "onlineCount": 0,
           "publicCount": 0
         },
         "platforms": {
           "youtube": {
             "platform": "youtube",
-            "status": "error",
-            "statusLabel": "Erro na API",
-            "note": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+            "status": "not_configured",
+            "statusLabel": "Não conectado",
+            "note": "Sem youtube_token.json nesta pasta de canal."
           },
           "instagram": {
             "platform": "instagram",
-            "status": "online",
-            "statusLabel": "API Online",
-            "accountName": "Poltrona Nove",
-            "handle": "@poltronanove",
-            "followers": 5,
-            "views": 954,
-            "likes": 100,
-            "comments": 0,
-            "posts": 15,
-            "topContent": [
-              {
-                "id": "18120277853622142",
-                "title": "🎬 Bater ou beijar? A briga mais estranha do filme | Anjos da Lei 2",
-                "publishedAt": "2026-12-25",
-                "views": 166,
-                "likes": 10,
-                "comments": 0,
-                "url": "https://www.instagram.com/reel/DhXvEShv5HT/"
-              },
-              {
-                "id": "18138174508760979",
-                "title": "🎬 O reencontro tenso entre o Justiceiro e o ex-parceiro",
-                "publishedAt": "2026-12-26",
-                "views": 159,
-                "likes": 12,
-                "comments": 0,
-                "url": "https://www.instagram.com/reel/DhaTp9zhQNd/"
-              },
-              {
-                "id": "18446221492195787",
-                "title": "🎬 O instalador que tentou elogiar e se enrolou todo",
-                "publishedAt": "2026-12-25",
-                "views": 148,
-                "likes": 10,
-                "comments": 0,
-                "url": "https://www.instagram.com/reel/DhYX9lJBLfE/"
-              },
-              {
-                "id": "17952108672365086",
-                "title": "🎬 Quando o pai da namorada é o seu chefe | Anjos da Lei 2",
-                "publishedAt": "2026-12-28",
-                "views": 139,
-                "likes": 7,
-                "comments": 0,
-                "url": "https://www.instagram.com/reel/Dhfdjyassze/"
-              },
-              {
-                "id": "18074984660789599",
-                "title": "🎬 Terapia de casal... para dois policiais | Anjos da Lei 2",
-                "publishedAt": "2026-12-29",
-                "views": 127,
-                "likes": 5,
-                "comments": 0,
-                "url": "https://www.instagram.com/reel/DhirL3YiGom/"
-              },
-              {
-                "id": "18033228167699126",
-                "title": "🎬 O término de parceria mais dramático do cinema | Anjos da Lei 2",
-                "publishedAt": "2026-12-26",
-                "views": 124,
-                "likes": 9,
-                "comments": 0,
-                "url": "https://www.instagram.com/reel/Dha8tzjtyWT/"
-              }
-            ],
-            "note": "",
-            "syncedAt": "30/12/2026 21:20",
-            "apiOkAt": "2026-12-30T21:20:14"
+            "status": "not_configured",
+            "statusLabel": "Não conectado",
+            "note": "Sem instagram_token.json nesta pasta de canal."
           },
           "tiktok": {
             "platform": "tiktok",
-            "status": "online",
-            "statusLabel": "API Online",
-            "accountName": "Poltrona Nove",
-            "handle": "@poltronanove",
-            "followers": 1,
-            "views": 1,
-            "likes": 1,
-            "comments": 1,
-            "shares": 0,
-            "posts": 1,
-            "topContent": [
-              {
-                "id": "7722246801461447954",
-                "title": "Quando o problema é a namorada fantasma! #shorts #filmes #comedia",
-                "publishedAt": "2026-12-22",
-                "views": 1,
-                "likes": 1,
-                "comments": 1,
-                "shares": 0,
-                "url": "https://www.tiktok.com/@poltronanove/video/7722246801461447954"
-              }
-            ],
-            "syncedAt": "30/12/2026 21:20",
-            "apiOkAt": "2026-12-30T21:20:14"
+            "status": "not_configured",
+            "statusLabel": "Não conectado",
+            "note": "Sem credenciais TikTok nesta pasta de canal."
           }
         }
       },
       "recentEpisodes": [
         {
-          "id": "inatividade-paranormal__01",
-          "title": "Quando o problema é a namorada fantasma!",
-          "duration": 100.8,
-          "sizeLabel": "21.7 MB",
-          "qualityBadge": "Viral 97"
-        },
-        {
-          "id": "inatividade-paranormal__02",
-          "title": "Quando a namorada tá possuída e o padre manda a real!",
-          "duration": 152.8,
-          "sizeLabel": "39.9 MB",
-          "qualityBadge": "Viral 95"
-        },
-        {
-          "id": "inatividade-paranormal__03",
-          "title": "Exorcismo Cômico: 'Não Tô Possuído, Meu!'",
-          "duration": 99.8,
-          "sizeLabel": "26.1 MB",
-          "qualityBadge": "Viral 92"
-        },
-        {
-          "id": "inatividade-paranormal__04",
-          "title": "POV: A casa é assombrada e a noite virou caos!",
-          "duration": 177.9,
-          "sizeLabel": "41.0 MB",
-          "qualityBadge": "Viral 90"
-        },
-        {
-          "id": "o-justiceiro__01",
-          "title": "A história mais fria sobre a chefe da Yakuza",
-          "duration": 70.3,
-          "sizeLabel": "56.7 MB",
-          "qualityBadge": "Viral 90"
+          "id": "novelinhas__01",
+          "title": "Ele derrubou o café da senhora na calçada… sem imaginar quem ela era 😱",
+          "duration": 30.0,
+          "sizeLabel": "12.2 MB",
+          "qualityBadge": "Pronto"
         }
       ]
     },
@@ -1101,7 +948,7 @@
       "queueTotal": 11,
       "queueLabel": "6 temas na fila",
       "social": {
-        "collectedAt": "30/12/2026 às 21:20",
+        "collectedAt": "30/12/2026 às 21:44",
         "totals": {
           "followers": 9,
           "views": 6226,
@@ -1168,8 +1015,7 @@
               "CtddP_thAVw"
             ],
             "blockedIds": [],
-            "syncedAt": "30/12/2026 21:20",
-            "apiOkAt": "2026-12-30T21:20:14"
+            "syncedAt": "30/12/2026 21:44"
           },
           "instagram": {
             "platform": "instagram",
