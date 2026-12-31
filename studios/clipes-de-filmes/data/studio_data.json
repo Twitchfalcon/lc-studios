@@ -20,6 +20,17 @@
  },
  "films": [
   {
+   "slug": "fila",
+   "title": "fila",
+   "year": null,
+   "originalTitle": "",
+   "accent": "#FFD54F",
+   "url": "",
+   "clips": 1,
+   "importado": false,
+   "origem": "Desktop/LUFLIX"
+  },
+  {
    "slug": "novelinhas",
    "title": "Novelinhas",
    "year": null,
@@ -32,6 +43,51 @@
   }
  ],
  "episodes": [
+  {
+   "id": "fila__02",
+   "film": "fila",
+   "filmTitle": "fila",
+   "year": null,
+   "originalTitle": "",
+   "number": 2,
+   "slug": "02 - O galo advogado",
+   "title": "O galo advogado",
+   "hook": "O GALO ADVOGADO",
+   "desc": "",
+   "score": 85,
+   "criterios": {},
+   "desfecho": "",
+   "porQueViraliza": "",
+   "parte": 1,
+   "grupo": 2,
+   "start": "",
+   "end": "",
+   "trecho": "1:02",
+   "duration_s": 61.8,
+   "size_mb": 23.2,
+   "resolution": "9:16 Vertical",
+   "source_folder": "Desktop/LUFLIX",
+   "video": null,
+   "thumb9x16": {
+    "url": "./assets/thumbs/fila__02 - O galo advogado.jpg",
+    "name": "fila__02 - O galo advogado.jpg",
+    "sizeLabel": "293 KB",
+    "mtime": 1798715830
+   },
+   "thumbPng": null,
+   "accent": "#FFD54F",
+   "social": {
+    "youtube_title": "O galo advogado #shorts #novelinha",
+    "youtube": "O galo advogado\n\nfila.\nSiga @luflix para mais novelinhas e histórias assim!",
+    "tiktok": "O galo advogado\nSiga @luflix para mais novelinhas e histórias assim!\n\n#luflix #fila #novelinha #fy #viral",
+    "instagram": "O galo advogado\nSiga @luflix para mais novelinhas e histórias assim!\n\n#luflix #fila #novelinha #fy #viral",
+    "base": "O galo advogado"
+   },
+   "corte_por_tempo": false,
+   "youtube": null,
+   "tiktok_url": "",
+   "instagram_url": ""
+  },
   {
    "id": "novelinhas__01",
    "film": "novelinhas",
@@ -79,6 +135,15 @@
   }
  ],
  "thumbnails": [
+  {
+   "url": "./assets/thumbs/fila__02 - O galo advogado.jpg",
+   "name": "fila__02 - O galo advogado.jpg",
+   "sizeLabel": "293 KB",
+   "mtime": 1798715830,
+   "label": "#02 O galo advogado · Capa 9:16",
+   "episodeId": "fila__02",
+   "film": "fila"
+  },
   {
    "url": "./assets/thumbs/novelinhas__01_a_vendedora_de_cafe_era_a_nova_dona.jpg",
    "name": "novelinhas__01_a_vendedora_de_cafe_era_a_nova_dona.jpg",

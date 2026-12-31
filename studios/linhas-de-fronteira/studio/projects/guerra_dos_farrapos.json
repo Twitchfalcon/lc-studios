@@ -1,0 +1,3664 @@
+{
+  "id": "guerra_dos_farrapos",
+  "title": "Guerra dos Farrapos (1835-1845)",
+  "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+  "duration": 129.76,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitles": {
+    "enabled": true
+  },
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#F5F0E4",
+    "land": "#E3DAC4",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "Em 1835, uma revolta no sul do Brasil desafiou o Império por dez anos. Imagine criar gado no pampa, pagar impostos pesados ao Rio de Janeiro e ver o charque estrangeiro entrar mais barato. Como um protesto de fronteira sustentou uma república armada por quase uma década? A resposta começa em dezenove de setembro de 1835, em Porto Alegre. Na ponte da Azenha, Bento Gonçalves venceu a guarda imperial e tomou a capital gaúcha. Um ano depois, após a vitória no Seival, os rebeldes proclamaram em Piratini a República Rio-Grandense. O protesto virou país independente. De Piratini, a guerra avançou pelo interior a cavalo, com os Lanceiros Negros — escravizados lutando por liberdade — vencendo em Rio Pardo. Mas o Império recuperou Porto Alegre e trancou a saída de Rio Grande. Sem porto no oceano, os farrapos precisavam abrir passagem rumo ao norte. Subindo a costa em 1839, David Canabarro marchou por terra enquanto Giuseppe Garibaldi arrastou dois navios sobre carretões de bois da Lagoa dos Patos até o Atlântico. Juntos, tomaram Laguna, em Santa Catarina, e proclamaram a República Juliana. Mas a reação imperial já vinha pelo mar. Do Rio de Janeiro, a marinha retomou Laguna meses depois e empurrou os rebeldes para o sul. A capital recuou para Caçapava e Alegrete. Em 1842, Dom Pedro Segundo enviou o Barão de Caxias com doze mil homens, fechando a fronteira com o Uruguai e abrindo negociação. Com o cerco fechado, em novembro de 1844, um ataque imperial em Porongos dizimou os Lanceiros Negros às vésperas do acordo. Quase dez anos de guerra civil deixaram cerca de quatro mil mortos, campos arrasados e uma província dividida. O desfecho veio em primeiro de março de 1845, em Poncho Verde: anistia aos líderes, dívidas pagas pelo Império, imposto ao charque estrangeiro e promessa de liberdade aos combatentes escravizados, nem sempre cumprida. Assim terminou a Guerra dos Farrapos: sem país separado, mas com identidade própria até hoje. Pouca gente conhece a maior guerra civil do Brasil. Siga o canal para mais grandes guerras explicadas no mapa.",
+    "provider": "elevenlabs",
+    "voice": "RJeuT9DsnIXyxLZG6HuV",
+    "voiceName": "Brian - Clear, Natural & Educational",
+    "model": "eleven_v4",
+    "language": "pt",
+    "speed": 1.06,
+    "stability": 0.48,
+    "similarity": 0.8,
+    "style": 0.18,
+    "rate": "+6%",
+    "pitch": "-2Hz",
+    "leadIn": 0.65,
+    "autoDuration": true,
+    "segments": [
+      {
+        "id": "cap1_gancho",
+        "start": 0.65,
+        "rate": "+0%",
+        "text": "Em 1835, uma revolta no sul do Brasil desafiou o Império por dez anos. Imagine criar gado no pampa, pagar impostos pesados ao Rio de Janeiro e ver o charque estrangeiro entrar mais barato. Como um protesto de fronteira sustentou uma república armada por quase uma década?"
+      },
+      {
+        "id": "cap2_virada",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "A resposta começa em dezenove de setembro de 1835, em Porto Alegre. Na ponte da Azenha, Bento Gonçalves venceu a guarda imperial e tomou a capital gaúcha. Um ano depois, após a vitória no Seival, os rebeldes proclamaram em Piratini a República Rio-Grandense. O protesto virou país independente."
+      },
+      {
+        "id": "cap3_pampa_porto",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "De Piratini, a guerra avançou pelo interior a cavalo, com os Lanceiros Negros — escravizados lutando por liberdade — vencendo em Rio Pardo. Mas o Império recuperou Porto Alegre e trancou a saída de Rio Grande. Sem porto no oceano, os farrapos precisavam abrir passagem rumo ao norte."
+      },
+      {
+        "id": "cap4_laguna_garibaldi",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Subindo a costa em 1839, David Canabarro marchou por terra enquanto Giuseppe Garibaldi arrastou dois navios sobre carretões de bois da Lagoa dos Patos até o Atlântico. Juntos, tomaram Laguna, em Santa Catarina, e proclamaram a República Juliana. Mas a reação imperial já vinha pelo mar."
+      },
+      {
+        "id": "cap5_caxias_cerco",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Do Rio de Janeiro, a marinha retomou Laguna meses depois e empurrou os rebeldes para o sul. A capital recuou para Caçapava e Alegrete. Em 1842, Dom Pedro Segundo enviou o Barão de Caxias com doze mil homens, fechando a fronteira com o Uruguai e abrindo negociação."
+      },
+      {
+        "id": "cap6_impacto",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Com o cerco fechado, em novembro de 1844, um ataque imperial em Porongos dizimou os Lanceiros Negros às vésperas do acordo. Quase dez anos de guerra civil deixaram cerca de quatro mil mortos, campos arrasados e uma província dividida."
+      },
+      {
+        "id": "cap7_conclusao",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "O desfecho veio em primeiro de março de 1845, em Poncho Verde: anistia aos líderes, dívidas pagas pelo Império, imposto ao charque estrangeiro e promessa de liberdade aos combatentes escravizados, nem sempre cumprida. Assim terminou a Guerra dos Farrapos: sem país separado, mas com identidade própria até hoje. Pouca gente conhece a maior guerra civil do Brasil. Siga o canal para mais grandes guerras explicadas no mapa."
+      }
+    ],
+    "audioFile": "assets/audio/guerra_dos_farrapos_narration.mp3",
+    "mixAudioFile": "assets/audio/guerra_dos_farrapos_mix.mp3",
+    "voiceEnd": 126.609,
+    "wordTimings": [
+      {
+        "word": "Em",
+        "start": 0.65,
+        "end": 0.801
+      },
+      {
+        "word": "1835",
+        "start": 0.801,
+        "end": 2.197
+      },
+      {
+        "word": "uma",
+        "start": 2.65,
+        "end": 2.763
+      },
+      {
+        "word": "revolta",
+        "start": 2.763,
+        "end": 3.178
+      },
+      {
+        "word": "no",
+        "start": 3.178,
+        "end": 3.31
+      },
+      {
+        "word": "sul",
+        "start": 3.31,
+        "end": 3.499
+      },
+      {
+        "word": "do",
+        "start": 3.499,
+        "end": 3.631
+      },
+      {
+        "word": "Brasil",
+        "start": 3.631,
+        "end": 3.99
+      },
+      {
+        "word": "desafiou",
+        "start": 3.99,
+        "end": 4.556
+      },
+      {
+        "word": "o",
+        "start": 4.556,
+        "end": 4.707
+      },
+      {
+        "word": "Império",
+        "start": 4.707,
+        "end": 5.027
+      },
+      {
+        "word": "por",
+        "start": 5.027,
+        "end": 5.273
+      },
+      {
+        "word": "dez",
+        "start": 5.273,
+        "end": 5.593
+      },
+      {
+        "word": "anos",
+        "start": 5.593,
+        "end": 5.971
+      },
+      {
+        "word": "Imagine",
+        "start": 6.442,
+        "end": 6.707
+      },
+      {
+        "word": "criar",
+        "start": 6.707,
+        "end": 7.103
+      },
+      {
+        "word": "gado",
+        "start": 7.103,
+        "end": 7.424
+      },
+      {
+        "word": "no",
+        "start": 7.424,
+        "end": 7.537
+      },
+      {
+        "word": "pampa",
+        "start": 7.537,
+        "end": 7.933
+      },
+      {
+        "word": "pagar",
+        "start": 8.178,
+        "end": 8.329
+      },
+      {
+        "word": "impostos",
+        "start": 8.329,
+        "end": 8.839
+      },
+      {
+        "word": "pesados",
+        "start": 8.839,
+        "end": 9.329
+      },
+      {
+        "word": "ao",
+        "start": 9.329,
+        "end": 9.537
+      },
+      {
+        "word": "Rio",
+        "start": 9.537,
+        "end": 9.65
+      },
+      {
+        "word": "de",
+        "start": 9.65,
+        "end": 9.744
+      },
+      {
+        "word": "Janeiro",
+        "start": 9.744,
+        "end": 10.084
+      },
+      {
+        "word": "e",
+        "start": 10.084,
+        "end": 10.48
+      },
+      {
+        "word": "ver",
+        "start": 10.48,
+        "end": 10.612
+      },
+      {
+        "word": "o",
+        "start": 10.612,
+        "end": 10.725
+      },
+      {
+        "word": "charque",
+        "start": 10.725,
+        "end": 11.084
+      },
+      {
+        "word": "estrangeiro",
+        "start": 11.084,
+        "end": 11.612
+      },
+      {
+        "word": "entrar",
+        "start": 11.612,
+        "end": 11.82
+      },
+      {
+        "word": "mais",
+        "start": 11.82,
+        "end": 12.216
+      },
+      {
+        "word": "barato",
+        "start": 12.216,
+        "end": 12.707
+      },
+      {
+        "word": "Como",
+        "start": 13.084,
+        "end": 13.292
+      },
+      {
+        "word": "um",
+        "start": 13.292,
+        "end": 13.461
+      },
+      {
+        "word": "protesto",
+        "start": 13.461,
+        "end": 13.933
+      },
+      {
+        "word": "de",
+        "start": 13.933,
+        "end": 14.027
+      },
+      {
+        "word": "fronteira",
+        "start": 14.027,
+        "end": 14.593
+      },
+      {
+        "word": "sustentou",
+        "start": 14.593,
+        "end": 15.084
+      },
+      {
+        "word": "uma",
+        "start": 15.084,
+        "end": 15.235
+      },
+      {
+        "word": "república",
+        "start": 15.235,
+        "end": 15.593
+      },
+      {
+        "word": "armada",
+        "start": 15.593,
+        "end": 16.027
+      },
+      {
+        "word": "por",
+        "start": 16.027,
+        "end": 16.235
+      },
+      {
+        "word": "quase",
+        "start": 16.235,
+        "end": 16.593
+      },
+      {
+        "word": "uma",
+        "start": 16.593,
+        "end": 16.801
+      },
+      {
+        "word": "década",
+        "start": 16.801,
+        "end": 17.254
+      },
+      {
+        "word": "A",
+        "start": 17.707,
+        "end": 17.82
+      },
+      {
+        "word": "resposta",
+        "start": 17.82,
+        "end": 18.141
+      },
+      {
+        "word": "começa",
+        "start": 18.141,
+        "end": 18.518
+      },
+      {
+        "word": "em",
+        "start": 18.518,
+        "end": 18.801
+      },
+      {
+        "word": "dezenove",
+        "start": 18.801,
+        "end": 19.216
+      },
+      {
+        "word": "de",
+        "start": 19.216,
+        "end": 19.386
+      },
+      {
+        "word": "setembro",
+        "start": 19.386,
+        "end": 19.858
+      },
+      {
+        "word": "de",
+        "start": 19.858,
+        "end": 19.99
+      },
+      {
+        "word": "1835",
+        "start": 19.99,
+        "end": 21.405
+      },
+      {
+        "word": "em",
+        "start": 21.405,
+        "end": 21.839
+      },
+      {
+        "word": "Porto",
+        "start": 21.839,
+        "end": 22.197
+      },
+      {
+        "word": "Alegre",
+        "start": 22.197,
+        "end": 22.518
+      },
+      {
+        "word": "Na",
+        "start": 22.858,
+        "end": 22.971
+      },
+      {
+        "word": "ponte",
+        "start": 22.971,
+        "end": 23.235
+      },
+      {
+        "word": "da",
+        "start": 23.235,
+        "end": 23.386
+      },
+      {
+        "word": "Azenha",
+        "start": 23.386,
+        "end": 23.839
+      },
+      {
+        "word": "Bento",
+        "start": 24.197,
+        "end": 24.329
+      },
+      {
+        "word": "Gonçalves",
+        "start": 24.329,
+        "end": 24.895
+      },
+      {
+        "word": "venceu",
+        "start": 24.895,
+        "end": 25.348
+      },
+      {
+        "word": "a",
+        "start": 25.348,
+        "end": 25.442
+      },
+      {
+        "word": "guarda",
+        "start": 25.442,
+        "end": 25.707
+      },
+      {
+        "word": "imperial",
+        "start": 25.707,
+        "end": 26.027
+      },
+      {
+        "word": "e",
+        "start": 26.027,
+        "end": 26.424
+      },
+      {
+        "word": "tomou",
+        "start": 26.424,
+        "end": 26.763
+      },
+      {
+        "word": "a",
+        "start": 26.763,
+        "end": 26.933
+      },
+      {
+        "word": "capital",
+        "start": 26.933,
+        "end": 27.159
+      },
+      {
+        "word": "gaúcha",
+        "start": 27.159,
+        "end": 27.631
+      },
+      {
+        "word": "Um",
+        "start": 27.631,
+        "end": 28.122
+      },
+      {
+        "word": "ano",
+        "start": 28.122,
+        "end": 28.292
+      },
+      {
+        "word": "depois",
+        "start": 28.292,
+        "end": 28.65
+      },
+      {
+        "word": "após",
+        "start": 28.99,
+        "end": 29.178
+      },
+      {
+        "word": "a",
+        "start": 29.178,
+        "end": 29.31
+      },
+      {
+        "word": "vitória",
+        "start": 29.31,
+        "end": 29.575
+      },
+      {
+        "word": "no",
+        "start": 29.575,
+        "end": 29.744
+      },
+      {
+        "word": "Seival",
+        "start": 29.744,
+        "end": 30.065
+      },
+      {
+        "word": "os",
+        "start": 30.442,
+        "end": 30.575
+      },
+      {
+        "word": "rebeldes",
+        "start": 30.575,
+        "end": 30.914
+      },
+      {
+        "word": "proclamaram",
+        "start": 30.914,
+        "end": 31.48
+      },
+      {
+        "word": "em",
+        "start": 31.48,
+        "end": 31.612
+      },
+      {
+        "word": "Piratini",
+        "start": 31.612,
+        "end": 32.103
+      },
+      {
+        "word": "a",
+        "start": 32.103,
+        "end": 32.405
+      },
+      {
+        "word": "República",
+        "start": 32.405,
+        "end": 32.952
+      },
+      {
+        "word": "Rio-Grandense",
+        "start": 32.952,
+        "end": 33.782
+      },
+      {
+        "word": "O",
+        "start": 34.103,
+        "end": 34.197
+      },
+      {
+        "word": "protesto",
+        "start": 34.197,
+        "end": 34.744
+      },
+      {
+        "word": "virou",
+        "start": 34.744,
+        "end": 34.99
+      },
+      {
+        "word": "país",
+        "start": 35.141,
+        "end": 35.329
+      },
+      {
+        "word": "independente",
+        "start": 35.329,
+        "end": 36.235
+      },
+      {
+        "word": "De",
+        "start": 36.631,
+        "end": 36.725
+      },
+      {
+        "word": "Piratini",
+        "start": 36.725,
+        "end": 37.216
+      },
+      {
+        "word": "a",
+        "start": 37.518,
+        "end": 37.575
+      },
+      {
+        "word": "guerra",
+        "start": 37.575,
+        "end": 37.707
+      },
+      {
+        "word": "avançou",
+        "start": 37.707,
+        "end": 38.197
+      },
+      {
+        "word": "pelo",
+        "start": 38.197,
+        "end": 38.386
+      },
+      {
+        "word": "interior",
+        "start": 38.386,
+        "end": 38.725
+      },
+      {
+        "word": "a",
+        "start": 38.725,
+        "end": 38.876
+      },
+      {
+        "word": "cavalo",
+        "start": 38.876,
+        "end": 39.367
+      },
+      {
+        "word": "com",
+        "start": 39.556,
+        "end": 39.631
+      },
+      {
+        "word": "os",
+        "start": 39.631,
+        "end": 39.782
+      },
+      {
+        "word": "Lanceiros",
+        "start": 39.782,
+        "end": 40.141
+      },
+      {
+        "word": "Negros",
+        "start": 40.141,
+        "end": 40.65
+      },
+      {
+        "word": "escravizados",
+        "start": 40.65,
+        "end": 41.556
+      },
+      {
+        "word": "lutando",
+        "start": 41.556,
+        "end": 41.99
+      },
+      {
+        "word": "por",
+        "start": 41.99,
+        "end": 42.159
+      },
+      {
+        "word": "liberdade",
+        "start": 42.159,
+        "end": 42.612
+      },
+      {
+        "word": "vencendo",
+        "start": 43.027,
+        "end": 43.405
+      },
+      {
+        "word": "em",
+        "start": 43.405,
+        "end": 43.575
+      },
+      {
+        "word": "Rio",
+        "start": 43.575,
+        "end": 43.707
+      },
+      {
+        "word": "Pardo",
+        "start": 43.707,
+        "end": 44.103
+      },
+      {
+        "word": "Mas",
+        "start": 44.405,
+        "end": 44.575
+      },
+      {
+        "word": "o",
+        "start": 44.575,
+        "end": 44.688
+      },
+      {
+        "word": "Império",
+        "start": 44.688,
+        "end": 44.971
+      },
+      {
+        "word": "recuperou",
+        "start": 44.971,
+        "end": 45.499
+      },
+      {
+        "word": "Porto",
+        "start": 45.499,
+        "end": 45.839
+      },
+      {
+        "word": "Alegre",
+        "start": 45.839,
+        "end": 46.178
+      },
+      {
+        "word": "e",
+        "start": 46.178,
+        "end": 46.386
+      },
+      {
+        "word": "trancou",
+        "start": 46.386,
+        "end": 46.839
+      },
+      {
+        "word": "a",
+        "start": 46.839,
+        "end": 47.008
+      },
+      {
+        "word": "saída",
+        "start": 47.008,
+        "end": 47.254
+      },
+      {
+        "word": "de",
+        "start": 47.254,
+        "end": 47.405
+      },
+      {
+        "word": "Rio",
+        "start": 47.405,
+        "end": 47.556
+      },
+      {
+        "word": "Grande",
+        "start": 47.556,
+        "end": 47.782
+      },
+      {
+        "word": "Sem",
+        "start": 48.235,
+        "end": 48.405
+      },
+      {
+        "word": "porto",
+        "start": 48.405,
+        "end": 48.782
+      },
+      {
+        "word": "no",
+        "start": 48.782,
+        "end": 48.895
+      },
+      {
+        "word": "oceano",
+        "start": 48.895,
+        "end": 49.292
+      },
+      {
+        "word": "os",
+        "start": 49.499,
+        "end": 49.631
+      },
+      {
+        "word": "farrapos",
+        "start": 49.631,
+        "end": 50.027
+      },
+      {
+        "word": "precisavam",
+        "start": 50.027,
+        "end": 50.518
+      },
+      {
+        "word": "abrir",
+        "start": 50.518,
+        "end": 50.744
+      },
+      {
+        "word": "passagem",
+        "start": 50.744,
+        "end": 51.348
+      },
+      {
+        "word": "rumo",
+        "start": 51.348,
+        "end": 51.669
+      },
+      {
+        "word": "ao",
+        "start": 51.669,
+        "end": 51.744
+      },
+      {
+        "word": "norte",
+        "start": 51.744,
+        "end": 52.103
+      },
+      {
+        "word": "Subindo",
+        "start": 52.103,
+        "end": 52.858
+      },
+      {
+        "word": "a",
+        "start": 52.858,
+        "end": 52.971
+      },
+      {
+        "word": "costa",
+        "start": 52.971,
+        "end": 53.273
+      },
+      {
+        "word": "em",
+        "start": 53.273,
+        "end": 53.405
+      },
+      {
+        "word": "1839",
+        "start": 53.405,
+        "end": 54.631
+      },
+      {
+        "word": "David",
+        "start": 55.159,
+        "end": 55.292
+      },
+      {
+        "word": "Canabarro",
+        "start": 55.292,
+        "end": 55.952
+      },
+      {
+        "word": "marchou",
+        "start": 55.952,
+        "end": 56.273
+      },
+      {
+        "word": "por",
+        "start": 56.273,
+        "end": 56.48
+      },
+      {
+        "word": "terra",
+        "start": 56.48,
+        "end": 56.782
+      },
+      {
+        "word": "enquanto",
+        "start": 56.782,
+        "end": 57.197
+      },
+      {
+        "word": "Giuseppe",
+        "start": 57.197,
+        "end": 57.716
+      },
+      {
+        "word": "Garibaldi",
+        "start": 57.716,
+        "end": 58.235
+      },
+      {
+        "word": "arrastou",
+        "start": 58.235,
+        "end": 58.688
+      },
+      {
+        "word": "dois",
+        "start": 58.688,
+        "end": 59.027
+      },
+      {
+        "word": "navios",
+        "start": 59.027,
+        "end": 59.386
+      },
+      {
+        "word": "sobre",
+        "start": 59.386,
+        "end": 59.65
+      },
+      {
+        "word": "carretões",
+        "start": 59.65,
+        "end": 60.084
+      },
+      {
+        "word": "de",
+        "start": 60.084,
+        "end": 60.273
+      },
+      {
+        "word": "bois",
+        "start": 60.273,
+        "end": 60.593
+      },
+      {
+        "word": "da",
+        "start": 60.593,
+        "end": 60.725
+      },
+      {
+        "word": "Lagoa",
+        "start": 60.725,
+        "end": 60.99
+      },
+      {
+        "word": "dos",
+        "start": 60.99,
+        "end": 61.178
+      },
+      {
+        "word": "Patos",
+        "start": 61.178,
+        "end": 61.612
+      },
+      {
+        "word": "até",
+        "start": 61.612,
+        "end": 61.99
+      },
+      {
+        "word": "o",
+        "start": 61.99,
+        "end": 62.122
+      },
+      {
+        "word": "Atlântico",
+        "start": 62.122,
+        "end": 62.631
+      },
+      {
+        "word": "Juntos",
+        "start": 63.008,
+        "end": 63.48
+      },
+      {
+        "word": "tomaram",
+        "start": 63.48,
+        "end": 63.82
+      },
+      {
+        "word": "Laguna",
+        "start": 63.82,
+        "end": 64.31
+      },
+      {
+        "word": "em",
+        "start": 64.31,
+        "end": 64.461
+      },
+      {
+        "word": "Santa",
+        "start": 64.461,
+        "end": 64.612
+      },
+      {
+        "word": "Catarina",
+        "start": 64.612,
+        "end": 65.065
+      },
+      {
+        "word": "e",
+        "start": 65.065,
+        "end": 65.442
+      },
+      {
+        "word": "proclamaram",
+        "start": 65.442,
+        "end": 65.952
+      },
+      {
+        "word": "a",
+        "start": 65.952,
+        "end": 66.065
+      },
+      {
+        "word": "República",
+        "start": 66.065,
+        "end": 66.537
+      },
+      {
+        "word": "Juliana",
+        "start": 66.537,
+        "end": 67.065
+      },
+      {
+        "word": "Mas",
+        "start": 67.518,
+        "end": 67.612
+      },
+      {
+        "word": "a",
+        "start": 67.612,
+        "end": 67.707
+      },
+      {
+        "word": "reação",
+        "start": 67.707,
+        "end": 68.027
+      },
+      {
+        "word": "imperial",
+        "start": 68.027,
+        "end": 68.442
+      },
+      {
+        "word": "já",
+        "start": 68.442,
+        "end": 68.688
+      },
+      {
+        "word": "vinha",
+        "start": 68.688,
+        "end": 69.008
+      },
+      {
+        "word": "pelo",
+        "start": 69.008,
+        "end": 69.216
+      },
+      {
+        "word": "mar",
+        "start": 69.216,
+        "end": 69.48
+      },
+      {
+        "word": "Do",
+        "start": 69.914,
+        "end": 69.99
+      },
+      {
+        "word": "Rio",
+        "start": 69.99,
+        "end": 70.122
+      },
+      {
+        "word": "de",
+        "start": 70.122,
+        "end": 70.254
+      },
+      {
+        "word": "Janeiro",
+        "start": 70.254,
+        "end": 70.612
+      },
+      {
+        "word": "a",
+        "start": 70.895,
+        "end": 70.933
+      },
+      {
+        "word": "marinha",
+        "start": 70.933,
+        "end": 71.216
+      },
+      {
+        "word": "retomou",
+        "start": 71.216,
+        "end": 71.65
+      },
+      {
+        "word": "Laguna",
+        "start": 71.65,
+        "end": 72.046
+      },
+      {
+        "word": "meses",
+        "start": 72.046,
+        "end": 72.424
+      },
+      {
+        "word": "depois",
+        "start": 72.424,
+        "end": 72.839
+      },
+      {
+        "word": "e",
+        "start": 72.839,
+        "end": 73.197
+      },
+      {
+        "word": "empurrou",
+        "start": 73.197,
+        "end": 73.575
+      },
+      {
+        "word": "os",
+        "start": 73.575,
+        "end": 73.782
+      },
+      {
+        "word": "rebeldes",
+        "start": 73.782,
+        "end": 74.141
+      },
+      {
+        "word": "para",
+        "start": 74.141,
+        "end": 74.31
+      },
+      {
+        "word": "o",
+        "start": 74.31,
+        "end": 74.442
+      },
+      {
+        "word": "sul",
+        "start": 74.442,
+        "end": 74.612
+      },
+      {
+        "word": "A",
+        "start": 74.99,
+        "end": 75.065
+      },
+      {
+        "word": "capital",
+        "start": 75.065,
+        "end": 75.367
+      },
+      {
+        "word": "recuou",
+        "start": 75.367,
+        "end": 75.876
+      },
+      {
+        "word": "para",
+        "start": 75.876,
+        "end": 76.084
+      },
+      {
+        "word": "Caçapava",
+        "start": 76.084,
+        "end": 76.763
+      },
+      {
+        "word": "e",
+        "start": 76.763,
+        "end": 77.046
+      },
+      {
+        "word": "Alegrete",
+        "start": 77.046,
+        "end": 77.461
+      },
+      {
+        "word": "Em",
+        "start": 77.461,
+        "end": 78.065
+      },
+      {
+        "word": "1842",
+        "start": 78.065,
+        "end": 79.329
+      },
+      {
+        "word": "Dom",
+        "start": 79.763,
+        "end": 79.858
+      },
+      {
+        "word": "Pedro",
+        "start": 79.858,
+        "end": 80.046
+      },
+      {
+        "word": "Segundo",
+        "start": 80.046,
+        "end": 80.424
+      },
+      {
+        "word": "enviou",
+        "start": 80.424,
+        "end": 80.839
+      },
+      {
+        "word": "o",
+        "start": 80.839,
+        "end": 81.046
+      },
+      {
+        "word": "Barão",
+        "start": 81.046,
+        "end": 81.178
+      },
+      {
+        "word": "de",
+        "start": 81.178,
+        "end": 81.31
+      },
+      {
+        "word": "Caxias",
+        "start": 81.31,
+        "end": 81.744
+      },
+      {
+        "word": "com",
+        "start": 81.744,
+        "end": 81.933
+      },
+      {
+        "word": "doze",
+        "start": 81.933,
+        "end": 82.225
+      },
+      {
+        "word": "mil",
+        "start": 82.225,
+        "end": 82.518
+      },
+      {
+        "word": "homens",
+        "start": 82.518,
+        "end": 82.933
+      },
+      {
+        "word": "fechando",
+        "start": 82.933,
+        "end": 83.499
+      },
+      {
+        "word": "a",
+        "start": 83.499,
+        "end": 83.575
+      },
+      {
+        "word": "fronteira",
+        "start": 83.575,
+        "end": 83.952
+      },
+      {
+        "word": "com",
+        "start": 83.952,
+        "end": 84.103
+      },
+      {
+        "word": "o",
+        "start": 84.103,
+        "end": 84.103
+      },
+      {
+        "word": "Uruguai",
+        "start": 84.103,
+        "end": 84.612
+      },
+      {
+        "word": "e",
+        "start": 84.612,
+        "end": 84.914
+      },
+      {
+        "word": "abrindo",
+        "start": 84.914,
+        "end": 85.216
+      },
+      {
+        "word": "negociação",
+        "start": 85.216,
+        "end": 85.895
+      },
+      {
+        "word": "Com",
+        "start": 86.178,
+        "end": 86.292
+      },
+      {
+        "word": "o",
+        "start": 86.292,
+        "end": 86.461
+      },
+      {
+        "word": "cerco",
+        "start": 86.461,
+        "end": 86.65
+      },
+      {
+        "word": "fechado",
+        "start": 86.65,
+        "end": 87.197
+      },
+      {
+        "word": "em",
+        "start": 87.424,
+        "end": 87.499
+      },
+      {
+        "word": "novembro",
+        "start": 87.499,
+        "end": 87.876
+      },
+      {
+        "word": "de",
+        "start": 87.876,
+        "end": 88.027
+      },
+      {
+        "word": "1844",
+        "start": 88.027,
+        "end": 89.31
+      },
+      {
+        "word": "um",
+        "start": 89.744,
+        "end": 89.801
+      },
+      {
+        "word": "ataque",
+        "start": 89.801,
+        "end": 90.008
+      },
+      {
+        "word": "imperial",
+        "start": 90.008,
+        "end": 90.386
+      },
+      {
+        "word": "em",
+        "start": 90.386,
+        "end": 90.65
+      },
+      {
+        "word": "Porongos",
+        "start": 90.65,
+        "end": 91.122
+      },
+      {
+        "word": "dizimou",
+        "start": 91.122,
+        "end": 91.725
+      },
+      {
+        "word": "os",
+        "start": 91.725,
+        "end": 91.914
+      },
+      {
+        "word": "Lanceiros",
+        "start": 91.914,
+        "end": 92.254
+      },
+      {
+        "word": "Negros",
+        "start": 92.254,
+        "end": 92.725
+      },
+      {
+        "word": "às",
+        "start": 92.725,
+        "end": 92.933
+      },
+      {
+        "word": "vésperas",
+        "start": 92.933,
+        "end": 93.424
+      },
+      {
+        "word": "do",
+        "start": 93.424,
+        "end": 93.537
+      },
+      {
+        "word": "acordo",
+        "start": 93.537,
+        "end": 93.858
+      },
+      {
+        "word": "Quase",
+        "start": 94.31,
+        "end": 94.518
+      },
+      {
+        "word": "dez",
+        "start": 94.518,
+        "end": 94.782
+      },
+      {
+        "word": "anos",
+        "start": 94.782,
+        "end": 95.159
+      },
+      {
+        "word": "de",
+        "start": 95.159,
+        "end": 95.348
+      },
+      {
+        "word": "guerra",
+        "start": 95.348,
+        "end": 95.518
+      },
+      {
+        "word": "civil",
+        "start": 95.518,
+        "end": 95.876
+      },
+      {
+        "word": "deixaram",
+        "start": 95.876,
+        "end": 96.329
+      },
+      {
+        "word": "cerca",
+        "start": 96.329,
+        "end": 96.65
+      },
+      {
+        "word": "de",
+        "start": 96.65,
+        "end": 96.782
+      },
+      {
+        "word": "quatro",
+        "start": 96.782,
+        "end": 97.141
+      },
+      {
+        "word": "mil",
+        "start": 97.141,
+        "end": 97.367
+      },
+      {
+        "word": "mortos",
+        "start": 97.367,
+        "end": 97.858
+      },
+      {
+        "word": "campos",
+        "start": 98.141,
+        "end": 98.405
+      },
+      {
+        "word": "arrasados",
+        "start": 98.405,
+        "end": 98.952
+      },
+      {
+        "word": "e",
+        "start": 98.952,
+        "end": 99.31
+      },
+      {
+        "word": "uma",
+        "start": 99.31,
+        "end": 99.442
+      },
+      {
+        "word": "província",
+        "start": 99.442,
+        "end": 99.933
+      },
+      {
+        "word": "dividida",
+        "start": 99.933,
+        "end": 100.518
+      },
+      {
+        "word": "O",
+        "start": 100.914,
+        "end": 101.008
+      },
+      {
+        "word": "desfecho",
+        "start": 101.008,
+        "end": 101.442
+      },
+      {
+        "word": "veio",
+        "start": 101.442,
+        "end": 101.65
+      },
+      {
+        "word": "em",
+        "start": 101.65,
+        "end": 101.839
+      },
+      {
+        "word": "primeiro",
+        "start": 101.839,
+        "end": 102.084
+      },
+      {
+        "word": "de",
+        "start": 102.084,
+        "end": 102.31
+      },
+      {
+        "word": "março",
+        "start": 102.31,
+        "end": 102.669
+      },
+      {
+        "word": "de",
+        "start": 102.669,
+        "end": 102.782
+      },
+      {
+        "word": "1845",
+        "start": 102.782,
+        "end": 104.178
+      },
+      {
+        "word": "em",
+        "start": 104.556,
+        "end": 104.688
+      },
+      {
+        "word": "Poncho",
+        "start": 104.688,
+        "end": 104.952
+      },
+      {
+        "word": "Verde",
+        "start": 104.952,
+        "end": 105.367
+      },
+      {
+        "word": "anistia",
+        "start": 105.367,
+        "end": 106.197
+      },
+      {
+        "word": "aos",
+        "start": 106.197,
+        "end": 106.367
+      },
+      {
+        "word": "líderes",
+        "start": 106.367,
+        "end": 106.82
+      },
+      {
+        "word": "dívidas",
+        "start": 107.235,
+        "end": 107.442
+      },
+      {
+        "word": "pagas",
+        "start": 107.442,
+        "end": 107.82
+      },
+      {
+        "word": "pelo",
+        "start": 107.82,
+        "end": 108.008
+      },
+      {
+        "word": "Império",
+        "start": 108.008,
+        "end": 108.48
+      },
+      {
+        "word": "imposto",
+        "start": 108.744,
+        "end": 109.103
+      },
+      {
+        "word": "ao",
+        "start": 109.103,
+        "end": 109.254
+      },
+      {
+        "word": "charque",
+        "start": 109.254,
+        "end": 109.575
+      },
+      {
+        "word": "estrangeiro",
+        "start": 109.575,
+        "end": 110.122
+      },
+      {
+        "word": "e",
+        "start": 110.122,
+        "end": 110.405
+      },
+      {
+        "word": "promessa",
+        "start": 110.405,
+        "end": 110.801
+      },
+      {
+        "word": "de",
+        "start": 110.801,
+        "end": 110.971
+      },
+      {
+        "word": "liberdade",
+        "start": 110.971,
+        "end": 111.424
+      },
+      {
+        "word": "aos",
+        "start": 111.424,
+        "end": 111.707
+      },
+      {
+        "word": "combatentes",
+        "start": 111.707,
+        "end": 112.122
+      },
+      {
+        "word": "escravizados",
+        "start": 112.122,
+        "end": 112.933
+      },
+      {
+        "word": "nem",
+        "start": 113.235,
+        "end": 113.424
+      },
+      {
+        "word": "sempre",
+        "start": 113.424,
+        "end": 113.801
+      },
+      {
+        "word": "cumprida",
+        "start": 113.801,
+        "end": 114.254
+      },
+      {
+        "word": "Assim",
+        "start": 114.65,
+        "end": 114.914
+      },
+      {
+        "word": "terminou",
+        "start": 114.914,
+        "end": 115.405
+      },
+      {
+        "word": "a",
+        "start": 115.405,
+        "end": 115.556
+      },
+      {
+        "word": "Guerra",
+        "start": 115.556,
+        "end": 115.707
+      },
+      {
+        "word": "dos",
+        "start": 115.707,
+        "end": 115.914
+      },
+      {
+        "word": "Farrapos",
+        "start": 115.914,
+        "end": 116.461
+      },
+      {
+        "word": "sem",
+        "start": 116.82,
+        "end": 117.046
+      },
+      {
+        "word": "país",
+        "start": 117.046,
+        "end": 117.292
+      },
+      {
+        "word": "separado",
+        "start": 117.292,
+        "end": 117.895
+      },
+      {
+        "word": "mas",
+        "start": 118.141,
+        "end": 118.235
+      },
+      {
+        "word": "com",
+        "start": 118.235,
+        "end": 118.386
+      },
+      {
+        "word": "identidade",
+        "start": 118.386,
+        "end": 118.858
+      },
+      {
+        "word": "própria",
+        "start": 118.858,
+        "end": 119.31
+      },
+      {
+        "word": "até",
+        "start": 119.31,
+        "end": 119.801
+      },
+      {
+        "word": "hoje",
+        "start": 119.801,
+        "end": 120.178
+      },
+      {
+        "word": "Pouca",
+        "start": 120.575,
+        "end": 120.801
+      },
+      {
+        "word": "gente",
+        "start": 120.914,
+        "end": 121.046
+      },
+      {
+        "word": "conhece",
+        "start": 121.046,
+        "end": 121.556
+      },
+      {
+        "word": "a",
+        "start": 121.556,
+        "end": 121.631
+      },
+      {
+        "word": "maior",
+        "start": 121.631,
+        "end": 121.895
+      },
+      {
+        "word": "guerra",
+        "start": 121.895,
+        "end": 122.254
+      },
+      {
+        "word": "civil",
+        "start": 122.254,
+        "end": 122.575
+      },
+      {
+        "word": "do",
+        "start": 122.575,
+        "end": 122.763
+      },
+      {
+        "word": "Brasil",
+        "start": 122.763,
+        "end": 123.103
+      },
+      {
+        "word": "Siga",
+        "start": 123.518,
+        "end": 123.744
+      },
+      {
+        "word": "o",
+        "start": 123.744,
+        "end": 123.82
+      },
+      {
+        "word": "canal",
+        "start": 123.82,
+        "end": 124.065
+      },
+      {
+        "word": "para",
+        "start": 124.065,
+        "end": 124.31
+      },
+      {
+        "word": "mais",
+        "start": 124.31,
+        "end": 124.612
+      },
+      {
+        "word": "grandes",
+        "start": 124.612,
+        "end": 124.952
+      },
+      {
+        "word": "guerras",
+        "start": 124.952,
+        "end": 125.405
+      },
+      {
+        "word": "explicadas",
+        "start": 125.405,
+        "end": 125.971
+      },
+      {
+        "word": "no",
+        "start": 125.971,
+        "end": 126.141
+      },
+      {
+        "word": "mapa",
+        "start": 126.141,
+        "end": 126.348
+      }
+    ],
+    "segmentBounds": [
+      {
+        "id": "cap1_gancho",
+        "start": 0.65,
+        "speechStart": 0.65,
+        "speechEnd": 17.254,
+        "end": 17.394
+      },
+      {
+        "id": "cap2_virada",
+        "start": 17.627,
+        "speechStart": 17.707,
+        "speechEnd": 36.235,
+        "end": 36.375
+      },
+      {
+        "id": "cap3_pampa_porto",
+        "start": 36.551,
+        "speechStart": 36.631,
+        "speechEnd": 52.103,
+        "end": 52.243
+      },
+      {
+        "id": "cap4_laguna_garibaldi",
+        "start": 52.243,
+        "speechStart": 52.103,
+        "speechEnd": 69.48,
+        "end": 69.62
+      },
+      {
+        "id": "cap5_caxias_cerco",
+        "start": 69.834,
+        "speechStart": 69.914,
+        "speechEnd": 85.895,
+        "end": 86.035
+      },
+      {
+        "id": "cap6_impacto",
+        "start": 86.098,
+        "speechStart": 86.178,
+        "speechEnd": 100.518,
+        "end": 100.658
+      },
+      {
+        "id": "cap7_conclusao",
+        "start": 100.834,
+        "speechStart": 100.914,
+        "speechEnd": 126.348,
+        "end": 126.609
+      }
+    ]
+  },
+  "assets": {
+    "portraitCutout": "assets/bento_goncalves_cutout.png",
+    "portraitScale": 0.78,
+    "documentStamp": "PROCLAMAÇÃO · 1836",
+    "documentTitle": "República Rio-Grandense",
+    "documentExcerpt": "A Província de São Pedro proclama-se livre e independente sob o governo republicano em Piratini.",
+    "documentMeta": "Piratini · 11 de setembro de 1836"
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 17.45,
+      "atlasHeader": "ATLAS DO SUL · 1835",
+      "regionLabel": "RIO GRANDE DO SUL",
+      "coordinates": "30°02′S · 51°14′O",
+      "bigYear": "1835",
+      "yearAppearAt": 0.8,
+      "caption": "Província de São Pedro do Rio Grande do Sul",
+      "callouts": [
+        {
+          "kicker": "CRISE DO CHARQUE",
+          "headline": "IMPOSTOS DO IMPÉRIO",
+          "sub": "Estancieiros gaúchos contra a Corte",
+          "style": "note",
+          "at": "cap1_gancho",
+          "phase": [
+            0.42,
+            0.94
+          ],
+          "x": 430,
+          "y": 395,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "start": 17.45,
+      "end": 36.5,
+      "initialTag": "O QUE PARECIA",
+      "initialName": "PROTESTO POR IMPOSTOS",
+      "finalName": "REPÚBLICA INDEPENDENTE",
+      "transformAt": 34.74,
+      "highlightAt": 35.14,
+      "roleTag": "BENTO GONÇALVES · LÍDER FARROUPILHA"
+    },
+    "act3": {
+      "start": 36.5,
+      "end": 129.76,
+      "mapHeader": "TEATRO DO SUL · 1835–1845",
+      "mapTitle": "A GUERRA DOS FARRAPOS",
+      "legendAttacker": "Império do Brasil",
+      "legendTerritory": "República Rio-Grandense",
+      "legendRoutes": "Campanhas terrestres",
+      "legendDashed": "Expedição naval e bloqueio",
+      "endCardAt": 114.65,
+      "holdSeconds": 2.6,
+      "finalTitle": "TRATADO DE PONCHO VERDE",
+      "finalSubtitle": "10 anos de guerra · 1835–1845",
+      "endDocStamp": "PAZ · 1º MAR 1845",
+      "endDocTitle": "Convenção de Poncho Verde",
+      "endDocExcerpt": "Anistia aos chefes farroupilhas, dívidas pagas pelo Império e proteção ao charque nacional.",
+      "endDocMeta": "Dom Pedrito · 1º de março de 1845",
+      "yearStart": 1835,
+      "yearEnd": 1845,
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "1838 · LANCEIROS NEGROS",
+          "headline": "VITÓRIA EM RIO PARDO",
+          "sub": "Farrapos dominam o interior, mas perdem os portos",
+          "at": "cap3_pampa_porto",
+          "phase": [
+            0.16,
+            0.72
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        },
+        {
+          "style": "note",
+          "kicker": "JUL 1839 · SANTA CATARINA",
+          "headline": "REPÚBLICA JULIANA",
+          "sub": "Garibaldi leva barcos por terra e toma Laguna",
+          "at": "cap4_laguna_garibaldi",
+          "phase": [
+            0.22,
+            0.88
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        },
+        {
+          "style": "note",
+          "kicker": "1842 · BARÃO DE CAXIAS",
+          "headline": "12 MIL SOLDADOS",
+          "sub": "Cerco na fronteira do Uruguai e negociação",
+          "at": "cap5_caxias_cerco",
+          "phase": [
+            0.46,
+            0.94
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        },
+        {
+          "style": "stat",
+          "kicker": "SALDO DA GUERRA",
+          "headline": "~4 MIL MORTOS",
+          "sub": "10 anos de luta · Lanceiros dizimados em Porongos",
+          "at": "cap6_impacto",
+          "phase": [
+            0.12,
+            0.9
+          ],
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        },
+        {
+          "style": "note",
+          "kicker": "1º MAR 1845 · DOM PEDRITO",
+          "headline": "PAZ DE PONCHO VERDE",
+          "sub": "Anistia e identidade gaúcha preservada",
+          "at": "cap7_conclusao",
+          "phase": [
+            0.12,
+            0.56
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        }
+      ]
+    }
+  },
+  "map": {
+    "dataFile": "maps_world.js",
+    "projection": {
+      "minLon": -60.0,
+      "maxLon": -40.0,
+      "minLat": -35.5,
+      "maxLat": -20.5
+    },
+    "focusPoint": {
+      "lon": -51.23,
+      "lat": -30.03
+    },
+    "camera": {
+      "startLon": -52.2,
+      "startLat": -30.4,
+      "startZoom": 2.4,
+      "focusZoom": 1.65,
+      "act3StartLon": -52.6,
+      "act3StartLat": -30.8,
+      "act3StartZoom": 1.45,
+      "endLon": -51.8,
+      "endLat": -29.2,
+      "endZoom": 0.78
+    },
+    "geoJourney": [
+      "Porto Alegre (Ponte da Azenha)",
+      "Seival e Piratini (República Rio-Grandense)",
+      "Rio Pardo e Rio Grande",
+      "Lagoa dos Patos até Tramandaí",
+      "Laguna (Santa Catarina · República Juliana)",
+      "Rio de Janeiro (Esquadra Imperial)",
+      "Caçapava e Alegrete",
+      "Fronteira do Uruguai e Porongos",
+      "Poncho Verde (Dom Pedrito)"
+    ],
+    "mountainBelts": [
+      {
+        "lon": -50.5,
+        "lat": -28.9,
+        "rx": 75,
+        "ry": 15,
+        "rot": -0.35,
+        "label": "Serra Geral"
+      },
+      {
+        "lon": -52.9,
+        "lat": -31.1,
+        "rx": 65,
+        "ry": 14,
+        "rot": -0.2,
+        "label": "Serra do Sudeste"
+      },
+      {
+        "lon": -46.2,
+        "lat": -23.7,
+        "rx": 75,
+        "ry": 14,
+        "rot": -0.25,
+        "label": "Serra do Mar"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "OCEANO ATLÂNTICO",
+        "lon": -45.2,
+        "lat": -29.4,
+        "size": 18,
+        "italic": true
+      },
+      {
+        "text": "Lagoa dos Patos",
+        "lon": -51.2,
+        "lat": -31.1,
+        "size": 12,
+        "italic": true
+      },
+      {
+        "text": "Rio Uruguai",
+        "lon": -56.4,
+        "lat": -29.2,
+        "size": 13,
+        "italic": true
+      },
+      {
+        "text": "Rio Jacuí",
+        "lon": -52.4,
+        "lat": -30.15,
+        "size": 12,
+        "italic": true
+      },
+      {
+        "text": "RIO GRANDE DO SUL",
+        "lon": -53.6,
+        "lat": -29.1,
+        "size": 14,
+        "italic": false
+      },
+      {
+        "text": "SANTA CATARINA",
+        "lon": -50.3,
+        "lat": -27.1,
+        "size": 13,
+        "italic": false
+      },
+      {
+        "text": "URUGUAI",
+        "lon": -56.0,
+        "lat": -32.7,
+        "size": 14,
+        "italic": false
+      },
+      {
+        "text": "IMPÉRIO DO BRASIL",
+        "lon": -47.6,
+        "lat": -23.8,
+        "size": 16,
+        "italic": false
+      }
+    ],
+    "homelandPolygon": [
+      [
+        -49.75,
+        -29.36
+      ],
+      [
+        -50.03,
+        -29.8
+      ],
+      [
+        -50.3,
+        -30.43
+      ],
+      [
+        -50.62,
+        -30.9
+      ],
+      [
+        -50.75,
+        -31.07
+      ],
+      [
+        -50.92,
+        -31.26
+      ],
+      [
+        -51.15,
+        -31.48
+      ],
+      [
+        -51.46,
+        -31.7
+      ],
+      [
+        -51.8,
+        -31.9
+      ],
+      [
+        -52.04,
+        -32.11
+      ],
+      [
+        -52.06,
+        -31.91
+      ],
+      [
+        -51.89,
+        -31.87
+      ],
+      [
+        -51.68,
+        -31.77
+      ],
+      [
+        -51.45,
+        -31.56
+      ],
+      [
+        -51.27,
+        -31.48
+      ],
+      [
+        -51.17,
+        -31.34
+      ],
+      [
+        -51.16,
+        -31.12
+      ],
+      [
+        -50.98,
+        -31.09
+      ],
+      [
+        -50.94,
+        -30.9
+      ],
+      [
+        -50.77,
+        -30.81
+      ],
+      [
+        -50.72,
+        -30.43
+      ],
+      [
+        -50.55,
+        -30.32
+      ],
+      [
+        -50.93,
+        -30.37
+      ],
+      [
+        -51.18,
+        -30.21
+      ],
+      [
+        -51.25,
+        -30.06
+      ],
+      [
+        -51.28,
+        -30.24
+      ],
+      [
+        -51.16,
+        -30.36
+      ],
+      [
+        -51.29,
+        -30.59
+      ],
+      [
+        -51.28,
+        -30.75
+      ],
+      [
+        -51.46,
+        -30.91
+      ],
+      [
+        -51.51,
+        -31.1
+      ],
+      [
+        -51.72,
+        -31.24
+      ],
+      [
+        -51.93,
+        -31.34
+      ],
+      [
+        -51.99,
+        -31.49
+      ],
+      [
+        -52.12,
+        -31.69
+      ],
+      [
+        -52.19,
+        -31.89
+      ],
+      [
+        -52.17,
+        -32.09
+      ],
+      [
+        -52.27,
+        -32.32
+      ],
+      [
+        -52.51,
+        -32.88
+      ],
+      [
+        -52.65,
+        -33.14
+      ],
+      [
+        -52.76,
+        -33.27
+      ],
+      [
+        -52.92,
+        -33.4
+      ],
+      [
+        -53.37,
+        -33.74
+      ],
+      [
+        -53.52,
+        -33.68
+      ],
+      [
+        -53.53,
+        -33.5
+      ],
+      [
+        -53.53,
+        -33.17
+      ],
+      [
+        -53.4,
+        -33.01
+      ],
+      [
+        -53.21,
+        -32.82
+      ],
+      [
+        -53.23,
+        -32.63
+      ],
+      [
+        -53.49,
+        -32.5
+      ],
+      [
+        -53.65,
+        -32.3
+      ],
+      [
+        -53.75,
+        -32.1
+      ],
+      [
+        -53.88,
+        -31.99
+      ],
+      [
+        -54.1,
+        -31.9
+      ],
+      [
+        -54.37,
+        -31.75
+      ],
+      [
+        -54.48,
+        -31.62
+      ],
+      [
+        -54.59,
+        -31.49
+      ],
+      [
+        -54.9,
+        -31.39
+      ],
+      [
+        -55.04,
+        -31.28
+      ],
+      [
+        -55.25,
+        -31.23
+      ],
+      [
+        -55.35,
+        -31.09
+      ],
+      [
+        -55.45,
+        -30.96
+      ],
+      [
+        -55.6,
+        -30.85
+      ],
+      [
+        -55.76,
+        -30.99
+      ],
+      [
+        -55.95,
+        -31.08
+      ],
+      [
+        -56.0,
+        -30.84
+      ],
+      [
+        -56.11,
+        -30.71
+      ],
+      [
+        -56.41,
+        -30.45
+      ],
+      [
+        -56.72,
+        -30.19
+      ],
+      [
+        -56.94,
+        -30.1
+      ],
+      [
+        -57.12,
+        -30.14
+      ],
+      [
+        -57.21,
+        -30.28
+      ],
+      [
+        -57.38,
+        -30.28
+      ],
+      [
+        -57.55,
+        -30.26
+      ],
+      [
+        -57.41,
+        -30.03
+      ],
+      [
+        -57.3,
+        -29.86
+      ],
+      [
+        -57.09,
+        -29.72
+      ],
+      [
+        -56.94,
+        -29.59
+      ],
+      [
+        -56.77,
+        -29.42
+      ],
+      [
+        -56.67,
+        -29.29
+      ],
+      [
+        -56.57,
+        -29.14
+      ],
+      [
+        -56.39,
+        -29.0
+      ],
+      [
+        -56.32,
+        -28.85
+      ],
+      [
+        -56.1,
+        -28.65
+      ],
+      [
+        -55.98,
+        -28.49
+      ],
+      [
+        -55.86,
+        -28.35
+      ],
+      [
+        -55.69,
+        -28.38
+      ],
+      [
+        -55.73,
+        -28.2
+      ],
+      [
+        -55.58,
+        -28.12
+      ],
+      [
+        -55.41,
+        -28.04
+      ],
+      [
+        -55.24,
+        -27.9
+      ],
+      [
+        -55.06,
+        -27.84
+      ],
+      [
+        -54.91,
+        -27.71
+      ],
+      [
+        -54.83,
+        -27.55
+      ],
+      [
+        -54.67,
+        -27.53
+      ],
+      [
+        -54.48,
+        -27.46
+      ],
+      [
+        -54.33,
+        -27.42
+      ],
+      [
+        -54.21,
+        -27.29
+      ],
+      [
+        -54.04,
+        -27.24
+      ],
+      [
+        -53.84,
+        -27.12
+      ],
+      [
+        -53.05,
+        -27.22
+      ],
+      [
+        -52.0,
+        -27.45
+      ],
+      [
+        -51.1,
+        -27.7
+      ],
+      [
+        -50.45,
+        -28.25
+      ],
+      [
+        -49.95,
+        -28.7
+      ]
+    ],
+    "territories": [
+      {
+        "id": "t_rs_farroupilha",
+        "label": "República Rio-Grandense (1836)",
+        "year": "1836",
+        "role": "attacked",
+        "revealDir": "west",
+        "polygon": [
+          [
+            -49.75,
+            -29.36
+          ],
+          [
+            -50.03,
+            -29.8
+          ],
+          [
+            -50.3,
+            -30.43
+          ],
+          [
+            -50.62,
+            -30.9
+          ],
+          [
+            -50.75,
+            -31.07
+          ],
+          [
+            -50.92,
+            -31.26
+          ],
+          [
+            -51.15,
+            -31.48
+          ],
+          [
+            -51.46,
+            -31.7
+          ],
+          [
+            -51.8,
+            -31.9
+          ],
+          [
+            -52.04,
+            -32.11
+          ],
+          [
+            -52.06,
+            -31.91
+          ],
+          [
+            -51.89,
+            -31.87
+          ],
+          [
+            -51.68,
+            -31.77
+          ],
+          [
+            -51.45,
+            -31.56
+          ],
+          [
+            -51.27,
+            -31.48
+          ],
+          [
+            -51.17,
+            -31.34
+          ],
+          [
+            -51.16,
+            -31.12
+          ],
+          [
+            -50.98,
+            -31.09
+          ],
+          [
+            -50.94,
+            -30.9
+          ],
+          [
+            -50.77,
+            -30.81
+          ],
+          [
+            -50.72,
+            -30.43
+          ],
+          [
+            -50.55,
+            -30.32
+          ],
+          [
+            -50.93,
+            -30.37
+          ],
+          [
+            -51.18,
+            -30.21
+          ],
+          [
+            -51.25,
+            -30.06
+          ],
+          [
+            -51.28,
+            -30.24
+          ],
+          [
+            -51.16,
+            -30.36
+          ],
+          [
+            -51.29,
+            -30.59
+          ],
+          [
+            -51.28,
+            -30.75
+          ],
+          [
+            -51.46,
+            -30.91
+          ],
+          [
+            -51.51,
+            -31.1
+          ],
+          [
+            -51.72,
+            -31.24
+          ],
+          [
+            -51.93,
+            -31.34
+          ],
+          [
+            -51.99,
+            -31.49
+          ],
+          [
+            -52.12,
+            -31.69
+          ],
+          [
+            -52.19,
+            -31.89
+          ],
+          [
+            -52.17,
+            -32.09
+          ],
+          [
+            -52.27,
+            -32.32
+          ],
+          [
+            -52.51,
+            -32.88
+          ],
+          [
+            -52.65,
+            -33.14
+          ],
+          [
+            -52.76,
+            -33.27
+          ],
+          [
+            -52.92,
+            -33.4
+          ],
+          [
+            -53.37,
+            -33.74
+          ],
+          [
+            -53.52,
+            -33.68
+          ],
+          [
+            -53.53,
+            -33.5
+          ],
+          [
+            -53.53,
+            -33.17
+          ],
+          [
+            -53.4,
+            -33.01
+          ],
+          [
+            -53.21,
+            -32.82
+          ],
+          [
+            -53.23,
+            -32.63
+          ],
+          [
+            -53.49,
+            -32.5
+          ],
+          [
+            -53.65,
+            -32.3
+          ],
+          [
+            -53.75,
+            -32.1
+          ],
+          [
+            -53.88,
+            -31.99
+          ],
+          [
+            -54.1,
+            -31.9
+          ],
+          [
+            -54.37,
+            -31.75
+          ],
+          [
+            -54.48,
+            -31.62
+          ],
+          [
+            -54.59,
+            -31.49
+          ],
+          [
+            -54.9,
+            -31.39
+          ],
+          [
+            -55.04,
+            -31.28
+          ],
+          [
+            -55.25,
+            -31.23
+          ],
+          [
+            -55.35,
+            -31.09
+          ],
+          [
+            -55.45,
+            -30.96
+          ],
+          [
+            -55.6,
+            -30.85
+          ],
+          [
+            -55.76,
+            -30.99
+          ],
+          [
+            -55.95,
+            -31.08
+          ],
+          [
+            -56.0,
+            -30.84
+          ],
+          [
+            -56.11,
+            -30.71
+          ],
+          [
+            -56.41,
+            -30.45
+          ],
+          [
+            -56.72,
+            -30.19
+          ],
+          [
+            -56.94,
+            -30.1
+          ],
+          [
+            -57.12,
+            -30.14
+          ],
+          [
+            -57.21,
+            -30.28
+          ],
+          [
+            -57.38,
+            -30.28
+          ],
+          [
+            -57.55,
+            -30.26
+          ],
+          [
+            -57.41,
+            -30.03
+          ],
+          [
+            -57.3,
+            -29.86
+          ],
+          [
+            -57.09,
+            -29.72
+          ],
+          [
+            -56.94,
+            -29.59
+          ],
+          [
+            -56.77,
+            -29.42
+          ],
+          [
+            -56.67,
+            -29.29
+          ],
+          [
+            -56.57,
+            -29.14
+          ],
+          [
+            -56.39,
+            -29.0
+          ],
+          [
+            -56.32,
+            -28.85
+          ],
+          [
+            -56.1,
+            -28.65
+          ],
+          [
+            -55.98,
+            -28.49
+          ],
+          [
+            -55.86,
+            -28.35
+          ],
+          [
+            -55.69,
+            -28.38
+          ],
+          [
+            -55.73,
+            -28.2
+          ],
+          [
+            -55.58,
+            -28.12
+          ],
+          [
+            -55.41,
+            -28.04
+          ],
+          [
+            -55.24,
+            -27.9
+          ],
+          [
+            -55.06,
+            -27.84
+          ],
+          [
+            -54.91,
+            -27.71
+          ],
+          [
+            -54.83,
+            -27.55
+          ],
+          [
+            -54.67,
+            -27.53
+          ],
+          [
+            -54.48,
+            -27.46
+          ],
+          [
+            -54.33,
+            -27.42
+          ],
+          [
+            -54.21,
+            -27.29
+          ],
+          [
+            -54.04,
+            -27.24
+          ],
+          [
+            -53.84,
+            -27.12
+          ],
+          [
+            -53.05,
+            -27.22
+          ],
+          [
+            -52.0,
+            -27.45
+          ],
+          [
+            -51.1,
+            -27.7
+          ],
+          [
+            -50.45,
+            -28.25
+          ],
+          [
+            -49.95,
+            -28.7
+          ]
+        ],
+        "at": "cap2_virada",
+        "phase": [
+          0.45,
+          0.9
+        ]
+      },
+      {
+        "id": "t_sc_juliana",
+        "label": "República Juliana (1839)",
+        "year": "1839",
+        "role": "allied",
+        "revealDir": "north",
+        "polygon": [
+          [
+            -48.62,
+            -26.18
+          ],
+          [
+            -48.7,
+            -26.35
+          ],
+          [
+            -48.66,
+            -26.52
+          ],
+          [
+            -48.68,
+            -26.7
+          ],
+          [
+            -48.62,
+            -26.88
+          ],
+          [
+            -48.59,
+            -27.06
+          ],
+          [
+            -48.6,
+            -27.26
+          ],
+          [
+            -48.64,
+            -27.56
+          ],
+          [
+            -48.61,
+            -27.83
+          ],
+          [
+            -48.62,
+            -28.08
+          ],
+          [
+            -48.69,
+            -28.31
+          ],
+          [
+            -48.8,
+            -28.44
+          ],
+          [
+            -49.02,
+            -28.7
+          ],
+          [
+            -49.27,
+            -28.87
+          ],
+          [
+            -49.5,
+            -29.08
+          ],
+          [
+            -49.75,
+            -29.36
+          ],
+          [
+            -49.95,
+            -28.7
+          ],
+          [
+            -50.45,
+            -28.25
+          ],
+          [
+            -51.1,
+            -27.7
+          ],
+          [
+            -52.0,
+            -27.45
+          ],
+          [
+            -53.05,
+            -27.22
+          ],
+          [
+            -53.75,
+            -27.1
+          ],
+          [
+            -53.72,
+            -26.44
+          ],
+          [
+            -52.35,
+            -26.5
+          ],
+          [
+            -51.35,
+            -26.25
+          ],
+          [
+            -50.2,
+            -26.18
+          ],
+          [
+            -49.2,
+            -26.12
+          ]
+        ],
+        "at": "cap4_laguna_garibaldi",
+        "phase": [
+          0.46,
+          0.88
+        ]
+      },
+      {
+        "id": "t_cerco_fronteira",
+        "label": "Cerco Imperial na Fronteira",
+        "year": "1842–1845",
+        "role": "attacker",
+        "revealDir": "north",
+        "polygon": [
+          [
+            -52.27,
+            -32.32
+          ],
+          [
+            -52.51,
+            -32.88
+          ],
+          [
+            -52.65,
+            -33.14
+          ],
+          [
+            -52.76,
+            -33.27
+          ],
+          [
+            -52.92,
+            -33.4
+          ],
+          [
+            -53.37,
+            -33.74
+          ],
+          [
+            -53.52,
+            -33.68
+          ],
+          [
+            -53.53,
+            -33.5
+          ],
+          [
+            -53.53,
+            -33.17
+          ],
+          [
+            -53.4,
+            -33.01
+          ],
+          [
+            -53.21,
+            -32.82
+          ],
+          [
+            -53.23,
+            -32.63
+          ],
+          [
+            -53.49,
+            -32.5
+          ],
+          [
+            -53.65,
+            -32.3
+          ],
+          [
+            -53.75,
+            -32.1
+          ],
+          [
+            -53.88,
+            -31.99
+          ],
+          [
+            -54.1,
+            -31.9
+          ],
+          [
+            -54.37,
+            -31.75
+          ],
+          [
+            -54.48,
+            -31.62
+          ],
+          [
+            -54.59,
+            -31.49
+          ],
+          [
+            -54.9,
+            -31.39
+          ],
+          [
+            -55.04,
+            -31.28
+          ],
+          [
+            -55.25,
+            -31.23
+          ],
+          [
+            -55.35,
+            -31.09
+          ],
+          [
+            -55.45,
+            -30.96
+          ],
+          [
+            -55.6,
+            -30.85
+          ],
+          [
+            -55.76,
+            -30.99
+          ],
+          [
+            -55.95,
+            -31.08
+          ],
+          [
+            -56.0,
+            -30.84
+          ],
+          [
+            -56.11,
+            -30.71
+          ],
+          [
+            -56.41,
+            -30.45
+          ],
+          [
+            -56.72,
+            -30.19
+          ],
+          [
+            -56.94,
+            -30.1
+          ],
+          [
+            -57.12,
+            -30.14
+          ],
+          [
+            -57.21,
+            -30.28
+          ],
+          [
+            -57.38,
+            -30.28
+          ],
+          [
+            -57.55,
+            -30.26
+          ],
+          [
+            -57.41,
+            -30.03
+          ],
+          [
+            -57.3,
+            -29.86
+          ],
+          [
+            -57.09,
+            -29.72
+          ],
+          [
+            -56.94,
+            -29.59
+          ],
+          [
+            -56.77,
+            -29.42
+          ],
+          [
+            -55.9,
+            -29.65
+          ],
+          [
+            -55.1,
+            -30.25
+          ],
+          [
+            -54.15,
+            -30.75
+          ],
+          [
+            -53.4,
+            -31.15
+          ],
+          [
+            -52.6,
+            -31.75
+          ]
+        ],
+        "at": "cap5_caxias_cerco",
+        "phase": [
+          0.55,
+          0.92
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "r_azenha_piratini",
+        "label": "Levante até Piratini (1835–1836)",
+        "style": "solid",
+        "points": [
+          [
+            -51.23,
+            -30.03
+          ],
+          [
+            -52.1,
+            -30.6
+          ],
+          [
+            -53.05,
+            -31.15
+          ],
+          [
+            -53.75,
+            -31.42
+          ],
+          [
+            -53.1,
+            -31.45
+          ]
+        ],
+        "at": "cap2_virada",
+        "phase": [
+          0.2,
+          0.85
+        ]
+      },
+      {
+        "id": "r_pampa_riopardo",
+        "label": "Avanço sobre Rio Pardo (1838)",
+        "style": "solid",
+        "points": [
+          [
+            -53.1,
+            -31.45
+          ],
+          [
+            -52.85,
+            -30.9
+          ],
+          [
+            -52.6,
+            -30.4
+          ],
+          [
+            -52.38,
+            -29.99
+          ]
+        ],
+        "at": "cap3_pampa_porto",
+        "phase": [
+          0.1,
+          0.52
+        ]
+      },
+      {
+        "id": "r_garibaldi_laguna",
+        "label": "Lanchões por terra até Laguna (1839)",
+        "style": "dashed",
+        "points": [
+          [
+            -51.2,
+            -30.8
+          ],
+          [
+            -50.7,
+            -30.4
+          ],
+          [
+            -50.13,
+            -29.98
+          ],
+          [
+            -49.55,
+            -29.35
+          ],
+          [
+            -48.78,
+            -28.48
+          ]
+        ],
+        "at": "cap4_laguna_garibaldi",
+        "phase": [
+          0.14,
+          0.68
+        ]
+      },
+      {
+        "id": "r_marinha_laguna",
+        "label": "Contra-ofensiva naval do Império",
+        "style": "dashed",
+        "points": [
+          [
+            -43.17,
+            -22.91
+          ],
+          [
+            -45.2,
+            -24.5
+          ],
+          [
+            -47.6,
+            -26.5
+          ],
+          [
+            -48.78,
+            -28.48
+          ],
+          [
+            -50.1,
+            -30.2
+          ],
+          [
+            -52.1,
+            -32.03
+          ]
+        ],
+        "at": "cap5_caxias_cerco",
+        "phase": [
+          0.05,
+          0.44
+        ]
+      },
+      {
+        "id": "r_caxias_cerco",
+        "label": "Cerco de Caxias na fronteira (1842–1845)",
+        "style": "solid",
+        "points": [
+          [
+            -52.1,
+            -32.03
+          ],
+          [
+            -53.49,
+            -30.51
+          ],
+          [
+            -54.8,
+            -30.05
+          ],
+          [
+            -55.79,
+            -29.78
+          ],
+          [
+            -55.2,
+            -30.5
+          ],
+          [
+            -54.67,
+            -30.98
+          ]
+        ],
+        "at": "cap5_caxias_cerco",
+        "phase": [
+          0.48,
+          0.94
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "Porto Alegre",
+        "lon": -51.23,
+        "lat": -30.03,
+        "major": true,
+        "at": "cap1_gancho",
+        "phase": 0.1
+      },
+      {
+        "name": "Seival",
+        "lon": -53.75,
+        "lat": -31.42,
+        "major": false,
+        "at": "cap2_virada",
+        "phase": 0.48
+      },
+      {
+        "name": "Piratini",
+        "lon": -53.1,
+        "lat": -31.45,
+        "major": true,
+        "at": "cap2_virada",
+        "phase": 0.65
+      },
+      {
+        "name": "Rio Pardo",
+        "lon": -52.38,
+        "lat": -29.99,
+        "major": false,
+        "at": "cap3_pampa_porto",
+        "phase": 0.35
+      },
+      {
+        "name": "Rio Grande",
+        "lon": -52.1,
+        "lat": -32.03,
+        "major": false,
+        "at": "cap3_pampa_porto",
+        "phase": 0.65
+      },
+      {
+        "name": "Tramandaí",
+        "lon": -50.13,
+        "lat": -29.98,
+        "major": false,
+        "at": "cap4_laguna_garibaldi",
+        "phase": 0.38
+      },
+      {
+        "name": "Laguna",
+        "lon": -48.78,
+        "lat": -28.48,
+        "major": true,
+        "at": "cap4_laguna_garibaldi",
+        "phase": 0.65
+      },
+      {
+        "name": "Rio de Janeiro",
+        "lon": -43.17,
+        "lat": -22.91,
+        "major": true,
+        "at": "cap5_caxias_cerco",
+        "phase": 0.08
+      },
+      {
+        "name": "Caçapava",
+        "lon": -53.49,
+        "lat": -30.51,
+        "major": false,
+        "at": "cap5_caxias_cerco",
+        "phase": 0.35
+      },
+      {
+        "name": "Alegrete",
+        "lon": -55.79,
+        "lat": -29.78,
+        "major": false,
+        "at": "cap5_caxias_cerco",
+        "phase": 0.48
+      },
+      {
+        "name": "Porongos",
+        "lon": -53.42,
+        "lat": -31.55,
+        "major": false,
+        "at": "cap6_impacto",
+        "phase": 0.25
+      },
+      {
+        "name": "Poncho Verde",
+        "lon": -54.67,
+        "lat": -30.98,
+        "major": true,
+        "at": "cap7_conclusao",
+        "phase": 0.12
+      }
+    ],
+    "cameraWaypoints": [
+      {
+        "at": "cap3_pampa_porto",
+        "phase": 0.0,
+        "lon": -52.6,
+        "lat": -30.8,
+        "zoom": 1.45
+      },
+      {
+        "followRoute": "r_pampa_riopardo",
+        "zoom": 1.38
+      },
+      {
+        "followRoute": "r_garibaldi_laguna",
+        "zoom": 1.24
+      },
+      {
+        "followRoute": "r_marinha_laguna",
+        "zoom": 0.85
+      },
+      {
+        "at": "cap5_caxias_cerco",
+        "phase": 0.72,
+        "lon": -53.2,
+        "lat": -29.4,
+        "zoom": 0.9
+      },
+      {
+        "at": "cap6_impacto",
+        "phase": 0.45,
+        "lon": -52.6,
+        "lat": -29.6,
+        "zoom": 0.84
+      },
+      {
+        "at": "cap7_conclusao",
+        "phase": 0.5,
+        "lon": -51.8,
+        "lat": -29.2,
+        "zoom": 0.78
+      }
+    ]
+  },
+  "sfxCues": [
+    {
+      "time": 0.55,
+      "type": "paper_slide",
+      "gain": 0.45
+    },
+    {
+      "time": 0.8,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 17.45,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 34.74,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 35.14,
+      "type": "highlighter_swipe",
+      "gain": 0.62
+    },
+    {
+      "time": 36.5,
+      "type": "camera_whoosh",
+      "gain": 0.52
+    },
+    {
+      "time": 43.58,
+      "type": "stamp_tick",
+      "gain": 0.48
+    },
+    {
+      "time": 52.24,
+      "type": "camera_whoosh",
+      "gain": 0.48
+    },
+    {
+      "time": 63.82,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 69.91,
+      "type": "camera_whoosh",
+      "gain": 0.46
+    },
+    {
+      "time": 81.05,
+      "type": "stamp_tick",
+      "gain": 0.52
+    },
+    {
+      "time": 86.18,
+      "type": "camera_whoosh",
+      "gain": 0.44
+    },
+    {
+      "time": 96.65,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 100.83,
+      "type": "camera_whoosh",
+      "gain": 0.44
+    },
+    {
+      "time": 114.65,
+      "type": "paper_slide",
+      "gain": 0.55
+    }
+  ]
+}
