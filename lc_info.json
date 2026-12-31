@@ -1,27 +1,25 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-31T12:50:23",
-  "updatedAtLabel": "31/12/2026 às 12:50",
+  "updatedAt": "2026-12-31T12:59:18",
+  "updatedAtLabel": "31/12/2026 às 12:59",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-31T13:19:19",
-    "nextSyncLabel": "13:19",
-    "lastTrigger": "agendado",
-    "onDemand": true
+    "nextSyncAt": "2026-12-31T13:29:18",
+    "nextSyncLabel": "13:29"
   },
   "infra": {
     "supabaseRef": "conectado",
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 139694,
-    "followers": 2021,
-    "likes": 6738,
+    "views": 139755,
+    "followers": 2024,
+    "likes": 6744,
     "comments": 79,
-    "onlineApis": 10
+    "onlineApis": 11
   },
   "channels": [
     {
@@ -39,10 +37,10 @@
       "queueLabel": "46/54 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "31/12/2026 às 12:49",
+        "collectedAt": "31/12/2026 às 12:58",
         "totals": {
           "followers": 234,
-          "views": 28354,
+          "views": 28358,
           "likes": 1496,
           "comments": 24,
           "posts": 84,
@@ -57,7 +55,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 45,
-            "views": 10682,
+            "views": 10683,
             "likes": 381,
             "comments": 2,
             "posts": 46,
@@ -168,8 +166,7 @@
             "blockedIds": [
               "FO_FAy96OfY"
             ],
-            "syncedAt": "31/12/2026 12:49",
-            "apiOkAt": "2026-12-31T12:49:59"
+            "syncedAt": "31/12/2026 12:58"
           },
           "instagram": {
             "platform": "instagram",
@@ -178,7 +175,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 172,
-            "views": 16001,
+            "views": 16004,
             "likes": 972,
             "comments": 16,
             "posts": 29,
@@ -239,15 +236,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "31/12/2026 12:49",
-            "apiOkAt": "2026-12-31T12:49:59",
-            "publicCheck": {
-              "followers": 172,
-              "likes": null,
-              "posts": 29,
-              "views": null,
-              "checkedAt": "31/12/2026 12:50"
-            }
+            "syncedAt": "31/12/2026 12:58"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -323,15 +312,7 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "31/12/2026 12:49",
-            "apiOkAt": "2026-12-31T12:49:59",
-            "publicCheck": {
-              "followers": 17,
-              "likes": 143,
-              "posts": 9,
-              "views": null,
-              "checkedAt": "31/12/2026 12:50"
-            }
+            "syncedAt": "31/12/2026 12:58"
           }
         }
       },
@@ -383,11 +364,11 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "31/12/2026 às 12:49",
+        "collectedAt": "31/12/2026 às 12:59",
         "totals": {
-          "followers": 92,
-          "views": 43749,
-          "likes": 1942,
+          "followers": 93,
+          "views": 43785,
+          "likes": 1946,
           "comments": 17,
           "posts": 47,
           "onlineCount": 3,
@@ -400,9 +381,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
-            "followers": 78,
-            "views": 27277,
-            "likes": 702,
+            "followers": 79,
+            "views": 27282,
+            "likes": 703,
             "comments": 12,
             "posts": 22,
             "topContent": [
@@ -488,8 +469,7 @@
             "blockedIds": [
               "_dnJZx1GtyU"
             ],
-            "syncedAt": "31/12/2026 12:49",
-            "apiOkAt": "2026-12-31T12:49:59"
+            "syncedAt": "31/12/2026 12:58"
           },
           "instagram": {
             "platform": "instagram",
@@ -498,8 +478,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 12,
-            "views": 15545,
-            "likes": 1197,
+            "views": 15576,
+            "likes": 1200,
             "comments": 2,
             "posts": 22,
             "topContent": [
@@ -559,15 +539,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "31/12/2026 12:49",
-            "apiOkAt": "2026-12-31T12:49:59",
-            "publicCheck": {
-              "followers": 12,
-              "likes": null,
-              "posts": 22,
-              "views": null,
-              "checkedAt": "31/12/2026 12:50"
-            }
+            "syncedAt": "31/12/2026 12:58"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -613,15 +585,7 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "31/12/2026 12:49",
-            "apiOkAt": "2026-12-31T12:49:59",
-            "publicCheck": {
-              "followers": 2,
-              "likes": 43,
-              "posts": 3,
-              "views": null,
-              "checkedAt": "31/12/2026 12:50"
-            }
+            "syncedAt": "31/12/2026 12:59"
           }
         }
       },
@@ -678,11 +642,11 @@
       "queueTotal": 21,
       "queueLabel": "20/21 dez (1/dia)",
       "social": {
-        "collectedAt": "31/12/2026 às 12:49",
+        "collectedAt": "31/12/2026 às 12:59",
         "totals": {
-          "followers": 1679,
-          "views": 60521,
-          "likes": 3106,
+          "followers": 1680,
+          "views": 60542,
+          "likes": 3109,
           "comments": 37,
           "posts": 39,
           "onlineCount": 3,
@@ -778,8 +742,7 @@
               "glaX2X7RkcQ"
             ],
             "blockedIds": [],
-            "syncedAt": "31/12/2026 12:49",
-            "apiOkAt": "2026-12-31T12:49:59"
+            "syncedAt": "31/12/2026 12:59"
           },
           "instagram": {
             "platform": "instagram",
@@ -787,9 +750,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 1588,
-            "views": 45672,
-            "likes": 2599,
+            "followers": 1589,
+            "views": 45693,
+            "likes": 2602,
             "comments": 31,
             "posts": 19,
             "topContent": [
@@ -797,8 +760,8 @@
                 "id": "17894611077468830",
                 "title": "🖍️ O erro invisível do viés da sobrevivência",
                 "publishedAt": "2026-12-24",
-                "views": 26747,
-                "likes": 1564,
+                "views": 26762,
+                "likes": 1565,
                 "comments": 21,
                 "url": "https://www.instagram.com/reel/DhVJ2jaN0Lb/"
               },
@@ -806,7 +769,7 @@
                 "id": "18353251837286064",
                 "title": "🖍️ O truque da pipoca média no cinema",
                 "publishedAt": "2026-12-28",
-                "views": 4279,
+                "views": 4280,
                 "likes": 238,
                 "comments": 3,
                 "url": "https://www.instagram.com/reel/DhfdCN_uM8X/"
@@ -824,8 +787,8 @@
                 "id": "17885630799547246",
                 "title": "🖍️ Organize seu dia com 4 quadrados",
                 "publishedAt": "2026-12-25",
-                "views": 2026,
-                "likes": 84,
+                "views": 2027,
+                "likes": 85,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhXuo69KVBl/"
               },
@@ -849,8 +812,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "31/12/2026 12:49",
-            "apiOkAt": "2026-12-31T12:49:59"
+            "syncedAt": "31/12/2026 12:59"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -876,8 +838,7 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "31/12/2026 12:49",
-            "apiOkAt": "2026-12-31T12:49:59"
+            "syncedAt": "31/12/2026 12:59"
           }
         }
       },
@@ -923,33 +884,65 @@
       "id": "clipes-de-filmes",
       "name": "LUFLIX",
       "status": "ativo",
-      "statusNote": "Novelinhas, Filmes & Séries · @luflix",
+      "statusNote": "Novelinhas, Filmes & Séries · @luflixoficiall",
       "style": "Novelinhas & Séries Verticais · 9:16",
       "format": "9:16 Vertical · PT-BR",
       "voiceSystem": "Pasta Desktop/LUFLIX",
-      "voiceShort": "@luflix",
-      "videosReady": 2,
-      "totalDurationSec": 91.8,
+      "voiceShort": "@luflixoficiall",
+      "videosReady": 3,
+      "totalDurationSec": 121.8,
       "queueDone": 0,
-      "queueTotal": 2,
-      "queueLabel": "2 coleções · 2 vídeos",
+      "queueTotal": 3,
+      "queueLabel": "2 coleções · 3 vídeos",
       "social": {
-        "collectedAt": "31/12/2026 às 12:49",
+        "collectedAt": "31/12/2026 às 12:59",
         "totals": {
-          "followers": 0,
+          "followers": 1,
           "views": 0,
           "likes": 0,
           "comments": 0,
-          "posts": 0,
-          "onlineCount": 0,
+          "posts": 2,
+          "onlineCount": 1,
           "publicCount": 0
         },
         "platforms": {
           "youtube": {
             "platform": "youtube",
-            "status": "not_configured",
-            "statusLabel": "Não conectado",
-            "note": "Sem youtube_token.json nesta pasta de canal."
+            "status": "online",
+            "statusLabel": "API Online",
+            "accountName": "LuFlix",
+            "handle": "@luflixoficiall",
+            "followers": 1,
+            "views": 0,
+            "likes": 0,
+            "comments": 0,
+            "posts": 2,
+            "topContent": [
+              {
+                "id": "V8r0b7rdrKQ",
+                "title": "O advogado dele era um galo que só cantava quando alguém mentia 🐓 #shorts #novelinha #drama",
+                "publishedAt": "2026-12-31",
+                "views": 0,
+                "likes": 0,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=V8r0b7rdrKQ"
+              },
+              {
+                "id": "nrRv_G_ZeLg",
+                "title": "Ele derrubou o café da senhora na calçada… sem imaginar quem ela era 😱 #shorts #novelinha #drama",
+                "publishedAt": "2026-12-31",
+                "views": 0,
+                "likes": 0,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=nrRv_G_ZeLg"
+              }
+            ],
+            "publicIds": [
+              "V8r0b7rdrKQ",
+              "nrRv_G_ZeLg"
+            ],
+            "blockedIds": [],
+            "syncedAt": "31/12/2026 12:59"
           },
           "instagram": {
             "platform": "instagram",
@@ -971,13 +964,20 @@
           "title": "Ele derrubou o café da senhora na calçada… sem imaginar quem ela era 😱",
           "duration": 30.0,
           "sizeLabel": "12.2 MB",
-          "qualityBadge": "Pronto"
+          "qualityBadge": "No YouTube"
         },
         {
           "id": "fila__02",
           "title": "O galo advogado",
           "duration": 61.8,
           "sizeLabel": "23.2 MB",
+          "qualityBadge": "No YouTube"
+        },
+        {
+          "id": "fila__01",
+          "title": "A vendedora de cafe",
+          "duration": 30.0,
+          "sizeLabel": "12.2 MB",
           "qualityBadge": "Pronto"
         }
       ]
@@ -997,11 +997,11 @@
       "queueTotal": 11,
       "queueLabel": "5 temas na fila",
       "social": {
-        "collectedAt": "31/12/2026 às 12:49",
+        "collectedAt": "31/12/2026 às 12:59",
         "totals": {
           "followers": 16,
           "views": 7070,
-          "likes": 194,
+          "likes": 193,
           "comments": 1,
           "posts": 5,
           "onlineCount": 1,
@@ -1016,7 +1016,7 @@
             "handle": "@fatosnoespaco",
             "followers": 16,
             "views": 7070,
-            "likes": 194,
+            "likes": 193,
             "comments": 1,
             "posts": 5,
             "topContent": [
@@ -1061,7 +1061,7 @@
                 "title": "E se a Terra parasse de girar? #shorts #espaço #terra",
                 "publishedAt": "2026-12-31",
                 "views": 844,
-                "likes": 36,
+                "likes": 35,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=rVtK3kSQCdY"
               }
@@ -1074,8 +1074,7 @@
               "rVtK3kSQCdY"
             ],
             "blockedIds": [],
-            "syncedAt": "31/12/2026 12:49",
-            "apiOkAt": "2026-12-31T12:49:59"
+            "syncedAt": "31/12/2026 12:59"
           },
           "instagram": {
             "platform": "instagram",

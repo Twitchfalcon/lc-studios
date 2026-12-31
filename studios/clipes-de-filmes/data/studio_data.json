@@ -4,7 +4,7 @@
   "name": "LUFLIX",
   "tagline": "NOVELINHAS, FILMES E SÉRIES VERTICAIS",
   "description": "Bem-vindo à LUFLIX: novelinhas, filmes e séries verticais reunidos em um só lugar, com histórias marcantes e viradas inesperadas para maratonar a qualquer hora. Inscreva-se e aperte o play!",
-  "arroba": "@luflix",
+  "arroba": "@luflixoficiall",
   "avatar": {
    "url": "./assets/channel_branding/avatar.png",
    "name": "avatar.png",
@@ -26,7 +26,7 @@
    "originalTitle": "",
    "accent": "#FFD54F",
    "url": "",
-   "clips": 1,
+   "clips": 2,
    "importado": false,
    "origem": "Desktop/LUFLIX"
   },
@@ -43,6 +43,51 @@
   }
  ],
  "episodes": [
+  {
+   "id": "fila__01",
+   "film": "fila",
+   "filmTitle": "fila",
+   "year": null,
+   "originalTitle": "",
+   "number": 1,
+   "slug": "01 - A vendedora de cafe",
+   "title": "A vendedora de cafe",
+   "hook": "A VENDEDORA DE CAFE",
+   "desc": "",
+   "score": 85,
+   "criterios": {},
+   "desfecho": "",
+   "porQueViraliza": "",
+   "parte": 1,
+   "grupo": 1,
+   "start": "",
+   "end": "",
+   "trecho": "0:30",
+   "duration_s": 30.0,
+   "size_mb": 12.2,
+   "resolution": "9:16 Vertical",
+   "source_folder": "Desktop/LUFLIX",
+   "video": null,
+   "thumb9x16": {
+    "url": "./assets/thumbs/fila__01 - A vendedora de cafe.jpg",
+    "name": "fila__01 - A vendedora de cafe.jpg",
+    "sizeLabel": "159 KB",
+    "mtime": 1798732159
+   },
+   "thumbPng": null,
+   "accent": "#FFD54F",
+   "social": {
+    "youtube_title": "A vendedora de cafe #shorts #novelinha",
+    "youtube": "A vendedora de cafe\n\nfila.\nSiga @luflixoficiall para mais novelinhas e histórias assim!",
+    "tiktok": "A vendedora de cafe\nSiga @luflixoficiall para mais novelinhas e histórias assim!\n\n#luflix #fila #novelinha #fy #viral",
+    "instagram": "A vendedora de cafe\nSiga @luflixoficiall para mais novelinhas e histórias assim!\n\n#luflix #fila #novelinha #fy #viral",
+    "base": "A vendedora de cafe"
+   },
+   "corte_por_tempo": false,
+   "youtube": null,
+   "tiktok_url": "",
+   "instagram_url": ""
+  },
   {
    "id": "fila__02",
    "film": "fila",
@@ -78,13 +123,17 @@
    "accent": "#FFD54F",
    "social": {
     "youtube_title": "O galo advogado #shorts #novelinha",
-    "youtube": "O galo advogado\n\nfila.\nSiga @luflix para mais novelinhas e histórias assim!",
-    "tiktok": "O galo advogado\nSiga @luflix para mais novelinhas e histórias assim!\n\n#luflix #fila #novelinha #fy #viral",
-    "instagram": "O galo advogado\nSiga @luflix para mais novelinhas e histórias assim!\n\n#luflix #fila #novelinha #fy #viral",
+    "youtube": "O galo advogado\n\nfila.\nSiga @luflixoficiall para mais novelinhas e histórias assim!",
+    "tiktok": "O galo advogado\nSiga @luflixoficiall para mais novelinhas e histórias assim!\n\n#luflix #fila #novelinha #fy #viral",
+    "instagram": "O galo advogado\nSiga @luflixoficiall para mais novelinhas e histórias assim!\n\n#luflix #fila #novelinha #fy #viral",
     "base": "O galo advogado"
    },
    "corte_por_tempo": false,
-   "youtube": null,
+   "youtube": {
+    "id": "V8r0b7rdrKQ",
+    "url": "https://www.youtube.com/watch?v=V8r0b7rdrKQ",
+    "embed": "https://www.youtube-nocookie.com/embed/V8r0b7rdrKQ"
+   },
    "tiktok_url": "",
    "instagram_url": ""
   },
@@ -129,12 +178,25 @@
     "base": "Ele derrubou o café da senhora na calçada… sem imaginar quem ela era 😱\nEle mandou a senhora tirar a barraca de café da frente da empresa e ainda derrubou o ganha-pão dela na calçada. Só que minutos depois, dentro da sala de reunião, uma porta se abriu e mudou tudo."
    },
    "corte_por_tempo": false,
-   "youtube": null,
+   "youtube": {
+    "id": "nrRv_G_ZeLg",
+    "url": "https://www.youtube.com/watch?v=nrRv_G_ZeLg",
+    "embed": "https://www.youtube-nocookie.com/embed/nrRv_G_ZeLg"
+   },
    "tiktok_url": "",
    "instagram_url": ""
   }
  ],
  "thumbnails": [
+  {
+   "url": "./assets/thumbs/fila__01 - A vendedora de cafe.jpg",
+   "name": "fila__01 - A vendedora de cafe.jpg",
+   "sizeLabel": "159 KB",
+   "mtime": 1798732159,
+   "label": "#01 A vendedora de cafe · Capa 9:16",
+   "episodeId": "fila__01",
+   "film": "fila"
+  },
   {
    "url": "./assets/thumbs/fila__02 - O galo advogado.jpg",
    "name": "fila__02 - O galo advogado.jpg",
