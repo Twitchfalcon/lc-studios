@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-31T10:20:31",
-  "updatedAtLabel": "31/12/2026 às 10:20",
+  "updatedAt": "2026-12-31T10:50:25",
+  "updatedAtLabel": "31/12/2026 às 10:50",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-31T10:49:49",
-    "nextSyncLabel": "10:49",
+    "nextSyncAt": "2026-12-31T11:19:19",
+    "nextSyncLabel": "11:19",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 137074,
-    "followers": 2000,
-    "likes": 6484,
+    "views": 137679,
+    "followers": 2005,
+    "likes": 6523,
     "comments": 77,
     "onlineApis": 10
   },
@@ -39,11 +39,11 @@
       "queueLabel": "46/54 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "31/12/2026 às 10:19",
+        "collectedAt": "31/12/2026 às 10:49",
         "totals": {
           "followers": 234,
-          "views": 28156,
-          "likes": 1479,
+          "views": 28186,
+          "likes": 1481,
           "comments": 23,
           "posts": 84,
           "onlineCount": 3,
@@ -57,8 +57,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 45,
-            "views": 10654,
-            "likes": 378,
+            "views": 10663,
+            "likes": 379,
             "comments": 2,
             "posts": 46,
             "topContent": [
@@ -147,8 +147,8 @@
               "WbEuvjF3VN8",
               "QuhOgyt4zyY",
               "NXbrHDlxk40",
-              "OkC0Nood2IU",
               "40zcYKeIyk4",
+              "OkC0Nood2IU",
               "2xeGcuvZzTc",
               "ZGueHr_l2CY",
               "fzud8-9hnDQ",
@@ -168,8 +168,8 @@
             "blockedIds": [
               "FO_FAy96OfY"
             ],
-            "syncedAt": "31/12/2026 10:19",
-            "apiOkAt": "2026-12-31T10:20:07"
+            "syncedAt": "31/12/2026 10:49",
+            "apiOkAt": "2026-12-31T10:50:01"
           },
           "instagram": {
             "platform": "instagram",
@@ -178,8 +178,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 172,
-            "views": 15831,
-            "likes": 958,
+            "views": 15852,
+            "likes": 959,
             "comments": 15,
             "posts": 29,
             "topContent": [
@@ -239,14 +239,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "31/12/2026 10:19",
-            "apiOkAt": "2026-12-31T10:20:07",
+            "syncedAt": "31/12/2026 10:49",
+            "apiOkAt": "2026-12-31T10:50:01",
             "publicCheck": {
-              "followers": 169,
+              "followers": 172,
               "likes": null,
               "posts": 29,
               "views": null,
-              "checkedAt": "31/12/2026 10:20"
+              "checkedAt": "31/12/2026 10:50"
             }
           },
           "tiktok": {
@@ -323,14 +323,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "31/12/2026 10:19",
-            "apiOkAt": "2026-12-31T10:20:07",
+            "syncedAt": "31/12/2026 10:49",
+            "apiOkAt": "2026-12-31T10:50:01",
             "publicCheck": {
               "followers": 17,
               "likes": 143,
               "posts": 9,
               "views": null,
-              "checkedAt": "31/12/2026 10:20"
+              "checkedAt": "31/12/2026 10:50"
             }
           }
         }
@@ -383,11 +383,11 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "31/12/2026 às 10:19",
+        "collectedAt": "31/12/2026 às 10:49",
         "totals": {
-          "followers": 89,
-          "views": 42525,
-          "likes": 1782,
+          "followers": 90,
+          "views": 42704,
+          "likes": 1803,
           "comments": 16,
           "posts": 47,
           "onlineCount": 3,
@@ -400,9 +400,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
-            "followers": 75,
-            "views": 27090,
-            "likes": 673,
+            "followers": 76,
+            "views": 27176,
+            "likes": 684,
             "comments": 11,
             "posts": 22,
             "topContent": [
@@ -488,8 +488,8 @@
             "blockedIds": [
               "_dnJZx1GtyU"
             ],
-            "syncedAt": "31/12/2026 10:19",
-            "apiOkAt": "2026-12-31T10:20:07"
+            "syncedAt": "31/12/2026 10:49",
+            "apiOkAt": "2026-12-31T10:50:01"
           },
           "instagram": {
             "platform": "instagram",
@@ -498,8 +498,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 12,
-            "views": 14508,
-            "likes": 1066,
+            "views": 14601,
+            "likes": 1076,
             "comments": 2,
             "posts": 22,
             "topContent": [
@@ -559,14 +559,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "31/12/2026 10:19",
-            "apiOkAt": "2026-12-31T10:20:07",
+            "syncedAt": "31/12/2026 10:49",
+            "apiOkAt": "2026-12-31T10:50:01",
             "publicCheck": {
               "followers": 12,
               "likes": null,
               "posts": 22,
               "views": null,
-              "checkedAt": "31/12/2026 10:20"
+              "checkedAt": "31/12/2026 10:50"
             }
           },
           "tiktok": {
@@ -613,14 +613,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "31/12/2026 10:19",
-            "apiOkAt": "2026-12-31T10:20:07",
+            "syncedAt": "31/12/2026 10:49",
+            "apiOkAt": "2026-12-31T10:50:01",
             "publicCheck": {
               "followers": 2,
               "likes": 43,
               "posts": 3,
               "views": null,
-              "checkedAt": "31/12/2026 10:20"
+              "checkedAt": "31/12/2026 10:50"
             }
           }
         }
@@ -678,11 +678,11 @@
       "queueTotal": 21,
       "queueLabel": "20/21 dez (1/dia)",
       "social": {
-        "collectedAt": "31/12/2026 às 10:20",
+        "collectedAt": "31/12/2026 às 10:49",
         "totals": {
-          "followers": 1667,
-          "views": 59997,
-          "likes": 3061,
+          "followers": 1669,
+          "views": 60122,
+          "likes": 3065,
           "comments": 37,
           "posts": 39,
           "onlineCount": 3,
@@ -696,8 +696,8 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 88,
-            "views": 14829,
-            "likes": 500,
+            "views": 14831,
+            "likes": 501,
             "comments": 6,
             "posts": 19,
             "topContent": [
@@ -778,8 +778,8 @@
               "glaX2X7RkcQ"
             ],
             "blockedIds": [],
-            "syncedAt": "31/12/2026 10:19",
-            "apiOkAt": "2026-12-31T10:20:07"
+            "syncedAt": "31/12/2026 10:49",
+            "apiOkAt": "2026-12-31T10:50:01"
           },
           "instagram": {
             "platform": "instagram",
@@ -787,9 +787,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 1576,
-            "views": 45163,
-            "likes": 2557,
+            "followers": 1578,
+            "views": 45286,
+            "likes": 2560,
             "comments": 31,
             "posts": 19,
             "topContent": [
@@ -797,8 +797,8 @@
                 "id": "17894611077468830",
                 "title": "🖍️ O erro invisível do viés da sobrevivência",
                 "publishedAt": "2026-12-24",
-                "views": 26464,
-                "likes": 1545,
+                "views": 26535,
+                "likes": 1546,
                 "comments": 21,
                 "url": "https://www.instagram.com/reel/DhVJ2jaN0Lb/"
               },
@@ -806,7 +806,7 @@
                 "id": "18353251837286064",
                 "title": "🖍️ O truque da pipoca média no cinema",
                 "publishedAt": "2026-12-28",
-                "views": 4248,
+                "views": 4254,
                 "likes": 235,
                 "comments": 3,
                 "url": "https://www.instagram.com/reel/DhfdCN_uM8X/"
@@ -815,7 +815,7 @@
                 "id": "18118182584152525",
                 "title": "🖍️ A curva da falsa confiança (Dunning-Kruger)",
                 "publishedAt": "2026-12-27",
-                "views": 2646,
+                "views": 2647,
                 "likes": 147,
                 "comments": 5,
                 "url": "https://www.instagram.com/reel/Dhc64oFqNHd/"
@@ -833,7 +833,7 @@
                 "id": "17980916582942630",
                 "title": "🖍️ O prêmio por ratos que piorou a praga (Efeito Cobra)",
                 "publishedAt": "2026-12-26",
-                "views": 1832,
+                "views": 1833,
                 "likes": 109,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/Dhah8QzSpi4/"
@@ -849,8 +849,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "31/12/2026 10:20",
-            "apiOkAt": "2026-12-31T10:20:07"
+            "syncedAt": "31/12/2026 10:49",
+            "apiOkAt": "2026-12-31T10:50:01"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -876,8 +876,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "31/12/2026 10:20",
-            "apiOkAt": "2026-12-31T10:20:07"
+            "syncedAt": "31/12/2026 10:49",
+            "apiOkAt": "2026-12-31T10:50:01"
           }
         }
       },
@@ -934,7 +934,7 @@
       "queueTotal": 2,
       "queueLabel": "2 coleções · 2 vídeos",
       "social": {
-        "collectedAt": "31/12/2026 às 10:20",
+        "collectedAt": "31/12/2026 às 10:49",
         "totals": {
           "followers": 0,
           "views": 0,
@@ -997,11 +997,11 @@
       "queueTotal": 11,
       "queueLabel": "5 temas na fila",
       "social": {
-        "collectedAt": "31/12/2026 às 10:20",
+        "collectedAt": "31/12/2026 às 10:50",
         "totals": {
-          "followers": 10,
-          "views": 6396,
-          "likes": 162,
+          "followers": 12,
+          "views": 6667,
+          "likes": 174,
           "comments": 1,
           "posts": 5,
           "onlineCount": 1,
@@ -1014,9 +1014,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos no Espaço",
             "handle": "@fatosnoespaco",
-            "followers": 10,
-            "views": 6396,
-            "likes": 162,
+            "followers": 12,
+            "views": 6667,
+            "likes": 174,
             "comments": 1,
             "posts": 5,
             "topContent": [
@@ -1043,7 +1043,7 @@
                 "title": "E se a Terra tivesse anéis como Saturno? #shorts #espaço #astronomia",
                 "publishedAt": "2026-12-28",
                 "views": 1276,
-                "likes": 41,
+                "likes": 42,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=7f-hahZ90kI"
               },
@@ -1060,8 +1060,8 @@
                 "id": "rVtK3kSQCdY",
                 "title": "E se a Terra parasse de girar? #shorts #espaço #terra",
                 "publishedAt": "2026-12-31",
-                "views": 170,
-                "likes": 5,
+                "views": 441,
+                "likes": 16,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=rVtK3kSQCdY"
               }
@@ -1074,8 +1074,8 @@
               "rVtK3kSQCdY"
             ],
             "blockedIds": [],
-            "syncedAt": "31/12/2026 10:20",
-            "apiOkAt": "2026-12-31T10:20:07"
+            "syncedAt": "31/12/2026 10:50",
+            "apiOkAt": "2026-12-31T10:50:01"
           },
           "instagram": {
             "platform": "instagram",
