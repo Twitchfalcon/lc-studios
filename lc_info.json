@@ -1,23 +1,25 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-31T08:33:52",
-  "updatedAtLabel": "31/12/2026 às 08:33",
+  "updatedAt": "2026-12-31T08:50:33",
+  "updatedAtLabel": "31/12/2026 às 08:50",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-31T09:03:52",
-    "nextSyncLabel": "09:03"
+    "nextSyncAt": "2026-12-31T09:19:19",
+    "nextSyncLabel": "09:19",
+    "lastTrigger": "agendado",
+    "onDemand": true
   },
   "infra": {
     "supabaseRef": "conectado",
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 136276,
-    "followers": 1979,
-    "likes": 6453,
+    "views": 136349,
+    "followers": 1981,
+    "likes": 6461,
     "comments": 76,
     "onlineApis": 10
   },
@@ -37,11 +39,11 @@
       "queueLabel": "46/54 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "31/12/2026 às 08:33",
+        "collectedAt": "31/12/2026 às 08:49",
         "totals": {
           "followers": 234,
-          "views": 28368,
-          "likes": 1491,
+          "views": 28386,
+          "likes": 1495,
           "comments": 23,
           "posts": 82,
           "onlineCount": 3,
@@ -165,7 +167,8 @@
             "blockedIds": [
               "FO_FAy96OfY"
             ],
-            "syncedAt": "31/12/2026 08:33"
+            "syncedAt": "31/12/2026 08:49",
+            "apiOkAt": "2026-12-31T08:50:08"
           },
           "instagram": {
             "platform": "instagram",
@@ -174,8 +177,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 172,
-            "views": 16061,
-            "likes": 970,
+            "views": 16079,
+            "likes": 974,
             "comments": 15,
             "posts": 28,
             "topContent": [
@@ -235,7 +238,15 @@
               }
             ],
             "note": "",
-            "syncedAt": "31/12/2026 08:33"
+            "syncedAt": "31/12/2026 08:49",
+            "apiOkAt": "2026-12-31T08:50:08",
+            "publicCheck": {
+              "followers": 169,
+              "likes": null,
+              "posts": 28,
+              "views": null,
+              "checkedAt": "31/12/2026 08:50"
+            }
           },
           "tiktok": {
             "platform": "tiktok",
@@ -311,7 +322,15 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "31/12/2026 08:33"
+            "syncedAt": "31/12/2026 08:49",
+            "apiOkAt": "2026-12-31T08:50:08",
+            "publicCheck": {
+              "followers": 17,
+              "likes": 143,
+              "posts": 9,
+              "views": null,
+              "checkedAt": "31/12/2026 08:50"
+            }
           }
         }
       },
@@ -363,7 +382,7 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "31/12/2026 às 08:33",
+        "collectedAt": "31/12/2026 às 08:49",
         "totals": {
           "followers": 87,
           "views": 42057,
@@ -467,7 +486,8 @@
             "blockedIds": [
               "_dnJZx1GtyU"
             ],
-            "syncedAt": "31/12/2026 08:33"
+            "syncedAt": "31/12/2026 08:49",
+            "apiOkAt": "2026-12-31T08:50:08"
           },
           "instagram": {
             "platform": "instagram",
@@ -537,7 +557,15 @@
               }
             ],
             "note": "",
-            "syncedAt": "31/12/2026 08:33"
+            "syncedAt": "31/12/2026 08:49",
+            "apiOkAt": "2026-12-31T08:50:08",
+            "publicCheck": {
+              "followers": 12,
+              "likes": null,
+              "posts": 21,
+              "views": null,
+              "checkedAt": "31/12/2026 08:50"
+            }
           },
           "tiktok": {
             "platform": "tiktok",
@@ -583,7 +611,15 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "31/12/2026 08:33"
+            "syncedAt": "31/12/2026 08:49",
+            "apiOkAt": "2026-12-31T08:50:08",
+            "publicCheck": {
+              "followers": 2,
+              "likes": 43,
+              "posts": 3,
+              "views": null,
+              "checkedAt": "31/12/2026 08:50"
+            }
           }
         }
       },
@@ -640,11 +676,11 @@
       "queueTotal": 21,
       "queueLabel": "20/21 dez (1/dia)",
       "social": {
-        "collectedAt": "31/12/2026 às 08:33",
+        "collectedAt": "31/12/2026 às 08:50",
         "totals": {
-          "followers": 1649,
-          "views": 59625,
-          "likes": 3042,
+          "followers": 1651,
+          "views": 59680,
+          "likes": 3046,
           "comments": 37,
           "posts": 37,
           "onlineCount": 3,
@@ -739,7 +775,8 @@
               "glaX2X7RkcQ"
             ],
             "blockedIds": [],
-            "syncedAt": "31/12/2026 08:33"
+            "syncedAt": "31/12/2026 08:49",
+            "apiOkAt": "2026-12-31T08:50:08"
           },
           "instagram": {
             "platform": "instagram",
@@ -747,9 +784,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 1558,
-            "views": 44801,
-            "likes": 2538,
+            "followers": 1560,
+            "views": 44856,
+            "likes": 2542,
             "comments": 31,
             "posts": 18,
             "topContent": [
@@ -757,8 +794,8 @@
                 "id": "17894611077468830",
                 "title": "🖍️ O erro invisível do viés da sobrevivência",
                 "publishedAt": "2026-12-24",
-                "views": 26183,
-                "likes": 1531,
+                "views": 26232,
+                "likes": 1535,
                 "comments": 21,
                 "url": "https://www.instagram.com/reel/DhVJ2jaN0Lb/"
               },
@@ -766,7 +803,7 @@
                 "id": "18353251837286064",
                 "title": "🖍️ O truque da pipoca média no cinema",
                 "publishedAt": "2026-12-28",
-                "views": 4219,
+                "views": 4220,
                 "likes": 233,
                 "comments": 3,
                 "url": "https://www.instagram.com/reel/DhfdCN_uM8X/"
@@ -775,7 +812,7 @@
                 "id": "18118182584152525",
                 "title": "🖍️ A curva da falsa confiança (Dunning-Kruger)",
                 "publishedAt": "2026-12-27",
-                "views": 2641,
+                "views": 2644,
                 "likes": 147,
                 "comments": 5,
                 "url": "https://www.instagram.com/reel/Dhc64oFqNHd/"
@@ -784,7 +821,7 @@
                 "id": "17885630799547246",
                 "title": "🖍️ Organize seu dia com 4 quadrados",
                 "publishedAt": "2026-12-25",
-                "views": 2011,
+                "views": 2013,
                 "likes": 83,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhXuo69KVBl/"
@@ -809,7 +846,8 @@
               }
             ],
             "note": "",
-            "syncedAt": "31/12/2026 08:33"
+            "syncedAt": "31/12/2026 08:50",
+            "apiOkAt": "2026-12-31T08:50:08"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -835,7 +873,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "31/12/2026 08:33"
+            "syncedAt": "31/12/2026 08:50",
+            "apiOkAt": "2026-12-31T08:50:08"
           }
         }
       },
@@ -892,7 +931,7 @@
       "queueTotal": 2,
       "queueLabel": "2 coleções · 2 vídeos",
       "social": {
-        "collectedAt": "31/12/2026 às 08:33",
+        "collectedAt": "31/12/2026 às 08:50",
         "totals": {
           "followers": 0,
           "views": 0,
@@ -955,7 +994,7 @@
       "queueTotal": 11,
       "queueLabel": "5 temas na fila",
       "social": {
-        "collectedAt": "31/12/2026 às 08:33",
+        "collectedAt": "31/12/2026 às 08:50",
         "totals": {
           "followers": 9,
           "views": 6226,
@@ -1022,7 +1061,8 @@
               "CtddP_thAVw"
             ],
             "blockedIds": [],
-            "syncedAt": "31/12/2026 08:33"
+            "syncedAt": "31/12/2026 08:50",
+            "apiOkAt": "2026-12-31T08:50:08"
           },
           "instagram": {
             "platform": "instagram",
