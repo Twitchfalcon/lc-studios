@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2027-01-01T16:20:27",
-  "updatedAtLabel": "01/01/2027 às 16:20",
+  "updatedAt": "2027-01-01T16:50:27",
+  "updatedAtLabel": "01/01/2027 às 16:50",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2027-01-01T16:49:49",
-    "nextSyncLabel": "16:49",
+    "nextSyncAt": "2027-01-01T17:19:19",
+    "nextSyncLabel": "17:19",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,9 +17,9 @@
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 146311,
-    "followers": 2185,
-    "likes": 7002,
+    "views": 146410,
+    "followers": 2189,
+    "likes": 7008,
     "comments": 78,
     "onlineApis": 11
   },
@@ -39,10 +39,10 @@
       "queueLabel": "47/54 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "01/01/2027 às 16:19",
+        "collectedAt": "01/01/2027 às 16:49",
         "totals": {
           "followers": 239,
-          "views": 28456,
+          "views": 28464,
           "likes": 1488,
           "comments": 20,
           "posts": 86,
@@ -169,8 +169,8 @@
             "blockedIds": [
               "FO_FAy96OfY"
             ],
-            "syncedAt": "01/01/2027 16:19",
-            "apiOkAt": "2027-01-01T16:20:01"
+            "syncedAt": "01/01/2027 16:49",
+            "apiOkAt": "2027-01-01T16:50:02"
           },
           "instagram": {
             "platform": "instagram",
@@ -179,7 +179,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 175,
-            "views": 15831,
+            "views": 15839,
             "likes": 952,
             "comments": 12,
             "posts": 30,
@@ -240,14 +240,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "01/01/2027 16:19",
-            "apiOkAt": "2027-01-01T16:20:01",
+            "syncedAt": "01/01/2027 16:49",
+            "apiOkAt": "2027-01-01T16:50:02",
             "publicCheck": {
               "followers": 174,
               "likes": null,
               "posts": 30,
               "views": null,
-              "checkedAt": "01/01/2027 16:20"
+              "checkedAt": "01/01/2027 16:50"
             }
           },
           "tiktok": {
@@ -324,14 +324,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "01/01/2027 16:19",
-            "apiOkAt": "2027-01-01T16:20:01",
+            "syncedAt": "01/01/2027 16:49",
+            "apiOkAt": "2027-01-01T16:50:02",
             "publicCheck": {
               "followers": 17,
               "likes": 143,
               "posts": 9,
               "views": null,
-              "checkedAt": "01/01/2027 16:20"
+              "checkedAt": "01/01/2027 16:50"
             }
           }
         }
@@ -384,10 +384,10 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "01/01/2027 às 16:19",
+        "collectedAt": "01/01/2027 às 16:49",
         "totals": {
           "followers": 93,
-          "views": 44528,
+          "views": 44529,
           "likes": 1963,
           "comments": 17,
           "posts": 47,
@@ -489,8 +489,8 @@
             "blockedIds": [
               "_dnJZx1GtyU"
             ],
-            "syncedAt": "01/01/2027 16:19",
-            "apiOkAt": "2027-01-01T16:20:01"
+            "syncedAt": "01/01/2027 16:49",
+            "apiOkAt": "2027-01-01T16:50:02"
           },
           "instagram": {
             "platform": "instagram",
@@ -499,7 +499,7 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 12,
-            "views": 15647,
+            "views": 15648,
             "likes": 1208,
             "comments": 2,
             "posts": 22,
@@ -560,14 +560,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "01/01/2027 16:19",
-            "apiOkAt": "2027-01-01T16:20:01",
+            "syncedAt": "01/01/2027 16:49",
+            "apiOkAt": "2027-01-01T16:50:02",
             "publicCheck": {
               "followers": 12,
               "likes": null,
               "posts": 22,
               "views": null,
-              "checkedAt": "01/01/2027 16:20"
+              "checkedAt": "01/01/2027 16:50"
             }
           },
           "tiktok": {
@@ -614,14 +614,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "01/01/2027 16:19",
-            "apiOkAt": "2027-01-01T16:20:01",
+            "syncedAt": "01/01/2027 16:49",
+            "apiOkAt": "2027-01-01T16:50:02",
             "publicCheck": {
               "followers": 2,
               "likes": 43,
               "posts": 3,
               "views": null,
-              "checkedAt": "01/01/2027 16:20"
+              "checkedAt": "01/01/2027 16:50"
             }
           }
         }
@@ -679,11 +679,11 @@
       "queueTotal": 21,
       "queueLabel": "21/21 dez (1/dia)",
       "social": {
-        "collectedAt": "01/01/2027 às 16:19",
+        "collectedAt": "01/01/2027 às 16:49",
         "totals": {
-          "followers": 1834,
-          "views": 64506,
-          "likes": 3323,
+          "followers": 1838,
+          "views": 64596,
+          "likes": 3329,
           "comments": 40,
           "posts": 41,
           "onlineCount": 3,
@@ -696,9 +696,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 89,
+            "followers": 90,
             "views": 15009,
-            "likes": 509,
+            "likes": 510,
             "comments": 6,
             "posts": 20,
             "topContent": [
@@ -725,7 +725,7 @@
                 "title": "Por que você esquece quase tudo em 24 horas? (Curva de Ebbinghaus) #shorts",
                 "publishedAt": "2026-12-14",
                 "views": 1299,
-                "likes": 48,
+                "likes": 49,
                 "comments": 1,
                 "url": "https://www.youtube.com/watch?v=cd-A0jyPSbs"
               },
@@ -780,8 +780,8 @@
               "glaX2X7RkcQ"
             ],
             "blockedIds": [],
-            "syncedAt": "01/01/2027 16:19",
-            "apiOkAt": "2027-01-01T16:20:01"
+            "syncedAt": "01/01/2027 16:49",
+            "apiOkAt": "2027-01-01T16:50:02"
           },
           "instagram": {
             "platform": "instagram",
@@ -789,9 +789,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 1742,
-            "views": 49492,
-            "likes": 2810,
+            "followers": 1745,
+            "views": 49582,
+            "likes": 2815,
             "comments": 34,
             "posts": 20,
             "topContent": [
@@ -799,8 +799,8 @@
                 "id": "17894611077468830",
                 "title": "🖍️ O erro invisível do viés da sobrevivência",
                 "publishedAt": "2026-12-24",
-                "views": 28982,
-                "likes": 1713,
+                "views": 29021,
+                "likes": 1715,
                 "comments": 22,
                 "url": "https://www.instagram.com/reel/DhVJ2jaN0Lb/"
               },
@@ -808,7 +808,7 @@
                 "id": "18353251837286064",
                 "title": "🖍️ O truque da pipoca média no cinema",
                 "publishedAt": "2026-12-28",
-                "views": 4574,
+                "views": 4580,
                 "likes": 247,
                 "comments": 3,
                 "url": "https://www.instagram.com/reel/DhfdCN_uM8X/"
@@ -817,7 +817,7 @@
                 "id": "18118182584152525",
                 "title": "🖍️ A curva da falsa confiança (Dunning-Kruger)",
                 "publishedAt": "2026-12-27",
-                "views": 2716,
+                "views": 2718,
                 "likes": 151,
                 "comments": 5,
                 "url": "https://www.instagram.com/reel/Dhc64oFqNHd/"
@@ -826,8 +826,8 @@
                 "id": "17885630799547246",
                 "title": "🖍️ Organize seu dia com 4 quadrados",
                 "publishedAt": "2026-12-25",
-                "views": 2077,
-                "likes": 86,
+                "views": 2078,
+                "likes": 87,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhXuo69KVBl/"
               },
@@ -835,7 +835,7 @@
                 "id": "17980916582942630",
                 "title": "🖍️ O prêmio por ratos que piorou a praga (Efeito Cobra)",
                 "publishedAt": "2026-12-26",
-                "views": 1880,
+                "views": 1881,
                 "likes": 114,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/Dhah8QzSpi4/"
@@ -844,15 +844,15 @@
                 "id": "17892502455624499",
                 "title": "🖍️ Quanto vale melhorar 1% ao dia em 1 ano?",
                 "publishedAt": "2026-12-21",
-                "views": 1535,
+                "views": 1536,
                 "likes": 80,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhNbcNeT4TN/"
               }
             ],
             "note": "",
-            "syncedAt": "01/01/2027 16:19",
-            "apiOkAt": "2027-01-01T16:20:01"
+            "syncedAt": "01/01/2027 16:49",
+            "apiOkAt": "2027-01-01T16:50:02"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -878,8 +878,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "01/01/2027 16:19",
-            "apiOkAt": "2027-01-01T16:20:01"
+            "syncedAt": "01/01/2027 16:49",
+            "apiOkAt": "2027-01-01T16:50:02"
           }
         }
       },
@@ -936,7 +936,7 @@
       "queueTotal": 3,
       "queueLabel": "2 coleções · 3 vídeos",
       "social": {
-        "collectedAt": "01/01/2027 às 16:20",
+        "collectedAt": "01/01/2027 às 16:50",
         "totals": {
           "followers": 2,
           "views": 8,
@@ -993,8 +993,8 @@
               "V8r0b7rdrKQ"
             ],
             "blockedIds": [],
-            "syncedAt": "01/01/2027 16:20",
-            "apiOkAt": "2027-01-01T16:20:01"
+            "syncedAt": "01/01/2027 16:50",
+            "apiOkAt": "2027-01-01T16:50:02"
           },
           "instagram": {
             "platform": "instagram",
@@ -1049,7 +1049,7 @@
       "queueTotal": 11,
       "queueLabel": "4 temas na fila",
       "social": {
-        "collectedAt": "01/01/2027 às 16:20",
+        "collectedAt": "01/01/2027 às 16:50",
         "totals": {
           "followers": 17,
           "views": 8813,
@@ -1136,8 +1136,8 @@
               "RJhGoeRbOd4"
             ],
             "blockedIds": [],
-            "syncedAt": "01/01/2027 16:20",
-            "apiOkAt": "2027-01-01T16:20:01"
+            "syncedAt": "01/01/2027 16:50",
+            "apiOkAt": "2027-01-01T16:50:02"
           },
           "instagram": {
             "platform": "instagram",
