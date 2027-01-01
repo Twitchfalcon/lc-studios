@@ -1,23 +1,23 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2027-01-01T08:21:49",
-  "updatedAtLabel": "01/01/2027 às 08:21",
+  "updatedAt": "2027-01-01T08:37:41",
+  "updatedAtLabel": "01/01/2027 às 08:37",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2027-01-01T08:51:49",
-    "nextSyncLabel": "08:51"
+    "nextSyncAt": "2027-01-01T09:07:41",
+    "nextSyncLabel": "09:07"
   },
   "infra": {
     "supabaseRef": "conectado",
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 143570,
-    "followers": 2085,
-    "likes": 6898,
+    "views": 143612,
+    "followers": 2086,
+    "likes": 6900,
     "comments": 81,
     "onlineApis": 11
   },
@@ -37,10 +37,10 @@
       "queueLabel": "47/54 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "01/01/2027 às 08:21",
+        "collectedAt": "01/01/2027 às 08:37",
         "totals": {
           "followers": 236,
-          "views": 29339,
+          "views": 29342,
           "likes": 1533,
           "comments": 24,
           "posts": 84,
@@ -166,7 +166,7 @@
             "blockedIds": [
               "FO_FAy96OfY"
             ],
-            "syncedAt": "01/01/2027 08:21"
+            "syncedAt": "01/01/2027 08:36"
           },
           "instagram": {
             "platform": "instagram",
@@ -175,7 +175,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 174,
-            "views": 16903,
+            "views": 16906,
             "likes": 1007,
             "comments": 16,
             "posts": 29,
@@ -236,7 +236,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "01/01/2027 08:21"
+            "syncedAt": "01/01/2027 08:37"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -312,7 +312,7 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "01/01/2027 08:21"
+            "syncedAt": "01/01/2027 08:37"
           }
         }
       },
@@ -364,7 +364,7 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "01/01/2027 às 08:21",
+        "collectedAt": "01/01/2027 às 08:37",
         "totals": {
           "followers": 93,
           "views": 44527,
@@ -469,7 +469,7 @@
             "blockedIds": [
               "_dnJZx1GtyU"
             ],
-            "syncedAt": "01/01/2027 08:21"
+            "syncedAt": "01/01/2027 08:37"
           },
           "instagram": {
             "platform": "instagram",
@@ -539,7 +539,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "01/01/2027 08:21"
+            "syncedAt": "01/01/2027 08:37"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -585,7 +585,7 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "01/01/2027 08:21"
+            "syncedAt": "01/01/2027 08:37"
           }
         }
       },
@@ -642,11 +642,11 @@
       "queueTotal": 21,
       "queueLabel": "21/21 dez (1/dia)",
       "social": {
-        "collectedAt": "01/01/2027 às 08:21",
+        "collectedAt": "01/01/2027 às 08:37",
         "totals": {
-          "followers": 1739,
-          "views": 62051,
-          "likes": 3198,
+          "followers": 1740,
+          "views": 62090,
+          "likes": 3200,
           "comments": 39,
           "posts": 39,
           "onlineCount": 3,
@@ -742,7 +742,7 @@
               "glaX2X7RkcQ"
             ],
             "blockedIds": [],
-            "syncedAt": "01/01/2027 08:21"
+            "syncedAt": "01/01/2027 08:37"
           },
           "instagram": {
             "platform": "instagram",
@@ -750,9 +750,9 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 1648,
-            "views": 47132,
-            "likes": 2691,
+            "followers": 1649,
+            "views": 47171,
+            "likes": 2693,
             "comments": 33,
             "posts": 19,
             "topContent": [
@@ -760,8 +760,8 @@
                 "id": "17894611077468830",
                 "title": "🖍️ O erro invisível do viés da sobrevivência",
                 "publishedAt": "2026-12-24",
-                "views": 27722,
-                "likes": 1625,
+                "views": 27754,
+                "likes": 1627,
                 "comments": 21,
                 "url": "https://www.instagram.com/reel/DhVJ2jaN0Lb/"
               },
@@ -769,7 +769,7 @@
                 "id": "18353251837286064",
                 "title": "🖍️ O truque da pipoca média no cinema",
                 "publishedAt": "2026-12-28",
-                "views": 4464,
+                "views": 4470,
                 "likes": 243,
                 "comments": 3,
                 "url": "https://www.instagram.com/reel/DhfdCN_uM8X/"
@@ -778,7 +778,7 @@
                 "id": "18118182584152525",
                 "title": "🖍️ A curva da falsa confiança (Dunning-Kruger)",
                 "publishedAt": "2026-12-27",
-                "views": 2680,
+                "views": 2681,
                 "likes": 151,
                 "comments": 5,
                 "url": "https://www.instagram.com/reel/Dhc64oFqNHd/"
@@ -812,7 +812,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "01/01/2027 08:21"
+            "syncedAt": "01/01/2027 08:37"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -838,7 +838,7 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "01/01/2027 08:21"
+            "syncedAt": "01/01/2027 08:37"
           }
         }
       },
@@ -895,7 +895,7 @@
       "queueTotal": 3,
       "queueLabel": "2 coleções · 3 vídeos",
       "social": {
-        "collectedAt": "01/01/2027 às 08:21",
+        "collectedAt": "01/01/2027 às 08:37",
         "totals": {
           "followers": 2,
           "views": 6,
@@ -942,7 +942,7 @@
               "V8r0b7rdrKQ"
             ],
             "blockedIds": [],
-            "syncedAt": "01/01/2027 08:21"
+            "syncedAt": "01/01/2027 08:37"
           },
           "instagram": {
             "platform": "instagram",
@@ -991,13 +991,13 @@
       "format": "9:16 Full HD · 30fps",
       "voiceSystem": "Gemini · narrador empolgado (PT-BR)",
       "voiceShort": "Gemini",
-      "videosReady": 6,
-      "totalDurationSec": 343.6,
-      "queueDone": 5,
+      "videosReady": 7,
+      "totalDurationSec": 397.1,
+      "queueDone": 6,
       "queueTotal": 11,
-      "queueLabel": "5 temas na fila",
+      "queueLabel": "4 temas na fila",
       "social": {
-        "collectedAt": "01/01/2027 às 08:21",
+        "collectedAt": "01/01/2027 às 08:37",
         "totals": {
           "followers": 15,
           "views": 7647,
@@ -1074,7 +1074,7 @@
               "CtddP_thAVw"
             ],
             "blockedIds": [],
-            "syncedAt": "01/01/2027 08:21"
+            "syncedAt": "01/01/2027 08:37"
           },
           "instagram": {
             "platform": "instagram",
@@ -1091,6 +1091,13 @@
         }
       },
       "recentEpisodes": [
+        {
+          "id": "quanto-voce-pesaria-em-outros-planetas",
+          "title": "Quanto você pesaria em outros planetas?",
+          "duration": 53.56,
+          "sizeLabel": "95.8 MB",
+          "qualityBadge": "Pronto"
+        },
         {
           "id": "e-se-o-sol-virasse-um-buraco-negro",
           "title": "E se o Sol virasse um buraco negro?",
@@ -1117,13 +1124,6 @@
           "title": "E se o nosso Sol virasse um buraco negro?",
           "duration": 56.64,
           "sizeLabel": "92.1 MB",
-          "qualityBadge": "No YouTube"
-        },
-        {
-          "id": "e-se-a-lua-caisse-na-terra",
-          "title": "E se a Lua caísse na Terra?",
-          "duration": 55.2,
-          "sizeLabel": "75.8 MB",
           "qualityBadge": "No YouTube"
         }
       ]
