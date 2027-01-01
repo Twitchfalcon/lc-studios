@@ -1,21 +1,21 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2027-01-01T09:03:42",
-  "updatedAtLabel": "01/01/2027 às 09:03",
+  "updatedAt": "2027-01-01T09:04:58",
+  "updatedAtLabel": "01/01/2027 às 09:04",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2027-01-01T09:33:42",
-    "nextSyncLabel": "09:33"
+    "nextSyncAt": "2027-01-01T09:34:58",
+    "nextSyncLabel": "09:34"
   },
   "infra": {
     "supabaseRef": "conectado",
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 142351,
+    "views": 142359,
     "followers": 2088,
     "likes": 6838,
     "comments": 77,
@@ -37,7 +37,7 @@
       "queueLabel": "47/54 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "01/01/2027 às 09:03",
+        "collectedAt": "01/01/2027 às 09:04",
         "totals": {
           "followers": 236,
           "views": 28031,
@@ -167,7 +167,7 @@
             "blockedIds": [
               "FO_FAy96OfY"
             ],
-            "syncedAt": "01/01/2027 09:02"
+            "syncedAt": "01/01/2027 09:04"
           },
           "instagram": {
             "platform": "instagram",
@@ -237,7 +237,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "01/01/2027 09:03"
+            "syncedAt": "01/01/2027 09:04"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -313,7 +313,7 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "01/01/2027 09:03"
+            "syncedAt": "01/01/2027 09:04"
           }
         }
       },
@@ -365,7 +365,7 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "01/01/2027 às 09:03",
+        "collectedAt": "01/01/2027 às 09:04",
         "totals": {
           "followers": 93,
           "views": 44527,
@@ -470,7 +470,7 @@
             "blockedIds": [
               "_dnJZx1GtyU"
             ],
-            "syncedAt": "01/01/2027 09:03"
+            "syncedAt": "01/01/2027 09:04"
           },
           "instagram": {
             "platform": "instagram",
@@ -540,7 +540,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "01/01/2027 09:03"
+            "syncedAt": "01/01/2027 09:04"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -586,7 +586,7 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "01/01/2027 09:03"
+            "syncedAt": "01/01/2027 09:04"
           }
         }
       },
@@ -643,10 +643,10 @@
       "queueTotal": 21,
       "queueLabel": "21/21 dez (1/dia)",
       "social": {
-        "collectedAt": "01/01/2027 às 09:03",
+        "collectedAt": "01/01/2027 às 09:04",
         "totals": {
           "followers": 1742,
-          "views": 62140,
+          "views": 62148,
           "likes": 3201,
           "comments": 39,
           "posts": 41,
@@ -744,7 +744,7 @@
               "UAVk1osuOpo"
             ],
             "blockedIds": [],
-            "syncedAt": "01/01/2027 09:03"
+            "syncedAt": "01/01/2027 09:04"
           },
           "instagram": {
             "platform": "instagram",
@@ -753,7 +753,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 1651,
-            "views": 47221,
+            "views": 47229,
             "likes": 2694,
             "comments": 33,
             "posts": 20,
@@ -762,7 +762,7 @@
                 "id": "17894611077468830",
                 "title": "🖍️ O erro invisível do viés da sobrevivência",
                 "publishedAt": "2026-12-24",
-                "views": 27788,
+                "views": 27791,
                 "likes": 1628,
                 "comments": 21,
                 "url": "https://www.instagram.com/reel/DhVJ2jaN0Lb/"
@@ -771,7 +771,7 @@
                 "id": "18353251837286064",
                 "title": "🖍️ O truque da pipoca média no cinema",
                 "publishedAt": "2026-12-28",
-                "views": 4476,
+                "views": 4478,
                 "likes": 243,
                 "comments": 3,
                 "url": "https://www.instagram.com/reel/DhfdCN_uM8X/"
@@ -780,7 +780,7 @@
                 "id": "18118182584152525",
                 "title": "🖍️ A curva da falsa confiança (Dunning-Kruger)",
                 "publishedAt": "2026-12-27",
-                "views": 2681,
+                "views": 2684,
                 "likes": 151,
                 "comments": 5,
                 "url": "https://www.instagram.com/reel/Dhc64oFqNHd/"
@@ -814,7 +814,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "01/01/2027 09:03"
+            "syncedAt": "01/01/2027 09:04"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -840,7 +840,7 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "01/01/2027 09:03"
+            "syncedAt": "01/01/2027 09:04"
           }
         }
       },
@@ -897,7 +897,7 @@
       "queueTotal": 3,
       "queueLabel": "2 coleções · 3 vídeos",
       "social": {
-        "collectedAt": "01/01/2027 às 09:03",
+        "collectedAt": "01/01/2027 às 09:04",
         "totals": {
           "followers": 2,
           "views": 6,
@@ -944,7 +944,7 @@
               "V8r0b7rdrKQ"
             ],
             "blockedIds": [],
-            "syncedAt": "01/01/2027 09:03"
+            "syncedAt": "01/01/2027 09:04"
           },
           "instagram": {
             "platform": "instagram",
@@ -999,7 +999,7 @@
       "queueTotal": 11,
       "queueLabel": "4 temas na fila",
       "social": {
-        "collectedAt": "01/01/2027 às 09:03",
+        "collectedAt": "01/01/2027 às 09:04",
         "totals": {
           "followers": 15,
           "views": 7647,
@@ -1086,7 +1086,7 @@
               "RJhGoeRbOd4"
             ],
             "blockedIds": [],
-            "syncedAt": "01/01/2027 09:03"
+            "syncedAt": "01/01/2027 09:04"
           },
           "instagram": {
             "platform": "instagram",
