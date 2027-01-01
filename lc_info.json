@@ -1,15 +1,15 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2026-12-31T13:01:03",
-  "updatedAtLabel": "31/12/2026 às 13:01",
+  "updatedAt": "2026-12-31T21:07:38",
+  "updatedAtLabel": "31/12/2026 às 21:07",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2026-12-31T13:19:19",
-    "nextSyncLabel": "13:19",
-    "lastTrigger": "manual",
+    "nextSyncAt": "2026-12-31T21:19:19",
+    "nextSyncLabel": "21:19",
+    "lastTrigger": "agendado",
     "onDemand": true
   },
   "infra": {
@@ -17,10 +17,10 @@
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 139767,
-    "followers": 2024,
-    "likes": 6745,
-    "comments": 79,
+    "views": 142075,
+    "followers": 2070,
+    "likes": 6853,
+    "comments": 81,
     "onlineApis": 11
   },
   "channels": [
@@ -39,11 +39,11 @@
       "queueLabel": "46/54 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "31/12/2026 às 13:00",
+        "collectedAt": "31/12/2026 às 21:06",
         "totals": {
-          "followers": 234,
-          "views": 28358,
-          "likes": 1496,
+          "followers": 235,
+          "views": 28595,
+          "likes": 1512,
           "comments": 24,
           "posts": 84,
           "onlineCount": 3,
@@ -57,8 +57,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 45,
-            "views": 10683,
-            "likes": 381,
+            "views": 10734,
+            "likes": 383,
             "comments": 2,
             "posts": 46,
             "topContent": [
@@ -66,7 +66,7 @@
                 "id": "cwMkwpzrxNY",
                 "title": "Guerra do Golfo (1990-1991) #shorts #GuerraDoGolfo #Historia",
                 "publishedAt": "2026-12-22",
-                "views": 1341,
+                "views": 1342,
                 "likes": 31,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=cwMkwpzrxNY"
@@ -154,13 +154,13 @@
               "fzud8-9hnDQ",
               "BU6eLOFndkk",
               "xw8zF7Kv-qU",
+              "VPe9f9U18rg",
               "WhNB8ja39Oo",
-              "kFVXNEGQvT0",
               "Vio3WGAD35U",
+              "kFVXNEGQvT0",
               "WbQ9XdEHRrE",
               "1paxh_Qw6QI",
               "t9hie8t0cXo",
-              "VPe9f9U18rg",
               "zpiYfbtvdhE",
               "8haolnhP_MI",
               "3Xizjt89cu0"
@@ -168,8 +168,8 @@
             "blockedIds": [
               "FO_FAy96OfY"
             ],
-            "syncedAt": "31/12/2026 12:59",
-            "apiOkAt": "2026-12-31T13:00:39"
+            "syncedAt": "31/12/2026 21:06",
+            "apiOkAt": "2026-12-31T21:07:11"
           },
           "instagram": {
             "platform": "instagram",
@@ -177,9 +177,9 @@
             "statusLabel": "API Online",
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
-            "followers": 172,
-            "views": 16004,
-            "likes": 972,
+            "followers": 173,
+            "views": 16189,
+            "likes": 986,
             "comments": 16,
             "posts": 29,
             "topContent": [
@@ -187,8 +187,8 @@
                 "id": "18110412137379242",
                 "title": "🗺️ 1. Guerras Médicas (499-449 a.C.)",
                 "publishedAt": "2026-12-25",
-                "views": 1740,
-                "likes": 106,
+                "views": 1742,
+                "likes": 107,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/DhXuqv9hoWr/"
               },
@@ -196,8 +196,8 @@
                 "id": "17977749147194086",
                 "title": "🗺️ 1. Guerra Russo-Japonesa (1904-1905)",
                 "publishedAt": "2026-12-21",
-                "views": 1705,
-                "likes": 114,
+                "views": 1706,
+                "likes": 115,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhNbderS8Zr/"
               },
@@ -205,7 +205,7 @@
                 "id": "18138008638843059",
                 "title": "🗺️ 1. Guerra da Cisplatina (1825-1828)",
                 "publishedAt": "2026-12-26",
-                "views": 1571,
+                "views": 1573,
                 "likes": 60,
                 "comments": 9,
                 "url": "https://www.instagram.com/reel/Dhak3ZMuOm8/"
@@ -214,7 +214,7 @@
                 "id": "18114841190653230",
                 "title": "🗺️ Guerra do Golfo (1990-1991)",
                 "publishedAt": "2026-12-22",
-                "views": 1368,
+                "views": 1369,
                 "likes": 98,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/DhQASmigCg7/"
@@ -223,7 +223,7 @@
                 "id": "18095659217245765",
                 "title": "Em julho de 1870, um telegrama editado por Otto von Bismarck transformou uma crise diplomá",
                 "publishedAt": "2026-12-20",
-                "views": 1349,
+                "views": 1350,
                 "likes": 76,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhK8ScFATKJ/"
@@ -232,21 +232,21 @@
                 "id": "18199685785404563",
                 "title": "🗺️ 1. Guerra do Peloponeso (431-404 a.C.)",
                 "publishedAt": "2026-12-24",
-                "views": 1337,
-                "likes": 86,
+                "views": 1338,
+                "likes": 87,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhVJ4FJuHgJ/"
               }
             ],
             "note": "",
-            "syncedAt": "31/12/2026 13:00",
-            "apiOkAt": "2026-12-31T13:00:39",
+            "syncedAt": "31/12/2026 21:06",
+            "apiOkAt": "2026-12-31T21:07:11",
             "publicCheck": {
               "followers": 172,
               "likes": null,
               "posts": 29,
               "views": null,
-              "checkedAt": "31/12/2026 13:01"
+              "checkedAt": "31/12/2026 21:07"
             }
           },
           "tiktok": {
@@ -256,7 +256,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 17,
-            "views": 1671,
+            "views": 1672,
             "likes": 143,
             "comments": 6,
             "shares": 1,
@@ -323,14 +323,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "31/12/2026 13:00",
-            "apiOkAt": "2026-12-31T13:00:39",
+            "syncedAt": "31/12/2026 21:06",
+            "apiOkAt": "2026-12-31T21:07:11",
             "publicCheck": {
               "followers": 17,
               "likes": 143,
               "posts": 9,
               "views": null,
-              "checkedAt": "31/12/2026 13:01"
+              "checkedAt": "31/12/2026 21:07"
             }
           }
         }
@@ -383,11 +383,11 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "31/12/2026 às 13:00",
+        "collectedAt": "31/12/2026 às 21:06",
         "totals": {
           "followers": 93,
-          "views": 43791,
-          "likes": 1947,
+          "views": 44421,
+          "likes": 1958,
           "comments": 17,
           "posts": 47,
           "onlineCount": 3,
@@ -401,8 +401,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 79,
-            "views": 27282,
-            "likes": 703,
+            "views": 27849,
+            "likes": 707,
             "comments": 12,
             "posts": 22,
             "topContent": [
@@ -455,7 +455,7 @@
                 "id": "trNvM9ZKhWM",
                 "title": "Por que a gente fica vermelho de vergonha? #shorts #curiosidades #corpohumano #ciencia #vergonha",
                 "publishedAt": "2026-12-29",
-                "views": 1319,
+                "views": 1321,
                 "likes": 37,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=trNvM9ZKhWM"
@@ -480,16 +480,16 @@
               "cJ_sagzE1tU",
               "YgV527E-ORI",
               "DcAriELmlEs",
+              "dwGY7sQJn2U",
               "XbF9Rlm7DMM",
               "LRx68_gt3vw",
-              "dwGY7sQJn2U",
               "kifMiV_j8xg"
             ],
             "blockedIds": [
               "_dnJZx1GtyU"
             ],
-            "syncedAt": "31/12/2026 13:00",
-            "apiOkAt": "2026-12-31T13:00:39"
+            "syncedAt": "31/12/2026 21:06",
+            "apiOkAt": "2026-12-31T21:07:11"
           },
           "instagram": {
             "platform": "instagram",
@@ -498,8 +498,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapel",
             "followers": 12,
-            "views": 15582,
-            "likes": 1201,
+            "views": 15645,
+            "likes": 1208,
             "comments": 2,
             "posts": 22,
             "topContent": [
@@ -559,14 +559,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "31/12/2026 13:00",
-            "apiOkAt": "2026-12-31T13:00:39",
+            "syncedAt": "31/12/2026 21:06",
+            "apiOkAt": "2026-12-31T21:07:11",
             "publicCheck": {
               "followers": 12,
               "likes": null,
               "posts": 22,
               "views": null,
-              "checkedAt": "31/12/2026 13:01"
+              "checkedAt": "31/12/2026 21:07"
             }
           },
           "tiktok": {
@@ -613,14 +613,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "31/12/2026 13:00",
-            "apiOkAt": "2026-12-31T13:00:39",
+            "syncedAt": "31/12/2026 21:06",
+            "apiOkAt": "2026-12-31T21:07:11",
             "publicCheck": {
               "followers": 2,
               "likes": 43,
               "posts": 3,
               "views": null,
-              "checkedAt": "31/12/2026 13:01"
+              "checkedAt": "31/12/2026 21:07"
             }
           }
         }
@@ -678,12 +678,12 @@
       "queueTotal": 21,
       "queueLabel": "20/21 dez (1/dia)",
       "social": {
-        "collectedAt": "31/12/2026 às 13:00",
+        "collectedAt": "31/12/2026 às 21:07",
         "totals": {
-          "followers": 1680,
-          "views": 60548,
-          "likes": 3109,
-          "comments": 37,
+          "followers": 1724,
+          "views": 61569,
+          "likes": 3183,
+          "comments": 39,
           "posts": 39,
           "onlineCount": 3,
           "publicCount": 0
@@ -696,7 +696,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 88,
-            "views": 14844,
+            "views": 14886,
             "likes": 503,
             "comments": 6,
             "posts": 19,
@@ -714,7 +714,7 @@
                 "id": "WAOijiULeXk",
                 "title": "O erro invisível do viés da sobrevivência #fatosnalousa #shorts",
                 "publishedAt": "2026-12-24",
-                "views": 1756,
+                "views": 1759,
                 "likes": 105,
                 "comments": 1,
                 "url": "https://www.youtube.com/watch?v=WAOijiULeXk"
@@ -723,7 +723,7 @@
                 "id": "cd-A0jyPSbs",
                 "title": "Por que você esquece quase tudo em 24 horas? (Curva de Ebbinghaus) #shorts",
                 "publishedAt": "2026-12-14",
-                "views": 1296,
+                "views": 1297,
                 "likes": 47,
                 "comments": 1,
                 "url": "https://www.youtube.com/watch?v=cd-A0jyPSbs"
@@ -750,7 +750,7 @@
                 "id": "keCyeFm1MlA",
                 "title": "A Regra dos 72 #ciencia #curvadoesquecimento #estudos",
                 "publishedAt": "2026-12-16",
-                "views": 1222,
+                "views": 1223,
                 "likes": 45,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=keCyeFm1MlA"
@@ -778,8 +778,8 @@
               "glaX2X7RkcQ"
             ],
             "blockedIds": [],
-            "syncedAt": "31/12/2026 13:00",
-            "apiOkAt": "2026-12-31T13:00:39"
+            "syncedAt": "31/12/2026 21:06",
+            "apiOkAt": "2026-12-31T21:07:11"
           },
           "instagram": {
             "platform": "instagram",
@@ -787,18 +787,18 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 1589,
-            "views": 45699,
-            "likes": 2602,
-            "comments": 31,
+            "followers": 1633,
+            "views": 46678,
+            "likes": 2676,
+            "comments": 33,
             "posts": 19,
             "topContent": [
               {
                 "id": "17894611077468830",
                 "title": "🖍️ O erro invisível do viés da sobrevivência",
                 "publishedAt": "2026-12-24",
-                "views": 26765,
-                "likes": 1565,
+                "views": 27418,
+                "likes": 1610,
                 "comments": 21,
                 "url": "https://www.instagram.com/reel/DhVJ2jaN0Lb/"
               },
@@ -806,8 +806,8 @@
                 "id": "18353251837286064",
                 "title": "🖍️ O truque da pipoca média no cinema",
                 "publishedAt": "2026-12-28",
-                "views": 4283,
-                "likes": 238,
+                "views": 4399,
+                "likes": 243,
                 "comments": 3,
                 "url": "https://www.instagram.com/reel/DhfdCN_uM8X/"
               },
@@ -815,8 +815,8 @@
                 "id": "18118182584152525",
                 "title": "🖍️ A curva da falsa confiança (Dunning-Kruger)",
                 "publishedAt": "2026-12-27",
-                "views": 2652,
-                "likes": 148,
+                "views": 2668,
+                "likes": 151,
                 "comments": 5,
                 "url": "https://www.instagram.com/reel/Dhc64oFqNHd/"
               },
@@ -824,8 +824,8 @@
                 "id": "17885630799547246",
                 "title": "🖍️ Organize seu dia com 4 quadrados",
                 "publishedAt": "2026-12-25",
-                "views": 2027,
-                "likes": 85,
+                "views": 2041,
+                "likes": 86,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhXuo69KVBl/"
               },
@@ -833,8 +833,8 @@
                 "id": "17980916582942630",
                 "title": "🖍️ O prêmio por ratos que piorou a praga (Efeito Cobra)",
                 "publishedAt": "2026-12-26",
-                "views": 1840,
-                "likes": 111,
+                "views": 1851,
+                "likes": 114,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/Dhah8QzSpi4/"
               },
@@ -842,15 +842,15 @@
                 "id": "17892502455624499",
                 "title": "🖍️ Quanto vale melhorar 1% ao dia em 1 ano?",
                 "publishedAt": "2026-12-21",
-                "views": 1515,
+                "views": 1525,
                 "likes": 80,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhNbcNeT4TN/"
               }
             ],
             "note": "",
-            "syncedAt": "31/12/2026 13:00",
-            "apiOkAt": "2026-12-31T13:00:39"
+            "syncedAt": "31/12/2026 21:07",
+            "apiOkAt": "2026-12-31T21:07:11"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -876,8 +876,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "31/12/2026 13:00",
-            "apiOkAt": "2026-12-31T13:00:39"
+            "syncedAt": "31/12/2026 21:07",
+            "apiOkAt": "2026-12-31T21:07:11"
           }
         }
       },
@@ -934,11 +934,11 @@
       "queueTotal": 3,
       "queueLabel": "2 coleções · 3 vídeos",
       "social": {
-        "collectedAt": "31/12/2026 às 13:00",
+        "collectedAt": "31/12/2026 às 21:07",
         "totals": {
-          "followers": 1,
-          "views": 0,
-          "likes": 0,
+          "followers": 2,
+          "views": 5,
+          "likes": 2,
           "comments": 0,
           "posts": 2,
           "onlineCount": 1,
@@ -951,38 +951,38 @@
             "statusLabel": "API Online",
             "accountName": "LuFlix",
             "handle": "@luflixoficiall",
-            "followers": 1,
-            "views": 0,
-            "likes": 0,
+            "followers": 2,
+            "views": 5,
+            "likes": 2,
             "comments": 0,
             "posts": 2,
             "topContent": [
               {
-                "id": "V8r0b7rdrKQ",
-                "title": "O advogado dele era um galo que só cantava quando alguém mentia 🐓 #shorts #novelinha #drama",
-                "publishedAt": "2026-12-31",
-                "views": 0,
-                "likes": 0,
-                "comments": 0,
-                "url": "https://www.youtube.com/watch?v=V8r0b7rdrKQ"
-              },
-              {
                 "id": "nrRv_G_ZeLg",
                 "title": "Ele derrubou o café da senhora na calçada… sem imaginar quem ela era 😱 #shorts #novelinha #drama",
                 "publishedAt": "2026-12-31",
-                "views": 0,
-                "likes": 0,
+                "views": 4,
+                "likes": 1,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=nrRv_G_ZeLg"
+              },
+              {
+                "id": "V8r0b7rdrKQ",
+                "title": "O advogado dele era um galo que só cantava quando alguém mentia 🐓 #shorts #novelinha #drama",
+                "publishedAt": "2026-12-31",
+                "views": 1,
+                "likes": 1,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=V8r0b7rdrKQ"
               }
             ],
             "publicIds": [
-              "V8r0b7rdrKQ",
-              "nrRv_G_ZeLg"
+              "nrRv_G_ZeLg",
+              "V8r0b7rdrKQ"
             ],
             "blockedIds": [],
-            "syncedAt": "31/12/2026 13:00",
-            "apiOkAt": "2026-12-31T13:00:39"
+            "syncedAt": "31/12/2026 21:07",
+            "apiOkAt": "2026-12-31T21:07:11"
           },
           "instagram": {
             "platform": "instagram",
@@ -1037,11 +1037,11 @@
       "queueTotal": 11,
       "queueLabel": "5 temas na fila",
       "social": {
-        "collectedAt": "31/12/2026 às 13:00",
+        "collectedAt": "31/12/2026 às 21:07",
         "totals": {
           "followers": 16,
-          "views": 7070,
-          "likes": 193,
+          "views": 7485,
+          "likes": 198,
           "comments": 1,
           "posts": 5,
           "onlineCount": 1,
@@ -1055,8 +1055,8 @@
             "accountName": "Fatos no Espaço",
             "handle": "@fatosnoespaco",
             "followers": 16,
-            "views": 7070,
-            "likes": 193,
+            "views": 7485,
+            "likes": 198,
             "comments": 1,
             "posts": 5,
             "topContent": [
@@ -1064,7 +1064,7 @@
                 "id": "5RpPeFb7plg",
                 "title": "E se a Lua caísse na Terra? #shorts #espaço #lua",
                 "publishedAt": "2026-12-26",
-                "views": 2037,
+                "views": 2038,
                 "likes": 42,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=5RpPeFb7plg"
@@ -1073,7 +1073,7 @@
                 "id": "_AKS0fzf23o",
                 "title": "E se duas Terras colidissem? #shorts #espaço #astronomia",
                 "publishedAt": "2026-12-25",
-                "views": 1704,
+                "views": 1709,
                 "likes": 40,
                 "comments": 1,
                 "url": "https://www.youtube.com/watch?v=_AKS0fzf23o"
@@ -1082,40 +1082,40 @@
                 "id": "7f-hahZ90kI",
                 "title": "E se a Terra tivesse anéis como Saturno? #shorts #espaço #astronomia",
                 "publishedAt": "2026-12-28",
-                "views": 1276,
+                "views": 1277,
                 "likes": 42,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=7f-hahZ90kI"
               },
               {
-                "id": "CtddP_thAVw",
-                "title": "E se o nosso Sol virasse um buraco negro? #shorts #espaço #buraconegro",
-                "publishedAt": "2026-12-28",
-                "views": 1209,
-                "likes": 34,
-                "comments": 0,
-                "url": "https://www.youtube.com/watch?v=CtddP_thAVw"
-              },
-              {
                 "id": "rVtK3kSQCdY",
                 "title": "E se a Terra parasse de girar? #shorts #espaço #terra",
                 "publishedAt": "2026-12-31",
-                "views": 844,
-                "likes": 35,
+                "views": 1250,
+                "likes": 40,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=rVtK3kSQCdY"
+              },
+              {
+                "id": "CtddP_thAVw",
+                "title": "E se o nosso Sol virasse um buraco negro? #shorts #espaço #buraconegro",
+                "publishedAt": "2026-12-28",
+                "views": 1211,
+                "likes": 34,
+                "comments": 0,
+                "url": "https://www.youtube.com/watch?v=CtddP_thAVw"
               }
             ],
             "publicIds": [
               "5RpPeFb7plg",
               "_AKS0fzf23o",
               "7f-hahZ90kI",
-              "CtddP_thAVw",
-              "rVtK3kSQCdY"
+              "rVtK3kSQCdY",
+              "CtddP_thAVw"
             ],
             "blockedIds": [],
-            "syncedAt": "31/12/2026 13:00",
-            "apiOkAt": "2026-12-31T13:00:39"
+            "syncedAt": "31/12/2026 21:07",
+            "apiOkAt": "2026-12-31T21:07:11"
           },
           "instagram": {
             "platform": "instagram",
