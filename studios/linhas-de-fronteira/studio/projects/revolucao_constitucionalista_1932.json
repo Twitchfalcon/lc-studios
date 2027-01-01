@@ -1,0 +1,4881 @@
+{
+  "id": "revolucao_constitucionalista_1932",
+  "title": "Revolução Constitucionalista (1932)",
+  "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+  "duration": 142.29,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitles": {
+    "enabled": true
+  },
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#F5F0E4",
+    "land": "#E3DAC4",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "Em 1932, um único estado pegou em armas contra o Brasil inteiro. Imagine votar por mudanças, ver o país governado sem constituição e ir às ruas exigir leis claras — até o protesto virar tiro. Como São Paulo sustentou quase três meses de guerra cercado por todos os lados? A resposta começa em vinte e três de maio de 1932, no centro de São Paulo. Quatro estudantes — Martins, Miragaia, Dráusio e Camargo — caíram num protesto contra Getúlio Vargas. Em nove de julho, o levante explodiu sob comando do general Isidoro Dias Lopes e do governador Pedro de Toledo. O protesto de rua virou guerra pela Constituição. De São Paulo, o apelo por aliados cruzou o rio Paraná rumo ao oeste. Só o sul de Mato Grosso aderiu ao combate, liderado por Bertoldo Klinger entre Campo Grande e Três Lagoas. Já os apoios prometidos do Sul falharam. Em Itararé, na divisa com o Paraná, tropas fiéis a Vargas avançaram para fechar a fronteira. Pelo norte, Minas Gerais também ficou com o governo federal e atacou pelo túnel da Mantiqueira. Mas a frente mais sangrenta abriu a leste, pelo Vale do Paraíba, na rota férrea rumo ao Rio de Janeiro. Em cidades como Cruzeiro e Queluz, trincheiras travaram cem mil soldados legalistas contra cerca de quarenta mil paulistas. Sem romper o cerco em terra, o golpe decisivo veio do mar. A marinha federal bloqueou o porto de Santos, cortando armas e suprimentos. Isolados, civis paulistas doaram alianças na campanha do ouro pelo bem de São Paulo, trocando joias por anéis de aço para manter a resistência. Mas a superioridade federal pesou após oitenta e cinco dias de batalha. Os registros oficiais somam novecentos e trinta e quatro mortos, com estimativas históricas que chegam a três mil vítimas. Sem munição nem aliados, São Paulo assinou a rendição militar em dois de outubro de 1932. Só que a derrota nas armas guardava uma reviravolta. Pressionado pela força do levante, Getúlio Vargas convocou a Constituinte e promulgou a Constituição de 1934, garantindo na lei máxima o voto secreto, o voto feminino e direitos trabalhistas. São Paulo perdeu a guerra no mapa, mas venceu o motivo pelo qual lutou. Você sabia que 1932 mudou a Constituição do Brasil? Siga o canal para mais grandes guerras explicadas no mapa.",
+    "provider": "elevenlabs",
+    "voice": "RJeuT9DsnIXyxLZG6HuV",
+    "voiceName": "Brian - Clear, Natural & Educational",
+    "model": "eleven_v4",
+    "language": "pt",
+    "speed": 1.06,
+    "stability": 0.48,
+    "similarity": 0.8,
+    "style": 0.18,
+    "rate": "+6%",
+    "pitch": "-2Hz",
+    "leadIn": 0.65,
+    "autoDuration": true,
+    "segments": [
+      {
+        "id": "cap1_gancho",
+        "start": 0.65,
+        "rate": "+0%",
+        "text": "Em 1932, um único estado pegou em armas contra o Brasil inteiro. Imagine votar por mudanças, ver o país governado sem constituição e ir às ruas exigir leis claras — até o protesto virar tiro. Como São Paulo sustentou quase três meses de guerra cercado por todos os lados?"
+      },
+      {
+        "id": "cap2_virada",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "A resposta começa em vinte e três de maio de 1932, no centro de São Paulo. Quatro estudantes — Martins, Miragaia, Dráusio e Camargo — caíram num protesto contra Getúlio Vargas. Em nove de julho, o levante explodiu sob comando do general Isidoro Dias Lopes e do governador Pedro de Toledo. O protesto de rua virou guerra pela Constituição."
+      },
+      {
+        "id": "cap3_oeste_sul",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "De São Paulo, o apelo por aliados cruzou o rio Paraná rumo ao oeste. Só o sul de Mato Grosso aderiu ao combate, liderado por Bertoldo Klinger entre Campo Grande e Três Lagoas. Já os apoios prometidos do Sul falharam. Em Itararé, na divisa com o Paraná, tropas fiéis a Vargas avançaram para fechar a fronteira."
+      },
+      {
+        "id": "cap4_minas_paraiba",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Pelo norte, Minas Gerais também ficou com o governo federal e atacou pelo túnel da Mantiqueira. Mas a frente mais sangrenta abriu a leste, pelo Vale do Paraíba, na rota férrea rumo ao Rio de Janeiro. Em cidades como Cruzeiro e Queluz, trincheiras travaram cem mil soldados legalistas contra cerca de quarenta mil paulistas."
+      },
+      {
+        "id": "cap5_santos_ouro",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Sem romper o cerco em terra, o golpe decisivo veio do mar. A marinha federal bloqueou o porto de Santos, cortando armas e suprimentos. Isolados, civis paulistas doaram alianças na campanha do ouro pelo bem de São Paulo, trocando joias por anéis de aço para manter a resistência."
+      },
+      {
+        "id": "cap6_impacto",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Mas a superioridade federal pesou após oitenta e cinco dias de batalha. Os registros oficiais somam novecentos e trinta e quatro mortos, com estimativas históricas que chegam a três mil vítimas. Sem munição nem aliados, São Paulo assinou a rendição militar em dois de outubro de 1932. Só que a derrota nas armas guardava uma reviravolta."
+      },
+      {
+        "id": "cap7_conclusao",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Pressionado pela força do levante, Getúlio Vargas convocou a Constituinte e promulgou a Constituição de 1934, garantindo na lei máxima o voto secreto, o voto feminino e direitos trabalhistas. São Paulo perdeu a guerra no mapa, mas venceu o motivo pelo qual lutou. Você sabia que 1932 mudou a Constituição do Brasil? Siga o canal para mais grandes guerras explicadas no mapa."
+      }
+    ],
+    "audioFile": "assets/audio/revolucao_constitucionalista_1932_narration.mp3",
+    "mixAudioFile": "assets/audio/revolucao_constitucionalista_1932_mix.mp3",
+    "voiceEnd": 139.137,
+    "wordTimings": [
+      {
+        "word": "Em",
+        "start": 0.65,
+        "end": 0.801
+      },
+      {
+        "word": "1932",
+        "start": 0.801,
+        "end": 2.103
+      },
+      {
+        "word": "um",
+        "start": 2.461,
+        "end": 2.669
+      },
+      {
+        "word": "único",
+        "start": 2.669,
+        "end": 2.952
+      },
+      {
+        "word": "estado",
+        "start": 2.952,
+        "end": 3.31
+      },
+      {
+        "word": "pegou",
+        "start": 3.31,
+        "end": 3.744
+      },
+      {
+        "word": "em",
+        "start": 3.744,
+        "end": 3.914
+      },
+      {
+        "word": "armas",
+        "start": 3.914,
+        "end": 4.178
+      },
+      {
+        "word": "contra",
+        "start": 4.178,
+        "end": 4.499
+      },
+      {
+        "word": "o",
+        "start": 4.499,
+        "end": 4.593
+      },
+      {
+        "word": "Brasil",
+        "start": 4.593,
+        "end": 4.914
+      },
+      {
+        "word": "inteiro",
+        "start": 4.914,
+        "end": 5.48
+      },
+      {
+        "word": "Imagine",
+        "start": 5.914,
+        "end": 6.178
+      },
+      {
+        "word": "votar",
+        "start": 6.178,
+        "end": 6.669
+      },
+      {
+        "word": "por",
+        "start": 6.669,
+        "end": 6.782
+      },
+      {
+        "word": "mudanças",
+        "start": 6.782,
+        "end": 7.48
+      },
+      {
+        "word": "ver",
+        "start": 7.669,
+        "end": 7.839
+      },
+      {
+        "word": "o",
+        "start": 7.839,
+        "end": 7.933
+      },
+      {
+        "word": "país",
+        "start": 7.933,
+        "end": 8.122
+      },
+      {
+        "word": "governado",
+        "start": 8.122,
+        "end": 8.669
+      },
+      {
+        "word": "sem",
+        "start": 8.669,
+        "end": 8.933
+      },
+      {
+        "word": "constituição",
+        "start": 8.933,
+        "end": 9.612
+      },
+      {
+        "word": "e",
+        "start": 9.612,
+        "end": 10.008
+      },
+      {
+        "word": "ir",
+        "start": 10.008,
+        "end": 10.141
+      },
+      {
+        "word": "às",
+        "start": 10.141,
+        "end": 10.31
+      },
+      {
+        "word": "ruas",
+        "start": 10.31,
+        "end": 10.669
+      },
+      {
+        "word": "exigir",
+        "start": 10.669,
+        "end": 11.103
+      },
+      {
+        "word": "leis",
+        "start": 11.103,
+        "end": 11.367
+      },
+      {
+        "word": "claras",
+        "start": 11.367,
+        "end": 11.971
+      },
+      {
+        "word": "até",
+        "start": 12.273,
+        "end": 12.537
+      },
+      {
+        "word": "o",
+        "start": 12.537,
+        "end": 12.669
+      },
+      {
+        "word": "protesto",
+        "start": 12.669,
+        "end": 13.178
+      },
+      {
+        "word": "virar",
+        "start": 13.178,
+        "end": 13.405
+      },
+      {
+        "word": "tiro",
+        "start": 13.405,
+        "end": 13.82
+      },
+      {
+        "word": "Como",
+        "start": 14.292,
+        "end": 14.518
+      },
+      {
+        "word": "São",
+        "start": 14.518,
+        "end": 14.725
+      },
+      {
+        "word": "Paulo",
+        "start": 14.725,
+        "end": 14.952
+      },
+      {
+        "word": "sustentou",
+        "start": 14.952,
+        "end": 15.518
+      },
+      {
+        "word": "quase",
+        "start": 15.518,
+        "end": 15.763
+      },
+      {
+        "word": "três",
+        "start": 15.763,
+        "end": 16.159
+      },
+      {
+        "word": "meses",
+        "start": 16.159,
+        "end": 16.442
+      },
+      {
+        "word": "de",
+        "start": 16.442,
+        "end": 16.725
+      },
+      {
+        "word": "guerra",
+        "start": 16.725,
+        "end": 16.952
+      },
+      {
+        "word": "cercado",
+        "start": 16.952,
+        "end": 17.537
+      },
+      {
+        "word": "por",
+        "start": 17.537,
+        "end": 17.707
+      },
+      {
+        "word": "todos",
+        "start": 17.707,
+        "end": 17.99
+      },
+      {
+        "word": "os",
+        "start": 17.99,
+        "end": 18.197
+      },
+      {
+        "word": "lados",
+        "start": 18.197,
+        "end": 18.461
+      },
+      {
+        "word": "A",
+        "start": 19.084,
+        "end": 19.197
+      },
+      {
+        "word": "resposta",
+        "start": 19.197,
+        "end": 19.499
+      },
+      {
+        "word": "começa",
+        "start": 19.499,
+        "end": 19.914
+      },
+      {
+        "word": "em",
+        "start": 19.914,
+        "end": 20.178
+      },
+      {
+        "word": "vinte",
+        "start": 20.178,
+        "end": 20.285
+      },
+      {
+        "word": "e",
+        "start": 20.285,
+        "end": 20.392
+      },
+      {
+        "word": "três",
+        "start": 20.392,
+        "end": 20.499
+      },
+      {
+        "word": "de",
+        "start": 20.499,
+        "end": 20.914
+      },
+      {
+        "word": "maio",
+        "start": 20.914,
+        "end": 21.197
+      },
+      {
+        "word": "de",
+        "start": 21.197,
+        "end": 21.348
+      },
+      {
+        "word": "1932",
+        "start": 21.348,
+        "end": 22.763
+      },
+      {
+        "word": "no",
+        "start": 23.122,
+        "end": 23.197
+      },
+      {
+        "word": "centro",
+        "start": 23.197,
+        "end": 23.556
+      },
+      {
+        "word": "de",
+        "start": 23.556,
+        "end": 23.688
+      },
+      {
+        "word": "São",
+        "start": 23.688,
+        "end": 23.82
+      },
+      {
+        "word": "Paulo",
+        "start": 23.82,
+        "end": 24.159
+      },
+      {
+        "word": "Quatro",
+        "start": 24.159,
+        "end": 24.801
+      },
+      {
+        "word": "estudantes",
+        "start": 24.801,
+        "end": 25.31
+      },
+      {
+        "word": "Martins",
+        "start": 25.669,
+        "end": 26.122
+      },
+      {
+        "word": "Miragaia",
+        "start": 26.424,
+        "end": 26.933
+      },
+      {
+        "word": "Dráusio",
+        "start": 27.254,
+        "end": 27.612
+      },
+      {
+        "word": "e",
+        "start": 27.612,
+        "end": 27.782
+      },
+      {
+        "word": "Camargo",
+        "start": 27.782,
+        "end": 28.273
+      },
+      {
+        "word": "caíram",
+        "start": 28.273,
+        "end": 28.839
+      },
+      {
+        "word": "num",
+        "start": 28.839,
+        "end": 28.99
+      },
+      {
+        "word": "protesto",
+        "start": 28.99,
+        "end": 29.556
+      },
+      {
+        "word": "contra",
+        "start": 29.556,
+        "end": 29.858
+      },
+      {
+        "word": "Getúlio",
+        "start": 29.858,
+        "end": 30.235
+      },
+      {
+        "word": "Vargas",
+        "start": 30.235,
+        "end": 30.612
+      },
+      {
+        "word": "Em",
+        "start": 31.159,
+        "end": 31.273
+      },
+      {
+        "word": "nove",
+        "start": 31.273,
+        "end": 31.424
+      },
+      {
+        "word": "de",
+        "start": 31.424,
+        "end": 31.631
+      },
+      {
+        "word": "julho",
+        "start": 31.631,
+        "end": 31.99
+      },
+      {
+        "word": "o",
+        "start": 32.197,
+        "end": 32.254
+      },
+      {
+        "word": "levante",
+        "start": 32.254,
+        "end": 32.518
+      },
+      {
+        "word": "explodiu",
+        "start": 32.518,
+        "end": 33.084
+      },
+      {
+        "word": "sob",
+        "start": 33.084,
+        "end": 33.367
+      },
+      {
+        "word": "comando",
+        "start": 33.367,
+        "end": 33.744
+      },
+      {
+        "word": "do",
+        "start": 33.744,
+        "end": 33.876
+      },
+      {
+        "word": "general",
+        "start": 33.876,
+        "end": 34.178
+      },
+      {
+        "word": "Isidoro",
+        "start": 34.178,
+        "end": 34.725
+      },
+      {
+        "word": "Dias",
+        "start": 34.725,
+        "end": 35.046
+      },
+      {
+        "word": "Lopes",
+        "start": 35.046,
+        "end": 35.367
+      },
+      {
+        "word": "e",
+        "start": 35.367,
+        "end": 35.669
+      },
+      {
+        "word": "do",
+        "start": 35.669,
+        "end": 35.744
+      },
+      {
+        "word": "governador",
+        "start": 35.744,
+        "end": 36.235
+      },
+      {
+        "word": "Pedro",
+        "start": 36.235,
+        "end": 36.593
+      },
+      {
+        "word": "de",
+        "start": 36.593,
+        "end": 36.782
+      },
+      {
+        "word": "Toledo",
+        "start": 36.782,
+        "end": 37.197
+      },
+      {
+        "word": "O",
+        "start": 37.593,
+        "end": 37.669
+      },
+      {
+        "word": "protesto",
+        "start": 37.669,
+        "end": 38.122
+      },
+      {
+        "word": "de",
+        "start": 38.122,
+        "end": 38.235
+      },
+      {
+        "word": "rua",
+        "start": 38.235,
+        "end": 38.499
+      },
+      {
+        "word": "virou",
+        "start": 38.499,
+        "end": 38.952
+      },
+      {
+        "word": "guerra",
+        "start": 38.952,
+        "end": 39.273
+      },
+      {
+        "word": "pela",
+        "start": 39.273,
+        "end": 39.631
+      },
+      {
+        "word": "Constituição",
+        "start": 39.631,
+        "end": 40.405
+      },
+      {
+        "word": "De",
+        "start": 40.801,
+        "end": 40.952
+      },
+      {
+        "word": "São",
+        "start": 40.952,
+        "end": 41.103
+      },
+      {
+        "word": "Paulo",
+        "start": 41.103,
+        "end": 41.442
+      },
+      {
+        "word": "o",
+        "start": 41.688,
+        "end": 41.763
+      },
+      {
+        "word": "apelo",
+        "start": 41.763,
+        "end": 42.008
+      },
+      {
+        "word": "por",
+        "start": 42.008,
+        "end": 42.178
+      },
+      {
+        "word": "aliados",
+        "start": 42.178,
+        "end": 42.593
+      },
+      {
+        "word": "cruzou",
+        "start": 42.593,
+        "end": 43.065
+      },
+      {
+        "word": "o",
+        "start": 43.065,
+        "end": 43.273
+      },
+      {
+        "word": "rio",
+        "start": 43.273,
+        "end": 43.273
+      },
+      {
+        "word": "Paraná",
+        "start": 43.273,
+        "end": 43.707
+      },
+      {
+        "word": "rumo",
+        "start": 43.707,
+        "end": 44.027
+      },
+      {
+        "word": "ao",
+        "start": 44.027,
+        "end": 44.141
+      },
+      {
+        "word": "oeste",
+        "start": 44.141,
+        "end": 44.537
+      },
+      {
+        "word": "Só",
+        "start": 45.027,
+        "end": 45.122
+      },
+      {
+        "word": "o",
+        "start": 45.122,
+        "end": 45.273
+      },
+      {
+        "word": "sul",
+        "start": 45.273,
+        "end": 45.499
+      },
+      {
+        "word": "de",
+        "start": 45.499,
+        "end": 45.631
+      },
+      {
+        "word": "Mato",
+        "start": 45.631,
+        "end": 45.914
+      },
+      {
+        "word": "Grosso",
+        "start": 45.914,
+        "end": 46.197
+      },
+      {
+        "word": "aderiu",
+        "start": 46.197,
+        "end": 46.48
+      },
+      {
+        "word": "ao",
+        "start": 46.48,
+        "end": 46.556
+      },
+      {
+        "word": "combate",
+        "start": 46.556,
+        "end": 47.046
+      },
+      {
+        "word": "liderado",
+        "start": 47.31,
+        "end": 47.612
+      },
+      {
+        "word": "por",
+        "start": 47.612,
+        "end": 47.82
+      },
+      {
+        "word": "Bertoldo",
+        "start": 47.82,
+        "end": 48.244
+      },
+      {
+        "word": "Klinger",
+        "start": 48.244,
+        "end": 48.669
+      },
+      {
+        "word": "entre",
+        "start": 48.669,
+        "end": 49.008
+      },
+      {
+        "word": "Campo",
+        "start": 49.008,
+        "end": 49.292
+      },
+      {
+        "word": "Grande",
+        "start": 49.292,
+        "end": 49.556
+      },
+      {
+        "word": "e",
+        "start": 49.556,
+        "end": 49.895
+      },
+      {
+        "word": "Três",
+        "start": 49.895,
+        "end": 50.122
+      },
+      {
+        "word": "Lagoas",
+        "start": 50.122,
+        "end": 50.65
+      },
+      {
+        "word": "Já",
+        "start": 50.65,
+        "end": 51.178
+      },
+      {
+        "word": "os",
+        "start": 51.178,
+        "end": 51.329
+      },
+      {
+        "word": "apoios",
+        "start": 51.329,
+        "end": 51.669
+      },
+      {
+        "word": "prometidos",
+        "start": 51.669,
+        "end": 52.141
+      },
+      {
+        "word": "do",
+        "start": 52.141,
+        "end": 52.329
+      },
+      {
+        "word": "Sul",
+        "start": 52.329,
+        "end": 52.593
+      },
+      {
+        "word": "falharam",
+        "start": 52.593,
+        "end": 53.367
+      },
+      {
+        "word": "Em",
+        "start": 53.744,
+        "end": 53.858
+      },
+      {
+        "word": "Itararé",
+        "start": 53.858,
+        "end": 54.518
+      },
+      {
+        "word": "na",
+        "start": 54.518,
+        "end": 54.631
+      },
+      {
+        "word": "divisa",
+        "start": 54.631,
+        "end": 54.99
+      },
+      {
+        "word": "com",
+        "start": 54.99,
+        "end": 55.159
+      },
+      {
+        "word": "o",
+        "start": 55.159,
+        "end": 55.235
+      },
+      {
+        "word": "Paraná",
+        "start": 55.235,
+        "end": 55.575
+      },
+      {
+        "word": "tropas",
+        "start": 55.933,
+        "end": 56.141
+      },
+      {
+        "word": "fiéis",
+        "start": 56.141,
+        "end": 56.442
+      },
+      {
+        "word": "a",
+        "start": 56.442,
+        "end": 56.697
+      },
+      {
+        "word": "Vargas",
+        "start": 56.697,
+        "end": 56.952
+      },
+      {
+        "word": "avançaram",
+        "start": 56.952,
+        "end": 57.593
+      },
+      {
+        "word": "para",
+        "start": 57.593,
+        "end": 57.782
+      },
+      {
+        "word": "fechar",
+        "start": 57.782,
+        "end": 58.141
+      },
+      {
+        "word": "a",
+        "start": 58.141,
+        "end": 58.273
+      },
+      {
+        "word": "fronteira",
+        "start": 58.273,
+        "end": 58.725
+      },
+      {
+        "word": "Pelo",
+        "start": 59.065,
+        "end": 59.235
+      },
+      {
+        "word": "norte",
+        "start": 59.235,
+        "end": 59.518
+      },
+      {
+        "word": "Minas",
+        "start": 59.895,
+        "end": 60.084
+      },
+      {
+        "word": "Gerais",
+        "start": 60.084,
+        "end": 60.329
+      },
+      {
+        "word": "também",
+        "start": 60.329,
+        "end": 60.744
+      },
+      {
+        "word": "ficou",
+        "start": 60.744,
+        "end": 61.065
+      },
+      {
+        "word": "com",
+        "start": 61.065,
+        "end": 61.235
+      },
+      {
+        "word": "o",
+        "start": 61.235,
+        "end": 61.31
+      },
+      {
+        "word": "governo",
+        "start": 61.31,
+        "end": 61.537
+      },
+      {
+        "word": "federal",
+        "start": 61.537,
+        "end": 61.971
+      },
+      {
+        "word": "e",
+        "start": 61.971,
+        "end": 62.329
+      },
+      {
+        "word": "atacou",
+        "start": 62.329,
+        "end": 62.707
+      },
+      {
+        "word": "pelo",
+        "start": 62.707,
+        "end": 62.952
+      },
+      {
+        "word": "túnel",
+        "start": 62.952,
+        "end": 63.254
+      },
+      {
+        "word": "da",
+        "start": 63.254,
+        "end": 63.386
+      },
+      {
+        "word": "Mantiqueira",
+        "start": 63.386,
+        "end": 63.933
+      },
+      {
+        "word": "Mas",
+        "start": 64.235,
+        "end": 64.424
+      },
+      {
+        "word": "a",
+        "start": 64.424,
+        "end": 64.537
+      },
+      {
+        "word": "frente",
+        "start": 64.537,
+        "end": 64.725
+      },
+      {
+        "word": "mais",
+        "start": 64.725,
+        "end": 65.065
+      },
+      {
+        "word": "sangrenta",
+        "start": 65.065,
+        "end": 65.707
+      },
+      {
+        "word": "abriu",
+        "start": 65.707,
+        "end": 66.103
+      },
+      {
+        "word": "a",
+        "start": 66.103,
+        "end": 66.197
+      },
+      {
+        "word": "leste",
+        "start": 66.197,
+        "end": 66.575
+      },
+      {
+        "word": "pelo",
+        "start": 66.876,
+        "end": 67.008
+      },
+      {
+        "word": "Vale",
+        "start": 67.008,
+        "end": 67.31
+      },
+      {
+        "word": "do",
+        "start": 67.31,
+        "end": 67.48
+      },
+      {
+        "word": "Paraíba",
+        "start": 67.48,
+        "end": 67.952
+      },
+      {
+        "word": "na",
+        "start": 68.216,
+        "end": 68.273
+      },
+      {
+        "word": "rota",
+        "start": 68.273,
+        "end": 68.518
+      },
+      {
+        "word": "férrea",
+        "start": 68.518,
+        "end": 69.103
+      },
+      {
+        "word": "rumo",
+        "start": 69.103,
+        "end": 69.348
+      },
+      {
+        "word": "ao",
+        "start": 69.348,
+        "end": 69.442
+      },
+      {
+        "word": "Rio",
+        "start": 69.442,
+        "end": 69.556
+      },
+      {
+        "word": "de",
+        "start": 69.556,
+        "end": 69.669
+      },
+      {
+        "word": "Janeiro",
+        "start": 69.669,
+        "end": 69.99
+      },
+      {
+        "word": "Em",
+        "start": 70.424,
+        "end": 70.537
+      },
+      {
+        "word": "cidades",
+        "start": 70.537,
+        "end": 70.801
+      },
+      {
+        "word": "como",
+        "start": 70.801,
+        "end": 71.103
+      },
+      {
+        "word": "Cruzeiro",
+        "start": 71.103,
+        "end": 71.669
+      },
+      {
+        "word": "e",
+        "start": 71.669,
+        "end": 71.763
+      },
+      {
+        "word": "Queluz",
+        "start": 71.763,
+        "end": 72.141
+      },
+      {
+        "word": "trincheiras",
+        "start": 72.537,
+        "end": 72.895
+      },
+      {
+        "word": "travaram",
+        "start": 72.895,
+        "end": 73.348
+      },
+      {
+        "word": "cem",
+        "start": 73.348,
+        "end": 73.65
+      },
+      {
+        "word": "mil",
+        "start": 73.65,
+        "end": 73.971
+      },
+      {
+        "word": "soldados",
+        "start": 73.971,
+        "end": 74.405
+      },
+      {
+        "word": "legalistas",
+        "start": 74.405,
+        "end": 75.103
+      },
+      {
+        "word": "contra",
+        "start": 75.103,
+        "end": 75.405
+      },
+      {
+        "word": "cerca",
+        "start": 75.405,
+        "end": 75.707
+      },
+      {
+        "word": "de",
+        "start": 75.707,
+        "end": 75.895
+      },
+      {
+        "word": "quarenta",
+        "start": 75.895,
+        "end": 76.31
+      },
+      {
+        "word": "mil",
+        "start": 76.31,
+        "end": 76.593
+      },
+      {
+        "word": "paulistas",
+        "start": 76.593,
+        "end": 77.103
+      },
+      {
+        "word": "Sem",
+        "start": 77.556,
+        "end": 77.858
+      },
+      {
+        "word": "romper",
+        "start": 77.858,
+        "end": 78.178
+      },
+      {
+        "word": "o",
+        "start": 78.178,
+        "end": 78.329
+      },
+      {
+        "word": "cerco",
+        "start": 78.329,
+        "end": 78.556
+      },
+      {
+        "word": "em",
+        "start": 78.556,
+        "end": 78.688
+      },
+      {
+        "word": "terra",
+        "start": 78.688,
+        "end": 78.971
+      },
+      {
+        "word": "o",
+        "start": 79.292,
+        "end": 79.348
+      },
+      {
+        "word": "golpe",
+        "start": 79.348,
+        "end": 79.593
+      },
+      {
+        "word": "decisivo",
+        "start": 79.593,
+        "end": 80.235
+      },
+      {
+        "word": "veio",
+        "start": 80.235,
+        "end": 80.461
+      },
+      {
+        "word": "do",
+        "start": 80.461,
+        "end": 80.631
+      },
+      {
+        "word": "mar",
+        "start": 80.631,
+        "end": 80.858
+      },
+      {
+        "word": "A",
+        "start": 81.254,
+        "end": 81.367
+      },
+      {
+        "word": "marinha",
+        "start": 81.367,
+        "end": 81.631
+      },
+      {
+        "word": "federal",
+        "start": 81.631,
+        "end": 81.971
+      },
+      {
+        "word": "bloqueou",
+        "start": 81.971,
+        "end": 82.537
+      },
+      {
+        "word": "o",
+        "start": 82.537,
+        "end": 82.688
+      },
+      {
+        "word": "porto",
+        "start": 82.688,
+        "end": 82.933
+      },
+      {
+        "word": "de",
+        "start": 82.933,
+        "end": 83.046
+      },
+      {
+        "word": "Santos",
+        "start": 83.046,
+        "end": 83.367
+      },
+      {
+        "word": "cortando",
+        "start": 83.669,
+        "end": 83.914
+      },
+      {
+        "word": "armas",
+        "start": 83.914,
+        "end": 84.273
+      },
+      {
+        "word": "e",
+        "start": 84.273,
+        "end": 84.461
+      },
+      {
+        "word": "suprimentos",
+        "start": 84.461,
+        "end": 84.933
+      },
+      {
+        "word": "Isolados",
+        "start": 85.48,
+        "end": 85.99
+      },
+      {
+        "word": "civis",
+        "start": 86.367,
+        "end": 86.575
+      },
+      {
+        "word": "paulistas",
+        "start": 86.575,
+        "end": 87.065
+      },
+      {
+        "word": "doaram",
+        "start": 87.065,
+        "end": 87.499
+      },
+      {
+        "word": "alianças",
+        "start": 87.499,
+        "end": 88.027
+      },
+      {
+        "word": "na",
+        "start": 88.027,
+        "end": 88.197
+      },
+      {
+        "word": "campanha",
+        "start": 88.197,
+        "end": 88.537
+      },
+      {
+        "word": "do",
+        "start": 88.537,
+        "end": 88.744
+      },
+      {
+        "word": "ouro",
+        "start": 88.744,
+        "end": 88.971
+      },
+      {
+        "word": "pelo",
+        "start": 88.971,
+        "end": 89.178
+      },
+      {
+        "word": "bem",
+        "start": 89.178,
+        "end": 89.48
+      },
+      {
+        "word": "de",
+        "start": 89.48,
+        "end": 89.631
+      },
+      {
+        "word": "São",
+        "start": 89.631,
+        "end": 89.707
+      },
+      {
+        "word": "Paulo",
+        "start": 89.707,
+        "end": 90.065
+      },
+      {
+        "word": "trocando",
+        "start": 90.367,
+        "end": 90.631
+      },
+      {
+        "word": "joias",
+        "start": 90.631,
+        "end": 91.103
+      },
+      {
+        "word": "por",
+        "start": 91.103,
+        "end": 91.292
+      },
+      {
+        "word": "anéis",
+        "start": 91.292,
+        "end": 91.631
+      },
+      {
+        "word": "de",
+        "start": 91.631,
+        "end": 91.82
+      },
+      {
+        "word": "aço",
+        "start": 91.82,
+        "end": 92.122
+      },
+      {
+        "word": "para",
+        "start": 92.122,
+        "end": 92.31
+      },
+      {
+        "word": "manter",
+        "start": 92.31,
+        "end": 92.65
+      },
+      {
+        "word": "a",
+        "start": 92.65,
+        "end": 92.782
+      },
+      {
+        "word": "resistência",
+        "start": 92.782,
+        "end": 93.424
+      },
+      {
+        "word": "Mas",
+        "start": 93.725,
+        "end": 93.933
+      },
+      {
+        "word": "a",
+        "start": 93.933,
+        "end": 94.046
+      },
+      {
+        "word": "superioridade",
+        "start": 94.046,
+        "end": 94.612
+      },
+      {
+        "word": "federal",
+        "start": 94.612,
+        "end": 95.027
+      },
+      {
+        "word": "pesou",
+        "start": 95.027,
+        "end": 95.575
+      },
+      {
+        "word": "após",
+        "start": 95.575,
+        "end": 95.895
+      },
+      {
+        "word": "oitenta",
+        "start": 95.895,
+        "end": 96.077
+      },
+      {
+        "word": "e",
+        "start": 96.077,
+        "end": 96.26
+      },
+      {
+        "word": "cinco",
+        "start": 96.26,
+        "end": 96.442
+      },
+      {
+        "word": "dias",
+        "start": 96.442,
+        "end": 97.065
+      },
+      {
+        "word": "de",
+        "start": 97.065,
+        "end": 97.216
+      },
+      {
+        "word": "batalha",
+        "start": 97.216,
+        "end": 97.688
+      },
+      {
+        "word": "Os",
+        "start": 98.027,
+        "end": 98.159
+      },
+      {
+        "word": "registros",
+        "start": 98.159,
+        "end": 98.575
+      },
+      {
+        "word": "oficiais",
+        "start": 98.575,
+        "end": 99.197
+      },
+      {
+        "word": "somam",
+        "start": 99.197,
+        "end": 99.48
+      },
+      {
+        "word": "novecentos",
+        "start": 99.48,
+        "end": 99.718
+      },
+      {
+        "word": "e",
+        "start": 99.718,
+        "end": 99.956
+      },
+      {
+        "word": "trinta",
+        "start": 99.956,
+        "end": 100.193
+      },
+      {
+        "word": "e",
+        "start": 100.193,
+        "end": 100.431
+      },
+      {
+        "word": "quatro",
+        "start": 100.431,
+        "end": 100.669
+      },
+      {
+        "word": "mortos",
+        "start": 100.669,
+        "end": 101.424
+      },
+      {
+        "word": "com",
+        "start": 101.575,
+        "end": 101.669
+      },
+      {
+        "word": "estimativas",
+        "start": 101.669,
+        "end": 102.122
+      },
+      {
+        "word": "históricas",
+        "start": 102.122,
+        "end": 102.82
+      },
+      {
+        "word": "que",
+        "start": 102.82,
+        "end": 102.971
+      },
+      {
+        "word": "chegam",
+        "start": 102.971,
+        "end": 103.254
+      },
+      {
+        "word": "a",
+        "start": 103.254,
+        "end": 103.367
+      },
+      {
+        "word": "três",
+        "start": 103.367,
+        "end": 103.801
+      },
+      {
+        "word": "mil",
+        "start": 103.801,
+        "end": 103.99
+      },
+      {
+        "word": "vítimas",
+        "start": 103.99,
+        "end": 104.499
+      },
+      {
+        "word": "Sem",
+        "start": 104.499,
+        "end": 105.159
+      },
+      {
+        "word": "munição",
+        "start": 105.159,
+        "end": 105.612
+      },
+      {
+        "word": "nem",
+        "start": 105.612,
+        "end": 105.876
+      },
+      {
+        "word": "aliados",
+        "start": 105.876,
+        "end": 106.48
+      },
+      {
+        "word": "São",
+        "start": 106.782,
+        "end": 106.858
+      },
+      {
+        "word": "Paulo",
+        "start": 106.858,
+        "end": 107.065
+      },
+      {
+        "word": "assinou",
+        "start": 107.065,
+        "end": 107.48
+      },
+      {
+        "word": "a",
+        "start": 107.48,
+        "end": 107.612
+      },
+      {
+        "word": "rendição",
+        "start": 107.612,
+        "end": 107.933
+      },
+      {
+        "word": "militar",
+        "start": 107.933,
+        "end": 108.254
+      },
+      {
+        "word": "em",
+        "start": 108.254,
+        "end": 108.537
+      },
+      {
+        "word": "dois",
+        "start": 108.537,
+        "end": 108.782
+      },
+      {
+        "word": "de",
+        "start": 108.782,
+        "end": 108.99
+      },
+      {
+        "word": "outubro",
+        "start": 108.99,
+        "end": 109.405
+      },
+      {
+        "word": "de",
+        "start": 109.405,
+        "end": 109.537
+      },
+      {
+        "word": "1932",
+        "start": 109.537,
+        "end": 110.858
+      },
+      {
+        "word": "Só",
+        "start": 111.367,
+        "end": 111.575
+      },
+      {
+        "word": "que",
+        "start": 111.575,
+        "end": 111.688
+      },
+      {
+        "word": "a",
+        "start": 111.688,
+        "end": 111.744
+      },
+      {
+        "word": "derrota",
+        "start": 111.744,
+        "end": 112.103
+      },
+      {
+        "word": "nas",
+        "start": 112.103,
+        "end": 112.292
+      },
+      {
+        "word": "armas",
+        "start": 112.292,
+        "end": 112.725
+      },
+      {
+        "word": "guardava",
+        "start": 112.725,
+        "end": 113.367
+      },
+      {
+        "word": "uma",
+        "start": 113.367,
+        "end": 113.612
+      },
+      {
+        "word": "reviravolta",
+        "start": 113.612,
+        "end": 114.433
+      },
+      {
+        "word": "Pressionado",
+        "start": 114.433,
+        "end": 115.254
+      },
+      {
+        "word": "pela",
+        "start": 115.254,
+        "end": 115.499
+      },
+      {
+        "word": "força",
+        "start": 115.499,
+        "end": 115.82
+      },
+      {
+        "word": "do",
+        "start": 115.82,
+        "end": 115.99
+      },
+      {
+        "word": "levante",
+        "start": 115.99,
+        "end": 116.461
+      },
+      {
+        "word": "Getúlio",
+        "start": 116.763,
+        "end": 117.008
+      },
+      {
+        "word": "Vargas",
+        "start": 117.008,
+        "end": 117.348
+      },
+      {
+        "word": "convocou",
+        "start": 117.348,
+        "end": 117.895
+      },
+      {
+        "word": "a",
+        "start": 117.895,
+        "end": 118.027
+      },
+      {
+        "word": "Constituinte",
+        "start": 118.027,
+        "end": 118.631
+      },
+      {
+        "word": "e",
+        "start": 118.631,
+        "end": 118.914
+      },
+      {
+        "word": "promulgou",
+        "start": 118.914,
+        "end": 119.405
+      },
+      {
+        "word": "a",
+        "start": 119.405,
+        "end": 119.556
+      },
+      {
+        "word": "Constituição",
+        "start": 119.556,
+        "end": 120.159
+      },
+      {
+        "word": "de",
+        "start": 120.159,
+        "end": 120.31
+      },
+      {
+        "word": "1934",
+        "start": 120.31,
+        "end": 121.839
+      },
+      {
+        "word": "garantindo",
+        "start": 122.178,
+        "end": 122.593
+      },
+      {
+        "word": "na",
+        "start": 122.593,
+        "end": 122.744
+      },
+      {
+        "word": "lei",
+        "start": 122.744,
+        "end": 122.876
+      },
+      {
+        "word": "máxima",
+        "start": 122.876,
+        "end": 123.461
+      },
+      {
+        "word": "o",
+        "start": 123.461,
+        "end": 123.593
+      },
+      {
+        "word": "voto",
+        "start": 123.593,
+        "end": 123.895
+      },
+      {
+        "word": "secreto",
+        "start": 123.895,
+        "end": 124.424
+      },
+      {
+        "word": "o",
+        "start": 124.612,
+        "end": 124.707
+      },
+      {
+        "word": "voto",
+        "start": 124.707,
+        "end": 125.008
+      },
+      {
+        "word": "feminino",
+        "start": 125.008,
+        "end": 125.48
+      },
+      {
+        "word": "e",
+        "start": 125.48,
+        "end": 125.744
+      },
+      {
+        "word": "direitos",
+        "start": 125.744,
+        "end": 126.122
+      },
+      {
+        "word": "trabalhistas",
+        "start": 126.122,
+        "end": 126.763
+      },
+      {
+        "word": "São",
+        "start": 127.159,
+        "end": 127.329
+      },
+      {
+        "word": "Paulo",
+        "start": 127.329,
+        "end": 127.688
+      },
+      {
+        "word": "perdeu",
+        "start": 127.688,
+        "end": 128.141
+      },
+      {
+        "word": "a",
+        "start": 128.141,
+        "end": 128.292
+      },
+      {
+        "word": "guerra",
+        "start": 128.292,
+        "end": 128.442
+      },
+      {
+        "word": "no",
+        "start": 128.442,
+        "end": 128.65
+      },
+      {
+        "word": "mapa",
+        "start": 128.65,
+        "end": 128.933
+      },
+      {
+        "word": "mas",
+        "start": 129.329,
+        "end": 129.424
+      },
+      {
+        "word": "venceu",
+        "start": 129.424,
+        "end": 129.933
+      },
+      {
+        "word": "o",
+        "start": 129.933,
+        "end": 130.141
+      },
+      {
+        "word": "motivo",
+        "start": 130.141,
+        "end": 130.442
+      },
+      {
+        "word": "pelo",
+        "start": 130.442,
+        "end": 130.763
+      },
+      {
+        "word": "qual",
+        "start": 130.763,
+        "end": 130.952
+      },
+      {
+        "word": "lutou",
+        "start": 130.952,
+        "end": 131.348
+      },
+      {
+        "word": "Você",
+        "start": 131.348,
+        "end": 131.99
+      },
+      {
+        "word": "sabia",
+        "start": 131.99,
+        "end": 132.329
+      },
+      {
+        "word": "que",
+        "start": 132.329,
+        "end": 132.556
+      },
+      {
+        "word": "1932",
+        "start": 132.556,
+        "end": 133.839
+      },
+      {
+        "word": "mudou",
+        "start": 133.839,
+        "end": 134.386
+      },
+      {
+        "word": "a",
+        "start": 134.386,
+        "end": 134.499
+      },
+      {
+        "word": "Constituição",
+        "start": 134.499,
+        "end": 135.046
+      },
+      {
+        "word": "do",
+        "start": 135.046,
+        "end": 135.141
+      },
+      {
+        "word": "Brasil",
+        "start": 135.141,
+        "end": 135.48
+      },
+      {
+        "word": "Siga",
+        "start": 135.895,
+        "end": 136.141
+      },
+      {
+        "word": "o",
+        "start": 136.141,
+        "end": 136.235
+      },
+      {
+        "word": "canal",
+        "start": 136.235,
+        "end": 136.461
+      },
+      {
+        "word": "para",
+        "start": 136.461,
+        "end": 136.707
+      },
+      {
+        "word": "mais",
+        "start": 136.707,
+        "end": 137.065
+      },
+      {
+        "word": "grandes",
+        "start": 137.065,
+        "end": 137.405
+      },
+      {
+        "word": "guerras",
+        "start": 137.405,
+        "end": 137.801
+      },
+      {
+        "word": "explicadas",
+        "start": 137.801,
+        "end": 138.405
+      },
+      {
+        "word": "no",
+        "start": 138.405,
+        "end": 138.556
+      },
+      {
+        "word": "mapa",
+        "start": 138.556,
+        "end": 138.839
+      }
+    ],
+    "segmentBounds": [
+      {
+        "id": "cap1_gancho",
+        "start": 0.65,
+        "speechStart": 0.65,
+        "speechEnd": 18.461,
+        "end": 18.601
+      },
+      {
+        "id": "cap2_virada",
+        "start": 19.004,
+        "speechStart": 19.084,
+        "speechEnd": 40.405,
+        "end": 40.545
+      },
+      {
+        "id": "cap3_oeste_sul",
+        "start": 40.721,
+        "speechStart": 40.801,
+        "speechEnd": 58.725,
+        "end": 58.865
+      },
+      {
+        "id": "cap4_minas_paraiba",
+        "start": 58.985,
+        "speechStart": 59.065,
+        "speechEnd": 77.103,
+        "end": 77.243
+      },
+      {
+        "id": "cap5_santos_ouro",
+        "start": 77.476,
+        "speechStart": 77.556,
+        "speechEnd": 93.424,
+        "end": 93.564
+      },
+      {
+        "id": "cap6_impacto",
+        "start": 93.645,
+        "speechStart": 93.725,
+        "speechEnd": 114.433,
+        "end": 114.573
+      },
+      {
+        "id": "cap7_conclusao",
+        "start": 114.573,
+        "speechStart": 114.433,
+        "speechEnd": 138.839,
+        "end": 139.137
+      }
+    ]
+  },
+  "assets": {
+    "portraitCutout": "assets/isidoro_1932_cutout.png",
+    "portraitScale": 0.78,
+    "documentStamp": "LEVANTE · 9 JUL 1932",
+    "documentTitle": "Revolução Constitucionalista",
+    "documentExcerpt": "São Paulo pega em armas exigindo uma nova Constituição e a volta do Estado de Direito no Brasil.",
+    "documentMeta": "São Paulo · 9 de julho de 1932"
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 18.75,
+      "atlasHeader": "ATLAS DO SUDESTE · 1932",
+      "regionLabel": "SÃO PAULO · BRASIL",
+      "coordinates": "23°33′S · 46°38′O",
+      "bigYear": "1932",
+      "yearAppearAt": 0.8,
+      "caption": "O maior conflito armado do Brasil no século XX",
+      "callouts": [
+        {
+          "kicker": "23 MAI 1932 · MMDC",
+          "headline": "PROTESTO VIRA GUERRA",
+          "sub": "São Paulo exige nova Constituição",
+          "style": "note",
+          "at": "cap1_gancho",
+          "phase": [
+            0.42,
+            0.94
+          ],
+          "x": 430,
+          "y": 395,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "start": 18.75,
+      "end": 40.7,
+      "initialTag": "O QUE PARECIA",
+      "initialName": "PROTESTO DE RUA",
+      "finalName": "GUERRA PELA LEI MAIOR",
+      "transformAt": 38.5,
+      "highlightAt": 38.95,
+      "roleTag": "ISIDORO DIAS LOPES · COMANDANTE DE 1932"
+    },
+    "act3": {
+      "start": 40.7,
+      "end": 142.29,
+      "mapHeader": "FRENTES DE 1932 · JUL–OUT",
+      "mapTitle": "REVOLUÇÃO CONSTITUCIONALISTA",
+      "legendAttacker": "Governo Federal (Vargas)",
+      "legendTerritory": "Paulistas e Sul de MT",
+      "legendRoutes": "Ofensivas federais",
+      "legendDashed": "Aliança e bloqueio naval",
+      "endCardAt": 127.16,
+      "holdSeconds": 2.6,
+      "finalTitle": "CONSTITUIÇÃO DE 1934",
+      "finalSubtitle": "85 dias de luta · 9 jul – 2 out 1932",
+      "endDocStamp": "CONSTITUINTE · 1934",
+      "endDocTitle": "Constituição de 1934",
+      "endDocExcerpt": "Pressionado pelo levante paulista, Vargas convocou a Constituinte e garantiu voto secreto e feminino.",
+      "endDocMeta": "Brasil · 16 de julho de 1934",
+      "yearStart": 1932,
+      "yearEnd": 1932,
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "FRENTE OESTE · KLINGER",
+          "headline": "MATO GROSSO ADERE",
+          "sub": "Único aliado militar efetivo de São Paulo",
+          "at": "cap3_oeste_sul",
+          "phase": [
+            0.16,
+            0.56
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        },
+        {
+          "style": "note",
+          "kicker": "FRENTE SUL · ITARARÉ",
+          "headline": "APOIO DO SUL FALHA",
+          "sub": "Tropas federais fecham a divisa com o Paraná",
+          "at": "cap3_oeste_sul",
+          "phase": [
+            0.6,
+            0.96
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        },
+        {
+          "style": "note",
+          "kicker": "MANTIQUEIRA & PARAÍBA",
+          "headline": "100 MIL VS 40 MIL",
+          "sub": "Minas e Rio cercam as frentes norte e leste",
+          "at": "cap4_minas_paraiba",
+          "phase": [
+            0.18,
+            0.92
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        },
+        {
+          "style": "note",
+          "kicker": "PORTO DE SANTOS · OURO",
+          "headline": "BLOQUEIO PELO MAR",
+          "sub": "Civis trocam alianças de ouro por anéis de aço",
+          "at": "cap5_santos_ouro",
+          "phase": [
+            0.16,
+            0.92
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        },
+        {
+          "style": "stat",
+          "kicker": "SALDO DE 85 DIAS DE GUERRA",
+          "headline": "934 A ~3 MIL MORTOS",
+          "sub": "Rendição militar em 2 de outubro de 1932",
+          "at": "cap6_impacto",
+          "phase": [
+            0.12,
+            0.9
+          ],
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        },
+        {
+          "style": "note",
+          "kicker": "16 JUL 1934 · CONSTITUINTE",
+          "headline": "VITÓRIA POLÍTICA",
+          "sub": "Voto secreto, voto feminino e leis trabalhistas",
+          "at": "cap7_conclusao",
+          "phase": [
+            0.12,
+            0.56
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        }
+      ]
+    }
+  },
+  "map": {
+    "dataFile": "maps_world.js",
+    "projection": {
+      "minLon": -62,
+      "maxLon": -38,
+      "minLat": -30,
+      "maxLat": -13
+    },
+    "focusPoint": {
+      "lon": -46.63,
+      "lat": -23.55
+    },
+    "camera": {
+      "startLon": -46.8,
+      "startLat": -23.4,
+      "startZoom": 3.0,
+      "focusZoom": 2.05,
+      "act3StartLon": -48.2,
+      "act3StartLat": -22.5,
+      "act3StartZoom": 1.42,
+      "endLon": -48.5,
+      "endLat": -22.0,
+      "endZoom": 0.86
+    },
+    "geoJourney": [
+      "São Paulo (capital)",
+      "Sul de Mato Grosso (Campo Grande e Três Lagoas)",
+      "Itararé (divisa com o Paraná)",
+      "Serra da Mantiqueira (Minas Gerais)",
+      "Vale do Paraíba e Rio de Janeiro",
+      "Porto de Santos (bloqueio naval)",
+      "Brasil (Constituição de 1934)"
+    ],
+    "mountainBelts": [
+      {
+        "lon": -45.2,
+        "lat": -22.4,
+        "rx": 70,
+        "ry": 14,
+        "rot": -0.25,
+        "label": "Serra da Mantiqueira"
+      },
+      {
+        "lon": -46.5,
+        "lat": -23.8,
+        "rx": 65,
+        "ry": 14,
+        "rot": -0.35,
+        "label": "Serra do Mar"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "OCEANO ATLÂNTICO",
+        "lon": -42.0,
+        "lat": -25.8,
+        "size": 18,
+        "italic": true
+      },
+      {
+        "text": "Rio Paraná",
+        "lon": -52.2,
+        "lat": -21.5,
+        "size": 13,
+        "italic": true
+      },
+      {
+        "text": "SÃO PAULO",
+        "lon": -48.8,
+        "lat": -22.2,
+        "size": 15,
+        "italic": false
+      },
+      {
+        "text": "MATO GROSSO",
+        "lon": -54.8,
+        "lat": -19.5,
+        "size": 14,
+        "italic": false
+      },
+      {
+        "text": "MINAS GERAIS",
+        "lon": -44.8,
+        "lat": -18.8,
+        "size": 15,
+        "italic": false
+      },
+      {
+        "text": "PARANÁ",
+        "lon": -51.4,
+        "lat": -24.8,
+        "size": 14,
+        "italic": false
+      },
+      {
+        "text": "RIO DE JANEIRO",
+        "lon": -42.6,
+        "lat": -22.0,
+        "size": 13,
+        "italic": false
+      }
+    ],
+    "homelandPolygon": [
+      [
+        -46.691,
+        -21.838
+      ],
+      [
+        -46.555,
+        -21.653
+      ],
+      [
+        -46.616,
+        -21.43
+      ],
+      [
+        -46.782,
+        -21.371
+      ],
+      [
+        -46.997,
+        -21.357
+      ],
+      [
+        -47.118,
+        -21.153
+      ],
+      [
+        -47.227,
+        -20.857
+      ],
+      [
+        -47.101,
+        -20.682
+      ],
+      [
+        -47.144,
+        -20.541
+      ],
+      [
+        -47.277,
+        -20.292
+      ],
+      [
+        -47.329,
+        -20.115
+      ],
+      [
+        -47.64,
+        -20.047
+      ],
+      [
+        -47.87,
+        -20.076
+      ],
+      [
+        -48.077,
+        -20.148
+      ],
+      [
+        -48.452,
+        -20.126
+      ],
+      [
+        -48.73,
+        -20.15
+      ],
+      [
+        -48.867,
+        -20.399
+      ],
+      [
+        -48.986,
+        -20.171
+      ],
+      [
+        -49.184,
+        -20.315
+      ],
+      [
+        -49.306,
+        -20.117
+      ],
+      [
+        -49.613,
+        -19.92
+      ],
+      [
+        -50.044,
+        -19.916
+      ],
+      [
+        -50.337,
+        -19.869
+      ],
+      [
+        -50.614,
+        -19.861
+      ],
+      [
+        -50.886,
+        -19.99
+      ],
+      [
+        -51.109,
+        -20.28
+      ],
+      [
+        -51.568,
+        -20.618
+      ],
+      [
+        -51.624,
+        -20.944
+      ],
+      [
+        -51.861,
+        -21.337
+      ],
+      [
+        -52.056,
+        -21.677
+      ],
+      [
+        -52.392,
+        -22.115
+      ],
+      [
+        -52.948,
+        -22.473
+      ],
+      [
+        -53.038,
+        -22.618
+      ],
+      [
+        -52.783,
+        -22.602
+      ],
+      [
+        -52.538,
+        -22.616
+      ],
+      [
+        -52.29,
+        -22.628
+      ],
+      [
+        -52.136,
+        -22.527
+      ],
+      [
+        -51.901,
+        -22.602
+      ],
+      [
+        -51.718,
+        -22.669
+      ],
+      [
+        -51.517,
+        -22.69
+      ],
+      [
+        -51.298,
+        -22.674
+      ],
+      [
+        -51.004,
+        -22.794
+      ],
+      [
+        -50.824,
+        -22.866
+      ],
+      [
+        -50.577,
+        -22.904
+      ],
+      [
+        -50.34,
+        -22.948
+      ],
+      [
+        -50.053,
+        -22.905
+      ],
+      [
+        -49.834,
+        -23.066
+      ],
+      [
+        -49.717,
+        -23.148
+      ],
+      [
+        -49.598,
+        -23.458
+      ],
+      [
+        -49.575,
+        -23.676
+      ],
+      [
+        -49.536,
+        -23.928
+      ],
+      [
+        -49.337,
+        -24.138
+      ],
+      [
+        -49.254,
+        -24.405
+      ],
+      [
+        -49.316,
+        -24.555
+      ],
+      [
+        -49.158,
+        -24.672
+      ],
+      [
+        -48.811,
+        -24.675
+      ],
+      [
+        -48.566,
+        -24.917
+      ],
+      [
+        -48.412,
+        -24.98
+      ],
+      [
+        -48.096,
+        -25.309
+      ],
+      [
+        -47.731,
+        -24.881
+      ],
+      [
+        -46.898,
+        -24.253
+      ],
+      [
+        -46.392,
+        -23.999
+      ],
+      [
+        -46.185,
+        -23.992
+      ],
+      [
+        -45.555,
+        -23.795
+      ],
+      [
+        -45.427,
+        -23.708
+      ],
+      [
+        -45.067,
+        -23.493
+      ],
+      [
+        -44.724,
+        -23.368
+      ],
+      [
+        -44.792,
+        -22.982
+      ],
+      [
+        -44.495,
+        -22.847
+      ],
+      [
+        -44.226,
+        -22.605
+      ],
+      [
+        -44.466,
+        -22.616
+      ],
+      [
+        -44.809,
+        -22.406
+      ],
+      [
+        -45.103,
+        -22.49
+      ],
+      [
+        -45.269,
+        -22.611
+      ],
+      [
+        -45.48,
+        -22.59
+      ],
+      [
+        -45.666,
+        -22.651
+      ],
+      [
+        -45.694,
+        -22.652
+      ],
+      [
+        -45.768,
+        -22.836
+      ],
+      [
+        -46.051,
+        -22.897
+      ],
+      [
+        -46.374,
+        -22.82
+      ],
+      [
+        -46.393,
+        -22.663
+      ],
+      [
+        -46.55,
+        -22.47
+      ],
+      [
+        -46.723,
+        -22.307
+      ],
+      [
+        -46.646,
+        -22.181
+      ],
+      [
+        -46.65,
+        -22.009
+      ]
+    ],
+    "territories": [
+      {
+        "id": "t_sp",
+        "label": "São Paulo (Constitucionalistas)",
+        "year": "1932",
+        "role": "attacked",
+        "revealDir": "west",
+        "polygon": [
+          [
+            -46.691,
+            -21.838
+          ],
+          [
+            -46.555,
+            -21.653
+          ],
+          [
+            -46.616,
+            -21.43
+          ],
+          [
+            -46.782,
+            -21.371
+          ],
+          [
+            -46.997,
+            -21.357
+          ],
+          [
+            -47.118,
+            -21.153
+          ],
+          [
+            -47.227,
+            -20.857
+          ],
+          [
+            -47.101,
+            -20.682
+          ],
+          [
+            -47.144,
+            -20.541
+          ],
+          [
+            -47.277,
+            -20.292
+          ],
+          [
+            -47.329,
+            -20.115
+          ],
+          [
+            -47.64,
+            -20.047
+          ],
+          [
+            -47.87,
+            -20.076
+          ],
+          [
+            -48.077,
+            -20.148
+          ],
+          [
+            -48.452,
+            -20.126
+          ],
+          [
+            -48.73,
+            -20.15
+          ],
+          [
+            -48.867,
+            -20.399
+          ],
+          [
+            -48.986,
+            -20.171
+          ],
+          [
+            -49.184,
+            -20.315
+          ],
+          [
+            -49.306,
+            -20.117
+          ],
+          [
+            -49.613,
+            -19.92
+          ],
+          [
+            -50.044,
+            -19.916
+          ],
+          [
+            -50.337,
+            -19.869
+          ],
+          [
+            -50.614,
+            -19.861
+          ],
+          [
+            -50.886,
+            -19.99
+          ],
+          [
+            -51.109,
+            -20.28
+          ],
+          [
+            -51.568,
+            -20.618
+          ],
+          [
+            -51.624,
+            -20.944
+          ],
+          [
+            -51.861,
+            -21.337
+          ],
+          [
+            -52.056,
+            -21.677
+          ],
+          [
+            -52.392,
+            -22.115
+          ],
+          [
+            -52.948,
+            -22.473
+          ],
+          [
+            -53.038,
+            -22.618
+          ],
+          [
+            -52.783,
+            -22.602
+          ],
+          [
+            -52.538,
+            -22.616
+          ],
+          [
+            -52.29,
+            -22.628
+          ],
+          [
+            -52.136,
+            -22.527
+          ],
+          [
+            -51.901,
+            -22.602
+          ],
+          [
+            -51.718,
+            -22.669
+          ],
+          [
+            -51.517,
+            -22.69
+          ],
+          [
+            -51.298,
+            -22.674
+          ],
+          [
+            -51.004,
+            -22.794
+          ],
+          [
+            -50.824,
+            -22.866
+          ],
+          [
+            -50.577,
+            -22.904
+          ],
+          [
+            -50.34,
+            -22.948
+          ],
+          [
+            -50.053,
+            -22.905
+          ],
+          [
+            -49.834,
+            -23.066
+          ],
+          [
+            -49.717,
+            -23.148
+          ],
+          [
+            -49.598,
+            -23.458
+          ],
+          [
+            -49.575,
+            -23.676
+          ],
+          [
+            -49.536,
+            -23.928
+          ],
+          [
+            -49.337,
+            -24.138
+          ],
+          [
+            -49.254,
+            -24.405
+          ],
+          [
+            -49.316,
+            -24.555
+          ],
+          [
+            -49.158,
+            -24.672
+          ],
+          [
+            -48.811,
+            -24.675
+          ],
+          [
+            -48.566,
+            -24.917
+          ],
+          [
+            -48.412,
+            -24.98
+          ],
+          [
+            -48.096,
+            -25.309
+          ],
+          [
+            -47.731,
+            -24.881
+          ],
+          [
+            -46.898,
+            -24.253
+          ],
+          [
+            -46.392,
+            -23.999
+          ],
+          [
+            -46.185,
+            -23.992
+          ],
+          [
+            -45.555,
+            -23.795
+          ],
+          [
+            -45.427,
+            -23.708
+          ],
+          [
+            -45.067,
+            -23.493
+          ],
+          [
+            -44.724,
+            -23.368
+          ],
+          [
+            -44.792,
+            -22.982
+          ],
+          [
+            -44.495,
+            -22.847
+          ],
+          [
+            -44.226,
+            -22.605
+          ],
+          [
+            -44.466,
+            -22.616
+          ],
+          [
+            -44.809,
+            -22.406
+          ],
+          [
+            -45.103,
+            -22.49
+          ],
+          [
+            -45.269,
+            -22.611
+          ],
+          [
+            -45.48,
+            -22.59
+          ],
+          [
+            -45.666,
+            -22.651
+          ],
+          [
+            -45.694,
+            -22.652
+          ],
+          [
+            -45.768,
+            -22.836
+          ],
+          [
+            -46.051,
+            -22.897
+          ],
+          [
+            -46.374,
+            -22.82
+          ],
+          [
+            -46.393,
+            -22.663
+          ],
+          [
+            -46.55,
+            -22.47
+          ],
+          [
+            -46.723,
+            -22.307
+          ],
+          [
+            -46.646,
+            -22.181
+          ],
+          [
+            -46.65,
+            -22.009
+          ]
+        ],
+        "at": "cap2_virada",
+        "phase": [
+          0.45,
+          0.9
+        ]
+      },
+      {
+        "id": "t_ms",
+        "label": "Sul de Mato Grosso (Aliado)",
+        "year": "1932",
+        "role": "allied",
+        "revealDir": "west",
+        "polygon": [
+          [
+            -53.404,
+            -17.993
+          ],
+          [
+            -53.612,
+            -17.978
+          ],
+          [
+            -53.952,
+            -17.916
+          ],
+          [
+            -53.757,
+            -17.673
+          ],
+          [
+            -53.68,
+            -17.254
+          ],
+          [
+            -53.973,
+            -17.472
+          ],
+          [
+            -54.076,
+            -17.616
+          ],
+          [
+            -54.302,
+            -17.662
+          ],
+          [
+            -54.747,
+            -17.52
+          ],
+          [
+            -55.137,
+            -17.65
+          ],
+          [
+            -55.3,
+            -17.541
+          ],
+          [
+            -55.603,
+            -17.367
+          ],
+          [
+            -55.986,
+            -17.258
+          ],
+          [
+            -56.251,
+            -17.219
+          ],
+          [
+            -56.723,
+            -17.308
+          ],
+          [
+            -56.982,
+            -17.58
+          ],
+          [
+            -57.119,
+            -17.781
+          ],
+          [
+            -57.447,
+            -17.876
+          ],
+          [
+            -57.685,
+            -17.716
+          ],
+          [
+            -57.752,
+            -17.564
+          ],
+          [
+            -57.711,
+            -17.729
+          ],
+          [
+            -57.574,
+            -18.132
+          ],
+          [
+            -57.558,
+            -18.241
+          ],
+          [
+            -57.71,
+            -19.035
+          ],
+          [
+            -58.131,
+            -19.759
+          ],
+          [
+            -58.169,
+            -20.166
+          ],
+          [
+            -58.073,
+            -20.388
+          ],
+          [
+            -58.013,
+            -20.608
+          ],
+          [
+            -57.865,
+            -20.746
+          ],
+          [
+            -57.859,
+            -20.825
+          ],
+          [
+            -57.834,
+            -20.936
+          ],
+          [
+            -57.855,
+            -21.317
+          ],
+          [
+            -57.885,
+            -21.684
+          ],
+          [
+            -57.916,
+            -21.876
+          ],
+          [
+            -57.748,
+            -22.139
+          ],
+          [
+            -57.517,
+            -22.174
+          ],
+          [
+            -57.05,
+            -22.232
+          ],
+          [
+            -56.569,
+            -22.207
+          ],
+          [
+            -56.393,
+            -22.075
+          ],
+          [
+            -56.209,
+            -22.278
+          ],
+          [
+            -55.767,
+            -22.384
+          ],
+          [
+            -55.614,
+            -22.693
+          ],
+          [
+            -55.597,
+            -23.153
+          ],
+          [
+            -55.505,
+            -23.378
+          ],
+          [
+            -55.53,
+            -23.628
+          ],
+          [
+            -55.446,
+            -23.917
+          ],
+          [
+            -55.262,
+            -23.992
+          ],
+          [
+            -54.684,
+            -23.831
+          ],
+          [
+            -54.286,
+            -24.068
+          ],
+          [
+            -54.084,
+            -23.865
+          ],
+          [
+            -54.051,
+            -23.687
+          ],
+          [
+            -53.96,
+            -23.443
+          ],
+          [
+            -53.715,
+            -23.283
+          ],
+          [
+            -53.634,
+            -23.003
+          ],
+          [
+            -53.41,
+            -22.814
+          ],
+          [
+            -53.24,
+            -22.733
+          ],
+          [
+            -53.105,
+            -22.622
+          ],
+          [
+            -52.948,
+            -22.473
+          ],
+          [
+            -52.456,
+            -22.185
+          ],
+          [
+            -52.319,
+            -21.972
+          ],
+          [
+            -52.056,
+            -21.677
+          ],
+          [
+            -51.962,
+            -21.493
+          ],
+          [
+            -51.88,
+            -21.198
+          ],
+          [
+            -51.624,
+            -20.944
+          ],
+          [
+            -51.575,
+            -20.623
+          ],
+          [
+            -51.419,
+            -20.465
+          ],
+          [
+            -51.109,
+            -20.28
+          ],
+          [
+            -51.001,
+            -20.085
+          ],
+          [
+            -51.038,
+            -19.692
+          ],
+          [
+            -50.935,
+            -19.468
+          ],
+          [
+            -51.448,
+            -19.16
+          ],
+          [
+            -51.692,
+            -19.118
+          ],
+          [
+            -51.941,
+            -18.968
+          ],
+          [
+            -52.183,
+            -18.848
+          ],
+          [
+            -52.412,
+            -18.744
+          ],
+          [
+            -52.748,
+            -18.692
+          ],
+          [
+            -52.921,
+            -18.613
+          ],
+          [
+            -52.839,
+            -18.424
+          ],
+          [
+            -52.821,
+            -18.311
+          ],
+          [
+            -53.143,
+            -18.084
+          ],
+          [
+            -53.238,
+            -18.007
+          ]
+        ],
+        "at": "cap3_oeste_sul",
+        "phase": [
+          0.18,
+          0.52
+        ]
+      },
+      {
+        "id": "t_pr",
+        "label": "Paraná (Frente Sul Federal)",
+        "year": "1932",
+        "role": "attacker",
+        "revealDir": "north",
+        "polygon": [
+          [
+            -49.13,
+            -24.682
+          ],
+          [
+            -49.208,
+            -24.701
+          ],
+          [
+            -49.316,
+            -24.555
+          ],
+          [
+            -49.252,
+            -24.434
+          ],
+          [
+            -49.254,
+            -24.318
+          ],
+          [
+            -49.337,
+            -24.138
+          ],
+          [
+            -49.522,
+            -23.917
+          ],
+          [
+            -49.608,
+            -23.839
+          ],
+          [
+            -49.575,
+            -23.676
+          ],
+          [
+            -49.624,
+            -23.523
+          ],
+          [
+            -49.638,
+            -23.349
+          ],
+          [
+            -49.717,
+            -23.148
+          ],
+          [
+            -49.819,
+            -23.077
+          ],
+          [
+            -49.972,
+            -22.959
+          ],
+          [
+            -50.053,
+            -22.905
+          ],
+          [
+            -50.204,
+            -22.953
+          ],
+          [
+            -50.359,
+            -22.916
+          ],
+          [
+            -50.577,
+            -22.904
+          ],
+          [
+            -50.796,
+            -22.951
+          ],
+          [
+            -50.928,
+            -22.798
+          ],
+          [
+            -51.004,
+            -22.794
+          ],
+          [
+            -51.214,
+            -22.724
+          ],
+          [
+            -51.333,
+            -22.667
+          ],
+          [
+            -51.517,
+            -22.69
+          ],
+          [
+            -51.63,
+            -22.658
+          ],
+          [
+            -51.856,
+            -22.632
+          ],
+          [
+            -51.901,
+            -22.602
+          ],
+          [
+            -52.033,
+            -22.539
+          ],
+          [
+            -52.152,
+            -22.569
+          ],
+          [
+            -52.29,
+            -22.628
+          ],
+          [
+            -52.446,
+            -22.608
+          ],
+          [
+            -52.589,
+            -22.566
+          ],
+          [
+            -52.783,
+            -22.602
+          ],
+          [
+            -53.012,
+            -22.599
+          ],
+          [
+            -53.105,
+            -22.622
+          ],
+          [
+            -53.24,
+            -22.733
+          ],
+          [
+            -53.41,
+            -22.814
+          ],
+          [
+            -53.634,
+            -23.003
+          ],
+          [
+            -53.715,
+            -23.283
+          ],
+          [
+            -53.96,
+            -23.443
+          ],
+          [
+            -54.051,
+            -23.687
+          ],
+          [
+            -54.084,
+            -23.865
+          ],
+          [
+            -54.286,
+            -24.068
+          ],
+          [
+            -54.262,
+            -24.375
+          ],
+          [
+            -54.319,
+            -24.591
+          ],
+          [
+            -54.332,
+            -24.695
+          ],
+          [
+            -54.457,
+            -25.039
+          ],
+          [
+            -54.474,
+            -25.212
+          ],
+          [
+            -54.593,
+            -25.592
+          ],
+          [
+            -54.296,
+            -25.558
+          ],
+          [
+            -54.144,
+            -25.521
+          ],
+          [
+            -53.85,
+            -25.691
+          ],
+          [
+            -53.819,
+            -25.912
+          ],
+          [
+            -53.734,
+            -26.043
+          ],
+          [
+            -53.651,
+            -26.207
+          ],
+          [
+            -53.431,
+            -26.282
+          ],
+          [
+            -53.43,
+            -26.282
+          ],
+          [
+            -53.169,
+            -26.348
+          ],
+          [
+            -53.028,
+            -26.37
+          ],
+          [
+            -52.908,
+            -26.359
+          ],
+          [
+            -52.701,
+            -26.358
+          ],
+          [
+            -52.557,
+            -26.408
+          ],
+          [
+            -52.443,
+            -26.438
+          ],
+          [
+            -52.029,
+            -26.547
+          ],
+          [
+            -51.512,
+            -26.582
+          ],
+          [
+            -51.391,
+            -26.663
+          ],
+          [
+            -51.222,
+            -26.594
+          ],
+          [
+            -51.27,
+            -26.387
+          ],
+          [
+            -51.203,
+            -26.298
+          ],
+          [
+            -50.992,
+            -26.235
+          ],
+          [
+            -50.703,
+            -26.188
+          ],
+          [
+            -50.629,
+            -26.063
+          ],
+          [
+            -50.366,
+            -26.112
+          ],
+          [
+            -50.19,
+            -26.07
+          ],
+          [
+            -49.934,
+            -26.019
+          ],
+          [
+            -49.691,
+            -26.189
+          ],
+          [
+            -49.487,
+            -26.194
+          ],
+          [
+            -49.429,
+            -26.17
+          ],
+          [
+            -49.234,
+            -26.031
+          ],
+          [
+            -48.95,
+            -25.99
+          ],
+          [
+            -48.595,
+            -25.977
+          ],
+          [
+            -48.477,
+            -25.714
+          ],
+          [
+            -48.31,
+            -25.493
+          ],
+          [
+            -48.096,
+            -25.309
+          ],
+          [
+            -48.324,
+            -25.037
+          ],
+          [
+            -48.556,
+            -25.084
+          ],
+          [
+            -48.566,
+            -24.917
+          ],
+          [
+            -48.601,
+            -24.669
+          ],
+          [
+            -48.912,
+            -24.674
+          ]
+        ],
+        "at": "cap3_oeste_sul",
+        "phase": [
+          0.62,
+          0.95
+        ]
+      },
+      {
+        "id": "t_mg",
+        "label": "Minas Gerais (Frente Norte)",
+        "year": "1932",
+        "role": "attacker",
+        "revealDir": "south",
+        "polygon": [
+          [
+            -47.68,
+            -18.356
+          ],
+          [
+            -47.955,
+            -18.5
+          ],
+          [
+            -48.342,
+            -18.371
+          ],
+          [
+            -48.959,
+            -18.323
+          ],
+          [
+            -49.293,
+            -18.564
+          ],
+          [
+            -49.723,
+            -18.609
+          ],
+          [
+            -50.08,
+            -18.672
+          ],
+          [
+            -50.535,
+            -19.099
+          ],
+          [
+            -50.828,
+            -19.311
+          ],
+          [
+            -50.931,
+            -19.59
+          ],
+          [
+            -50.886,
+            -19.99
+          ],
+          [
+            -50.562,
+            -19.814
+          ],
+          [
+            -50.106,
+            -19.874
+          ],
+          [
+            -49.613,
+            -19.92
+          ],
+          [
+            -49.265,
+            -20.23
+          ],
+          [
+            -49.066,
+            -20.154
+          ],
+          [
+            -48.867,
+            -20.399
+          ],
+          [
+            -48.647,
+            -20.167
+          ],
+          [
+            -48.203,
+            -20.046
+          ],
+          [
+            -47.87,
+            -20.076
+          ],
+          [
+            -47.549,
+            -19.994
+          ],
+          [
+            -47.233,
+            -20.227
+          ],
+          [
+            -47.144,
+            -20.541
+          ],
+          [
+            -47.186,
+            -20.731
+          ],
+          [
+            -47.148,
+            -21.035
+          ],
+          [
+            -46.997,
+            -21.357
+          ],
+          [
+            -46.765,
+            -21.36
+          ],
+          [
+            -46.512,
+            -21.565
+          ],
+          [
+            -46.691,
+            -21.838
+          ],
+          [
+            -46.599,
+            -22.136
+          ],
+          [
+            -46.723,
+            -22.307
+          ],
+          [
+            -46.456,
+            -22.522
+          ],
+          [
+            -46.333,
+            -22.766
+          ],
+          [
+            -46.051,
+            -22.897
+          ],
+          [
+            -45.712,
+            -22.77
+          ],
+          [
+            -45.679,
+            -22.573
+          ],
+          [
+            -45.48,
+            -22.59
+          ],
+          [
+            -45.167,
+            -22.531
+          ],
+          [
+            -44.844,
+            -22.428
+          ],
+          [
+            -44.666,
+            -22.373
+          ],
+          [
+            -44.36,
+            -22.254
+          ],
+          [
+            -43.977,
+            -22.146
+          ],
+          [
+            -43.591,
+            -22.056
+          ],
+          [
+            -43.228,
+            -22.029
+          ],
+          [
+            -43.002,
+            -22.033
+          ],
+          [
+            -42.463,
+            -21.786
+          ],
+          [
+            -42.353,
+            -21.592
+          ],
+          [
+            -42.236,
+            -21.343
+          ],
+          [
+            -42.175,
+            -21.132
+          ],
+          [
+            -42.151,
+            -20.974
+          ],
+          [
+            -41.875,
+            -20.766
+          ],
+          [
+            -41.803,
+            -20.422
+          ],
+          [
+            -41.775,
+            -20.26
+          ],
+          [
+            -41.412,
+            -20.206
+          ],
+          [
+            -41.175,
+            -19.767
+          ],
+          [
+            -40.932,
+            -19.251
+          ],
+          [
+            -41.065,
+            -18.945
+          ],
+          [
+            -41.147,
+            -18.798
+          ],
+          [
+            -41.051,
+            -18.634
+          ],
+          [
+            -41.144,
+            -18.405
+          ],
+          [
+            -40.902,
+            -17.986
+          ],
+          [
+            -40.368,
+            -17.923
+          ],
+          [
+            -40.24,
+            -17.735
+          ],
+          [
+            -40.52,
+            -17.447
+          ],
+          [
+            -40.492,
+            -16.887
+          ],
+          [
+            -40.282,
+            -16.901
+          ],
+          [
+            -40.158,
+            -16.579
+          ],
+          [
+            -39.857,
+            -16.114
+          ],
+          [
+            -40.236,
+            -15.803
+          ],
+          [
+            -40.645,
+            -15.729
+          ],
+          [
+            -41.142,
+            -15.772
+          ],
+          [
+            -41.364,
+            -15.493
+          ],
+          [
+            -41.81,
+            -15.101
+          ],
+          [
+            -42.266,
+            -15.125
+          ],
+          [
+            -42.619,
+            -14.94
+          ],
+          [
+            -43.311,
+            -14.67
+          ],
+          [
+            -43.712,
+            -14.715
+          ],
+          [
+            -43.783,
+            -14.339
+          ],
+          [
+            -44.412,
+            -14.282
+          ],
+          [
+            -44.877,
+            -14.599
+          ],
+          [
+            -45.306,
+            -14.834
+          ],
+          [
+            -46.077,
+            -15.265
+          ],
+          [
+            -46.177,
+            -14.949
+          ],
+          [
+            -46.56,
+            -14.815
+          ],
+          [
+            -46.857,
+            -15.01
+          ],
+          [
+            -46.849,
+            -15.373
+          ],
+          [
+            -46.806,
+            -15.871
+          ],
+          [
+            -47.309,
+            -16.05
+          ],
+          [
+            -47.295,
+            -16.626
+          ],
+          [
+            -47.182,
+            -17.064
+          ],
+          [
+            -47.525,
+            -17.412
+          ],
+          [
+            -47.265,
+            -17.611
+          ],
+          [
+            -47.43,
+            -18.165
+          ]
+        ],
+        "at": "cap4_minas_paraiba",
+        "phase": [
+          0.08,
+          0.45
+        ]
+      },
+      {
+        "id": "t_rj",
+        "label": "Rio de Janeiro (Capital Federal)",
+        "year": "1932",
+        "role": "attacker",
+        "revealDir": "west",
+        "polygon": [
+          [
+            -44.639,
+            -22.914
+          ],
+          [
+            -44.792,
+            -22.982
+          ],
+          [
+            -44.824,
+            -23.163
+          ],
+          [
+            -44.883,
+            -23.203
+          ],
+          [
+            -44.724,
+            -23.368
+          ],
+          [
+            -44.583,
+            -23.358
+          ],
+          [
+            -44.536,
+            -23.292
+          ],
+          [
+            -44.653,
+            -23.188
+          ],
+          [
+            -44.721,
+            -23.202
+          ],
+          [
+            -44.669,
+            -23.054
+          ],
+          [
+            -44.521,
+            -23.027
+          ],
+          [
+            -44.345,
+            -22.922
+          ],
+          [
+            -44.347,
+            -23.03
+          ],
+          [
+            -44.166,
+            -23.034
+          ],
+          [
+            -44.006,
+            -22.942
+          ],
+          [
+            -43.881,
+            -22.916
+          ],
+          [
+            -43.796,
+            -22.917
+          ],
+          [
+            -43.562,
+            -23.053
+          ],
+          [
+            -43.285,
+            -23.015
+          ],
+          [
+            -43.161,
+            -22.905
+          ],
+          [
+            -43.273,
+            -22.81
+          ],
+          [
+            -43.215,
+            -22.728
+          ],
+          [
+            -43.039,
+            -22.693
+          ],
+          [
+            -43.026,
+            -22.726
+          ],
+          [
+            -43.027,
+            -22.743
+          ],
+          [
+            -43.103,
+            -22.856
+          ],
+          [
+            -43.11,
+            -22.954
+          ],
+          [
+            -43.014,
+            -22.977
+          ],
+          [
+            -42.641,
+            -22.938
+          ],
+          [
+            -42.382,
+            -22.936
+          ],
+          [
+            -42.281,
+            -22.939
+          ],
+          [
+            -42.037,
+            -22.933
+          ],
+          [
+            -41.969,
+            -22.823
+          ],
+          [
+            -41.974,
+            -22.73
+          ],
+          [
+            -41.991,
+            -22.598
+          ],
+          [
+            -41.979,
+            -22.562
+          ],
+          [
+            -41.818,
+            -22.417
+          ],
+          [
+            -41.689,
+            -22.3
+          ],
+          [
+            -41.542,
+            -22.235
+          ],
+          [
+            -41.134,
+            -22.096
+          ],
+          [
+            -41.004,
+            -22.021
+          ],
+          [
+            -40.982,
+            -21.911
+          ],
+          [
+            -41.048,
+            -21.618
+          ],
+          [
+            -41.069,
+            -21.498
+          ],
+          [
+            -40.961,
+            -21.301
+          ],
+          [
+            -41.137,
+            -21.227
+          ],
+          [
+            -41.276,
+            -21.24
+          ],
+          [
+            -41.47,
+            -21.203
+          ],
+          [
+            -41.558,
+            -21.173
+          ],
+          [
+            -41.645,
+            -21.143
+          ],
+          [
+            -41.717,
+            -21.105
+          ],
+          [
+            -41.734,
+            -20.943
+          ],
+          [
+            -41.742,
+            -20.873
+          ],
+          [
+            -41.775,
+            -20.8
+          ],
+          [
+            -41.845,
+            -20.777
+          ],
+          [
+            -41.875,
+            -20.766
+          ],
+          [
+            -41.928,
+            -20.794
+          ],
+          [
+            -41.93,
+            -20.844
+          ],
+          [
+            -41.976,
+            -20.936
+          ],
+          [
+            -42.151,
+            -20.974
+          ],
+          [
+            -42.085,
+            -21.023
+          ],
+          [
+            -42.08,
+            -21.03
+          ],
+          [
+            -42.118,
+            -21.075
+          ],
+          [
+            -42.175,
+            -21.132
+          ],
+          [
+            -42.195,
+            -21.16
+          ],
+          [
+            -42.203,
+            -21.221
+          ],
+          [
+            -42.224,
+            -21.338
+          ],
+          [
+            -42.236,
+            -21.343
+          ],
+          [
+            -42.275,
+            -21.427
+          ],
+          [
+            -42.255,
+            -21.487
+          ],
+          [
+            -42.346,
+            -21.583
+          ],
+          [
+            -42.353,
+            -21.592
+          ],
+          [
+            -42.267,
+            -21.715
+          ],
+          [
+            -42.378,
+            -21.748
+          ],
+          [
+            -42.46,
+            -21.785
+          ],
+          [
+            -42.463,
+            -21.786
+          ],
+          [
+            -42.606,
+            -21.846
+          ],
+          [
+            -42.665,
+            -21.873
+          ],
+          [
+            -42.91,
+            -21.991
+          ],
+          [
+            -43.002,
+            -22.033
+          ],
+          [
+            -43.142,
+            -22.104
+          ],
+          [
+            -43.131,
+            -22.035
+          ],
+          [
+            -43.131,
+            -22.029
+          ],
+          [
+            -43.228,
+            -22.029
+          ],
+          [
+            -43.327,
+            -22.008
+          ],
+          [
+            -43.347,
+            -22.004
+          ],
+          [
+            -43.437,
+            -22.06
+          ],
+          [
+            -43.591,
+            -22.056
+          ],
+          [
+            -43.668,
+            -22.086
+          ],
+          [
+            -43.709,
+            -22.076
+          ],
+          [
+            -43.764,
+            -22.063
+          ],
+          [
+            -43.977,
+            -22.146
+          ],
+          [
+            -44.179,
+            -22.229
+          ],
+          [
+            -44.189,
+            -22.24
+          ],
+          [
+            -44.26,
+            -22.268
+          ],
+          [
+            -44.36,
+            -22.254
+          ],
+          [
+            -44.457,
+            -22.258
+          ],
+          [
+            -44.544,
+            -22.332
+          ],
+          [
+            -44.662,
+            -22.381
+          ],
+          [
+            -44.666,
+            -22.373
+          ],
+          [
+            -44.803,
+            -22.394
+          ],
+          [
+            -44.809,
+            -22.404
+          ],
+          [
+            -44.809,
+            -22.406
+          ],
+          [
+            -44.688,
+            -22.521
+          ],
+          [
+            -44.646,
+            -22.604
+          ],
+          [
+            -44.466,
+            -22.616
+          ],
+          [
+            -44.361,
+            -22.612
+          ],
+          [
+            -44.342,
+            -22.589
+          ],
+          [
+            -44.226,
+            -22.605
+          ],
+          [
+            -44.166,
+            -22.673
+          ],
+          [
+            -44.318,
+            -22.845
+          ],
+          [
+            -44.495,
+            -22.847
+          ],
+          [
+            -44.63,
+            -22.905
+          ],
+          [
+            -44.639,
+            -22.914
+          ]
+        ],
+        "at": "cap4_minas_paraiba",
+        "phase": [
+          0.48,
+          0.85
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "r_sp_mt",
+        "label": "Aliança SP → Mato Grosso",
+        "style": "dashed",
+        "points": [
+          [
+            -46.63,
+            -23.55
+          ],
+          [
+            -49.06,
+            -22.31
+          ],
+          [
+            -51.68,
+            -20.75
+          ],
+          [
+            -54.62,
+            -20.47
+          ]
+        ],
+        "at": "cap3_oeste_sul",
+        "phase": [
+          0.06,
+          0.48
+        ]
+      },
+      {
+        "id": "r_pr_itarare",
+        "label": "Ofensiva Sul (PR → Itararé)",
+        "style": "solid",
+        "points": [
+          [
+            -49.27,
+            -25.43
+          ],
+          [
+            -50.16,
+            -25.09
+          ],
+          [
+            -49.33,
+            -24.11
+          ]
+        ],
+        "at": "cap3_oeste_sul",
+        "phase": [
+          0.6,
+          0.95
+        ]
+      },
+      {
+        "id": "r_mg_mantiqueira",
+        "label": "Ofensiva Norte (MG → Mantiqueira)",
+        "style": "solid",
+        "points": [
+          [
+            -43.94,
+            -19.92
+          ],
+          [
+            -43.95,
+            -21.2
+          ],
+          [
+            -44.97,
+            -22.39
+          ]
+        ],
+        "at": "cap4_minas_paraiba",
+        "phase": [
+          0.1,
+          0.45
+        ]
+      },
+      {
+        "id": "r_rj_paraiba",
+        "label": "Ofensiva Leste (Rio → Vale do Paraíba)",
+        "style": "solid",
+        "points": [
+          [
+            -43.17,
+            -22.91
+          ],
+          [
+            -44.17,
+            -22.54
+          ],
+          [
+            -44.77,
+            -22.54
+          ],
+          [
+            -44.96,
+            -22.58
+          ]
+        ],
+        "at": "cap4_minas_paraiba",
+        "phase": [
+          0.46,
+          0.92
+        ]
+      },
+      {
+        "id": "r_bloqueio_santos",
+        "label": "Bloqueio Naval (Porto de Santos)",
+        "style": "dashed",
+        "points": [
+          [
+            -43.17,
+            -22.91
+          ],
+          [
+            -44.2,
+            -23.35
+          ],
+          [
+            -45.35,
+            -23.95
+          ],
+          [
+            -46.33,
+            -23.96
+          ]
+        ],
+        "at": "cap5_santos_ouro",
+        "phase": [
+          0.12,
+          0.65
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "São Paulo",
+        "lon": -46.63,
+        "lat": -23.55,
+        "major": true,
+        "at": "cap1_gancho",
+        "phase": 0.08
+      },
+      {
+        "name": "Três Lagoas",
+        "lon": -51.68,
+        "lat": -20.75,
+        "major": false,
+        "at": "cap3_oeste_sul",
+        "phase": 0.25
+      },
+      {
+        "name": "Campo Grande",
+        "lon": -54.62,
+        "lat": -20.47,
+        "major": false,
+        "at": "cap3_oeste_sul",
+        "phase": 0.38
+      },
+      {
+        "name": "Itararé",
+        "lon": -49.33,
+        "lat": -24.11,
+        "major": true,
+        "at": "cap3_oeste_sul",
+        "phase": 0.72
+      },
+      {
+        "name": "Belo Horizonte",
+        "lon": -43.94,
+        "lat": -19.92,
+        "major": false,
+        "at": "cap4_minas_paraiba",
+        "phase": 0.15
+      },
+      {
+        "name": "Rio de Janeiro",
+        "lon": -43.17,
+        "lat": -22.91,
+        "major": true,
+        "at": "cap4_minas_paraiba",
+        "phase": 0.48
+      },
+      {
+        "name": "Cruzeiro",
+        "lon": -44.96,
+        "lat": -22.58,
+        "major": false,
+        "at": "cap4_minas_paraiba",
+        "phase": 0.72
+      },
+      {
+        "name": "Santos",
+        "lon": -46.33,
+        "lat": -23.96,
+        "major": true,
+        "at": "cap5_santos_ouro",
+        "phase": 0.28
+      }
+    ],
+    "cameraWaypoints": [
+      {
+        "at": "cap3_oeste_sul",
+        "phase": 0.0,
+        "lon": -48.0,
+        "lat": -22.6,
+        "zoom": 1.42
+      },
+      {
+        "followRoute": "r_sp_mt",
+        "zoom": 1.15
+      },
+      {
+        "followRoute": "r_pr_itarare",
+        "zoom": 1.12
+      },
+      {
+        "at": "cap4_minas_paraiba",
+        "phase": 0.25,
+        "lon": -45.5,
+        "lat": -21.8,
+        "zoom": 1.05
+      },
+      {
+        "followRoute": "r_rj_paraiba",
+        "zoom": 1.08
+      },
+      {
+        "followRoute": "r_bloqueio_santos",
+        "zoom": 1.02
+      },
+      {
+        "at": "cap6_impacto",
+        "phase": 0.45,
+        "lon": -47.8,
+        "lat": -22.5,
+        "zoom": 0.9
+      },
+      {
+        "at": "cap7_conclusao",
+        "phase": 0.5,
+        "lon": -48.5,
+        "lat": -22.0,
+        "zoom": 0.86
+      }
+    ]
+  },
+  "sfxCues": [
+    {
+      "time": 0.55,
+      "type": "paper_slide",
+      "gain": 0.45
+    },
+    {
+      "time": 0.8,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 18.75,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 38.5,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 38.95,
+      "type": "highlighter_swipe",
+      "gain": 0.62
+    },
+    {
+      "time": 40.7,
+      "type": "camera_whoosh",
+      "gain": 0.52
+    },
+    {
+      "time": 45.5,
+      "type": "stamp_tick",
+      "gain": 0.48
+    },
+    {
+      "time": 53.86,
+      "type": "camera_whoosh",
+      "gain": 0.48
+    },
+    {
+      "time": 60.5,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 65.5,
+      "type": "camera_whoosh",
+      "gain": 0.46
+    },
+    {
+      "time": 81.97,
+      "type": "stamp_tick",
+      "gain": 0.52
+    },
+    {
+      "time": 98.58,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 115.0,
+      "type": "camera_whoosh",
+      "gain": 0.44
+    },
+    {
+      "time": 127.16,
+      "type": "paper_slide",
+      "gain": 0.55
+    }
+  ]
+}

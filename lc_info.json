@@ -1,25 +1,23 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2027-01-01T08:20:37",
-  "updatedAtLabel": "01/01/2027 às 08:20",
+  "updatedAt": "2027-01-01T08:21:49",
+  "updatedAtLabel": "01/01/2027 às 08:21",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2027-01-01T08:49:49",
-    "nextSyncLabel": "08:49",
-    "lastTrigger": "agendado",
-    "onDemand": true
+    "nextSyncAt": "2027-01-01T08:51:49",
+    "nextSyncLabel": "08:51"
   },
   "infra": {
     "supabaseRef": "conectado",
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 143566,
+    "views": 143570,
     "followers": 2085,
-    "likes": 6897,
+    "likes": 6898,
     "comments": 81,
     "onlineApis": 11
   },
@@ -32,14 +30,14 @@
       "style": "Editorial Vox · Mapas Reais 2.5D",
       "format": "9:16 Full HD · 30fps",
       "voiceSystem": "PT-BR Neural (Antonio) + Trilha & SFX",
-      "videosReady": 50,
-      "totalDurationSec": 5735.7,
+      "videosReady": 51,
+      "totalDurationSec": 5877.9,
       "queueDone": 47,
       "queueTotal": 54,
       "queueLabel": "47/54 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "01/01/2027 às 08:19",
+        "collectedAt": "01/01/2027 às 08:21",
         "totals": {
           "followers": 236,
           "views": 29339,
@@ -168,8 +166,7 @@
             "blockedIds": [
               "FO_FAy96OfY"
             ],
-            "syncedAt": "01/01/2027 08:19",
-            "apiOkAt": "2027-01-01T08:20:09"
+            "syncedAt": "01/01/2027 08:21"
           },
           "instagram": {
             "platform": "instagram",
@@ -239,15 +236,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "01/01/2027 08:19",
-            "apiOkAt": "2027-01-01T08:20:09",
-            "publicCheck": {
-              "followers": 172,
-              "likes": null,
-              "posts": 29,
-              "views": null,
-              "checkedAt": "01/01/2027 08:20"
-            }
+            "syncedAt": "01/01/2027 08:21"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -323,19 +312,17 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "01/01/2027 08:19",
-            "apiOkAt": "2027-01-01T08:20:09",
-            "publicCheck": {
-              "followers": 17,
-              "likes": 143,
-              "posts": 9,
-              "views": null,
-              "checkedAt": "01/01/2027 08:20"
-            }
+            "syncedAt": "01/01/2027 08:21"
           }
         }
       },
       "recentEpisodes": [
+        {
+          "id": "revolucao_constitucionalista_1932",
+          "title": "Revolução Constitucionalista (1932)",
+          "duration": 142.29,
+          "sizeLabel": "146.26 MB"
+        },
         {
           "id": "guerra_dos_farrapos",
           "title": "Guerra dos Farrapos (1835-1845)",
@@ -359,12 +346,6 @@
           "title": "Guerra de Independência dos EUA (1775-1783)",
           "duration": 155.05,
           "sizeLabel": "139.67 MB"
-        },
-        {
-          "id": "guerra_civil_espanhola",
-          "title": "Guerra Civil Espanhola (1936-1939)",
-          "duration": 131.8,
-          "sizeLabel": "126.98 MB"
         }
       ]
     },
@@ -383,7 +364,7 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "01/01/2027 às 08:19",
+        "collectedAt": "01/01/2027 às 08:21",
         "totals": {
           "followers": 93,
           "views": 44527,
@@ -488,8 +469,7 @@
             "blockedIds": [
               "_dnJZx1GtyU"
             ],
-            "syncedAt": "01/01/2027 08:19",
-            "apiOkAt": "2027-01-01T08:20:09"
+            "syncedAt": "01/01/2027 08:21"
           },
           "instagram": {
             "platform": "instagram",
@@ -559,15 +539,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "01/01/2027 08:19",
-            "apiOkAt": "2027-01-01T08:20:09",
-            "publicCheck": {
-              "followers": 12,
-              "likes": null,
-              "posts": 22,
-              "views": null,
-              "checkedAt": "01/01/2027 08:20"
-            }
+            "syncedAt": "01/01/2027 08:21"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -613,15 +585,7 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "01/01/2027 08:19",
-            "apiOkAt": "2027-01-01T08:20:09",
-            "publicCheck": {
-              "followers": 2,
-              "likes": 43,
-              "posts": 3,
-              "views": null,
-              "checkedAt": "01/01/2027 08:20"
-            }
+            "syncedAt": "01/01/2027 08:21"
           }
         }
       },
@@ -672,17 +636,17 @@
       "format": "9:16 Full HD · 30fps",
       "voiceSystem": "ElevenLabs · Muhammad (PT-BR · x1.08)",
       "voiceShort": "Muhammad",
-      "videosReady": 20,
-      "totalDurationSec": 2140.5,
-      "queueDone": 20,
+      "videosReady": 21,
+      "totalDurationSec": 2268.7,
+      "queueDone": 21,
       "queueTotal": 21,
-      "queueLabel": "20/21 dez (1/dia)",
+      "queueLabel": "21/21 dez (1/dia)",
       "social": {
-        "collectedAt": "01/01/2027 às 08:20",
+        "collectedAt": "01/01/2027 às 08:21",
         "totals": {
           "followers": 1739,
-          "views": 62047,
-          "likes": 3197,
+          "views": 62051,
+          "likes": 3198,
           "comments": 39,
           "posts": 39,
           "onlineCount": 3,
@@ -778,8 +742,7 @@
               "glaX2X7RkcQ"
             ],
             "blockedIds": [],
-            "syncedAt": "01/01/2027 08:19",
-            "apiOkAt": "2027-01-01T08:20:09"
+            "syncedAt": "01/01/2027 08:21"
           },
           "instagram": {
             "platform": "instagram",
@@ -788,8 +751,8 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 1648,
-            "views": 47128,
-            "likes": 2690,
+            "views": 47132,
+            "likes": 2691,
             "comments": 33,
             "posts": 19,
             "topContent": [
@@ -797,7 +760,7 @@
                 "id": "17894611077468830",
                 "title": "🖍️ O erro invisível do viés da sobrevivência",
                 "publishedAt": "2026-12-24",
-                "views": 27720,
+                "views": 27722,
                 "likes": 1625,
                 "comments": 21,
                 "url": "https://www.instagram.com/reel/DhVJ2jaN0Lb/"
@@ -806,8 +769,8 @@
                 "id": "18353251837286064",
                 "title": "🖍️ O truque da pipoca média no cinema",
                 "publishedAt": "2026-12-28",
-                "views": 4463,
-                "likes": 242,
+                "views": 4464,
+                "likes": 243,
                 "comments": 3,
                 "url": "https://www.instagram.com/reel/DhfdCN_uM8X/"
               },
@@ -815,7 +778,7 @@
                 "id": "18118182584152525",
                 "title": "🖍️ A curva da falsa confiança (Dunning-Kruger)",
                 "publishedAt": "2026-12-27",
-                "views": 2679,
+                "views": 2680,
                 "likes": 151,
                 "comments": 5,
                 "url": "https://www.instagram.com/reel/Dhc64oFqNHd/"
@@ -849,8 +812,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "01/01/2027 08:20",
-            "apiOkAt": "2027-01-01T08:20:09"
+            "syncedAt": "01/01/2027 08:21"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -876,12 +838,18 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "01/01/2027 08:20",
-            "apiOkAt": "2027-01-01T08:20:09"
+            "syncedAt": "01/01/2027 08:21"
           }
         }
       },
       "recentEpisodes": [
+        {
+          "id": "ep21-lei-de-parkinson",
+          "title": "Por que tudo sempre fica para a última hora #fatosnalousa #shorts",
+          "duration": 128.2,
+          "sizeLabel": "41.34 MB",
+          "qualityBadge": "Piloto Lousa PASS"
+        },
         {
           "id": "ep20-metas-de-ano-novo-falham",
           "title": "Por que metas de Ano Novo falham #fatosnalousa #shorts",
@@ -909,13 +877,6 @@
           "duration": 100.7,
           "sizeLabel": "34.0 MB",
           "qualityBadge": "Piloto Lousa PASS"
-        },
-        {
-          "id": "ep16-efeito-dunning-kruger",
-          "title": "A curva da falsa confiança (Dunning-Kruger) #fatosnalousa #shorts",
-          "duration": 115.83,
-          "sizeLabel": "37.11 MB",
-          "qualityBadge": "Piloto Lousa PASS"
         }
       ]
     },
@@ -934,7 +895,7 @@
       "queueTotal": 3,
       "queueLabel": "2 coleções · 3 vídeos",
       "social": {
-        "collectedAt": "01/01/2027 às 08:20",
+        "collectedAt": "01/01/2027 às 08:21",
         "totals": {
           "followers": 2,
           "views": 6,
@@ -981,8 +942,7 @@
               "V8r0b7rdrKQ"
             ],
             "blockedIds": [],
-            "syncedAt": "01/01/2027 08:20",
-            "apiOkAt": "2027-01-01T08:20:09"
+            "syncedAt": "01/01/2027 08:21"
           },
           "instagram": {
             "platform": "instagram",
@@ -1037,7 +997,7 @@
       "queueTotal": 11,
       "queueLabel": "5 temas na fila",
       "social": {
-        "collectedAt": "01/01/2027 às 08:20",
+        "collectedAt": "01/01/2027 às 08:21",
         "totals": {
           "followers": 15,
           "views": 7647,
@@ -1114,8 +1074,7 @@
               "CtddP_thAVw"
             ],
             "blockedIds": [],
-            "syncedAt": "01/01/2027 08:20",
-            "apiOkAt": "2027-01-01T08:20:09"
+            "syncedAt": "01/01/2027 08:21"
           },
           "instagram": {
             "platform": "instagram",
