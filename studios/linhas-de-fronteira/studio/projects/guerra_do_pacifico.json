@@ -1,0 +1,2794 @@
+{
+  "id": "guerra_do_pacifico",
+  "title": "Guerra do Pacífico (1879-1884)",
+  "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+  "duration": 145.01,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "subtitles": {
+    "enabled": true
+  },
+  "palette": {
+    "paper": "#F3EDE0",
+    "ocean": "#F5F0E4",
+    "land": "#E3DAC4",
+    "landStroke": "#8F8470",
+    "grid": "#C9BFA9",
+    "ink": "#161614",
+    "mutedInk": "#4C463B",
+    "highlightYellow": "#F6CF3B",
+    "territoryRed": "#C62828",
+    "routeCrimson": "#7A1114",
+    "documentBg": "#EAE0CA"
+  },
+  "narration": {
+    "text": "Em 1879, uma taxa de dez centavos arrancou todo o mar da Bolívia. Imagine comprar um bilhete de imposto barato, recusar o aumento e ver navios de guerra tomarem o porto da sua cidade. Como um conflito no deserto mais seco do planeta mudou as fronteiras de três países na América do Sul? Tudo começou por causa do salitre, o pó branco do Atacama que valia ouro na Europa para adubos e pólvora. Quando a Bolívia cobrou um novo imposto de empresas chilenas, tropas do Chile ocuparam Antofagasta em fevereiro de 1879. O presidente Aníbal Pinto descobriu que o Peru tinha um pacto secreto com os bolivianos e declarou guerra aos dois vizinhos. Uma briga fiscal virou guerra total pelo Pacífico. No deserto sem estradas, quem dominasse o mar venceria em terra. Em maio de 1879, na costa de Iquique, navios peruanos e chilenos travaram um duelo feroz. O encouraçado peruano Huáscar desafiou a esquadra rival por meses, até ser cercado e capturado na Ponta de Angamos, em outubro. Sem frota, Peru e Bolívia ficaram isolados pelo oceano. Com o mar livre, o exército chileno desembarcou mais ao norte, em Pisagua, e avançou pelo deserto de Tarapacá. Em 1880, marchando rumo a Tacna e ao morro de Arica, o Chile derrotou a aliança em batalhas sangrentas sob sol escaldante. A Bolívia recuou para os Andes e saiu do combate. Mas o Peru recusou se render. Seguindo pela costa ainda mais ao norte, navios chilenos levaram tropas até as portas de Lima. Após duras batalhas em Chorrillos e Miraflores, em janeiro de 1881 o exército chileno ocupou a capital peruana. Mesmo com a cidade tomada, guerrilhas nos Andes resistiram por mais dois anos. A guerra durou quase cinco anos e custou cerca de vinte mil vidas entre chilenos, peruanos e bolivianos. O domínio do salitre enriqueceu o Chile por décadas, enquanto os vizinhos enfrentaram colapso econômico e dívidas profundas. A resposta veio nos tratados de 1883 e 1884: o Peru cedeu Tarapacá pelo Tratado de Ancón, e a Bolívia entregou toda a sua faixa costeira de Antofagasta. O país andino nunca mais recuperou a saída para o mar — uma ferida aberta que ainda gera disputas na América do Sul. Você sabia que a falta de mar da Bolívia nasceu nessa guerra? Siga o canal para mais grandes guerras explicadas no mapa.",
+    "provider": "elevenlabs",
+    "voice": "RJeuT9DsnIXyxLZG6HuV",
+    "voiceName": "Brian - Clear, Natural & Educational",
+    "model": "eleven_v4",
+    "language": "pt",
+    "speed": 1.06,
+    "stability": 0.48,
+    "similarity": 0.8,
+    "style": 0.18,
+    "rate": "+6%",
+    "pitch": "-2Hz",
+    "leadIn": 0.65,
+    "autoDuration": true,
+    "segments": [
+      {
+        "id": "cap1_gancho",
+        "start": 0.65,
+        "rate": "+0%",
+        "text": "Em 1879, uma taxa de dez centavos arrancou todo o mar da Bolívia. Imagine comprar um bilhete de imposto barato, recusar o aumento e ver navios de guerra tomarem o porto da sua cidade. Como um conflito no deserto mais seco do planeta mudou as fronteiras de três países na América do Sul?"
+      },
+      {
+        "id": "cap2_virada",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Tudo começou por causa do salitre, o pó branco do Atacama que valia ouro na Europa para adubos e pólvora. Quando a Bolívia cobrou um novo imposto de empresas chilenas, tropas do Chile ocuparam Antofagasta em fevereiro de 1879. O presidente Aníbal Pinto descobriu que o Peru tinha um pacto secreto com os bolivianos e declarou guerra aos dois vizinhos. Uma briga fiscal virou guerra total pelo Pacífico."
+      },
+      {
+        "id": "cap3_mar",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "No deserto sem estradas, quem dominasse o mar venceria em terra. Em maio de 1879, na costa de Iquique, navios peruanos e chilenos travaram um duelo feroz. O encouraçado peruano Huáscar desafiou a esquadra rival por meses, até ser cercado e capturado na Ponta de Angamos, em outubro. Sem frota, Peru e Bolívia ficaram isolados pelo oceano."
+      },
+      {
+        "id": "cap4_deserto",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Com o mar livre, o exército chileno desembarcou mais ao norte, em Pisagua, e avançou pelo deserto de Tarapacá. Em 1880, marchando rumo a Tacna e ao morro de Arica, o Chile derrotou a aliança em batalhas sangrentas sob sol escaldante. A Bolívia recuou para os Andes e saiu do combate."
+      },
+      {
+        "id": "cap5_lima",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "Mas o Peru recusou se render. Seguindo pela costa ainda mais ao norte, navios chilenos levaram tropas até as portas de Lima. Após duras batalhas em Chorrillos e Miraflores, em janeiro de 1881 o exército chileno ocupou a capital peruana. Mesmo com a cidade tomada, guerrilhas nos Andes resistiram por mais dois anos."
+      },
+      {
+        "id": "cap6_impacto",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "A guerra durou quase cinco anos e custou cerca de vinte mil vidas entre chilenos, peruanos e bolivianos. O domínio do salitre enriqueceu o Chile por décadas, enquanto os vizinhos enfrentaram colapso econômico e dívidas profundas."
+      },
+      {
+        "id": "cap7_conclusao",
+        "gapBefore": 0.55,
+        "rate": "+0%",
+        "text": "A resposta veio nos tratados de 1883 e 1884: o Peru cedeu Tarapacá pelo Tratado de Ancón, e a Bolívia entregou toda a sua faixa costeira de Antofagasta. O país andino nunca mais recuperou a saída para o mar — uma ferida aberta que ainda gera disputas na América do Sul. Você sabia que a falta de mar da Bolívia nasceu nessa guerra? Siga o canal para mais grandes guerras explicadas no mapa."
+      }
+    ],
+    "audioFile": "assets/audio/guerra_do_pacifico_narration.mp3",
+    "mixAudioFile": "assets/audio/guerra_do_pacifico_mix.mp3",
+    "voiceEnd": 141.856,
+    "wordTimings": [
+      {
+        "word": "Em",
+        "start": 0.65,
+        "end": 0.801
+      },
+      {
+        "word": "1879",
+        "start": 0.801,
+        "end": 2.197
+      },
+      {
+        "word": "uma",
+        "start": 2.65,
+        "end": 2.782
+      },
+      {
+        "word": "taxa",
+        "start": 2.782,
+        "end": 3.103
+      },
+      {
+        "word": "de",
+        "start": 3.103,
+        "end": 3.216
+      },
+      {
+        "word": "dez",
+        "start": 3.216,
+        "end": 3.537
+      },
+      {
+        "word": "centavos",
+        "start": 3.537,
+        "end": 4.103
+      },
+      {
+        "word": "arrancou",
+        "start": 4.103,
+        "end": 4.48
+      },
+      {
+        "word": "todo",
+        "start": 4.48,
+        "end": 5.008
+      },
+      {
+        "word": "o",
+        "start": 5.008,
+        "end": 5.216
+      },
+      {
+        "word": "mar",
+        "start": 5.216,
+        "end": 5.292
+      },
+      {
+        "word": "da",
+        "start": 5.292,
+        "end": 5.442
+      },
+      {
+        "word": "Bolívia",
+        "start": 5.442,
+        "end": 5.858
+      },
+      {
+        "word": "Imagine",
+        "start": 6.292,
+        "end": 6.631
+      },
+      {
+        "word": "comprar",
+        "start": 6.631,
+        "end": 6.971
+      },
+      {
+        "word": "um",
+        "start": 6.971,
+        "end": 7.159
+      },
+      {
+        "word": "bilhete",
+        "start": 7.159,
+        "end": 7.442
+      },
+      {
+        "word": "de",
+        "start": 7.442,
+        "end": 7.575
+      },
+      {
+        "word": "imposto",
+        "start": 7.575,
+        "end": 7.82
+      },
+      {
+        "word": "barato",
+        "start": 7.82,
+        "end": 8.329
+      },
+      {
+        "word": "recusar",
+        "start": 8.631,
+        "end": 9.084
+      },
+      {
+        "word": "o",
+        "start": 9.084,
+        "end": 9.216
+      },
+      {
+        "word": "aumento",
+        "start": 9.216,
+        "end": 9.442
+      },
+      {
+        "word": "e",
+        "start": 9.442,
+        "end": 9.952
+      },
+      {
+        "word": "ver",
+        "start": 9.952,
+        "end": 10.122
+      },
+      {
+        "word": "navios",
+        "start": 10.122,
+        "end": 10.48
+      },
+      {
+        "word": "de",
+        "start": 10.48,
+        "end": 10.631
+      },
+      {
+        "word": "guerra",
+        "start": 10.631,
+        "end": 10.858
+      },
+      {
+        "word": "tomarem",
+        "start": 10.858,
+        "end": 11.273
+      },
+      {
+        "word": "o",
+        "start": 11.273,
+        "end": 11.499
+      },
+      {
+        "word": "porto",
+        "start": 11.499,
+        "end": 11.763
+      },
+      {
+        "word": "da",
+        "start": 11.763,
+        "end": 11.876
+      },
+      {
+        "word": "sua",
+        "start": 11.876,
+        "end": 12.008
+      },
+      {
+        "word": "cidade",
+        "start": 12.008,
+        "end": 12.424
+      },
+      {
+        "word": "Como",
+        "start": 12.914,
+        "end": 13.084
+      },
+      {
+        "word": "um",
+        "start": 13.084,
+        "end": 13.273
+      },
+      {
+        "word": "conflito",
+        "start": 13.273,
+        "end": 13.725
+      },
+      {
+        "word": "no",
+        "start": 13.725,
+        "end": 13.858
+      },
+      {
+        "word": "deserto",
+        "start": 13.858,
+        "end": 14.31
+      },
+      {
+        "word": "mais",
+        "start": 14.31,
+        "end": 14.537
+      },
+      {
+        "word": "seco",
+        "start": 14.537,
+        "end": 14.839
+      },
+      {
+        "word": "do",
+        "start": 14.839,
+        "end": 14.99
+      },
+      {
+        "word": "planeta",
+        "start": 14.99,
+        "end": 15.273
+      },
+      {
+        "word": "mudou",
+        "start": 15.273,
+        "end": 15.725
+      },
+      {
+        "word": "as",
+        "start": 15.725,
+        "end": 15.876
+      },
+      {
+        "word": "fronteiras",
+        "start": 15.876,
+        "end": 16.273
+      },
+      {
+        "word": "de",
+        "start": 16.273,
+        "end": 16.442
+      },
+      {
+        "word": "três",
+        "start": 16.442,
+        "end": 16.763
+      },
+      {
+        "word": "países",
+        "start": 16.763,
+        "end": 17.178
+      },
+      {
+        "word": "na",
+        "start": 17.178,
+        "end": 17.405
+      },
+      {
+        "word": "América",
+        "start": 17.405,
+        "end": 17.612
+      },
+      {
+        "word": "do",
+        "start": 17.612,
+        "end": 17.82
+      },
+      {
+        "word": "Sul",
+        "start": 17.82,
+        "end": 18.046
+      },
+      {
+        "word": "Tudo",
+        "start": 18.593,
+        "end": 18.782
+      },
+      {
+        "word": "começou",
+        "start": 18.782,
+        "end": 19.197
+      },
+      {
+        "word": "por",
+        "start": 19.197,
+        "end": 19.48
+      },
+      {
+        "word": "causa",
+        "start": 19.48,
+        "end": 19.612
+      },
+      {
+        "word": "do",
+        "start": 19.612,
+        "end": 19.876
+      },
+      {
+        "word": "salitre",
+        "start": 19.876,
+        "end": 20.386
+      },
+      {
+        "word": "o",
+        "start": 20.688,
+        "end": 20.801
+      },
+      {
+        "word": "pó",
+        "start": 20.801,
+        "end": 21.065
+      },
+      {
+        "word": "branco",
+        "start": 21.065,
+        "end": 21.329
+      },
+      {
+        "word": "do",
+        "start": 21.329,
+        "end": 21.424
+      },
+      {
+        "word": "Atacama",
+        "start": 21.424,
+        "end": 21.876
+      },
+      {
+        "word": "que",
+        "start": 21.952,
+        "end": 22.046
+      },
+      {
+        "word": "valia",
+        "start": 22.046,
+        "end": 22.292
+      },
+      {
+        "word": "ouro",
+        "start": 22.292,
+        "end": 22.65
+      },
+      {
+        "word": "na",
+        "start": 22.65,
+        "end": 22.763
+      },
+      {
+        "word": "Europa",
+        "start": 22.763,
+        "end": 22.99
+      },
+      {
+        "word": "para",
+        "start": 22.99,
+        "end": 23.367
+      },
+      {
+        "word": "adubos",
+        "start": 23.367,
+        "end": 23.933
+      },
+      {
+        "word": "e",
+        "start": 23.933,
+        "end": 24.122
+      },
+      {
+        "word": "pólvora",
+        "start": 24.122,
+        "end": 24.575
+      },
+      {
+        "word": "Quando",
+        "start": 24.575,
+        "end": 25.216
+      },
+      {
+        "word": "a",
+        "start": 25.216,
+        "end": 25.329
+      },
+      {
+        "word": "Bolívia",
+        "start": 25.329,
+        "end": 25.631
+      },
+      {
+        "word": "cobrou",
+        "start": 25.631,
+        "end": 25.933
+      },
+      {
+        "word": "um",
+        "start": 25.933,
+        "end": 26.084
+      },
+      {
+        "word": "novo",
+        "start": 26.084,
+        "end": 26.273
+      },
+      {
+        "word": "imposto",
+        "start": 26.273,
+        "end": 26.688
+      },
+      {
+        "word": "de",
+        "start": 26.688,
+        "end": 26.858
+      },
+      {
+        "word": "empresas",
+        "start": 26.858,
+        "end": 27.159
+      },
+      {
+        "word": "chilenas",
+        "start": 27.159,
+        "end": 27.688
+      },
+      {
+        "word": "tropas",
+        "start": 28.084,
+        "end": 28.329
+      },
+      {
+        "word": "do",
+        "start": 28.329,
+        "end": 28.442
+      },
+      {
+        "word": "Chile",
+        "start": 28.442,
+        "end": 28.707
+      },
+      {
+        "word": "ocuparam",
+        "start": 28.707,
+        "end": 29.159
+      },
+      {
+        "word": "Antofagasta",
+        "start": 29.159,
+        "end": 29.952
+      },
+      {
+        "word": "em",
+        "start": 29.952,
+        "end": 30.159
+      },
+      {
+        "word": "fevereiro",
+        "start": 30.159,
+        "end": 30.631
+      },
+      {
+        "word": "de",
+        "start": 30.631,
+        "end": 30.782
+      },
+      {
+        "word": "1879",
+        "start": 30.782,
+        "end": 32.235
+      },
+      {
+        "word": "O",
+        "start": 32.801,
+        "end": 32.895
+      },
+      {
+        "word": "presidente",
+        "start": 32.895,
+        "end": 33.216
+      },
+      {
+        "word": "Aníbal",
+        "start": 33.216,
+        "end": 33.65
+      },
+      {
+        "word": "Pinto",
+        "start": 33.65,
+        "end": 34.008
+      },
+      {
+        "word": "descobriu",
+        "start": 34.008,
+        "end": 34.48
+      },
+      {
+        "word": "que",
+        "start": 34.48,
+        "end": 34.612
+      },
+      {
+        "word": "o",
+        "start": 34.612,
+        "end": 34.688
+      },
+      {
+        "word": "Peru",
+        "start": 34.688,
+        "end": 34.914
+      },
+      {
+        "word": "tinha",
+        "start": 34.914,
+        "end": 35.084
+      },
+      {
+        "word": "um",
+        "start": 35.084,
+        "end": 35.292
+      },
+      {
+        "word": "pacto",
+        "start": 35.292,
+        "end": 35.593
+      },
+      {
+        "word": "secreto",
+        "start": 35.593,
+        "end": 36.084
+      },
+      {
+        "word": "com",
+        "start": 36.084,
+        "end": 36.235
+      },
+      {
+        "word": "os",
+        "start": 36.235,
+        "end": 36.348
+      },
+      {
+        "word": "bolivianos",
+        "start": 36.348,
+        "end": 37.008
+      },
+      {
+        "word": "e",
+        "start": 37.008,
+        "end": 37.254
+      },
+      {
+        "word": "declarou",
+        "start": 37.254,
+        "end": 37.612
+      },
+      {
+        "word": "guerra",
+        "start": 37.612,
+        "end": 37.876
+      },
+      {
+        "word": "aos",
+        "start": 37.876,
+        "end": 38.197
+      },
+      {
+        "word": "dois",
+        "start": 38.197,
+        "end": 38.367
+      },
+      {
+        "word": "vizinhos",
+        "start": 38.367,
+        "end": 38.858
+      },
+      {
+        "word": "Uma",
+        "start": 39.386,
+        "end": 39.556
+      },
+      {
+        "word": "briga",
+        "start": 39.556,
+        "end": 39.876
+      },
+      {
+        "word": "fiscal",
+        "start": 39.876,
+        "end": 40.292
+      },
+      {
+        "word": "virou",
+        "start": 40.292,
+        "end": 40.725
+      },
+      {
+        "word": "guerra",
+        "start": 40.725,
+        "end": 41.027
+      },
+      {
+        "word": "total",
+        "start": 41.027,
+        "end": 41.499
+      },
+      {
+        "word": "pelo",
+        "start": 41.499,
+        "end": 41.858
+      },
+      {
+        "word": "Pacífico",
+        "start": 41.858,
+        "end": 42.556
+      },
+      {
+        "word": "No",
+        "start": 42.895,
+        "end": 42.99
+      },
+      {
+        "word": "deserto",
+        "start": 42.99,
+        "end": 43.461
+      },
+      {
+        "word": "sem",
+        "start": 43.461,
+        "end": 43.65
+      },
+      {
+        "word": "estradas",
+        "start": 43.65,
+        "end": 44.103
+      },
+      {
+        "word": "quem",
+        "start": 44.499,
+        "end": 44.593
+      },
+      {
+        "word": "dominasse",
+        "start": 44.593,
+        "end": 45.065
+      },
+      {
+        "word": "o",
+        "start": 45.065,
+        "end": 45.178
+      },
+      {
+        "word": "mar",
+        "start": 45.178,
+        "end": 45.405
+      },
+      {
+        "word": "venceria",
+        "start": 45.405,
+        "end": 46.141
+      },
+      {
+        "word": "em",
+        "start": 46.141,
+        "end": 46.235
+      },
+      {
+        "word": "terra",
+        "start": 46.235,
+        "end": 46.499
+      },
+      {
+        "word": "Em",
+        "start": 46.81,
+        "end": 47.141
+      },
+      {
+        "word": "maio",
+        "start": 47.141,
+        "end": 47.424
+      },
+      {
+        "word": "de",
+        "start": 47.424,
+        "end": 47.556
+      },
+      {
+        "word": "1879",
+        "start": 47.556,
+        "end": 48.895
+      },
+      {
+        "word": "na",
+        "start": 49.31,
+        "end": 49.367
+      },
+      {
+        "word": "costa",
+        "start": 49.367,
+        "end": 49.725
+      },
+      {
+        "word": "de",
+        "start": 49.725,
+        "end": 49.858
+      },
+      {
+        "word": "Iquique",
+        "start": 49.858,
+        "end": 50.31
+      },
+      {
+        "word": "navios",
+        "start": 50.593,
+        "end": 50.858
+      },
+      {
+        "word": "peruanos",
+        "start": 50.858,
+        "end": 51.405
+      },
+      {
+        "word": "e",
+        "start": 51.405,
+        "end": 51.537
+      },
+      {
+        "word": "chilenos",
+        "start": 51.537,
+        "end": 51.876
+      },
+      {
+        "word": "travaram",
+        "start": 51.876,
+        "end": 52.348
+      },
+      {
+        "word": "um",
+        "start": 52.348,
+        "end": 52.518
+      },
+      {
+        "word": "duelo",
+        "start": 52.518,
+        "end": 52.763
+      },
+      {
+        "word": "feroz",
+        "start": 52.763,
+        "end": 53.292
+      },
+      {
+        "word": "O",
+        "start": 53.801,
+        "end": 53.895
+      },
+      {
+        "word": "encouraçado",
+        "start": 53.895,
+        "end": 54.405
+      },
+      {
+        "word": "peruano",
+        "start": 54.405,
+        "end": 54.839
+      },
+      {
+        "word": "Huáscar",
+        "start": 54.839,
+        "end": 55.367
+      },
+      {
+        "word": "desafiou",
+        "start": 55.367,
+        "end": 55.99
+      },
+      {
+        "word": "a",
+        "start": 55.99,
+        "end": 56.122
+      },
+      {
+        "word": "esquadra",
+        "start": 56.122,
+        "end": 56.461
+      },
+      {
+        "word": "rival",
+        "start": 56.461,
+        "end": 56.688
+      },
+      {
+        "word": "por",
+        "start": 56.688,
+        "end": 56.952
+      },
+      {
+        "word": "meses",
+        "start": 56.952,
+        "end": 57.348
+      },
+      {
+        "word": "até",
+        "start": 57.688,
+        "end": 57.876
+      },
+      {
+        "word": "ser",
+        "start": 57.876,
+        "end": 58.027
+      },
+      {
+        "word": "cercado",
+        "start": 58.027,
+        "end": 58.612
+      },
+      {
+        "word": "e",
+        "start": 58.612,
+        "end": 58.782
+      },
+      {
+        "word": "capturado",
+        "start": 58.782,
+        "end": 59.273
+      },
+      {
+        "word": "na",
+        "start": 59.273,
+        "end": 59.461
+      },
+      {
+        "word": "Ponta",
+        "start": 59.461,
+        "end": 59.801
+      },
+      {
+        "word": "de",
+        "start": 59.801,
+        "end": 59.895
+      },
+      {
+        "word": "Angamos",
+        "start": 59.895,
+        "end": 60.31
+      },
+      {
+        "word": "em",
+        "start": 60.31,
+        "end": 60.593
+      },
+      {
+        "word": "outubro",
+        "start": 60.593,
+        "end": 61.046
+      },
+      {
+        "word": "Sem",
+        "start": 61.405,
+        "end": 61.593
+      },
+      {
+        "word": "frota",
+        "start": 61.593,
+        "end": 61.99
+      },
+      {
+        "word": "Peru",
+        "start": 62.329,
+        "end": 62.556
+      },
+      {
+        "word": "e",
+        "start": 62.556,
+        "end": 62.631
+      },
+      {
+        "word": "Bolívia",
+        "start": 62.631,
+        "end": 63.046
+      },
+      {
+        "word": "ficaram",
+        "start": 63.046,
+        "end": 63.424
+      },
+      {
+        "word": "isolados",
+        "start": 63.424,
+        "end": 63.914
+      },
+      {
+        "word": "pelo",
+        "start": 63.914,
+        "end": 64.159
+      },
+      {
+        "word": "oceano",
+        "start": 64.159,
+        "end": 64.65
+      },
+      {
+        "word": "Com",
+        "start": 65.027,
+        "end": 65.197
+      },
+      {
+        "word": "o",
+        "start": 65.197,
+        "end": 65.348
+      },
+      {
+        "word": "mar",
+        "start": 65.348,
+        "end": 65.442
+      },
+      {
+        "word": "livre",
+        "start": 65.442,
+        "end": 65.782
+      },
+      {
+        "word": "o",
+        "start": 66.084,
+        "end": 66.178
+      },
+      {
+        "word": "exército",
+        "start": 66.178,
+        "end": 66.499
+      },
+      {
+        "word": "chileno",
+        "start": 66.499,
+        "end": 66.933
+      },
+      {
+        "word": "desembarcou",
+        "start": 66.933,
+        "end": 67.537
+      },
+      {
+        "word": "mais",
+        "start": 67.537,
+        "end": 67.782
+      },
+      {
+        "word": "ao",
+        "start": 67.782,
+        "end": 67.933
+      },
+      {
+        "word": "norte",
+        "start": 67.933,
+        "end": 68.292
+      },
+      {
+        "word": "em",
+        "start": 68.499,
+        "end": 68.556
+      },
+      {
+        "word": "Pisagua",
+        "start": 68.556,
+        "end": 69.084
+      },
+      {
+        "word": "e",
+        "start": 69.348,
+        "end": 69.424
+      },
+      {
+        "word": "avançou",
+        "start": 69.424,
+        "end": 69.839
+      },
+      {
+        "word": "pelo",
+        "start": 69.839,
+        "end": 70.065
+      },
+      {
+        "word": "deserto",
+        "start": 70.065,
+        "end": 70.537
+      },
+      {
+        "word": "de",
+        "start": 70.537,
+        "end": 70.631
+      },
+      {
+        "word": "Tarapacá",
+        "start": 70.631,
+        "end": 71.235
+      },
+      {
+        "word": "Em",
+        "start": 71.235,
+        "end": 71.725
+      },
+      {
+        "word": "1880",
+        "start": 71.725,
+        "end": 72.725
+      },
+      {
+        "word": "marchando",
+        "start": 73.216,
+        "end": 73.537
+      },
+      {
+        "word": "rumo",
+        "start": 73.537,
+        "end": 73.782
+      },
+      {
+        "word": "a",
+        "start": 73.782,
+        "end": 74.056
+      },
+      {
+        "word": "Tacna",
+        "start": 74.056,
+        "end": 74.329
+      },
+      {
+        "word": "e",
+        "start": 74.329,
+        "end": 74.48
+      },
+      {
+        "word": "ao",
+        "start": 74.48,
+        "end": 74.65
+      },
+      {
+        "word": "morro",
+        "start": 74.65,
+        "end": 74.82
+      },
+      {
+        "word": "de",
+        "start": 74.82,
+        "end": 74.933
+      },
+      {
+        "word": "Arica",
+        "start": 74.933,
+        "end": 75.273
+      },
+      {
+        "word": "o",
+        "start": 75.556,
+        "end": 75.612
+      },
+      {
+        "word": "Chile",
+        "start": 75.612,
+        "end": 75.782
+      },
+      {
+        "word": "derrotou",
+        "start": 75.782,
+        "end": 76.348
+      },
+      {
+        "word": "a",
+        "start": 76.348,
+        "end": 76.48
+      },
+      {
+        "word": "aliança",
+        "start": 76.48,
+        "end": 76.895
+      },
+      {
+        "word": "em",
+        "start": 76.895,
+        "end": 77.008
+      },
+      {
+        "word": "batalhas",
+        "start": 77.008,
+        "end": 77.348
+      },
+      {
+        "word": "sangrentas",
+        "start": 77.348,
+        "end": 78.008
+      },
+      {
+        "word": "sob",
+        "start": 78.008,
+        "end": 78.235
+      },
+      {
+        "word": "sol",
+        "start": 78.235,
+        "end": 78.556
+      },
+      {
+        "word": "escaldante",
+        "start": 78.556,
+        "end": 79.235
+      },
+      {
+        "word": "A",
+        "start": 79.235,
+        "end": 79.235
+      },
+      {
+        "word": "Bolívia",
+        "start": 79.65,
+        "end": 80.159
+      },
+      {
+        "word": "recuou",
+        "start": 80.159,
+        "end": 80.537
+      },
+      {
+        "word": "para",
+        "start": 80.537,
+        "end": 80.725
+      },
+      {
+        "word": "os",
+        "start": 80.725,
+        "end": 80.914
+      },
+      {
+        "word": "Andes",
+        "start": 80.914,
+        "end": 81.292
+      },
+      {
+        "word": "e",
+        "start": 81.292,
+        "end": 81.556
+      },
+      {
+        "word": "saiu",
+        "start": 81.556,
+        "end": 81.839
+      },
+      {
+        "word": "do",
+        "start": 81.839,
+        "end": 81.952
+      },
+      {
+        "word": "combate",
+        "start": 81.952,
+        "end": 82.386
+      },
+      {
+        "word": "Mas",
+        "start": 82.801,
+        "end": 82.933
+      },
+      {
+        "word": "o",
+        "start": 82.933,
+        "end": 83.084
+      },
+      {
+        "word": "Peru",
+        "start": 83.084,
+        "end": 83.367
+      },
+      {
+        "word": "recusou",
+        "start": 83.367,
+        "end": 84.046
+      },
+      {
+        "word": "se",
+        "start": 84.046,
+        "end": 84.197
+      },
+      {
+        "word": "render",
+        "start": 84.197,
+        "end": 84.442
+      },
+      {
+        "word": "Seguindo",
+        "start": 85.046,
+        "end": 85.329
+      },
+      {
+        "word": "pela",
+        "start": 85.329,
+        "end": 85.518
+      },
+      {
+        "word": "costa",
+        "start": 85.518,
+        "end": 85.933
+      },
+      {
+        "word": "ainda",
+        "start": 85.933,
+        "end": 86.178
+      },
+      {
+        "word": "mais",
+        "start": 86.178,
+        "end": 86.442
+      },
+      {
+        "word": "ao",
+        "start": 86.442,
+        "end": 86.575
+      },
+      {
+        "word": "norte",
+        "start": 86.575,
+        "end": 86.952
+      },
+      {
+        "word": "navios",
+        "start": 87.292,
+        "end": 87.556
+      },
+      {
+        "word": "chilenos",
+        "start": 87.556,
+        "end": 87.914
+      },
+      {
+        "word": "levaram",
+        "start": 87.914,
+        "end": 88.348
+      },
+      {
+        "word": "tropas",
+        "start": 88.348,
+        "end": 88.744
+      },
+      {
+        "word": "até",
+        "start": 88.744,
+        "end": 88.971
+      },
+      {
+        "word": "as",
+        "start": 88.971,
+        "end": 89.178
+      },
+      {
+        "word": "portas",
+        "start": 89.178,
+        "end": 89.593
+      },
+      {
+        "word": "de",
+        "start": 89.593,
+        "end": 89.744
+      },
+      {
+        "word": "Lima",
+        "start": 89.744,
+        "end": 90.046
+      },
+      {
+        "word": "Após",
+        "start": 90.499,
+        "end": 90.744
+      },
+      {
+        "word": "duras",
+        "start": 90.744,
+        "end": 91.141
+      },
+      {
+        "word": "batalhas",
+        "start": 91.141,
+        "end": 91.612
+      },
+      {
+        "word": "em",
+        "start": 91.612,
+        "end": 91.763
+      },
+      {
+        "word": "Chorrillos",
+        "start": 91.763,
+        "end": 92.329
+      },
+      {
+        "word": "e",
+        "start": 92.329,
+        "end": 92.499
+      },
+      {
+        "word": "Miraflores",
+        "start": 92.499,
+        "end": 93.065
+      },
+      {
+        "word": "em",
+        "start": 93.329,
+        "end": 93.442
+      },
+      {
+        "word": "janeiro",
+        "start": 93.442,
+        "end": 93.782
+      },
+      {
+        "word": "de",
+        "start": 93.782,
+        "end": 93.914
+      },
+      {
+        "word": "1881",
+        "start": 93.914,
+        "end": 95.197
+      },
+      {
+        "word": "o",
+        "start": 95.537,
+        "end": 95.575
+      },
+      {
+        "word": "exército",
+        "start": 95.575,
+        "end": 95.914
+      },
+      {
+        "word": "chileno",
+        "start": 95.914,
+        "end": 96.405
+      },
+      {
+        "word": "ocupou",
+        "start": 96.405,
+        "end": 96.914
+      },
+      {
+        "word": "a",
+        "start": 96.914,
+        "end": 97.084
+      },
+      {
+        "word": "capital",
+        "start": 97.084,
+        "end": 97.367
+      },
+      {
+        "word": "peruana",
+        "start": 97.367,
+        "end": 97.858
+      },
+      {
+        "word": "Mesmo",
+        "start": 97.858,
+        "end": 98.631
+      },
+      {
+        "word": "com",
+        "start": 98.631,
+        "end": 98.763
+      },
+      {
+        "word": "a",
+        "start": 98.763,
+        "end": 98.839
+      },
+      {
+        "word": "cidade",
+        "start": 98.839,
+        "end": 99.065
+      },
+      {
+        "word": "tomada",
+        "start": 99.065,
+        "end": 99.593
+      },
+      {
+        "word": "guerrilhas",
+        "start": 99.933,
+        "end": 100.292
+      },
+      {
+        "word": "nos",
+        "start": 100.292,
+        "end": 100.48
+      },
+      {
+        "word": "Andes",
+        "start": 100.48,
+        "end": 100.839
+      },
+      {
+        "word": "resistiram",
+        "start": 100.839,
+        "end": 101.31
+      },
+      {
+        "word": "por",
+        "start": 101.31,
+        "end": 101.48
+      },
+      {
+        "word": "mais",
+        "start": 101.48,
+        "end": 101.669
+      },
+      {
+        "word": "dois",
+        "start": 101.669,
+        "end": 102.027
+      },
+      {
+        "word": "anos",
+        "start": 102.027,
+        "end": 102.386
+      },
+      {
+        "word": "A",
+        "start": 102.876,
+        "end": 102.99
+      },
+      {
+        "word": "guerra",
+        "start": 102.99,
+        "end": 103.254
+      },
+      {
+        "word": "durou",
+        "start": 103.254,
+        "end": 103.575
+      },
+      {
+        "word": "quase",
+        "start": 103.575,
+        "end": 103.839
+      },
+      {
+        "word": "cinco",
+        "start": 103.839,
+        "end": 104.367
+      },
+      {
+        "word": "anos",
+        "start": 104.367,
+        "end": 104.65
+      },
+      {
+        "word": "e",
+        "start": 104.65,
+        "end": 105.027
+      },
+      {
+        "word": "custou",
+        "start": 105.027,
+        "end": 105.31
+      },
+      {
+        "word": "cerca",
+        "start": 105.31,
+        "end": 105.612
+      },
+      {
+        "word": "de",
+        "start": 105.612,
+        "end": 105.782
+      },
+      {
+        "word": "vinte",
+        "start": 105.782,
+        "end": 106.159
+      },
+      {
+        "word": "mil",
+        "start": 106.159,
+        "end": 106.442
+      },
+      {
+        "word": "vidas",
+        "start": 106.442,
+        "end": 106.876
+      },
+      {
+        "word": "entre",
+        "start": 106.876,
+        "end": 107.103
+      },
+      {
+        "word": "chilenos",
+        "start": 107.103,
+        "end": 107.575
+      },
+      {
+        "word": "peruanos",
+        "start": 107.895,
+        "end": 108.461
+      },
+      {
+        "word": "e",
+        "start": 108.461,
+        "end": 108.631
+      },
+      {
+        "word": "bolivianos",
+        "start": 108.631,
+        "end": 109.367
+      },
+      {
+        "word": "O",
+        "start": 109.763,
+        "end": 109.876
+      },
+      {
+        "word": "domínio",
+        "start": 109.876,
+        "end": 110.178
+      },
+      {
+        "word": "do",
+        "start": 110.178,
+        "end": 110.31
+      },
+      {
+        "word": "salitre",
+        "start": 110.31,
+        "end": 110.782
+      },
+      {
+        "word": "enriqueceu",
+        "start": 110.782,
+        "end": 111.386
+      },
+      {
+        "word": "o",
+        "start": 111.386,
+        "end": 111.593
+      },
+      {
+        "word": "Chile",
+        "start": 111.593,
+        "end": 111.688
+      },
+      {
+        "word": "por",
+        "start": 111.688,
+        "end": 111.971
+      },
+      {
+        "word": "décadas",
+        "start": 111.971,
+        "end": 112.537
+      },
+      {
+        "word": "enquanto",
+        "start": 112.801,
+        "end": 112.99
+      },
+      {
+        "word": "os",
+        "start": 112.99,
+        "end": 113.216
+      },
+      {
+        "word": "vizinhos",
+        "start": 113.216,
+        "end": 113.593
+      },
+      {
+        "word": "enfrentaram",
+        "start": 113.593,
+        "end": 114.122
+      },
+      {
+        "word": "colapso",
+        "start": 114.122,
+        "end": 114.612
+      },
+      {
+        "word": "econômico",
+        "start": 114.612,
+        "end": 115.159
+      },
+      {
+        "word": "e",
+        "start": 115.159,
+        "end": 115.461
+      },
+      {
+        "word": "dívidas",
+        "start": 115.461,
+        "end": 115.895
+      },
+      {
+        "word": "profundas",
+        "start": 115.895,
+        "end": 116.631
+      },
+      {
+        "word": "A",
+        "start": 117.065,
+        "end": 117.159
+      },
+      {
+        "word": "resposta",
+        "start": 117.159,
+        "end": 117.461
+      },
+      {
+        "word": "veio",
+        "start": 117.461,
+        "end": 117.858
+      },
+      {
+        "word": "nos",
+        "start": 117.858,
+        "end": 118.065
+      },
+      {
+        "word": "tratados",
+        "start": 118.065,
+        "end": 118.499
+      },
+      {
+        "word": "de",
+        "start": 118.499,
+        "end": 118.669
+      },
+      {
+        "word": "1883",
+        "start": 118.669,
+        "end": 120.027
+      },
+      {
+        "word": "e",
+        "start": 120.027,
+        "end": 120.442
+      },
+      {
+        "word": "1884",
+        "start": 120.442,
+        "end": 121.782
+      },
+      {
+        "word": "o",
+        "start": 121.782,
+        "end": 122.424
+      },
+      {
+        "word": "Peru",
+        "start": 122.424,
+        "end": 122.688
+      },
+      {
+        "word": "cedeu",
+        "start": 122.688,
+        "end": 123.159
+      },
+      {
+        "word": "Tarapacá",
+        "start": 123.254,
+        "end": 123.688
+      },
+      {
+        "word": "pelo",
+        "start": 123.688,
+        "end": 123.914
+      },
+      {
+        "word": "Tratado",
+        "start": 123.914,
+        "end": 124.329
+      },
+      {
+        "word": "de",
+        "start": 124.329,
+        "end": 124.48
+      },
+      {
+        "word": "Ancón",
+        "start": 124.48,
+        "end": 124.725
+      },
+      {
+        "word": "e",
+        "start": 125.027,
+        "end": 125.216
+      },
+      {
+        "word": "a",
+        "start": 125.216,
+        "end": 125.273
+      },
+      {
+        "word": "Bolívia",
+        "start": 125.273,
+        "end": 125.669
+      },
+      {
+        "word": "entregou",
+        "start": 125.669,
+        "end": 126.103
+      },
+      {
+        "word": "toda",
+        "start": 126.103,
+        "end": 126.461
+      },
+      {
+        "word": "a",
+        "start": 126.461,
+        "end": 126.65
+      },
+      {
+        "word": "sua",
+        "start": 126.65,
+        "end": 126.707
+      },
+      {
+        "word": "faixa",
+        "start": 126.707,
+        "end": 127.008
+      },
+      {
+        "word": "costeira",
+        "start": 127.008,
+        "end": 127.48
+      },
+      {
+        "word": "de",
+        "start": 127.48,
+        "end": 127.612
+      },
+      {
+        "word": "Antofagasta",
+        "start": 127.612,
+        "end": 128.273
+      },
+      {
+        "word": "O",
+        "start": 128.707,
+        "end": 128.782
+      },
+      {
+        "word": "país",
+        "start": 128.782,
+        "end": 128.971
+      },
+      {
+        "word": "andino",
+        "start": 128.971,
+        "end": 129.424
+      },
+      {
+        "word": "nunca",
+        "start": 129.424,
+        "end": 129.858
+      },
+      {
+        "word": "mais",
+        "start": 129.858,
+        "end": 130.197
+      },
+      {
+        "word": "recuperou",
+        "start": 130.197,
+        "end": 130.688
+      },
+      {
+        "word": "a",
+        "start": 130.688,
+        "end": 130.82
+      },
+      {
+        "word": "saída",
+        "start": 130.82,
+        "end": 131.065
+      },
+      {
+        "word": "para",
+        "start": 131.065,
+        "end": 131.254
+      },
+      {
+        "word": "o",
+        "start": 131.254,
+        "end": 131.367
+      },
+      {
+        "word": "mar",
+        "start": 131.367,
+        "end": 131.499
+      },
+      {
+        "word": "uma",
+        "start": 131.895,
+        "end": 132.065
+      },
+      {
+        "word": "ferida",
+        "start": 132.065,
+        "end": 132.386
+      },
+      {
+        "word": "aberta",
+        "start": 132.386,
+        "end": 132.858
+      },
+      {
+        "word": "que",
+        "start": 132.858,
+        "end": 133.103
+      },
+      {
+        "word": "ainda",
+        "start": 133.103,
+        "end": 133.405
+      },
+      {
+        "word": "gera",
+        "start": 133.405,
+        "end": 133.744
+      },
+      {
+        "word": "disputas",
+        "start": 133.744,
+        "end": 134.292
+      },
+      {
+        "word": "na",
+        "start": 134.292,
+        "end": 134.386
+      },
+      {
+        "word": "América",
+        "start": 134.386,
+        "end": 134.631
+      },
+      {
+        "word": "do",
+        "start": 134.631,
+        "end": 134.82
+      },
+      {
+        "word": "Sul",
+        "start": 134.82,
+        "end": 135.027
+      },
+      {
+        "word": "Você",
+        "start": 135.518,
+        "end": 135.669
+      },
+      {
+        "word": "sabia",
+        "start": 135.669,
+        "end": 135.952
+      },
+      {
+        "word": "que",
+        "start": 135.952,
+        "end": 136.141
+      },
+      {
+        "word": "a",
+        "start": 136.141,
+        "end": 136.216
+      },
+      {
+        "word": "falta",
+        "start": 136.216,
+        "end": 136.442
+      },
+      {
+        "word": "de",
+        "start": 136.442,
+        "end": 136.631
+      },
+      {
+        "word": "mar",
+        "start": 136.631,
+        "end": 136.782
+      },
+      {
+        "word": "da",
+        "start": 136.782,
+        "end": 136.895
+      },
+      {
+        "word": "Bolívia",
+        "start": 136.895,
+        "end": 137.31
+      },
+      {
+        "word": "nasceu",
+        "start": 137.31,
+        "end": 137.688
+      },
+      {
+        "word": "nessa",
+        "start": 137.688,
+        "end": 137.971
+      },
+      {
+        "word": "guerra",
+        "start": 137.971,
+        "end": 138.254
+      },
+      {
+        "word": "Siga",
+        "start": 138.744,
+        "end": 138.971
+      },
+      {
+        "word": "o",
+        "start": 138.971,
+        "end": 139.084
+      },
+      {
+        "word": "canal",
+        "start": 139.084,
+        "end": 139.31
+      },
+      {
+        "word": "para",
+        "start": 139.31,
+        "end": 139.556
+      },
+      {
+        "word": "mais",
+        "start": 139.556,
+        "end": 139.895
+      },
+      {
+        "word": "grandes",
+        "start": 139.895,
+        "end": 140.216
+      },
+      {
+        "word": "guerras",
+        "start": 140.216,
+        "end": 140.612
+      },
+      {
+        "word": "explicadas",
+        "start": 140.612,
+        "end": 141.197
+      },
+      {
+        "word": "no",
+        "start": 141.197,
+        "end": 141.348
+      },
+      {
+        "word": "mapa",
+        "start": 141.348,
+        "end": 141.593
+      }
+    ],
+    "segmentBounds": [
+      {
+        "id": "cap1_gancho",
+        "start": 0.65,
+        "speechStart": 0.65,
+        "speechEnd": 18.046,
+        "end": 18.186
+      },
+      {
+        "id": "cap2_virada",
+        "start": 18.513,
+        "speechStart": 18.593,
+        "speechEnd": 42.556,
+        "end": 42.696
+      },
+      {
+        "id": "cap3_mar",
+        "start": 42.815,
+        "speechStart": 42.895,
+        "speechEnd": 64.65,
+        "end": 64.79
+      },
+      {
+        "id": "cap4_deserto",
+        "start": 64.947,
+        "speechStart": 65.027,
+        "speechEnd": 82.386,
+        "end": 82.526
+      },
+      {
+        "id": "cap5_lima",
+        "start": 82.721,
+        "speechStart": 82.801,
+        "speechEnd": 102.386,
+        "end": 102.526
+      },
+      {
+        "id": "cap6_impacto",
+        "start": 102.796,
+        "speechStart": 102.876,
+        "speechEnd": 116.631,
+        "end": 116.771
+      },
+      {
+        "id": "cap7_conclusao",
+        "start": 116.985,
+        "speechStart": 117.065,
+        "speechEnd": 141.593,
+        "end": 141.856
+      }
+    ]
+  },
+  "assets": {
+    "portraitCutout": "assets/anibal_pinto_cutout.png",
+    "portraitScale": 0.78,
+    "documentStamp": "DECLARAÇÃO DE GUERRA",
+    "documentTitle": "Declaração de Guerra ao Peru e à Bolívia",
+    "documentExcerpt": "O Governo do Chile rompe relações diplomáticas e declara guerra à aliança peruano-boliviana pelo domínio do litoral do Atacama.",
+    "documentMeta": "Santiago · 5 de abril de 1879"
+  },
+  "acts": {
+    "act1": {
+      "start": 0.0,
+      "end": 18.35,
+      "atlasHeader": "ATLAS DO PACÍFICO · 1879",
+      "regionLabel": "DESERTO DO ATACAMA",
+      "coordinates": "23°39′S · 70°24′W",
+      "bigYear": "1879",
+      "yearAppearAt": 0.8,
+      "caption": "Litoral de Antofagasta, saída da Bolívia para o mar",
+      "callouts": [
+        {
+          "kicker": "14 FEV 1879",
+          "headline": "TAXA DO SALITRE",
+          "sub": "Chile ocupa o porto de Antofagasta",
+          "style": "note",
+          "at": "cap1_gancho",
+          "phase": [
+            0.42,
+            0.94
+          ],
+          "x": 430,
+          "y": 395,
+          "rot": -0.012
+        }
+      ]
+    },
+    "act2": {
+      "start": 18.35,
+      "end": 42.85,
+      "initialTag": "O QUE PARECIA",
+      "initialName": "BRIGA POR IMPOSTO",
+      "finalName": "GUERRA DO SALITRE",
+      "transformAt": 40.29,
+      "highlightAt": 40.73,
+      "roleTag": "ANÍBAL PINTO · PRESIDENTE DO CHILE"
+    },
+    "act3": {
+      "start": 42.85,
+      "end": 145.01,
+      "mapHeader": "TEATRO DE GUERRA · 1879–1884",
+      "mapTitle": "A DISPUTA PELO PACÍFICO",
+      "legendAttacker": "Chile",
+      "legendTerritory": "Áreas invadidas / em disputa",
+      "legendRoutes": "Campanhas terrestres",
+      "legendDashed": "Operações navais no Pacífico",
+      "endCardAt": 128.71,
+      "holdSeconds": 2.6,
+      "finalTitle": "BOLÍVIA SEM MAR",
+      "finalSubtitle": "Tratado de Ancón e Pacto de Trégua · 1883–1884",
+      "endDocStamp": "TRATADOS DE PAZ",
+      "endDocTitle": "Tratado de Ancón e Trégua",
+      "endDocExcerpt": "O Peru cede a província de Tarapacá e a Bolívia entrega todo o seu litoral de Antofagasta ao controle chileno.",
+      "endDocMeta": "1883–1884 · Novas fronteiras do Pacífico",
+      "yearStart": 1879,
+      "yearEnd": 1884,
+      "callouts": [
+        {
+          "style": "note",
+          "kicker": "21 MAI 1879 · IQUIQUE",
+          "headline": "DUELO NO PACÍFICO",
+          "sub": "Esmeralda afunda; Huáscar domina a costa",
+          "at": "cap3_mar",
+          "phase": [
+            0.22,
+            0.56
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        },
+        {
+          "style": "note",
+          "kicker": "8 OUT 1879 · ANGAMOS",
+          "headline": "CAPTURA DO HUÁSCAR",
+          "sub": "Chile garante domínio absoluto do mar",
+          "at": "cap3_mar",
+          "phase": [
+            0.6,
+            0.96
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        },
+        {
+          "style": "note",
+          "kicker": "1879–1880 · DESERTO",
+          "headline": "TACNA E ARICA",
+          "sub": "Desembarque em Pisagua e recuo boliviano",
+          "at": "cap4_deserto",
+          "phase": [
+            0.22,
+            0.92
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        },
+        {
+          "style": "note",
+          "kicker": "JAN 1881 · CAPITAL",
+          "headline": "QUEDA DE LIMA",
+          "sub": "Chorrillos, Miraflores e resistência nos Andes",
+          "at": "cap5_lima",
+          "phase": [
+            0.25,
+            0.92
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        },
+        {
+          "style": "stat",
+          "kicker": "SALDO DA GUERRA",
+          "headline": "~20 MIL MORTOS",
+          "sub": "5 anos de guerra no mar, deserto e Andes",
+          "at": "cap6_impacto",
+          "phase": [
+            0.1,
+            0.9
+          ],
+          "x": 540,
+          "y": 1335,
+          "rot": -0.008
+        },
+        {
+          "style": "note",
+          "kicker": "1883–1884",
+          "headline": "TRATADOS FINAIS",
+          "sub": "Peru cede Tarapacá; Bolívia perde o litoral",
+          "at": "cap7_conclusao",
+          "phase": [
+            0.1,
+            0.52
+          ],
+          "x": 455,
+          "y": 385,
+          "rot": -0.012
+        }
+      ]
+    }
+  },
+  "map": {
+    "dataFile": "maps_world.js",
+    "focusCountry": "Bolivia",
+    "projection": {
+      "minLon": -83,
+      "maxLon": -57,
+      "minLat": -36,
+      "maxLat": -9
+    },
+    "focusPoint": {
+      "lon": -70.4,
+      "lat": -23.65
+    },
+    "camera": {
+      "startLon": -68.5,
+      "startLat": -21.5,
+      "startZoom": 2.3,
+      "focusZoom": 1.55,
+      "act3StartLon": -71.2,
+      "act3StartLat": -29.0,
+      "act3StartZoom": 1.15,
+      "endLon": -70.5,
+      "endLat": -21.0,
+      "endZoom": 0.78
+    },
+    "geoJourney": [
+      "Antofagasta (Litoral do Atacama)",
+      "Santiago / Valparaíso",
+      "Iquique",
+      "Ponta de Angamos",
+      "Pisagua / Deserto de Tarapacá",
+      "Tacna e Arica",
+      "Lima (Chorrillos e Miraflores)",
+      "Pacífico Sul (Chile, Peru e Bolívia)"
+    ],
+    "mountainBelts": [
+      {
+        "lon": -69.6,
+        "lat": -28.0,
+        "rx": 18,
+        "ry": 130,
+        "rot": 0.12,
+        "label": "Cordilheira dos Andes"
+      },
+      {
+        "lon": -69.0,
+        "lat": -19.5,
+        "rx": 24,
+        "ry": 115,
+        "rot": -0.25,
+        "label": "Altiplano Andino"
+      },
+      {
+        "lon": -75.0,
+        "lat": -13.0,
+        "rx": 20,
+        "ry": 100,
+        "rot": -0.45,
+        "label": "Andes Peruanos"
+      }
+    ],
+    "geoLabels": [
+      {
+        "text": "OCEANO PACÍFICO",
+        "lon": -77.5,
+        "lat": -24.5,
+        "size": 19,
+        "italic": true
+      },
+      {
+        "text": "Deserto do Atacama",
+        "lon": -69.4,
+        "lat": -23.8,
+        "size": 13,
+        "italic": true
+      },
+      {
+        "text": "Lago Titicaca",
+        "lon": -69.3,
+        "lat": -15.8,
+        "size": 12,
+        "italic": true
+      },
+      {
+        "text": "CHILE",
+        "lon": -71.0,
+        "lat": -31.5,
+        "size": 16,
+        "italic": false
+      },
+      {
+        "text": "BOLÍVIA",
+        "lon": -64.5,
+        "lat": -17.5,
+        "size": 16,
+        "italic": false
+      },
+      {
+        "text": "PERU",
+        "lon": -75.2,
+        "lat": -11.0,
+        "size": 16,
+        "italic": false
+      }
+    ],
+    "homelandPolygon": [
+      [
+        -70.6,
+        -21.3
+      ],
+      [
+        -68.0,
+        -21.3
+      ],
+      [
+        -68.4,
+        -24.0
+      ],
+      [
+        -70.5,
+        -24.0
+      ]
+    ],
+    "territories": [
+      {
+        "id": "t_chile",
+        "label": "Chile (1879)",
+        "year": "1879",
+        "role": "attacker",
+        "revealDir": "north",
+        "countries": [
+          "Chile"
+        ],
+        "clipBounds": {
+          "minLon": -75.5,
+          "maxLon": -66.0,
+          "minLat": -42.0,
+          "maxLat": -24.0
+        },
+        "at": "cap3_mar",
+        "phase": [
+          0.02,
+          0.25
+        ]
+      },
+      {
+        "id": "t_antofagasta",
+        "label": "Litoral de Antofagasta (Bolívia em 1879)",
+        "year": "1879",
+        "role": "attacked",
+        "revealDir": "north",
+        "countries": [
+          "Chile"
+        ],
+        "clipBounds": {
+          "minLon": -71.5,
+          "maxLon": -66.5,
+          "minLat": -24.0,
+          "maxLat": -21.3
+        },
+        "at": "cap3_mar",
+        "phase": [
+          0.12,
+          0.35
+        ]
+      },
+      {
+        "id": "t_bolivia",
+        "label": "Bolívia (Aliança)",
+        "year": "1879",
+        "role": "allied",
+        "revealDir": "east",
+        "countries": [
+          "Bolivia"
+        ],
+        "at": "cap3_mar",
+        "phase": [
+          0.22,
+          0.48
+        ]
+      },
+      {
+        "id": "t_tarapaca_arica",
+        "label": "Tarapacá, Tacna e Arica (Peru em 1879)",
+        "year": "1880",
+        "role": "attacked",
+        "revealDir": "north",
+        "countries": [
+          "Chile"
+        ],
+        "clipBounds": {
+          "minLon": -71.5,
+          "maxLon": -67.5,
+          "minLat": -21.3,
+          "maxLat": -17.4
+        },
+        "at": "cap4_deserto",
+        "phase": [
+          0.2,
+          0.72
+        ]
+      },
+      {
+        "id": "t_peru",
+        "label": "Costa e Capital do Peru",
+        "year": "1881",
+        "role": "attacked",
+        "revealDir": "north",
+        "countries": [
+          "Peru"
+        ],
+        "clipBounds": {
+          "minLon": -81.5,
+          "maxLon": -68.5,
+          "minLat": -18.5,
+          "maxLat": -10.5
+        },
+        "at": "cap5_lima",
+        "phase": [
+          0.28,
+          0.78
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "r_esquadra_chile",
+        "label": "Esquadra chilena rumo a Iquique (1879)",
+        "style": "dashed",
+        "points": [
+          [
+            -71.62,
+            -33.05
+          ],
+          [
+            -71.4,
+            -29.9
+          ],
+          [
+            -70.75,
+            -26.5
+          ],
+          [
+            -70.45,
+            -23.65
+          ],
+          [
+            -70.2,
+            -20.21
+          ]
+        ],
+        "at": "cap3_mar",
+        "phase": [
+          0.06,
+          0.48
+        ]
+      },
+      {
+        "id": "r_huascar",
+        "label": "Incursões do Huáscar até Angamos",
+        "style": "dashed",
+        "points": [
+          [
+            -77.15,
+            -12.05
+          ],
+          [
+            -74.5,
+            -16.2
+          ],
+          [
+            -71.4,
+            -18.5
+          ],
+          [
+            -70.15,
+            -20.21
+          ],
+          [
+            -70.52,
+            -23.03
+          ]
+        ],
+        "at": "cap3_mar",
+        "phase": [
+          0.46,
+          0.88
+        ]
+      },
+      {
+        "id": "r_deserto",
+        "label": "Campanha de Tarapacá, Tacna e Arica (1879–1880)",
+        "style": "solid",
+        "points": [
+          [
+            -70.15,
+            -20.21
+          ],
+          [
+            -70.21,
+            -19.6
+          ],
+          [
+            -69.95,
+            -19.1
+          ],
+          [
+            -70.25,
+            -18.01
+          ],
+          [
+            -70.33,
+            -18.48
+          ]
+        ],
+        "at": "cap4_deserto",
+        "phase": [
+          0.08,
+          0.72
+        ]
+      },
+      {
+        "id": "r_lima",
+        "label": "Expedição naval e tomada de Lima (1881)",
+        "style": "solid",
+        "points": [
+          [
+            -70.33,
+            -18.48
+          ],
+          [
+            -72.8,
+            -16.9
+          ],
+          [
+            -76.22,
+            -13.71
+          ],
+          [
+            -77.04,
+            -12.05
+          ]
+        ],
+        "at": "cap5_lima",
+        "phase": [
+          0.08,
+          0.68
+        ]
+      }
+    ],
+    "cities": [
+      {
+        "name": "Antofagasta",
+        "lon": -70.4,
+        "lat": -23.65,
+        "major": true,
+        "at": "cap1_gancho",
+        "phase": 0.15
+      },
+      {
+        "name": "Valparaíso",
+        "lon": -71.62,
+        "lat": -33.05,
+        "major": false,
+        "at": "cap3_mar",
+        "phase": 0.08
+      },
+      {
+        "name": "Iquique",
+        "lon": -70.15,
+        "lat": -20.21,
+        "major": true,
+        "at": "cap3_mar",
+        "phase": 0.35
+      },
+      {
+        "name": "Angamos",
+        "lon": -70.52,
+        "lat": -23.03,
+        "major": false,
+        "at": "cap3_mar",
+        "phase": 0.72
+      },
+      {
+        "name": "Pisagua",
+        "lon": -70.21,
+        "lat": -19.6,
+        "major": false,
+        "at": "cap4_deserto",
+        "phase": 0.18
+      },
+      {
+        "name": "Tacna",
+        "lon": -70.25,
+        "lat": -18.01,
+        "major": false,
+        "at": "cap4_deserto",
+        "phase": 0.48
+      },
+      {
+        "name": "Arica",
+        "lon": -70.33,
+        "lat": -18.48,
+        "major": true,
+        "at": "cap4_deserto",
+        "phase": 0.65
+      },
+      {
+        "name": "Lima",
+        "lon": -77.04,
+        "lat": -12.05,
+        "major": true,
+        "at": "cap5_lima",
+        "phase": 0.55
+      }
+    ],
+    "cameraWaypoints": [
+      {
+        "at": "cap3_mar",
+        "phase": 0.0,
+        "lon": -71.2,
+        "lat": -29.0,
+        "zoom": 1.15
+      },
+      {
+        "followRoute": "r_esquadra_chile",
+        "zoom": 1.1
+      },
+      {
+        "at": "cap3_mar",
+        "phase": 0.85,
+        "lon": -70.6,
+        "lat": -22.2,
+        "zoom": 1.12
+      },
+      {
+        "followRoute": "r_deserto",
+        "zoom": 1.25
+      },
+      {
+        "followRoute": "r_lima",
+        "zoom": 1.05
+      },
+      {
+        "at": "cap6_impacto",
+        "phase": 0.45,
+        "lon": -70.5,
+        "lat": -21.5,
+        "zoom": 0.74
+      },
+      {
+        "at": "cap7_conclusao",
+        "phase": 0.45,
+        "lon": -70.5,
+        "lat": -21.0,
+        "zoom": 0.78
+      }
+    ]
+  },
+  "sfxCues": [
+    {
+      "time": 0.55,
+      "type": "paper_slide",
+      "gain": 0.45
+    },
+    {
+      "time": 0.8,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 8.2,
+      "type": "stamp_tick",
+      "gain": 0.44
+    },
+    {
+      "time": 18.35,
+      "type": "paper_slide",
+      "gain": 0.55
+    },
+    {
+      "time": 40.29,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 40.73,
+      "type": "highlighter_swipe",
+      "gain": 0.62
+    },
+    {
+      "time": 42.85,
+      "type": "camera_whoosh",
+      "gain": 0.52
+    },
+    {
+      "time": 47.65,
+      "type": "stamp_tick",
+      "gain": 0.48
+    },
+    {
+      "time": 56.0,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 64.95,
+      "type": "camera_whoosh",
+      "gain": 0.48
+    },
+    {
+      "time": 68.8,
+      "type": "stamp_tick",
+      "gain": 0.48
+    },
+    {
+      "time": 82.72,
+      "type": "camera_whoosh",
+      "gain": 0.48
+    },
+    {
+      "time": 87.2,
+      "type": "stamp_tick",
+      "gain": 0.5
+    },
+    {
+      "time": 102.8,
+      "type": "camera_whoosh",
+      "gain": 0.44
+    },
+    {
+      "time": 104.25,
+      "type": "stamp_tick",
+      "gain": 0.54
+    },
+    {
+      "time": 116.98,
+      "type": "camera_whoosh",
+      "gain": 0.44
+    },
+    {
+      "time": 119.45,
+      "type": "stamp_tick",
+      "gain": 0.48
+    },
+    {
+      "time": 128.71,
+      "type": "paper_slide",
+      "gain": 0.55
+    }
+  ]
+}

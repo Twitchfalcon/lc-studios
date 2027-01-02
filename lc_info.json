@@ -1,27 +1,25 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2027-01-01T21:20:38",
-  "updatedAtLabel": "01/01/2027 às 21:20",
+  "updatedAt": "2027-01-01T21:21:57",
+  "updatedAtLabel": "01/01/2027 às 21:21",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2027-01-01T21:49:49",
-    "nextSyncLabel": "21:49",
-    "lastTrigger": "agendado",
-    "onDemand": true
+    "nextSyncAt": "2027-01-01T21:51:57",
+    "nextSyncLabel": "21:51"
   },
   "infra": {
     "supabaseRef": "conectado",
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 147787,
-    "followers": 2220,
-    "likes": 7078,
-    "comments": 78,
-    "onlineApis": 11
+    "views": 138949,
+    "followers": 2203,
+    "likes": 6853,
+    "comments": 77,
+    "onlineApis": 10
   },
   "channels": [
     {
@@ -32,17 +30,17 @@
       "style": "Editorial Vox · Mapas Reais 2.5D",
       "format": "9:16 Full HD · 30fps",
       "voiceSystem": "PT-BR Neural (Antonio) + Trilha & SFX",
-      "videosReady": 51,
-      "totalDurationSec": 5877.9,
+      "videosReady": 52,
+      "totalDurationSec": 6022.9,
       "queueDone": 48,
       "queueTotal": 54,
       "queueLabel": "48/54 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "01/01/2027 às 21:19",
+        "collectedAt": "01/01/2027 às 21:21",
         "totals": {
           "followers": 239,
-          "views": 28562,
+          "views": 28564,
           "likes": 1499,
           "comments": 20,
           "posts": 86,
@@ -57,7 +55,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 47,
-            "views": 10990,
+            "views": 10992,
             "likes": 399,
             "comments": 2,
             "posts": 47,
@@ -111,7 +109,7 @@
                 "id": "pTXiKO31Vi4",
                 "title": "Como surgiu o Império Romano",
                 "publishedAt": "2026-12-06",
-                "views": 358,
+                "views": 359,
                 "likes": 21,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=pTXiKO31Vi4"
@@ -169,8 +167,7 @@
             "blockedIds": [
               "FO_FAy96OfY"
             ],
-            "syncedAt": "01/01/2027 21:19",
-            "apiOkAt": "2027-01-01T21:20:13"
+            "syncedAt": "01/01/2027 21:21"
           },
           "instagram": {
             "platform": "instagram",
@@ -240,15 +237,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "01/01/2027 21:19",
-            "apiOkAt": "2027-01-01T21:20:13",
-            "publicCheck": {
-              "followers": 174,
-              "likes": null,
-              "posts": 30,
-              "views": null,
-              "checkedAt": "01/01/2027 21:20"
-            }
+            "syncedAt": "01/01/2027 21:21"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -324,19 +313,17 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "01/01/2027 21:19",
-            "apiOkAt": "2027-01-01T21:20:13",
-            "publicCheck": {
-              "followers": 17,
-              "likes": 143,
-              "posts": 9,
-              "views": null,
-              "checkedAt": "01/01/2027 21:20"
-            }
+            "syncedAt": "01/01/2027 21:21"
           }
         }
       },
       "recentEpisodes": [
+        {
+          "id": "guerra_do_pacifico",
+          "title": "Guerra do Pacífico (1879-1884)",
+          "duration": 145.01,
+          "sizeLabel": "127.26 MB"
+        },
         {
           "id": "revolucao_constitucionalista_1932",
           "title": "Revolução Constitucionalista (1932)",
@@ -360,12 +347,6 @@
           "title": "Português Uruguaio (Século XVIII–2016)",
           "duration": 142.52,
           "sizeLabel": "205.11 MB"
-        },
-        {
-          "id": "guerra_de_independencia_dos_eua",
-          "title": "Guerra de Independência dos EUA (1775-1783)",
-          "duration": 155.05,
-          "sizeLabel": "139.67 MB"
         }
       ]
     },
@@ -384,7 +365,7 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "01/01/2027 às 21:19",
+        "collectedAt": "01/01/2027 às 21:21",
         "totals": {
           "followers": 93,
           "views": 44533,
@@ -489,8 +470,7 @@
             "blockedIds": [
               "_dnJZx1GtyU"
             ],
-            "syncedAt": "01/01/2027 21:19",
-            "apiOkAt": "2027-01-01T21:20:13"
+            "syncedAt": "01/01/2027 21:21"
           },
           "instagram": {
             "platform": "instagram",
@@ -560,15 +540,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "01/01/2027 21:19",
-            "apiOkAt": "2027-01-01T21:20:13",
-            "publicCheck": {
-              "followers": 12,
-              "likes": null,
-              "posts": 22,
-              "views": null,
-              "checkedAt": "01/01/2027 21:20"
-            }
+            "syncedAt": "01/01/2027 21:21"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -614,15 +586,7 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "01/01/2027 21:19",
-            "apiOkAt": "2027-01-01T21:20:13",
-            "publicCheck": {
-              "followers": 2,
-              "likes": 43,
-              "posts": 3,
-              "views": null,
-              "checkedAt": "01/01/2027 21:20"
-            }
+            "syncedAt": "01/01/2027 21:21"
           }
         }
       },
@@ -679,10 +643,10 @@
       "queueTotal": 21,
       "queueLabel": "21/21 dez (1/dia)",
       "social": {
-        "collectedAt": "01/01/2027 às 21:20",
+        "collectedAt": "01/01/2027 às 21:21",
         "totals": {
           "followers": 1869,
-          "views": 65838,
+          "views": 65844,
           "likes": 3388,
           "comments": 40,
           "posts": 41,
@@ -780,8 +744,7 @@
               "glaX2X7RkcQ"
             ],
             "blockedIds": [],
-            "syncedAt": "01/01/2027 21:19",
-            "apiOkAt": "2027-01-01T21:20:13"
+            "syncedAt": "01/01/2027 21:21"
           },
           "instagram": {
             "platform": "instagram",
@@ -790,7 +753,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 1775,
-            "views": 50785,
+            "views": 50791,
             "likes": 2873,
             "comments": 34,
             "posts": 20,
@@ -799,7 +762,7 @@
                 "id": "17894611077468830",
                 "title": "🖍️ O erro invisível do viés da sobrevivência",
                 "publishedAt": "2026-12-24",
-                "views": 29363,
+                "views": 29367,
                 "likes": 1743,
                 "comments": 22,
                 "url": "https://www.instagram.com/reel/DhVJ2jaN0Lb/"
@@ -826,7 +789,7 @@
                 "id": "17885630799547246",
                 "title": "🖍️ Organize seu dia com 4 quadrados",
                 "publishedAt": "2026-12-25",
-                "views": 2089,
+                "views": 2090,
                 "likes": 88,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhXuo69KVBl/"
@@ -835,7 +798,7 @@
                 "id": "17980916582942630",
                 "title": "🖍️ O prêmio por ratos que piorou a praga (Efeito Cobra)",
                 "publishedAt": "2026-12-26",
-                "views": 1889,
+                "views": 1890,
                 "likes": 115,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/Dhah8QzSpi4/"
@@ -851,8 +814,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "01/01/2027 21:20",
-            "apiOkAt": "2027-01-01T21:20:13"
+            "syncedAt": "01/01/2027 21:21"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -878,8 +840,7 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "01/01/2027 21:20",
-            "apiOkAt": "2027-01-01T21:20:13"
+            "syncedAt": "01/01/2027 21:21"
           }
         }
       },
@@ -930,13 +891,13 @@
       "format": "9:16 Vertical · PT-BR",
       "voiceSystem": "Pasta Desktop/LUFLIX",
       "voiceShort": "@luflixoficiall",
-      "videosReady": 3,
-      "totalDurationSec": 121.8,
+      "videosReady": 4,
+      "totalDurationSec": 167.9,
       "queueDone": 0,
-      "queueTotal": 3,
-      "queueLabel": "2 coleções · 3 vídeos",
+      "queueTotal": 4,
+      "queueLabel": "2 coleções · 4 vídeos",
       "social": {
-        "collectedAt": "01/01/2027 às 21:20",
+        "collectedAt": "01/01/2027 às 21:21",
         "totals": {
           "followers": 2,
           "views": 8,
@@ -993,8 +954,7 @@
               "V8r0b7rdrKQ"
             ],
             "blockedIds": [],
-            "syncedAt": "01/01/2027 21:20",
-            "apiOkAt": "2027-01-01T21:20:13"
+            "syncedAt": "01/01/2027 21:21"
           },
           "instagram": {
             "platform": "instagram",
@@ -1017,6 +977,13 @@
           "duration": 30.0,
           "sizeLabel": "12.2 MB",
           "qualityBadge": "No YouTube"
+        },
+        {
+          "id": "fila__03",
+          "title": "O Filho Que Eu Enterrei EP01",
+          "duration": 46.1,
+          "sizeLabel": "20.8 MB",
+          "qualityBadge": "Pronto"
         },
         {
           "id": "fila__02",
@@ -1049,97 +1016,22 @@
       "queueTotal": 11,
       "queueLabel": "4 temas na fila",
       "social": {
-        "collectedAt": "01/01/2027 às 21:20",
+        "collectedAt": "01/01/2027 às 21:21",
         "totals": {
-          "followers": 17,
-          "views": 8846,
-          "likes": 225,
-          "comments": 1,
-          "posts": 6,
-          "onlineCount": 1,
+          "followers": 0,
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "posts": 0,
+          "onlineCount": 0,
           "publicCount": 0
         },
         "platforms": {
           "youtube": {
             "platform": "youtube",
-            "status": "online",
-            "statusLabel": "API Online (último dado)",
-            "accountName": "Fatos no Espaço",
-            "handle": "@fatosnoespaco",
-            "followers": 17,
-            "views": 8846,
-            "likes": 225,
-            "comments": 1,
-            "posts": 6,
-            "topContent": [
-              {
-                "id": "5RpPeFb7plg",
-                "title": "E se a Lua caísse na Terra? #shorts #espaço #lua",
-                "publishedAt": "2026-12-26",
-                "views": 2038,
-                "likes": 42,
-                "comments": 0,
-                "url": "https://www.youtube.com/watch?v=5RpPeFb7plg"
-              },
-              {
-                "id": "_AKS0fzf23o",
-                "title": "E se duas Terras colidissem? #shorts #espaço #astronomia",
-                "publishedAt": "2026-12-25",
-                "views": 1710,
-                "likes": 40,
-                "comments": 1,
-                "url": "https://www.youtube.com/watch?v=_AKS0fzf23o"
-              },
-              {
-                "id": "rVtK3kSQCdY",
-                "title": "E se a Terra parasse de girar? #shorts #espaço #terra",
-                "publishedAt": "2026-12-31",
-                "views": 1452,
-                "likes": 46,
-                "comments": 0,
-                "url": "https://www.youtube.com/watch?v=rVtK3kSQCdY"
-              },
-              {
-                "id": "7f-hahZ90kI",
-                "title": "E se a Terra tivesse anéis como Saturno? #shorts #espaço #astronomia",
-                "publishedAt": "2026-12-28",
-                "views": 1279,
-                "likes": 42,
-                "comments": 0,
-                "url": "https://www.youtube.com/watch?v=7f-hahZ90kI"
-              },
-              {
-                "id": "CtddP_thAVw",
-                "title": "E se o nosso Sol virasse um buraco negro? #shorts #espaço #buraconegro",
-                "publishedAt": "2026-12-28",
-                "views": 1217,
-                "likes": 34,
-                "comments": 0,
-                "url": "https://www.youtube.com/watch?v=CtddP_thAVw"
-              },
-              {
-                "id": "RJhGoeRbOd4",
-                "title": "Quanto você pesaria em outros planetas? #shorts #espaço #astronomia",
-                "publishedAt": "2027-01-01",
-                "views": 1150,
-                "likes": 21,
-                "comments": 0,
-                "url": "https://www.youtube.com/watch?v=RJhGoeRbOd4"
-              }
-            ],
-            "publicIds": [
-              "5RpPeFb7plg",
-              "_AKS0fzf23o",
-              "rVtK3kSQCdY",
-              "7f-hahZ90kI",
-              "CtddP_thAVw",
-              "RJhGoeRbOd4"
-            ],
-            "blockedIds": [],
-            "syncedAt": "01/01/2027 20:20",
-            "apiOkAt": "2027-01-01T20:20:02",
-            "stale": true,
-            "note": "A API falhou às 21:20; mostrando os números da última leitura (20:20). Motivo: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
+            "status": "error",
+            "statusLabel": "Erro na API",
+            "note": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})"
           },
           "instagram": {
             "platform": "instagram",

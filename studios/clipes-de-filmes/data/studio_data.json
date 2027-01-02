@@ -26,7 +26,7 @@
    "originalTitle": "",
    "accent": "#FFD54F",
    "url": "",
-   "clips": 2,
+   "clips": 3,
    "importado": false,
    "origem": "Desktop/LUFLIX"
   },
@@ -138,6 +138,51 @@
    "instagram_url": ""
   },
   {
+   "id": "fila__03",
+   "film": "fila",
+   "filmTitle": "fila",
+   "year": null,
+   "originalTitle": "",
+   "number": 3,
+   "slug": "03 - O Filho Que Eu Enterrei EP01",
+   "title": "O Filho Que Eu Enterrei EP01",
+   "hook": "O FILHO QUE EU ENTERREI EP01",
+   "desc": "",
+   "score": 85,
+   "criterios": {},
+   "desfecho": "",
+   "porQueViraliza": "",
+   "parte": 1,
+   "grupo": 3,
+   "start": "",
+   "end": "",
+   "trecho": "0:46",
+   "duration_s": 46.1,
+   "size_mb": 20.8,
+   "resolution": "9:16 Vertical",
+   "source_folder": "Desktop/LUFLIX",
+   "video": null,
+   "thumb9x16": {
+    "url": "./assets/thumbs/fila__03 - O Filho Que Eu Enterrei EP01.jpg",
+    "name": "fila__03 - O Filho Que Eu Enterrei EP01.jpg",
+    "sizeLabel": "416 KB",
+    "mtime": 1798818859
+   },
+   "thumbPng": null,
+   "accent": "#FFD54F",
+   "social": {
+    "youtube_title": "O Filho Que Eu Enterrei EP01 #shorts #novelinha",
+    "youtube": "O Filho Que Eu Enterrei EP01\n\nfila.\nSiga @luflixoficiall para mais novelinhas e histórias assim!",
+    "tiktok": "O Filho Que Eu Enterrei EP01\nSiga @luflixoficiall para mais novelinhas e histórias assim!\n\n#luflix #fila #novelinha #fy #viral",
+    "instagram": "O Filho Que Eu Enterrei EP01\nSiga @luflixoficiall para mais novelinhas e histórias assim!\n\n#luflix #fila #novelinha #fy #viral",
+    "base": "O Filho Que Eu Enterrei EP01"
+   },
+   "corte_por_tempo": false,
+   "youtube": null,
+   "tiktok_url": "",
+   "instagram_url": ""
+  },
+  {
    "id": "novelinhas__01",
    "film": "novelinhas",
    "filmTitle": "Novelinhas",
@@ -204,6 +249,15 @@
    "mtime": 1798715830,
    "label": "#02 O galo advogado · Capa 9:16",
    "episodeId": "fila__02",
+   "film": "fila"
+  },
+  {
+   "url": "./assets/thumbs/fila__03 - O Filho Que Eu Enterrei EP01.jpg",
+   "name": "fila__03 - O Filho Que Eu Enterrei EP01.jpg",
+   "sizeLabel": "416 KB",
+   "mtime": 1798818859,
+   "label": "#03 O Filho Que Eu Enterrei EP01 · Capa 9:16",
+   "episodeId": "fila__03",
    "film": "fila"
   },
   {
