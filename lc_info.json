@@ -1,14 +1,14 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2027-01-02T00:50:32",
-  "updatedAtLabel": "02/01/2027 às 00:50",
+  "updatedAt": "2027-01-02T08:05:36",
+  "updatedAtLabel": "02/01/2027 às 08:05",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2027-01-02T01:19:19",
-    "nextSyncLabel": "01:19",
+    "nextSyncAt": "2027-01-02T08:19:19",
+    "nextSyncLabel": "08:19",
     "lastTrigger": "agendado",
     "onDemand": true
   },
@@ -17,10 +17,10 @@
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 139612,
-    "followers": 2219,
-    "likes": 6885,
-    "comments": 77,
+    "views": 140314,
+    "followers": 2243,
+    "likes": 6909,
+    "comments": 78,
     "onlineApis": 10
   },
   "channels": [
@@ -39,11 +39,11 @@
       "queueLabel": "48/54 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "02/01/2027 às 00:49",
+        "collectedAt": "02/01/2027 às 08:04",
         "totals": {
-          "followers": 239,
-          "views": 28635,
-          "likes": 1501,
+          "followers": 240,
+          "views": 28731,
+          "likes": 1504,
           "comments": 20,
           "posts": 86,
           "onlineCount": 3,
@@ -56,8 +56,8 @@
             "statusLabel": "API Online",
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
-            "followers": 47,
-            "views": 11042,
+            "followers": 48,
+            "views": 11093,
             "likes": 399,
             "comments": 2,
             "posts": 47,
@@ -66,7 +66,7 @@
                 "id": "cwMkwpzrxNY",
                 "title": "Guerra do Golfo (1990-1991) #shorts #GuerraDoGolfo #Historia",
                 "publishedAt": "2026-12-22",
-                "views": 1343,
+                "views": 1346,
                 "likes": 31,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=cwMkwpzrxNY"
@@ -93,7 +93,7 @@
                 "id": "HFCbrO4IiXs",
                 "title": "Segunda Guerra Mundial (1939-1945)",
                 "publishedAt": "2026-12-04",
-                "views": 429,
+                "views": 433,
                 "likes": 16,
                 "comments": 0,
                 "url": "https://www.youtube.com/watch?v=HFCbrO4IiXs"
@@ -136,10 +136,10 @@
               "etHirdlof2o",
               "YPAqnKBX67U",
               "lfWy9kXxIkU",
+              "YT1qpwhWJUI",
               "nhXK9g0fDxU",
               "u6ePCeFMOds",
               "g50KX_xRSFQ",
-              "YT1qpwhWJUI",
               "tmdemSsqwSo",
               "UNcrxrczMSo",
               "8IDncAItbCU",
@@ -148,8 +148,8 @@
               "WbEuvjF3VN8",
               "QuhOgyt4zyY",
               "NXbrHDlxk40",
-              "40zcYKeIyk4",
               "OkC0Nood2IU",
+              "40zcYKeIyk4",
               "VPe9f9U18rg",
               "2xeGcuvZzTc",
               "ZGueHr_l2CY",
@@ -169,8 +169,8 @@
             "blockedIds": [
               "FO_FAy96OfY"
             ],
-            "syncedAt": "02/01/2027 00:49",
-            "apiOkAt": "2027-01-02T00:50:06"
+            "syncedAt": "02/01/2027 08:04",
+            "apiOkAt": "2027-01-02T08:05:05"
           },
           "instagram": {
             "platform": "instagram",
@@ -179,8 +179,8 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 175,
-            "views": 15919,
-            "likes": 959,
+            "views": 15964,
+            "likes": 962,
             "comments": 12,
             "posts": 30,
             "topContent": [
@@ -233,21 +233,21 @@
                 "id": "18199685785404563",
                 "title": "🗺️ 1. Guerra do Peloponeso (431-404 a.C.)",
                 "publishedAt": "2026-12-24",
-                "views": 1338,
-                "likes": 87,
+                "views": 1340,
+                "likes": 88,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhVJ4FJuHgJ/"
               }
             ],
             "note": "",
-            "syncedAt": "02/01/2027 00:49",
-            "apiOkAt": "2027-01-02T00:50:06",
+            "syncedAt": "02/01/2027 08:04",
+            "apiOkAt": "2027-01-02T08:05:05",
             "publicCheck": {
               "followers": 174,
               "likes": null,
               "posts": 30,
               "views": null,
-              "checkedAt": "02/01/2027 00:50"
+              "checkedAt": "02/01/2027 08:05"
             }
           },
           "tiktok": {
@@ -324,14 +324,14 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "02/01/2027 00:49",
-            "apiOkAt": "2027-01-02T00:50:06",
+            "syncedAt": "02/01/2027 08:04",
+            "apiOkAt": "2027-01-02T08:05:05",
             "publicCheck": {
               "followers": 17,
               "likes": 143,
               "posts": 9,
               "views": null,
-              "checkedAt": "02/01/2027 00:50"
+              "checkedAt": "02/01/2027 08:05"
             }
           }
         }
@@ -384,11 +384,11 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "02/01/2027 às 00:49",
+        "collectedAt": "02/01/2027 às 08:04",
         "totals": {
           "followers": 94,
-          "views": 44709,
-          "likes": 1972,
+          "views": 44725,
+          "likes": 1973,
           "comments": 17,
           "posts": 47,
           "onlineCount": 3,
@@ -402,8 +402,8 @@
             "accountName": "Fatos em Papel",
             "handle": "@fatosempapell",
             "followers": 80,
-            "views": 28133,
-            "likes": 721,
+            "views": 28149,
+            "likes": 722,
             "comments": 12,
             "posts": 22,
             "topContent": [
@@ -456,8 +456,8 @@
                 "id": "trNvM9ZKhWM",
                 "title": "Por que a gente fica vermelho de vergonha? #shorts #curiosidades #corpohumano #ciencia #vergonha",
                 "publishedAt": "2026-12-29",
-                "views": 1324,
-                "likes": 37,
+                "views": 1327,
+                "likes": 38,
                 "comments": 2,
                 "url": "https://www.youtube.com/watch?v=trNvM9ZKhWM"
               }
@@ -471,8 +471,8 @@
               "trNvM9ZKhWM",
               "LM1KJs5HLVw",
               "BSIHeAtjvBU",
-              "XHw1ilR7LRI",
               "dwGY7sQJn2U",
+              "XHw1ilR7LRI",
               "kDUon4qGPXY",
               "fNmEms5SnOs",
               "VmsCBNoHm0c",
@@ -489,8 +489,8 @@
             "blockedIds": [
               "_dnJZx1GtyU"
             ],
-            "syncedAt": "02/01/2027 00:49",
-            "apiOkAt": "2027-01-02T00:50:06"
+            "syncedAt": "02/01/2027 08:04",
+            "apiOkAt": "2027-01-02T08:05:05"
           },
           "instagram": {
             "platform": "instagram",
@@ -560,14 +560,14 @@
               }
             ],
             "note": "",
-            "syncedAt": "02/01/2027 00:49",
-            "apiOkAt": "2027-01-02T00:50:06",
+            "syncedAt": "02/01/2027 08:04",
+            "apiOkAt": "2027-01-02T08:05:05",
             "publicCheck": {
               "followers": 12,
               "likes": null,
               "posts": 22,
               "views": null,
-              "checkedAt": "02/01/2027 00:50"
+              "checkedAt": "02/01/2027 08:05"
             }
           },
           "tiktok": {
@@ -614,14 +614,14 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "02/01/2027 00:49",
-            "apiOkAt": "2027-01-02T00:50:06",
+            "syncedAt": "02/01/2027 08:04",
+            "apiOkAt": "2027-01-02T08:05:05",
             "publicCheck": {
               "followers": 2,
               "likes": 43,
               "posts": 3,
               "views": null,
-              "checkedAt": "02/01/2027 00:50"
+              "checkedAt": "02/01/2027 08:05"
             }
           }
         }
@@ -679,12 +679,12 @@
       "queueTotal": 21,
       "queueLabel": "21/21 dez (1/dia)",
       "social": {
-        "collectedAt": "02/01/2027 às 00:49",
+        "collectedAt": "02/01/2027 às 08:04",
         "totals": {
-          "followers": 1884,
-          "views": 66260,
-          "likes": 3409,
-          "comments": 40,
+          "followers": 1907,
+          "views": 66850,
+          "likes": 3429,
+          "comments": 41,
           "posts": 41,
           "onlineCount": 3,
           "publicCount": 0
@@ -696,8 +696,8 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 91,
-            "views": 15097,
+            "followers": 92,
+            "views": 15217,
             "likes": 511,
             "comments": 6,
             "posts": 20,
@@ -772,16 +772,16 @@
               "Zdqh2XzFW7Q",
               "5Zme8MEtqA0",
               "qvrFSifsvSA",
+              "UAVk1osuOpo",
               "NX92l4Uxw-E",
               "-hcquTqgN3A",
-              "UAVk1osuOpo",
               "UGP7Y_nsTmo",
               "M7Qgie4Wf5A",
               "glaX2X7RkcQ"
             ],
             "blockedIds": [],
-            "syncedAt": "02/01/2027 00:49",
-            "apiOkAt": "2027-01-02T00:50:06"
+            "syncedAt": "02/01/2027 08:04",
+            "apiOkAt": "2027-01-02T08:05:05"
           },
           "instagram": {
             "platform": "instagram",
@@ -789,27 +789,27 @@
             "statusLabel": "API Online",
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
-            "followers": 1790,
-            "views": 51158,
-            "likes": 2894,
-            "comments": 34,
+            "followers": 1812,
+            "views": 51628,
+            "likes": 2914,
+            "comments": 35,
             "posts": 20,
             "topContent": [
               {
                 "id": "17894611077468830",
                 "title": "🖍️ O erro invisível do viés da sobrevivência",
                 "publishedAt": "2026-12-24",
-                "views": 29581,
-                "likes": 1759,
-                "comments": 22,
+                "views": 29830,
+                "likes": 1773,
+                "comments": 23,
                 "url": "https://www.instagram.com/reel/DhVJ2jaN0Lb/"
               },
               {
                 "id": "18353251837286064",
                 "title": "🖍️ O truque da pipoca média no cinema",
                 "publishedAt": "2026-12-28",
-                "views": 4673,
-                "likes": 252,
+                "views": 4727,
+                "likes": 253,
                 "comments": 3,
                 "url": "https://www.instagram.com/reel/DhfdCN_uM8X/"
               },
@@ -817,7 +817,7 @@
                 "id": "18118182584152525",
                 "title": "🖍️ A curva da falsa confiança (Dunning-Kruger)",
                 "publishedAt": "2026-12-27",
-                "views": 2736,
+                "views": 2743,
                 "likes": 151,
                 "comments": 5,
                 "url": "https://www.instagram.com/reel/Dhc64oFqNHd/"
@@ -826,7 +826,7 @@
                 "id": "17885630799547246",
                 "title": "🖍️ Organize seu dia com 4 quadrados",
                 "publishedAt": "2026-12-25",
-                "views": 2098,
+                "views": 2107,
                 "likes": 88,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhXuo69KVBl/"
@@ -835,7 +835,7 @@
                 "id": "17980916582942630",
                 "title": "🖍️ O prêmio por ratos que piorou a praga (Efeito Cobra)",
                 "publishedAt": "2026-12-26",
-                "views": 1895,
+                "views": 1903,
                 "likes": 115,
                 "comments": 1,
                 "url": "https://www.instagram.com/reel/Dhah8QzSpi4/"
@@ -844,15 +844,15 @@
                 "id": "18126328874319009",
                 "title": "🖍️ Por que tudo sempre fica para a última hora",
                 "publishedAt": "2027-01-01",
-                "views": 1592,
-                "likes": 49,
+                "views": 1693,
+                "likes": 54,
                 "comments": 0,
                 "url": "https://www.instagram.com/reel/DhpwTXUobww/"
               }
             ],
             "note": "",
-            "syncedAt": "02/01/2027 00:49",
-            "apiOkAt": "2027-01-02T00:50:06"
+            "syncedAt": "02/01/2027 08:04",
+            "apiOkAt": "2027-01-02T08:05:05"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -878,8 +878,8 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "02/01/2027 00:49",
-            "apiOkAt": "2027-01-02T00:50:06"
+            "syncedAt": "02/01/2027 08:04",
+            "apiOkAt": "2027-01-02T08:05:05"
           }
         }
       },
@@ -936,7 +936,7 @@
       "queueTotal": 4,
       "queueLabel": "2 coleções · 4 vídeos",
       "social": {
-        "collectedAt": "02/01/2027 às 00:49",
+        "collectedAt": "02/01/2027 às 08:04",
         "totals": {
           "followers": 2,
           "views": 8,
@@ -993,8 +993,8 @@
               "V8r0b7rdrKQ"
             ],
             "blockedIds": [],
-            "syncedAt": "02/01/2027 00:49",
-            "apiOkAt": "2027-01-02T00:50:06"
+            "syncedAt": "02/01/2027 08:04",
+            "apiOkAt": "2027-01-02T08:05:05"
           },
           "instagram": {
             "platform": "instagram",
@@ -1056,7 +1056,7 @@
       "queueTotal": 11,
       "queueLabel": "3 temas na fila",
       "social": {
-        "collectedAt": "02/01/2027 às 00:50",
+        "collectedAt": "02/01/2027 às 08:05",
         "totals": {
           "followers": 0,
           "views": 0,
