@@ -1,25 +1,23 @@
 {
   "brand": "LC STUDIOS",
-  "updatedAt": "2027-01-02T00:21:18",
-  "updatedAtLabel": "02/01/2027 às 00:21",
+  "updatedAt": "2027-01-02T00:33:04",
+  "updatedAtLabel": "02/01/2027 às 00:33",
   "autoSync": {
     "enabled": true,
     "intervalMinutes": 30,
     "mode": "zero-token-local",
     "taskName": "LCStudios_SyncMetrics_30min",
-    "nextSyncAt": "2027-01-02T00:49:49",
-    "nextSyncLabel": "00:49",
-    "lastTrigger": "agendado",
-    "onDemand": true
+    "nextSyncAt": "2027-01-02T01:03:04",
+    "nextSyncLabel": "01:03"
   },
   "infra": {
     "supabaseRef": "conectado",
     "analyticsWorker": "conectado"
   },
   "socialTotals": {
-    "views": 139575,
+    "views": 139591,
     "followers": 2218,
-    "likes": 6881,
+    "likes": 6884,
     "comments": 77,
     "onlineApis": 10
   },
@@ -39,10 +37,10 @@
       "queueLabel": "48/54 calendário",
       "mapsCount": 7,
       "social": {
-        "collectedAt": "02/01/2027 às 00:19",
+        "collectedAt": "02/01/2027 às 00:32",
         "totals": {
           "followers": 239,
-          "views": 28631,
+          "views": 28633,
           "likes": 1501,
           "comments": 20,
           "posts": 86,
@@ -169,8 +167,7 @@
             "blockedIds": [
               "FO_FAy96OfY"
             ],
-            "syncedAt": "02/01/2027 00:19",
-            "apiOkAt": "2027-01-02T00:20:20"
+            "syncedAt": "02/01/2027 00:32"
           },
           "instagram": {
             "platform": "instagram",
@@ -179,7 +176,7 @@
             "accountName": "Linhas de Fronteira",
             "handle": "@linhasdefronteira",
             "followers": 175,
-            "views": 15915,
+            "views": 15917,
             "likes": 959,
             "comments": 12,
             "posts": 30,
@@ -240,15 +237,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "02/01/2027 00:19",
-            "apiOkAt": "2027-01-02T00:20:20",
-            "publicCheck": {
-              "followers": 174,
-              "likes": null,
-              "posts": 30,
-              "views": null,
-              "checkedAt": "02/01/2027 00:21"
-            }
+            "syncedAt": "02/01/2027 00:32"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -324,15 +313,7 @@
                 "url": "https://www.tiktok.com/@linhasdefronteira/video/7716542859003923719"
               }
             ],
-            "syncedAt": "02/01/2027 00:19",
-            "apiOkAt": "2027-01-02T00:20:20",
-            "publicCheck": {
-              "followers": 17,
-              "likes": 143,
-              "posts": 9,
-              "views": null,
-              "checkedAt": "02/01/2027 00:21"
-            }
+            "syncedAt": "02/01/2027 00:32"
           }
         }
       },
@@ -384,7 +365,7 @@
       "queueTotal": 19,
       "queueLabel": "19 ideias no backlog",
       "social": {
-        "collectedAt": "02/01/2027 às 00:19",
+        "collectedAt": "02/01/2027 às 00:32",
         "totals": {
           "followers": 94,
           "views": 44709,
@@ -489,8 +470,7 @@
             "blockedIds": [
               "_dnJZx1GtyU"
             ],
-            "syncedAt": "02/01/2027 00:19",
-            "apiOkAt": "2027-01-02T00:20:20"
+            "syncedAt": "02/01/2027 00:32"
           },
           "instagram": {
             "platform": "instagram",
@@ -560,15 +540,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "02/01/2027 00:19",
-            "apiOkAt": "2027-01-02T00:20:20",
-            "publicCheck": {
-              "followers": 12,
-              "likes": null,
-              "posts": 22,
-              "views": null,
-              "checkedAt": "02/01/2027 00:21"
-            }
+            "syncedAt": "02/01/2027 00:32"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -614,15 +586,7 @@
                 "url": "https://www.tiktok.com/@fatosempapel/video/7717108074867166471"
               }
             ],
-            "syncedAt": "02/01/2027 00:19",
-            "apiOkAt": "2027-01-02T00:20:20",
-            "publicCheck": {
-              "followers": 2,
-              "likes": 43,
-              "posts": 3,
-              "views": null,
-              "checkedAt": "02/01/2027 00:21"
-            }
+            "syncedAt": "02/01/2027 00:32"
           }
         }
       },
@@ -679,11 +643,11 @@
       "queueTotal": 21,
       "queueLabel": "21/21 dez (1/dia)",
       "social": {
-        "collectedAt": "02/01/2027 às 00:20",
+        "collectedAt": "02/01/2027 às 00:32",
         "totals": {
           "followers": 1883,
-          "views": 66227,
-          "likes": 3405,
+          "views": 66241,
+          "likes": 3408,
           "comments": 40,
           "posts": 41,
           "onlineCount": 3,
@@ -697,7 +661,7 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 91,
-            "views": 15093,
+            "views": 15097,
             "likes": 511,
             "comments": 6,
             "posts": 20,
@@ -780,8 +744,7 @@
               "glaX2X7RkcQ"
             ],
             "blockedIds": [],
-            "syncedAt": "02/01/2027 00:19",
-            "apiOkAt": "2027-01-02T00:20:20"
+            "syncedAt": "02/01/2027 00:32"
           },
           "instagram": {
             "platform": "instagram",
@@ -790,8 +753,8 @@
             "accountName": "Fatos na Lousa",
             "handle": "@fatosnalousa",
             "followers": 1789,
-            "views": 51129,
-            "likes": 2890,
+            "views": 51139,
+            "likes": 2893,
             "comments": 34,
             "posts": 20,
             "topContent": [
@@ -799,8 +762,8 @@
                 "id": "17894611077468830",
                 "title": "🖍️ O erro invisível do viés da sobrevivência",
                 "publishedAt": "2026-12-24",
-                "views": 29567,
-                "likes": 1757,
+                "views": 29574,
+                "likes": 1759,
                 "comments": 22,
                 "url": "https://www.instagram.com/reel/DhVJ2jaN0Lb/"
               },
@@ -808,8 +771,8 @@
                 "id": "18353251837286064",
                 "title": "🖍️ O truque da pipoca média no cinema",
                 "publishedAt": "2026-12-28",
-                "views": 4667,
-                "likes": 251,
+                "views": 4670,
+                "likes": 252,
                 "comments": 3,
                 "url": "https://www.instagram.com/reel/DhfdCN_uM8X/"
               },
@@ -851,8 +814,7 @@
               }
             ],
             "note": "",
-            "syncedAt": "02/01/2027 00:20",
-            "apiOkAt": "2027-01-02T00:20:20"
+            "syncedAt": "02/01/2027 00:32"
           },
           "tiktok": {
             "platform": "tiktok",
@@ -878,8 +840,7 @@
                 "url": "https://www.tiktok.com/@fatosnalousa/video/7718872302523256071"
               }
             ],
-            "syncedAt": "02/01/2027 00:20",
-            "apiOkAt": "2027-01-02T00:20:20"
+            "syncedAt": "02/01/2027 00:32"
           }
         }
       },
@@ -936,7 +897,7 @@
       "queueTotal": 4,
       "queueLabel": "2 coleções · 4 vídeos",
       "social": {
-        "collectedAt": "02/01/2027 às 00:20",
+        "collectedAt": "02/01/2027 às 00:32",
         "totals": {
           "followers": 2,
           "views": 8,
@@ -993,8 +954,7 @@
               "V8r0b7rdrKQ"
             ],
             "blockedIds": [],
-            "syncedAt": "02/01/2027 00:20",
-            "apiOkAt": "2027-01-02T00:20:20"
+            "syncedAt": "02/01/2027 00:32"
           },
           "instagram": {
             "platform": "instagram",
@@ -1050,13 +1010,13 @@
       "format": "9:16 Full HD · 30fps",
       "voiceSystem": "Gemini · narrador empolgado (PT-BR)",
       "voiceShort": "Gemini",
-      "videosReady": 7,
-      "totalDurationSec": 397.1,
-      "queueDone": 6,
+      "videosReady": 8,
+      "totalDurationSec": 451.8,
+      "queueDone": 7,
       "queueTotal": 11,
-      "queueLabel": "4 temas na fila",
+      "queueLabel": "3 temas na fila",
       "social": {
-        "collectedAt": "02/01/2027 às 00:20",
+        "collectedAt": "02/01/2027 às 00:33",
         "totals": {
           "followers": 0,
           "views": 0,
@@ -1096,6 +1056,13 @@
           "qualityBadge": "Pronto"
         },
         {
+          "id": "e-se-jupiter-chegasse-perto-da-terra",
+          "title": "E se Júpiter chegasse perto da Terra?",
+          "duration": 54.62,
+          "sizeLabel": "85.9 MB",
+          "qualityBadge": "Pronto"
+        },
+        {
           "id": "quanto-voce-pesaria-em-outros-planetas",
           "title": "Quanto você pesaria em outros planetas?",
           "duration": 53.56,
@@ -1114,13 +1081,6 @@
           "title": "E se a Terra tivesse anéis como Saturno?",
           "duration": 59.73,
           "sizeLabel": "76.6 MB",
-          "qualityBadge": "No YouTube"
-        },
-        {
-          "id": "e-se-o-nosso-sol-virasse-um-buraco-negro",
-          "title": "E se o nosso Sol virasse um buraco negro?",
-          "duration": 56.64,
-          "sizeLabel": "92.1 MB",
           "qualityBadge": "No YouTube"
         }
       ]
